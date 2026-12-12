@@ -47,7 +47,10 @@ form_factors:
 # etc.) with "Encoding::UndefinedConversionError".
 encoding: utf-8
 
-google_analytics: UA-8657893-8
+# Google Analytics 4 measurement ID (looks like G-XXXXXXXXXX). Leave blank to
+# disable. The old UA- property stopped collecting data in July 2023.
+# Only emitted on production builds (GitHub Pages sets this automatically).
+google_analytics:
 plugins:
   - jekyll-feed
   - jekyll-sitemap
