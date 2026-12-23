@@ -15,7 +15,7 @@
 No new deviations: no UI files have changed since the last scan.
 
 ## 3. Status of Previous Flags
-- **Reflected XSS in search: open, and missing from the last five status lists.** First raised as unescaped `innerHTML` in #63, then as XSS in #103 and #127. `_includes/search-lunr.html:53` puts `?q=` straight into `innerHTML`. Reproduced locally: a crafted `/search/?q=` link runs script. **Top priority.**
+- **Reflected XSS in search: open, and missing from all four reports since #127.** First raised as unescaped `innerHTML` in #63, then as XSS in #103 and #127. `_includes/search-lunr.html:53` puts `?q=` straight into `innerHTML`. Reproduced locally: a crafted `/search/?q=` link runs script. **Top priority.**
 - Public upload with no `storage.rules` in the repo (#63): **open**. Correction to #132: `upload.html` uses no Firebase Auth, so uploads are unauthenticated in the client. The deployed rules cannot be checked from here.
 - `/upload/` reports to two GA4 properties (#132): **open**.
 - Scan state never persists: **open**, 22 unmerged scan PRs before this one.
