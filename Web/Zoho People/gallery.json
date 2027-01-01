@@ -15,6 +15,8 @@
     {
       "id": "9c0reh8d",
       "file": "Screen Shot 2018-06-19 at 8.51.08 AM.png",
+      "title": "Company information setup modal",
+      "description": "Account setup dialog with company name, portal name, phone and timezone fields and a red Update button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -26,6 +28,8 @@
     {
       "id": "8h9pf49h",
       "file": "Screen Shot 2018-06-19 at 8.51.19 AM.png",
+      "title": "Setup modal with invalid phone error",
+      "description": "Company information dialog showing an enter a valid number message under the phone field.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -37,6 +41,8 @@
     {
       "id": "4s657er3",
       "file": "Screen Shot 2018-06-19 at 8.51.48 AM.png",
+      "title": "Getting started checklist with video",
+      "description": "Admin onboarding with a product overview video, thumbnails and a side list of recommended setup steps.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -51,6 +57,8 @@
     {
       "id": "jefcd1pc",
       "file": "Screen Shot 2018-06-19 at 8.52.19 AM.png",
+      "title": "Company profile settings, read view",
+      "description": "Organization settings with dark control panel, company card and grouped read-only rows with a Modify Settings button.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -65,6 +73,8 @@
     {
       "id": "w00rmz1x",
       "file": "Screen Shot 2018-06-19 at 8.52.46 AM.png",
+      "title": "Company profile settings, edit mode",
+      "description": "Same settings page with inputs, selects and radio buttons editable and Save Changes and Cancel actions.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -79,6 +89,8 @@
     {
       "id": "ef5mf2m3",
       "file": "Screen Shot 2018-06-19 at 8.53.25 AM.png",
+      "title": "HR admin dashboard with trial status",
+      "description": "Control panel dashboard with employee counts, quick actions, two empty trend charts and a trial upgrade and help column.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -93,6 +105,8 @@
     {
       "id": "nk6ttk3w",
       "file": "Screen Shot 2018-06-19 at 8.53.42 AM.png",
+      "title": "Departments card view with one department",
+      "description": "HR control panel with dark sidebar, Add Department button, view toggles and a single department card.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -106,6 +120,8 @@
     {
       "id": "b0s9qcnc",
       "file": "Screen Shot 2018-06-19 at 8.53.51 AM.png",
+      "title": "Designations empty state",
+      "description": "Designations settings page showing an inbox illustration and no record found, with an Add Designation button.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -120,6 +136,8 @@
     {
       "id": "5w88k5v4",
       "file": "Screen Shot 2018-06-19 at 8.54.02 AM.png",
+      "title": "Locations card view with one site",
+      "description": "Locations page with Add Location and Import buttons and a single city card showing a count badge.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -134,6 +152,8 @@
     {
       "id": "432xqb86",
       "file": "Screen Shot 2018-06-19 at 8.54.16 AM.png",
+      "title": "Custom groups empty state",
+      "description": "Groups page with My Groups and All Groups switch, lightbulb illustration and no groups created yet.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -147,6 +167,8 @@
     {
       "id": "5vtjena4",
       "file": "Screen Shot 2018-06-19 at 8.54.26 AM.png",
+      "title": "Domains blocked until email confirmed",
+      "description": "Domain settings showing a lightbulb illustration and a message to confirm your email to add a domain.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -160,6 +182,8 @@
     {
       "id": "tjv1qgjb",
       "file": "Screen Shot 2018-06-19 at 8.54.36 AM.png",
+      "title": "Custom login URL rebranding page",
+      "description": "Rebranding settings with an explanatory note box and a login URL input beside a domain select.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -174,6 +198,8 @@
     {
       "id": "j4rhk10r",
       "file": "Screen Shot 2018-06-19 at 8.54.43 AM.png",
+      "title": "Pay period settings not configured",
+      "description": "Empty page with a cloud and magnifier illustration, no settings configured and a Configure Pay Period button.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -188,6 +214,8 @@
     {
       "id": "nmqebce3",
       "file": "Screen Shot 2018-06-19 at 8.54.51 AM.png",
+      "title": "Holiday calendar settings list",
+      "description": "Tabbed calendar page with a one-row table of location, calendar year and work week, plus an Add button.",
       "tags": [
         "Dashboard",
         "Settings & Preferences",
@@ -203,6 +231,8 @@
     {
       "id": "9tftwtff",
       "file": "Screen Shot 2018-06-19 at 8.55.04 AM.png",
+      "title": "Work week and weekend definition panel",
+      "description": "Slide-over form with week start selects, a weekday by week-number checkbox matrix and calendar year radios.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -217,6 +247,8 @@
     {
       "id": "6cr5n2ss",
       "file": "Screen Shot 2018-06-19 at 8.56.00 AM.png",
+      "title": "Blank add holiday side panel",
+      "description": "Right drawer with name, date, restricted checkbox, applicability, description, reminder and notify fields.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -231,6 +263,8 @@
     {
       "id": "xk93ttbz",
       "file": "Screen Shot 2018-06-19 at 8.56.19 AM.png",
+      "title": "Holiday date picker with two calendars",
+      "description": "Add holiday drawer with the name filled and a double month date picker open.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -245,6 +279,8 @@
     {
       "id": "8ttpd7c9",
       "file": "Screen Shot 2018-06-19 at 8.56.54 AM.png",
+      "title": "Holiday location or shift selector open",
+      "description": "Add holiday drawer with the Applicable For picker showing Locations and Shifts tabs and checkboxes.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -259,6 +295,8 @@
     {
       "id": "kkqe6jg2",
       "file": "Screen Shot 2018-06-19 at 8.57.22 AM.png",
+      "title": "Completed add holiday form",
+      "description": "Holiday drawer with date, full day select, location chip, reminder days and notify employees checked.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -273,6 +311,8 @@
     {
       "id": "p6vajzez",
       "file": "Screen Shot 2018-06-19 at 8.57.34 AM.png",
+      "title": "Holidays table with one entry",
+      "description": "Holidays tab listing one holiday with date and location, with push to Google Calendar and Add buttons.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -287,6 +327,8 @@
     {
       "id": "9pbtmy16",
       "file": "Screen Shot 2018-06-19 at 8.57.50 AM.png",
+      "title": "Exceptional working days empty state",
+      "description": "Tab for marking weekends as working days, with a search illustration and no data found.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -299,6 +341,8 @@
     {
       "id": "518c9396",
       "file": "Screen Shot 2018-06-19 at 8.57.57 AM.png",
+      "title": "Add exceptional working day panel",
+      "description": "Drawer with name, date, applicability and description, noting it applies to weekends only.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -313,6 +357,8 @@
     {
       "id": "3esj04dr",
       "file": "Screen Shot 2018-06-19 at 8.58.10 AM.png",
+      "title": "Configure pay period side panel",
+      "description": "Drawer with name, monthly cycle, start and end day, processing day, lock checkbox and location.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -327,6 +373,8 @@
     {
       "id": "1z57aj9g",
       "file": "Screen Shot 2018-06-19 at 8.58.25 AM.png",
+      "title": "Add group side panel with members",
+      "description": "Drawer with group name, description, email and a row to search employees and assign a role.",
       "tags": [
         "Dashboard",
         "Button",
@@ -341,6 +389,8 @@
     {
       "id": "4v0kyefy",
       "file": "Screen Shot 2018-06-19 at 8.58.37 AM.png",
+      "title": "Add location side panel",
+      "description": "Drawer form for location name, alias, country, state and time zone with Submit and New.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -355,6 +405,8 @@
     {
       "id": "r7nc9b0h",
       "file": "Screen Shot 2018-06-19 at 8.59.24 AM.png",
+      "title": "Add designation side panel",
+      "description": "Drawer with just designation name and mail alias and three footer buttons.",
       "tags": [
         "Dashboard",
         "Button",
@@ -369,6 +421,8 @@
     {
       "id": "c7vk3s04",
       "file": "Screen Shot 2018-06-19 at 9.00.07 AM.png",
+      "title": "Add department side panel",
+      "description": "Drawer with department name, alias, lead and parent department selects.",
       "tags": [
         "Dashboard",
         "Button",
@@ -383,6 +437,8 @@
     {
       "id": "k6e8qna8",
       "file": "Screen Shot 2018-06-19 at 9.00.21 AM.png",
+      "title": "Department details read-only panel",
+      "description": "Drawer showing a department's fields with edit, history and more icons and a Close button.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -396,6 +452,8 @@
     {
       "id": "e6p1mjpg",
       "file": "Screen Shot 2018-06-19 at 9.01.00 AM.png",
+      "title": "User management table with one admin",
+      "description": "Users list with total count, Add, Import and Sync controls and one row with role, location and status.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -410,6 +468,8 @@
     {
       "id": "w7enmyvf",
       "file": "Screen Shot 2018-06-19 at 9.03.30 AM.png",
+      "title": "Invite user dropdown on users list",
+      "description": "Users table with the Add menu open offering to invite one user or multiple users.",
       "tags": [
         "Account Setup",
         "Button",
@@ -423,6 +483,8 @@
     {
       "id": "ws41x800",
       "file": "Screen Shot 2018-06-19 at 9.03.50 AM.png",
+      "title": "Invite single user side panel",
+      "description": "Drawer showing licence count, instructions and required ID, name and email fields with an Invite button.",
       "tags": [
         "Invite Teammates",
         "Button",
@@ -437,6 +499,8 @@
     {
       "id": "4pv19ekm",
       "file": "Screen Shot 2018-06-19 at 9.08.19 AM.png",
+      "title": "Bulk invite users by email",
+      "description": "Drawer with licence count and a large box for comma-separated email addresses.",
       "tags": [
         "Invite Teammates",
         "Button",
@@ -447,6 +511,8 @@
     {
       "id": "w3zh2bcw",
       "file": "Screen Shot 2018-06-19 at 9.08.44 AM.png",
+      "title": "Employee profile record view",
+      "description": "Full profile with avatar header and Basic Info, Work, Personal and Summary label-value sections, with print and edit.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -461,6 +527,8 @@
     {
       "id": "mjp5jtqy",
       "file": "Screen Shot 2018-06-19 at 9.11.06 AM.png",
+      "title": "Employee profiles empty table",
+      "description": "Profiles page with Add and Import buttons and a no records found yet line.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -475,6 +543,8 @@
     {
       "id": "4e4k98ej",
       "file": "Screen Shot 2018-06-19 at 9.11.14 AM.png",
+      "title": "Add non-user employee profile panel",
+      "description": "Drawer explaining passive profiles, with ID, name and email fields and an Add button.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -488,6 +558,8 @@
     {
       "id": "b8sa8zjr",
       "file": "Screen Shot 2018-06-19 at 9.11.24 AM.png",
+      "title": "Forms list with status toggles",
+      "description": "Admin table of form names, their tab, on-off switches and a Configure rule button.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -502,6 +574,8 @@
     {
       "id": "f0cn59xs",
       "file": "Screen Shot 2018-06-19 at 9.11.33 AM.png",
+      "title": "Add new form side panel",
+      "description": "Drawer with form name, link name, tab select, description, clone and auto-numbering checkboxes.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -516,6 +590,8 @@
     {
       "id": "6q92g988",
       "file": "Screen Shot 2018-06-19 at 9.11.52 AM.png",
+      "title": "Form builder for designation record",
+      "description": "Three-column builder with a palette of field types, the form canvas and a properties panel.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -530,6 +606,8 @@
     {
       "id": "hygdwxef",
       "file": "Screen Shot 2018-06-19 at 9.11.59 AM.png",
+      "title": "Tabs and forms organizer",
+      "description": "Two columns of numbered draggable module groups listing their tabs and forms, with Add New Tab and Add New Form.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -543,6 +621,8 @@
     {
       "id": "rybaw14q",
       "file": "Screen Shot 2018-06-19 at 9.12.18 AM.png",
+      "title": "Form builder for training course",
+      "description": "Field palette, a two-column course form with required labels in red and auto-numbering enabled in properties.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -557,6 +637,8 @@
     {
       "id": "naw7x43g",
       "file": "Screen Shot 2018-06-19 at 9.12.34 AM.png",
+      "title": "Custom actions empty state",
+      "description": "Custom action page with a form filter, lightbulb illustration and no custom button configured.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -570,6 +652,8 @@
     {
       "id": "tmd4yw37",
       "file": "Screen Shot 2018-06-19 at 9.12.40 AM.png",
+      "title": "Configure custom button action",
+      "description": "Custom action panel on the button tab with form, name, position radios and cards for mail alerts, field updates and functions.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -584,6 +668,8 @@
     {
       "id": "jr09xhag",
       "file": "Screen Shot 2018-06-19 at 9.12.50 AM.png",
+      "title": "Configure custom link action",
+      "description": "Custom action panel on the Links tab with the same settings and a box to enter a URL.",
       "tags": [
         "Dashboard",
         "Button",
@@ -598,6 +684,8 @@
     {
       "id": "4qcr1reh",
       "file": "Screen Shot 2018-06-19 at 9.12.54 AM.png",
+      "title": "Configure document download action",
+      "description": "Custom action panel on the Document Download tab with a choice of record or mail merge template.",
       "tags": [
         "Dashboard",
         "Settings & Preferences",
@@ -613,6 +701,8 @@
     {
       "id": "0phdqten",
       "file": "Screen Shot 2018-06-19 at 9.25.02 AM.png",
+      "title": "User roles card grid",
+      "description": "Roles page with cards for admin, director, manager and team roles showing member counts and Configure Permissions.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -626,6 +716,8 @@
     {
       "id": "9c91cgzg",
       "file": "Screen Shot 2018-06-19 at 9.25.09 AM.png",
+      "title": "Add new role dialog",
+      "description": "Small modal with role name, clone role select and location admin checkbox over the roles grid.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -639,6 +731,8 @@
     {
       "id": "yffg8914",
       "file": "Screen Shot 2018-06-19 at 9.25.25 AM.png",
+      "title": "Record permission scope selector",
+      "description": "Permissions drawer with view, edit, add and delete rows, each a scale of people icons with one circled.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -652,6 +746,8 @@
     {
       "id": "m4n0vcd5",
       "file": "Screen Shot 2018-06-19 at 9.25.35 AM.png",
+      "title": "Allowed IP restrictions empty state",
+      "description": "IP restriction page with a lightbulb illustration, no restrictions message and an add button.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -666,6 +762,8 @@
     {
       "id": "88x05n5t",
       "file": "Screen Shot 2018-06-19 at 9.25.43 AM.png",
+      "title": "Geo restriction empty state",
+      "description": "Page explaining location-based access limits with a search illustration and Add Geo Restriction button.",
       "tags": [
         "Dashboard",
         "Button",
@@ -680,6 +778,8 @@
     {
       "id": "djzfdyb6",
       "file": "Screen Shot 2018-06-19 at 9.25.55 AM.png",
+      "title": "IP range restriction side panel",
+      "description": "Configuration drawer with from and to address, modules and applicability fields.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -694,6 +794,8 @@
     {
       "id": "qv3pqv9n",
       "file": "Screen Shot 2018-06-19 at 9.26.05 AM.png",
+      "title": "Geo fence map with location prompt",
+      "description": "Restriction form with a large drawable map and a browser permission popup asking to know your location.",
       "tags": [
         "Account Setup",
         "Map Pin",
@@ -707,6 +809,8 @@
     {
       "id": "29ge942x",
       "file": "Screen Shot 2018-06-19 at 9.26.18 AM.png",
+      "title": "Email templates list",
+      "description": "Table of notification templates and their forms, with an Add Template button and row actions on hover.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -720,6 +824,8 @@
     {
       "id": "t13r41h9",
       "file": "Screen Shot 2018-06-19 at 9.26.32 AM.png",
+      "title": "Blank email template editor",
+      "description": "Template list beside a new template form with merge field selects, rich text toolbar and empty body.",
       "tags": [
         "Add & Create",
         "Accordion",
@@ -733,6 +839,8 @@
     {
       "id": "pkd6pxzt",
       "file": "Screen Shot 2018-06-19 at 9.26.41 AM.png",
+      "title": "Welcome email template with merge fields",
+      "description": "Edit template view with a rich text body greeting a new member using placeholder variables.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -747,6 +855,8 @@
     {
       "id": "emtkez4g",
       "file": "Screen Shot 2018-06-19 at 9.26.52 AM.png",
+      "title": "Record templates empty state",
+      "description": "Templates page with a form filter, lightbulb illustration, no record template message and Add Template button.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -760,6 +870,8 @@
     {
       "id": "561w79wr",
       "file": "Screen Shot 2018-06-19 at 9.27.00 AM.png",
+      "title": "Blank record template editor",
+      "description": "New record template form with merge field selects, formatting toolbar and empty rich text area.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -774,6 +886,8 @@
     {
       "id": "bkgzbgb5",
       "file": "Screen Shot 2018-06-19 at 9.27.08 AM.png",
+      "title": "Mail merge templates empty state",
+      "description": "Lightbulb empty state for mail merge templates with Add Template and Import Template buttons.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -788,6 +902,8 @@
     {
       "id": "123sxke5",
       "file": "Screen Shot 2018-06-19 at 9.27.13 AM.png",
+      "title": "Add mail merge template form",
+      "description": "Minimal side form with only form name and template name plus Save and Cancel.",
       "tags": [
         "Dashboard",
         "Button",
@@ -802,6 +918,8 @@
     {
       "id": "t994m4ab",
       "file": "Screen Shot 2018-06-19 at 9.27.20 AM.png",
+      "title": "Approvals empty state",
+      "description": "Approvals page with a lightbulb illustration, no approvals configured and an Add Approval button.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -815,6 +933,8 @@
     {
       "id": "cx310nrj",
       "file": "Screen Shot 2018-06-19 at 9.27.26 AM.png",
+      "title": "Add approval process form",
+      "description": "Form with sections for criteria, approver or auto approve and reject, follow-up option and message template.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -828,6 +948,8 @@
     {
       "id": "kdabek2e",
       "file": "Screen Shot 2018-06-19 at 9.28.06 AM.png",
+      "title": "Approval criteria field picker open",
+      "description": "Add approval form with a two-pane dropdown listing timesheet fields, billable hours highlighted.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -841,6 +963,8 @@
     {
       "id": "4fe3p4ye",
       "file": "Screen Shot 2018-06-19 at 9.28.20 AM.png",
+      "title": "Approval criteria operator dropdown",
+      "description": "Criteria row with the comparison select open offering is, is not, lesser than and greater than.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -855,6 +979,8 @@
     {
       "id": "6xqre1ff",
       "file": "Screen Shot 2018-06-19 at 9.28.46 AM.png",
+      "title": "Approval rule with criteria filled in",
+      "description": "Timesheet approval with a billable hours less-than rule entered and auto approve selected.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -868,6 +994,8 @@
     {
       "id": "4kybdrah",
       "file": "Screen Shot 2018-06-19 at 9.29.03 AM.png",
+      "title": "Workflows table with status toggles",
+      "description": "Workflow list with form, trigger, counts of alerts and actions and on-off switches.",
       "tags": [
         "Dashboard",
         "Table",
@@ -882,6 +1010,8 @@
     {
       "id": "m8ntg6ge",
       "file": "Screen Shot 2018-06-19 at 9.29.11 AM.png",
+      "title": "Add workflow trigger and actions",
+      "description": "Workflow builder form with basic info, trigger radio list, criteria button and rows to add actions.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -896,6 +1026,8 @@
     {
       "id": "2agzgskb",
       "file": "Screen Shot 2018-06-19 at 9.29.21 AM.png",
+      "title": "Mail alerts table",
+      "description": "List of alerts with their form and email template, one hovered row showing edit and delete icons.",
       "tags": [
         "Dashboard",
         "Table",
@@ -910,6 +1042,8 @@
     {
       "id": "qcwjhjym",
       "file": "Screen Shot 2018-06-19 at 9.29.28 AM.png",
+      "title": "Add mail alert email setup",
+      "description": "Side form with sender, recipient fields, subject and a choice between new or existing template.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -924,6 +1058,8 @@
     {
       "id": "bjvy9bwp",
       "file": "Screen Shot 2018-06-19 at 9.29.37 AM.png",
+      "title": "Checklists empty state",
+      "description": "Checklists and tasks page with lightbulb illustration, no checklist configured and Add Checklist.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -938,6 +1074,8 @@
     {
       "id": "pk5c1mra",
       "file": "Screen Shot 2018-06-19 at 9.30.04 AM.png",
+      "title": "Add checklist form",
+      "description": "Checklists tab with a side form asking for form name and checklist name.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -952,6 +1090,8 @@
     {
       "id": "8ewcc5rh",
       "file": "Screen Shot 2018-06-19 at 9.30.14 AM.png",
+      "title": "Field updates empty state",
+      "description": "Automation page with lightbulb illustration, no field update configured and an add button.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -965,6 +1105,8 @@
     {
       "id": "30fsxnhp",
       "file": "Screen Shot 2018-06-19 at 9.30.24 AM.png",
+      "title": "Add field update rule form",
+      "description": "Form with name, description and an equation row choosing the field to update and its new value.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -979,6 +1121,8 @@
     {
       "id": "h6w5h1xt",
       "file": "Screen Shot 2018-06-19 at 9.30.30 AM.png",
+      "title": "Webhooks empty state",
+      "description": "Webhooks page with lightbulb illustration, no webhook configured and Add Webhook.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -992,6 +1136,8 @@
     {
       "id": "77gq8wcv",
       "file": "Screen Shot 2018-06-19 at 9.30.38 AM.png",
+      "title": "Add webhook with URL parameters",
+      "description": "Long form with URL, post or get radios, standard and custom parameter rows and a URL preview.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1006,6 +1152,8 @@
     {
       "id": "02a0eakn",
       "file": "Screen Shot 2018-06-19 at 9.30.44 AM.png",
+      "title": "Custom functions empty state",
+      "description": "Custom functions page with lightbulb illustration, none configured and an Add Custom Function button.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1019,6 +1167,8 @@
     {
       "id": "j66655v1",
       "file": "Screen Shot 2018-06-19 at 9.30.51 AM.png",
+      "title": "Custom scheduler empty state",
+      "description": "Scheduler page with custom, report and mail tabs, lightbulb illustration and Add Scheduler.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1033,6 +1183,8 @@
     {
       "id": "4xr4wvpk",
       "file": "Screen Shot 2018-06-19 at 9.30.58 AM.png",
+      "title": "Integrations card grid",
+      "description": "Cards for accounting, e-signature, payroll and automation services, each with a Configure, view or enable button.",
       "tags": [
         "Internal Tool",
         "Card",
@@ -1047,6 +1199,8 @@
     {
       "id": "fkta7fpv",
       "file": "Screen Shot 2018-06-19 at 9.31.06 AM.png",
+      "title": "Web form embed code generator",
+      "description": "Generated iframe code and appearance controls beside a live preview of the embedded form.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1061,6 +1215,8 @@
     {
       "id": "wt8najgd",
       "file": "Screen Shot 2018-06-19 at 9.31.12 AM.png",
+      "title": "API authentication token instructions",
+      "description": "Developer page with token generation and API reference tabs, showing API mode and browser mode URLs.",
       "tags": [
         "Dashboard",
         "Button",
@@ -1075,6 +1231,8 @@
     {
       "id": "d2p1spph",
       "file": "Screen Shot 2018-06-19 at 9.31.18 AM.png",
+      "title": "Import history empty state",
+      "description": "Data administration page with a report and magnifier illustration and no data imported.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -1089,6 +1247,8 @@
     {
       "id": "qyt4a4xv",
       "file": "Screen Shot 2018-06-19 at 9.31.23 AM.png",
+      "title": "Export history empty state",
+      "description": "Data administration page with the same style of illustration and a no data exported message.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -1103,6 +1263,8 @@
     {
       "id": "86x2vhrq",
       "file": "Screen Shot 2018-06-19 at 9.31.30 AM.png",
+      "title": "File storage usage donut chart",
+      "description": "Storage page with a used versus free space chart, hover tooltip and legend with totals.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1114,6 +1276,8 @@
     {
       "id": "rb6r53s6",
       "file": "Screen Shot 2018-06-19 at 9.31.59 AM.png",
+      "title": "Self-service profile feed, no posts",
+      "description": "Employee home with photo card, check status, tabbed header, mention composer and a no feeds yet illustration.",
       "tags": [
         "Home",
         "Avatar",
@@ -1128,6 +1292,8 @@
     {
       "id": "mqemp3rp",
       "file": "Screen Shot 2018-06-19 at 9.32.10 AM.png",
+      "title": "Leave tracker list with no data",
+      "description": "Leave views tab with year navigation, Apply Leave button and an empty search illustration.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -1142,6 +1308,8 @@
     {
       "id": "an5dmmdy",
       "file": "Screen Shot 2018-06-19 at 9.32.20 AM.png",
+      "title": "Time logs empty with timer bar",
+      "description": "Time tracker week view with an inline project, job and timer bar, no logs found and hour totals in the footer.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -1156,6 +1324,8 @@
     {
       "id": "d4rcarhx",
       "file": "Screen Shot 2018-06-19 at 9.32.27 AM.png",
+      "title": "Add time log side panel",
+      "description": "Drawer with project, job, date, description, hours entry modes, billable status and attachment.",
       "tags": [
         "Timer & Clock",
         "Button",
@@ -1170,6 +1340,8 @@
     {
       "id": "1hs6pzab",
       "file": "Screen Shot 2018-06-19 at 9.33.08 AM.png",
+      "title": "Time logs list with one entry",
+      "description": "Weekly log showing a dated eight-hour billable entry, timer bar and submitted and unsubmitted totals.",
       "tags": [
         "Timer & Clock",
         "Button",
@@ -1183,6 +1355,8 @@
     {
       "id": "gntz7p56",
       "file": "Screen Shot 2018-06-19 at 9.33.21 AM.png",
+      "title": "Create timesheet for submission",
+      "description": "Panel with timesheet name, date range, billable summaries and a table of the log with rate and total.",
       "tags": [
         "Timer & Clock",
         "Button",
@@ -1197,6 +1371,8 @@
     {
       "id": "ds4vjt3p",
       "file": "Screen Shot 2018-06-19 at 9.34.02 AM.png",
+      "title": "Attendance week view before check-in",
+      "description": "Daily timeline rows with weekend and absent markers, a grey Check-in button and a summary legend.",
       "tags": [
         "Calendar",
         "Tab",
@@ -1211,6 +1387,8 @@
     {
       "id": "x19ppeyb",
       "file": "Screen Shot 2018-06-19 at 9.34.14 AM.png",
+      "title": "Attendance week view while checked in",
+      "description": "Same weekly timeline with a teal Check-out button running and today's row counting seconds.",
       "tags": [
         "Calendar",
         "Tab",
@@ -1225,6 +1403,8 @@
     {
       "id": "rczkrnqp",
       "file": "Screen Shot 2018-06-19 at 9.35.53 AM.png",
+      "title": "Time log report bar and pie charts",
+      "description": "Reports tabs with a single-job hours bar chart above a solid pie comparing days.",
       "tags": [
         "Dashboard",
         "Accordion",

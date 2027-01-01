@@ -15,6 +15,8 @@
     {
       "id": "rqt6rhnp",
       "file": "Screenshot 2025-05-21 at 5.55.23 PM.png",
+      "title": "Role question before any valid selection",
+      "description": "Dark onboarding step 1 of 3 with an image card and a grid of role options, one tile shaded and Next disabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -27,6 +29,8 @@
     {
       "id": "bzzv1cq4",
       "file": "Screenshot 2025-05-21 at 5.55.26 PM.png",
+      "title": "Role selected with Next enabled",
+      "description": "The same role step with the designer tile outlined in blue and the Next button now active.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -41,6 +45,8 @@
     {
       "id": "rbjspkr9",
       "file": "Screenshot 2025-05-21 at 5.55.28 PM.png",
+      "title": "Workplace type onboarding question",
+      "description": "Step 2 of 3 with a stacked list of workplace options with icons, an Other field, Back and Next beside artwork.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -55,6 +61,8 @@
     {
       "id": "749vr9g4",
       "file": "Screenshot 2025-05-21 at 5.55.38 PM.png",
+      "title": "Intended use onboarding final step",
+      "description": "Step 3 of 3 listing things you will create, a meadow image and Back and Done buttons, dark mode.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -68,6 +76,8 @@
     {
       "id": "h8sdxarm",
       "file": "Screenshot 2025-05-21 at 5.55.47 PM.png",
+      "title": "Video studio home with creation tiles",
+      "description": "Dark home with tool sidebar, large hero cards, quick creation tiles, a projects section and a community invite popup.",
       "tags": [
         "Home",
         "Card",
@@ -82,6 +92,8 @@
     {
       "id": "qmnbqe0g",
       "file": "Screenshot 2025-05-21 at 6.02.45 PM.png",
+      "title": "Concept input with script mode options",
+      "description": "First tab of a storyboard wizard with two mode cards, a long prompt box, format chips and example ideas at right.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -94,6 +106,8 @@
     {
       "id": "b5dap5nt",
       "file": "Screenshot 2025-05-21 at 6.02.57 PM.png",
+      "title": "Generated storyline editor with alternatives",
+      "description": "Storyline step showing alternative story cards, topic tags, an editable synopsis with character count, Back and Next.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -106,6 +120,8 @@
     {
       "id": "78h3jgdc",
       "file": "Screenshot 2025-05-21 at 6.03.14 PM.png",
+      "title": "Video settings and cast setup",
+      "description": "Project name, aspect ratio, visual style thumbnails and reference upload on the left, character cards on the right.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -120,6 +136,8 @@
     {
       "id": "59ktx673",
       "file": "Screenshot 2025-05-21 at 6.04.05 PM.png",
+      "title": "Scene-by-scene script breakdown",
+      "description": "Final wizard tab listing synopsis, scene descriptions and voiceover text, with Back and Start.",
       "tags": [
         "Home",
         "Text Field",

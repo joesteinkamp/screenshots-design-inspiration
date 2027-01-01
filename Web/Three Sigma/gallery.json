@@ -15,6 +15,8 @@
     {
       "id": "ag82psmr",
       "file": "Screenshot 2024-03-27 at 4.44.11 PM.png",
+      "title": "Onboarding use case selection grid",
+      "description": "Centred card asking how you plan to use the product, with icon tiles such as research, financial, medical and legal and a continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -27,6 +29,8 @@
     {
       "id": "pv190s0y",
       "file": "Screenshot 2024-03-27 at 4.45.27 PM.png",
+      "title": "Document upload processing in file table",
+      "description": "Documents page where an uploading PDF row shows a percentage spinner, skeleton placeholders and a Cancel link.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -41,6 +45,8 @@
     {
       "id": "yn0gepth",
       "file": "Screenshot 2024-03-27 at 4.46.45 PM.png",
+      "title": "Documents table with one uploaded file",
+      "description": "File manager page with search, sort menu, Create Folder and Upload buttons, and a table row showing pages, upload date and ID.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -55,6 +61,8 @@
     {
       "id": "j68w9f54",
       "file": "Screenshot 2024-03-27 at 4.46.51 PM.png",
+      "title": "Empty chat with model toggle",
+      "description": "Chat page with an empty thread list sidebar, a switch between two language models, an Add Document link and a message field.",
       "tags": [
         "Chat Bot",
         "Button",
@@ -68,6 +76,8 @@
     {
       "id": "87zdpnqn",
       "file": "Screenshot 2024-03-27 at 4.46.54 PM.png",
+      "title": "Attach document search modal",
+      "description": "Dialog over a dimmed chat with a search field and a list of uploaded documents to add to the conversation.",
       "tags": [
         "Search",
         "Search Bar",
@@ -80,6 +90,8 @@
     {
       "id": "aayz7ddz",
       "file": "Screenshot 2024-03-27 at 4.46.57 PM.png",
+      "title": "Chat with a document attached",
+      "description": "Empty chat where the chosen file appears as a removable chip under the model toggle, with the thread sidebar and message box.",
       "tags": [
         "Chat Bot",
         "Button",
@@ -93,6 +105,8 @@
     {
       "id": "xrmhvjcg",
       "file": "Screenshot 2024-03-27 at 4.47.30 PM.png",
+      "title": "Document chat answering a company question",
+      "description": "Chat over a PDF with a thread sidebar, the question in a right bubble and a long bulleted answer with bold headings.",
       "tags": [
         "Chat Bot",
         "Avatar",
@@ -107,6 +121,8 @@
     {
       "id": "p3mrm12y",
       "file": "Screenshot 2024-03-27 at 4.48.07 PM.png",
+      "title": "Document chat answering financial outlook question",
+      "description": "PDF chat with a bulleted answer on financial outlook, a thread sidebar and a browser writing assistant badge over the message field.",
       "tags": [
         "Chat Bot",
         "Text Field",
@@ -119,6 +135,8 @@
     {
       "id": "5z3jxdx1",
       "file": "Screenshot 2024-03-27 at 4.48.13 PM.png",
+      "title": "Chat answer with expanded source references",
+      "description": "End of an answer with a references box listing match percentages, page numbers and snippets, followed by thumbs up and down.",
       "tags": [
         "Chat Bot",
         "Avatar",
@@ -133,6 +151,8 @@
     {
       "id": "s1pmhg4x",
       "file": "Screenshot 2024-03-27 at 4.48.20 PM.png",
+      "title": "Chat beside PDF context viewer panel",
+      "description": "Split view with the answer and references on the left and the source PDF page with charts and a table in a Context panel on the right.",
       "tags": [
         "Article Detail",
         "Text Field",

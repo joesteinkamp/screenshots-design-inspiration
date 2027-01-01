@@ -14,6 +14,8 @@
     {
       "id": "3aebvyqc",
       "file": "Screenshot 2024-03-28 at 11.20.03 AM.png",
+      "title": "Empty prompt box for generating user personas",
+      "description": "Blank start screen with one centered card asking who to talk to, a URL or description field, a random idea button and a disabled generate button.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -24,6 +26,8 @@
     {
       "id": "gv7ht1hg",
       "file": "Screenshot 2024-03-28 at 11.20.29 AM.png",
+      "title": "Generated persona cards while loading more",
+      "description": "Filled product description with site chips above two-column persona cards listing likes, dislikes, ideas and needs, with save and chat buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -38,6 +42,8 @@
     {
       "id": "gahm9qdt",
       "file": "Screenshot 2024-03-28 at 11.21.08 AM.png",
+      "title": "Two-column grid of persona profile cards",
+      "description": "Scrolled persona results, each card with avatar, role, green and red arrow pros and cons, idea and goal bullets, and copy and chat buttons.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -52,6 +58,8 @@
     {
       "id": "59rtch33",
       "file": "Screenshot 2024-03-28 at 11.22.05 AM.png",
+      "title": "Empty persona chat panel beside profile card",
+      "description": "Chat window opened in place of one persona card, with an empty patterned background, message field and Send button next to another profile.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -66,6 +74,8 @@
     {
       "id": "heyqv8a2",
       "file": "Screenshot 2024-03-28 at 11.22.27 AM.png",
+      "title": "Persona interview chat with first reply",
+      "description": "Profile card beside a chat panel holding one question about recommendations and the persona's answer in a blue bubble.",
       "tags": [
         "Chat Bot",
         "Avatar",
@@ -80,6 +90,8 @@
     {
       "id": "8f77n5nf",
       "file": "Screenshot 2024-03-28 at 11.22.52 AM.png",
+      "title": "Persona chat with a follow-up answer",
+      "description": "Chat panel showing two question and answer exchanges with a simulated user, next to a persona card.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -94,6 +106,8 @@
     {
       "id": "fb03z6vg",
       "file": "Screenshot 2024-03-28 at 11.23.12 AM.png",
+      "title": "Persona chat after three question rounds",
+      "description": "Simulated user interview filled with three exchanges, the latest about favorite features, beside the persona's pros, cons and needs.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -105,6 +119,8 @@
     {
       "id": "fkrskv2w",
       "file": "Screenshot 2024-03-28 at 11.24.50 AM.png",
+      "title": "Investor personas from a research platform idea",
+      "description": "Long product description filled in above two persona cards for finance roles, with pros, cons, feature ideas and requirements.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -119,6 +135,8 @@
     {
       "id": "vha218x5",
       "file": "Screenshot 2024-03-28 at 11.26.52 AM.png",
+      "title": "Finance persona chat about investment memos",
+      "description": "Chat panel with two exchanges on auto-generated memos, beside an analyst persona card and under the Generate Users button.",
       "tags": [
         "Chat Detail",
         "Avatar",

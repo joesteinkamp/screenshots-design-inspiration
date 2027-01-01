@@ -13,6 +13,8 @@
     {
       "id": "1c2cfmm5",
       "file": "Accept Proposal.png",
+      "title": "Approve proposal and contract confirmation modal",
+      "description": "Modal explaining that approval generates an agreement, showing total project cost, chosen expert, date range, and Cancel and approve buttons.",
       "tags": [
         "Action Option",
         "Text Field",
@@ -26,6 +28,8 @@
     {
       "id": "regsmqmw",
       "file": "Approve Extension Proposal.png",
+      "title": "Extension proposal awaiting client approval",
+      "description": "Project workspace Proposal tab with an expert card and a red-outlined extension offering Approve Proposal and Request Revisions.",
       "tags": [
         "Dashboard",
         "Button",
@@ -40,6 +44,8 @@
     {
       "id": "92e8v86x",
       "file": "Collaborator Need Form.png",
+      "title": "Invite collaborators step in project setup",
+      "description": "Final step of a project form with left progress stepper, start date cards, criteria fields and a collaborator picker outlined in red.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -54,6 +60,8 @@
     {
       "id": "435z8nh4",
       "file": "Complete Project Modal.png",
+      "title": "Mark engagement complete confirmation dialog",
+      "description": "Warning modal with exclamation icon, red text about processing outstanding payments, and Cancel and Complete Engagement buttons.",
       "tags": [
         "Confirmation",
         "Button",
@@ -65,6 +73,8 @@
     {
       "id": "by872h12",
       "file": "Decline Expert.png",
+      "title": "Decline expert dialog with feedback fields",
+      "description": "Modal with a reason dropdown, private feedback textarea, a note to the expert and Cancel and Decline Expert buttons.",
       "tags": [
         "Action Option",
         "Dropdown Menu",
@@ -76,6 +86,8 @@
     {
       "id": "qdvghbc2",
       "file": "Demand - Call Scheduled.png",
+      "title": "Expert pitch with scheduled call details",
+      "description": "Expert pitch tab with a scheduled call banner and an activity message panel on the right confirming the call, both outlined in red.",
       "tags": [
         "Home",
         "Avatar",
@@ -90,6 +102,8 @@
     {
       "id": "ayw8vf98",
       "file": "Feedback for Catalant.png",
+      "title": "Platform feedback modal with NPS scale",
+      "description": "Modal with a 0 to 10 likelihood scale, reason textarea, a value-versus-cost slider and Cancel and Submit buttons.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -102,6 +116,8 @@
     {
       "id": "nf5edbev",
       "file": "Leave Feedback.png",
+      "title": "Expert review modal with star ratings",
+      "description": "Review dialog with a written review field, five rating categories in stars, skill endorsement search, a work-again yes or no and Next Step.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -116,6 +132,8 @@
     {
       "id": "kc1y5zvv",
       "file": "Payments with Extensions.png",
+      "title": "Project payments summary with fees and expenses",
+      "description": "Workspace Payments tab listing payments per proposal with amounts and review button, an empty expenses area and a total cost summary.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -130,6 +148,8 @@
     {
       "id": "e24rcg2y",
       "file": "Pitch in Workspace 2.png",
+      "title": "Expert pitch side panel with message thread",
+      "description": "Slide-over panel on an expert evaluation page showing the pitch, experience and skills at left and an activity message thread at right.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -144,6 +164,8 @@
     {
       "id": "5014z1r7",
       "file": "Proposal.png",
+      "title": "Submitted proposal with fees and milestones",
+      "description": "Proposal tab with approve and revision buttons, project description, deliverables, cost totals and a dated payment schedule.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -157,6 +179,8 @@
     {
       "id": "kn9p1sm7",
       "file": "Requesting Call.png",
+      "title": "Propose call button highlighted on pitch panel",
+      "description": "Expert pitch slide-over with the Propose Call button outlined in red, followed by pitch text, relevant experience and skill tags.",
       "tags": [
         "Dashboard",
         "Button",
@@ -171,6 +195,8 @@
     {
       "id": "yp8d3bbc",
       "file": "Screen Shot 2019-04-05 at 4.28.01 PM.png",
+      "title": "Executed project agreement on contract tab",
+      "description": "Contract tab with a banner stating the agreement is fully executed above an embedded document viewer showing signature blocks.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -185,6 +211,8 @@
     {
       "id": "6djkep5k",
       "file": "Screen Shot 2019-04-05 at 5.05.43 PM.png",
+      "title": "Project overview form step with writing tips",
+      "description": "First step of a project posting wizard with title, category and rich text description fields, a left stepper and a guidance popover.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -196,6 +224,8 @@
     {
       "id": "zgg3xjka",
       "file": "Screen Shot 2019-04-05 at 5.07.16 PM.png",
+      "title": "Expertise step with AI skill suggestions",
+      "description": "Wizard step with selectable tiles for resource type, background and seniority, tag inputs and a side panel of suggested skill chips.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -210,6 +240,8 @@
     {
       "id": "cndkwzfn",
       "file": "Screen Shot 2019-04-05 at 5.07.24 PM.png",
+      "title": "Logistics step with date and commitment tiles",
+      "description": "Project wizard step using selectable cards for start and end dates, weekly hours and location, followed by location and budget fields.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -224,6 +256,8 @@
     {
       "id": "49eyfxw1",
       "file": "Screen Shot 2019-04-05 at 5.07.32 PM.png",
+      "title": "Evaluation process step with save and preview",
+      "description": "Final wizard step with interview timing tiles, tag fields for requested materials and criteria, and Back and Save & Preview buttons.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -238,6 +272,8 @@
     {
       "id": "avy5jnwb",
       "file": "Screen Shot 2019-04-08 at 1.29.37 PM.png",
+      "title": "Create account form with role selection",
+      "description": "Signup form in stacked bordered rows for email, name, password, a three-option radio question, location, title and dropdowns.",
       "tags": [
         "Signup",
         "Text Field",
@@ -249,6 +285,8 @@
     {
       "id": "t51knxsf",
       "file": "Screen Shot 2019-07-25 at 3.18.37 PM.png",
+      "title": "Talent search results with filter sidebar",
+      "description": "Search Resources page with collapsible filters for location, company and skills beside stacked expert cards listing past roles.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -263,6 +301,8 @@
     {
       "id": "h5avmgmw",
       "file": "browse-experts-screen@2x.png",
+      "title": "Keyword expert search with profile cards",
+      "description": "Search results inside a window frame with a keyword field and large cards showing bio, top companies and Contact, Share and Save buttons.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -277,6 +317,8 @@
     {
       "id": "zqjf130d",
       "file": "businessobjectives-right-1536x1390.png",
+      "title": "Angled mockup of initiative dashboard",
+      "description": "Perspective mockup of a portfolio dashboard with dark sidebar, goal status bars, initiative and project health tables and a tasks column.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -291,6 +333,8 @@
     {
       "id": "6x9p4jed",
       "file": "catalant-c0b45b2f5abd2066a6822d475055639eac37ca962410855de941b6e8d7b5ade9.png",
+      "title": "Candidate review with profile and discussion",
+      "description": "Three-column view with a candidate list, consultant profile with next-step actions and a discussion thread with schedule and decline buttons.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -305,6 +349,8 @@
     {
       "id": "khg861nd",
       "file": "comparison-2482a2a679dbfc094d58143055230ce087dd05ecc1ea779561611831486feb3d.png",
+      "title": "Before and after redesign comparison",
+      "description": "Presentation graphic overlapping an original proposals page with its redesigned three-column candidate view, labelled Original and Redesign.",
       "tags": [
         "Dashboard",
         "Chat Detail",
@@ -320,6 +366,8 @@
     {
       "id": "w4a0nphv",
       "file": "dual-screens_1800x1000px.png",
+      "title": "Angled mockups of profile and service pages",
+      "description": "Two tilted screens showing a dark-header consultant profile and a marketplace service detail panel with related service cards.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -333,6 +381,8 @@
     {
       "id": "19wp90wj",
       "file": "email demand zendesk.png",
+      "title": "Call confirmation email with video details",
+      "description": "Email with a red-outlined block of video meeting links and dial-in numbers, an agenda list and an Add to Your Calendar button.",
       "tags": [
         "Emails & Messages",
         "Text Field",
@@ -344,6 +394,8 @@
     {
       "id": "29bhjra0",
       "file": "intelligence-left-1536x1390.png",
+      "title": "Reporting overview with bar and donut charts",
+      "description": "Angled mockup of a reporting page with key metric tiles, stacked bars per business unit, a project health donut and initiative bars.",
       "tags": [
         "Dashboard",
         "Card",
@@ -358,6 +410,8 @@
     {
       "id": "m8ncwn58",
       "file": "measurement-right-1536x1390.png",
+      "title": "Resource utilisation table and area chart",
+      "description": "Angled mockup of a resources report with a people table showing availability and skill tags above a utilisation-over-time line chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -372,6 +426,8 @@
     {
       "id": "yawkvzxn",
       "file": "multiple-bids-screen@2x.png",
+      "title": "Candidate proposals with hiring stage trackers",
+      "description": "Proposals tab listing candidates in rows, each with an Interview, Proposal, Approval, Hire progress tracker and a next action button.",
       "tags": [
         "Home",
         "Avatar",
@@ -386,6 +442,8 @@
     {
       "id": "6dkragy1",
       "file": "platformoverview-workelements-0u-1.png",
+      "title": "Initiative kanban board of project stages",
+      "description": "Angled mockup with a progress bar header and columns for scoping, staffing, in-flight, completed and archived project cards, plus a team lead card.",
       "tags": [
         "Dashboard",
         "Card",
@@ -400,6 +458,8 @@
     {
       "id": "xtv3jeqe",
       "file": "platformoverview-workexecution-0u.png",
+      "title": "Initiatives list with progress bars",
+      "description": "Angled mockup listing initiatives as stacked rows with status badges, segmented progress bars, spend and resource counts and custom tags.",
       "tags": [
         "Dashboard",
         "Card",
@@ -414,6 +474,8 @@
     {
       "id": "xxvjkr48",
       "file": "post-a-project-screen@2x.png",
+      "title": "Conversational post-a-project question step",
+      "description": "One-question-at-a-time project form asking for a project name with an OK button, the next question faded below, inside a window frame.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -424,6 +486,8 @@
     {
       "id": "gtqptz4r",
       "file": "programpackageshero2x.png",
+      "title": "Angled mockups of work planning and dashboard",
+      "description": "Two tilted screens: a work planning tree with an expert match panel overlay, and a goals and projects dashboard.",
       "tags": [
         "Dashboard",
         "Search",
@@ -440,6 +504,8 @@
     {
       "id": "cnd9gc8s",
       "file": "resources-right-1536x1390.png",
+      "title": "Consultant profile with dark wave header",
+      "description": "Angled mockup of an expert profile with avatar header, skills tags, about, work history, featured services and similar resources.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -453,6 +519,8 @@
     {
       "id": "3qejr4sv",
       "file": "screenie_3a95bc1c-de7d-4adb-881d-2e1e3a4b0b70.jpg",
+      "title": "Email preference checkboxes in settings",
+      "description": "Settings page with a left menu and four email type checkboxes in two columns, disabled Cancel and Save buttons and a dark footer.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -465,6 +533,8 @@
     {
       "id": "wyc5csg9",
       "file": "workspace-screen@2x.png",
+      "title": "Project workspace with milestones and chat",
+      "description": "Workspace tab with a milestone checklist and file downloads on the left and a project discussion thread with new message divider on the right.",
       "tags": [
         "Home",
         "Tab",

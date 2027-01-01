@@ -14,6 +14,8 @@
     {
       "id": "w1b4nb52",
       "file": "Screen Shot 2019-10-01 at 2.42.48 PM.png",
+      "title": "Computed field toggle with formula input",
+      "description": "Close crop of a yes or no switch set to Yes above a formula box adding two fields.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -25,6 +27,8 @@
     {
       "id": "3frr18m6",
       "file": "Screen Shot 2019-10-01 at 5.57.33 PM.png",
+      "title": "Add condition modal with formula field",
+      "description": "Dialog explaining that the step runs only when met, with an empty formula input, suggestion hint and Done button.",
       "tags": [
         "Action Option",
         "Text Field",
@@ -36,6 +40,8 @@
     {
       "id": "xyswmv6r",
       "file": "Screen Shot 2019-11-02 at 10.46.55 PM.png",
+      "title": "Company channel feed with a poll",
+      "description": "Intranet channel with left nav, post composer, members card and a poll of radio location options.",
       "tags": [
         "Home",
         "Button",
@@ -50,6 +56,8 @@
     {
       "id": "wb8wgvn5",
       "file": "Screen Shot 2019-11-02 at 10.47.37 PM.png",
+      "title": "Process page feed with assigned request",
+      "description": "Request process page with Feed and task tabs, composer, a card summarizing an item awaiting a finance step and empty insights.",
       "tags": [
         "Home",
         "Button",
@@ -64,6 +72,8 @@
     {
       "id": "yxrbz2qn",
       "file": "Screen Shot 2019-11-02 at 10.47.55 PM.png",
+      "title": "Request form builder with field palette",
+      "description": "Builder overlay with form, workflow and permission tabs, draggable field types at left and a two-column form canvas.",
       "tags": [
         "Other Content",
         "Accordion",
@@ -78,6 +88,8 @@
     {
       "id": "cvngj900",
       "file": "Screen Shot 2019-11-02 at 10.48.14 PM.png",
+      "title": "Vendor dataset spreadsheet view",
+      "description": "Table of registered vendors with key, name, website and business type columns, view tabs, row count and Add New Row.",
       "tags": [
         "Home",
         "Table",
@@ -92,6 +104,8 @@
     {
       "id": "tkm0fn3j",
       "file": "Screen Shot 2019-11-02 at 10.48.30 PM.png",
+      "title": "Template gallery for all flow types",
+      "description": "Full-screen picker with category rail and a card grid including Create from scratch; one card shows More info and Install.",
       "tags": [
         "Home",
         "Card",
@@ -106,6 +120,8 @@
     {
       "id": "44p96pny",
       "file": "Screen Shot 2019-11-02 at 10.48.43 PM.png",
+      "title": "Dataset template picker",
+      "description": "Dataset category selected in the rail, showing a grid of master list and catalog templates with database icons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -120,6 +136,8 @@
     {
       "id": "xtk2k2rk",
       "file": "Screen Shot 2019-11-02 at 10.48.54 PM.png",
+      "title": "Project template picker",
+      "description": "Project category with only a handful of templates in the card grid and plenty of blank space.",
       "tags": [
         "Home",
         "Card",
@@ -134,6 +152,8 @@
     {
       "id": "cdb9xfcw",
       "file": "Screen Shot 2019-11-02 at 10.49.06 PM.png",
+      "title": "Case template picker",
+      "description": "Case category listing board templates such as bug tracking and help desk, each with a four-square icon.",
       "tags": [
         "Home",
         "Card",
@@ -148,6 +168,8 @@
     {
       "id": "61yrmta6",
       "file": "Screen Shot 2019-11-02 at 10.49.15 PM.png",
+      "title": "Process template picker",
+      "description": "Process category grid of approval workflow templates with node icons and a Create from scratch card.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -162,6 +184,8 @@
     {
       "id": "0zqetv3e",
       "file": "Screen Shot 2019-11-02 at 10.49.27 PM.png",
+      "title": "Flow type chooser with five illustrations",
+      "description": "Create screen comparing channel, project, case, process and dataset in columns with icons, short explanations and buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -176,6 +200,8 @@
     {
       "id": "6vty6pbc",
       "file": "Screen Shot 2019-11-02 at 10.49.45 PM.png",
+      "title": "Process page with empty post feed",
+      "description": "Hiring request process with composer, empty insights card and an illustration saying new posts will appear here.",
       "tags": [
         "Home",
         "Button",
@@ -190,6 +216,8 @@
     {
       "id": "jzqfwjkh",
       "file": "Screen Shot 2019-11-02 at 10.49.57 PM.png",
+      "title": "New hire request form with status widget",
+      "description": "Overlay form with dropdowns, rich text description, experience sliders, visa toggle, a draft status panel and Submit.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -204,6 +232,8 @@
     {
       "id": "bnxjscw0",
       "file": "Screen Shot 2019-11-02 at 10.50.17 PM.png",
+      "title": "Approval status timeline modal",
+      "description": "Dialog over the form showing a vertical line of workflow steps with assignees and Draft or Not Started pills.",
       "tags": [
         "Kanban Board",
         "Accordion",
@@ -218,6 +248,8 @@
     {
       "id": "0ewcqczx",
       "file": "Screen Shot 2019-11-02 at 10.50.31 PM.png",
+      "title": "Form builder with sections and drag zone",
+      "description": "Hiring request builder with field palette, computed fields, a dashed drop area and add section and table links.",
       "tags": [
         "News Feed",
         "Accordion",
@@ -232,6 +264,8 @@
     {
       "id": "b25smhdt",
       "file": "Screen Shot 2019-11-02 at 10.50.44 PM.png",
+      "title": "Workflow editor as vertical step chain",
+      "description": "Workflow tab with a start card and approval and acknowledgement cards joined by plus connectors and Change buttons.",
       "tags": [
         "Settings & Preferences",
         "Card",
@@ -245,6 +279,8 @@
     {
       "id": "a2jgr0r1",
       "file": "Screen Shot 2019-11-02 at 10.50.50 PM.png",
+      "title": "Video frame of step permission settings",
+      "description": "Video player paused on a permissions tab, with a step list beside a form preview and playback controls below.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -258,6 +294,8 @@
     {
       "id": "kr78y3he",
       "file": "Screen Shot 2019-11-02 at 10.50.58 PM.png",
+      "title": "Per-step field permission editor",
+      "description": "Permission tab with workflow steps at left and a highlighted form preview where hidden field labels are struck through.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -271,6 +309,8 @@
     {
       "id": "k6k0zw2c",
       "file": "Screen Shot 2019-11-02 at 10.51.16 PM.png",
+      "title": "Process integrations list with on-off toggle",
+      "description": "Integrations table with one highlighted job posting automation, its trigger step and an enabled switch.",
       "tags": [
         "Dashboard",
         "Button",
@@ -285,6 +325,8 @@
     {
       "id": "bz4xa4qd",
       "file": "Screen Shot 2019-11-02 at 10.51.31 PM.png",
+      "title": "Process reports as preview cards",
+      "description": "Reports page with a table report and a bar chart report card, search, sort and Create New.",
       "tags": [
         "Dashboard",
         "Card",
@@ -299,6 +341,8 @@
     {
       "id": "pf3w6pty",
       "file": "Screenshot 2019-07-04 at 11.07.07 AM.png",
+      "title": "Login card over butterfly photo",
+      "description": "Translucent sign-in box with prefilled credentials, forgot password, sign up and Google sign-in on a photo background.",
       "tags": [
         "Login",
         "Button",
@@ -313,6 +357,8 @@
     {
       "id": "ckw41g12",
       "file": "Screenshot 2019-07-08 at 12.42.39 PM.png",
+      "title": "Old or new version sign-in chooser",
+      "description": "Split card with a green legacy sign-in side and a domain entry field with Submit for the newer product.",
       "tags": [
         "Login",
         "Button",
@@ -324,6 +370,8 @@
     {
       "id": "02gfh0qv",
       "file": "account-details.png",
+      "title": "Account details settings with logo upload",
+      "description": "Card with account name, domain field with fixed suffix, logo preview, Replace Image and Save.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -337,6 +385,8 @@
     {
       "id": "vjqnwvnf",
       "file": "add-grou.png",
+      "title": "Create group modal with member chips",
+      "description": "Dialog with a group name and a multi-select holding avatar chips for people and a team, Cancel and Save.",
       "tags": [
         "Add & Create",
         "Button",
@@ -349,6 +399,8 @@
     {
       "id": "ym3sbr43",
       "file": "add-new-item.png",
+      "title": "Manufacturing kanban with highlighted add buttons",
+      "description": "Project board with columns split into in-progress, on hold and done, red boxes marking the new item actions.",
       "tags": [
         "Kanban Board",
         "Button",
@@ -363,6 +415,8 @@
     {
       "id": "v0zz60zn",
       "file": "add-user.gif",
+      "title": "User management table with status counters",
+      "description": "Admin tabs, a user table with add and activate actions and four colored tiles counting active, inactive, requests and invites.",
       "tags": [
         "Account Setup",
         "Table",
@@ -377,6 +431,8 @@
     {
       "id": "8pc37w04",
       "file": "adding-members.gif",
+      "title": "New sales channel with empty feed",
+      "description": "Channel page with composer, a members card with one avatar and an empty state prompting the first post.",
       "tags": [
         "Home",
         "Button",
@@ -391,6 +447,8 @@
     {
       "id": "ny02gpm7",
       "file": "admin-history.png",
+      "title": "Admin audit history table",
+      "description": "History tab listing timestamped user and group changes with performer avatars and numbered pagination.",
       "tags": [
         "Dashboard",
         "Table",
@@ -404,6 +462,8 @@
     {
       "id": "ydzm98vq",
       "file": "all-items-project.png",
+      "title": "Project items in table view",
+      "description": "All Items tab listing tasks with assignee, due date, step and status, and disabled move and reassign buttons.",
       "tags": [
         "Kanban Board",
         "Table",
@@ -418,6 +478,8 @@
     {
       "id": "38zqr2pr",
       "file": "all-items.png",
+      "title": "Job applicants table with pipeline stages",
+      "description": "All Items table of candidates with assignee, date applied, screening step and status, disabled bulk actions and pagination.",
       "tags": [
         "Kanban Board",
         "Table",
@@ -432,6 +494,8 @@
     {
       "id": "k47c0rxm",
       "file": "announcement.gif",
+      "title": "Team channel with members, no posts",
+      "description": "Operations channel with composer, four member avatars and an add button above the new posts empty state.",
       "tags": [
         "Home",
         "Button",
@@ -446,6 +510,8 @@
     {
       "id": "ah213883",
       "file": "anonymous-post.gif",
+      "title": "Interest group channel empty state",
+      "description": "Hiking channel with join and members buttons, four-person member card and a prompt to create the first post.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -460,6 +526,8 @@
     {
       "id": "hgeschqg",
       "file": "archive-delete-channel.gif",
+      "title": "Account-wide channel with no posts",
+      "description": "Default everyone channel without announcement option, a note that all users belong, and an empty feed prompt.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -474,6 +542,8 @@
     {
       "id": "nxppneha",
       "file": "associating-domai.png",
+      "title": "Add new domain modal with verification",
+      "description": "Dialog with filled domain name, address and verification email fields, helper text, Cancel and Save.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -486,6 +556,8 @@
     {
       "id": "neerxzxp",
       "file": "autopopulate.gif",
+      "title": "Purchase order request form with sections",
+      "description": "Overlay form with a left section menu, prefilled general details, vendor fields, draft status widget and Submit.",
       "tags": [
         "Order Detail",
         "Accordion",
@@ -500,6 +572,8 @@
     {
       "id": "pewt6vm5",
       "file": "board-projects.png",
+      "title": "Manufacturing project board by stage",
+      "description": "Four-column kanban with locked not started lane, sub-groups for in progress, on hold and done, and dated cards.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -514,6 +588,8 @@
     {
       "id": "ddzjbd15",
       "file": "case-board.png",
+      "title": "Hiring pipeline board with resolutions",
+      "description": "Candidate kanban with screening, phone and test columns, each split by outcome, with add step and resolution links.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -528,6 +604,8 @@
     {
       "id": "v4jbs6bj",
       "file": "case-feed.png",
+      "title": "Hiring board activity feed tab",
+      "description": "Feed tab with composer, an item updated card with like and comment, and an empty insights box.",
       "tags": [
         "Home",
         "Avatar",
@@ -542,6 +620,8 @@
     {
       "id": "63e9wp6r",
       "file": "case-form-edit.png",
+      "title": "Case form builder with locked fields",
+      "description": "Builder with field palette and default title, assignee, due date, description and attachment fields plus a drop zone.",
       "tags": [
         "Add & Create",
         "Accordion",
@@ -556,6 +636,8 @@
     {
       "id": "55eyb9d5",
       "file": "case-share-settings.png",
+      "title": "Case lookup security settings",
+      "description": "Radio choices for which flows and fields can look up the case, with removable chips in multi-selects and Save.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -570,6 +652,8 @@
     {
       "id": "bwhqy2sd",
       "file": "case.png",
+      "title": "Candidate board with wide left navigation",
+      "description": "Hiring kanban under a default logo, with two not-started candidates and stage columns grouped by progress and outcome.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -584,6 +668,8 @@
     {
       "id": "tj1vfek6",
       "file": "cases.png",
+      "title": "Candidate board with horizontal scrollbar",
+      "description": "Hiring kanban where a qualified group holds two cards and the board scrolls sideways.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -598,6 +684,8 @@
     {
       "id": "d949szzf",
       "file": "channel-notifications.png",
+      "title": "Notification preference radio modal",
+      "description": "Dialog with four levels, all, relevant, only actions and silent, each explained, above Cancel and Save.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -610,6 +698,8 @@
     {
       "id": "y8s0ysr6",
       "file": "channels.png",
+      "title": "Research channel post with link and image",
+      "description": "Channel feed showing a shared article link and large photo, member avatars and view all members.",
       "tags": [
         "Home",
         "Avatar",
@@ -624,6 +714,8 @@
     {
       "id": "kt1anh7h",
       "file": "condition-integration.png",
+      "title": "Conditional branch in workflow builder",
+      "description": "If condition card with field rules splitting into Yes and No paths to a dataset update and an email step.",
       "tags": [
         "Kanban Board",
         "Accordion",
@@ -638,6 +730,8 @@
     {
       "id": "3ea8yhfm",
       "file": "create-channel.gif",
+      "title": "Home feed with approval task cards",
+      "description": "Home page with composer, empty insights and request cards waiting on approval, showing details, like and comment.",
       "tags": [
         "Home",
         "Button",
@@ -652,6 +746,8 @@
     {
       "id": "kfpq43tw",
       "file": "create-project.gif",
+      "title": "Home feed with shared news article",
+      "description": "Home feed showing a channel post with link and large illustration, cursor resting on Create Flow.",
       "tags": [
         "Home",
         "Button",
@@ -666,6 +762,8 @@
     {
       "id": "xh6mxytr",
       "file": "create-steps-case.gif",
+      "title": "Empty case board with default stages",
+      "description": "Board with Not Started, Plan, Execute and Completed columns containing only drop zones and add resolution links.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -680,6 +778,8 @@
     {
       "id": "085ck2t5",
       "file": "create-steps.gif",
+      "title": "Empty project board renaming a stage",
+      "description": "Zoomed board with empty in-progress, on hold and done zones and an edit pencil on a column heading.",
       "tags": [
         "Kanban Board",
         "Button",
@@ -694,6 +794,8 @@
     {
       "id": "jmmfeg1g",
       "file": "createview.gif",
+      "title": "Vendor list with single All view",
+      "description": "Dataset grid with one view tab and an add view button, seven visible rows and 41 total.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -708,6 +810,8 @@
     {
       "id": "yq37hwjx",
       "file": "creating-case.gif",
+      "title": "Case board feed with new item",
+      "description": "Feed tab showing one item created card with unassigned details, composer and empty insights panel.",
       "tags": [
         "Home",
         "Feedback",
@@ -723,6 +827,8 @@
     {
       "id": "kthhm9p8",
       "file": "dataset-history.png",
+      "title": "Dataset change history table",
+      "description": "Log of security and permission updates with sortable timestamp, action and performer columns, plus search.",
       "tags": [
         "Dashboard",
         "Table",
@@ -736,6 +842,8 @@
     {
       "id": "qjcwbmcm",
       "file": "dataset-import.png",
+      "title": "Dataset record field mapping dialog",
+      "description": "Workflow step settings choosing a dataset and pairing its fields with request values, with a create-row checkbox.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -749,6 +857,8 @@
     {
       "id": "dvpcm05z",
       "file": "dataset-share.gif",
+      "title": "Vendor list with saved view tabs",
+      "description": "Dataset grid with an All tab and a second saved view, Share button and Add New Row.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -763,6 +873,8 @@
     {
       "id": "gmxb8jk6",
       "file": "dataset.png",
+      "title": "Employee dataset grid with blank rows",
+      "description": "Employee records with department, designation, email and manager columns, followed by empty editable rows.",
       "tags": [
         "Dashboard",
         "Table",
@@ -777,6 +889,8 @@
     {
       "id": "d6gxz652",
       "file": "delete-reset.png",
+      "title": "User bulk actions menu with selections",
+      "description": "Two users checked in the management table and an overflow menu offering reset password and delete.",
       "tags": [
         "Account Setup",
         "Button",
@@ -790,6 +904,8 @@
     {
       "id": "zx9fj7e3",
       "file": "email.png",
+      "title": "Automated email step composer",
+      "description": "Form with recipient chips, subject with a dynamic field token, rich text body with merge variables and Done.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -803,6 +919,8 @@
     {
       "id": "fyam5085",
       "file": "everyone-channel.png",
+      "title": "Channel feed with new announcement post",
+      "description": "Everyone channel with a just-published large-text meeting message, like and comment controls.",
       "tags": [
         "Home",
         "Button",
@@ -817,6 +935,8 @@
     {
       "id": "1f0nfvmw",
       "file": "explorer-case-search.png",
+      "title": "Flow explorer search with category rail",
+      "description": "Explorer with department categories, a search query and one matching flow card tagged Live.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -829,6 +949,8 @@
     {
       "id": "tj607s8j",
       "file": "format-settings.png",
+      "title": "Time zone and locale format settings",
+      "description": "Simple card with three dropdowns for account time zone, locale and language and a Save button.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -840,6 +962,8 @@
     {
       "id": "vv74aptq",
       "file": "forms-project.png",
+      "title": "Project form builder with default fields",
+      "description": "Builder overlay for a project with field palette, locked title, assignee, due date, description and attachment fields.",
       "tags": [
         "Add & Create",
         "Accordion",
@@ -854,6 +978,8 @@
     {
       "id": "73sb7k08",
       "file": "groups.gif",
+      "title": "Home feed with finance approval card",
+      "description": "Personal feed with composer, a capital request awaiting a finance step with comment box and the next channel post.",
       "tags": [
         "Home",
         "Button",
@@ -868,6 +994,8 @@
     {
       "id": "218901cq",
       "file": "groups.png",
+      "title": "Group management table with count tile",
+      "description": "Admin tab listing four groups with member counts, edit and delete icons, Create Group and an active groups tile.",
       "tags": [
         "Account Setup",
         "Table",
@@ -882,6 +1010,8 @@
     {
       "id": "v7d5vy09",
       "file": "integration-name-new-item.png",
+      "title": "Start new item field and table mapping",
+      "description": "Workflow step form selecting a flow and mapping fields and nested table columns between two processes.",
       "tags": [
         "Map",
         "Settings & Preferences",
@@ -897,6 +1027,8 @@
     {
       "id": "7kn8tzvp",
       "file": "login-credentials.png",
+      "title": "Sign-in security settings with SAML",
+      "description": "Checked sign-in method boxes followed by identity provider, sign out, key and assertion URL fields and Save.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -909,6 +1041,8 @@
     {
       "id": "8yehy0jb",
       "file": "marketplace.gif",
+      "title": "Home feed with drafted request card",
+      "description": "Personal feed showing a draft hiring request and a created deployment item as cards with like and comment.",
       "tags": [
         "Home",
         "Accordion",
@@ -923,6 +1057,8 @@
     {
       "id": "555xdmsj",
       "file": "my-items (1).png",
+      "title": "My items split into draft and completed",
+      "description": "Process My Items tab with two stacked tables for draft and completed vehicle requests, search and filters.",
       "tags": [
         "Home",
         "Table",
@@ -937,6 +1073,8 @@
     {
       "id": "7tdxym64",
       "file": "my-items.png",
+      "title": "My Items candidate table on hiring board",
+      "description": "My Items tab table of applicants with assignee, step and status columns and two-page pagination.",
       "tags": [
         "Kanban Board",
         "Table",
@@ -951,6 +1089,8 @@
     {
       "id": "456ve61a",
       "file": "my-tasks.png",
+      "title": "My tasks grouped by approval step",
+      "description": "Capital request My Tasks tab with separate tables for finance processing and CFO approval.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -965,6 +1105,8 @@
     {
       "id": "jdr243qt",
       "file": "mytasks.gif",
+      "title": "Home feed awaiting procurement approval",
+      "description": "Feed with a purchase order card showing initiator, current step and in-progress status, plus comment box.",
       "tags": [
         "Home",
         "Button",
@@ -979,6 +1121,8 @@
     {
       "id": "q6w1p6nx",
       "file": "non-working-days.png",
+      "title": "Work week and holiday settings",
+      "description": "Day toggle row with weekdays highlighted above a dated holiday list with remove icons, Add Holiday and Save.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -992,6 +1136,8 @@
     {
       "id": "pc53dqmr",
       "file": "notifications.png",
+      "title": "Notification levels dialog over request page",
+      "description": "The four-option notification modal with All selected, dimming a process feed behind it.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -1004,6 +1150,8 @@
     {
       "id": "4rx27krj",
       "file": "poll.gif",
+      "title": "Everyone channel with linked news post",
+      "description": "Account-wide channel showing a headline post with link and diagram preview, composer and members note.",
       "tags": [
         "Home",
         "Button",
@@ -1018,6 +1166,8 @@
     {
       "id": "2edf8r1z",
       "file": "process-history.png",
+      "title": "Process audit history with pagination",
+      "description": "Table of security, permission and item actions with timestamps and performers across five pages.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1031,6 +1181,8 @@
     {
       "id": "7baxs0sn",
       "file": "process-share-settings.gif",
+      "title": "Vehicle request feed with pending approval",
+      "description": "Process page Feed tab with composer and an item card waiting on manager approval.",
       "tags": [
         "Home",
         "Avatar",
@@ -1045,6 +1197,8 @@
     {
       "id": "zawf31mk",
       "file": "process.gif",
+      "title": "Capital request form builder with budgets",
+      "description": "Form tab with field palette and general information including option checkboxes, yes or no toggles and budget fields.",
       "tags": [
         "News Feed",
         "Accordion",
@@ -1059,6 +1213,8 @@
     {
       "id": "7njrpdvz",
       "file": "process.png",
+      "title": "Onboarding form builder with two sections",
+      "description": "Employee onboarding builder showing basic and work information sections with computed fields and section controls.",
       "tags": [
         "Signup",
         "Text Field",
@@ -1073,6 +1229,8 @@
     {
       "id": "q9mtmmz1",
       "file": "project-overview.png",
+      "title": "Web page project board by phase",
+      "description": "Kanban with planning, review and SEO columns of page cards grouped by status and one locked starting lane.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -1087,6 +1245,8 @@
     {
       "id": "pqrt4cmv",
       "file": "project-security-settings.png",
+      "title": "Project lookup security settings",
+      "description": "Radio choices with chip selectors limiting which flows can look up the project and which fields are visible.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -1101,6 +1261,8 @@
     {
       "id": "wxert947",
       "file": "project-settings.gif",
+      "title": "Zoomed web page kanban with hover",
+      "description": "Closer view of the page board with the cursor on a review card and columns cut off at right.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -1115,6 +1277,8 @@
     {
       "id": "fshh0xg5",
       "file": "projects-item-unarchive.gif",
+      "title": "Project items table with archived row",
+      "description": "All Items grid with step, status and state columns, one archived cell outlined, and pagination.",
       "tags": [
         "Home",
         "Dashboard",
@@ -1130,6 +1294,8 @@
     {
       "id": "5ew9rszr",
       "file": "projects.png",
+      "title": "Web page board with rearranged cards",
+      "description": "Page kanban where one landing page card sits in the planning column, with a horizontal scrollbar.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -1144,6 +1310,8 @@
     {
       "id": "ckf4vrk1",
       "file": "remove-member.gif",
+      "title": "Channel with announcements and pinned post",
+      "description": "Team channel showing composer, six member avatars, an announcement with megaphone icon and a pinned post.",
       "tags": [
         "Home",
         "Avatar",
@@ -1158,6 +1326,8 @@
     {
       "id": "n05z7835",
       "file": "restart.gif",
+      "title": "My items scrolled to rejected requests",
+      "description": "Capital request My Items tab with stacked tables, showing completed totals, a rejected list and a participated section.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -1172,6 +1342,8 @@
     {
       "id": "j2sr67q5",
       "file": "screen-shot-2019-06-27-at-10-35-58.png",
+      "title": "Process creation permission radio settings",
+      "description": "Card asking who can create a process, with Super Admins only selected, a scope note and Save.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -1183,6 +1355,8 @@
     {
       "id": "qhkqmwgn",
       "file": "screen-shot-2019-06-27-at-10-37-27.png",
+      "title": "Channel settings with disable checkbox",
+      "description": "Card with a disable channels checkbox and radios for who can create channels, plus Save.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -1194,6 +1368,8 @@
     {
       "id": "h76vv1wm",
       "file": "screen-shot-2019-07-02-at-10-47-00.png",
+      "title": "Case sharing modal with access rights",
+      "description": "Share dialog naming a case administrator and one user with can create and can work checkboxes.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -1207,6 +1383,8 @@
     {
       "id": "3nhc5fvc",
       "file": "screen-shot-2019-07-02-at-10-48-14.png",
+      "title": "Single empty column with custom resolutions",
+      "description": "Close crop of a screening stage with in progress and three resolution drop zones and an add resolution link.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1220,6 +1398,8 @@
     {
       "id": "f73h18mc",
       "file": "screen-shot-2019-07-04-at-16-41-13.png",
+      "title": "Renaming a project board title inline",
+      "description": "Board header in edit mode with a partly typed project name and pencil icon above empty stage columns.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -1234,6 +1414,8 @@
     {
       "id": "wjvp48rg",
       "file": "screen-shot-2019-07-04-at-16-52-13.png",
+      "title": "Global search dropdown with flow suggestion",
+      "description": "Short typed query with a dropdown offering a full search and one matching project, over the home feed.",
       "tags": [
         "Home",
         "Search Bar",
@@ -1247,6 +1429,8 @@
     {
       "id": "5zf4tbrt",
       "file": "screen-shot-2019-07-04-at-16-53-39.png",
+      "title": "Explorer search result marked archived",
+      "description": "Flow explorer with category rail, a short query and one project card tagged Archived.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -1260,6 +1444,8 @@
     {
       "id": "w5wj0g03",
       "file": "screen-shot-2019-07-04-at-17-08-36.png",
+      "title": "Project sharing modal with member list",
+      "description": "Share dialog with an administrator dropdown and two removable users with project access, Cancel and Save.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -1273,6 +1459,8 @@
     {
       "id": "77mxnycj",
       "file": "screen-shot-2019-07-19-at-14-52-36.png",
+      "title": "Submitted request detail with progress status",
+      "description": "Read-only capital request with section menu, checked expense types, a partial progress bar and Withdraw and Reassign.",
       "tags": [
         "Home",
         "Accordion",
@@ -1287,6 +1475,8 @@
     {
       "id": "eyr5gtv4",
       "file": "screen-shot-2019-07-19-at-15-10-14.png",
+      "title": "Finance processing task table",
+      "description": "My Tasks tab with a single step table of two pending requests with creator and date columns.",
       "tags": [
         "Home",
         "Table",
@@ -1301,6 +1491,8 @@
     {
       "id": "mm4b2kcs",
       "file": "screen-shot-2019-07-19-at-15-12-03.png",
+      "title": "Status timeline with skipped and reassigned steps",
+      "description": "Modal showing completed, skipped, in progress and not started steps, with a red reassignment note.",
       "tags": [
         "Goal & Task",
         "Accordion",
@@ -1315,6 +1507,8 @@
     {
       "id": "cgt3ddw6",
       "file": "screen-shot-2019-07-22-at-07-46-20.png",
+      "title": "Zoomed left navigation and post composer",
+      "description": "Close crop of the sidebar with task badge and most used flows beside the image and poll buttons.",
       "tags": [
         "Home",
         "Avatar",
@@ -1328,6 +1522,8 @@
     {
       "id": "7h8phr4q",
       "file": "screen-shot-2019-07-23-at-09-51-45.png",
+      "title": "User profile page with activity feed",
+      "description": "Profile column with photo, contact, groups and signature beside tabs and a feed post with a chart link preview.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -1342,6 +1538,8 @@
     {
       "id": "ec0s6503",
       "file": "screen-shot-2019-07-23-at-10-38-19.png",
+      "title": "Poll post overflow menu",
+      "description": "Zoomed poll with radio options and an open menu to edit, mute notifications, copy link or delete.",
       "tags": [
         "Post Detail",
         "Dropdown Menu",
@@ -1354,6 +1552,8 @@
     {
       "id": "8c6pvrbg",
       "file": "screen-shot-2019-08-20-at-09-24-58.png",
+      "title": "Process metrics dashboard with aging tables",
+      "description": "Colored status count tiles above step aging and performance tables for an approval process.",
       "tags": [
         "Dashboard",
         "Card",
@@ -1367,6 +1567,8 @@
     {
       "id": "1xtefaah",
       "file": "screen-shot-2019-08-22-at-09-44-55.png",
+      "title": "Per-flow notification preference list",
+      "description": "Profile tab listing flows each with a level dropdown, plus an email notifications on-off card.",
       "tags": [
         "Settings & Preferences",
         "Tab",
@@ -1380,6 +1582,8 @@
     {
       "id": "tpz0msjv",
       "file": "screenshot-2019-06-10-at-5-46-06-pm.png",
+      "title": "Dataset grid with view scroll arrows",
+      "description": "Vendor table with arrow controls beside the view tabs, add view button and row footer.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1394,6 +1598,8 @@
     {
       "id": "70gbv61q",
       "file": "screenshot-2019-07-23-at-10-13-24-am.png",
+      "title": "Column visibility picker over table",
+      "description": "Zoomed dropdown with searchable field checkboxes and Hide All and Show All buttons.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -1406,6 +1612,8 @@
     {
       "id": "38qvcjww",
       "file": "screenshot-2019-07-23-at-10-20-37-am.png",
+      "title": "Table filter builder with condition row",
+      "description": "Panel with field, operator, type and value inputs, add condition and filter buttons, Clear All and Apply.",
       "tags": [
         "Filter & Sort",
         "Button",
@@ -1417,6 +1625,8 @@
     {
       "id": "zn5a9tb4",
       "file": "screenshot-2019-07-23-at-12-05-23-pm.png",
+      "title": "Saved filtered view of vendors",
+      "description": "Corporate business view with five matching rows and Share View and Configure buttons.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -1431,6 +1641,8 @@
     {
       "id": "60f4m52c",
       "file": "search-case.png",
+      "title": "Search suggestion for a case flow",
+      "description": "Global search box with typed case name, offering a full search or the matching case board.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -1445,6 +1657,8 @@
     {
       "id": "vmcdsrtz",
       "file": "security-dataset.gif",
+      "title": "Vendor dataset under default account branding",
+      "description": "Full app view of the vendor grid with All and saved view tabs, left nav and pagination.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1459,6 +1673,8 @@
     {
       "id": "e3545hx1",
       "file": "share-settings.gif",
+      "title": "Hiring board with five unstarted candidates",
+      "description": "Candidate kanban with a full Not Started lane including a dated card, and later stages cut off at right.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -1473,6 +1689,8 @@
     {
       "id": "9xwnd1h8",
       "file": "share-settings.png",
+      "title": "Case sharing with multiple groups",
+      "description": "Share dialog with two administrators and three people or groups holding different create and work permissions.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -1486,6 +1704,8 @@
     {
       "id": "4f3ew7zf",
       "file": "sharing-view.gif",
+      "title": "Saved view table with hovered link",
+      "description": "Filtered vendor view inside the app with the cursor on a website link and its address shown at bottom.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1500,6 +1720,8 @@
     {
       "id": "k4nytjp9",
       "file": "show-all-notifications.gif",
+      "title": "Home feed with yes or no polls",
+      "description": "Feed post containing a radio poll and a checkbox poll, composer and empty insights card.",
       "tags": [
         "Home",
         "Button",
@@ -1514,6 +1736,8 @@
     {
       "id": "ae8tthn9",
       "file": "sign-u.png",
+      "title": "Sign up options with shareable URL",
+      "description": "Card with a disable new sign ups checkbox, account signup link with Copy, and Save.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -1526,6 +1750,8 @@
     {
       "id": "kttq93b8",
       "file": "start-item-case.png",
+      "title": "Case board with new item buttons highlighted",
+      "description": "Hiring kanban annotated with red boxes around New Item and Add New Item.",
       "tags": [
         "Kanban Board",
         "Button",
@@ -1540,6 +1766,8 @@
     {
       "id": "wttp4cnn",
       "file": "stream-projects.png",
+      "title": "Project feed with assignment update",
+      "description": "Feed tab showing an item assigned to you with due date, like and comment, and empty insights.",
       "tags": [
         "Feedback",
         "Home",
@@ -1554,6 +1782,8 @@
     {
       "id": "jhx2s00h",
       "file": "unarchive-cases-item.gif",
+      "title": "Second page of items with archived rows",
+      "description": "All Items table page two with blank and archived entries, a selected cell and disabled Next.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1568,6 +1798,8 @@
     {
       "id": "b68z0vjj",
       "file": "update-intgertaion-item.png",
+      "title": "Update an item field mapping step",
+      "description": "Workflow dialog choosing the lookup item to update and pairing two fields, with Add Field and Done.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -1580,6 +1812,8 @@
     {
       "id": "83x8w0fk",
       "file": "user-m.png",
+      "title": "User table with open invite counts",
+      "description": "Ten users with name, nickname and email columns beside tiles showing active users and open invites.",
       "tags": [
         "Account Setup",
         "Table",
@@ -1594,6 +1828,8 @@
     {
       "id": "tschz576",
       "file": "user-management.png",
+      "title": "User management with narrower email column",
+      "description": "The same ten-user admin table and four status tiles, framed so the email column is clipped more.",
       "tags": [
         "Account Setup",
         "Table",
@@ -1608,6 +1844,8 @@
     {
       "id": "n0gdr8v5",
       "file": "user-profile-settings.png",
+      "title": "Preferences with delegation and active sessions",
+      "description": "Format dropdowns and task delegation dates on the left, a list of signed-in devices with sign out on the right.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -1621,6 +1859,8 @@
     {
       "id": "291j4s5d",
       "file": "user-profile-update.png",
+      "title": "Profile sidebar outlined beside user feed",
+      "description": "Profile page with a red box around the photo and details column, and a shared article post.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -1635,6 +1875,8 @@
     {
       "id": "myxp7bwc",
       "file": "user-table-labels.png",
+      "title": "User table showing group tags",
+      "description": "Admin user grid with a Groups column of green chips and blue inherited chips.",
       "tags": [
         "Settings & Preferences",
         "Table",
@@ -1649,6 +1891,8 @@
     {
       "id": "93mtht6t",
       "file": "view-all-channel.gif",
+      "title": "Channel feed with a quiz poll",
+      "description": "Everyone channel showing a long question poll with radio answers under the composer.",
       "tags": [
         "Home",
         "Avatar",
@@ -1663,6 +1907,8 @@
     {
       "id": "ndh5nhby",
       "file": "viewall-dataset.gif",
+      "title": "Everyone channel without announcements",
+      "description": "Account channel empty state with short left navigation and only a Write Post option.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -1677,6 +1923,8 @@
     {
       "id": "3hs7640w",
       "file": "withdraw.gif",
+      "title": "Request feed with item at start step",
+      "description": "Capital request Feed tab with composer, a newly initiated item card and empty insights.",
       "tags": [
         "Home",
         "Button",

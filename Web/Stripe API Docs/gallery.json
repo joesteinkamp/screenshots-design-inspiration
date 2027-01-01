@@ -15,6 +15,8 @@
     {
       "id": "1vv40evv",
       "file": "screenshot-stripe.com-2020.04.10-10_40_59.png",
+      "title": "Docs command palette with recently viewed",
+      "description": "Quick search overlay on an API reference listing recent pages, the first highlighted, with keyboard hints.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -29,6 +31,8 @@
     {
       "id": "8d329m3s",
       "file": "screenshot-stripe.com-2020.04.10-10_41_25.png",
+      "title": "Docs search results for typed term",
+      "description": "Palette with a query and matching objects and attributes, over an attributes and code sample page.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -43,6 +47,8 @@
     {
       "id": "5h0ax6w9",
       "file": "screenshot-stripe.com-2020.04.19-11_25_03.png",
+      "title": "API reference introduction page, dark",
+      "description": "Docs with left resource nav, intro text, quickstart links, base URL block and client library logos.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -57,6 +63,8 @@
     {
       "id": "we8tvecb",
       "file": "screenshot-stripe.com-2020.04.19-11_25_16.png",
+      "title": "API reference introduction page, light",
+      "description": "White docs layout with sidebar resource nav, two-column intro, base URL block and language library icons.",
       "tags": [
         "Home",
         "Text Field",
@@ -71,6 +79,8 @@
     {
       "id": "jfxjq251",
       "file": "screenshot-stripe.com-2020.04.19-11_33_43.png",
+      "title": "Docs feedback thank-you message in dark mode",
+      "description": "Introduction page where the helpful prompt is replaced by a thanks note linking to support.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",

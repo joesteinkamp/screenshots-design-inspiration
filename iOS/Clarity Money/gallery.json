@@ -17,6 +17,8 @@
     {
       "id": "7wj5xfk1",
       "file": "20180318_220935000_iOS.png",
+      "title": "Intro carousel about money transparency",
+      "description": "First intro page with a trophy illustration in a ring, Sign up button, existing account and demo links.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -28,6 +30,8 @@
     {
       "id": "2743td1s",
       "file": "20180318_220937000_iOS.png",
+      "title": "Intro carousel about saving money",
+      "description": "Second intro page with a bank card illustration and blue Sign up button about actionable insights.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -39,6 +43,8 @@
     {
       "id": "qv47khht",
       "file": "20180318_220939000_iOS.png",
+      "title": "Intro carousel about spending tracking",
+      "description": "Third intro page with a piggy bank illustration, encryption note and purple Sign up button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -50,6 +56,8 @@
     {
       "id": "59a4yhvh",
       "file": "20180318_221009000_iOS.png",
+      "title": "Money dashboard with daily greeting",
+      "description": "Sunset gradient header with weather and quote, cash, debt and investment balances, a green spending card and transaction filters.",
       "tags": [
         "Home",
         "Card",
@@ -64,6 +72,8 @@
     {
       "id": "4fj6bfwf",
       "file": "20180318_221015000_iOS.png",
+      "title": "Feed with card due and income tiles",
+      "description": "Scrolled home feed with recent transactions, a dark card payment due tile with a bank card and a large income figure.",
       "tags": [
         "Account Setup",
         "Card",
@@ -78,6 +88,8 @@
     {
       "id": "p05g6815",
       "file": "20180318_221020000_iOS.png",
+      "title": "Monthly income spent versus left chart",
+      "description": "Home feed with an income-so-far tile and a dark pie chart card splitting monthly income into spent and remaining.",
       "tags": [
         "Dashboard",
         "Badge",
@@ -92,6 +104,8 @@
     {
       "id": "ds7kqpx6",
       "file": "20180318_221027000_iOS.png",
+      "title": "Investment account value and spend query",
+      "description": "Feed with a green linked investment account card and a sentence-style question with pill selectors for merchant and period.",
       "tags": [
         "Account Setup",
         "Button",
@@ -103,6 +117,8 @@
     {
       "id": "qn7jxtxm",
       "file": "20180318_221033000_iOS.png",
+      "title": "Monthly spending donut and subscriptions",
+      "description": "Spending card with a donut chart, previous and next arrows and category share, above a list of subscriptions to cancel.",
       "tags": [
         "Billing",
         "Accordion",
@@ -117,6 +133,8 @@
     {
       "id": "mn9zkpvs",
       "file": "20180318_221037000_iOS.png",
+      "title": "Subscription cancel list and savings builder",
+      "description": "Recurring charges list with a review button, then a fill-in-the-sentence savings setup with amount, schedule and goal pills.",
       "tags": [
         "Account Setup",
         "Button",
@@ -128,6 +146,8 @@
     {
       "id": "ey2kgxwx",
       "file": "20180318_221047000_iOS.png",
+      "title": "Credit score gauge with savings prompt",
+      "description": "Feed showing the end of a savings setup card and a very good credit score in a ring gauge with source note.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -140,6 +160,8 @@
     {
       "id": "5403kd1b",
       "file": "20180318_221100000_iOS.png",
+      "title": "Credit card carousel and usage insight",
+      "description": "Red card tile with balance, limit and APR with page dots, above a dismissible credit usage insight with wallet illustration.",
       "tags": [
         "Account Setup",
         "Card",
@@ -154,6 +176,8 @@
     {
       "id": "dbjene3j",
       "file": "20180318_221120000_iOS.png",
+      "title": "Invite friends and passcode prompt tiles",
+      "description": "Feed with a credit usage note, a green invite friends card and the start of a passcode or Face ID tile.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -167,6 +191,8 @@
     {
       "id": "fbt8g3d4",
       "file": "20180318_221124000_iOS.png",
+      "title": "Enable passcode or Face ID card",
+      "description": "Dismissible card with a Face ID glyph and Enable button, followed by a notifications prompt card.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -178,6 +204,8 @@
     {
       "id": "3x10q9t0",
       "file": "20180318_221134000_iOS.png",
+      "title": "Turn on notifications prompt card",
+      "description": "Notifications card with phone illustration and button above a blue How It Works carousel card.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -189,6 +217,8 @@
     {
       "id": "st0k2j64",
       "file": "20180318_221143000_iOS.png",
+      "title": "How it works card, new tiles slide",
+      "description": "Feed end with the first How It Works slide on a blue card about future tiles and a thank you graphic.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -200,6 +230,8 @@
     {
       "id": "gxw0hjpn",
       "file": "20180318_221146000_iOS.png",
+      "title": "How it works card, spending analysis slide",
+      "description": "Second carousel slide on a cyan card with a pie icon about analysing spending patterns, above the thank you tile.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -211,6 +243,8 @@
     {
       "id": "3srr6zqx",
       "file": "20180318_221147000_iOS.png",
+      "title": "How it works card, recommendations slide",
+      "description": "Third slide on a teal card with a piggy bank icon about recommendations for financial health.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -222,6 +256,8 @@
     {
       "id": "8gxa4b3m",
       "file": "20180318_221150000_iOS.png",
+      "title": "How it works card, money approach bullets",
+      "description": "Fourth slide on a blue card listing bulleted spending, borrowing and saving principles.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -232,6 +268,8 @@
     {
       "id": "gjq2b90j",
       "file": "20180318_221234000_iOS.png",
+      "title": "All transactions list grouped by date",
+      "description": "Transaction history with type and sort dropdowns, search field, date headers and merchant rows with amounts.",
       "tags": [
         "Account Setup",
         "Button",
@@ -246,6 +284,8 @@
     {
       "id": "h6yed78s",
       "file": "20180318_221237000_iOS.png",
+      "title": "Transaction type wheel picker",
+      "description": "Dimmed transaction list with a bottom picker for all, spending or income, with Cancel and Done.",
       "tags": [
         "Order Detail",
         "Button",
@@ -257,6 +297,8 @@
     {
       "id": "dcgt5b71",
       "file": "20180318_221251000_iOS.png",
+      "title": "Profile settings menu with avatar",
+      "description": "Account screen with large round photo and name above chevron rows for accounts, notifications, referrals, help, security and legal.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -269,6 +311,8 @@
     {
       "id": "y55xj2q9",
       "file": "20180318_221607000_iOS.png",
+      "title": "Email confirmed success card in browser",
+      "description": "Mobile browser page with a white card on a dark background showing a green check, confirmation text and Continue.",
       "tags": [
         "Acknowledgement & Success",
         "Button",

@@ -14,6 +14,8 @@
     {
       "id": "6f6qpbhx",
       "file": "hero_homepage_control-center.png",
+      "title": "Revenue metrics control center dashboard",
+      "description": "Grid of metric cards with sparklines and change percentages, plus a breakdown list and live activity stream.",
       "tags": [
         "Dashboard",
         "Card",
@@ -28,6 +30,8 @@
     {
       "id": "840degbh",
       "file": "homepage-features_cancellation-insights.png",
+      "title": "Cancellation reasons analytics",
+      "description": "Stacked reason bar with legend, per-reason cost cards and a stacked area chart comparing reasons over weeks.",
       "tags": [
         "Dashboard",
         "Card",
@@ -41,6 +45,8 @@
     {
       "id": "m218fywy",
       "file": "homepage-features_recover.png",
+      "title": "Failed payment recovery dashboard with tooltip",
+      "description": "Lifetime recovery stats, a twelve-month stacked bar chart with a hover tooltip and a table of active recoveries.",
       "tags": [
         "Dashboard",
         "Card",

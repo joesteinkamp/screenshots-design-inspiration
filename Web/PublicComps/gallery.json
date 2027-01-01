@@ -14,6 +14,8 @@
     {
       "id": "9x331787",
       "file": "Screen Shot 2022-11-15 at 9.03.32 AM.png",
+      "title": "Public company spreadsheet with prices",
+      "description": "High-growth list in an Overview table showing ticker, name, price and market cap, other columns locked.",
       "tags": [
         "Dashboard",
         "Table",
@@ -28,6 +30,8 @@
     {
       "id": "kq0gweg6",
       "file": "Screen Shot 2022-11-15 at 9.03.50 AM.png",
+      "title": "Private comps tab, empty list",
+      "description": "Dashboard tab with an upgrade banner, Add Private Comp button and no entries yet.",
       "tags": [
         "Dashboard",
         "Button",
@@ -42,6 +46,8 @@
     {
       "id": "r6d2stra",
       "file": "Screen Shot 2022-11-15 at 9.03.57 AM.png",
+      "title": "Add private comp form modal",
+      "description": "Dialog of labeled metric inputs in a scrolling list with a Generate button over the dimmed dashboard.",
       "tags": [
         "Add & Create",
         "Accordion",
@@ -54,6 +60,8 @@
     {
       "id": "m88sj9sb",
       "file": "Screen Shot 2022-11-15 at 9.04.05 AM.png",
+      "title": "Historical financials company link grid",
+      "description": "Three columns of ticker links for the filtered list, with a Clear search filters button.",
       "tags": [
         "Dashboard",
         "Card",
@@ -68,6 +76,8 @@
     {
       "id": "d9x6snnv",
       "file": "Screen Shot 2022-11-15 at 9.04.27 AM.png",
+      "title": "Locked financials table scrolled sideways",
+      "description": "Quarterly company table scrolled to later quarters, every cell reading Upgrade to view.",
       "tags": [
         "Dashboard",
         "Table",
@@ -82,6 +92,8 @@
     {
       "id": "wseqbnch",
       "file": "Screen Shot 2022-11-15 at 9.04.34 AM.png",
+      "title": "Long-history revenue and ARR charts",
+      "description": "Company charts tab with many quarters of revenue and ARR bar and line graphs.",
       "tags": [
         "Dashboard",
         "Table",
@@ -96,6 +108,8 @@
     {
       "id": "zkf66dj7",
       "file": "Screen Shot 2022-11-15 at 9.04.43 AM.png",
+      "title": "Company metrics with category chips",
+      "description": "Headline metrics, declining share price chart, description, category tags and detail lists.",
       "tags": [
         "Dashboard",
         "Card",
@@ -110,6 +124,8 @@
     {
       "id": "p4vh6z72",
       "file": "Screen Shot 2022-11-15 at 9.04.54 AM.png",
+      "title": "Company valuation, revenue and growth lists",
+      "description": "Scrolled profile with two-column key figures and the top of a benchmark matrix.",
       "tags": [
         "Dashboard",
         "Card",
@@ -124,6 +140,8 @@
     {
       "id": "pkm1vr7j",
       "file": "Screen Shot 2022-11-15 at 9.05.02 AM.png",
+      "title": "Percentile benchmark matrix with checkmarks",
+      "description": "Table ranking a company against 90th to 25th percentile rows, checks marking its bracket per metric.",
       "tags": [
         "Dashboard",
         "Table",
@@ -138,6 +156,8 @@
     {
       "id": "thgdzhk4",
       "file": "Screen Shot 2022-11-15 at 9.05.55 AM.png",
+      "title": "High-growth revenue and multiple benchmarks",
+      "description": "Filtered dashboard with ranked revenue growth and forward revenue multiple bar charts.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -152,6 +172,8 @@
     {
       "id": "1qh8nrxv",
       "file": "Screen Shot 2022-11-15 at 9.06.00 AM.png",
+      "title": "Rule of 40 and free cash flow charts",
+      "description": "Grid of ranked bar charts with median lines, including negative cash flow values.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -166,6 +188,8 @@
     {
       "id": "4qffy379",
       "file": "Screen Shot 2022-11-15 at 9.06.07 AM.png",
+      "title": "EBITDA and cash flow benchmark charts",
+      "description": "Scrolled chart grid with mostly negative EBITDA bars and a two-company EBITDA multiple chart.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -180,6 +204,8 @@
     {
       "id": "p930xvgn",
       "file": "Screen Shot 2022-11-15 at 9.06.15 AM.png",
+      "title": "Revenue multiple charts above time series",
+      "description": "Two ranked multiple bar charts followed by the start of a time series with range buttons.",
       "tags": [
         "Dashboard",
         "Card",
@@ -194,6 +220,8 @@
     {
       "id": "sm33fgcs",
       "file": "Screen Shot 2022-11-15 at 9.06.32 AM.png",
+      "title": "Growth tier multiple time series",
+      "description": "Full-width line chart where some tier lines stop partway, with legend and one-year range selected.",
       "tags": [
         "Dashboard",
         "Table",
@@ -208,6 +236,8 @@
     {
       "id": "0krt900p",
       "file": "Screen Shot 2022-11-15 at 9.06.43 AM.png",
+      "title": "Scatter plot with regression line",
+      "description": "Axis dropdowns above a labeled ticker scatter of multiple versus Rule of 40 with trend line.",
       "tags": [
         "Dashboard",
         "Table",
@@ -222,6 +252,8 @@
     {
       "id": "t9yeqw9v",
       "file": "Screen Shot 2022-11-15 at 9.06.56 AM.png",
+      "title": "Company directory with category filter",
+      "description": "Three-column list of all companies with financials links and a Filter By Categories button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -235,6 +267,8 @@
     {
       "id": "b9wtv1n3",
       "file": "Screen Shot 2022-11-15 at 9.07.08 AM.png",
+      "title": "Company profile with falling share price",
+      "description": "Metrics row, price chart with red yearly change, description and category chips.",
       "tags": [
         "Dashboard",
         "Card",
@@ -249,6 +283,8 @@
     {
       "id": "dban234t",
       "file": "Screen Shot 2022-11-15 at 9.07.18 AM.png",
+      "title": "Company details and valuation figures",
+      "description": "Scrolled profile listing company details, valuation, key metrics, revenue and growth.",
       "tags": [
         "Dashboard",
         "Card",
@@ -263,6 +299,8 @@
     {
       "id": "vxdne0rn",
       "file": "Screen Shot 2022-11-15 at 9.08.14 AM.png",
+      "title": "Dense multi-year revenue and ARR charts",
+      "description": "Company charts with wave-shaped growth rate lines over rising revenue and ARR.",
       "tags": [
         "Dashboard",
         "Card",
@@ -276,6 +314,8 @@
     {
       "id": "7xz0y5vk",
       "file": "Screen Shot 2022-11-15 at 9.09.00 AM.png",
+      "title": "Earnings reaction price chart",
+      "description": "Ticker and date selectors, range buttons, a sharp post-earnings drop line chart and company details.",
       "tags": [
         "Product Detail",
         "Card",
@@ -290,6 +330,8 @@
     {
       "id": "4b0bdkna",
       "file": "Screen Shot 2022-11-15 at 9.10.12 AM.png",
+      "title": "Gross margin, cash flow and payback charts",
+      "description": "Three stacked line charts with data point labels on a company charts page.",
       "tags": [
         "Dashboard",
         "Card",
@@ -304,6 +346,8 @@
     {
       "id": "khqn9cks",
       "file": "Screen Shot 2022-11-15 at 9.10.18 AM.png",
+      "title": "Payback period chart with two series",
+      "description": "Scrolled charts showing full LTM versus quarterly payback lines below cash flow percent.",
       "tags": [
         "Dashboard",
         "Card",

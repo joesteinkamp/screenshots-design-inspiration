@@ -17,6 +17,8 @@
     {
       "id": "xk867pkf",
       "file": "20180429_144801000_iOS.png",
+      "title": "Location sharing primer with food photo",
+      "description": "Full-bleed taco photo with a white card headline about nearby eats, a Share Location pill button and Skip for now.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -27,6 +29,8 @@
     {
       "id": "86wy2g9a",
       "file": "20180429_144806000_iOS.png",
+      "title": "System location alert over onboarding",
+      "description": "Native location permission alert with Don't Allow and Allow over the dimmed food photo primer.",
       "tags": [
         "Permission",
         "Dialog",
@@ -38,6 +42,8 @@
     {
       "id": "3t1q3a0t",
       "file": "20180429_144813000_iOS.png",
+      "title": "Nearby restaurant list with greeting header",
+      "description": "Photo header greeting the user, address selector, search and filters, restaurant rows marked closed with distance and a floating map button.",
       "tags": [
         "Browse & Discover",
         "Card",

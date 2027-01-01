@@ -12,6 +12,8 @@
     {
       "id": "ypba5k7q",
       "file": "Screen Shot 2021-12-16 at 1.00.32 PM.png",
+      "title": "Browse experts card grid",
+      "description": "Directory with popular expertise sidebar, inquiries or experts toggle and a three-column grid of profile cards, under a completion banner.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -26,6 +28,8 @@
     {
       "id": "aak1t012",
       "file": "Screen Shot 2021-12-16 at 1.42.00 PM.png",
+      "title": "Create inquiry promo over expert list",
+      "description": "Dark popup asking if you need specialised experts, with a Create inquiry button over the dimmed directory.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -40,6 +44,8 @@
     {
       "id": "pwzs7y0k",
       "file": "Screen Shot 2021-12-16 at 1.42.40 PM.png",
+      "title": "Blank new user profile",
+      "description": "Profile page with tie avatar, expertise sidebar, empty sections with add buttons and a completion meter.",
       "tags": [
         "Account Setup",
         "Button",
@@ -52,6 +58,8 @@
     {
       "id": "75vsp9z9",
       "file": "Screen Shot 2021-12-16 at 12.38.47 PM.png",
+      "title": "Create inquiry first step",
+      "description": "Three-step form with a single text box to explain a need, Create inquiry button and step note.",
       "tags": [
         "Signup",
         "Text Field",
@@ -64,6 +72,8 @@
     {
       "id": "xvngdsk2",
       "file": "Screen Shot 2021-12-16 at 12.38.55 PM.png",
+      "title": "Sign-in modal over inquiry form",
+      "description": "Login dialog with email, password, forgot link and sign-up prompt over the darkened inquiry step.",
       "tags": [
         "Login",
         "Button",
@@ -77,6 +87,8 @@
     {
       "id": "nf1pshbx",
       "file": "Screen Shot 2021-12-16 at 12.39.01 PM.png",
+      "title": "Sign-up form with captcha",
+      "description": "Standalone centred card with email, password, agreement checkbox, reCAPTCHA and Sign up button.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -89,6 +101,8 @@
     {
       "id": "v10grshj",
       "file": "Screen Shot 2021-12-16 at 12.58.27 PM.png",
+      "title": "Latest inquiries card grid",
+      "description": "Browse page on the Inquiries tab with cards of phone consult requests, dates and response counts.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -103,6 +117,8 @@
     {
       "id": "c4mp5rev",
       "file": "Screen Shot 2021-12-16 at 12.58.36 PM.png",
+      "title": "Matches setup asking for expertise",
+      "description": "Empty matches page with a large expertise input and Add button, and a precision slider in the blue sidebar.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -116,6 +132,8 @@
     {
       "id": "8wzh8ma7",
       "file": "Screen Shot 2021-12-16 at 12.58.57 PM.png",
+      "title": "Expertise autocomplete suggestions",
+      "description": "Matches onboarding input with typed letters and a dropdown of suggested expertise areas.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -129,6 +147,8 @@
     {
       "id": "8vqm7wq5",
       "file": "Screen Shot 2021-12-16 at 12.59.13 PM.png",
+      "title": "Matches page with no relevant inquiries",
+      "description": "Matches view with one expertise checked, precision set wide and an empty inquiries area.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -143,6 +163,8 @@
     {
       "id": "01caa47s",
       "file": "Screen Shot 2021-12-16 at 12.59.31 PM.png",
+      "title": "Matches page with one inquiry card",
+      "description": "Two expertise areas checked in the sidebar and a single relevant phone consult card.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -157,6 +179,8 @@
     {
       "id": "hcb2z9ee",
       "file": "Screen Shot 2021-12-16 at 12.59.41 PM.png",
+      "title": "Closed inquiry detail with response queue",
+      "description": "Inquiry page with a red closed banner, related topics, long description and a column of replies with an upgrade prompt.",
       "tags": [
         "Home",
         "Accordion",
@@ -171,6 +195,8 @@
     {
       "id": "7erv4bt9",
       "file": "Screen Shot 2021-12-16 at 2.31.09 PM.png",
+      "title": "Add experience form on profile",
+      "description": "Expanded inline form with position, company, dates, description and image slots, beside links and attachments cards.",
       "tags": [
         "Account Setup",
         "Button",
@@ -185,6 +211,8 @@
     {
       "id": "7ew96ba7",
       "file": "Screen Shot 2021-12-16 at 2.31.37 PM.png",
+      "title": "Add education and attachment forms",
+      "description": "Profile scrolled to an inline school and degree form, with file upload and video URL panels at right.",
       "tags": [
         "Account Setup",
         "Button",

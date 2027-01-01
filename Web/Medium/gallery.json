@@ -15,6 +15,8 @@
     {
       "id": "7vneerkr",
       "file": "Screen Shot 2021-03-10 at 9.45.08 PM.png",
+      "title": "Home feed with featured story and following",
+      "description": "Publishing home with a large featured article, story list, followed publications with unread badges, topic chips and a numbered trending row.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "ebae82ap",
       "file": "Screen Shot 2021-03-10 at 9.45.15 PM.png",
+      "title": "Reading list with saved story rows",
+      "description": "Saved tab of a reading list showing two excerpts with author, date and Remove and Archive actions.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -43,6 +47,8 @@
     {
       "id": "4kwt1r6f",
       "file": "Screen Shot 2021-03-10 at 9.45.25 PM.png",
+      "title": "Notifications dropdown over reading list",
+      "description": "Bell menu open with All and Responses tabs and a scrolling list of avatar activity items.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -57,6 +63,8 @@
     {
       "id": "90ycjdv7",
       "file": "Screen Shot 2021-03-10 at 9.45.34 PM.png",
+      "title": "Account menu dropdown on reading list",
+      "description": "Avatar menu open with writing, stats, settings, membership and sign out links.",
       "tags": [
         "Home",
         "Card",
@@ -71,6 +79,8 @@
     {
       "id": "ja83pabs",
       "file": "Screen Shot 2021-03-10 at 9.46.10 PM.png",
+      "title": "Publication article opening with byline",
+      "description": "Article page under a publication header with title, subtitle, author follow button, share icons, body text and image.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -85,6 +95,8 @@
     {
       "id": "fpfwkbe9",
       "file": "Screen Shot 2021-03-10 at 9.46.47 PM.png",
+      "title": "Article body with left engagement rail",
+      "description": "Reading view with subheading, paragraph and component diagram, and a side column with following button, claps and comments.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -97,6 +109,8 @@
     {
       "id": "7hn6gags",
       "file": "Screen Shot 2021-03-10 at 9.46.56 PM.png",
+      "title": "Following confirmation popover beside article",
+      "description": "Same article position with a popover from the Following button saying more stories will appear and offering unfollow.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -111,6 +125,8 @@
     {
       "id": "d29xj51k",
       "file": "Screen Shot 2021-03-10 at 9.47.39 PM.png",
+      "title": "Article end with tags and author card",
+      "description": "Tags, clap and response counts, author and publication follow blocks and the start of more stories cards.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -125,6 +141,8 @@
     {
       "id": "qg22ftaj",
       "file": "Screen Shot 2021-03-10 at 9.47.49 PM.png",
+      "title": "Related stories cards and dark footer",
+      "description": "Three-column recommended article cards above a black footer with three explanatory columns.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -139,6 +157,8 @@
     {
       "id": "tkywt9j7",
       "file": "Screen Shot 2021-03-10 at 9.48.23 PM.png",
+      "title": "Trending grid above personalised feed",
+      "description": "Numbered six-item trending section followed by a story list with reading list and who to follow sidebar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -153,6 +173,8 @@
     {
       "id": "q9ftcyfh",
       "file": "Screen Shot 2021-03-10 at 9.48.31 PM.png",
+      "title": "Feed with recommendation control banner",
+      "description": "Story list with an inline grey prompt to tune recommendations, right sidebar of saved items and follow suggestions.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -167,6 +189,8 @@
     {
       "id": "58tbmwcq",
       "file": "Screen Shot 2021-03-10 at 9.48.56 PM.png",
+      "title": "New from your network card grid",
+      "description": "Masonry-style grid of story cards with All, People and Publications tabs and a Customize button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -181,6 +205,8 @@
     {
       "id": "kzv2t1s8",
       "file": "Screen Shot 2021-03-10 at 9.49.02 PM.png",
+      "title": "Interest settings for followed people",
+      "description": "People tab listing followed accounts with green Following buttons and suggested follows in a side column.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -195,6 +221,8 @@
     {
       "id": "6mb4v80z",
       "file": "Screen Shot 2021-03-10 at 9.49.13 PM.png",
+      "title": "Topic picker image cards",
+      "description": "Topics tab of interest settings with photo cards grouped under a category, each with a plus button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -209,6 +237,8 @@
     {
       "id": "st8fcq13",
       "file": "Screen Shot 2021-03-10 at 9.49.20 PM.png",
+      "title": "Suggested people to follow from network",
+      "description": "Suggestions tab listing accounts with outlined Follow buttons and a sidebar of people and publications already followed.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -223,6 +253,8 @@
     {
       "id": "hm5g4cvv",
       "file": "Screen Shot 2021-12-20 at 9.23.06 AM.png",
+      "title": "Topic landing page with top writers",
+      "description": "Topic header with follow and write buttons, trending stories, and a right column of counts, related topics and writers.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -237,6 +269,8 @@
     {
       "id": "msdjgzmg",
       "file": "Screen Shot 2021-12-20 at 9.23.13 AM.png",
+      "title": "Recommended feed with publication avatar strip",
+      "description": "Home with topic chips, a row of badged publication icons, Following and Recommended tabs and a sidebar of suggestions.",
       "tags": [
         "Browse & Discover",
         "Card",

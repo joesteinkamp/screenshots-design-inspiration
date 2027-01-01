@@ -15,30 +15,40 @@
     {
       "id": "46v5360z",
       "file": "big-files.mp4",
+      "title": "New email compose screen while typing",
+      "description": "Minimal centered composer with recipient chip, subject, a partly typed body and Send email, Save draft, text formatting and trash controls.",
       "tags": [],
       "hash": "4f06d3e09830b4cf"
     },
     {
       "id": "n6xm4n3x",
       "file": "boxes.mp4",
+      "title": "Inbox with new and previously seen sections",
+      "description": "Email list split into new and seen groups with circular selectors, two items checked, and stacked reply-later and set-aside piles at the bottom.",
       "tags": [],
       "hash": "6f45951da2ca5bd0"
     },
     {
       "id": "a511ar1a",
       "file": "bundles.mp4",
+      "title": "Per-sender delivery options popover",
+      "description": "Sender page listing all messages, with a blue popover of tiles choosing which mailbox their emails go to and whether they are bundled.",
       "tags": [],
       "hash": "2713e7b3c305a9f1"
     },
     {
       "id": "hddzqhrw",
       "file": "clips.mp4",
+      "title": "Email thread reading view",
+      "description": "Single message card under participant avatars and a large subject title, with back to inbox and search in the top bar.",
       "tags": [],
       "hash": "e20a05ece0a32cc0"
     },
     {
       "id": "fsr1mf2d",
       "file": "collections.png",
+      "title": "Thread collection page with recent files",
+      "description": "Collection titled page with participant avatars, three thread summary cards and a row of file thumbnails with sizes and dates.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -53,12 +63,16 @@
     {
       "id": "cnqrjbmz",
       "file": "email-the-world.mp4",
+      "title": "New message composer with sender and drafts",
+      "description": "Floating compose card with from, recipient chip and subject being typed, a drafts count button, and send, save, attach and format actions.",
       "tags": [],
       "hash": "9eb9aad736172e58"
     },
     {
       "id": "wbz0rm1w",
       "file": "files.jpeg",
+      "title": "All files grid from email attachments",
+      "description": "Files page with type and sender filter links over a three-column grid of document and photo thumbnails with sender, thread and size.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -72,18 +86,24 @@
     {
       "id": "n6tesp8e",
       "file": "files.mp4",
+      "title": "Files grid filtered to images",
+      "description": "Attachment gallery with the type filter set to images, showing thumbnail cards captioned with file name, sender, thread and date.",
       "tags": [],
       "hash": "47746d27d8cb4242"
     },
     {
       "id": "nnt1x75t",
       "file": "groups.mp4",
+      "title": "Scrolled inbox showing previously seen mail",
+      "description": "Email list with unread dots above a tinted Previously Seen section of rows with sender avatars, subjects, previews and times.",
       "tags": [],
       "hash": "8e65a852c8ca2d66"
     },
     {
       "id": "5eezxv0j",
       "file": "hiw-hero.png",
+      "title": "Inbox with first-time sender screening button",
+      "description": "Main inbox headed by a pill to screen new senders, a Write button and a New for you list with initials and photo avatars.",
       "tags": [
         "Emails & Messages",
         "Avatar",
@@ -98,18 +118,24 @@
     {
       "id": "fwaax5fh",
       "file": "inbox-notes.mp4",
+      "title": "Inline private note on an email row",
+      "description": "Email list with a yellow note box expanded under one message, holding a partly typed note to self and Save note and Cancel buttons.",
       "tags": [],
       "hash": "c6ed618f09d33170"
     },
     {
       "id": "81f71cet",
       "file": "merge-threads.mp4",
+      "title": "Merge email threads form",
+      "description": "Page for combining threads, with an editable name for the new thread with text selected and a card listing the threads to be merged.",
       "tags": [],
       "hash": "5dbc2b8437272b6a"
     },
     {
       "id": "y469bd6v",
       "file": "multi-account.png",
+      "title": "Account switcher and settings menu",
+      "description": "Blue dropdown from the avatar listing mail accounts with a check on all, then settings links and log out, over the inbox.",
       "tags": [
         "Emails & Messages",
         "Avatar",
@@ -124,30 +150,40 @@
     {
       "id": "mb7f7sdb",
       "file": "notifications.mp4",
+      "title": "Email message with attachment preview",
+      "description": "Reading view with large subject, sender block and short note, and a thumbnail of an attached document below.",
       "tags": [],
       "hash": "5a48643ddb2e0bbf"
     },
     {
       "id": "wecnr277",
       "file": "paper-trail.mp4",
+      "title": "Receipts and transactional mail feed",
+      "description": "Separate mailbox for receipts and confirmations with a heading and explanation above a list of sender logos, subjects and dates.",
       "tags": [],
       "hash": "bc90f3c0ac884d87"
     },
     {
       "id": "fwvby3c1",
       "file": "read-together.mp4",
+      "title": "Inbox with cursor on Read Together",
+      "description": "Inbox showing a screen-senders pill, Write button and unread list, with the pointer over the link that opens new mail together.",
       "tags": [],
       "hash": "78c91c0843c00e9e"
     },
     {
       "id": "hc5vg19x",
       "file": "rename-threads.mp4",
+      "title": "Rename email subject popover",
+      "description": "Dialog over a message with a photo of a recipe card, with a text field for a new thread name, an explanatory note and Save.",
       "tags": [],
       "hash": "412a81f6be77db02"
     },
     {
       "id": "vzjeee6j",
       "file": "reply-crop.png",
+      "title": "Fanned reply later stack over inbox",
+      "description": "Reply-later pile expanded into a fan of message cards above the email list, with a button to enter a focused reply mode.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -162,18 +198,24 @@
     {
       "id": "1qchrbjj",
       "file": "reply-later.mp4",
+      "title": "Inbox card with tilted screening pill",
+      "description": "Inbox on a centered sheet with search and account in the top bar, a sender-screening pill slightly rotated and unread and seen sections.",
       "tags": [],
       "hash": "9191993760492d9f"
     },
     {
       "id": "cgwy0ya2",
       "file": "reply-mode.mp4",
+      "title": "Focused reply with message and draft side-by-side",
+      "description": "Reply-later queue showing an email on the left and a short reply box on the right with the cursor on Send email.",
       "tags": [],
       "hash": "1de2473e7165f300"
     },
     {
       "id": "3e2qhn1r",
       "file": "reply-mode.png",
+      "title": "Batch reply queue with sent confirmations",
+      "description": "Stacked reply-later emails each paired with an empty reply box, below collapsed rows confirming two replies were sent.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -187,12 +229,16 @@
     {
       "id": "mc3200pw",
       "file": "screener.mp4",
+      "title": "New sender screener with approve or block",
+      "description": "List of first-time senders with thumbs up Yes and thumbs down No buttons beside each preview, plus Done and a key icon.",
       "tags": [],
       "hash": "ef9303f8d4d15f3c"
     },
     {
       "id": "fz7ja90d",
       "file": "screener.png",
+      "title": "Screener list including marketing and spam senders",
+      "description": "First-time sender approval rows with Yes and No buttons for promotional offers, one avatar badged as containing a tracker.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -207,42 +253,56 @@
     {
       "id": "g0jamc2p",
       "file": "security.mp4",
+      "title": "Two-factor setup page with how-to video",
+      "description": "Security upgrade page with a heading, an embedded video player with controls and a caption asking first-time users to watch it.",
       "tags": [],
       "hash": "c89de221ac874dcb"
     },
     {
       "id": "w19qf81p",
       "file": "shared-thread.mp4",
+      "title": "Work options menu on team thread",
+      "description": "Stacked conversation messages with a bottom action bar and an open menu to add a note, add to a collection or share.",
       "tags": [],
       "hash": "61c34464d5f1f23f"
     },
     {
       "id": "3g7z3gk6",
       "file": "speakeasy.mp4",
+      "title": "Screener code popover with copied confirmation",
+      "description": "Popover showing a bypass code for the sender screener, copied to clipboard, with a regenerate button, over the approval list.",
       "tags": [],
       "hash": "e550e067c7b9bebb"
     },
     {
       "id": "ty8wk5yp",
       "file": "spy-trackers.mp4",
+      "title": "Blocked email spy tracker explanation",
+      "description": "Purple privacy popover over a message explaining that a tracking tool was blocked, with a learn more link and close button.",
       "tags": [],
       "hash": "f9bb054172085bb3"
     },
     {
       "id": "h9j0gcfv",
       "file": "the-feed.mp4",
+      "title": "Newsletter feed with inline email previews",
+      "description": "Scrolling feed of opened marketing emails as cards, with a large photo, a See more button and the next sender's headline.",
       "tags": [],
       "hash": "496ee501718ee246"
     },
     {
       "id": "d5ka7e77",
       "file": "thread-notes.mp4",
+      "title": "Private note inside an email thread",
+      "description": "Conversation view with a sticky subject header and attachment name, a tinted note bubble of reminders, and a reply below.",
       "tags": [],
       "hash": "e54dfab88a391ba1"
     },
     {
       "id": "yhr0vzxp",
       "file": "unfollow.mp4",
+      "title": "Thread more menu with notification options",
+      "description": "Open overflow menu listing notification and thread options and forward, label, move and trash tiles, above the reply action bar.",
       "tags": [],
       "hash": "b00c5017d21d0a3e"
     }

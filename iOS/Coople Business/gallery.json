@@ -17,6 +17,8 @@
     {
       "id": "g3v4a72a",
       "file": "2-Coopler.png",
+      "title": "Candidate profile mockup with photo header",
+      "description": "Phone mockup of a worker profile with a large portrait photo, round avatar, star rating and placeholder bars for the details.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -30,6 +32,8 @@
     {
       "id": "wmr7z43g",
       "file": "20180210_195446000_iOS.png",
+      "title": "Notification permission prompt on welcome screen",
+      "description": "System alert asking to send notifications over a dimmed photo welcome screen with Login and Join Now buttons.",
       "tags": [
         "Permission",
         "Button",
@@ -41,6 +45,8 @@
     {
       "id": "hqg2ea1h",
       "file": "20180210_195451000_iOS.png",
+      "title": "Welcome screen with login and join now",
+      "description": "Launch screen with a full-bleed photo of a server, round logo, tagline, a country flag switcher and stacked Login and Join Now buttons.",
       "tags": [
         "Home",
         "Avatar",
@@ -53,6 +59,8 @@
     {
       "id": "fw52e2jn",
       "file": "20180210_195457000_iOS.png",
+      "title": "Country and language picker with flags",
+      "description": "List of Swiss and United Kingdom language options with flag icons, a checkmark on the selected row and Done in the bar.",
       "tags": [
         "Signup",
         "Button",
@@ -65,6 +73,8 @@
     {
       "id": "ydnss53k",
       "file": "20180210_195507000_iOS.png",
+      "title": "Login with Facebook or email and password",
+      "description": "Login form with a Facebook button, an OR divider, two fields, a Login button, legal links and a faded change client account link.",
       "tags": [
         "Login",
         "Button",
@@ -76,6 +86,8 @@
     {
       "id": "c6s8ghcb",
       "file": "20180210_195514000_iOS.png",
+      "title": "Client account login with account name field",
+      "description": "Variant of the login form with an extra account name field and a link to switch back to a standard account.",
       "tags": [
         "Login",
         "Button",
@@ -87,6 +99,8 @@
     {
       "id": "gh6qcntc",
       "file": "20180210_195538000_iOS.png",
+      "title": "Role choice: want to work or need staff",
+      "description": "Photo welcome screen with a back arrow and two stacked buttons separating job seekers from employers.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -100,6 +114,8 @@
     {
       "id": "atv087zc",
       "file": "20180210_214839000_iOS.png",
+      "title": "Empty employer registration form",
+      "description": "I Need Staff sign-up with a long stack of company, contact, address and password fields, country preselected and a Register button cut off below.",
       "tags": [
         "Signup",
         "Text Field",
@@ -112,6 +128,8 @@
     {
       "id": "chv402q6",
       "file": "20180210_215249000_iOS.png",
+      "title": "Salutation wheel picker on registration form",
+      "description": "Employer sign-up dimmed behind a bottom picker with Cancel and OK, offering Mr or Ms/Mrs.",
       "tags": [
         "Account Setup",
         "Dropdown Menu",
@@ -124,6 +142,8 @@
     {
       "id": "w42cbt5a",
       "file": "20180210_215456000_iOS.png",
+      "title": "Registration form end with number keyboard",
+      "description": "Employer sign-up scrolled to address and masked password fields, with Register button, legal links and the number keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -135,6 +155,8 @@
     {
       "id": "p5wx6rsn",
       "file": "20180210_215502000_iOS.png",
+      "title": "Filled employer registration with email warning",
+      "description": "Completed employer sign-up fields with clear icons, a red question mark beside the email field, masked passwords, Register button and legal links.",
       "tags": [
         "Signup",
         "Text Field",
@@ -148,6 +170,8 @@
     {
       "id": "f25w4gdx",
       "file": "20180210_215607000_iOS.png",
+      "title": "Employer account created welcome message",
+      "description": "Full-screen text confirmation that the employer account will be activated shortly, with a What happens next section and a Done button at the bottom.",
       "tags": [
         "Signup",
         "Text Field",
@@ -158,6 +182,8 @@
     {
       "id": "6ka97myv",
       "file": "20180210_215621000_iOS.png",
+      "title": "Filled employer registration without errors",
+      "description": "Completed employer sign-up form where every field shows a clear icon and no warning, above the Register button and legal links.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -170,6 +196,8 @@
     {
       "id": "mpfa8bxf",
       "file": "690x0w-1.png",
+      "title": "Promo slide for re-hiring favourite workers",
+      "description": "Marketing slide with a favourite badge and a phone listing three candidates with round photos, star ratings and placeholder bars.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -183,6 +211,8 @@
     {
       "id": "yeqqjces",
       "file": "690x0w.png",
+      "title": "Promo slide for viewing interested candidates",
+      "description": "Employer marketing slide with overlapping candidate profile cards, photo header and stars in the front phone, and the headline below.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -196,6 +226,8 @@
     {
       "id": "mp3e3ksy",
       "file": "EN-4.png",
+      "title": "Interested applicants list with availability",
+      "description": "Phone mockup of applicants with photos, star and thumb ratings, availability blocks, pin and favourite icons, filter and sort, and interested and hired tabs.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -210,6 +242,8 @@
     {
       "id": "3ft14t42",
       "file": "EN-5.png",
+      "title": "Worked hours confirmation list per candidate",
+      "description": "Phone mockup listing workers with alert badges, each with shift date, city, planned and recorded hours, plus filter and sort icons.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -224,6 +258,8 @@
     {
       "id": "8y86ag17",
       "file": "unnamed-1.png",
+      "title": "Favourites promo slide, wider crop",
+      "description": "Wider version of the re-hiring marketing slide, with the favourite badge overlapping a phone that lists three rated candidates.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -237,6 +273,8 @@
     {
       "id": "2dzqwmx0",
       "file": "unnamed.png",
+      "title": "Interested candidates promo slide, wider crop",
+      "description": "Wider version of the employer slide showing stacked candidate profile cards in phone frames above the headline.",
       "tags": [
         "User / Group Profile",
         "Avatar",

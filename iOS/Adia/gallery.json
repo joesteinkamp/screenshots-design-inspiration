@@ -15,6 +15,8 @@
     {
       "id": "9vjgm19c",
       "file": "20180209_214523000_iOS.png",
+      "title": "Welcome screen with login and country picker",
+      "description": "Gradient green launch screen with a yellow Login button for existing users and a list of countries for new users to pick.",
       "tags": [
         "Signup",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "3g1dj45p",
       "file": "20180209_214534000_iOS.png",
+      "title": "Swipeable job offer cards preview",
+      "description": "Stacked job card showing hourly rate, total earnings, role illustration, date and hours, with Decline and Apply buttons and page dots.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -37,6 +41,8 @@
     {
       "id": "wveyz4aq",
       "file": "20180209_214638000_iOS.png",
+      "title": "Social and email sign up options",
+      "description": "Sign up screen with four full-width coloured buttons for Facebook, LinkedIn, Google and email under a short instruction.",
       "tags": [
         "Signup",
         "Button",
@@ -48,6 +54,8 @@
     {
       "id": "nr7y5jqx",
       "file": "20180209_214702000_iOS.png",
+      "title": "Email address entry step with keyboard",
+      "description": "Registration step with a single empty Email field, header back arrow and the keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -59,6 +67,8 @@
     {
       "id": "faxamspj",
       "file": "20180209_214806000_iOS.png",
+      "title": "Create password step, fields empty",
+      "description": "Registration step with the email filled in and empty password and confirmation fields above a lowercase keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -70,6 +80,8 @@
     {
       "id": "h8ywyp72",
       "file": "20180209_214843000_iOS.png",
+      "title": "Create password step, passwords masked",
+      "description": "Password and confirmation fields filled with dots, with the symbol keyboard open and a Next key.",
       "tags": [
         "Signup",
         "Text Field",
@@ -81,6 +93,8 @@
     {
       "id": "ezfgbf8s",
       "file": "20180209_214850000_iOS.png",
+      "title": "Personal information form, empty with keyboard",
+      "description": "Profile form with first name, last name, date of birth and mobile number fields, the first name focused and keyboard suggestions showing.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -93,6 +107,8 @@
     {
       "id": "rs3m2vxt",
       "file": "20180209_214959000_iOS.png",
+      "title": "Date of birth wheel picker on profile form",
+      "description": "Personal details form with names filled and an iOS month, day and year scroll wheel open with a Done link.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -105,6 +121,8 @@
     {
       "id": "5p07xjpc",
       "file": "20180209_215138000_iOS.png",
+      "title": "Profile form with birth date and Next bar",
+      "description": "Personal details form with names and date of birth filled, mobile number empty and a full-width green Next button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -116,6 +134,8 @@
     {
       "id": "4gm6s1sk",
       "file": "20180209_215141000_iOS.png",
+      "title": "Mobile number entry with numeric keypad",
+      "description": "Personal details form with the phone field active, country code dropdown, number pad and a Next accessory button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -129,6 +149,8 @@
     {
       "id": "sv487gk1",
       "file": "20180209_215154000_iOS.png",
+      "title": "Mobile number typed on profile form",
+      "description": "Completed personal details form with the phone number filled in above the numeric keypad and Next link.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -141,6 +163,8 @@
     {
       "id": "3myg7tng",
       "file": "20180209_215201000_iOS.png",
+      "title": "SMS verification code entry",
+      "description": "Phone verification screen with four empty code slots, an Edit phone number link, a resend countdown and numeric keypad.",
       "tags": [
         "Verification",
         "Text Field",
@@ -153,6 +177,8 @@
     {
       "id": "fedv07ya",
       "file": "20180209_215309000_iOS.png",
+      "title": "Home address form, empty",
+      "description": "Address form with street search, optional building, city, state dropdown, zip code and prefilled country fields above a Next button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -165,6 +191,8 @@
     {
       "id": "ga2s8q1a",
       "file": "20180209_215517000_iOS.png",
+      "title": "Street address autocomplete suggestions",
+      "description": "Street search screen with a partial house number typed and a list of matching addresses above the keyboard, with Done in the header.",
       "tags": [
         "Search",
         "Text Field",
@@ -177,6 +205,8 @@
     {
       "id": "ha30d0ya",
       "file": "20180209_215533000_iOS.png",
+      "title": "Home address form filled in",
+      "description": "Address form with street, city, state, zip code and country completed and a Next button at the bottom.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -188,6 +218,8 @@
     {
       "id": "sff6kfek",
       "file": "20180209_215558000_iOS.png",
+      "title": "Travel distance map with wide radius",
+      "description": "Map with a pin and large translucent circle above a distance slider set to 30 miles and a Save button.",
       "tags": [
         "Home",
         "Map Pin",
@@ -200,6 +232,8 @@
     {
       "id": "2hy22m7c",
       "file": "20180209_215614000_iOS.png",
+      "title": "Travel distance map zoomed to smaller radius",
+      "description": "Distance-to-work screen with the slider lowered to 14 miles, the map zoomed in around the pin and a Save button.",
       "tags": [
         "Map",
         "Map Pin",
@@ -212,6 +246,8 @@
     {
       "id": "9k3qgpve",
       "file": "20180209_215621000_iOS.png",
+      "title": "Role description with experience level choices",
+      "description": "Catering role page with description text and four experience levels as radio rows, none selected and Save disabled.",
       "tags": [
         "Signup",
         "Button",
@@ -224,6 +260,8 @@
     {
       "id": "6tw8cpsv",
       "file": "20180209_215652000_iOS.png",
+      "title": "Experience level selected for catering role",
+      "description": "Catering role page with the Rookie level ticked in green and the Save button enabled.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -235,6 +273,8 @@
     {
       "id": "4nnw1c1v",
       "file": "20180209_215701000_iOS.png",
+      "title": "Job profile with one role added",
+      "description": "Job profile list holding a single catering role, an outlined Add more roles button and a Next bar.",
       "tags": [
         "Account Setup",
         "Button",
@@ -246,6 +286,8 @@
     {
       "id": "f0egn4c2",
       "file": "20180209_215705000_iOS.png",
+      "title": "Role categories list for adding work roles",
+      "description": "Select Roles screen with an instruction and a plain list of categories such as Catering, Event and Logistics with chevrons.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -257,6 +299,8 @@
     {
       "id": "wvwat1a5",
       "file": "20180209_215734000_iOS.png",
+      "title": "All roles list, catering and event sections",
+      "description": "Grouped role list with line illustrations for each job, showing Catering, Event and the start of Hospitality.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -269,6 +313,8 @@
     {
       "id": "49gt8g3t",
       "file": "20180209_215743000_iOS.png",
+      "title": "All roles list, hospitality and promotion sections",
+      "description": "Scrolled role list with illustrated rows under Hospitality, Promotion and Logistics headers.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -281,6 +327,8 @@
     {
       "id": "9wbehrwa",
       "file": "20180209_215747000_iOS.png",
+      "title": "All roles list, logistics section and driver",
+      "description": "Bottom part of the illustrated role list showing promotion jobs and logistics, warehouse, operations and driver roles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -293,6 +341,8 @@
     {
       "id": "91xd6yjb",
       "file": "20180209_215808000_iOS.png",
+      "title": "Stagehand role details with experience levels",
+      "description": "Role page with a backstage work description, four unselected experience options and a disabled Save button.",
       "tags": [
         "Signup",
         "Button",
@@ -304,6 +354,8 @@
     {
       "id": "71zy55qs",
       "file": "20180209_215845000_iOS.png",
+      "title": "Job profile with two roles and levels",
+      "description": "Job profile list with catering and stagehand roles showing their experience levels, Add more roles button and Next bar.",
       "tags": [
         "Account Setup",
         "Button",
@@ -316,6 +368,8 @@
     {
       "id": "km3pe700",
       "file": "20180209_215901000_iOS.png",
+      "title": "Language picker with popular and other groups",
+      "description": "Add Languages screen with a search field, a list popular with employers and another of other languages.",
       "tags": [
         "Account Setup",
         "Button",
@@ -328,6 +382,8 @@
     {
       "id": "m9d05kjy",
       "file": "20180209_215908000_iOS.png",
+      "title": "Language search results with keyboard",
+      "description": "Language search with a two-letter query, two matching rows, a clear button and the keyboard open.",
       "tags": [
         "Search",
         "Search Bar",
@@ -340,6 +396,8 @@
     {
       "id": "ye8p57fg",
       "file": "20180209_215912000_iOS.png",
+      "title": "Language proficiency levels, none selected",
+      "description": "English level screen listing Beginner, Intermediate, Advanced and Fluent, with Save disabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -351,6 +409,8 @@
     {
       "id": "tp4b02p2",
       "file": "20180209_215917000_iOS.png",
+      "title": "Language proficiency with Fluent selected",
+      "description": "English level list with a green tick beside Fluent and the Save button enabled.",
       "tags": [
         "Signup",
         "Button",
@@ -363,6 +423,8 @@
     {
       "id": "p753b7jm",
       "file": "20180209_215920000_iOS.png",
+      "title": "Languages list with one fluent language",
+      "description": "Languages summary showing English as Fluent, an outlined Add more languages button and a Next bar.",
       "tags": [
         "Account Setup",
         "Button",
@@ -373,6 +435,8 @@
     {
       "id": "71321kw6",
       "file": "20180209_215950000_iOS.png",
+      "title": "Language search with no matching results",
+      "description": "Add Languages search with a partial query, a blank results area and the keyboard open.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -385,6 +449,8 @@
     {
       "id": "77xa500w",
       "file": "20180209_215955000_iOS.png",
+      "title": "French level with Beginner selected",
+      "description": "French proficiency list with a green tick on Beginner and a Save button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -397,6 +463,8 @@
     {
       "id": "0pg9d5mk",
       "file": "20180209_215958000_iOS.png",
+      "title": "Languages list with two languages and levels",
+      "description": "Languages summary listing English and French with their levels, an Add more languages button and Next.",
       "tags": [
         "Account Setup",
         "Button",
@@ -407,6 +475,8 @@
     {
       "id": "fs57m00k",
       "file": "20180209_220001000_iOS.png",
+      "title": "Profile photo upload step with placeholder",
+      "description": "Profile Picture screen with explanation text, a circular camera placeholder, terms and privacy links and a Submit button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -418,6 +488,8 @@
     {
       "id": "v21frz3g",
       "file": "20180209_220038000_iOS.png",
+      "title": "Photo source action sheet",
+      "description": "Dimmed profile photo screen with a bottom action sheet offering Take Photo, Choose Existing and Cancel.",
       "tags": [
         "Account Setup",
         "Button",
@@ -430,6 +502,8 @@
     {
       "id": "ftx4bk94",
       "file": "20180209_220042000_iOS.png",
+      "title": "Camera access permission alert",
+      "description": "iOS permission dialog asking to access the camera over the dimmed profile photo screen.",
       "tags": [
         "Account Setup",
         "Dialog",
@@ -441,6 +515,8 @@
     {
       "id": "89n6v6ne",
       "file": "20180209_220057000_iOS.png",
+      "title": "Camera viewfinder capturing a profile photo",
+      "description": "Native camera view with flash toggle, zoom button, shutter and flip controls, framing a printed portrait.",
       "tags": [
         "Media Editor",
         "Photo",
@@ -453,6 +529,8 @@
     {
       "id": "r5d0ycar",
       "file": "20180209_220103000_iOS.png",
+      "title": "Captured photo review with Retake",
+      "description": "Full-screen preview of the taken photo with Retake and Use Photo buttons on a black background.",
       "tags": [
         "Media Editor",
         "Avatar",
@@ -465,6 +543,8 @@
     {
       "id": "nw5nfvnb",
       "file": "20180209_220108000_iOS.png",
+      "title": "Profile photo added, ready to submit",
+      "description": "Profile Picture screen with the captured portrait cropped into a circle above terms links and a Submit button.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -477,6 +557,8 @@
     {
       "id": "1qcxj4xf",
       "file": "20180209_220114000_iOS.png",
+      "title": "Notification permission priming screen",
+      "description": "Gradient onboarding screen with a phone illustration showing a job alert, benefit text, Turn Notifications On button and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -487,6 +569,8 @@
     {
       "id": "sb9mkbvb",
       "file": "20180209_220118000_iOS.png",
+      "title": "System notification alert over priming screen",
+      "description": "iOS dialog asking to send notifications, shown over the dimmed priming screen with Don't Allow and Allow.",
       "tags": [
         "Permission",
         "Button",
@@ -498,6 +582,8 @@
     {
       "id": "0c65yf1p",
       "file": "20180209_220128000_iOS.png",
+      "title": "Job offer card with Learn More",
+      "description": "Job Offers home with a count heading and a single card showing pay, distance, role and shift time, with Decline and Learn More.",
       "tags": [
         "Home",
         "Card",
@@ -511,6 +597,8 @@
     {
       "id": "3k1w9txr",
       "file": "20180209_220142000_iOS.png",
+      "title": "Job detail with shift schedule and map",
+      "description": "Job page with shifts, earnings and hourly rate tiles, shift time, an embedded location map and Decline and Apply for Job buttons.",
       "tags": [
         "Product Detail",
         "Button",
@@ -522,6 +610,8 @@
     {
       "id": "8hg7f821",
       "file": "20180209_220152000_iOS.png",
+      "title": "Job location full map with directions",
+      "description": "Location screen with address, distance from home, a Get directions row and a large map with pin and zoom buttons.",
       "tags": [
         "Map",
         "Map Pin"
@@ -531,6 +621,8 @@
     {
       "id": "s3y2jqqe",
       "file": "20180209_220155000_iOS.png",
+      "title": "Location permission alert over job map",
+      "description": "iOS dialog asking to use location while in the app, over the dimmed job location map.",
       "tags": [
         "Permission",
         "Button",
@@ -542,6 +634,8 @@
     {
       "id": "bt02xy9n",
       "file": "20180209_220206000_iOS.png",
+      "title": "Driving route to job on embedded map",
+      "description": "Job location screen with web map directions showing origin and destination fields and alternative long-distance routes with times.",
       "tags": [
         "Map",
         "Map Pin",
@@ -554,6 +648,8 @@
     {
       "id": "xmm6axxc",
       "file": "20180209_220221000_iOS.png",
+      "title": "Side navigation drawer menu",
+      "description": "Dark slide-out menu with logo and icon items for Dashboard, My Profile, Job Offers, My Jobs, My Shifts, Chat and Settings.",
       "tags": [
         "Dashboard",
         "My Account & Profile",
@@ -568,6 +664,8 @@
     {
       "id": "8kvd77r0",
       "file": "20180209_220227000_iOS.png",
+      "title": "Profile page with video intro prompt",
+      "description": "Profile with round photo and progress ring, video and camera buttons, a Create Video Intro button and job profile and additional info rows.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -581,6 +679,8 @@
     {
       "id": "eyfj08bg",
       "file": "20180209_220234000_iOS.png",
+      "title": "Profile page scrolled to additional info",
+      "description": "Profile list with edit or add icons for address, availability, languages, certificates and CV, and a Personal details row.",
       "tags": [
         "Account Setup",
         "Button",
@@ -592,6 +692,8 @@
     {
       "id": "zr5e6md2",
       "file": "20180209_220242000_iOS.png",
+      "title": "Weekly availability form, no slot chosen",
+      "description": "Availability screen with day-of-week tabs, morning, afternoon and evening time cards, a night shifts toggle and disabled Save.",
       "tags": [
         "Settings & Preferences",
         "Segmented Control",
@@ -604,6 +706,8 @@
     {
       "id": "88z5wctt",
       "file": "20180209_220253000_iOS.png",
+      "title": "Availability with morning slot selected",
+      "description": "Morning card highlighted in green, an Apply times to all days bar appearing above an enabled Save button.",
       "tags": [
         "Settings & Preferences",
         "Segmented Control",
@@ -618,6 +722,8 @@
     {
       "id": "h9hd5zm4",
       "file": "20180209_220258000_iOS.png",
+      "title": "Night shift coach mark tooltip",
+      "description": "Dimmed availability screen with a dark tooltip pointing at the night shifts toggle.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -630,6 +736,8 @@
     {
       "id": "by6h4h3w",
       "file": "20180209_220311000_iOS.png",
+      "title": "Confirm applying times to all days",
+      "description": "Alert over the availability form asking to apply the chosen times to every day, with Cancel and Yes.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -641,6 +749,8 @@
     {
       "id": "zf4s3c41",
       "file": "20180209_220319000_iOS.png",
+      "title": "Availability saved success alert",
+      "description": "Confirmation dialog with OK over the availability form, where the apply-to-all-days box is ticked.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -652,6 +762,8 @@
     {
       "id": "5bybf4v9",
       "file": "20180209_220345000_iOS.png",
+      "title": "Certificates upload empty screen",
+      "description": "Certificates and references page with a short explanation and a circular document button to upload a diploma.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -663,6 +775,8 @@
     {
       "id": "4xhk9tfy",
       "file": "20180209_220349000_iOS.png",
+      "title": "Certificate name field with keyboard",
+      "description": "Upload Certificate form with an empty qualification name field, upload icon and the keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -674,6 +788,8 @@
     {
       "id": "zz9kdzvz",
       "file": "20180209_220405000_iOS.png",
+      "title": "Qualification name typed for certificate",
+      "description": "Upload Certificate form with a qualification name entered, keyboard suggestions and upload icon.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -686,6 +802,8 @@
     {
       "id": "0tfjztnr",
       "file": "20180209_220409000_iOS.png",
+      "title": "Certificate upload source action sheet",
+      "description": "Bottom sheet over the certificate form offering Take Photo, Choose Existing, Upload PDF from Cloud and Cancel.",
       "tags": [
         "Action Option",
         "Button",
@@ -699,6 +817,8 @@
     {
       "id": "ta4b98n2",
       "file": "20180209_220422000_iOS.png",
+      "title": "Photo library permission alert",
+      "description": "iOS dialog requesting access to photos over the dimmed certificate upload form.",
       "tags": [
         "Permission",
         "Dialog",
@@ -710,6 +830,8 @@
     {
       "id": "2rd6k42m",
       "file": "20180209_220435000_iOS.png",
+      "title": "CV upload screen",
+      "description": "Curriculum Vitae page asking for a PDF, document or photo, with a circular upload button and disabled Save.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -721,6 +843,8 @@
     {
       "id": "fwn8rh00",
       "file": "20180209_220440000_iOS.png",
+      "title": "CV upload options action sheet",
+      "description": "Bottom sheet over the CV page offering Take Photo, Choose Existing, Upload from cloud and Cancel.",
       "tags": [
         "Action Option",
         "Button",
@@ -731,6 +855,8 @@
     {
       "id": "barax3yz",
       "file": "20180209_220452000_iOS.png",
+      "title": "Video introduction with example to watch",
+      "description": "Video Introduction screen with a question, playable example thumbnail and Create a Video and Watch Example buttons.",
       "tags": [
         "Video Player",
         "Button",
@@ -742,6 +868,8 @@
     {
       "id": "p8vcfhnp",
       "file": "20180209_220507000_iOS.png",
+      "title": "Example intro video playing full screen",
+      "description": "Native video player showing a person speaking at a bar, with volume, scrubber, skip and pause controls.",
       "tags": [
         "Video Player",
         "Avatar",
@@ -756,6 +884,8 @@
     {
       "id": "cyf9p3tb",
       "file": "20180209_220651000_iOS.png",
+      "title": "Video source action sheet",
+      "description": "Bottom sheet over the video introduction screen offering Take Video, Choose Existing and Cancel.",
       "tags": [
         "Video Player",
         "Button",
@@ -767,6 +897,8 @@
     {
       "id": "etr92g0s",
       "file": "20180209_220655000_iOS.png",
+      "title": "Microphone permission alert in video camera",
+      "description": "iOS dialog requesting microphone access over a black video recording screen with timer and record button.",
       "tags": [
         "Permission",
         "Button",
@@ -778,6 +910,8 @@
     {
       "id": "c3th7wen",
       "file": "20180209_220702000_iOS.png",
+      "title": "Video camera ready to record",
+      "description": "Native video capture view with a zero timer, red record button, Cancel and camera flip control.",
       "tags": [
         "Media Editor",
         "Button",
@@ -792,6 +926,8 @@
     {
       "id": "7eq1n1gq",
       "file": "20180209_220742000_iOS.png",
+      "title": "Maximum video length reached alert",
+      "description": "Dialog saying recording stopped at the length limit, over the trim timeline with Retake and Use Video.",
       "tags": [
         "Error",
         "Dialog",
@@ -803,6 +939,8 @@
     {
       "id": "c4ejj260",
       "file": "20180209_220749000_iOS.png",
+      "title": "Recorded video review with trim bar",
+      "description": "Playback review with a frame timeline at the top and Retake, play and Use Video controls.",
       "tags": [
         "Media Editor",
         "Button",
@@ -814,6 +952,8 @@
     {
       "id": "xhnw5d84",
       "file": "20180209_220753000_iOS.png",
+      "title": "Video introduction uploading progress",
+      "description": "Video Introduction screen with an upload progress banner, spinner and dimmed action buttons.",
       "tags": [
         "Video Player",
         "Button",
@@ -827,6 +967,8 @@
     {
       "id": "f9ky8cgz",
       "file": "20180209_220758000_iOS.png",
+      "title": "Video introduction upload success",
+      "description": "Video Introduction screen with an uploaded confirmation banner, thumbnail and buttons for the profile video, a new recording and an example.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -837,6 +979,8 @@
     {
       "id": "x0x4c85j",
       "file": "20180209_220802000_iOS.png",
+      "title": "Own intro video playing full screen",
+      "description": "Native video player showing the recorded clip with scrubber, skip, pause and volume controls on black.",
       "tags": [
         "Video Player",
         "Slider",
@@ -851,6 +995,8 @@
     {
       "id": "a3njy4cc",
       "file": "20180209_220815000_iOS.png",
+      "title": "Completed profile with edit video intro",
+      "description": "Profile with photo progress ring, Edit Video Intro button and rows showing pencil or plus icons per section.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -865,6 +1011,8 @@
     {
       "id": "999yzytk",
       "file": "20180209_220832000_iOS.png",
+      "title": "My jobs hired tab empty state",
+      "description": "My Jobs with Hired, Pending and Unsuccessful tabs and a warning icon with welcome text explaining no assignments yet.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -877,6 +1025,8 @@
     {
       "id": "d29nq5aj",
       "file": "20180209_220842000_iOS.png",
+      "title": "My shifts empty state with warning icon",
+      "description": "My shifts screen with a centred warning icon and a line saying no assignments are booked.",
       "tags": [
         "Empty State",
         "Icon",
@@ -887,6 +1037,8 @@
     {
       "id": "v47wn2m3",
       "file": "20180209_220847000_iOS.png",
+      "title": "Chat empty state before being hired",
+      "description": "Chat screen with a speech bubbles icon and text saying messaging opens once hired for a job.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -897,6 +1049,8 @@
     {
       "id": "d73x0mn8",
       "file": "20180209_220850000_iOS.png",
+      "title": "Settings menu with sign out",
+      "description": "Settings list with notifications, password, terms and privacy rows, a green Sign out link and version number.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -908,6 +1062,8 @@
     {
       "id": "4qv6knw3",
       "file": "20180209_220854000_iOS.png",
+      "title": "Job offer notification frequency settings",
+      "description": "Three radio options for alert frequency, every offer selected, followed by explanatory notes.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -918,6 +1074,8 @@
     {
       "id": "q9fww192",
       "file": "20180209_220907000_iOS.png",
+      "title": "Home dashboard prompting to sign terms",
+      "description": "Greeting dashboard with a terms and conditions card and Sign button, and a profile completion card with progress ring.",
       "tags": [
         "Signup",
         "Button",
@@ -929,6 +1087,8 @@
     {
       "id": "qexm4xh5",
       "file": "20180209_220920000_iOS.png",
+      "title": "Binding application confirmation alert",
+      "description": "Dialog over the job detail warning that applying commits to the shift, with Cancel and Agree.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -940,6 +1100,8 @@
     {
       "id": "rtechc2k",
       "file": "20180209_220933000_iOS.png",
+      "title": "CV upload required before applying",
+      "description": "CV upload page with a circular document button and a disabled Save & Apply bar.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -951,6 +1113,8 @@
     {
       "id": "vb0g4vbd",
       "file": "20180209_220946000_iOS.png",
+      "title": "CV source sheet during job application",
+      "description": "Bottom action sheet with Take Photo, Choose Existing, Upload from cloud and Cancel over the dimmed CV page.",
       "tags": [
         "Action Option",
         "Button",
@@ -961,6 +1125,8 @@
     {
       "id": "a6sj1c30",
       "file": "20180209_220956000_iOS.png",
+      "title": "CV attached with delete, ready to apply",
+      "description": "CV upload page with a dashed box holding the file thumbnail and trash icon, and Save & Apply enabled.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -973,6 +1139,8 @@
     {
       "id": "8p1rfndv",
       "file": "20180209_221003000_iOS.png",
+      "title": "Application submitted pending verification",
+      "description": "Full-screen gradient success message with hourglass in concentric rings and a Got It button.",
       "tags": [
         "Acknowledgement & Success",
         "Icon",
@@ -984,6 +1152,8 @@
     {
       "id": "mcjadzqj",
       "file": "20180209_221006000_iOS.png",
+      "title": "No more job offers empty state",
+      "description": "Gradient Job Offers screen with logo, a that's it for now message and a note about future notifications.",
       "tags": [
         "Acknowledgement & Success",
         "Logo",
@@ -994,6 +1164,8 @@
     {
       "id": "dd8kn5aa",
       "file": "20180209_221014000_iOS.png",
+      "title": "Pending job awaiting employer acceptance",
+      "description": "My Jobs Pending tab with one job row, its dates and shift count, and an hourglass status line.",
       "tags": [
         "Browse & Discover",
         "Tab",
@@ -1008,6 +1180,8 @@
     {
       "id": "xybv6syf",
       "file": "20180209_221023000_iOS.png",
+      "title": "Employment contract document viewer",
+      "description": "Contract screen showing a multi-page agreement, a Have an issue link and a green Add Signature bar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1019,6 +1193,8 @@
     {
       "id": "pgzwv8bb",
       "file": "20180209_221029000_iOS.png",
+      "title": "Contract last page with signature line",
+      "description": "Scrolled agreement showing a page counter, closing clauses and an unsigned signature field above Add Signature.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1030,6 +1206,8 @@
     {
       "id": "9wd616kq",
       "file": "20180209_221034000_iOS.png",
+      "title": "Signature pad modal, blank",
+      "description": "Sign below panel over the dimmed contract with an empty drawing area and Clear and Submit buttons.",
       "tags": [
         "Signup",
         "Button",
@@ -1042,6 +1220,8 @@
     {
       "id": "78ez71z2",
       "file": "20180209_221042000_iOS.png",
+      "title": "Signature pad with drawn mark",
+      "description": "Sign below panel with a hand-drawn cross in the canvas, above Clear and Submit.",
       "tags": [
         "Signup",
         "Button",
@@ -1054,6 +1234,8 @@
     {
       "id": "kka1gp09",
       "file": "20180209_221046000_iOS.png",
+      "title": "Signed contract ready to accept",
+      "description": "Contract with the drawn signature placed in a dashed box, an edit pencil and an Accept & Submit bar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1068,6 +1250,8 @@
     {
       "id": "f9scyvbg",
       "file": "20180209_221050000_iOS.png",
+      "title": "Contract support contact options",
+      "description": "Have an issue screen with two round buttons for emailing or calling the support team.",
       "tags": [
         "Help & Support",
         "Button",
@@ -1079,6 +1263,8 @@
     {
       "id": "1kxx35dg",
       "file": "20180209_221056000_iOS.png",
+      "title": "All set to work success screen",
+      "description": "Gradient confirmation with a checkmark in rings, text about shift reminders and a Got It button.",
       "tags": [
         "Acknowledgement & Success",
         "Text Field",
@@ -1089,6 +1275,8 @@
     {
       "id": "5v0pxe30",
       "file": "20180209_221101000_iOS.png",
+      "title": "Home dashboard with did you know card",
+      "description": "Greeting screen with a tip card about choosing employers and a profile completion card with upload prompt.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -1103,6 +1291,8 @@
     {
       "id": "41631stp",
       "file": "690x0w-1.jpg",
+      "title": "Stacked waiter offer with notification badge",
+      "description": "Job Offers card stack for a multi-shift waiter job in Swiss francs, with Decline, Learn More and a badged bell.",
       "tags": [
         "Home",
         "Avatar",
@@ -1116,6 +1306,8 @@
     {
       "id": "cp025py3",
       "file": "690x0w-2.jpg",
+      "title": "Dashboard with next shift check-in",
+      "description": "Home with a card counting down to the next shift, Check-in and Call Employer actions, and a next assignment card.",
       "tags": [
         "Home",
         "Avatar",
@@ -1129,6 +1321,8 @@
     {
       "id": "2xh4nd6d",
       "file": "690x0w-3.jpg",
+      "title": "Job role grid picker with illustrations",
+      "description": "Select Roles screen with a two-column grid of illustrated job tiles and a Next bar.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -1141,6 +1335,8 @@
     {
       "id": "n62w11xx",
       "file": "690x0w.jpg",
+      "title": "Rate employer after assignment with stars",
+      "description": "Gradient screen asking to rate the employer from one to five, four stars filled and a Submit Rating bar.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -1152,6 +1348,8 @@
     {
       "id": "d41ecmdf",
       "file": "job-offers-2-uk.png",
+      "title": "Catering offer card in pounds",
+      "description": "Job offers stack with shifts, total and hourly pay, illustration, date range and Decline and Learn More, plus a chat badge.",
       "tags": [
         "Home",
         "Card",
@@ -1166,6 +1364,8 @@
     {
       "id": "y251psjk",
       "file": "my-jobs-uk.png",
+      "title": "Pending jobs with contract to sign",
+      "description": "My jobs Pending tab with an alert strip, two job rows with status and a Sign your contract now button.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -1179,6 +1379,8 @@
     {
       "id": "5z7vsge4",
       "file": "profile-640.jpg",
+      "title": "Rated profile with selected roles",
+      "description": "Profile with photo, star rating, Record Video Now button and removable role rows with Add another role.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -1192,6 +1394,8 @@
     {
       "id": "kwznmzsb",
       "file": "rate-employer-640.jpg",
+      "title": "Rate employer screen with thumbs-up icon",
+      "description": "Rating prompt with a thumbs-up in concentric rings, employer name, four of five stars and Submit Rating.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -1203,6 +1407,8 @@
     {
       "id": "7xh0e9y4",
       "file": "start-shift-640.jpg",
+      "title": "Dashboard with shift and receptionist assignment",
+      "description": "Greeting home with a next shift check-in card and a next assignment card with View assignment button.",
       "tags": [
         "Home",
         "Avatar",
@@ -1215,6 +1421,8 @@
     {
       "id": "34e7kntg",
       "file": "submit-timesheet-640.jpg",
+      "title": "Shift timesheet submission by day",
+      "description": "My Shifts with date tabs, a shift card showing check-in and check-out times, Submit timesheet and chat or call actions.",
       "tags": [
         "Home",
         "Avatar",
@@ -1227,6 +1435,8 @@
     {
       "id": "cjke38gt",
       "file": "unnamed-1.png",
+      "title": "Waiter offer card stack, repeat capture",
+      "description": "Same Swiss franc waiter offer as the other capture: card stack with pay figures, dates, Decline and Learn More.",
       "tags": [
         "Home",
         "Card",
@@ -1241,6 +1451,8 @@
     {
       "id": "ycsq5xqd",
       "file": "unnamed-2.png",
+      "title": "Next shift dashboard, repeat capture",
+      "description": "Same check-in dashboard as the other capture, with a waiter shift and an upcoming stagehand assignment card.",
       "tags": [
         "Home",
         "Card",
@@ -1255,6 +1467,8 @@
     {
       "id": "mfvd98bk",
       "file": "unnamed-3.png",
+      "title": "Rate employer prompt, repeat capture",
+      "description": "Same employer rating screen without an icon: explanatory text, four filled stars and Submit Rating.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -1266,6 +1480,8 @@
     {
       "id": "yqs0hbvt",
       "file": "unnamed.png",
+      "title": "Role tile grid, repeat capture",
+      "description": "Same illustrated role selection grid as the other capture, asking what is your job, with Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",

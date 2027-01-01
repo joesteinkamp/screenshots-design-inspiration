@@ -15,6 +15,8 @@
     {
       "id": "ycg817nz",
       "file": "Compete List.png",
+      "title": "Competitor ranking pages list table",
+      "description": "Compete view with query and URL fields, List or Heatmap toggle, and ranked pages with content score and word count.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "b6k769da",
       "file": "Compete and compare.png",
+      "title": "Head to head topic comparison drawer",
+      "description": "Right drawer over the ranking list comparing your and a competitor page's related topic usage in coloured cells.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -43,6 +47,8 @@
     {
       "id": "755vndkq",
       "file": "Connect advanced settings.png",
+      "title": "Link suggestion filters with site type dropdown",
+      "description": "Connect view with include and text toggles, a custom filter row with its dropdown open, and faded link results below.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -57,6 +63,8 @@
     {
       "id": "awn2prby",
       "file": "Connect.png",
+      "title": "Internal link suggestions grouped by topic",
+      "description": "Connect results with Internal and External tabs and cards grouping page titles and URLs under anchor topics.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -71,6 +79,8 @@
     {
       "id": "yxbajsza",
       "file": "MarketMuse Suite Compete Grid.png",
+      "title": "Competitor topic coverage heatmap",
+      "description": "Matrix of twenty ranked pages against related topics, with coloured squares, content scores and vertical URL labels.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -85,6 +95,8 @@
     {
       "id": "ynb1f8f3",
       "file": "MarketMuse Suite Pages Inventory Slideout.png",
+      "title": "Page info drawer with ranking topics",
+      "description": "Right drawer over the pages inventory showing opportunity, word count, action links, ranking keywords and extra topic ideas.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -99,6 +111,8 @@
     {
       "id": "7kn9f3m3",
       "file": "MarketMuse Suite Research Run.png",
+      "title": "Related topics research distribution table",
+      "description": "Research results listing topics with variant counts and colour-coded current versus suggested mention ranges.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -112,6 +126,8 @@
     {
       "id": "br0mxk67",
       "file": "News Room Top 20.png",
+      "title": "News top twenty rank list",
+      "description": "Newsroom with Rank List and Heatmap tabs, ranked news articles with news score and word count, and a run competitor prompt.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -125,6 +141,8 @@
     {
       "id": "mtfr6ty6",
       "file": "Newsroom head-to-head.png",
+      "title": "News article head to head drawer",
+      "description": "Newsroom rank list dimmed behind a right panel comparing topic coverage of a top story with your page.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -139,6 +157,8 @@
     {
       "id": "zmj4df38",
       "file": "Newsroom heat map.png",
+      "title": "News topic heatmap across ranked stories",
+      "description": "Newsroom Topical Heatmap tab with a coloured grid of related topics against twenty news pages and their scores.",
       "tags": [
         "Dashboard",
         "Card",
@@ -153,6 +173,8 @@
     {
       "id": "nrzvseh8",
       "file": "Newsroom hot topic.png",
+      "title": "Hot topic banner with related news topics",
+      "description": "Coral alert banner saying the topic overlaps news and search results, above a table of related topics and distributions.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -166,6 +188,8 @@
     {
       "id": "5ejp2pcx",
       "file": "Newsroom.png",
+      "title": "Topic variants drawer for news query",
+      "description": "Right drawer headed by current and suggested distribution tiles, listing search phrase variants over the dimmed newsroom.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -180,6 +204,8 @@
     {
       "id": "b13bdrqk",
       "file": "Pages Inventory.png",
+      "title": "Site pages inventory with optimisation keywords",
+      "description": "Searchable list of site pages with checkboxes, scored keyword chips under each title and numeric columns.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -194,6 +220,8 @@
     {
       "id": "3ttdsnje",
       "file": "Plans.png",
+      "title": "Content plan detail with item actions",
+      "description": "Named plan with item and brief counts, and checklist rows marked create or optimise with linked target pages.",
       "tags": [
         "Home",
         "Accordion",
@@ -206,6 +234,8 @@
     {
       "id": "cav8y7dw",
       "file": "Questions.png",
+      "title": "Audience questions list for a topic",
+      "description": "Questions view with query bar and a long list of questions, each with a Run in Application button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -220,6 +250,8 @@
     {
       "id": "672vtpkn",
       "file": "Research Sidebar.png",
+      "title": "Keyword variant drawer with distribution cells",
+      "description": "Research table dimmed behind a panel listing phrase variants with yellow and green current and suggested ranges.",
       "tags": [
         "Browse & Discover",
         "Checkbox",
@@ -233,6 +265,8 @@
     {
       "id": "w2mmjcz1",
       "file": "Screen Shot 2020-03-31 at 8.47.09 PM.png",
+      "title": "Legacy content analyzer input and score",
+      "description": "Older blue-header tool with URL and topic fields, fetch and analyze buttons, depth score tiles, editor and topic table.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -247,6 +281,8 @@
     {
       "id": "7h6jepqz",
       "file": "Screen Shot 2020-03-31 at 8.47.29 PM.png",
+      "title": "Content editor scored against related topics",
+      "description": "Scrolled analyzer with highlighted topic terms in the article editor beside a table of mentions and targets.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -258,6 +294,8 @@
     {
       "id": "gb0js1q2",
       "file": "Screen Shot 2020-03-31 at 8.47.43 PM.png",
+      "title": "Top ranking pages with download button",
+      "description": "Analyzer scrolled to word count stats and a ranked competitor table with Compare buttons, your page highlighted green.",
       "tags": [
         "Dashboard",
         "Table",
@@ -272,6 +310,8 @@
     {
       "id": "hmrwr5kd",
       "file": "Screen Shot 2020-03-31 at 8.48.18 PM.png",
+      "title": "Analyzer advanced settings side panel",
+      "description": "Faded analyzer with a right panel of include word and brand options, topic exclusions and a country selector.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -286,6 +326,8 @@
     {
       "id": "1d1rq44v",
       "file": "Topics main.png",
+      "title": "Topics inventory sorted by opportunity",
+      "description": "Searchable topic table with filter dropdowns, suggested page to optimise per row, and opportunity, demand and page columns.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -300,6 +342,8 @@
     {
       "id": "18ckkd6g",
       "file": "Topics slide out.png",
+      "title": "Topic info drawer with page suggestions",
+      "description": "Right drawer over the topics list with Suggestions and Diagnostic tabs and a list of pages mentioning the topic.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -313,6 +357,8 @@
     {
       "id": "qy2jybc9",
       "file": "image00.png",
+      "title": "Analyzer with topic only, before score",
+      "description": "Close-up of the analyzer with an empty URL, a focus topic entered, a blank depth score tile and target scores.",
       "tags": [
         "Home",
         "Button",
@@ -323,6 +369,8 @@
     {
       "id": "bwk9zwyg",
       "file": "image01.png",
+      "title": "Ranked search results with compare buttons",
+      "description": "Close-up table of top pages for a query with titles, URLs, Compare buttons, coloured score pills and word counts.",
       "tags": [
         "Browse & Discover",
         "Table",

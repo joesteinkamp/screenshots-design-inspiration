@@ -14,6 +14,8 @@
     {
       "id": "wdzx3sqp",
       "file": "20191027_030234000_iOS.png",
+      "title": "Video app intro on real-time filters",
+      "description": "Dark onboarding slide with a filmstrip-framed portrait, heading, one-line benefit and a pink Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -26,6 +28,8 @@
     {
       "id": "0m4wte94",
       "file": "20191027_030241000_iOS.png",
+      "title": "Video app intro on visual effects",
+      "description": "Onboarding slide with a motion-blurred glitch-style figure, effects heading and Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -38,6 +42,8 @@
     {
       "id": "5fbhadhd",
       "file": "20191027_030248000_iOS.png",
+      "title": "Video app intro on photo to video",
+      "description": "Onboarding slide showing a large stylised portrait with the original photo inset, and a Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Hero Image",
@@ -49,6 +55,8 @@
     {
       "id": "scnbsy2g",
       "file": "20191027_030251000_iOS.png",
+      "title": "Free trial paywall with limited-version option",
+      "description": "Dark subscription screen with trial length and yearly price, gradient Upgrade Now button, outlined stay-limited button and legal text.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -59,6 +67,8 @@
     {
       "id": "2sr2mtvf",
       "file": "20191027_030255000_iOS.png",
+      "title": "Notification alert over editor home",
+      "description": "iOS notification permission dialog on the dimmed home screen with its three creation tiles.",
       "tags": [
         "Permission",
         "Button",
@@ -70,6 +80,8 @@
     {
       "id": "2kp04nym",
       "file": "20191027_030258000_iOS.png",
+      "title": "Editor home with three creation tiles",
+      "description": "Pink hero portrait with headline above Videos, Photos and Photo to video tiles, a menu icon and a Pro badge.",
       "tags": [
         "Browse & Discover",
         "Banner",
@@ -83,6 +95,8 @@
     {
       "id": "z2z56xqm",
       "file": "20191027_030305000_iOS.png",
+      "title": "Settings list with upgrade banner",
+      "description": "Settings screen with a gradient Join banner, rows for restore, feedback and legal, and a Pro watermark toggle.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -95,6 +109,8 @@
     {
       "id": "wc546etg",
       "file": "20191027_030310000_iOS.png",
+      "title": "Remove watermark purchase options modal",
+      "description": "Darkened overlay offering a subscription card with free trial ribbon or a cheaper one-off watermark removal.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -108,6 +124,8 @@
     {
       "id": "vhsyvk0q",
       "file": "20191027_030317000_iOS.png",
+      "title": "Photo library permission alert on video picker",
+      "description": "Dimmed empty video selector behind the iOS prompt asking for photo access.",
       "tags": [
         "Permission",
         "Button",
@@ -119,6 +137,8 @@
     {
       "id": "436w44dw",
       "file": "20191027_030321000_iOS.png",
+      "title": "Video picker in masonry grid",
+      "description": "Select Videos screen with Recents and Selfies tabs, a date pill and staggered thumbnails labelled with durations.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -131,6 +151,8 @@
     {
       "id": "zm27a4bq",
       "file": "20191027_030327000_iOS.png",
+      "title": "Video edit tools with portrait clip",
+      "description": "Editor showing a vertical bamboo-path video, a timeline scrubber, Trim, Speed, Reverse, Rotate and Reset tools and a Beautify button.",
       "tags": [
         "Media Editor",
         "Photo",
@@ -144,6 +166,8 @@
     {
       "id": "4kxh8rtj",
       "file": "20191027_030340000_iOS.png",
+      "title": "Video edit tools with landscape clip",
+      "description": "Same basic editor with a wide beach video, its timeline, tool row and Beautify videos button.",
       "tags": [
         "Media Editor",
         "Button",
@@ -157,6 +181,8 @@
     {
       "id": "6cg3nsrm",
       "file": "20191027_030347000_iOS.png",
+      "title": "Playback speed selector on trim timeline",
+      "description": "Speed mode with a segmented row of multipliers, a purple trim range on the timeline, elapsed time and cancel or confirm.",
       "tags": [
         "Media Editor",
         "Slider",
@@ -171,6 +197,8 @@
     {
       "id": "8v6zd7km",
       "file": "20191027_030442000_iOS.png",
+      "title": "Processing spinner with cancel over editor",
+      "description": "Small loading box with a ring and Cancel covering the video while the editor tools stay visible.",
       "tags": [
         "Media Editor",
         "Button",
@@ -185,6 +213,8 @@
     {
       "id": "qvg4wm13",
       "file": "20191027_030503000_iOS.png",
+      "title": "Filter categories strip with Save button",
+      "description": "Editor with watermarked preview, an intensity tip, thumbnails of filter packs and a bottom bar for filters, effects, overlays, music and text.",
       "tags": [
         "Media Editor",
         "Photo",
@@ -198,6 +228,8 @@
     {
       "id": "6mjcr4kx",
       "file": "20191027_030510000_iOS.png",
+      "title": "Filter pack opened with preset applied",
+      "description": "Inside a filter pack, the selected preset tile is solid orange and the beach preview has a pale purple cast.",
       "tags": [
         "Media Editor",
         "Slider",
@@ -212,6 +244,8 @@
     {
       "id": "rq80x7jh",
       "file": "20191027_030519000_iOS.png",
+      "title": "Upgrade modal promoting more filters",
+      "description": "Dimmed editor behind a card with a retro road-trip image, an Upgrade Now button and a close icon.",
       "tags": [
         "Video Player",
         "Hero Image",
@@ -224,6 +258,8 @@
     {
       "id": "v6r87pjy",
       "file": "20191027_030536000_iOS.png",
+      "title": "Filter intensity slider adjustment",
+      "description": "Adjustment mode with a single intensity slider near maximum, the filter's name and cancel and confirm icons.",
       "tags": [
         "Media Editor",
         "Slider",
@@ -237,6 +273,8 @@
     {
       "id": "5tan720r",
       "file": "20191027_030544000_iOS.png",
+      "title": "Teal filter selected in sky pack",
+      "description": "Filter strip with a yellow selected tile inside the sky pack, applying a teal look to the beach video.",
       "tags": [
         "Media Editor",
         "Photo",
@@ -251,6 +289,8 @@
     {
       "id": "918gcqm6",
       "file": "20191027_030551000_iOS.png",
+      "title": "Video export progress overlay",
+      "description": "Full-screen preview with a black bottom panel reading Saving, a warning not to exit, progress bar and Cancel.",
       "tags": [
         "Home",
         "Banner",
@@ -262,6 +302,8 @@
     {
       "id": "3vs14sf1",
       "file": "20191027_030617000_iOS.png",
+      "title": "App rating prompt over share screen",
+      "description": "System star-rating dialog with Not Now on top of the dimmed post-export screen.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -274,6 +316,8 @@
     {
       "id": "dzjc2jvm",
       "file": "20191027_030619000_iOS.png",
+      "title": "Saved video share screen",
+      "description": "Post-export view with the watermarked clip, Create New and Join Pro pill buttons and social sharing icons below.",
       "tags": [
         "Home",
         "Hero Image",
@@ -287,6 +331,8 @@
     {
       "id": "wa5e9q0e",
       "file": "20191027_030623000_iOS.png",
+      "title": "Pro paywall with three price plans",
+      "description": "Photo header of a handstand above radio options for monthly, discounted yearly and one-time purchase, with a Continue trial button.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -299,6 +345,8 @@
     {
       "id": "0cqz8v9g",
       "file": "20191027_030636000_iOS.png",
+      "title": "Photo picker showing recent screenshots",
+      "description": "Select Photos screen with album tabs, a date pill and a three-column grid of app screenshots and beach stills.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -313,6 +361,8 @@
     {
       "id": "j2brw2cd",
       "file": "20191027_030648000_iOS.png",
+      "title": "Photo picker with long-page screenshots",
+      "description": "Select Photos grid on an older date, its columns filled with tall screenshots of a subscription plan page.",
       "tags": [
         "Browse & Discover",
         "Card",

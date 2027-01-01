@@ -14,6 +14,8 @@
     {
       "id": "j38105gq",
       "file": "Screen Shot 2018-02-19 at 6.52.39 PM.png",
+      "title": "Choose new business or join a team",
+      "description": "Welcome screen with two illustrated option cards for setting up a new business or joining an existing team.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -27,6 +29,8 @@
     {
       "id": "amndhte1",
       "file": "Screen Shot 2018-02-19 at 6.52.54 PM.png",
+      "title": "Scheduling tour intro with skip link",
+      "description": "Centered card before the product tour, with an illustration of two people arranging a shift board, an OK button and a link to skip to time and attendance.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -38,6 +42,8 @@
     {
       "id": "9dm62713",
       "file": "Screen Shot 2018-02-19 at 6.53.07 PM.png",
+      "title": "Tour slide for drag-and-drop shifts",
+      "description": "First of five carousel slides with a laptop shift illustration, headline about adding and changing shifts, arrow buttons, page dots and skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -52,6 +58,8 @@
     {
       "id": "50563msf",
       "file": "Screen Shot 2018-02-19 at 6.55.21 PM.png",
+      "title": "Tour slide for employee self-service",
+      "description": "Carousel slide with two people swapping a shift card, explaining that employees can set availability, request leave and swap shifts.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -63,6 +71,8 @@
     {
       "id": "wpg5stb2",
       "file": "Screen Shot 2018-02-19 at 6.55.27 PM.png",
+      "title": "Tour slide for automatic shift notifications",
+      "description": "Carousel slide with a hand holding a phone illustration, explaining email, SMS and push alerts when schedules are published or changed.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -74,6 +84,8 @@
     {
       "id": "zysakq10",
       "file": "Screen Shot 2018-02-19 at 6.55.34 PM.png",
+      "title": "Tour slide aligning schedules with sales",
+      "description": "Carousel slide with a tablet bar chart and weather icons, explaining staffing shifts by time of day, weekday and weather.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -87,6 +99,8 @@
     {
       "id": "1g1c5dhj",
       "file": "Screen Shot 2018-02-19 at 6.55.38 PM.png",
+      "title": "Tour slide on free setup and support",
+      "description": "Last of five carousel slides with an illustrated support agent wearing a headset, describing free first-schedule setup and round-the-clock help.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -100,6 +114,8 @@
     {
       "id": "ydrcysqw",
       "file": "Screen Shot 2018-02-19 at 6.55.45 PM.png",
+      "title": "Choose assisted or self-serve schedule setup",
+      "description": "Onboarding card offering to build the first schedule for the user via a large button, with a text link to configure it alone.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -110,6 +126,8 @@
     {
       "id": "zeevqynh",
       "file": "Screen Shot 2018-02-19 at 6.55.52 PM.png",
+      "title": "Business name and phone capture form",
+      "description": "Card asking for business name and contact number to notify when the schedule is ready, with a Let's Go button, demo link and support agent illustration.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -122,6 +140,8 @@
     {
       "id": "2j0jwzy3",
       "file": "Screen Shot 2018-02-19 at 6.59.07 PM.png",
+      "title": "Demo business template picker",
+      "description": "Card with six icon tiles of sample businesses such as burgers, shoes and medical, plus a Surprise Me option, to explore a demo.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -134,6 +154,8 @@
     {
       "id": "450y0r8b",
       "file": "Screen Shot 2018-02-19 at 6.59.18 PM.png",
+      "title": "Loading demo progress overlay",
+      "description": "Darkened full-screen overlay above the demo picker with a progress bar, Loading Demo label and a line about customer support.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -147,6 +169,8 @@
     {
       "id": "p7wecjt0",
       "file": "Screen Shot 2018-02-19 at 7.00.04 PM.png",
+      "title": "Scheduler welcome modal over weekly roster",
+      "description": "Dialog offering a walkthrough of scheduling a first shift, with OK and Skip buttons, over a dimmed employee-by-day shift grid with summary stats.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -159,6 +183,8 @@
     {
       "id": "9jra4jer",
       "file": "Screen Shot 2018-02-19 at 7.00.15 PM.png",
+      "title": "Coach mark highlighting week column headers",
+      "description": "Guided tour step spotlighting the day headers of a dimmed schedule, with a tooltip explaining week start and view options and a Got it button.",
       "tags": [
         "Schedule",
         "Dialog",
@@ -170,6 +196,8 @@
     {
       "id": "92set2j5",
       "file": "Screen Shot 2018-02-19 at 7.00.21 PM.png",
+      "title": "Coach mark highlighting staff list",
+      "description": "Tour tooltip pointing at the first employee row in a dimmed schedule, explaining that names on the left open details for viewing or editing.",
       "tags": [
         "Schedule",
         "Card",
@@ -183,6 +211,8 @@
     {
       "id": "zxv67r1h",
       "file": "Screen Shot 2018-02-19 at 7.00.29 PM.png",
+      "title": "Coach mark prompting first shift creation",
+      "description": "Tour tooltip pointing at a plus cell in the dimmed schedule, asking the user to click it to create a Monday shift.",
       "tags": [
         "Schedule",
         "Button",
@@ -194,6 +224,8 @@
     {
       "id": "3warxr69",
       "file": "Screen Shot 2018-02-19 at 7.00.39 PM.png",
+      "title": "Weekly shift schedule with sales stats",
+      "description": "Employee-by-day grid with colour-coded shift blocks, daily and weekly cost and sales summaries, sparklines, a Publish button and a status legend.",
       "tags": [
         "Schedule",
         "Card",
@@ -208,6 +240,8 @@
     {
       "id": "as9amnev",
       "file": "Screen Shot 2018-02-19 at 7.01.00 PM.png",
+      "title": "Schedule sort-by dropdown menu",
+      "description": "Weekly shift grid with the employee sort menu open, listing name, hours, cost, role, distance, tenure and leave options.",
       "tags": [
         "Schedule",
         "Dropdown Menu",
@@ -222,6 +256,8 @@
     {
       "id": "wz3smsyj",
       "file": "Screen Shot 2018-02-19 at 7.01.15 PM.png",
+      "title": "Day weather and notes popover",
+      "description": "Popover under a day header in the shift grid showing the forecast, holiday and time-off blocking checkboxes, a note field and availability.",
       "tags": [
         "Schedule",
         "Button",
@@ -236,6 +272,8 @@
     {
       "id": "bpx5f352",
       "file": "Screen Shot 2018-02-19 at 7.01.34 PM.png",
+      "title": "Sales chart hover tooltip in schedule",
+      "description": "Weekly shift grid with a tooltip over the day's sparkline giving time, shift count, wages, sales revenue and wage percentage.",
       "tags": [
         "Schedule",
         "Button",
@@ -250,6 +288,8 @@
     {
       "id": "s4f0fb65",
       "file": "Screen Shot 2018-02-19 at 7.01.51 PM.png",
+      "title": "Work area filter dropdown with search",
+      "description": "Shift schedule with the company selector open, showing a search field and work areas such as manager, kitchen and bar.",
       "tags": [
         "Dashboard",
         "Segmented Control",
@@ -264,6 +304,8 @@
     {
       "id": "9n3n3amn",
       "file": "Screen Shot 2018-02-19 at 7.01.59 PM.png",
+      "title": "Week date picker over schedule",
+      "description": "Calendar dropdown with the current week highlighted and a Jump to Current Week button, opened above the shift grid.",
       "tags": [
         "Schedule",
         "Button",
@@ -277,6 +319,8 @@
     {
       "id": "hsjky537",
       "file": "Screen Shot 2018-02-19 at 7.02.06 PM.png",
+      "title": "Schedule view mode dropdown",
+      "description": "View menu open over the shift grid, grouped into view by area and view by employee with day, week, multi-week and month options.",
       "tags": [
         "Schedule",
         "Dropdown Menu",
@@ -288,6 +332,8 @@
     {
       "id": "qxvx556k",
       "file": "Screen Shot 2018-02-19 at 7.02.13 PM.png",
+      "title": "Copy shifts and templates menu",
+      "description": "Shift schedule with the split-button menu open offering copy shifts, import shifts, save template and load template.",
       "tags": [
         "Schedule",
         "Button",
@@ -302,6 +348,8 @@
     {
       "id": "sx0aep8n",
       "file": "Screen Shot 2018-02-19 at 7.02.26 PM.png",
+      "title": "Weekly schedule with stats hidden",
+      "description": "Shift grid without the sales summary band, so all employee rows fit, ending in an Add New Employee link.",
       "tags": [
         "Schedule",
         "Table",
@@ -316,6 +364,8 @@
     {
       "id": "76d8bdez",
       "file": "Screen Shot 2018-02-19 at 7.02.33 PM.png",
+      "title": "Schedule export options menu",
+      "description": "Export dropdown open over the shift grid with print by employee, Excel print, CSV download and calendar sync.",
       "tags": [
         "Schedule",
         "Button",
@@ -328,6 +378,8 @@
     {
       "id": "hzxb2v1q",
       "file": "Screen Shot 2018-02-19 at 7.02.39 PM.png",
+      "title": "Schedule bulk options menu",
+      "description": "Options dropdown over the shift grid listing remove employees, delete shifts, bulk update, sales budget and auto-fill empty shifts.",
       "tags": [
         "Schedule",
         "Button",
@@ -342,6 +394,8 @@
     {
       "id": "bs4mxa5p",
       "file": "Screen Shot 2018-02-19 at 7.02.45 PM.png",
+      "title": "Publish schedule wizard choosing publish type",
+      "description": "Step one of a three-step modal with radio choices to publish only updated shifts or all shifts, and a Next Step button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -355,6 +409,8 @@
     {
       "id": "fkx8pm5n",
       "file": "Screen Shot 2018-02-19 at 7.03.01 PM.png",
+      "title": "Publish schedule wizard selecting work areas",
+      "description": "Step two of the publish modal with checked work areas, select all, none or inverse links, and Back and Next Step buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -368,6 +424,8 @@
     {
       "id": "bztdr0rn",
       "file": "Screen Shot 2018-02-19 at 7.03.15 PM.png",
+      "title": "Publish schedule wizard notification options",
+      "description": "Step three with radio options for SMS, email and push notifications or none, no notifications selected, and a Publish button.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -382,6 +440,8 @@
     {
       "id": "ntck4zvj",
       "file": "Screen Shot 2018-02-19 at 7.03.22 PM.png",
+      "title": "Shifts published success modal",
+      "description": "Confirmation dialog congratulating on the first published schedule, noting published shifts now show green, with a Done button.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -393,6 +453,8 @@
     {
       "id": "sc6r8znm",
       "file": "Screen Shot 2018-02-19 at 7.03.30 PM.png",
+      "title": "Weekly schedule with all shifts published",
+      "description": "Employee-by-day grid where every shift block is green, with an All Shifts Published button replacing Publish and an Add New Employee row.",
       "tags": [
         "Schedule",
         "Button",
@@ -407,6 +469,8 @@
     {
       "id": "fwbk2885",
       "file": "Screen Shot 2018-02-19 at 7.03.37 PM.png",
+      "title": "Add employee slide-over with name only",
+      "description": "Right-side drawer over the dimmed schedule asking for first and last name, with an expander for additional information and Save Details.",
       "tags": [
         "Signup",
         "Button",
@@ -419,6 +483,8 @@
     {
       "id": "yeemaqnt",
       "file": "Screen Shot 2018-02-19 at 7.03.53 PM.png",
+      "title": "Add employee drawer with job details expanded",
+      "description": "Slide-over form with name, contact, access level, workplace, stress profile, training and pay rate fields under a collapse control.",
       "tags": [
         "Add & Create",
         "Text Field",
@@ -431,6 +497,8 @@
     {
       "id": "dk7xmc0g",
       "file": "Screen Shot 2018-02-19 at 7.04.01 PM.png",
+      "title": "Add employee pay rates and address fields",
+      "description": "Scrolled employee drawer showing hourly and overtime rates, gender, birth and hire dates, home address and emergency contact.",
       "tags": [
         "Add & Create",
         "Button",
@@ -444,6 +512,8 @@
     {
       "id": "bgtfxb7r",
       "file": "Screen Shot 2018-02-19 at 7.04.17 PM.png",
+      "title": "Employee quick profile side panel",
+      "description": "Drawer over the schedule with avatar, links to set contact details, a Start Unscheduled Shift button and task, message and journal actions.",
       "tags": [
         "Schedule",
         "Button",
@@ -458,6 +528,8 @@
     {
       "id": "vh031ph7",
       "file": "Screen Shot 2018-02-19 at 7.04.27 PM.png",
+      "title": "Assign task form in employee drawer",
+      "description": "Employee side panel with an empty task form for title, optional due date and notes, Save Task disabled.",
       "tags": [
         "Schedule",
         "Button",
@@ -472,6 +544,8 @@
     {
       "id": "rwh558k8",
       "file": "Screen Shot 2018-02-19 at 7.04.39 PM.png",
+      "title": "Assign task form filled in",
+      "description": "Employee side panel with a task title typed, optional due date and notes blank, and Save Task now enabled.",
       "tags": [
         "Schedule",
         "Button",
@@ -486,6 +560,8 @@
     {
       "id": "t0jy52e7",
       "file": "Screen Shot 2018-02-19 at 7.04.46 PM.png",
+      "title": "Create post modal with read confirmation",
+      "description": "Message composer dialog with a recipient chip, text box, media attachment button, a confirmation toggle set off and a Post button.",
       "tags": [
         "Post Detail",
         "Text Field",
@@ -499,6 +575,8 @@
     {
       "id": "cmw5n3hk",
       "file": "Screen Shot 2018-02-19 at 7.05.06 PM.png",
+      "title": "News feed messaging tutorial prompt",
+      "description": "Modal offering to show how to message the team, with phone illustration, start and skip buttons, over a darkened news feed and drawer.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -512,6 +590,8 @@
     {
       "id": "5kj3qym9",
       "file": "Screen Shot 2018-02-19 at 7.05.45 PM.png",
+      "title": "Write journal entry about an employee",
+      "description": "Employee drawer with journal text area, performance rating select and disabled Save Journal, while a row context menu is open on the schedule.",
       "tags": [
         "Schedule",
         "Button",
@@ -525,6 +605,8 @@
     {
       "id": "4tsw7e0c",
       "file": "Screen Shot 2018-02-19 at 7.06.11 PM.png",
+      "title": "Shift cell hover with edit and add",
+      "description": "Published weekly schedule with one shift cell turned solid green on hover, showing Edit Shift and plus buttons.",
       "tags": [
         "Schedule",
         "Table",
@@ -539,6 +621,8 @@
     {
       "id": "cx6h0z4h",
       "file": "Screen Shot 2018-02-19 at 7.06.15 PM.png",
+      "title": "Open shift row hover add control",
+      "description": "Published weekly schedule with an Add Shift label appearing in an empty cell of the open shifts row.",
       "tags": [
         "Schedule",
         "Table",
@@ -553,6 +637,8 @@
     {
       "id": "nwrzrpqs",
       "file": "Screen Shot 2018-02-19 at 7.06.28 PM.png",
+      "title": "New shift modal for an assigned employee",
+      "description": "Shift dialog over the schedule with weekly hours and cost strip, employee and area selects, start, finish and break fields, note and Save.",
       "tags": [
         "Schedule",
         "Button",
@@ -567,6 +653,8 @@
     {
       "id": "g0encsa3",
       "file": "Screen Shot 2018-02-19 at 7.06.35 PM.png",
+      "title": "Shift overlap warning dialog",
+      "description": "Small alert over a darkened schedule saying the employee already works during that time, with an Ok button.",
       "tags": [
         "Schedule",
         "Dialog",
@@ -578,6 +666,8 @@
     {
       "id": "tenvrqz4",
       "file": "Screen Shot 2018-02-19 at 7.06.44 PM.png",
+      "title": "New open shift modal",
+      "description": "Shift dialog assigned to Open Shift with a pink open status tag, area and time fields and a Save button.",
       "tags": [
         "Schedule",
         "Button",
@@ -592,6 +682,8 @@
     {
       "id": "qaxvab65",
       "file": "Screen Shot 2018-02-19 at 7.06.51 PM.png",
+      "title": "Shift assignee dropdown with search",
+      "description": "New shift dialog with the who-is-working list open, offering add employee, empty shift, open shift and staff with their hours.",
       "tags": [
         "Schedule",
         "Button",
@@ -605,6 +697,8 @@
     {
       "id": "zvk0gzpk",
       "file": "Screen Shot 2018-02-19 at 7.07.01 PM.png",
+      "title": "Shift work area dropdown",
+      "description": "New shift dialog with the area picker expanded, showing search, Add a New Area and four areas.",
       "tags": [
         "Schedule",
         "Dropdown Menu",
@@ -619,6 +713,8 @@
     {
       "id": "mee03573",
       "file": "Screen Shot 2018-02-19 at 7.07.21 PM.png",
+      "title": "Shift start time dropdown list",
+      "description": "New shift dialog with a list of start times in 15-minute steps open below the Start field.",
       "tags": [
         "Schedule",
         "Date Picker",
@@ -633,6 +729,8 @@
     {
       "id": "th1vps68",
       "file": "Screen Shot 2018-02-19 at 7.07.35 PM.png",
+      "title": "Shift break length dropdown",
+      "description": "New shift dialog with a native list of break minutes in 15-minute steps and an add new option, 30 checked.",
       "tags": [
         "Schedule",
         "Dropdown Menu",
@@ -647,6 +745,8 @@
     {
       "id": "13pgvtcp",
       "file": "Screen Shot 2018-02-19 at 7.08.16 PM.png",
+      "title": "Schedule with new unpublished open shift",
+      "description": "Grid showing a blue open shift in the top row, a Publish 1 Shift button and a hovered cell with Edit Shift controls.",
       "tags": [
         "Schedule",
         "Table",
@@ -661,6 +761,8 @@
     {
       "id": "zq54kffg",
       "file": "Screen Shot 2018-02-19 at 7.08.28 PM.png",
+      "title": "Timesheet approval tutorial prompt",
+      "description": "Modal with a checkmark illustration offering to show how to review and approve timesheets, over a dimmed timesheet detail page.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dialog",
@@ -673,6 +775,8 @@
     {
       "id": "khdab2kr",
       "file": "Screen Shot 2018-02-19 at 7.08.35 PM.png",
+      "title": "Timesheet coach mark for location filter",
+      "description": "Tour tooltip pointing at the location select on a dimmed timesheet page with employee list, approval panel and map.",
       "tags": [
         "Select",
         "Dropdown Menu",
@@ -684,6 +788,8 @@
     {
       "id": "wr71ktfb",
       "file": "Screen Shot 2018-02-19 at 7.08.41 PM.png",
+      "title": "Timesheet coach mark for date range",
+      "description": "Tour tooltip pointing at the pay-period date picker, advising to choose the payroll period.",
       "tags": [
         "Action Option",
         "Date Picker",
@@ -697,6 +803,8 @@
     {
       "id": "1xagxbh1",
       "file": "Screen Shot 2018-02-19 at 7.08.47 PM.png",
+      "title": "Timesheet coach mark for employee column",
+      "description": "Tour tooltip pointing at the left column search, explaining that everyone with logged time is listed there.",
       "tags": [
         "Select",
         "Dialog",
@@ -708,6 +816,8 @@
     {
       "id": "088c4yfd",
       "file": "Screen Shot 2018-02-19 at 7.08.52 PM.png",
+      "title": "Timesheet coach mark for timesheet list",
+      "description": "Tour step spotlighting the table of an employee's timesheets with a tooltip and Got it button, the rest dimmed.",
       "tags": [
         "Action Option",
         "Button",
@@ -720,6 +830,8 @@
     {
       "id": "3tterzrq",
       "file": "Screen Shot 2018-02-19 at 7.08.58 PM.png",
+      "title": "Timesheet coach mark for detail panel",
+      "description": "Tour step spotlighting the timesheet form, approval box and map with a tooltip saying details are here.",
       "tags": [
         "Timeline & History",
         "Banner",
@@ -733,6 +845,8 @@
     {
       "id": "n0cs4bdw",
       "file": "Screen Shot 2018-02-19 at 7.09.22 PM.png",
+      "title": "Pending timesheet detail with shift map",
+      "description": "Master-detail timesheet page with employee list, row table, form for date, area and times, journal, Approve button and a location map.",
       "tags": [
         "Timeline & History",
         "Button",
@@ -747,6 +861,8 @@
     {
       "id": "wz9d2116",
       "file": "Screen Shot 2018-02-19 at 7.09.31 PM.png",
+      "title": "Timesheet approve button dropdown",
+      "description": "Timesheet detail with the green Approve menu open offering approve or set in progress.",
       "tags": [
         "Timeline & History",
         "Dropdown Menu",
@@ -761,6 +877,8 @@
     {
       "id": "2gcfmhfr",
       "file": "Screen Shot 2018-02-19 at 7.09.48 PM.png",
+      "title": "Add unrostered timesheet dialog",
+      "description": "Modal explaining timesheets for unscheduled work, with an employee select, date of shift field and Add Time Sheet button.",
       "tags": [
         "Signup",
         "Dialog",
@@ -772,6 +890,8 @@
     {
       "id": "gra5vc47",
       "file": "Screen Shot 2018-02-19 at 7.09.57 PM.png",
+      "title": "Unrostered timesheet date picker",
+      "description": "The unrostered timesheet modal with a month calendar open below the shift date field, future days greyed out.",
       "tags": [
         "Signup",
         "Date Picker",
@@ -784,6 +904,8 @@
     {
       "id": "j85ktzj5",
       "file": "Screen Shot 2018-02-19 at 7.11.33 PM.png",
+      "title": "Approved timesheet summary with warnings",
+      "description": "Timesheet detail showing a read-only summary with warning icons, time and pay approval badges with unapprove buttons, and a map.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -798,6 +920,8 @@
     {
       "id": "nw5h8xrq",
       "file": "Screen Shot 2018-02-19 at 7.11.48 PM.png",
+      "title": "Reports dashboard with summary widgets",
+      "description": "Card grid of reports: employee detail counts, empty journal usage, empty saved reports and a rostered hours versus sales chart.",
       "tags": [
         "Dashboard",
         "Card",
@@ -812,6 +936,8 @@
     {
       "id": "m0q9t4y7",
       "file": "Screen Shot 2018-02-19 at 7.11.57 PM.png",
+      "title": "Reports dashboard time off and map cards",
+      "description": "Lower part of the reports grid with a combo bar and line chart, leave and scheduled counts, and a map of timesheet locations.",
       "tags": [
         "Dashboard",
         "Button",
@@ -825,6 +951,8 @@
     {
       "id": "rh57ca93",
       "file": "Screen Shot 2018-02-19 at 7.12.17 PM.png",
+      "title": "Employee details data quality report",
+      "description": "Report with radio filters for birthdays, tenure, contacts and activity over a plain table of staff names and locations with empty birthday columns.",
       "tags": [
         "Dashboard",
         "Table",
@@ -837,6 +965,8 @@
     {
       "id": "mp45k45z",
       "file": "Screen Shot 2018-02-19 at 7.12.27 PM.png",
+      "title": "Schedule versus timesheet versus sales report",
+      "description": "Report with a daily line chart above a table grouped by work area, showing scheduled and worked hours, costs, variance and sales.",
       "tags": [
         "Dashboard",
         "Table",
@@ -851,6 +981,8 @@
     {
       "id": "vrgz08a0",
       "file": "Screen Shot 2018-02-19 at 7.12.38 PM.png",
+      "title": "People directory with team status sidebar",
+      "description": "Staff list with getting-started banner, filter and search, rows with View and Options buttons, and a sidebar of late and on-shift people.",
       "tags": [
         "Account Setup",
         "Button",
@@ -865,6 +997,8 @@
     {
       "id": "ee6ft7fx",
       "file": "Screen Shot 2018-02-19 at 7.12.51 PM.png",
+      "title": "Add people dropdown on staff list",
+      "description": "People page with the Add People menu open for single, multiple, CSV and leave balance imports.",
       "tags": [
         "Account Setup",
         "Button",
@@ -878,6 +1012,8 @@
     {
       "id": "k688zpwc",
       "file": "Screen Shot 2018-02-19 at 7.12.57 PM.png",
+      "title": "Locations page with edit settings button",
+      "description": "Locations list with getting-started map banner, search, view toggles, one location row with Edit Settings, and the teams sidebar.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -892,6 +1028,8 @@
     {
       "id": "bhr45n5a",
       "file": "Screen Shot 2018-02-19 at 7.13.02 PM.png",
+      "title": "Tasks page with no task groups",
+      "description": "Daily tasks view with date and location controls, my and assigned task rows, and an empty state offering industry templates.",
       "tags": [
         "Home",
         "Tab",
@@ -906,6 +1044,8 @@
     {
       "id": "4pvjb24f",
       "file": "Screen Shot 2018-02-19 at 7.13.10 PM.png",
+      "title": "My tasks modal with one item",
+      "description": "Dialog listing a single unchecked stocktake task with assignee avatar and an Add Task button, over the dimmed Tasks page.",
       "tags": [
         "Add & Create",
         "Button",
@@ -918,6 +1058,8 @@
     {
       "id": "1790yevx",
       "file": "Screen Shot 2018-02-19 at 7.13.18 PM.png",
+      "title": "Add task group from templates",
+      "description": "Modal on the templates tab with search and checklist templates each offering Preview, Save disabled.",
       "tags": [
         "Action Option",
         "Button",
@@ -931,6 +1073,8 @@
     {
       "id": "1p7d3x3e",
       "file": "Screen Shot 2018-02-19 at 7.13.26 PM.png",
+      "title": "New task group checklist builder",
+      "description": "Modal with group name, area select, a list of cleaning tasks, Add task, repeat and available-after settings and Save.",
       "tags": [
         "Add & Create",
         "Text Field",
@@ -944,6 +1088,8 @@
     {
       "id": "qspzjwss",
       "file": "Screen Shot 2018-02-19 at 7.14.24 PM.png",
+      "title": "News feed with posts and attachments",
+      "description": "Feed with filter sidebar, a post with comment box and confirmation count, and a second post with photo and PDF attachments.",
       "tags": [
         "News Feed",
         "Banner",
@@ -958,6 +1104,8 @@
     {
       "id": "7neqf6ye",
       "file": "Screen Shot 2018-02-19 at 7.14.33 PM.png",
+      "title": "Manager dashboard with attention widgets",
+      "description": "Me tab with profile card and Start Shift, banner, needs attention and needs approval cards, a team illustration card and calendar heading.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -972,6 +1120,8 @@
     {
       "id": "e2ychf01",
       "file": "Screen Shot 2018-02-19 at 7.14.41 PM.png",
+      "title": "Week calendar showing who is scheduled",
+      "description": "Scrolled dashboard with seven day columns marked unscheduled or unpublished, each listing avatars of people working that day.",
       "tags": [
         "Home",
         "Button",
@@ -986,6 +1136,8 @@
     {
       "id": "4vy4m3bf",
       "file": "Screen Shot 2018-02-19 at 7.15.01 PM.png",
+      "title": "Start unscheduled shift area prompt",
+      "description": "Small modal with an empty area select and Cancel and Start Shift buttons over the dimmed dashboard.",
       "tags": [
         "Action Option",
         "Dialog",
@@ -998,6 +1150,8 @@
     {
       "id": "26gc770n",
       "file": "Screen Shot 2018-02-19 at 7.15.07 PM.png",
+      "title": "Start unscheduled shift with area chosen",
+      "description": "Start shift dialog with a bar area selected, ready to confirm, over the dimmed dashboard.",
       "tags": [
         "Action Option",
         "Dropdown Menu",
@@ -1009,6 +1163,8 @@
     {
       "id": "2n962nz3",
       "file": "Screen Shot 2018-02-19 at 7.15.14 PM.png",
+      "title": "Dashboard while clocked in on shift",
+      "description": "Profile card showing On Shift status with start time, Start Break, End Shift and Update buttons beside the dashboard widgets.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -1023,6 +1179,8 @@
     {
       "id": "h6x5dgd2",
       "file": "Screen Shot 2018-02-19 at 7.15.24 PM.png",
+      "title": "Own profile panel with leave and timesheets",
+      "description": "Right drawer over the dashboard with contact links, calendar sync, unavailability, a declined leave request and an in-progress timesheet.",
       "tags": [
         "Dashboard",
         "Button",
@@ -1037,6 +1195,8 @@
     {
       "id": "qzjjv3te",
       "file": "Screen Shot 2018-02-19 at 7.15.33 PM.png",
+      "title": "Admin profile with business trial card",
+      "description": "Account page with profile completion bar and a business card showing a trial subscribe button, settings, people avatars and View.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -1050,6 +1210,8 @@
     {
       "id": "tf101vwy",
       "file": "Screen Shot 2018-02-19 at 7.15.48 PM.png",
+      "title": "Global settings general tab",
+      "description": "Modal with business name, time, date and locale format selects, and on and off toggles for SMS and leave balances.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -1064,6 +1226,8 @@
     {
       "id": "pdqh69be",
       "file": "Screen Shot 2018-02-19 at 7.15.54 PM.png",
+      "title": "Branding settings with logo upload and colours",
+      "description": "Settings modal with a logo drop zone, current and preview logo, theme colour swatches, hex code field and Apply Changes.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -1078,6 +1242,8 @@
     {
       "id": "8f0se4zg",
       "file": "Screen Shot 2018-02-19 at 7.16.00 PM.png",
+      "title": "Global settings misc tab",
+      "description": "Nearly empty settings tab containing a single link to timesheet custom fields and an Apply Changes button.",
       "tags": [
         "Settings & Preferences",
         "Tab",
@@ -1089,6 +1255,8 @@
     {
       "id": "rtcxqrnz",
       "file": "Screen Shot 2018-02-19 at 7.16.05 PM.png",
+      "title": "Custom field definition form",
+      "description": "Large modal with system select, field and API name, default, type, mandatory and unique checkboxes and help text.",
       "tags": [
         "Settings & Preferences",
         "Select",

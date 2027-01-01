@@ -14,6 +14,8 @@
     {
       "id": "zxzymkx4",
       "file": "Screen Shot 2021-12-16 at 9.15.25 PM.png",
+      "title": "Become an expert application modal",
+      "description": "Two-column modal with a headline and benefit list on the left and a contact form with CV upload and consent checkboxes on the right.",
       "tags": [
         "Signup",
         "Button",
@@ -28,6 +30,8 @@
     {
       "id": "88cwzc60",
       "file": "Screen Shot 2021-12-16 at 9.16.26 PM.png",
+      "title": "Expertise step with empty tag field",
+      "description": "Second of three modal steps with a skills tag input, a summary description box and a Next Step button, all empty.",
       "tags": [
         "Signup",
         "Text Field",
@@ -39,6 +43,8 @@
     {
       "id": "vbfe4e9f",
       "file": "Screen Shot 2021-12-16 at 9.16.33 PM.png",
+      "title": "Skill tag autocomplete suggestion list",
+      "description": "Expertise step with a typed term in the tag field and a plain list of matching skills dropping below it.",
       "tags": [
         "Signup",
         "Dropdown Menu",
@@ -50,6 +56,8 @@
     {
       "id": "c614r7bq",
       "file": "Screen Shot 2021-12-16 at 9.16.39 PM.png",
+      "title": "Expertise step with one skill tag added",
+      "description": "Step two showing a removable skill chip above the tag field, beside an empty summary description box.",
       "tags": [
         "Signup",
         "Text Field",
@@ -61,6 +69,8 @@
     {
       "id": "bwn30s42",
       "file": "Screen Shot 2021-12-16 at 9.16.43 PM.png",
+      "title": "Expert profile details final step, empty",
+      "description": "Final modal step with dropdowns for nationality and industry, rate fields, professional experience and education rows with add buttons.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -74,6 +84,8 @@
     {
       "id": "389cwy41",
       "file": "Screen Shot 2021-12-16 at 9.17.58 PM.png",
+      "title": "Filled profile step with added experience",
+      "description": "Final step completed with country, experience and rates, one work history entry with a red remove button and a second blank entry.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -87,6 +99,8 @@
     {
       "id": "erycxj95",
       "file": "Screen Shot 2021-12-16 at 9.18.15 PM.png",
+      "title": "Thank you page after expert request",
+      "description": "Confirmation page with a logo mark beside a thank-you heading and short message, top navigation and a blue gradient footer.",
       "tags": [
         "Acknowledgement & Success",
         "Text Field",
@@ -99,6 +113,8 @@
     {
       "id": "3rq2vjmh",
       "file": "Screen Shot 2021-12-16 at 9.19.11 PM.png",
+      "title": "Confirm email modal after signup",
+      "description": "Small modal saying a confirmation email was sent, with resend options, over a dimmed photographic landing hero.",
       "tags": [
         "Verification",
         "Button",
@@ -111,6 +127,8 @@
     {
       "id": "pdt95dee",
       "file": "Screen Shot 2021-12-16 at 9.19.21 PM.png",
+      "title": "Signup modal over photographic landing hero",
+      "description": "Registration popup with name, email and password fields, a green Continue button and terms links, over a dimmed homepage.",
       "tags": [
         "Signup",
         "Button",
@@ -124,6 +142,8 @@
     {
       "id": "29rk89bn",
       "file": "Screen Shot 2021-12-16 at 9.19.32 PM.png",
+      "title": "Advice marketplace homepage hero with expert",
+      "description": "Landing page with a full-width portrait photo, large startup advice headline, featured expert tags and a Find Your Expert button.",
       "tags": [
         "Home",
         "Hero Image",
@@ -138,6 +158,8 @@
     {
       "id": "82thn90c",
       "file": "Screen Shot 2021-12-16 at 9.19.38 PM.png",
+      "title": "Expert category grid with featured listings",
+      "description": "Browse page with eight icon categories above a list of featured expert offers showing per-minute price, rating and Request a Call.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -152,6 +174,8 @@
     {
       "id": "cbqpc1t3",
       "file": "Screen Shot 2021-12-16 at 9.19.52 PM.png",
+      "title": "Software development category expert listings",
+      "description": "Category page with subtopic links, filter tabs and sort, above expert listings with thumbnails, rates and call buttons.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -166,6 +190,8 @@
     {
       "id": "75yf6acm",
       "file": "Screen Shot 2021-12-16 at 9.19.58 PM.png",
+      "title": "Expert listing detail with call pricing",
+      "description": "Service page with a large title image and description, and a right column with rate, Request a Call, save button and expert card.",
       "tags": [
         "Product Detail",
         "Hero Image",
@@ -180,6 +206,8 @@
     {
       "id": "jscjn2ep",
       "file": "Screen Shot 2021-12-16 at 9.20.08 PM.png",
+      "title": "Listing page related topics and reviews",
+      "description": "Scrolled listing showing topic tags and a review list with avatars, comment bubbles and dates.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -192,6 +220,8 @@
     {
       "id": "6tpxpqj6",
       "file": "Screen Shot 2021-12-16 at 9.20.21 PM.png",
+      "title": "Call booking form, details and times",
+      "description": "Numbered booking steps for a message, call length, contact fields and three proposed time slots, with the expert summary at right.",
       "tags": [
         "Signup",
         "Text Field",
@@ -206,6 +236,8 @@
     {
       "id": "tscv5376",
       "file": "Screen Shot 2021-12-16 at 9.20.27 PM.png",
+      "title": "Call booking payment and billing steps",
+      "description": "Lower part of the booking form with credit card fields, billing address table and a green Book Now button.",
       "tags": [
         "Checkout",
         "Text Field",
@@ -217,6 +249,8 @@
     {
       "id": "q9kd1mea",
       "file": "Screen Shot 2021-12-16 at 9.20.36 PM.png",
+      "title": "Expert profile with areas of expertise",
+      "description": "Profile page with photo and bio, a rate and action card, call and review counts, skill tags and a list of service offers.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -231,6 +265,8 @@
     {
       "id": "esr3frvx",
       "file": "Screen Shot 2021-12-16 at 9.20.54 PM.png",
+      "title": "Expert's answered questions with search",
+      "description": "Profile section listing answered questions as blue headings with the expert's replies, upvote links and talk buttons.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -245,6 +281,8 @@
     {
       "id": "qckaa7wr",
       "file": "Screen Shot 2021-12-16 at 9.21.07 PM.png",
+      "title": "Question detail page with answers",
+      "description": "Q&A page with the question summary and share links on top, answers on the left and related questions on the right.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -259,6 +297,8 @@
     {
       "id": "93ngbk81",
       "file": "Screen Shot 2021-12-16 at 9.21.22 PM.png",
+      "title": "Search results on the experts tab",
+      "description": "Expert search results with photos, short bios, skill tags, highlighted match term, rates and Request a Call buttons.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -273,6 +313,8 @@
     {
       "id": "d218dvk2",
       "file": "Screen Shot 2021-12-16 at 9.21.29 PM.png",
+      "title": "Search results on the listings tab",
+      "description": "Same search switched to service listings, with thumbnails, filter tabs, per-minute prices and call buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -287,6 +329,8 @@
     {
       "id": "721wpmj8",
       "file": "Screen Shot 2021-12-16 at 9.21.46 PM.png",
+      "title": "User dashboard with recent activity feed",
+      "description": "Dashboard header with call request and inbox counters above a timeline of reviews and answers, and an empty popular answers column.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -301,6 +345,8 @@
     {
       "id": "rvpwmndq",
       "file": "Screen Shot 2021-12-16 at 9.21.54 PM.png",
+      "title": "Empty active calls tab",
+      "description": "Calls page on the Active tab with a centred no-calls-pending-approval message and a how-to link.",
       "tags": [
         "Dashboard",
         "Button",
@@ -313,6 +359,8 @@
     {
       "id": "s97qsyn6",
       "file": "Screen Shot 2021-12-16 at 9.21.57 PM.png",
+      "title": "Empty call history tab",
+      "description": "Calls page on the History tab saying no completed calls yet, with links to featured experts and search.",
       "tags": [
         "Dashboard",
         "Button",
@@ -327,6 +375,8 @@
     {
       "id": "n3j8wfy6",
       "file": "Screen Shot 2021-12-16 at 9.22.09 PM.png",
+      "title": "Latest answers feed with question search",
+      "description": "Answers page listing recent questions with answer previews, a search box sidebar and an Ask a Question link.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -341,6 +391,8 @@
     {
       "id": "6m62jhg8",
       "file": "Screen Shot 2021-12-16 at 9.22.16 PM.png",
+      "title": "Account hub with profile and settings links",
+      "description": "Account page with avatar header and View Profile button over a three-row list for editing profile, settings and support.",
       "tags": [
         "My Account & Profile",
         "Button",
@@ -354,6 +406,8 @@
     {
       "id": "71apmgp0",
       "file": "Screen Shot 2021-12-16 at 9.22.25 PM.png",
+      "title": "Inbox with no unread messages",
+      "description": "Inbox on the Unread tab with a centred empty message explaining how to contact experts.",
       "tags": [
         "Browse & Discover",
         "Banner",
@@ -368,6 +422,8 @@
     {
       "id": "mn51rptv",
       "file": "Screen Shot 2021-12-16 at 9.22.32 PM.png",
+      "title": "Edit profile menu with expert application",
+      "description": "Edit Profile page listing four profile sections as chevron rows, with a side box inviting the user to apply as an expert.",
       "tags": [
         "Account Setup",
         "Button",
@@ -380,6 +436,8 @@
     {
       "id": "0x25brn4",
       "file": "Screen Shot 2021-12-16 at 9.22.39 PM.png",
+      "title": "Account settings and payments menu",
+      "description": "Settings page with two chevron lists for preferences and payment details, and a red Delete Account link.",
       "tags": [
         "Settings & Preferences",
         "Button",

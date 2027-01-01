@@ -14,6 +14,8 @@
     {
       "id": "f11qarv7",
       "file": "1.png",
+      "title": "Browser new tab with suggested prompts",
+      "description": "Blank browser window with a centred search-or-ask box listing example questions, an add tabs or files control and a mic.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -27,6 +29,8 @@
     {
       "id": "enbyxkzz",
       "file": "10.png",
+      "title": "AI chat answer corrected with a screenshot",
+      "description": "Full-page chat in a browser where the user disputes a job listing answer, attaches an image and the assistant revises its reply.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -40,6 +44,8 @@
     {
       "id": "1d62ztfy",
       "file": "11.png",
+      "title": "Address bar autocomplete with chat or search",
+      "description": "Centred new tab box with a typed question and suggestions split between chat and web search, the chat row highlighted.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -51,6 +57,8 @@
     {
       "id": "y6pwzwa3",
       "file": "12.png",
+      "title": "AI sidebar answering about a playing video",
+      "description": "Browser split between a video interview with captions and an assistant panel giving a timestamped judgement of the speaker.",
       "tags": [
         "Video Player",
         "Avatar",
@@ -65,6 +73,8 @@
     {
       "id": "f3m3tjfb",
       "file": "13.png",
+      "title": "Split view docs with AI replace suggestion",
+      "description": "Two documents side by side in one tab with an assistant sidebar offering a list to copy and a Replace button.",
       "tags": [
         "Home",
         "Text Field"
@@ -74,6 +84,8 @@
     {
       "id": "bz2149ge",
       "file": "14.png",
+      "title": "AI list inserted into a shared document",
+      "description": "Split-view documents where the assistant's component list now appears in the left doc, with an Insert button in the sidebar.",
       "tags": [
         "Home",
         "Tab",
@@ -88,6 +100,8 @@
     {
       "id": "753qyfb7",
       "file": "2.png",
+      "title": "Video page with AI sidebar suggestions",
+      "description": "Video player beside an empty assistant panel offering chips to summarise, outline topics or show timestamps.",
       "tags": [
         "Video Player",
         "Button",
@@ -102,6 +116,8 @@
     {
       "id": "amsqnwdk",
       "file": "4.png",
+      "title": "AI sidebar outline of video topics",
+      "description": "Paused video next to a panel with a numbered, timestamped outline of the topics covered.",
       "tags": [
         "Video Player",
         "Button",
@@ -116,6 +132,8 @@
     {
       "id": "25kabm9m",
       "file": "5.png",
+      "title": "AI answer with diagrams and comparison list",
+      "description": "Full-page chat reply comparing DNA and RNA, with two illustration cards, headed bullet lists and a follow-up input.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -130,6 +148,8 @@
     {
       "id": "gsgtd83e",
       "file": "6.png",
+      "title": "Attach tabs or files picker menu",
+      "description": "New tab prompt box with a small menu listing open tabs, a search field and upload from computer.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -142,6 +162,8 @@
     {
       "id": "twev6g98",
       "file": "7.png",
+      "title": "At-mention browsing history autocomplete",
+      "description": "Prompt box with a typed domain mention and a dropdown of matching history entries, the first highlighted.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -155,6 +177,8 @@
     {
       "id": "xc1bnmbg",
       "file": "8.png",
+      "title": "Prompt with attached page as context",
+      "description": "New tab box holding a question with an inline page mention and attachment chip, and a Chat button.",
       "tags": [
         "Chat Bot",
         "Button",
@@ -167,6 +191,8 @@
     {
       "id": "zfsjfmb0",
       "file": "9.png",
+      "title": "AI chat answer citing a read page",
+      "description": "Full-page chat showing the attached page chip, a read-source line, a headline answer with a link and follow-up input.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -181,6 +207,8 @@
     {
       "id": "4jwrashy",
       "file": "Screenshot 2025-05-14 at 3.25.07 PM.png",
+      "title": "AI personalisation popover beside a document",
+      "description": "Document with assistant sidebar and an open popover of three text fields for influences, helpful context and writing style.",
       "tags": [
         "Note Detail",
         "Text Field",

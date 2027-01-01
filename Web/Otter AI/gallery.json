@@ -14,6 +14,8 @@
     {
       "id": "kjxmxqt2",
       "file": "Screen Shot 2019-11-03 at 8.06.59 PM.png",
+      "title": "Browser microphone permission prompt",
+      "description": "Conversations page with a navy sidebar and a browser popup asking to use the microphone, next to Start recording and import links.",
       "tags": [
         "Home",
         "Button",
@@ -25,6 +27,8 @@
     {
       "id": "qrgdapa0",
       "file": "Screen Shot 2019-11-03 at 8.07.17 PM.png",
+      "title": "Recording tutorial with suggested phrases",
+      "description": "Live recording screen with a say a few words coach card offering sentence starters, plus pause and stop buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -37,6 +41,8 @@
     {
       "id": "d180q9bs",
       "file": "Screen Shot 2019-11-03 at 8.07.48 PM.png",
+      "title": "Live transcription while recording",
+      "description": "Recording view with timestamped transcript lines, elapsed time line, pause and stop controls, share and photo buttons.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -51,6 +57,8 @@
     {
       "id": "ycbptmbh",
       "file": "Screen Shot 2019-11-03 at 8.08.04 PM.png",
+      "title": "Paused recording with resume microphone button",
+      "description": "Same transcript with the pause control replaced by a blue microphone button to resume, beside stop.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -64,6 +72,8 @@
     {
       "id": "atp5nc27",
       "file": "Screen Shot 2019-11-03 at 8.08.17 PM.png",
+      "title": "Processing modal offering a ready notification",
+      "description": "Dialog over the dimmed conversation list saying the recording is processing, with an illustration and Not now or Notify me.",
       "tags": [
         "Home",
         "Banner",
@@ -76,6 +86,8 @@
     {
       "id": "ysqtdrer",
       "file": "Screen Shot 2019-11-03 at 8.08.26 PM.png",
+      "title": "Browser notification permission prompt",
+      "description": "Conversation list with one recording and a browser popup asking to show notifications, with Block and Allow.",
       "tags": [
         "Home",
         "Button",
@@ -87,6 +99,8 @@
     {
       "id": "9ba1gr20",
       "file": "Screen Shot 2019-11-03 at 8.09.25 PM.png",
+      "title": "Playback tutorial intro modal",
+      "description": "Walkthrough card titled playback basics over a dimmed transcript, with illustration, Do it later and Get started.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -100,6 +114,8 @@
     {
       "id": "wnaeabps",
       "file": "Screen Shot 2019-11-03 at 8.09.32 PM.png",
+      "title": "Coach mark pointing at the play button",
+      "description": "Four-step tour tooltip on playback controls above the audio player, with progress dots and Next.",
       "tags": [
         "Home",
         "Accordion",
@@ -114,6 +130,8 @@
     {
       "id": "6s82zhma",
       "file": "Screen Shot 2019-11-03 at 8.09.50 PM.png",
+      "title": "Coach mark about clicking to skip ahead",
+      "description": "Tour tooltip over a transcript with keyword chips explaining that clicking text moves the playhead.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -128,6 +146,8 @@
     {
       "id": "k79wewty",
       "file": "Screen Shot 2019-11-03 at 8.09.56 PM.png",
+      "title": "Coach mark for changing playback speed",
+      "description": "Final tour step pointing at the speed control at bottom left, with a Done button.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -142,6 +162,8 @@
     {
       "id": "3z48rnjv",
       "file": "Screen Shot 2019-11-03 at 8.10.38 PM.png",
+      "title": "Transcript playback with current word highlighted",
+      "description": "Conversation playing with a progress scrubber, pause button and the spoken word highlighted in the transcript.",
       "tags": [
         "Home",
         "My Account & Profile",
@@ -158,6 +180,8 @@
     {
       "id": "bspvpztc",
       "file": "Screen Shot 2019-11-03 at 8.13.03 PM.png",
+      "title": "Highlight added toast on transcript",
+      "description": "Playing transcript with a selected sentence marked, a Highlight added pill at top, a highlights count and half speed.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -172,6 +196,8 @@
     {
       "id": "vqeeff8c",
       "file": "Screen Shot 2019-11-03 at 8.13.31 PM.png",
+      "title": "Transcript with saved highlight at half speed",
+      "description": "Conversation page with keyword chips, a highlights count, a green-highlighted sentence and a paused audio player.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -186,6 +212,8 @@
     {
       "id": "33baf6qn",
       "file": "Screen Shot 2019-11-03 at 8.14.05 PM.png",
+      "title": "Transcript edit mode with saved status",
+      "description": "Transcript tinted blue for editing with a Done button and a floating All changes saved bar with undo and redo during playback.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -200,6 +228,8 @@
     {
       "id": "cnnec9mp",
       "file": "Screen Shot 2019-11-03 at 8.14.17 PM.png",
+      "title": "Conversation overflow menu with export options",
+      "description": "Transcript page with a menu open offering move, export text, export audio, rematch speaker and delete.",
       "tags": [
         "Home",
         "My Account & Profile",
@@ -213,6 +243,8 @@
     {
       "id": "bk236p75",
       "file": "Screen Shot 2019-11-03 at 8.14.40 PM.png",
+      "title": "Transcript rematching speakers after naming one",
+      "description": "Transcript where one line now shows a named, verified speaker and a rematching speakers note sits above.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -227,6 +259,8 @@
     {
       "id": "1vd3x95w",
       "file": "Screen Shot 2019-11-03 at 8.15.02 PM.png",
+      "title": "Find in transcript with match navigation",
+      "description": "In-conversation search bar showing one of two matches with arrows, the term highlighted yellow in the transcript.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -241,6 +275,8 @@
     {
       "id": "62e66vgn",
       "file": "Screen Shot 2019-11-03 at 8.15.37 PM.png",
+      "title": "Focused highlight playback overlay",
+      "description": "Modal showing only the highlighted speaker segment with its own small player and previous and next buttons.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -255,6 +291,8 @@
     {
       "id": "f6cvf0cj",
       "file": "Screen Shot 2019-11-03 at 8.15.58 PM.png",
+      "title": "Keyboard shortcuts popup over transcript",
+      "description": "Blue overlay panel listing shortcuts for audio playback and transcript editing, with a Close link.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -269,6 +307,8 @@
     {
       "id": "nzt4bssf",
       "file": "screencapture-2019-11-03-20_06_17.png",
+      "title": "Calendar and contact sync onboarding",
+      "description": "Welcome page with a numbered step list and two illustrated cards offering Google or Microsoft account sync.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -279,6 +319,8 @@
     {
       "id": "v4m1p05f",
       "file": "screencapture-2019-11-03-20_06_28.png",
+      "title": "Recording tutorial intro modal",
+      "description": "Walkthrough card titled recording basics over the dimmed conversation list, with Do it later and Get started.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -293,6 +335,8 @@
     {
       "id": "b4rvv43m",
       "file": "screencapture-2019-11-03-20_06_41.png",
+      "title": "Coach mark spotlighting the record button",
+      "description": "Large tutorial callout inviting the user to record, with an enlarged Start recording button and step dots.",
       "tags": [
         "Home",
         "Button",
@@ -305,6 +349,8 @@
     {
       "id": "c9shdt0z",
       "file": "screencapture-2019-11-03-20_08_48.png",
+      "title": "Conversation list with one recording",
+      "description": "My Conversations under a This Week heading with a single entry, Start recording button and import link.",
       "tags": [
         "Home",
         "Button",
@@ -319,6 +365,8 @@
     {
       "id": "b7cqtegy",
       "file": "screencapture-2019-11-03-20_08_54.png",
+      "title": "Row menu with move and delete",
+      "description": "Conversation list with a small menu open on a recording offering Move and a red Delete.",
       "tags": [
         "Home",
         "Button",
@@ -333,6 +381,8 @@
     {
       "id": "kcghawn6",
       "file": "screencapture-2019-11-03-20_16_19.png",
+      "title": "Home feed with agenda and promo cards",
+      "description": "Home with connect calendar prompt, recent activity, record and import buttons and a column of feature, referral and minutes-left cards.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -347,6 +397,8 @@
     {
       "id": "v6k69npn",
       "file": "screencapture-2019-11-03-20_16_59.png",
+      "title": "Home feed with sidebar collapsed",
+      "description": "Same home layout with the navigation reduced to a thin rail and an added connect calendar link on the meetings card.",
       "tags": [
         "Home",
         "Card",
@@ -361,6 +413,8 @@
     {
       "id": "jjaqz5sf",
       "file": "screencapture-2019-11-03-20_17_57.png",
+      "title": "Empty groups page",
+      "description": "Groups view with no groups, showing only the sidebar, search and recording and import actions.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -374,6 +428,8 @@
     {
       "id": "2zrh1zyt",
       "file": "screencapture-2019-11-03-20_18_15.png",
+      "title": "Create group modal with invite field",
+      "description": "Dialog with a filled group name, optional invite by name or email field, Cancel and Create buttons.",
       "tags": [
         "Action Option",
         "Text Field",
@@ -385,6 +441,8 @@
     {
       "id": "m17a59ff",
       "file": "screencapture-2019-11-03-20_18_23.png",
+      "title": "Groups list with a new empty group",
+      "description": "Groups page listing one group with zero conversations and a member avatar, also added to the sidebar.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -399,6 +457,8 @@
     {
       "id": "0mctnddm",
       "file": "screencapture-2019-11-03-20_18_55.png",
+      "title": "Empty group detail page",
+      "description": "Single group view with breadcrumb, group-scoped search and no conversations yet.",
       "tags": [
         "Home",
         "Button",
@@ -413,6 +473,8 @@
     {
       "id": "6tab6wcb",
       "file": "screencapture-2019-11-03-20_19_03.png",
+      "title": "Create folder dialog, name empty",
+      "description": "Small dialog with one blank underlined input, Cancel and a disabled Create, over a dimmed group page.",
       "tags": [
         "Home",
         "Button",
@@ -424,6 +486,8 @@
     {
       "id": "s4t64zwp",
       "file": "screencapture-2019-11-03-20_19_16.png",
+      "title": "Empty folder view",
+      "description": "Newly selected folder with breadcrumb header and overflow menu but no conversations.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -438,6 +502,8 @@
     {
       "id": "tvy2e099",
       "file": "screencapture-2019-11-03-20_19_26.png",
+      "title": "Move to folder picker dialog",
+      "description": "Dialog over the conversation list listing one destination folder with a Cancel link.",
       "tags": [
         "Action Option",
         "Button",
@@ -449,6 +515,8 @@
     {
       "id": "yzj6ma52",
       "file": "screencapture-2019-11-03-20_19_37.png",
+      "title": "Folder containing one moved conversation",
+      "description": "Folder view listing a single recording with date and duration, folder highlighted in the sidebar.",
       "tags": [
         "Home",
         "Button",
@@ -463,6 +531,8 @@
     {
       "id": "z6nzj3gb",
       "file": "screencapture-2019-11-03-20_20_16.png",
+      "title": "Editing transcript with undo available",
+      "description": "Blue-tinted edit mode opened from All Conversations, with named speaker, Done button and changes saved bar.",
       "tags": [
         "Home",
         "Chat Detail",
@@ -478,6 +548,8 @@
     {
       "id": "nk3v01f3",
       "file": "z_extras_image0-1.png",
+      "title": "Mobile transcript keyword search preview",
+      "description": "Promotional composite of a phone search results panel with keyword chips, slide thumbnails, speakers and player over the sidebar menu.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -492,6 +564,8 @@
     {
       "id": "vdsn8dtg",
       "file": "z_extras_image0-2.png",
+      "title": "Live meeting transcript with selection toolbar",
+      "description": "Mobile-style live recording with selected text offering copy and highlight, a green highlighted passage and pause, stop and camera controls.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -506,6 +580,8 @@
     {
       "id": "2jx6drzr",
       "file": "z_extras_image0-3.png",
+      "title": "Team admin member table with usage tooltip",
+      "description": "Admin panel with profile, analytics and billing tabs, a member table with roles and status, Invite button and an enlarged usage popover.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -520,6 +596,8 @@
     {
       "id": "g8w9rf73",
       "file": "z_extras_image1 (1).png",
+      "title": "Keyword chip selected with matches highlighted",
+      "description": "Cropped transcript where a chosen summary keyword is shaded and its occurrences are marked yellow in the text.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -530,6 +608,8 @@
     {
       "id": "qkcd6vb4",
       "file": "z_extras_image1 (2).png",
+      "title": "Enlarged export and delete menu",
+      "description": "Close-up of a Share button and open overflow menu with move, export text, export audio, rematch speaker and delete.",
       "tags": [
         "Action Option",
         "Button",
@@ -541,6 +621,8 @@
     {
       "id": "b22vnfqw",
       "file": "z_extras_image1 (3).png",
+      "title": "Public profile stats bar with following button",
+      "description": "Cropped strip showing conversation and follower counts with a blue Following button.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -553,6 +635,8 @@
     {
       "id": "43qjhkyb",
       "file": "z_extras_image1.png",
+      "title": "Slide photo inserted into transcript",
+      "description": "Transcript line followed by an attached presentation slide image, with a trash button and delete the photo tooltip.",
       "tags": [
         "Note Detail",
         "Text Field"
@@ -562,6 +646,8 @@
     {
       "id": "0kfrfs79",
       "file": "z_extras_image10.jpg",
+      "title": "Navigation sidebar with groups and folders",
+      "description": "Cropped dark blue menu with home and conversation links, one group, one folder with add buttons, and settings.",
       "tags": [
         "Home",
         "Button",
@@ -575,6 +661,8 @@
     {
       "id": "77kjzxjn",
       "file": "z_extras_image12.jpg",
+      "title": "Share outside app with link options",
+      "description": "Cropped mobile panel saying anyone with the link can view, with Share Link and a start playback time.",
       "tags": [
         "Other Content",
         "Text Field",
@@ -585,6 +673,8 @@
     {
       "id": "z8sa10r1",
       "file": "z_extras_image13.png",
+      "title": "Share link with start time checked",
+      "description": "Close-up share form with recipient field, link and Copy link, and the start at option enabled with a typed time.",
       "tags": [
         "Other Content",
         "Text Field",
@@ -597,6 +687,8 @@
     {
       "id": "9690zf82",
       "file": "z_extras_image2 (1).png",
+      "title": "Conversation header with keywords and menu",
+      "description": "Titled conversation with date, many keyword chips, Share button and open overflow menu.",
       "tags": [
         "Article Detail",
         "Button",
@@ -610,6 +702,8 @@
     {
       "id": "s734j596",
       "file": "z_extras_image2.jpg",
+      "title": "Conversation title and summary keyword chips",
+      "description": "Enlarged header with title, date and duration, outlined keyword tags and a See more link.",
       "tags": [
         "Article Detail",
         "Button",
@@ -621,6 +715,8 @@
     {
       "id": "ahcv7vpf",
       "file": "z_extras_image2.png",
+      "title": "Transcript paragraph with hover action icons",
+      "description": "One transcript block showing a small toolbar to edit, add a photo or copy.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -635,6 +731,8 @@
     {
       "id": "x5p90wz8",
       "file": "z_extras_image4.jpg",
+      "title": "Free plan quota card with minutes gauge",
+      "description": "Card with plan name, reset countdown, a circular minutes-left gauge and an upgrade link.",
       "tags": [
         "Pricing",
         "Text Field",
@@ -646,6 +744,8 @@
     {
       "id": "f6qk80s6",
       "file": "z_extras_image5 (1).png",
+      "title": "Export format radio options and filename",
+      "description": "Export panel choosing text, PDF, clipboard or SRT, with an editable filename and extension.",
       "tags": [
         "Other Content",
         "Radio Button",
@@ -658,6 +758,8 @@
     {
       "id": "zp0hm316",
       "file": "z_extras_image5 (2).png",
+      "title": "Create group dialog, enlarged crop",
+      "description": "Close-up group creation modal with a long group name entered, optional invite field, Cancel and Create.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -669,6 +771,8 @@
     {
       "id": "4h4ypqx0",
       "file": "z_extras_image5.jpg",
+      "title": "Colorful keyword word cloud",
+      "description": "Word cloud of a recording's topics, sized and colored by prominence on a light gray background.",
       "tags": [
         "Browse & Discover",
         "Text Field"
@@ -678,6 +782,8 @@
     {
       "id": "a9weq4h2",
       "file": "z_extras_image5.png",
+      "title": "Audio file upload progress dialog",
+      "description": "Import modal with a file row at 99 percent, faded drag and drop area, Choose files and Cancel All.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -691,6 +797,8 @@
     {
       "id": "y32fceyv",
       "file": "z_extras_image6 (1).png",
+      "title": "Record and import buttons above group members",
+      "description": "Cropped column with a large Start recording button, import audio or video link and a Group Members add icon.",
       "tags": [
         "Audio & Video Recorder",
         "Button",
@@ -701,6 +809,8 @@
     {
       "id": "e0bb9z1w",
       "file": "z_extras_image6.jpg",
+      "title": "Search match stepper pill control",
+      "description": "Dark rounded control with up and down arrows around a one of two match counter.",
       "tags": [
         "Action Option",
         "Button",
@@ -712,6 +822,8 @@
     {
       "id": "etggwes7",
       "file": "z_extras_image6.png",
+      "title": "Share popover with unchecked start time",
+      "description": "Popover under the Share button with recipient field, link, Copy link and a disabled start time.",
       "tags": [
         "Chat Detail",
         "Link",
@@ -724,6 +836,8 @@
     {
       "id": "shmyzhcs",
       "file": "z_extras_image7 (1).png",
+      "title": "Text export options with live preview",
+      "description": "Export dialog with toggles for speaker names, timestamps, merging and branding above a transcript preview and Continue.",
       "tags": [
         "Other Content",
         "Checkbox",
@@ -735,6 +849,8 @@
     {
       "id": "smj954h7",
       "file": "z_extras_image7 (2).png",
+      "title": "Invite permission dropdown in share popover",
+      "description": "Share popover with a recipient typed and the permissions menu open offering can edit or can view.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -746,6 +862,8 @@
     {
       "id": "psd2kd38",
       "file": "z_extras_image7.jpg",
+      "title": "Text selection menu with add photo",
+      "description": "Enlarged mobile transcript with selected sentence and a dark context bar offering copy, highlight and add photo.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -757,6 +875,8 @@
     {
       "id": "vd9v9nf1",
       "file": "z_extras_image7.png",
+      "title": "Search results across conversations",
+      "description": "Results page listing matching recordings with dates, instance counts and snippets with the term highlighted.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -771,6 +891,8 @@
     {
       "id": "j8017ybz",
       "file": "z_extras_image8.jpg",
+      "title": "Create your first group promo card",
+      "description": "Card with geometric illustration of people talking, a short explanation of groups and a Create a group link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -782,6 +904,8 @@
     {
       "id": "syr70cf4",
       "file": "z_extras_image8.png",
+      "title": "Recent searches dropdown with clear all",
+      "description": "Focused search field with a scrollable list of past terms and a Clear All action, next to an avatar.",
       "tags": [
         "Search",
         "Search Bar",
@@ -794,6 +918,8 @@
     {
       "id": "t9nz0jhq",
       "file": "z_extras_image9 (1).png",
+      "title": "Summary keyword filter highlighting transcript words",
+      "description": "Keyword chip row with one chip selected above two timestamped paragraphs with its matches marked yellow.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -804,6 +930,8 @@
     {
       "id": "wggc3a4e",
       "file": "z_extras_image9 (2).png",
+      "title": "Account dropdown with minutes usage bar",
+      "description": "Avatar menu showing a usage progress bar, Try Premium button, settings, help, support and logout.",
       "tags": [
         "Account Setup",
         "Button",
@@ -817,6 +945,8 @@
     {
       "id": "my3mhdgs",
       "file": "z_extras_image9 (3).png",
+      "title": "Paused note recording in focus view",
+      "description": "Untitled note with two transcript lines, collapsed sidebar, Share button and resume microphone and stop controls.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -831,6 +961,8 @@
     {
       "id": "pyjnw5kz",
       "file": "z_extras_image9.png",
+      "title": "Paused note recording, repeat capture",
+      "description": "Appears identical to the neighbouring shot: a two-line note at 0:22 with resume and stop buttons and collapsed sidebar.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -845,6 +977,8 @@
     {
       "id": "jmvs6rpd",
       "file": "z_extras_otter-hero-screens-2.png",
+      "title": "Marketing mockup of app across devices",
+      "description": "Promotional composite with a laptop and several phones showing live transcription, keyword search, the menu and a conversation list.",
       "tags": [
         "Home",
         "Chat Detail",
@@ -861,6 +995,8 @@
     {
       "id": "k837m1h3",
       "file": "z_extras_product-image.png",
+      "title": "Meeting transcript on laptop and phone",
+      "description": "Device mockup showing the same meeting transcript with keyword chips, slide images, highlights and a player on desktop and mobile.",
       "tags": [
         "Chat Detail",
         "Avatar",

@@ -14,6 +14,8 @@
     {
       "id": "364b56pf",
       "file": "IMG_8401.png",
+      "title": "Combined article feed with excerpts",
+      "description": "Dark-mode RSS list of all feeds with headlines, source and age lines and short excerpts, above a five-icon bottom bar.",
       "tags": [
         "News Feed",
         "Card",
@@ -28,6 +30,8 @@
     {
       "id": "qw3py29r",
       "file": "IMG_8402.png",
+      "title": "Feed navigation drawer, dark",
+      "description": "Slide-out menu with Today, Read Later, Annotated and Upgrade, then feed folders that expand to list their sources.",
       "tags": [
         "News Feed",
         "Accordion",
@@ -42,6 +46,8 @@
     {
       "id": "f86rdg12",
       "file": "IMG_8403.png",
+      "title": "Read later list by date, dark",
+      "description": "Saved articles grouped under date headings with titles, popularity and source lines, excerpts and right-aligned thumbnails.",
       "tags": [
         "News Feed",
         "Card",
@@ -56,6 +62,8 @@
     {
       "id": "y1k1gjm9",
       "file": "IMG_8404.png",
+      "title": "Add content discovery screen, dark",
+      "description": "Search field for a name, topic or URL over a horizontal row of featured topic cards and a list of industry categories.",
       "tags": [
         "News Feed",
         "Card",
@@ -68,6 +76,8 @@
     {
       "id": "0ysd7j1h",
       "file": "IMG_8405.png",
+      "title": "Search screen teaching query operators, dark",
+      "description": "Search tab with filter dropdowns and examples explaining quotes, minus, AND and OR operators.",
       "tags": [
         "Search",
         "Text Field",
@@ -78,6 +88,8 @@
     {
       "id": "cxqhnfjr",
       "file": "IMG_8406.png",
+      "title": "Search date range bottom sheet",
+      "description": "Bottom sheet of radio options from today to forever, over the dimmed search operator examples in dark mode.",
       "tags": [
         "Search",
         "Search Bar",
@@ -90,6 +102,8 @@
     {
       "id": "2ww4acpk",
       "file": "IMG_8407.png",
+      "title": "Start page chooser bottom sheet",
+      "description": "Dark feed list dimmed behind a sheet choosing Today, All or Favorites as the start page, with a check on the current one.",
       "tags": [
         "News Feed",
         "Card",
@@ -103,6 +117,8 @@
     {
       "id": "2gyzqfpj",
       "file": "IMG_8408.png",
+      "title": "Empty annotated board with save hint",
+      "description": "Dark empty state explaining how to save articles to the board, showing the relevant icon inline.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -114,6 +130,8 @@
     {
       "id": "tm6mc31g",
       "file": "IMG_8409.png",
+      "title": "Drawer footer with boards and account, dark",
+      "description": "Scrolled side menu showing topic folders, boards, an Add content button, Day mode, settings, logout and the signed-in account.",
       "tags": [
         "Home",
         "Button",
@@ -126,6 +144,8 @@
     {
       "id": "n15y0sdr",
       "file": "IMG_8410.png",
+      "title": "Article reader view, dark",
+      "description": "Reader with toolbar for text settings, save, board and share, serif body text and a numbered list of linked headlines.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -140,6 +160,8 @@
     {
       "id": "jp9gfdh7",
       "file": "IMG_8411.png",
+      "title": "Read later list by date, light",
+      "description": "Saved articles grouped under date headings with excerpts and thumbnails on a white background.",
       "tags": [
         "News Feed",
         "Card",
@@ -154,6 +176,8 @@
     {
       "id": "8ept2x5v",
       "file": "IMG_8412.png",
+      "title": "Drawer footer with boards and account, light",
+      "description": "Side menu scrolled to boards, Add content, Night mode, integrations, settings, logout and the account block.",
       "tags": [
         "Home",
         "Button",
@@ -166,6 +190,8 @@
     {
       "id": "ffx2f0te",
       "file": "IMG_8413.png",
+      "title": "Feed navigation drawer, light",
+      "description": "Slide-out menu with shortcuts on top and an expanded Favorites folder listing individual sources with their icons.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -179,6 +205,8 @@
     {
       "id": "y9mxa9cm",
       "file": "IMG_8414.png",
+      "title": "Article reader view, light",
+      "description": "Reader on white with serif type, a numbered list of underlined headlines and a top toolbar of reading actions.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -191,6 +219,8 @@
     {
       "id": "et93nqjt",
       "file": "IMG_8415.png",
+      "title": "Reader appearance settings sheet, light",
+      "description": "Bottom sheet over the article with theme swatches, a text size slider and font sample tiles.",
       "tags": [
         "News Feed",
         "Accordion",
@@ -204,6 +234,8 @@
     {
       "id": "myv5bd4s",
       "file": "IMG_8416.png",
+      "title": "Reader appearance settings sheet, dark",
+      "description": "The same theme, text size and font sheet with the dark theme ticked and the article dimmed behind.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -216,6 +248,8 @@
     {
       "id": "hn1tmadx",
       "file": "IMG_8417.png",
+      "title": "Add content discovery screen, light",
+      "description": "White discovery tab with a URL or topic search, featured image cards and an industries list with thumbnails.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -227,6 +261,8 @@
     {
       "id": "734622rs",
       "file": "IMG_8418.png",
+      "title": "Search screen teaching query operators, light",
+      "description": "White search tab with feed and date filters and example queries for exact phrase, exclusion, AND and OR.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -237,6 +273,8 @@
     {
       "id": "1sbqt0b4",
       "file": "IMG_8419.png",
+      "title": "Paid search upsell popover over results",
+      "description": "Washed-out search results for a query behind a small card offering paid search by keyword or popularity.",
       "tags": [
         "News Feed",
         "Search Bar",
@@ -251,6 +289,8 @@
     {
       "id": "pa9hgm3y",
       "file": "IMG_8420.png",
+      "title": "Pro subscription paywall with rider illustration",
+      "description": "Premium screen with Pro and Pro+ tabs, an illustration of someone riding a rocket, trial pricing, Subscribe button and fine print.",
       "tags": [
         "Subscription & Paywall",
         "Illustration",

@@ -15,6 +15,8 @@
     {
       "id": "c79hk55e",
       "file": "Screenshot 2025-11-27 at 8.17.56 AM.png",
+      "title": "Code editor setup welcome screen",
+      "description": "Dark desktop window with centered logo, welcome text, a Next button and seven-dot progress indicator.",
       "tags": [
         "Guided Tour & Tutorial",
         "Logo",
@@ -26,6 +28,8 @@
     {
       "id": "evrx92nn",
       "file": "Screenshot 2025-11-27 at 8.18.00 AM.png",
+      "title": "Choose fresh setup or import",
+      "description": "Onboarding step with two stacked options, start fresh selected or import from another editor.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -36,6 +40,8 @@
     {
       "id": "19d1cqdg",
       "file": "Screenshot 2025-11-27 at 8.18.03 AM.png",
+      "title": "Editor theme picker with four previews",
+      "description": "Setup step with thumbnail cards for two dark and two light themes, the first outlined.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -49,6 +55,8 @@
     {
       "id": "76zf4qtr",
       "file": "Screenshot 2025-11-27 at 8.18.05 AM.png",
+      "title": "Agent autonomy choice, assisted mode selected",
+      "description": "Four radio options with a recommended tag beside a panel of terminal, review and script execution policy selects.",
       "tags": [
         "Guided Tour & Tutorial",
         "Radio Button",
@@ -63,6 +71,8 @@
     {
       "id": "rmgaw56v",
       "file": "Screenshot 2025-11-27 at 8.18.12 AM.png",
+      "title": "Agent autonomy choice, fully agent-driven",
+      "description": "Agent setup step with agent-driven mode chosen, policies switched to turbo and always proceed, and a never-review note.",
       "tags": [
         "Guided Tour & Tutorial",
         "Radio Button",
@@ -77,6 +87,8 @@
     {
       "id": "mkjpmyyp",
       "file": "Screenshot 2025-11-27 at 8.18.47 AM.png",
+      "title": "Editor configuration for keys and extensions",
+      "description": "Setup step with a Normal or Vim toggle and checkboxes to install extensions and a command line tool.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -91,6 +103,8 @@
     {
       "id": "t3sbbmb8",
       "file": "Screenshot 2025-11-27 at 8.19.10 AM.png",
+      "title": "Account sign-in onboarding step",
+      "description": "Dark setup screen with a single sign-in with Google button and disabled Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -101,6 +115,8 @@
     {
       "id": "0bmhp36g",
       "file": "Screenshot 2025-11-27 at 8.19.40 AM.png",
+      "title": "Account setup loading spinner step",
+      "description": "Onboarding screen with a circular spinner and setting up message, navigation buttons disabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Loading Indicator",
@@ -112,6 +128,8 @@
     {
       "id": "11e4mejj",
       "file": "Screenshot 2025-11-27 at 8.19.44 AM.png",
+      "title": "Terms of use with data consent",
+      "description": "Final setup step with a security limitation notice and a checked data collection consent box.",
       "tags": [
         "Guided Tour & Tutorial",
         "Checkbox",
@@ -124,6 +142,8 @@
     {
       "id": "ma7r3nfg",
       "file": "Screenshot 2025-11-27 at 8.19.53 AM.png",
+      "title": "Administrator privilege prompt over editor",
+      "description": "System dialog warning of a password prompt to install a shell command, over a dimmed new editor window.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -135,6 +155,8 @@
     {
       "id": "mq1d9zmg",
       "file": "Screenshot 2025-11-27 at 8.20.06 AM.png",
+      "title": "Editor start screen with agent panel",
+      "description": "Dark IDE with activity bar, open folder and clone buttons, and a right agent chat with a model selection tip.",
       "tags": [
         "Home",
         "Button",
@@ -149,6 +171,8 @@
     {
       "id": "k20dszke",
       "file": "Screenshot 2026-05-20 at 2.48.51 PM.png",
+      "title": "Redesigned app announcement with download option",
+      "description": "Black splash with app icon, note about an agents-first redesign, a checkbox for the separate editor and blue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Logo",
@@ -161,6 +185,8 @@
     {
       "id": "d5mn9np8",
       "file": "Screenshot 2026-05-20 at 2.49.16 PM.png",
+      "title": "Security notice and data use step",
+      "description": "First of three onboarding dots with warning text, consent checkbox and a single Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Checkbox",
@@ -173,6 +199,8 @@
     {
       "id": "0r2j7das",
       "file": "Screenshot 2026-05-20 at 2.49.20 PM.png",
+      "title": "System, light or dark theme selection",
+      "description": "Onboarding step with three theme thumbnails, dark outlined, and stacked Previous and Next buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -185,6 +213,8 @@
     {
       "id": "91ew18bq",
       "file": "Screenshot 2026-05-20 at 2.49.26 PM.png",
+      "title": "Developer plugin checklist, none selected",
+      "description": "Last onboarding step listing six optional plugins with info icons and a Finish button.",
       "tags": [
         "Signup",
         "Button",
@@ -198,6 +228,8 @@
     {
       "id": "5m2c17bb",
       "file": "Screenshot 2026-05-20 at 2.50.02 PM.png",
+      "title": "Developer plugin checklist with four checked",
+      "description": "Developer plugin onboarding step with four of six toolkits ticked above Previous and Finish buttons.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -211,6 +243,8 @@
     {
       "id": "frkq2nyp",
       "file": "Screenshot 2026-05-20 at 2.50.10 PM.png",
+      "title": "Agent workspace with create project tip",
+      "description": "Dark app with project and conversation sidebar, centered prompt box and a coachmark card with a preview image.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",

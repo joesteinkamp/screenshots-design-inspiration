@@ -14,6 +14,8 @@
     {
       "id": "ada04a0j",
       "file": "all_conversations.png",
+      "title": "Team conversations inbox and message thread",
+      "description": "Messaging page with a conversation list on the left, a direct thread with timestamps and a message box.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -25,6 +27,8 @@
     {
       "id": "ztyd772q",
       "file": "base_html_editor.png",
+      "title": "Translation editor with HTML preview",
+      "description": "Split editor with highlighted file preview on the left and source string, translation field and suggestion sections on the right.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -37,6 +41,8 @@
     {
       "id": "kz2d37w6",
       "file": "change_user_role.png",
+      "title": "Member details modal with language permissions",
+      "description": "Dialog with photo, role radios highlighted, contribution table and per-language permission toggles over a member list.",
       "tags": [
         "Settings & Preferences",
         "Avatar",
@@ -51,6 +57,8 @@
     {
       "id": "04jcp0ay",
       "file": "download_invoice.png",
+      "title": "Payments tab with plan and invoices",
+      "description": "Account settings showing subscription, balance box, Upgrade button and an invoice table with download icons.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -64,6 +72,8 @@
     {
       "id": "agw879dd",
       "file": "invite_dialog (1).png",
+      "title": "Invite people modal with shareable link",
+      "description": "Dialog with role and language selects, a copyable invite link and a professional translators section.",
       "tags": [
         "Invite Teammates",
         "Button",
@@ -77,6 +87,8 @@
     {
       "id": "e0n4tnp0",
       "file": "invite_dialog.png",
+      "title": "Invite link dialog, repeat capture",
+      "description": "Same invite people modal over dimmed project settings, with translator role and all languages; no visible difference from the previous shot.",
       "tags": [
         "Invite Teammates",
         "Dropdown Menu",
@@ -89,6 +101,8 @@
     {
       "id": "sg0rakp5",
       "file": "managers_menu.png",
+      "title": "Resources menu open on user profile",
+      "description": "Profile page with preferred languages and project list, the header dropdown showing Managers highlighted.",
       "tags": [
         "Multi-Column Layout",
         "Dropdown Menu",
@@ -102,6 +116,8 @@
     {
       "id": "s937tedf",
       "file": "organization_manager.png",
+      "title": "Edit manager permissions dialog",
+      "description": "Modal with a highlighted create-projects checkbox and warning, tabs and a project checklist.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -115,6 +131,8 @@
     {
       "id": "wnermg7z",
       "file": "pre_translate_via_tm.png",
+      "title": "Pre-translate with translation memory modal",
+      "description": "Dialog choosing target languages and files, match ratio and auto-approve options over a strings table.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -129,6 +147,8 @@
     {
       "id": "8m85znqj",
       "file": "project_langauges.png",
+      "title": "Source and target language selector",
+      "description": "Source dropdown above a filterable language checklist with a selected languages column.",
       "tags": [
         "Select",
         "Checkbox",
@@ -141,6 +161,8 @@
     {
       "id": "brhtrzpa",
       "file": "project_settings_export_section.png",
+      "title": "Export options in project settings",
+      "description": "Settings tab bar above three explained checkboxes about untranslated, approved and dialect strings.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -153,6 +175,8 @@
     {
       "id": "ar1s2feg",
       "file": "project_visibility.png",
+      "title": "Create translation project form",
+      "description": "Centred form with project name, address field and public or private radio options.",
       "tags": [
         "Signup",
         "Text Field",
@@ -164,6 +188,8 @@
     {
       "id": "ma55pxbp",
       "file": "reports_general.png",
+      "title": "Project status report with activity chart",
+      "description": "Reports tab with word totals, progress bar, period switcher, growth figures and a multi-line area chart.",
       "tags": [
         "Dashboard",
         "Progress Indicator",
@@ -177,6 +203,8 @@
     {
       "id": "ymjd5x43",
       "file": "screenshots-on-translation-page.png",
+      "title": "Screenshot context preview in editor",
+      "description": "Dimmed string editor with a modal image of a mobile banking screen, the source string boxed in red.",
       "tags": [
         "Account Setup",
         "Button",
@@ -188,6 +216,8 @@
     {
       "id": "e1g7p7bf",
       "file": "start_project.png",
+      "title": "New user profile with no projects",
+      "description": "Empty state inviting to create a project or explore and translate, beside a profile photo column.",
       "tags": [
         "Home",
         "Avatar",
@@ -202,6 +232,8 @@
     {
       "id": "enx39k4w",
       "file": "tasks_create.png",
+      "title": "Project overview with language flag grid",
+      "description": "Project page with preferred and untranslated languages as flags with percentages and an info sidebar.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -216,6 +248,8 @@
     {
       "id": "ax7cqhv0",
       "file": "upload_files.png",
+      "title": "Empty files tab with upload options",
+      "description": "No files to translate state offering upload, samples, integration or inviting a developer.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -229,6 +263,8 @@
     {
       "id": "cyf49hvt",
       "file": "upload_translations_2.png",
+      "title": "Uploading translations with file mapping",
+      "description": "Drop zone above a table matching uploaded files to source files and target languages, with Import.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -242,6 +278,8 @@
     {
       "id": "3wv597qs",
       "file": "upload_translations_editor.png",
+      "title": "Editor side menu for file actions",
+      "description": "Slide-out menu with file download and upload commands over a dimmed translation editor with comments.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -256,6 +294,8 @@
     {
       "id": "h9zgqm3k",
       "file": "upload_translations_project_page.png",
+      "title": "File row actions menu in language view",
+      "description": "File tree with translation progress bars and an open menu highlighting Upload Translations.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",

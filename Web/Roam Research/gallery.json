@@ -14,6 +14,8 @@
     {
       "id": "svrnwt59",
       "file": "screenshot-roamresearch.com-2020.04.19-22_49_38.png",
+      "title": "Sign up card with email and password",
+      "description": "Small centred registration card on a white page with email, password and confirm fields, a Google sign-up link and a sign-in link.",
       "tags": [
         "Signup",
         "Text Field",
@@ -25,6 +27,8 @@
     {
       "id": "xzbxqpzp",
       "file": "screenshot-roamresearch.com-2020.04.19-22_50_00.png",
+      "title": "Name your new database first-run screen",
+      "description": "Welcome page with a database name field and Create Database button, plus a support chat message offering help links at the right.",
       "tags": [
         "Signup",
         "Button",
@@ -35,6 +39,8 @@
     {
       "id": "pt7zvasw",
       "file": "screenshot-roamresearch.com-2020.04.19-22_51_31.png",
+      "title": "Help video panel overlapped by welcome chat",
+      "description": "Empty daily note with a tutorial video window and topic chips, partly covered by a support chat popup and a dark key command list.",
       "tags": [
         "Home",
         "Button",
@@ -49,6 +55,8 @@
     {
       "id": "0j3dfw53",
       "file": "screenshot-roamresearch.com-2020.04.19-22_52_16.png",
+      "title": "Tutorial video panel over empty daily note",
+      "description": "Daily note with a dark sidebar and a floating help window playing a bidirectional links video, with topic chips beneath and shortcuts below.",
       "tags": [
         "Home",
         "Button",
@@ -63,6 +71,8 @@
     {
       "id": "dw3b75k2",
       "file": "screenshot-roamresearch.com-2020.04.19-22_55_13.png",
+      "title": "Daily note with help and triggers panel",
+      "description": "Empty dated note with a left sidebar and a dark help box at bottom right listing help links, autocomplete triggers and list key commands.",
       "tags": [
         "Home",
         "Button",
@@ -77,6 +87,8 @@
     {
       "id": "f07694y2",
       "file": "screenshot-roamresearch.com-2020.04.19-22_55_25.png",
+      "title": "Help panel scrolled to editing shortcuts",
+      "description": "Empty daily note with the dark bottom-right help panel showing undo, zoom, selection and version control keyboard shortcuts.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -90,6 +102,8 @@
     {
       "id": "9wsrr2ec",
       "file": "screenshot-roamresearch.com-2020.04.19-22_55_47.png",
+      "title": "Help panel scrolled to general and formatting keys",
+      "description": "Empty daily note with the dark help panel listing search and navigation commands, then heading, todo, bold and link shortcuts.",
       "tags": [
         "Home",
         "Button",
@@ -104,6 +118,8 @@
     {
       "id": "tn3drd36",
       "file": "screenshot-roamresearch.com-2020.04.19-22_55_58.png",
+      "title": "Help panel with markdown syntax cheat sheet",
+      "description": "Empty daily note with the dark help panel scrolled to markdown examples shown beside their rendered bold, highlight, math, code and image results.",
       "tags": [
         "Home",
         "Button",
@@ -118,6 +134,8 @@
     {
       "id": "r6akhftp",
       "file": "screenshot-roamresearch.com-2020.04.19-22_56_16.png",
+      "title": "Blank daily note with sidebar open",
+      "description": "Dated outline page holding one empty bullet, with dark left navigation, a page search box and a small help button in the corner.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -131,6 +149,8 @@
     {
       "id": "enkzq8dx",
       "file": "screenshot-roamresearch.com-2020.04.19-22_56_36.png",
+      "title": "Blank daily note with sidebar collapsed",
+      "description": "Distraction-free outline page with only a menu icon, search box, date heading and one empty bullet.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -142,6 +162,8 @@
     {
       "id": "pbxzfz5n",
       "file": "screenshot-roamresearch.com-2020.04.20-08_46_57.png",
+      "title": "Daily notes log with two dated entries",
+      "description": "Sidebar-collapsed journal view stacking today's empty note above the previous day's, separated by a horizontal rule.",
       "tags": [
         "Note Detail",
         "Text Field",

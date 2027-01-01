@@ -20,6 +20,8 @@
     {
       "id": "4yb16cgm",
       "file": "IMG_1590.PNG",
+      "title": "Card app welcome with create or log in",
+      "description": "Welcome screen over a patterned background with a card image, a blue confirm card button, log in link and legal footer.",
       "tags": [
         "Signup",
         "Button",
@@ -30,6 +32,8 @@
     {
       "id": "0m1s7mm7",
       "file": "IMG_1591.PNG",
+      "title": "Card account login with Face ID link",
+      "description": "Login card with user ID and password, disabled Log In, Face ID and forgot links, and a create account button.",
       "tags": [
         "Login",
         "Button",
@@ -41,6 +45,8 @@
     {
       "id": "8b09amyr",
       "file": "IMG_1592.PNG",
+      "title": "Enable Face ID login explainer",
+      "description": "Modal with a face and lock icon, paragraphs on how Face ID is used and an Enable Face ID button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -51,6 +57,8 @@
     {
       "id": "38pyx1sn",
       "file": "IMG_1593.PNG",
+      "title": "Face ID enabled confirmation",
+      "description": "Success screen with a green check, short notes on turning it off and an OK button.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -61,6 +69,8 @@
     {
       "id": "cq7dsmn9",
       "file": "IMG_1594.PNG",
+      "title": "Notification alert over blank grey screen",
+      "description": "Dark mode iOS notification permission dialog on an otherwise empty grey screen.",
       "tags": [
         "Permission",
         "Dialog",
@@ -72,6 +82,8 @@
     {
       "id": "3wdwkg7v",
       "file": "IMG_1595.PNG",
+      "title": "Card home with balance and setup list",
+      "description": "Card art peeking above a zero balance summary, a welcome checklist of setup tasks and bottom tabs.",
       "tags": [
         "Account Setup",
         "Card",
@@ -83,6 +95,8 @@
     {
       "id": "ghs9j2xg",
       "file": "IMG_1596.PNG",
+      "title": "Card switcher with multiple cards",
+      "description": "List of three cards with ending digits, balances, card art and favorite stars, with Close and Log Out.",
       "tags": [
         "Account Setup",
         "Card",
@@ -97,6 +111,8 @@
     {
       "id": "9xn0843c",
       "file": "IMG_1597.PNG",
+      "title": "Card home setup tasks and no activity",
+      "description": "Scrolled home listing paperless, mobile wallet, extra member and autopay tasks above a no recent activity message.",
       "tags": [
         "Home",
         "Button",
@@ -109,6 +125,8 @@
     {
       "id": "6pcw9asw",
       "file": "IMG_1598.PNG",
+      "title": "Card ID entry with card diagram",
+      "description": "Card Details screen with an illustration circling where the four-digit code is, a field and disabled Continue.",
       "tags": [
         "Account Setup",
         "Card",
@@ -121,6 +139,8 @@
     {
       "id": "vszjdc87",
       "file": "IMG_1599.PNG",
+      "title": "Card verification loading animation",
+      "description": "Blank screen with a centred outline card graphic shown while processing.",
       "tags": [
         "Account Setup",
         "Card",
@@ -132,6 +152,8 @@
     {
       "id": "q3sx1jee",
       "file": "IMG_1600.PNG",
+      "title": "Card ready to use success",
+      "description": "Large circled checkmark with a line saying the card is ready.",
       "tags": [
         "Acknowledgement & Success",
         "Icon",
@@ -142,6 +164,8 @@
     {
       "id": "v0sr2tw1",
       "file": "IMG_1601.PNG",
+      "title": "Account tab with card management",
+      "description": "Greeting and Edit Profile button above rows to add, freeze, replace or remove cards.",
       "tags": [
         "Account Setup",
         "Button",
@@ -153,6 +177,8 @@
     {
       "id": "kkvsy41s",
       "file": "IMG_1602.PNG",
+      "title": "Card offers list with add buttons",
+      "description": "Offers tab with added count, nearby offers row and merchant cashback deals each with a plus button.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -164,6 +190,8 @@
     {
       "id": "0pqzrzh6",
       "file": "IMG_1603.PNG",
+      "title": "Rewards points balance and benefit tiles",
+      "description": "Membership tab with a large points total, Redeem Rewards button and photo tiles for perks.",
       "tags": [
         "Account Setup",
         "Button",
@@ -177,6 +205,8 @@
     {
       "id": "mzz5vcax",
       "file": "IMG_1604.PNG",
+      "title": "Statements tab with payment due",
+      "description": "Zero amount due with Make Payment, statement balance breakdown and rows for transactions and payments.",
       "tags": [
         "Account Setup",
         "Button",
@@ -187,6 +217,8 @@
     {
       "id": "0zjfgy1x",
       "file": "IMG_1605.PNG",
+      "title": "Paperless enrollment toggles per card",
+      "description": "Paperless page with a leaf icon and an enroll switch turned on for each card.",
       "tags": [
         "Account Setup",
         "Button",
@@ -200,6 +232,8 @@
     {
       "id": "d5m46034",
       "file": "IMG_1606.PNG",
+      "title": "Card notification settings by category",
+      "description": "Notification list grouped into account, payment and spending with On or Off values and chevrons.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -212,6 +246,8 @@
     {
       "id": "jswqmqy0",
       "file": "IMG_1607.PNG",
+      "title": "Choose card to add to mobile wallet",
+      "description": "List of eligible cards for Apple Pay, followed by those already added on this device.",
       "tags": [
         "Payment Method",
         "Card",
@@ -225,6 +261,8 @@
     {
       "id": "0cw077z6",
       "file": "IMG_1608.PNG",
+      "title": "Add card to Apple Wallet prompt",
+      "description": "Selected card header, Apple Pay explanation and a black Add to Apple Wallet button.",
       "tags": [
         "Payment Method",
         "Button",
@@ -236,6 +274,8 @@
     {
       "id": "c1xtn0s7",
       "file": "IMG_1609.PNG",
+      "title": "Support screen with chat and call",
+      "description": "Greeting asking how to help, a Chat with Us button and rows to call, find answers or leave feedback.",
       "tags": [
         "Help & Support",
         "Button",

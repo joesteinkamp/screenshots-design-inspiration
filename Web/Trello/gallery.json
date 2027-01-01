@@ -13,6 +13,8 @@
     {
       "id": "xn7g8gm7",
       "file": "Screen Shot 2020-03-31 at 1.47.33 PM.png",
+      "title": "Template gallery with category search suggestion",
+      "description": "Board template gallery with left category list, illustrated category tiles, featured template cards and a search suggestion dropdown.",
       "tags": [
         "Home",
         "Card",
@@ -27,6 +29,8 @@
     {
       "id": "8g9fm9hz",
       "file": "Screen Shot 2020-03-31 at 1.52.27 PM.png",
+      "title": "Tag search results dropdown with card previews",
+      "description": "Header search for a hashtag opening a long panel of matching cards with labels, list and board names over the boards home.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -41,6 +45,8 @@
     {
       "id": "8rkz6v51",
       "file": "Screen Shot 2020-05-25 at 9.40.28 PM.png",
+      "title": "Green kanban board of design process",
+      "description": "Many columns of process cards with coloured labels for a design work plan template, with board header controls.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -55,6 +61,8 @@
     {
       "id": "893zq5ff",
       "file": "Screen Shot 2020-05-25 at 9.40.37 PM.png",
+      "title": "Card detail modal with activity log",
+      "description": "Open card with label, description, comment box, move history and a right column of add-to-card and action buttons.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -69,6 +77,8 @@
     {
       "id": "f378x2f8",
       "file": "Screen Shot 2020-05-25 at 9.42.03 PM.png",
+      "title": "Editing a card description inline",
+      "description": "Card modal with the description in a text area, its text selected, with Save and formatting help below.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -83,6 +93,8 @@
     {
       "id": "bf4ddcgm",
       "file": "Screen Shot 2020-05-25 at 9.43.21 PM.png",
+      "title": "Board menu sidebar with activity feed",
+      "description": "Kanban board with the right menu open for background, search, stickers, automation, power-ups and recent activity.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -97,6 +109,8 @@
     {
       "id": "bc63r1tq",
       "file": "Screen Shot 2020-05-25 at 9.43.28 PM.png",
+      "title": "Board About panel with permissions",
+      "description": "Green kanban board with an About This Board sidebar showing creator, empty description and what members can do.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -111,6 +125,8 @@
     {
       "id": "k7dwx5gj",
       "file": "Screen Shot 2020-05-25 at 9.43.39 PM.png",
+      "title": "Commenting permissions popover in board settings",
+      "description": "Settings sidebar with an open list of commenting permission levels, members selected and higher options greyed out.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -125,6 +141,8 @@
     {
       "id": "t61eqg59",
       "file": "Screen Shot 2020-05-25 at 9.43.53 PM.png",
+      "title": "Profile and visibility account settings",
+      "description": "User profile page with tabs, a dog illustration, account notice and username and bio fields marked public.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -136,6 +154,8 @@
     {
       "id": "p8kd0xaz",
       "file": "Screen Shot 2020-05-25 at 9.43.59 PM.png",
+      "title": "Profile activity tab with history feed",
+      "description": "Account page listing teams with lock icons and a long chronological feed of card actions with links.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -150,6 +170,8 @@
     {
       "id": "vj1hv6k7",
       "file": "Screen Shot 2020-05-25 at 9.44.07 PM.png",
+      "title": "Profile cards tab grouped by board",
+      "description": "User's cards shown as mini kanban boards with sort and filter links above.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -164,6 +186,8 @@
     {
       "id": "daty4a0p",
       "file": "Screen Shot 2020-05-25 at 9.44.10 PM.png",
+      "title": "Account settings tab with notification options",
+      "description": "Settings list with links for email frequency, suggestions, marketing opt-in, colour blind mode and connected apps with Revoke.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -176,6 +200,8 @@
     {
       "id": "fwc188hr",
       "file": "Screen Shot 2020-05-25 at 9.44.14 PM.png",
+      "title": "Premium tier included notice tab",
+      "description": "Profile Gold tab with a centred message that the plan is included through the team's business subscription.",
       "tags": [
         "Account Setup",
         "Button",
@@ -189,6 +215,8 @@
     {
       "id": "bzmhreey",
       "file": "Screen Shot 2020-05-25 at 9.44.29 PM.png",
+      "title": "Boards switcher panel over open board",
+      "description": "Left drawer with search, starred, recent and personal board lists, while the board menu sidebar is open on the right.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -203,6 +231,8 @@
     {
       "id": "m35j6gw3",
       "file": "Screen Shot 2020-05-25 at 9.44.34 PM.png",
+      "title": "Search cards filter sidebar",
+      "description": "Board with a right panel offering a search field, label colours, members and due date filters.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -217,6 +247,8 @@
     {
       "id": "5wpqy1jp",
       "file": "Screen Shot 2020-05-25 at 9.44.41 PM.png",
+      "title": "Card filter with zero search results",
+      "description": "Filtering by a member leaves every list empty with card counts, a results badge in the header and the filter panel open.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -231,6 +263,8 @@
     {
       "id": "r28kmk1m",
       "file": "Screen Shot 2020-05-25 at 9.45.00 PM.png",
+      "title": "Automation tips panel with suggested buttons",
+      "description": "Full overlay for board automation with left nav, a husky and gifts illustration and suggested card buttons with Add.",
       "tags": [
         "Home",
         "Avatar",
@@ -245,6 +279,8 @@
     {
       "id": "v6ad136k",
       "file": "Screen Shot 2020-05-25 at 9.45.05 PM.png",
+      "title": "Suggested automation card button list",
+      "description": "Scrolled automation tips showing several suggested card actions in monospace with Add and delete, plus a show more link.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -259,6 +295,8 @@
     {
       "id": "f7vbnj7t",
       "file": "Screen Shot 2020-05-25 at 9.45.22 PM.png",
+      "title": "Card button builder with checklist actions",
+      "description": "Create a Card Button form with icon, title, options and stacked add checklist actions, with Save and Cancel.",
       "tags": [
         "Kanban Board",
         "Accordion",
@@ -273,6 +311,8 @@
     {
       "id": "wsndfep4",
       "file": "Screen Shot 2020-05-25 at 9.45.25 PM.png",
+      "title": "Add another action toolbar in button builder",
+      "description": "Lower part of the button form with action category icons such as move, dates and members above fill-in sentence templates.",
       "tags": [
         "Kanban Board",
         "Accordion",
@@ -287,6 +327,8 @@
     {
       "id": "fxk00rgj",
       "file": "Screen Shot 2020-05-25 at 9.45.31 PM.png",
+      "title": "Board name autocomplete in move action",
+      "description": "Automation builder with a long dropdown of board names under the on board field of a move card sentence.",
       "tags": [
         "Kanban Board",
         "Button",
@@ -301,6 +343,8 @@
     {
       "id": "r5rg70rg",
       "file": "Screen Shot 2020-05-25 at 9.45.44 PM.png",
+      "title": "Invite to board popover",
+      "description": "Popover with an email or name field, an invite link option and a disabled Send Invitation button over the board.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -315,6 +359,8 @@
     {
       "id": "se9sjyx8",
       "file": "Screen Shot 2020-05-25 at 9.45.46 PM.png",
+      "title": "Change board visibility popover",
+      "description": "Menu listing private, team, organization and public visibility with explanations, private checked.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -329,6 +375,8 @@
     {
       "id": "kpzdn7y3",
       "file": "Screen Shot 2020-05-25 at 9.45.49 PM.png",
+      "title": "Add board to a team popover",
+      "description": "Small popover with a team select, an Add button and a Create Team link over the kanban board.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -343,6 +391,8 @@
     {
       "id": "y9n3qp02",
       "file": "Screen Shot 2020-05-25 at 9.46.06 PM.png",
+      "title": "Empty card templates popover",
+      "description": "Popover at the bottom of a list saying there are no templates, with a Create a New Template button.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -357,6 +407,8 @@
     {
       "id": "d737699j",
       "file": "Screen Shot 2020-10-14 at 8.51.36 AM.png",
+      "title": "Board menu scrolled to activity history",
+      "description": "Kanban board with the right menu showing power-up slots and a long activity log.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -371,6 +423,8 @@
     {
       "id": "1z63yjw4",
       "file": "screenshot-trello.com-2020.03.31-13_36_02.png",
+      "title": "Boards home with starred and recent",
+      "description": "Dashboard with sidebar of teams and grids of photo board tiles for starred, recently viewed and personal boards.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -385,6 +439,8 @@
     {
       "id": "ctf77kvt",
       "file": "screenshot-trello.com-2020.03.31-13_36_59.png",
+      "title": "Template gallery featured categories",
+      "description": "Template home with category list, illustrated category tiles, new and notable template cards and a Find Template field.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -399,6 +455,8 @@
     {
       "id": "nha7zwf2",
       "file": "screenshot-trello.com-2020.03.31-13_37_26.png",
+      "title": "Business templates category grid",
+      "description": "Category page with breadcrumb and a three-column grid of template cards with images, authors and summaries.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -413,6 +471,8 @@
     {
       "id": "1d95nsqt",
       "file": "screenshot-trello.com-2020.03.31-13_44_27.png",
+      "title": "OKR template detail with board preview",
+      "description": "Template page with author, Share and Use Template buttons, a long explanation and an embedded preview of the board.",
       "tags": [
         "Home",
         "Card",
@@ -427,6 +487,8 @@
     {
       "id": "b7hw19vx",
       "file": "screenshot-trello.com-2020.03.31-13_44_47.png",
+      "title": "Share template popover with link",
+      "description": "Template detail with a share popover showing a referral illustration, copyable link, social icons and a public visibility note.",
       "tags": [
         "Home",
         "Card",
@@ -441,6 +503,8 @@
     {
       "id": "t3rbhp1z",
       "file": "screenshot-trello.com-2020.03.31-13_46_13.png",
+      "title": "Template gallery feedback popover",
+      "description": "Popover asking if the gallery is useful, with Yes and No buttons, a text box and Submit, over a template page.",
       "tags": [
         "Home",
         "Card",
@@ -455,6 +519,8 @@
     {
       "id": "hve8bd2z",
       "file": "screenshot-trello.com-2020.03.31-13_49_09.png",
+      "title": "Home feed with up next and starred",
+      "description": "Three-column home with team navigation, a card mentioning the user with reply and dismiss, and starred and recent board lists.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -469,6 +535,8 @@
     {
       "id": "4zke67rw",
       "file": "screenshot-trello.com-2020.03.31-13_49_54.png",
+      "title": "Team boards page with starred boards",
+      "description": "Team view with expanded team menu and grids of starred, your and other team board tiles plus a boards remaining tile.",
       "tags": [
         "Home",
         "Card",
@@ -483,6 +551,8 @@
     {
       "id": "45h7zqcz",
       "file": "screenshot-trello.com-2020.03.31-13_50_27.png",
+      "title": "Header search with saved searches dropdown",
+      "description": "Empty focused search field showing saved searches and a tip about operators, over the boards grid.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -497,6 +567,8 @@
     {
       "id": "pcb2g3hc",
       "file": "screenshot-trello.com-2020.03.31-13_52_01.png",
+      "title": "Hashtag search card results dropdown",
+      "description": "Typed hashtag query with a dropdown of labelled cards and their list and board, with save search link, over board tiles.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -511,6 +583,8 @@
     {
       "id": "41r0053y",
       "file": "screenshot-trello.com-2020.03.31-13_52_48.png",
+      "title": "Full search page for hashtag query",
+      "description": "Dedicated search screen with the query box on top and a list of card thumbnails beside titles and locations.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -525,6 +599,8 @@
     {
       "id": "pp57pwr4",
       "file": "screenshot-trello.com-2020.03.31-13_53_25.png",
+      "title": "End of card search results",
+      "description": "Scrolled search results with labelled and image cards and a Show more cards link at the bottom.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -539,6 +615,8 @@
     {
       "id": "vm5ygs6f",
       "file": "screenshot-trello.com-2020.03.31-13_53_38.png",
+      "title": "Blank search page with saved searches",
+      "description": "Full-page search with an empty field, a My Cards saved search and an operator tip with Learn more.",
       "tags": [
         "Home",
         "Search Bar",
@@ -552,6 +630,8 @@
     {
       "id": "t2tj26bf",
       "file": "screenshot-trello.com-2020.03.31-13_55_17.png",
+      "title": "Search autocomplete with operator suggestions",
+      "description": "Partial query dropdown offering did-you-mean operators, matching cards and boards over the home feed.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -566,6 +646,8 @@
     {
       "id": "enqnfj5y",
       "file": "screenshot-trello.com-2020.03.31-13_56_02.png",
+      "title": "Description operator search results",
+      "description": "Dropdown for a description query listing cards with design thumbnails, list and board names over the home feed.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -580,6 +662,8 @@
     {
       "id": "9b741xs1",
       "file": "screenshot-trello.com-2020.03.31-13_56_33.png",
+      "title": "Search operator help in dropdown",
+      "description": "Search panel open on an empty field explaining operators for members, labels, boards, lists, attachments and dates.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -594,6 +678,8 @@
     {
       "id": "fzhyr323",
       "file": "screenshot-trello.com-2020.03.31-13_56_47.png",
+      "title": "Scrolled search operator reference",
+      "description": "Further down the search help panel, listing due, created, edited, text and sort operators with examples.",
       "tags": [
         "Search",
         "Search Bar",
@@ -608,6 +694,8 @@
     {
       "id": "hb0dn8c8",
       "file": "screenshot-trello.com-2020.03.31-15_35_26.png",
+      "title": "Search results ending with matching boards",
+      "description": "Dropdown scrolled past card matches to a show more link and a two-column list of matching boards.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -622,6 +710,8 @@
     {
       "id": "gpm6bk1r",
       "file": "screenshot-trello.com-2020.03.31-15_38_39.png",
+      "title": "Project framework board with menu open",
+      "description": "Green board with stage lists and placeholder project cards, and the menu sidebar showing actions and activity.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -636,6 +726,8 @@
     {
       "id": "03va4jwd",
       "file": "screenshot-trello.com-2020.03.31-15_38_53.png",
+      "title": "Card search panel with stage labels",
+      "description": "Search Cards sidebar listing stage labels, a hidden labels link, members and due date filters beside the board.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -650,6 +742,8 @@
     {
       "id": "n2kjd1mn",
       "file": "screenshot-trello.com-2020.03.31-15_39_09.png",
+      "title": "Typed card filter narrowing board",
+      "description": "A one-letter query filters the lists, showing a results count in the header and Clear Search in the panel.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -664,6 +758,8 @@
     {
       "id": "087pn3qa",
       "file": "screenshot-trello.com-2020.03.31-15_41_38.png",
+      "title": "Team popover on a filtered board",
+      "description": "Add to a Team popover with team select over a board filtered to one search result, with per-list card counts.",
       "tags": [
         "Kanban Board",
         "Button",
@@ -676,6 +772,8 @@
     {
       "id": "nqh3k1c5",
       "file": "screenshot-trello.com-2020.03.31-15_42_02.png",
+      "title": "Visibility menu on framework board",
+      "description": "Change Visibility popover explaining private, team, organization and public, open over the project stage lists.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -690,6 +788,8 @@
     {
       "id": "11eqmx2n",
       "file": "screenshot-trello.com-2020.03.31-15_42_15.png",
+      "title": "Board member popover with permissions",
+      "description": "Clicking a header avatar opens a small card with profile edit, change permissions and view activity links.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -704,6 +804,8 @@
     {
       "id": "x4hqmz1e",
       "file": "screenshot-trello.com-2020.03.31-15_42_29.png",
+      "title": "Empty invite popover with link option",
+      "description": "Invite To Board popover with a blank email or name field, Create Link and disabled send, on a mostly empty green board.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -717,6 +819,8 @@
     {
       "id": "5m8jzc0f",
       "file": "screenshot-trello.com-2020.03.31-15_42_50.png",
+      "title": "Invite member autocomplete suggestions",
+      "description": "Invite popover with a typed name and a list of matching people with initials and inactivity notes.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -730,6 +834,8 @@
     {
       "id": "nqjvxsxd",
       "file": "screenshot-trello.com-2020.03.31-15_43_07.png",
+      "title": "Card modal with checklist",
+      "description": "Open card with label, empty description, an unchecked checklist with progress bar, comment box and action column.",
       "tags": [
         "Goal & Task",
         "Card",
@@ -744,6 +850,8 @@
     {
       "id": "4br0fkmj",
       "file": "screenshot-trello.com-2020.03.31-15_43_17.png",
+      "title": "Card share and more popover",
+      "description": "Card modal with a popover offering print, export, card link, embed code and an email-to-card address.",
       "tags": [
         "Goal & Task",
         "Accordion",
@@ -758,6 +866,8 @@
     {
       "id": "mwtcjcjj",
       "file": "screenshot-trello.com-2020.03.31-15_46_07.png",
+      "title": "Change due date popover with calendar",
+      "description": "Card modal with a date and time fields, month grid, reminder select, Save and Remove buttons.",
       "tags": [
         "Goal & Task",
         "Accordion",
@@ -772,6 +882,8 @@
     {
       "id": "dxaaeetn",
       "file": "screenshot-trello.com-2020.03.31-15_54_17.png",
+      "title": "Notifications panel over home feed",
+      "description": "Right drawer listing card updates as mini card previews with unread dots and Mark All as Read, over the home page.",
       "tags": [
         "Kanban Board",
         "Card",

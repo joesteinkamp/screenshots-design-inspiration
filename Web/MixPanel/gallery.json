@@ -15,6 +15,8 @@
     {
       "id": "azdqd55x",
       "file": "Dashboard.png",
+      "title": "Rider product metrics dashboard",
+      "description": "Analytics board with sidebar of dashboards, activation funnel, completions, OS donut, country bars and retention tiles.",
       "tags": [
         "Dashboard",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "m68vxz56",
       "file": "mixpanel-demo-1.png",
+      "title": "Company KPI dashboard in browser window",
+      "description": "Pinned dashboard with big account number, trend line, plan donut, horizontal bars and active user lines.",
       "tags": [
         "Dashboard",
         "Card",
@@ -43,6 +47,8 @@
     {
       "id": "6e2j4bya",
       "file": "mixpanel-demo-2.png",
+      "title": "How-to example dashboard with report cards",
+      "description": "Dashboard with date presets and four tutorial reports: event bars, multi-line trend, donut and stacked bars, one outlined on hover.",
       "tags": [
         "Dashboard",
         "Card",
@@ -57,6 +63,8 @@
     {
       "id": "2g26vfd7",
       "file": "old_Dashboards.png",
+      "title": "Layered analytics report card collage",
+      "description": "Marketing composite of retention bars, rides line, funnel, downloads donuts and top events.",
       "tags": [
         "Dashboard",
         "Badge",
@@ -70,6 +78,8 @@
     {
       "id": "1qkm9772",
       "file": "old_Flows.png",
+      "title": "User flow Sankey diagram by cohort",
+      "description": "Flow report with start, end, cohort and time selectors, linked step columns and paid versus free legend.",
       "tags": [
         "Dashboard",
         "Card",
@@ -84,6 +94,8 @@
     {
       "id": "vd2zpf9m",
       "file": "old_Insights-report-visualization.png",
+      "title": "Query builder with year comparison bars",
+      "description": "Sentence-style metric selectors above a table of cities with solid and striped horizontal bars.",
       "tags": [
         "Dashboard",
         "Table",
@@ -98,6 +110,8 @@
     {
       "id": "8zdd5e13",
       "file": "old_Mixpanel-Funnel-Analysis-.png",
+      "title": "Funnel chart with conversion rate tags",
+      "description": "Close-up of three funnel bars, the last one small and orange, with percentage labels on the drop-off shading.",
       "tags": [
         "Charts",
         "Progress Indicator",
@@ -109,6 +123,8 @@
     {
       "id": "bxc2vwnv",
       "file": "old_Mixpanel-Funnel-Analysis-report.png",
+      "title": "Funnel step popover with cohort actions",
+      "description": "Hovering the middle bar opens completion rate with create cohort, view users and contributing segment options.",
       "tags": [
         "Dashboard",
         "Progress Indicator",
@@ -123,6 +139,8 @@
     {
       "id": "rbkm9hmz",
       "file": "old_Mixpanel-Retention-Analysis-of-two-cohorts.png",
+      "title": "Cohort retention table with sentence filters",
+      "description": "Dropdown-built query above a weekly retention heat table for two cohorts in shades of blue.",
       "tags": [
         "Dashboard",
         "Table",
@@ -136,6 +154,8 @@
     {
       "id": "b1zneeg4",
       "file": "old_cohorts.png",
+      "title": "Cohort comparison horizontal bar report",
+      "description": "Sentence-style selectors for an event and audiences, then a table with four coloured bars per cohort.",
       "tags": [
         "Dashboard",
         "Table",
@@ -148,6 +168,8 @@
     {
       "id": "ykm4e610",
       "file": "old_custom-alerts.png",
+      "title": "Create custom threshold alert dialog",
+      "description": "Form with alert name, value condition, frequency and recipients, Cancel and Create Alert, over concentric rings.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -160,6 +182,8 @@
     {
       "id": "7wz7fjxg",
       "file": "old_granular-behavioral-targeting.png",
+      "title": "Message target criteria condition builder",
+      "description": "Stacked condition blocks joined by an AND badge, choosing a user cohort and an event frequency.",
       "tags": [
         "Filter & Sort",
         "Text Field",
@@ -170,6 +194,8 @@
     {
       "id": "wbqhh3ga",
       "file": "old_group-analytics-hero-1.png",
+      "title": "Unique counting identifier dropdown",
+      "description": "Close-up of a query header with a menu choosing user, billing account or device as the unique key.",
       "tags": [
         "Dashboard",
         "Dropdown Menu",
@@ -181,6 +207,8 @@
     {
       "id": "ahfgtw62",
       "file": "old_img-iq.png",
+      "title": "Schema violation popover on event table",
+      "description": "Event dictionary table with type, status and volume columns, overlaid by a warning card detailing an unexpected event.",
       "tags": [
         "Dashboard",
         "Table",
@@ -193,6 +221,8 @@
     {
       "id": "wcnmwnn3",
       "file": "old_img24.png",
+      "title": "Conversion likelihood donut quartet",
+      "description": "Four ring gauges labelled A to D with percentages and how much more or less likely each group converts.",
       "tags": [
         "Dashboard",
         "Progress Indicator",
@@ -204,6 +234,8 @@
     {
       "id": "9c1h4kmw",
       "file": "old_img25.png",
+      "title": "Anomaly detection popover on trend line",
+      "description": "Line chart with notification card and an anomaly card comparing actual to forecast, driving segment and Share.",
       "tags": [
         "Dashboard",
         "Card",
@@ -217,6 +249,8 @@
     {
       "id": "qf976qyb",
       "file": "old_img26.png",
+      "title": "Retention table with detected segment insight",
+      "description": "Referrer retention heatmap with one cell highlighted and a tooltip explaining an underperforming segment.",
       "tags": [
         "Dashboard",
         "Table",
@@ -230,6 +264,8 @@
     {
       "id": "p2p9j5sc",
       "file": "old_img27.png",
+      "title": "Correlation analysis strength sliders",
+      "description": "Goal correlation query with a floating card of diverging bars rating three factors positive or unlikely.",
       "tags": [
         "Dashboard",
         "Slider",
@@ -243,6 +279,8 @@
     {
       "id": "kq1yghf9",
       "file": "old_img37.png",
+      "title": "Inline editing event name and tags",
+      "description": "Event details rows with name field in edit mode, Save edits button, removable tag pills and status.",
       "tags": [
         "Edit",
         "Text Field",
@@ -257,6 +295,8 @@
     {
       "id": "kp63m18q",
       "file": "old_img38.png",
+      "title": "Teams and users permission management",
+      "description": "Team checklist with member avatars beside a user list and a role dropdown describing admin, consumer and analyst.",
       "tags": [
         "Filter & Sort",
         "Kanban Board",
@@ -273,6 +313,8 @@
     {
       "id": "12kmd4fm",
       "file": "old_img63.png",
+      "title": "Message delivery schedule settings",
+      "description": "Scheduling form with start, time, timezone and stop controls, the one-time versus recurring menu open.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -285,6 +327,8 @@
     {
       "id": "69xsa5rt",
       "file": "old_lexicon-data-dictionary-1.png",
+      "title": "Event search with definition hover card",
+      "description": "Typing in the event picker lists matches, and a side card shows description, owner, tags and volume over a chart.",
       "tags": [
         "Dashboard",
         "Card",
@@ -299,6 +343,8 @@
     {
       "id": "s16cfyzn",
       "file": "old_user-group-1.png",
+      "title": "User profile card over activity timeline",
+      "description": "Floating profile with photo, contact lines, tabs and a properties list, overlapping a timestamped event timeline.",
       "tags": [
         "My Account & Profile",
         "Avatar",

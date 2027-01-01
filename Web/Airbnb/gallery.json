@@ -16,6 +16,8 @@
     {
       "id": "fygfj9hj",
       "file": "Screen Shot 2020-05-25 at 10.05.56 PM.png",
+      "title": "Online experience overview with sticky booking bar",
+      "description": "Long description section with heading at left and text at right, anchor tabs on top and a sticky footer with price and See dates button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -28,6 +30,8 @@
     {
       "id": "9b945v88",
       "file": "Screen Shot 2020-05-25 at 10.06.01 PM.png",
+      "title": "Guest reviews with host replies",
+      "description": "Reviews section with overall star score on the left and stacked reviews with avatars and nested host responses, above a sticky booking bar.",
       "tags": [
         "Product Detail",
         "Rating Control",
@@ -41,6 +45,8 @@
     {
       "id": "dadcvvhv",
       "file": "Screen Shot 2020-05-25 at 10.06.06 PM.png",
+      "title": "Multi-month availability calendar on experience page",
+      "description": "Four months side by side with few open dates, a Select a date button and cancellation policy below, with sticky price bar.",
       "tags": [
         "Calendar",
         "Button",
@@ -51,6 +57,8 @@
     {
       "id": "hgvzesy3",
       "file": "Screen Shot 2020-05-25 at 10.06.11 PM.png",
+      "title": "Similar online experiences carousel and footer",
+      "description": "Row of six portrait experience cards with location, price and rating, followed by multi-column footer links and a sticky booking bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -65,6 +73,8 @@
     {
       "id": "17mektcc",
       "file": "Screen Shot 2020-05-25 at 10.07.23 PM.png",
+      "title": "Apartment listing details with reservation card",
+      "description": "Listing page with host summary, highlight rows, description and bedroom cards, beside a sticky price card with dates, guests, Reserve and fee breakdown.",
       "tags": [
         "Product Detail",
         "Card",
@@ -79,6 +89,8 @@
     {
       "id": "xh2rq0ra",
       "file": "Screen Shot 2020-05-25 at 10.07.28 PM.png",
+      "title": "Listing amenities and date calendar",
+      "description": "Two-column amenity icons with a show all button and a two-month calendar with selected nights, next to the floating reservation card.",
       "tags": [
         "Checkout",
         "Button",
@@ -93,6 +105,8 @@
     {
       "id": "3e4spyr7",
       "file": "Screen Shot 2020-05-25 at 10.07.32 PM.png",
+      "title": "Listing ratings breakdown and guest reviews",
+      "description": "Category score bars above a two-column grid of short reviews with avatars, with a sticky top bar showing price and Reserve.",
       "tags": [
         "Product Detail",
         "Rating Control",
@@ -107,6 +121,8 @@
     {
       "id": "anx0ktgh",
       "file": "Screen Shot 2020-05-25 at 10.07.39 PM.png",
+      "title": "Listing location section with neighborhood map",
+      "description": "Wide street map with a home marker and an exact location after booking note, neighborhood text and a more about the location button.",
       "tags": [
         "Product Detail",
         "Map Pin",
@@ -120,6 +136,8 @@
     {
       "id": "rr9wjw4a",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_18.png",
+      "title": "Five-star stay rating, first review step",
+      "description": "Review flow step with five filled stars labelled Great, a safety issue link, progress bar, save and exit and Next.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -131,6 +149,8 @@
     {
       "id": "t3y7dx5w",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_25.png",
+      "title": "Four-star rating selected in review flow",
+      "description": "Star rating step with four stars filled and the label Good above them.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -142,6 +162,8 @@
     {
       "id": "f8prcm28",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_41.png",
+      "title": "Three-star rating selected in review flow",
+      "description": "Star rating step with three stars filled and the label OK.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -153,6 +175,8 @@
     {
       "id": "2j58t5p0",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_50.png",
+      "title": "Two-star rating selected in review flow",
+      "description": "Star rating step with two stars filled and the label Bad.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -164,6 +188,8 @@
     {
       "id": "07dms60y",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_56.png",
+      "title": "One-star rating selected in review flow",
+      "description": "Star rating step with a single filled star labelled Terrible and a Next button.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -175,6 +201,8 @@
     {
       "id": "ptjngyj9",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_02.png",
+      "title": "Comfort question with three radio answers",
+      "description": "Second review step asking whether the place was comfortably set up, with yes selected among three options, Back and Next.",
       "tags": [
         "Feedback",
         "Radio Button",
@@ -186,6 +214,8 @@
     {
       "id": "kgc37vx6",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_08.png",
+      "title": "Comfort reasons checklist, nothing checked",
+      "description": "Multi-select list of reasons a place was comfortable with all boxes empty and a Skip button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Checkbox",
@@ -199,6 +229,8 @@
     {
       "id": "c9ym2vfy",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_23.png",
+      "title": "Comfort reasons checklist with five selected",
+      "description": "Same checklist with five reasons ticked and the Skip button changed to Next.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -211,6 +243,8 @@
     {
       "id": "akf7t0nr",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_35.png",
+      "title": "Hospitality question with yes selected",
+      "description": "Fourth step asking whether the guest felt at home, with three radio choices and Back and Next.",
       "tags": [
         "Feedback",
         "Radio Button",
@@ -222,6 +256,8 @@
     {
       "id": "z1bkd72k",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_55.png",
+      "title": "Welcome reasons multi-select checklist",
+      "description": "Checklist of host behaviours that made the guest feel welcome, four boxes ticked.",
       "tags": [
         "Feature Info",
         "Checkbox",
@@ -233,6 +269,8 @@
     {
       "id": "y4vsfpek",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_54_15.png",
+      "title": "Design and decor rating question",
+      "description": "Review step asking if the place was well designed, with three radio answers and progress bar mostly filled.",
       "tags": [
         "Feedback",
         "Radio Button",
@@ -246,6 +284,8 @@
     {
       "id": "h0ea22qj",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_54_42.png",
+      "title": "Style observations checklist in review",
+      "description": "Multi-select list about the home's style with three of six options checked.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -258,6 +298,8 @@
     {
       "id": "gp20t5c0",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_55_03.png",
+      "title": "Improvement category chips with one selected",
+      "description": "Private feedback step with outlined category chips, the amenities chip filled dark, plus Back and Next.",
       "tags": [
         "Signup",
         "Button",
@@ -269,6 +311,8 @@
     {
       "id": "q3vagczj",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_55_28.png",
+      "title": "Issue follow-up chips and text box",
+      "description": "Detail step asking what was wrong with amenities, with issue chips, an optional text area and Skip.",
       "tags": [
         "Signup",
         "Button",
@@ -282,6 +326,8 @@
     {
       "id": "481aat58",
       "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-13_02_06.png",
+      "title": "Review submitted thank you screen",
+      "description": "Completion message thanking the guest and asking them to confirm a few details for future guests, with a Done button.",
       "tags": [
         "Feedback",
         "Text Field",
@@ -292,6 +338,8 @@
     {
       "id": "6rnew7d7",
       "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_11_49.png",
+      "title": "Arrival method radio list",
+      "description": "Post-review question on how the guest got in, with options including smart lock, keypad and lockbox, one selected, and a teal Next.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -304,6 +352,8 @@
     {
       "id": "8axvsgrn",
       "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_12_20.png",
+      "title": "Parking availability yes no not sure",
+      "description": "Four parking questions, each answered with a segmented yes, no or not sure control, selected buttons filled dark.",
       "tags": [
         "Signup",
         "Button",
@@ -317,6 +367,8 @@
     {
       "id": "xztqttjp",
       "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_12_33.png",
+      "title": "Place type radio question for future guests",
+      "description": "Radio list describing the space as entire place, private room, shared room or something else, with explanatory lines.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -329,6 +381,8 @@
     {
       "id": "vyy29jgk",
       "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_12_44.png",
+      "title": "Kitchen appliance checklist with segmented buttons",
+      "description": "Six appliances each with yes, no and not sure buttons, five answered yes, with Back and Next.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -342,6 +396,8 @@
     {
       "id": "g5fkr4zt",
       "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_12_55.png",
+      "title": "Amenity confirmation step with Finish button",
+      "description": "Final detail step confirming wifi, TV, hot water and other amenities via segmented buttons, with Finish.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -354,6 +410,8 @@
     {
       "id": "jh221780",
       "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_13_02.png",
+      "title": "Post-review referral invite screen",
+      "description": "Thank you page with gift icon, email invite field, copyable referral link and Invite friends or Not now buttons.",
       "tags": [
         "Invite Teammates",
         "Button",
@@ -365,6 +423,8 @@
     {
       "id": "s02n7sq7",
       "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_02_54.png",
+      "title": "Yellow five-star stay rating step",
+      "description": "First review step asking how the stay was, five gold stars labelled Great, an unsafe behavior link and teal Next.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -376,6 +436,8 @@
     {
       "id": "52t77tsm",
       "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_03_20.png",
+      "title": "Highlight badges, none selected",
+      "description": "Illustrated circular badges for hospitality, amenities, responses and more, all faded, with a Skip button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -387,6 +449,8 @@
     {
       "id": "ssk2d3q2",
       "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_04_10.png",
+      "title": "Highlight badges with all selected",
+      "description": "The same illustrated badges outlined dark with bold labels after selecting each, and the button reading Next.",
       "tags": [
         "Feature Info",
         "Icon",
@@ -398,6 +462,8 @@
     {
       "id": "xgd6zgbv",
       "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_04_25.png",
+      "title": "Trip expectations comparison radio list",
+      "description": "Step asking how the stay compared with expectations across five radio options, the best one selected.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -410,6 +476,8 @@
     {
       "id": "7wv6r9ca",
       "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_05_16.png",
+      "title": "Private category star ratings, all empty",
+      "description": "Form rating cleanliness, accuracy, check-in, communication, location and value with grey stars and a disabled Next.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -421,6 +489,8 @@
     {
       "id": "t4hawwzv",
       "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_05_36.png",
+      "title": "Private note to host text field",
+      "description": "Step with an empty text area for a private message to the host and Back and Skip.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -433,6 +503,8 @@
     {
       "id": "1a9taxma",
       "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_07_09.png",
+      "title": "Write public review with disabled Done",
+      "description": "Public review step with an empty text box, progress nearly complete and a greyed Done button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -445,6 +517,8 @@
     {
       "id": "qjvmw8fq",
       "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_11_20.png",
+      "title": "Prompt to confirm more place details",
+      "description": "Completion page with a house illustration inviting the guest to answer a few quick questions, with OK and Not now.",
       "tags": [
         "Confirmation",
         "Text Field",

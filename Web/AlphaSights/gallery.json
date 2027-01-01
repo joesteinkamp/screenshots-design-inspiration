@@ -15,6 +15,8 @@
     {
       "id": "ngvzmk1q",
       "file": "Screen Shot 2022-01-11 at 4.58.12 PM.png",
+      "title": "Expert list with filter sidebar",
+      "description": "Expert network project page with status and group checkboxes, and expert cards with bullet experience and Request, Star, Hide.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -29,6 +31,8 @@
     {
       "id": "1q9erwea",
       "file": "Screen Shot 2022-01-11 at 4.58.19 PM.png",
+      "title": "Expert table view with request buttons",
+      "description": "Table of experts with group, company, position, tenure and status columns, each row with Request, star and hide.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -43,6 +47,8 @@
     {
       "id": "wtzxgqnm",
       "file": "Screen Shot 2022-01-11 at 4.58.33 PM.png",
+      "title": "Table search highlighting matched term",
+      "description": "Expert table filtered by a typed word, matching cells highlighted yellow and match counts beside linked names.",
       "tags": [
         "Dashboard",
         "Table",
@@ -57,6 +63,8 @@
     {
       "id": "s5am527h",
       "file": "Screen Shot 2022-01-11 at 4.58.41 PM.png",
+      "title": "List view search with highlighted matches",
+      "description": "Card list filtered by keyword with yellow highlights in titles and bullets, filter sidebar still visible.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -71,6 +79,8 @@
     {
       "id": "3v03zgn9",
       "file": "Screen Shot 2022-01-11 at 4.59.23 PM.png",
+      "title": "Expert detail drawer with relevant experience",
+      "description": "Slide-over with previous and next arrows, long experience bullets and a Request panel, over a dimmed filtered list.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -85,6 +95,8 @@
     {
       "id": "dhr3b1ej",
       "file": "Screen Shot 2022-01-11 at 5.00.05 PM.png",
+      "title": "Expert cards with filters collapsed",
+      "description": "Full-width centered expert cards with the filter sidebar hidden and list view selected.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -99,6 +111,8 @@
     {
       "id": "0fy0czf0",
       "file": "Screen Shot 2022-01-11 at 5.00.13 PM.png",
+      "title": "Compliance resources tray expanded",
+      "description": "Expert list with a bottom drawer open showing a compliance video thumbnail and short explanation.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -113,6 +127,8 @@
     {
       "id": "4yxg2g01",
       "file": "Screen Shot 2022-01-11 at 5.00.24 PM.png",
+      "title": "Project lead contact card dropdown",
+      "description": "Header profile menu opened into a contact card with photo, role, phone numbers and email.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -127,6 +143,8 @@
     {
       "id": "c7qwwh0n",
       "file": "Screen Shot 2022-01-11 at 5.01.55 PM.png",
+      "title": "Contact card dropdown with placeholder details",
+      "description": "Same header contact card variant filled with sample phone numbers, over the expert list and compliance tray.",
       "tags": [
         "Browse & Discover",
         "Card",

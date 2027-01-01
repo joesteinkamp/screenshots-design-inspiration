@@ -15,6 +15,8 @@
     {
       "id": "c7e9nv71",
       "file": "Screen Shot 2021-05-05 at 10.16.23 AM.png",
+      "title": "Logged-out homepage with headline and story cards",
+      "description": "Centered headline with a red underline and Sign up button above a row of topic tabs and a three-column grid of publisher photo cards.",
       "tags": [
         "Home",
         "Hero Image",
@@ -29,6 +31,8 @@
     {
       "id": "52rrkj05",
       "file": "Screen Shot 2021-05-05 at 10.16.41 AM.png",
+      "title": "Search dropdown with popular topics list",
+      "description": "Search field expanded into a right-side panel over the dimmed homepage, listing a video channel entry and large hashtag topics to pick from.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -40,6 +44,8 @@
     {
       "id": "c98crrjw",
       "file": "Screen Shot 2021-05-05 at 10.17.00 AM.png",
+      "title": "Travel topic page with follow buttons",
+      "description": "Logged-out hashtag page with centered topic name, follower count, and Follow, Add favorite, Share and Flip buttons above three article cards.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -54,6 +60,8 @@
     {
       "id": "eqf56at0",
       "file": "Screen Shot 2021-05-05 at 10.17.04 AM.png",
+      "title": "Sign-up prompt triggered by liking a story",
+      "description": "Small modal over a dimmed topic page saying that liking requires an account, with a single Continue button.",
       "tags": [
         "Signup",
         "Button",
@@ -65,6 +73,8 @@
     {
       "id": "n6nbqvj6",
       "file": "Screen Shot 2021-05-05 at 10.17.09 AM.png",
+      "title": "Sign-up prompt triggered by following a topic",
+      "description": "Small modal over a dimmed topic page saying that following people and content requires an account, with a single Continue button.",
       "tags": [
         "Signup",
         "Button",
@@ -76,6 +86,8 @@
     {
       "id": "4xfnf0g4",
       "file": "Screen Shot 2021-05-05 at 10.18.35 AM.png",
+      "title": "Search results with top result and publishers",
+      "description": "Results heading for a typed query above collapsible sections: one square tile as top result and a row of publisher tiles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -90,6 +102,8 @@
     {
       "id": "em2mwnxc",
       "file": "Screen Shot 2021-05-05 at 10.18.39 AM.png",
+      "title": "Search results grid of magazines and profiles",
+      "description": "Collapsible Magazines and Profiles sections of square tiles with overlaid names, photos or solid red fills, and a See more button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -104,6 +118,8 @@
     {
       "id": "qqerzdqy",
       "file": "Screen Shot 2021-05-05 at 10.18.47 AM.png",
+      "title": "Login card over desk photo background",
+      "description": "Centered login card with social sign-in icons, username and password fields, forgot password link and sign-up link on a dimmed full-page photo.",
       "tags": [
         "Login",
         "Button",
@@ -117,6 +133,8 @@
     {
       "id": "v8b6jyea",
       "file": "Screen Shot 2021-05-05 at 10.19.04 AM.png",
+      "title": "Personalized For You news feed",
+      "description": "Signed-in feed under a topic navigation bar, with a centered page title and three columns of stories showing who added each, headline and excerpt.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -131,6 +149,8 @@
     {
       "id": "60ft344c",
       "file": "Screen Shot 2021-05-05 at 10.19.22 AM.png",
+      "title": "Feed cards with share, like and add actions",
+      "description": "Scrolled feed of three article cards with topic tags, excerpts, timestamps and a footer row of share, like, add and more icons.",
       "tags": [
         "News Feed",
         "Card",
@@ -145,6 +165,8 @@
     {
       "id": "wr93hg0p",
       "file": "Screen Shot 2021-05-05 at 10.19.29 AM.png",
+      "title": "Story overflow menu open on feed card",
+      "description": "Three-column feed with a popover from one card's more button offering Like, Flip, Share, Go to publisher, Report and a Follow button.",
       "tags": [
         "News Feed",
         "Card",
@@ -159,6 +181,8 @@
     {
       "id": "92axvapw",
       "file": "Screen Shot 2021-05-05 at 10.19.38 AM.png",
+      "title": "Daily news edition with lead story",
+      "description": "Curated edition page with a bracket-framed masthead and Follow button, then a Latest News section led by a large photo story with side text.",
       "tags": [
         "News Feed",
         "Card",
@@ -173,6 +197,8 @@
     {
       "id": "g99myzk6",
       "file": "Screen Shot 2021-05-05 at 10.19.56 AM.png",
+      "title": "Daily edition with Edit Favorites tooltip",
+      "description": "Edition page with an Edit Favorites button dropped down below the navigation tabs, above the masthead and latest news list.",
       "tags": [
         "News Feed",
         "Card",
@@ -187,6 +213,8 @@
     {
       "id": "gqd0faey",
       "file": "Screen Shot 2021-05-05 at 10.20.01 AM.png",
+      "title": "Edit favorites modal with reorderable topics",
+      "description": "Modal over a dimmed page listing favorite topics with drag handles and remove buttons, plus Add favorite and Close.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -200,6 +228,8 @@
     {
       "id": "52c8r88w",
       "file": "Screen Shot 2021-05-05 at 10.20.14 AM.png",
+      "title": "Following page with filterable topic tile grid",
+      "description": "Followed items shown as a dense grid of square image tiles, with All, Topics, Profiles, Magazines and Videos filter tabs.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -214,6 +244,8 @@
     {
       "id": "bsbs12nm",
       "file": "Screen Shot 2021-05-05 at 10.20.26 AM.png",
+      "title": "Followed topic page with account menu open",
+      "description": "Astronomy hashtag page with an Unfollow button and story cards, and the avatar dropdown listing profile, analytics, settings, dark mode and log out.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -228,6 +260,8 @@
     {
       "id": "t3crjvr1",
       "file": "Screen Shot 2021-05-05 at 10.20.31 AM.png",
+      "title": "User profile with magazines and smart magazines",
+      "description": "Profile header with avatar, share buttons and follower stats above sections for creating a magazine and locked, editable smart magazine tiles.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -242,6 +276,8 @@
     {
       "id": "gw1015e9",
       "file": "Screen Shot 2021-05-05 at 10.20.41 AM.png",
+      "title": "Analytics page with nothing to show",
+      "description": "Empty state with a single centered line saying no analytics are available, above footer links.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -254,6 +290,8 @@
     {
       "id": "cwcqxkzq",
       "file": "Screen Shot 2021-05-05 at 10.21.20 AM.png",
+      "title": "User settings form with avatar upload",
+      "description": "Settings page with name, username, email, password confirmation and bio fields, a private profile checkbox and a file picker.",
       "tags": [
         "Settings & Preferences",
         "Avatar",
@@ -267,6 +305,8 @@
     {
       "id": "t7davpmg",
       "file": "Screen Shot 2021-05-05 at 10.21.22 AM.png",
+      "title": "Email preference checkboxes and account actions",
+      "description": "Lower part of settings with email subscription checkboxes, links to change password or delete the account, and a Save button.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -280,6 +320,8 @@
     {
       "id": "j460dy3m",
       "file": "Screen Shot 2021-05-05 at 10.21.37 AM.png",
+      "title": "For You news feed in dark mode",
+      "description": "Personalized feed on a near-black background with three story columns, video play overlay on one, and a link address shown at bottom left.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -294,6 +336,8 @@
     {
       "id": "5g42zkr3",
       "file": "Screen Shot 2021-05-05 at 10.21.53 AM.png",
+      "title": "Video editor's picks in dark mode",
+      "description": "Video tab with a centered Editor's Picks title, action buttons and three video cards with play overlays and durations on a dark background.",
       "tags": [
         "News Feed",
         "Card",

@@ -14,6 +14,8 @@
     {
       "id": "bnhmpffc",
       "file": "Screenshot 2024-03-27 at 10.00.11 PM.png",
+      "title": "Autonomous agent setup with goal entered",
+      "description": "Dark agent builder with sidebar, three example agent cards, name and goal fields filled, a tools button and run controls.",
       "tags": [
         "Home",
         "Button",
@@ -28,6 +30,8 @@
     {
       "id": "kb5md5x7",
       "file": "Screenshot 2024-03-27 at 10.02.14 PM.png",
+      "title": "Welcome modal explaining autonomous agents",
+      "description": "Dark intro dialog over a blurred app, describing how agents pursue goals, with social links, a documentation link and Close.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -41,6 +45,8 @@
     {
       "id": "zzxxve2v",
       "file": "Screenshot 2024-03-27 at 10.02.49 PM.png",
+      "title": "Agent run adding tasks and loading",
+      "description": "Log of a new goal, added tasks and a web search in stacked rows, with the first task still loading and pause and stop controls active.",
       "tags": [
         "Home",
         "Button",
@@ -55,6 +61,8 @@
     {
       "id": "4ky5hw56",
       "file": "Screenshot 2024-03-27 at 10.04.10 PM.png",
+      "title": "Agent task output with research text",
+      "description": "Running agent log with an expanded long-form research answer on a market, numbered citations and a chat input below.",
       "tags": [
         "Home",
         "Text Field",
@@ -67,6 +75,8 @@
     {
       "id": "cdxbxe0z",
       "file": "Screenshot 2024-03-27 at 10.04.23 PM.png",
+      "title": "Agent task result with source citations",
+      "description": "Task output with inline numbered references and a row of source link cards beneath the analysis.",
       "tags": [
         "Home",
         "Button",
@@ -81,6 +91,8 @@
     {
       "id": "3j1ey3vx",
       "file": "Screenshot 2024-03-27 at 10.05.03 PM.png",
+      "title": "Agent stopped at maximum loop limit",
+      "description": "Log ending with finished tasks, a yellow warning that the loop limit was exceeded and a Summarize button.",
       "tags": [
         "Home",
         "Button",
@@ -95,6 +107,8 @@
     {
       "id": "bysmsmh1",
       "file": "Screenshot 2024-03-27 at 10.05.39 PM.png",
+      "title": "Agent summary report with numbered lists",
+      "description": "Final summary in a dark output panel with headings and numbered comparison points, and a scroll-to-bottom button.",
       "tags": [
         "Home",
         "Text Field",
@@ -109,6 +123,8 @@
     {
       "id": "nzdkk6jx",
       "file": "Screenshot 2024-03-27 at 10.05.55 PM.png",
+      "title": "End of agent summary with conclusion",
+      "description": "Scrolled bottom of the generated report, showing comparison paragraphs and a closing conclusion above the chat input.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -121,6 +137,8 @@
     {
       "id": "k06b4ptb",
       "file": "Screenshot 2024-03-27 at 9.52.25 PM.png",
+      "title": "Empty agent builder with example cards",
+      "description": "Start state for creating an agent, with three example cards, a default name, placeholder goal text and disabled run controls.",
       "tags": [
         "Home",
         "Button",

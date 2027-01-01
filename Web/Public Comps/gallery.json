@@ -14,6 +14,8 @@
     {
       "id": "y6ypsr6c",
       "file": "Screen Shot 2022-01-06 at 8.59.29 AM.png",
+      "title": "Benchmarks dashboard with ranked bar charts",
+      "description": "Filtered by a high-growth tag, with an upgrade banner, percentile toggles and bar charts with median lines.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -28,6 +30,8 @@
     {
       "id": "p4zevnad",
       "file": "Screen Shot 2022-01-06 at 9.00.16 AM.png",
+      "title": "Revenue multiple time series with tooltip",
+      "description": "Multi-line chart by growth tier with range buttons, hover crosshair and a values tooltip.",
       "tags": [
         "Dashboard",
         "Card",
@@ -42,6 +46,8 @@
     {
       "id": "72f7hs34",
       "file": "Screen Shot 2022-01-06 at 9.00.27 AM.png",
+      "title": "Company directory in three columns",
+      "description": "Upcoming IPOs, new IPOs and all companies as text links with ticker and financials.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -56,6 +62,8 @@
     {
       "id": "61t13a68",
       "file": "Screen Shot 2022-01-06 at 9.00.43 AM.png",
+      "title": "Login card with provider buttons",
+      "description": "Welcome card on a black backdrop offering Google, Microsoft, Okta or email link sign-in.",
       "tags": [
         "Login",
         "Button",
@@ -68,6 +76,8 @@
     {
       "id": "4e9nrj30",
       "file": "Screen Shot 2022-01-06 at 9.01.15 AM.png",
+      "title": "Company metrics with share price chart",
+      "description": "Headline SaaS metrics, one-year price line chart, description and company detail lists.",
       "tags": [
         "Dashboard",
         "Card",
@@ -82,6 +92,8 @@
     {
       "id": "er912nsg",
       "file": "Screen Shot 2022-01-06 at 9.01.20 AM.png",
+      "title": "Quarterly financials locked behind upgrade",
+      "description": "Company financials table whose cells all read Upgrade to view, with quarterly and calendar year toggle.",
       "tags": [
         "Dashboard",
         "Table",
@@ -96,6 +108,8 @@
     {
       "id": "ndwn6bay",
       "file": "Screen Shot 2022-01-06 at 9.01.23 AM.png",
+      "title": "Company revenue and ARR combo charts",
+      "description": "Charts tab stacking revenue and ARR graphs that mix bars and lines with data labels.",
       "tags": [
         "Dashboard",
         "Card",
@@ -110,6 +124,8 @@
     {
       "id": "9b4h9prb",
       "file": "Screen Shot 2022-01-06 at 9.01.43 AM.png",
+      "title": "IPO dashboard benchmark bar charts",
+      "description": "Unfiltered benchmarks with upgrade banner, growth, Rule of 40 and cash flow charts.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -124,6 +140,8 @@
     {
       "id": "wrdzrpf0",
       "file": "Screen Shot 2022-01-06 at 9.01.47 AM.png",
+      "title": "IPO spreadsheet overview with locked columns",
+      "description": "Ticker table on the Overview column set, many values replaced by Upgrade to view links.",
       "tags": [
         "Dashboard",
         "Table",
@@ -138,6 +156,8 @@
     {
       "id": "xze4ftk3",
       "file": "Screen Shot 2022-01-06 at 9.01.55 AM.png",
+      "title": "IPO spreadsheet profitability with colored margins",
+      "description": "Profitability column set with color-coded gross margin pills and locked EBITDA fields.",
       "tags": [
         "Dashboard",
         "Table",
@@ -152,6 +172,8 @@
     {
       "id": "fv19rmq5",
       "file": "Screen Shot 2022-01-06 at 9.02.02 AM.png",
+      "title": "Command palette over private comps",
+      "description": "Open search palette listing recommended and navigation actions, beside an Add Private Comp button.",
       "tags": [
         "Dashboard",
         "Dropdown Menu",
@@ -164,6 +186,8 @@
     {
       "id": "kcxwmpwc",
       "file": "Screen Shot 2022-01-06 at 9.02.13 AM.png",
+      "title": "Earnings calendar month view",
+      "description": "February weekday grid with month arrows and a single company logo on one date.",
       "tags": [
         "Calendar",
         "Button",
@@ -178,6 +202,8 @@
     {
       "id": "t45xkkzd",
       "file": "Screen Shot 2022-01-06 at 9.02.27 AM.png",
+      "title": "Free and Pro pricing cards",
+      "description": "Two white plan cards on dark green with feature checklists, coupon field and plan buttons.",
       "tags": [
         "Pricing",
         "Button",
@@ -190,6 +216,8 @@
     {
       "id": "hra9sc0c",
       "file": "Screen Shot 2022-01-06 at 9.02.34 AM.png",
+      "title": "Enterprise pricing card below plans",
+      "description": "Scrolled pricing page showing an Enterprise feature list with Contact Us button.",
       "tags": [
         "Dashboard",
         "Button",

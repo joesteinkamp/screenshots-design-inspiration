@@ -15,6 +15,8 @@
     {
       "id": "c44zg1na",
       "file": "1-Account-page.png",
+      "title": "Account timeline with email thread",
+      "description": "Deal activity timeline with touchpoint icons and stage line, message bubbles on the left and the full email on the right.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -28,6 +30,8 @@
     {
       "id": "jm05bpkh",
       "file": "1.png",
+      "title": "Team stats best practice illustration",
+      "description": "Marketing graphic of an interaction metrics bar chart by team member with an enlarged best practice range card.",
       "tags": [
         "Dashboard",
         "Table",
@@ -42,6 +46,8 @@
     {
       "id": "08ybhxae",
       "file": "5-deal-board.png",
+      "title": "Deals pipeline table with activity bubbles",
+      "description": "Filtered deal list where each row plots interaction bubbles over time, beside next call, amount, close date, stage and owner.",
       "tags": [
         "Dashboard",
         "Table",
@@ -56,6 +62,8 @@
     {
       "id": "h5cmyd4w",
       "file": "Beat-Call-Page-Timeline.png",
+      "title": "Account timeline overlay on call player",
+      "description": "Timeline drawer with a view call tooltip drops over a dimmed recording player with speaker tracks.",
       "tags": [
         "Home",
         "Card",
@@ -70,6 +78,8 @@
     {
       "id": "r0c983rg",
       "file": "Beat-email-drill-down.png",
+      "title": "Account activity with opportunity timeline and email",
+      "description": "Timeline of calls and emails across deal stages, a conversation list with search and the selected email open on the right.",
       "tags": [
         "Home",
         "Avatar",
@@ -84,6 +94,8 @@
     {
       "id": "579abfs2",
       "file": "Screen Shot 2022-02-06 at 6.48.57 AM.png",
+      "title": "Calls home under community invite banner",
+      "description": "Company call list with video thumbnails and an empty activity inbox, topped by a purple join now banner.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -98,6 +110,8 @@
     {
       "id": "e4etrtbg",
       "file": "Screen Shot 2022-02-06 at 6.49.06 AM.png",
+      "title": "Home feed with empty activity inbox",
+      "description": "Two columns: recent company calls with thumbnails, and an inbox showing a coffee cup and nothing to do message.",
       "tags": [
         "Home",
         "Tab",
@@ -112,6 +126,8 @@
     {
       "id": "7vmpp347",
       "file": "Screen Shot 2022-02-06 at 6.50.07 AM.png",
+      "title": "My profile personal details form",
+      "description": "Settings page with labelled rows for name, email, phones, time zone and language, with an initials avatar.",
       "tags": [
         "My Account & Profile",
         "Text Field",
@@ -125,6 +141,8 @@
     {
       "id": "0j6vqfs7",
       "file": "Screen Shot 2022-02-06 at 6.50.24 AM.png",
+      "title": "All calls list with volume chart",
+      "description": "Filter sidebar, a weekly bar chart of call counts with period toggles and a sortable list of recordings.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -139,6 +157,8 @@
     {
       "id": "0gm3sg6a",
       "file": "Screen Shot 2022-02-06 at 6.50.35 AM.png",
+      "title": "Deals intro with account search",
+      "description": "Empty state with a bubble timeline graphic, visibility headline, a pill search field and learn more link.",
       "tags": [
         "Home",
         "Search Bar",
@@ -152,6 +172,8 @@
     {
       "id": "fc5g97jh",
       "file": "Screen Shot 2022-02-06 at 6.50.41 AM.png",
+      "title": "Library public folders as cards",
+      "description": "Folder tree sidebar with New button and five folder cards, each showing no calls and listen counts.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -166,6 +188,8 @@
     {
       "id": "74vq9pmn",
       "file": "Search.png",
+      "title": "Save search popover with alert options",
+      "description": "Filtered calls view with a popover to name the search, set who sees it and choose email notifications.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -180,6 +204,8 @@
     {
       "id": "6qnjfvts",
       "file": "Whisper.png",
+      "title": "Talk more or less topic recommendations",
+      "description": "Team recommendations page with topics to discuss less or more, each with bottom, average and top performer bars.",
       "tags": [
         "Dashboard",
         "Card",
@@ -193,6 +219,8 @@
     {
       "id": "84nxj1jq",
       "file": "_9lFkxznBQv2BgH26rjW8fA_dkMaTRojSLSvFgJn0pl9Ng_app_Fj5v2KTYTqyocsBK9tqPGw_pWuC12RvRdixws013Kmv-w.png",
+      "title": "Coaching recommendations with share link",
+      "description": "Data driven recommendations list with performer legend, small bar charts, Share link and a collapsed criteria rail.",
       "tags": [
         "Dashboard",
         "Card",
@@ -206,6 +234,8 @@
     {
       "id": "18ajhv5e",
       "file": "c7aaef33-1a0a-401a-8cfc-72511ec5ddd4.png",
+      "title": "Call search laptop graphic with filters",
+      "description": "Marketing illustration of a call search screen on a laptop with floating call details and keyword search cards.",
       "tags": [
         "Home",
         "Search Bar",
@@ -220,6 +250,8 @@
     {
       "id": "dp68th0k",
       "file": "graphic-deal-intelligence.png",
+      "title": "Deals closing this month card",
+      "description": "Illustrative table of deals with activity bubble timelines, amounts, owner avatars and warning count badges.",
       "tags": [
         "Dashboard",
         "Card",
@@ -233,6 +265,8 @@
     {
       "id": "1t88260x",
       "file": "graphic-market-intelligence.png",
+      "title": "Simplified recommendations card with bar charts",
+      "description": "Marketing card showing one topic to talk less about and one more, with three-bar performer comparisons.",
       "tags": [
         "Dashboard",
         "Card",
@@ -246,6 +280,8 @@
     {
       "id": "gzw1fpyt",
       "file": "graphic-people-intelligence.png",
+      "title": "Call recording player graphic with topics",
+      "description": "Marketing card with waveform, playback controls, speaker tracks and a color-coded topic timeline between two avatars.",
       "tags": [
         "Audio Player",
         "Avatar",
@@ -260,6 +296,8 @@
     {
       "id": "s18yyevt",
       "file": "highligh-1-1024x547.jpeg",
+      "title": "Call page with magnified action items",
+      "description": "Recording view with player and speaker tracks, a lens enlarging the sidebar list of timestamped action items.",
       "tags": [
         "Home",
         "Avatar",

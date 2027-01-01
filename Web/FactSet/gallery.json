@@ -15,6 +15,8 @@
     {
       "id": "jwh7mca2",
       "file": "Investment_Research_L2_Page-Company_Market_Analysis-715x375 1.12.54 PM.jpeg",
+      "title": "Revenue exposure tree by sector and industry",
+      "description": "Horizontal branching diagram splitting one company's revenue into sectors and sub-industries, with percentages at each node.",
       "tags": [
         "Charts",
         "Progress Indicator",
@@ -26,6 +28,8 @@
     {
       "id": "hgaxryv5",
       "file": "Investment_Research_L2_Page-Company_Market_Analysis-715x375.jpeg",
+      "title": "Revenue exposure tree, duplicate capture",
+      "description": "Second copy of the branching sector and industry revenue diagram, visually the same as the other capture.",
       "tags": [
         "Charts",
         "Progress Indicator",
@@ -37,6 +41,8 @@
     {
       "id": "h7memdsq",
       "file": "Investment_Research_Solutions_IRN 1.12.54 PM.png",
+      "title": "Research note with peer price change chart",
+      "description": "Headline, bulleted company notes and a multi-line percentage chart comparing retailers and an index with end labels.",
       "tags": [
         "Dashboard",
         "Table",
@@ -49,6 +55,8 @@
     {
       "id": "a1jm5hkc",
       "file": "Investment_Research_Solutions_IRN.png",
+      "title": "Research note and price chart, duplicate capture",
+      "description": "Second copy of the company note with its five-line price change comparison chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -60,6 +68,8 @@
     {
       "id": "mz4sgsq1",
       "file": "Investment_Research_Today___s_Top_News.png",
+      "title": "Market overview with index quotes and stories",
+      "description": "News page with region tabs, an index ticker row with sparklines and two text panels for synopsis and top stories.",
       "tags": [
         "Dashboard",
         "Card",
@@ -73,6 +83,8 @@
     {
       "id": "53jg8w2d",
       "file": "Performance-and-Attribution.png",
+      "title": "Portfolio stress test table and waterfall bars",
+      "description": "Dense analytics terminal with a factor shock table on the left and blue and green return charts, on a black surround.",
       "tags": [
         "Dashboard",
         "Table",
@@ -87,6 +99,8 @@
     {
       "id": "4mpzjhra",
       "file": "Portfolio-Performance.png",
+      "title": "Value at risk bars and return histograms",
+      "description": "Four-panel risk view with coloured bar charts above two distribution histograms marked with confidence levels.",
       "tags": [
         "Dashboard",
         "Card",
@@ -101,6 +115,8 @@
     {
       "id": "jbnwthvj",
       "file": "Portfolio-Reporting.png",
+      "title": "Client report builder with page preview",
+      "description": "Publishing editor with a section tree, a report page preview holding a bar chart and table, and a component library.",
       "tags": [
         "Dashboard",
         "Table",
@@ -115,6 +131,8 @@
     {
       "id": "whem43vm",
       "file": "Portfolio_and_Risk_Analytics.jpeg",
+      "title": "Equity overview dashboard on a laptop",
+      "description": "Portfolio analytics with report menu, sector weight bars, a domicile pie, characteristics table and attribution chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -129,6 +147,8 @@
     {
       "id": "t5t36647",
       "file": "Returns-Analysis.png",
+      "title": "Peer universe percentile stacked bars",
+      "description": "Three panels of banded quartile columns with benchmark markers, beside a document tree.",
       "tags": [
         "Dashboard",
         "Table",
@@ -143,6 +163,8 @@
     {
       "id": "d75aem7c",
       "file": "Risk.png",
+      "title": "Stress test asset detail on a monitor",
+      "description": "Desktop mockup showing a wide holdings shock table above two bar charts of standalone and portfolio returns.",
       "tags": [
         "Dashboard",
         "Table",
@@ -157,6 +179,8 @@
     {
       "id": "tpynbc78",
       "file": "Screen Shot 2020-04-24 at 9.41.43 PM.png",
+      "title": "Research note form with embedded price chart",
+      "description": "Close-up draft editor with subject, identifier, date and recommendation fields over a rich text note and dark chart.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -169,6 +193,8 @@
     {
       "id": "8xzmmma5",
       "file": "Screen Shot 2020-04-24 at 9.42.02 PM.png",
+      "title": "Research notes inbox with reading pane",
+      "description": "Filter sidebar, table of notes with a highlighted row and a preview below, with a video caption overlaid.",
       "tags": [
         "Dashboard",
         "Table",
@@ -183,6 +209,8 @@
     {
       "id": "93tw4t8h",
       "file": "Screen Shot 2020-04-24 at 9.42.39 PM.png",
+      "title": "Dark research database grid with calendar",
+      "description": "Desktop app with ribbon toolbar, dense record list, day schedule and month calendars; text is very small.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -197,6 +225,8 @@
     {
       "id": "q1spbz2r",
       "file": "Screen Shot 2020-04-24 at 9.42.54 PM.png",
+      "title": "New research entry window with pasted email",
+      "description": "Ribbon-toolbar dialog with summary, symbols and source fields above an email body of placeholder text.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -209,6 +239,8 @@
     {
       "id": "8re6n9fx",
       "file": "Screen Shot 2020-04-24 at 9.43.18 PM.png",
+      "title": "Note submission with recommendation dropdown",
+      "description": "Contribution dialog with the rating list open, a rich text note and a table comparing last and new values.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -222,6 +254,8 @@
     {
       "id": "h8s6dz3w",
       "file": "Screen Shot 2020-04-24 at 9.43.44 PM.png",
+      "title": "Research list filtered by author",
+      "description": "Filter accordion with an author search and checkbox beside a table of company notes.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -235,6 +269,8 @@
     {
       "id": "q5n7rxzv",
       "file": "Screen Shot 2020-04-24 at 9.44.42 PM.png",
+      "title": "Form layout customisation palette over article",
+      "description": "Dark floating panel listing draggable fields and sizing buttons over a long article in a research window.",
       "tags": [
         "Canvas",
         "Accordion",
@@ -249,6 +285,8 @@
     {
       "id": "y3wn5rfr",
       "file": "Screen Shot 2020-04-24 at 9.45.11 PM.png",
+      "title": "Tablet stock quote with intraday chart",
+      "description": "Photographed tablet screen with price, key statistics, a line chart with volume and a bottom content tab bar.",
       "tags": [
         "Dashboard",
         "Card",
@@ -263,6 +301,8 @@
     {
       "id": "vq1knz5r",
       "file": "Screen Shot 2020-04-24 at 9.45.23 PM.png",
+      "title": "Tablet quote with research drawer pulled up",
+      "description": "Tablet quote page with a half-height panel of news, research and filing tabs listing note headlines.",
       "tags": [
         "Dashboard",
         "Card",
@@ -277,6 +317,8 @@
     {
       "id": "jmscqx7s",
       "file": "Screen Shot 2020-04-24 at 9.45.38 PM.png",
+      "title": "Tablet research headline list full screen",
+      "description": "Tablet drawer expanded to full height, with tabs, filter icon and four dated note headlines.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -289,6 +331,8 @@
     {
       "id": "gstnwp5m",
       "file": "Screen Shot 2020-04-24 at 9.45.49 PM.png",
+      "title": "Tablet research note reader with side list",
+      "description": "Reading view of a morning note with company details and a right rail of other notes.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -300,6 +344,8 @@
     {
       "id": "rt9abads",
       "file": "Screen Shot 2020-04-24 at 9.46.00 PM.png",
+      "title": "Tablet note with bulleted analyst summary",
+      "description": "Reader showing a rumour note with recommendation and bullet points, and the note list on the side.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -311,6 +357,8 @@
     {
       "id": "04ch7sbb",
       "file": "Screen Shot 2022-11-13 at 1.21.51 PM.png",
+      "title": "Annotated guide to a company snapshot report",
+      "description": "Company report window surrounded by blue callouts and arrows explaining lookup, statistics, chart and scrolling.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -325,6 +373,8 @@
     {
       "id": "4b735cmw",
       "file": "Screen Shot 2022-11-13 at 1.21.56 PM.png",
+      "title": "Help sheet on buy-side company snapshot",
+      "description": "Titled instructional page with intro text and the annotated company report with price chart.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -339,6 +389,8 @@
     {
       "id": "1068xbe7",
       "file": "Screen Shot 2022-11-13 at 1.22.17 PM.png",
+      "title": "Help sheet on sell-side company snapshot",
+      "description": "Instruction page with callouts around a report of valuation ratios, financial summary, links and price volume.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -353,6 +405,8 @@
     {
       "id": "zffb0xmt",
       "file": "Screen Shot 2022-11-13 at 1.22.35 PM.png",
+      "title": "Help sheet on private company data",
+      "description": "Annotated private company report with management table and an inset of investment funding rounds.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -365,6 +419,8 @@
     {
       "id": "ncygv737",
       "file": "Screen Shot 2022-11-13 at 1.23.00 PM.png",
+      "title": "Help sheet on private equity firm data",
+      "description": "Annotated investment firm report with a portfolio table and a popup of deal details.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -379,6 +435,8 @@
     {
       "id": "bw69ka48",
       "file": "Screen Shot 2022-11-13 at 1.23.46 PM.png",
+      "title": "Help sheet on viewing company financials",
+      "description": "Annotated income statement with period menus, a value breakdown popup and the source filing inset.",
       "tags": [
         "Dashboard",
         "Table",
@@ -393,6 +451,8 @@
     {
       "id": "9k2gesbg",
       "file": "Screen Shot 2022-11-13 at 1.23.59 PM.png",
+      "title": "Help sheet on comparing company financials",
+      "description": "Annotated peer comparison table with popups for report date and choosing comparable companies.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -407,6 +467,8 @@
     {
       "id": "hmdaxcr4",
       "file": "Screen Shot 2022-11-13 at 12.47.03 PM 1.12.54 PM.png",
+      "title": "Company snapshot with segments, EPS and chart",
+      "description": "Card layout with business description, key statistics sidebar, segment table, earnings table and price volume chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -421,6 +483,8 @@
     {
       "id": "vfk5q7q5",
       "file": "Screen Shot 2022-11-13 at 12.47.03 PM.png",
+      "title": "Company snapshot report, duplicate capture",
+      "description": "Second copy of the carded company overview with statistics sidebar, tables and five-plus year price chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -435,6 +499,8 @@
     {
       "id": "at6344j3",
       "file": "Screen Shot 2022-11-13 at 12.47.41 PM 1.12.54 PM.png",
+      "title": "Research readership charts above report table",
+      "description": "Two bar charts of top readership and ratings by contributor, over a long table of reports with a highlighted row.",
       "tags": [
         "Dashboard",
         "Table",
@@ -449,6 +515,8 @@
     {
       "id": "p3ap9atb",
       "file": "Screen Shot 2022-11-13 at 12.47.41 PM.png",
+      "title": "Readership and ratings report, duplicate capture",
+      "description": "Second copy of the two contributor bar charts and the report headline table.",
       "tags": [
         "Dashboard",
         "Table",
@@ -463,6 +531,8 @@
     {
       "id": "gge8wyde",
       "file": "Screen Shot 2022-11-13 at 12.49.22 PM 1.12.54 PM.png",
+      "title": "Today's news markets panel close-up",
+      "description": "Photographed screen with region tabs, index values, an intraday line chart and a top stories column.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -477,6 +547,8 @@
     {
       "id": "q7v1qscf",
       "file": "Screen Shot 2022-11-13 at 12.49.22 PM.png",
+      "title": "Markets panel close-up, duplicate capture",
+      "description": "Second copy of the photographed news page with index tiles, intraday chart and stories.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -491,6 +563,8 @@
     {
       "id": "tpjp3ejz",
       "file": "Screen Shot 2022-11-13 at 12.49.57 PM 1.12.54 PM.png",
+      "title": "Company snapshot in terminal with report menu",
+      "description": "Photographed screen with left report navigation, business description, segments and price chart under a video caption.",
       "tags": [
         "Product Detail",
         "Accordion",
@@ -505,6 +579,8 @@
     {
       "id": "vmgf2xhx",
       "file": "Screen Shot 2022-11-13 at 12.49.57 PM.png",
+      "title": "Terminal company snapshot, duplicate capture",
+      "description": "Second copy of the snapshot view with report menu, statistics and advanced searching caption.",
       "tags": [
         "Product Detail",
         "Accordion",
@@ -519,6 +595,8 @@
     {
       "id": "5m97hetf",
       "file": "Screen Shot 2022-11-13 at 12.50.14 PM 1.12.54 PM.png",
+      "title": "Security search dropdown with asset type tabs",
+      "description": "Close-up of autocomplete results for a typed name, each labelled equity, private company, bond or loan.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -532,6 +610,8 @@
     {
       "id": "q5bj6ffq",
       "file": "Screen Shot 2022-11-13 at 12.50.14 PM.png",
+      "title": "Security search dropdown, duplicate capture",
+      "description": "Second copy of the typed security search list with asset type filter tabs.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -545,6 +625,8 @@
     {
       "id": "rmn38sf2",
       "file": "Screen Shot 2022-11-13 at 12.50.56 PM 1.12.54 PM.png",
+      "title": "Private company snapshot with investor tables",
+      "description": "Angled photo of a company profile with headquarters box, contacts table, investors and investments lists.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -559,6 +641,8 @@
     {
       "id": "0t8d6sy1",
       "file": "Screen Shot 2022-11-13 at 12.50.56 PM.png",
+      "title": "Private company profile, duplicate capture",
+      "description": "Second copy of the angled private company snapshot with contacts and investor tables.",
       "tags": [
         "Dashboard",
         "Table",
@@ -573,6 +657,8 @@
     {
       "id": "0kfa27mk",
       "file": "Screen Shot 2022-11-13 at 12.51.36 PM 1.12.54 PM.png",
+      "title": "Spreadsheet add-in merger revenue analysis",
+      "description": "Ribbon with data tools above a sheet of regional revenue and three donut charts, with a video caption.",
       "tags": [
         "Dashboard",
         "Table",
@@ -587,6 +673,8 @@
     {
       "id": "b69a5601",
       "file": "Screen Shot 2022-11-13 at 12.51.36 PM.png",
+      "title": "Merger analysis spreadsheet, duplicate capture",
+      "description": "Second copy of the spreadsheet add-in view with revenue table and bidder, target and combined donuts.",
       "tags": [
         "Dashboard",
         "Table",
@@ -601,6 +689,8 @@
     {
       "id": "hjdc00xz",
       "file": "new_ui.jpeg",
+      "title": "Dark attribution analysis dashboard",
+      "description": "Dark theme with report menu, attribution table, performance line chart, characteristics column and effect bars.",
       "tags": [
         "Dashboard",
         "Table",
@@ -615,6 +705,8 @@
     {
       "id": "b93ekztx",
       "file": "research management centralized repository for your globe-spanning research.png",
+      "title": "Rating update note being written",
+      "description": "Submission form with subject, identifier and typed title above a note body, framed by a device edge.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -625,6 +717,8 @@
     {
       "id": "x6z89vwc",
       "file": "research management implementation that leaves your productivity uninterrupted.png",
+      "title": "Tablet research document list held in hands",
+      "description": "Photo of a tablet showing a folder sidebar and a list of research reports.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -638,6 +732,8 @@
     {
       "id": "btbcv4m4",
       "file": "research management the power to demonstrate compliance.png",
+      "title": "Multi-pane research workstation with price chart",
+      "description": "Dense dark desktop layout with notes list, reading pane, watchlist, headlines and an annotated stock chart.",
       "tags": [
         "Dashboard",
         "Table",

@@ -14,6 +14,8 @@
     {
       "id": "htan9t6d",
       "file": "Screenshot 2024-03-27 at 4.39.11 PM.png",
+      "title": "Post-signup optional survey intro",
+      "description": "Three-step progress header above an embedded questionnaire welcome screen with a Start button and time estimate.",
       "tags": [
         "Signup",
         "Button",
@@ -24,6 +26,8 @@
     {
       "id": "33c686f3",
       "file": "Screenshot 2024-03-27 at 4.39.56 PM.png",
+      "title": "Research question start page with examples",
+      "description": "Centred tabbed input for finding papers, extracting from PDFs or listing concepts, with three example question chips.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -38,6 +42,8 @@
     {
       "id": "qanya2bs",
       "file": "Screenshot 2024-03-27 at 4.40.46 PM.png",
+      "title": "Paper search summary with cited answer",
+      "description": "Results page with search progress steps, a synthesised paragraph with citations, and a papers table with a column panel.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -52,6 +58,8 @@
     {
       "id": "yr721wzf",
       "file": "Screenshot 2024-03-27 at 4.41.08 PM.png",
+      "title": "Add table column popover on paper results",
+      "description": "Dropdown to search or create extraction columns, listing findings, methodology and limitations over the results table.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -66,6 +74,8 @@
     {
       "id": "znqs9tab",
       "file": "Screenshot 2024-03-27 at 4.41.34 PM.png",
+      "title": "Paper comparison table with extracted columns",
+      "description": "Wide table of studies with summary, outcome measured and population columns, warning icons on some cells.",
       "tags": [
         "Browse & Discover",
         "Table",

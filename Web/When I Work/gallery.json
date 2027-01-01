@@ -14,6 +14,8 @@
     {
       "id": "a2zbhgn8",
       "file": "Screen Shot 2018-02-20 at 1.01.00 PM.png",
+      "title": "Employee profile setup with alert preferences",
+      "description": "Getting started page with a profile form, second job card and email or mobile notification checkboxes.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -28,6 +30,8 @@
     {
       "id": "9hb5f5nr",
       "file": "Screen Shot 2018-02-20 at 1.01.06 PM.png",
+      "title": "Alert preferences section of profile setup",
+      "description": "Scrolled view of the profile form above notification rows for time off, swaps, schedules and shift reminders.",
       "tags": [
         "Account Setup",
         "Checkbox",
@@ -42,6 +46,8 @@
     {
       "id": "d9e2af7j",
       "file": "Screen Shot 2018-02-20 at 1.01.19 PM.png",
+      "title": "Employee dashboard with today's schedule",
+      "description": "Hourly timeline card showing one coworker's shift, calendar sync button and a large empty area below.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -56,6 +62,8 @@
     {
       "id": "zxaa5jmn",
       "file": "Screen Shot 2018-02-20 at 1.01.27 PM.png",
+      "title": "Notifications drawer over employee dashboard",
+      "description": "Dark left drawer with activity search and two time off request notices covering the schedule timeline.",
       "tags": [
         "Dashboard",
         "Button",
@@ -70,6 +78,8 @@
     {
       "id": "zr04z7y8",
       "file": "Screen Shot 2018-02-20 at 1.01.37 PM.png",
+      "title": "Personal two week schedule calendar",
+      "description": "Monday to Sunday grid with one time off day and one evening shift, plus sync and availability buttons.",
       "tags": [
         "Calendar",
         "Button",
@@ -83,6 +93,8 @@
     {
       "id": "bc5arz2p",
       "file": "Screen Shot 2018-02-20 at 1.01.47 PM.png",
+      "title": "Team week schedule filtered by position",
+      "description": "Employee-by-day grid with position checkboxes on the left, coloured shift blocks and an open shifts row.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -95,6 +107,8 @@
     {
       "id": "5vz96h9k",
       "file": "Screen Shot 2018-02-20 at 1.01.53 PM.png",
+      "title": "Schedule navigation dropdown over team grid",
+      "description": "Full schedule menu open showing a My schedule option above the weekly employee shift grid.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -108,6 +122,8 @@
     {
       "id": "9kkhg8tk",
       "file": "Screen Shot 2018-02-20 at 1.02.02 PM.png",
+      "title": "Weekly timesheet summary for an employee",
+      "description": "Pay period picker, hour totals and a daily table of clock in, out, worked and scheduled differences.",
       "tags": [
         "Dashboard",
         "Table",
@@ -122,6 +138,8 @@
     {
       "id": "p829bkhy",
       "file": "Screen Shot 2018-02-20 at 1.02.12 PM.png",
+      "title": "Clock in popup with location permission",
+      "description": "Dimmed timesheet with a no shift yet dialog while the browser asks to know your location.",
       "tags": [
         "Permission",
         "Dialog",
@@ -133,6 +151,8 @@
     {
       "id": "hye944y7",
       "file": "Screen Shot 2018-02-20 at 1.02.22 PM.png",
+      "title": "No shift yet clock in dialog",
+      "description": "Modal over a dimmed timesheet saying to clock in later, with an Okay button, location off and current time.",
       "tags": [
         "Error",
         "Dialog",
@@ -144,6 +164,8 @@
     {
       "id": "stmvtdqm",
       "file": "Screen Shot 2018-02-20 at 1.02.33 PM.png",
+      "title": "Team chat welcome panel over timesheet",
+      "description": "Dark dropdown from the top nav introducing workplace chat with a Start chatting button.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -157,6 +179,8 @@
     {
       "id": "p7v5mn4z",
       "file": "Screen Shot 2018-02-20 at 1.02.39 PM.png",
+      "title": "Team chat conversation list dropdown",
+      "description": "Dark panel listing a workplace group and one direct message with a new chat button, over the timesheet.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -171,6 +195,8 @@
     {
       "id": "tef58yr0",
       "file": "Screen Shot 2018-02-20 at 1.02.49 PM.png",
+      "title": "Open chat thread in dropdown panel",
+      "description": "Messages and an image attachment in a dark chat window with a text field and Send, above the timesheet.",
       "tags": [
         "Dashboard",
         "Button",
@@ -185,6 +211,8 @@
     {
       "id": "n212g6c8",
       "file": "Screen Shot 2018-02-20 at 1.03.19 PM.png",
+      "title": "Timesheet row note popover with shifts shown",
+      "description": "Timesheet with scheduled shifts revealed and an add a note popover with Save on one day.",
       "tags": [
         "Dashboard",
         "Table",
@@ -198,6 +226,8 @@
     {
       "id": "x4hsbpvj",
       "file": "Screen Shot 2018-02-20 at 1.03.50 PM.png",
+      "title": "Exported timesheet open in spreadsheet app",
+      "description": "Excel window with shift rows for date, position, start and end times and length, plus a summary tab.",
       "tags": [
         "Dashboard",
         "Table",
@@ -212,6 +242,8 @@
     {
       "id": "3ydgnzyq",
       "file": "Screen Shot 2018-02-20 at 1.04.11 PM.png",
+      "title": "Coworkers directory with single contact card",
+      "description": "Page with a privacy settings button and one coworker card with avatar and email, otherwise empty.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -224,6 +256,8 @@
     {
       "id": "p6mxpdqf",
       "file": "Screen Shot 2018-02-20 at 1.04.24 PM.png",
+      "title": "Account menu open on coworkers page",
+      "description": "Right dropdown listing profile, schedule, availability, switch accounts, share and logout.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -238,6 +272,8 @@
     {
       "id": "y7zjn6bm",
       "file": "Screen Shot 2018-02-20 at 1.04.40 PM.png",
+      "title": "Availability calendar welcome tip",
+      "description": "Month view with a first coachmark explaining availability defaults and a Next button.",
       "tags": [
         "Calendar",
         "Button",
@@ -252,6 +288,8 @@
     {
       "id": "ree7z6t9",
       "file": "Screen Shot 2018-02-20 at 1.04.49 PM.png",
+      "title": "Availability preference disclaimer tooltip",
+      "description": "Second coachmark over the month calendar saying shifts may not match preferences, with Done.",
       "tags": [
         "Calendar",
         "Button",
@@ -266,6 +304,8 @@
     {
       "id": "pgvdnnkv",
       "file": "Screen Shot 2018-02-20 at 1.04.56 PM.png",
+      "title": "Monthly availability calendar",
+      "description": "Month grid with past days greyed, days marked available all day and recurring time blocks on weekdays.",
       "tags": [
         "Calendar",
         "Button",
@@ -279,6 +319,8 @@
     {
       "id": "b93pyvhw",
       "file": "Screen Shot 2018-02-20 at 1.05.08 PM.png",
+      "title": "Add availability popover with repeat options",
+      "description": "Form beside a calendar day with unavailable or prefer radios, time range, weekly repeat, note and Save.",
       "tags": [
         "Calendar",
         "Date Picker",

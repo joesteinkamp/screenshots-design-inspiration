@@ -15,6 +15,8 @@
     {
       "id": "enq8ra68",
       "file": "Screen Shot 2021-05-05 at 10.22.54 AM.png",
+      "title": "News reader Today view, favorites tab",
+      "description": "Feed sidebar with folders and counts beside a magazine list of articles with thumbnails and summaries.",
       "tags": [
         "News Feed",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "z89z2qq9",
       "file": "Screen Shot 2021-05-05 at 10.22.58 AM.png",
+      "title": "Explore tab with trending tech stories",
+      "description": "Today page switched to Explore, listing trending articles with topic links and source times.",
       "tags": [
         "News Feed",
         "Card",
@@ -43,6 +47,8 @@
     {
       "id": "00tsabgd",
       "file": "Screen Shot 2021-05-05 at 10.23.02 AM.png",
+      "title": "Read later icon tooltip on article",
+      "description": "Hovered article row showing quick action icons with the bookmark tooltip.",
       "tags": [
         "News Feed",
         "Card",
@@ -57,6 +63,8 @@
     {
       "id": "t4cd4vfb",
       "file": "Screen Shot 2021-05-05 at 10.23.04 AM.png",
+      "title": "Save to board icon tooltip",
+      "description": "Article hover actions with the star icon highlighted and its tooltip shown.",
       "tags": [
         "News Feed",
         "Card",
@@ -71,6 +79,8 @@
     {
       "id": "vfbzf6gz",
       "file": "Screen Shot 2021-05-05 at 10.23.06 AM.png",
+      "title": "Mark as read tooltip on article",
+      "description": "Article hover actions with the checkmark highlighted and labelled by a dark tooltip.",
       "tags": [
         "News Feed",
         "Card",
@@ -85,6 +95,8 @@
     {
       "id": "aarw9hdh",
       "file": "Screen Shot 2021-05-05 at 10.23.09 AM.png",
+      "title": "Mark read and hide tooltip",
+      "description": "Article hover actions with the close icon highlighted and its hide tooltip.",
       "tags": [
         "News Feed",
         "Card",
@@ -99,6 +111,8 @@
     {
       "id": "jqcy5m0s",
       "file": "Screen Shot 2021-05-05 at 10.23.17 AM.png",
+      "title": "Layout view switcher radio menu",
+      "description": "Dropdown offering title only, magazine, cards and article views, magazine selected, above the story list.",
       "tags": [
         "News Feed",
         "Card",
@@ -113,6 +127,8 @@
     {
       "id": "2g5tt6fv",
       "file": "Screen Shot 2021-05-05 at 10.23.23 AM.png",
+      "title": "Title-only compact headline list view",
+      "description": "Dense one-line rows with source, popularity count and headline, grouped by trending topic.",
       "tags": [
         "News Feed",
         "Accordion",
@@ -127,6 +143,8 @@
     {
       "id": "zfyw524h",
       "file": "Screen Shot 2021-05-05 at 10.23.55 AM.png",
+      "title": "Cards view with image grid",
+      "description": "Trending stories as a three-column grid of picture cards with headlines and excerpts, one image missing.",
       "tags": [
         "News Feed",
         "Card",
@@ -141,6 +159,8 @@
     {
       "id": "11vynd5a",
       "file": "Screen Shot 2021-05-05 at 10.24.09 AM.png",
+      "title": "Article view with inline full story",
+      "description": "Expanded article card with headline, sharing and save toolbar and a large photo.",
       "tags": [
         "News Feed",
         "Card",
@@ -155,6 +175,8 @@
     {
       "id": "t0rw2ve5",
       "file": "Screen Shot 2021-05-05 at 10.24.24 AM.png",
+      "title": "Source index in multiple columns",
+      "description": "Directory of feeds grouped by folder, then fully read and unreachable sources in four columns.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -169,6 +191,8 @@
     {
       "id": "ndeqvktj",
       "file": "Screen Shot 2021-05-05 at 10.24.28 AM.png",
+      "title": "Read later board of saved articles",
+      "description": "Saved list with Add Article button, sharing icons and greyed article summaries with thumbnails.",
       "tags": [
         "News Feed",
         "Card",
@@ -183,6 +207,8 @@
     {
       "id": "db890mb5",
       "file": "Screen Shot 2021-05-05 at 10.24.33 AM.png",
+      "title": "AI assistant introduction and upsell",
+      "description": "Explainer with a robot diagram filtering many sources into priorities, and get now and demo buttons.",
       "tags": [
         "News Feed",
         "Card",
@@ -197,6 +223,8 @@
     {
       "id": "d5gn65w3",
       "file": "Screen Shot 2021-05-05 at 10.24.49 AM.png",
+      "title": "All feeds list with recommendations column",
+      "description": "Most popular and today articles with one row hovered, and suggested feeds on the right.",
       "tags": [
         "News Feed",
         "Card",
@@ -211,6 +239,8 @@
     {
       "id": "ye858dfw",
       "file": "Screen Shot 2021-05-05 at 10.24.57 AM.png",
+      "title": "Discover sources with topic cards",
+      "description": "Source type tabs, search field, four colourful featured topic tiles and industry cards.",
       "tags": [
         "News Feed",
         "Search Bar",
@@ -225,6 +255,8 @@
     {
       "id": "3a1pwd00",
       "file": "Screen Shot 2021-05-05 at 10.25.03 AM.png",
+      "title": "Power search with filters and operator tips",
+      "description": "Search box with scope select, date and sort filters and example queries explaining operators.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -239,6 +271,8 @@
     {
       "id": "2jgnrpsq",
       "file": "Screen Shot 2021-05-05 at 10.25.11 AM.png",
+      "title": "Keyword alert setup with syntax examples",
+      "description": "Keyword Alerts tab with search, site and language selects and sample search expressions.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -253,6 +287,8 @@
     {
       "id": "6pa7yqds",
       "file": "Screen Shot 2021-05-05 at 10.25.13 AM.png",
+      "title": "Twitter feeds integration empty state",
+      "description": "Centred illustration and text offering to follow timelines and hashtags, with connect and tutorial buttons.",
       "tags": [
         "Home",
         "Accordion",
@@ -267,6 +303,8 @@
     {
       "id": "x6vv1r6w",
       "file": "Screen Shot 2021-05-05 at 10.25.17 AM.png",
+      "title": "Reddit feeds connect empty state",
+      "description": "Robot illustration, short explanation and a Connect to Reddit button under the source tabs.",
       "tags": [
         "News Feed",
         "Card",
@@ -281,6 +319,8 @@
     {
       "id": "vkfxktgx",
       "file": "Screen Shot 2021-05-05 at 10.25.19 AM.png",
+      "title": "Newsletter feature upgrade popover",
+      "description": "Faded newsletter tab with a card inviting the user to upgrade to receive newsletters.",
       "tags": [
         "News Feed",
         "Accordion",
@@ -295,6 +335,8 @@
     {
       "id": "c8t8vqrt",
       "file": "Screen Shot 2021-05-05 at 10.25.24 AM.png",
+      "title": "Four-tier pricing comparison",
+      "description": "Pro, highlighted Pro+ with savings ribbon, Business and Enterprise cards with prices, buttons and feature bullets.",
       "tags": [
         "Pricing",
         "Button",
@@ -309,6 +351,8 @@
     {
       "id": "4wcex1mn",
       "file": "Screen Shot 2021-05-05 at 10.25.34 AM.png",
+      "title": "Empty board with save instructions",
+      "description": "Board page with a large star icon, explanation of saving articles and a Learn More button.",
       "tags": [
         "Home",
         "Button",
@@ -323,6 +367,8 @@
     {
       "id": "75jkp5kn",
       "file": "Screen Shot 2021-05-05 at 10.25.41 AM.png",
+      "title": "Create new board slide-over form",
+      "description": "Panel with title, description, public toggle, create and cancel buttons and a tips box.",
       "tags": [
         "Home",
         "Accordion",
@@ -336,6 +382,8 @@
     {
       "id": "7ew1hj65",
       "file": "Screen Shot 2021-05-05 at 10.25.47 AM.png",
+      "title": "Product updates feed with suggestions",
+      "description": "Dated list of feature announcements with thumbnails and a column of feeds you might like.",
       "tags": [
         "News Feed",
         "Accordion",
@@ -350,6 +398,8 @@
     {
       "id": "4m8kbmf6",
       "file": "Screen Shot 2021-05-05 at 10.25.53 AM.png",
+      "title": "Product updates feed in dark mode",
+      "description": "Dark reader theme listing dated feature announcements with thumbnails beside the feed sidebar and suggested feeds.",
       "tags": [
         "News Feed",
         "Card",
@@ -364,6 +414,8 @@
     {
       "id": "0a2tck0t",
       "file": "Screen Shot 2021-05-05 at 10.26.18 AM.png",
+      "title": "Integrations slide-over with connect buttons",
+      "description": "Panel listing file storage and note-taking services, each with a short description and green connect button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -378,6 +430,8 @@
     {
       "id": "y8bz99v5",
       "file": "Screen Shot 2021-05-05 at 10.26.32 AM.png",
+      "title": "Recently read article history list",
+      "description": "History page of greyed, already-read articles with thumbnails and summaries next to the feed sidebar.",
       "tags": [
         "News Feed",
         "Card",
@@ -392,6 +446,8 @@
     {
       "id": "8z6xp85b",
       "file": "Screen Shot 2021-05-05 at 10.26.46 AM.png",
+      "title": "Source preview panel with follow button",
+      "description": "Slide-over describing an author's blog with follower count, Follow button and dated recent posts.",
       "tags": [
         "News Feed",
         "Card",

@@ -15,6 +15,8 @@
     {
       "id": "fajg7yhp",
       "file": "Screen Shot 2020-04-13 at 10.07.52 PM.png",
+      "title": "Video watch page with emoji reactions",
+      "description": "Video player with a circular webcam bubble over a screen recording, an emoji reaction bar, and the title, author and date with download and share buttons.",
       "tags": [
         "Video Player",
         "Avatar",
@@ -28,6 +30,8 @@
     {
       "id": "aer9v1t8",
       "file": "screenshot-www.loom.com-2020.04.13-21_54_35.png",
+      "title": "Use case onboarding with trial error banner",
+      "description": "Onboarding step with three selectable illustrated cards and Continue, topped by a red error banner saying the trial subscription could not be created.",
       "tags": [
         "Guided Tour & Tutorial",
         "Checkbox",
@@ -40,6 +44,8 @@
     {
       "id": "jcje3jz8",
       "file": "screenshot-www.loom.com-2020.04.13-21_54_45.png",
+      "title": "Use case selection onboarding cards",
+      "description": "Onboarding question with work, personal and education cards, work selected with a checkbox, and a Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Checkbox",
@@ -53,6 +59,8 @@
     {
       "id": "pttg0jbg",
       "file": "screenshot-www.loom.com-2020.04.13-21_54_54.png",
+      "title": "Choose desktop app or browser extension",
+      "description": "Onboarding step comparing two recorder cards with feature checklists, download and install buttons, plus Back and Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Card",
@@ -67,6 +75,8 @@
     {
       "id": "jrdrynj3",
       "file": "screenshot-www.loom.com-2020.04.13-21_55_41.png",
+      "title": "Notification permission prompt over empty library",
+      "description": "Small popover asking to enable view and reply notifications over a dimmed video library with an empty state and Record a Video button.",
       "tags": [
         "Notifications",
         "Dialog",
@@ -79,6 +89,8 @@
     {
       "id": "94k3pwcr",
       "file": "screenshot-www.loom.com-2020.04.13-21_56_20.png",
+      "title": "Folder view with video thumbnail grid",
+      "description": "Library folder with breadcrumb, a subfolder card and a three-column grid of videos showing duration, views and age, beside a left sidebar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -93,6 +105,8 @@
     {
       "id": "t9303weq",
       "file": "screenshot-www.loom.com-2020.04.13-22_07_13.png",
+      "title": "Paused video with playback speed choices",
+      "description": "Watch page with a play button over the dimmed video, a row of speed options from 1x to 2x and the length, above reactions and title.",
       "tags": [
         "Video Player",
         "Button",
@@ -107,6 +121,8 @@
     {
       "id": "z8xg4ehv",
       "file": "screenshot-www.loom.com-2020.04.13-22_07_22.png",
+      "title": "Long video page with embedded clips and comments",
+      "description": "Full-length scroll of a watch page showing the player, comment box, a long post with several embedded videos and reply threads.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -121,6 +137,8 @@
     {
       "id": "70s4va89",
       "file": "screenshot-www.loom.com-2020.04.13-22_09_02.png",
+      "title": "Search box overlay on empty library",
+      "description": "Floating search field with Clear and close controls over a dimmed, empty video library.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -135,6 +153,8 @@
     {
       "id": "sdh4ka5n",
       "file": "screenshot-www.loom.com-2020.04.13-22_09_37.png",
+      "title": "Activity feed with single watch event",
+      "description": "Activity Feed page with one entry showing a thumbnail of a watched video and a Load More link, beside the sidebar.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -148,6 +168,8 @@
     {
       "id": "09vptzk4",
       "file": "screenshot-www.loom.com-2020.04.13-22_10_04.png",
+      "title": "Desktop app download prompt",
+      "description": "Centred card with headline, Download for Mac button, more options link and a link to launch the installed app.",
       "tags": [
         "Home",
         "Button",
@@ -161,6 +183,8 @@
     {
       "id": "tysmk4g5",
       "file": "screenshot-www.loom.com-2020.04.14-17_23_49.png",
+      "title": "First video celebration modal",
+      "description": "Modal with a camera illustration over a faded share page, offering to explore alone or take a tour of editing and sharing.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",

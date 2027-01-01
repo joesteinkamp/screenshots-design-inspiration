@@ -18,6 +18,8 @@
     {
       "id": "955xzm5h",
       "file": "Screenshot 2026-08-26 at 7.28.07 AM.png",
+      "title": "Mascot companion introduction speech bubbles",
+      "description": "Onboarding window with a blue triangular-headed character and two chat bubbles introducing it, with a Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -29,6 +31,8 @@
     {
       "id": "9rxvm9sy",
       "file": "Screenshot 2026-08-26 at 7.28.13 AM.png",
+      "title": "Conversational prompt asking the user's name",
+      "description": "Mascot asks a question in a bubble and a black reply bubble holds the name input; Back and disabled Continue below.",
       "tags": [
         "Account Setup",
         "Guided Tour & Tutorial",
@@ -42,6 +46,8 @@
     {
       "id": "azv7x0k1",
       "file": "Screenshot 2026-08-26 at 7.28.19 AM.png",
+      "title": "Bubble fading in during mascot onboarding",
+      "description": "Transition frame with the character and a barely visible greeting bubble, Continue disabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -53,6 +59,8 @@
     {
       "id": "8e9es951",
       "file": "Screenshot 2026-08-26 at 7.28.24 AM.png",
+      "title": "Name your companion with suggested names",
+      "description": "Dark reply bubble with a name field, suggestion chips and shuffle button, plus an Edit Appearance bubble.",
       "tags": [
         "Account Setup",
         "Set",
@@ -67,6 +75,8 @@
     {
       "id": "dhh1wf1w",
       "file": "Screenshot 2026-08-26 at 7.28.54 AM.png",
+      "title": "Companion color picker overlay",
+      "description": "Blurred backdrop with the character enlarged in the centre, a row of colour swatches, variant arrows and a close button.",
       "tags": [
         "Edit",
         "Full-Screen Overlay",
@@ -80,6 +90,8 @@
     {
       "id": "gyp8sat6",
       "file": "Screenshot 2026-08-26 at 7.29.15 AM.png",
+      "title": "Name accepted reaction with recolored mascot",
+      "description": "Character now green with a single bubble reacting to the chosen name, Continue disabled.",
       "tags": [
         "Acknowledgement & Success",
         "Guided Tour & Tutorial",
@@ -92,6 +104,8 @@
     {
       "id": "3az27hkt",
       "file": "Screenshot 2026-08-26 at 7.29.19 AM.png",
+      "title": "Mascot announcing it will introduce itself",
+      "description": "Two bubbles beside the green character, the name reaction and a transition to its capabilities, Continue enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Feature Info",
@@ -104,6 +118,8 @@
     {
       "id": "60w8xmvg",
       "file": "Screenshot 2026-08-26 at 7.29.26 AM.png",
+      "title": "Browsing capability intro with window thumbnails",
+      "description": "Bubbles about living in tabs and clicking or typing, above three tilted thumbnails of mail, chat and social windows.",
       "tags": [
         "Feature Info",
         "Guided Tour & Tutorial",
@@ -117,6 +133,8 @@
     {
       "id": "mykfzvnx",
       "file": "Screenshot 2026-08-26 at 7.29.34 AM.png",
+      "title": "Long-term memory capability bubble",
+      "description": "Single bubble with coloured keyword about remembering work details, Continue still disabled.",
       "tags": [
         "Feature Info",
         "Guided Tour & Tutorial",
@@ -129,6 +147,8 @@
     {
       "id": "mt45b4r5",
       "file": "Screenshot 2026-08-26 at 7.29.37 AM.png",
+      "title": "Memory and learning capability bubbles",
+      "description": "Two stacked bubbles with coloured keywords on memory and learning from shared work.",
       "tags": [
         "Feature Info",
         "Guided Tour & Tutorial",
@@ -141,6 +161,8 @@
     {
       "id": "r4gceg8m",
       "file": "Screenshot 2026-08-26 at 7.29.43 AM.png",
+      "title": "Meeting listening capability with call preview",
+      "description": "Bubbles about meetings and follow-ups above a small two-person video call window and a floating recorder pill.",
       "tags": [
         "Feature Info",
         "Call",
@@ -155,6 +177,8 @@
     {
       "id": "d7f6kws1",
       "file": "Screenshot 2026-08-26 at 7.29.51 AM.png",
+      "title": "Deep research capability example carousel",
+      "description": "Bubble about research above a paged card showing a prompt, searched sources and result links, with side arrows.",
       "tags": [
         "Feature Info",
         "Search",
@@ -171,6 +195,8 @@
     {
       "id": "1ep22sz7",
       "file": "Screenshot 2026-08-26 at 7.29.59 AM.png",
+      "title": "Transition bubble to account creation",
+      "description": "Character offering a personalised starter kit, the second bubble still typing in, Continue disabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Signup",
@@ -183,6 +209,8 @@
     {
       "id": "n6wpp34c",
       "file": "Screenshot 2026-08-26 at 7.44.05 AM.png",
+      "title": "Already signed in confirmation step",
+      "description": "Mascot beside a signed-in message with account address, Switch account and Continue buttons.",
       "tags": [
         "Login",
         "Acknowledgement & Success",
@@ -195,6 +223,8 @@
     {
       "id": "35518d8y",
       "file": "Screenshot 2026-08-26 at 7.44.15 AM.png",
+      "title": "Workplace details with choice pills",
+      "description": "Personalization progress bar, workplace name field and selectable pills for organization type and size.",
       "tags": [
         "Account Setup",
         "Settings & Preferences",
@@ -209,6 +239,8 @@
     {
       "id": "1a98xqyv",
       "file": "Screenshot 2026-08-26 at 7.44.23 AM.png",
+      "title": "Role picker grouped pills, none selected",
+      "description": "Role question with three labelled groups of plain outline pills and a disabled Continue button.",
       "tags": [
         "Account Setup",
         "Select",
@@ -222,6 +254,8 @@
     {
       "id": "fdb7d2m9",
       "file": "Screenshot 2026-08-26 at 7.44.45 AM.png",
+      "title": "Role picker with all pills highlighted",
+      "description": "Every role pill shown coloured with its own icon across the three groups.",
       "tags": [
         "Account Setup",
         "Select",
@@ -236,6 +270,8 @@
     {
       "id": "7z2efssr",
       "file": "Screenshot 2026-08-26 at 7.45.08 AM.png",
+      "title": "Role picker with several roles selected",
+      "description": "Four product and research roles coloured and one focused, the rest left as outlines.",
       "tags": [
         "Account Setup",
         "Select",
@@ -250,6 +286,8 @@
     {
       "id": "zyw5ssng",
       "file": "Screenshot 2026-08-26 at 7.45.16 AM.png",
+      "title": "Browser layout choice with preview cards",
+      "description": "Two radio cards with miniature window sketches, classic tabs or a recent-use sidebar, the second selected.",
       "tags": [
         "Settings & Preferences",
         "Action Option",
@@ -265,6 +303,8 @@
     {
       "id": "zew7whvf",
       "file": "Screenshot 2026-08-26 at 7.45.23 AM.png",
+      "title": "Import browser profile choices",
+      "description": "Cards for three browsers to import passwords and tabs from, security notes below and a Skip button.",
       "tags": [
         "Import & Export",
         "Permission",
@@ -281,6 +321,8 @@
     {
       "id": "bgsc3gqb",
       "file": "Screenshot 2026-08-26 at 7.46.09 AM.png",
+      "title": "Browser import success confirmation",
+      "description": "Centred message saying the browser profile imported and is ready, with a Continue button.",
       "tags": [
         "Acknowledgement & Success",
         "Import & Export",
@@ -293,6 +335,8 @@
     {
       "id": "fbpnx8mq",
       "file": "Screenshot 2026-08-26 at 7.47.06 AM.png",
+      "title": "Import AI chat history, nothing selected",
+      "description": "Two unchecked rows offering conversations from desktop assistant apps, with Skip as primary action.",
       "tags": [
         "Import & Export",
         "Card",
@@ -307,6 +351,8 @@
     {
       "id": "d8gfvx38",
       "file": "Screenshot 2026-08-26 at 7.47.14 AM.png",
+      "title": "Import AI chat history, both selected",
+      "description": "Both assistant rows outlined and checked, with the primary button changed to Continue.",
       "tags": [
         "Import & Export",
         "Card",
@@ -321,6 +367,8 @@
     {
       "id": "4vf2bz7g",
       "file": "Screenshot 2026-08-26 at 7.47.25 AM.png",
+      "title": "AI history import running in background",
+      "description": "Confirmation that conversations are ready and will finish importing later, under the progress bar.",
       "tags": [
         "Acknowledgement & Success",
         "Import & Export",
@@ -333,6 +381,8 @@
     {
       "id": "q6mbgsx5",
       "file": "Screenshot 2026-08-26 at 7.47.55 AM.png",
+      "title": "Connect work apps cards with skip",
+      "description": "Four provider cards with app icons and Connect buttons, a connector count below and Skip as primary action.",
       "tags": [
         "Settings & Preferences",
         "Permission",
@@ -347,6 +397,8 @@
     {
       "id": "8e27nhzh",
       "file": "Screenshot 2026-08-26 at 7.48.45 AM.png",
+      "title": "Connect work apps with one connected",
+      "description": "Same provider cards with the first showing a green connected state and the button now Continue.",
       "tags": [
         "Settings & Preferences",
         "Permission",
@@ -363,6 +415,8 @@
     {
       "id": "jz3zr9nx",
       "file": "Screenshot 2026-08-26 at 7.52.11 AM.png",
+      "title": "Recommended starter kits as book covers",
+      "description": "Two selectable notebook-style covers with app icons and checkboxes under a complete progress bar.",
       "tags": [
         "Suggestions & Similar Items",
         "Action Option",
@@ -378,6 +432,8 @@
     {
       "id": "ynr4ry2r",
       "file": "Screenshot 2026-08-26 at 7.52.30 AM.png",
+      "title": "Onboarding finished, start button",
+      "description": "Large mascot with a closing bubble and a primary button to launch the product.",
       "tags": [
         "Acknowledgement & Success",
         "Guided Tour & Tutorial",
@@ -390,6 +446,8 @@
     {
       "id": "qjbk011v",
       "file": "Screenshot 2026-08-26 at 7.53.29 AM.png",
+      "title": "First chat with multiple-choice follow-up",
+      "description": "Browser agent chat recommending a starter skill with numbered options, disabled submit, info panel and composer.",
       "tags": [
         "Chat Detail",
         "Chat Bot",
@@ -408,6 +466,8 @@
     {
       "id": "dafrrzsg",
       "file": "Screenshot 2026-08-26 at 7.53.52 AM.png",
+      "title": "First chat answer chosen, ready to submit",
+      "description": "First option selected, the submit button active and an answer chip attached to the composer.",
       "tags": [
         "Chat Detail",
         "Chat Bot",
@@ -424,6 +484,8 @@
     {
       "id": "0bghb0am",
       "file": "Screenshot 2026-08-26 at 7.54.01 AM.png",
+      "title": "Agent working state after reply",
+      "description": "Chat showing the user's choice and a working indicator, with a plan downgrade banner and stop button.",
       "tags": [
         "Chat Detail",
         "Loading",
@@ -439,6 +501,8 @@
     {
       "id": "m3bkpyq7",
       "file": "Screenshot 2026-08-26 at 7.56.29 AM.png",
+      "title": "Agent asks which surface to audit",
+      "description": "Reasoning steps and a follow-up question with three numbered options above the upgrade banner and composer.",
       "tags": [
         "Chat Detail",
         "Chat Bot",
@@ -456,6 +520,8 @@
     {
       "id": "nwmx7avb",
       "file": "Screenshot 2026-08-26 at 8.14.31 AM.png",
+      "title": "Agent waiting for user to open tab",
+      "description": "Short chat reply asking the user to open the product to audit, with a waiting status line.",
       "tags": [
         "Chat Detail",
         "Chat Bot",
@@ -471,6 +537,8 @@
     {
       "id": "8dh8f9ht",
       "file": "Screenshot 2026-08-26 at 8.14.59 AM.png",
+      "title": "Audit standard question with live tab preview",
+      "description": "Question on what defines consistency with numbered choices, and a blank page thumbnail in the side panel.",
       "tags": [
         "Chat Detail",
         "Chat Bot",
@@ -487,6 +555,8 @@
     {
       "id": "sz8dj9ra",
       "file": "Screenshot 2026-08-26 at 8.16.30 AM.png",
+      "title": "Agent activity log during page audit",
+      "description": "Long list of tool and reasoning steps streaming in chat, with a tinted live tab thumbnail and stop button.",
       "tags": [
         "Chat Detail",
         "Timeline & History",
@@ -503,6 +573,8 @@
     {
       "id": "mzy6ksmf",
       "file": "Screenshot 2026-08-26 at 8.36.14 AM.png",
+      "title": "Audit report document beside chat",
+      "description": "Split view: activity log and file card on the left, formatted report with summary and findings on the right.",
       "tags": [
         "Article Detail",
         "Chat Detail",
@@ -518,6 +590,8 @@
     {
       "id": "e6n23gna",
       "file": "Screenshot 2026-08-26 at 8.36.44 AM.png",
+      "title": "Share report dialog over blurred document",
+      "description": "Modal with invite email field, public link toggle and copy, mail and download actions.",
       "tags": [
         "Share",
         "Dialog",

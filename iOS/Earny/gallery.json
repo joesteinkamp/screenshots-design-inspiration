@@ -14,6 +14,8 @@
     {
       "id": "ra87hv1a",
       "file": "20180824_165220000_iOS.png",
+      "title": "Intro slide with mascot assistant",
+      "description": "First of three orange onboarding pages: a bespectacled mascot, a line about refunds when prices drop, page dots and a Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -27,6 +29,8 @@
     {
       "id": "vy1sgqxa",
       "file": "20180824_165223000_iOS.png",
+      "title": "Set and forget onboarding slide",
+      "description": "Second intro page with an illustration of a checklist and cash, explaining that money comes back automatically after setup.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -38,6 +42,8 @@
     {
       "id": "mfzazchw",
       "file": "20180824_165225000_iOS.png",
+      "title": "How it works slide with login buttons",
+      "description": "Last intro page illustrating receipt scanning, a three-line explanation of claiming price differences, and Login and Sign Up buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -51,6 +57,8 @@
     {
       "id": "cjbxxkfe",
       "file": "20180824_165231000_iOS.png",
+      "title": "Choose receipt mailbox provider",
+      "description": "Login screen asking which mailbox gets shopping receipts, with Gmail, Microsoft and Yahoo tiles, a different-provider option and a sign-up link.",
       "tags": [
         "Signup",
         "Button",
@@ -62,6 +70,8 @@
     {
       "id": "te9kesmn",
       "file": "20180824_165253000_iOS.png",
+      "title": "Mailbox connection success modal",
+      "description": "Dimmed provider picker behind a white dialog with a green check, Congratulations and confirmation that the account is connected.",
       "tags": [
         "Confirmation",
         "Button",
@@ -74,6 +84,8 @@
     {
       "id": "cynpsv5x",
       "file": "20180824_165303000_iOS.png",
+      "title": "Refund earnings overview with invite card",
+      "description": "Overview tab with lifetime earnings, refund source breakdown, referral balance, a card to invite a contact and bottom tab navigation.",
       "tags": [
         "Account Setup",
         "Button",

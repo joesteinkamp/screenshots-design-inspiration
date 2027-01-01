@@ -15,6 +15,8 @@
     {
       "id": "jahne7d8",
       "file": "Screen Shot 2019-08-21 at 10.34.55 AM.png",
+      "title": "Popular stocks table with notifications dropdown",
+      "description": "Ranked stock table with price, change, market cap and analyst ratings, a filter panel with price histogram, and dividend notifications open top right.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -29,6 +31,8 @@
     {
       "id": "drp40ntk",
       "file": "Screen Shot 2019-08-21 at 10.35.19 AM.png",
+      "title": "Popular stocks filtered by price range",
+      "description": "Stock table narrowed with the Under $15 price filter selected, the histogram slider set low beside price change, market cap and rating filters.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -43,6 +47,8 @@
     {
       "id": "2pdrxxnw",
       "file": "Screen Shot 2019-08-21 at 10.35.53 AM.png",
+      "title": "Stock screener with combined filters, few results",
+      "description": "Only three rows remain with price, rising over five years and small cap filters highlighted in the right panel.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -57,6 +63,8 @@
     {
       "id": "vnv8b8h9",
       "file": "screencapture-robinhood-2019-08-21-10_30_54.png",
+      "title": "Full-length stock detail page with news feed",
+      "description": "Very tall, tiny capture: ticker chart and company information at top, a watchlist column at right and a long list of news items with thumbnails.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -71,6 +79,8 @@
     {
       "id": "753w6v27",
       "file": "screencapture-robinhood-collections-100-most-popular-2019-08-21-10_33_40.png",
+      "title": "Full-length list of all popular stocks",
+      "description": "Very tall capture of the entire ranked stock table with its filter panel at the top right; rows are too small to read.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -82,6 +92,8 @@
     {
       "id": "x3565npc",
       "file": "screencapture-robinhood-login-2019-08-21-10_29_42.png",
+      "title": "Split-screen sign in with abstract artwork",
+      "description": "Trading login page with fluid green artwork on the left and email or username, password, forgot link and Sign In button on the right.",
       "tags": [
         "Login",
         "Text Field",
@@ -93,6 +105,8 @@
     {
       "id": "wdxxzsqv",
       "file": "screencapture-robinhood-login-2019-08-21-10_30_18.png",
+      "title": "Two-factor code entry screen",
+      "description": "Split layout with green artwork beside a six-digit code field for the texted code, backup code links and Back and Continue buttons.",
       "tags": [
         "Verification",
         "Text Field",

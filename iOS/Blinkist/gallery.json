@@ -17,6 +17,8 @@
     {
       "id": "w8xp21ah",
       "file": "IMG_6771.png",
+      "title": "Book summary app intro first slide",
+      "description": "Pale splash with logo, one-line value statement, four page dots and Log in and Get started buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Logo",
@@ -28,6 +30,8 @@
     {
       "id": "7wpe782g",
       "file": "IMG_6772.png",
+      "title": "Intro slide on personalised recommendations",
+      "description": "Blue carousel slide with a cropped app mockup of suggested books above a caption, Log in and Get started.",
       "tags": [
         "Guided Tour & Tutorial",
         "Card",
@@ -39,6 +43,8 @@
     {
       "id": "3ftv5a6y",
       "file": "IMG_6773.png",
+      "title": "Intro slide on highlighting takeaways",
+      "description": "Blue slide showing reader text with a highlighted sentence and a caption about saving highlights.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -49,6 +55,8 @@
     {
       "id": "gh5zwvdc",
       "file": "IMG_6774.png",
+      "title": "Intro slide on listening to audio",
+      "description": "Fourth intro slide, in blue, with a reader mockup and headphone button, captioned about audio takeaways.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -59,6 +67,8 @@
     {
       "id": "bpxt4336",
       "file": "IMG_6775.png",
+      "title": "Create account with email, Apple or Facebook",
+      "description": "Blue sign-up form with underlined email and password fields, disabled button, legal links and social sign-in buttons.",
       "tags": [
         "Signup",
         "Text Field",
@@ -70,6 +80,8 @@
     {
       "id": "hhftjs4f",
       "file": "IMG_6776.png",
+      "title": "How did you hear about us survey",
+      "description": "Two-column grid of source options with Skip and a disabled Done button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -81,6 +93,8 @@
     {
       "id": "m6ve8tjw",
       "file": "IMG_6777.png",
+      "title": "Referral survey with option selected",
+      "description": "Same survey with YouTube outlined as chosen and the Done button enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -93,6 +107,8 @@
     {
       "id": "5ddmfthg",
       "file": "IMG_6778.png",
+      "title": "Subscription paywall popup with free trial",
+      "description": "Modal with illustrated reader, yearly price, trial button, view all plans link and cancellation note over Home.",
       "tags": [
         "Home",
         "Banner",
@@ -107,6 +123,8 @@
     {
       "id": "pt7s4h5y",
       "file": "IMG_6779.png",
+      "title": "Home with free daily pick",
+      "description": "Home tab with a large featured book card, a For you row with Unlock link and three bottom tabs.",
       "tags": [
         "Home",
         "Card",
@@ -121,6 +139,8 @@
     {
       "id": "xbt35j4h",
       "file": "IMG_6780.png",
+      "title": "Explore with search and category chips",
+      "description": "Explore tab with search field, icon category chips in rows, an audio series banner and curated lists.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -135,6 +155,8 @@
     {
       "id": "hngs1p11",
       "file": "IMG_6781.png",
+      "title": "Explore categories scrolled sideways",
+      "description": "Category chip rows shifted horizontally to show further topics, above the series banner.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -149,6 +171,8 @@
     {
       "id": "dt1yvkyf",
       "file": "IMG_6782.png",
+      "title": "Curated reading lists carousel",
+      "description": "Scrolled Explore page with a compact header, series banner and photo cards for curated lists with title counts.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -163,6 +187,8 @@
     {
       "id": "04q1mqk0",
       "file": "IMG_6783.png",
+      "title": "Library saved tab empty state",
+      "description": "Library with Saved, Favorites and Highlights tabs, filters and a panel saying no books are saved yet.",
       "tags": [
         "Browse & Discover",
         "Banner",
@@ -177,6 +203,8 @@
     {
       "id": "4e9sabrb",
       "file": "IMG_6784.png",
+      "title": "Book summary detail with read or listen",
+      "description": "Book page with photo header, title, paired Read and Listen buttons and an about section.",
       "tags": [
         "Article Detail",
         "Button",
@@ -187,6 +215,8 @@
     {
       "id": "wmmh6nex",
       "file": "IMG_6785.png",
+      "title": "Book detail scrolled to audience and author",
+      "description": "Sticky title and Read and Listen bar over bullet points on who it is for and an author bio.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -197,6 +227,8 @@
     {
       "id": "ntkc5njk",
       "file": "IMG_6786.png",
+      "title": "Summary reader opening section",
+      "description": "Reading view with text settings, contents, share and audio icons, a bold heading and serif paragraphs.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -207,6 +239,8 @@
     {
       "id": "9y7tq96e",
       "file": "IMG_6787.png",
+      "title": "Reader introduction with bulleted list",
+      "description": "Scrolled summary showing italic terms and a bulleted list of what will be covered.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -216,6 +250,8 @@
     {
       "id": "2fg42dgp",
       "file": "IMG_6788.png",
+      "title": "Reader chapter with page number marker",
+      "description": "Summary section heading and body with a green scrubber marker showing the current position.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -228,6 +264,8 @@
     {
       "id": "wfhe70zp",
       "file": "IMG_6789.png",
+      "title": "Final summary with mark as finished",
+      "description": "Bold key message with a bottom bar asking if done and a Mark as finished button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -238,6 +276,8 @@
     {
       "id": "sjza1z8g",
       "file": "IMG_6790.png",
+      "title": "Rate the app with face icons popup",
+      "description": "Modal asking how much you enjoy the app with four expressive faces, over a purple completion screen.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -249,6 +289,8 @@
     {
       "id": "hmcffqw4",
       "file": "IMG_6791.png",
+      "title": "Completion celebration with next book picks",
+      "description": "Purple screen with a large total count and a row of locked recommended titles.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -262,6 +304,8 @@
     {
       "id": "pmme6esk",
       "file": "IMG_6792.png",
+      "title": "Text selection menu with Highlight",
+      "description": "Selected passage with handles and a black menu offering Copy, Look Up, Highlight and Share.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -273,6 +317,8 @@
     {
       "id": "kzh9jave",
       "file": "IMG_6793.png",
+      "title": "Numbered chapter list to jump to",
+      "description": "Jump to blinks list with a Back link, large numbers and chapter titles in ruled rows.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -285,6 +331,8 @@
     {
       "id": "90h84808",
       "file": "IMG_6794.png",
+      "title": "Reader text size and theme controls",
+      "description": "Panel under the toolbar with a size slider and light or dark swatches above the summary text.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -295,6 +343,8 @@
     {
       "id": "hqppk1xp",
       "file": "IMG_6795.png",
+      "title": "Audio player for book summary",
+      "description": "Dark player over a dimmed photo with title, chapter count, scrubber, skip controls and speed.",
       "tags": [
         "Song & Podcast Detail",
         "Button",
@@ -309,6 +359,8 @@
     {
       "id": "h6h5f0y4",
       "file": "IMG_6796.png",
+      "title": "Tags list empty state with mini player",
+      "description": "Empty tags page with an illustrative diagram and hint, and a continue listening bar above the tabs.",
       "tags": [
         "Browse & Discover",
         "Banner",
@@ -323,6 +375,8 @@
     {
       "id": "8w6fhnpa",
       "file": "IMG_6797.png",
+      "title": "Settings for account, reminders and audio",
+      "description": "Grouped settings with membership, upgrade link, language, reminder toggle and download switches.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -335,6 +389,8 @@
     {
       "id": "mcnv69bn",
       "file": "IMG_6798.png",
+      "title": "Settings about section and log out",
+      "description": "Lower settings with sync integrations, policy and help links, restore purchases, log out and version.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -346,6 +402,8 @@
     {
       "id": "15h3ctd2",
       "file": "IMG_6832.png",
+      "title": "Welcome back reading reminder prompt",
+      "description": "Modal with a stopwatch illustration, a Remind me toggle and Save settings button over Home.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -357,6 +415,8 @@
     {
       "id": "adeh571s",
       "file": "IMG_6833.png",
+      "title": "Notification permission over dimmed home",
+      "description": "Dark-styled iOS notification dialog on top of the dimmed Home tab.",
       "tags": [
         "Home",
         "Dialog",
@@ -368,6 +428,8 @@
     {
       "id": "x6y574mk",
       "file": "IMG_6834.png",
+      "title": "Saved library list with continue reading",
+      "description": "Library with one saved book row, filters and sort controls, and a continue reading bar above the tabs.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -382,6 +444,8 @@
     {
       "id": "ssvax1mv",
       "file": "IMG_6835.png",
+      "title": "Book actions sheet with delete",
+      "description": "Action sheet offering Send to Kindle, Add Tag, Add to Favorites, Delete from Library and Cancel.",
       "tags": [
         "Action Option",
         "Button",
@@ -394,6 +458,8 @@
     {
       "id": "dby0chdv",
       "file": "IMG_6836.png",
+      "title": "Add tag name field, empty",
+      "description": "Tag entry screen with a Library back link, empty name field and keyboard.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -405,6 +471,8 @@
     {
       "id": "xq2acbw4",
       "file": "IMG_6837.png",
+      "title": "Add tag with name entered in field",
+      "description": "Tag name field holding a typed tag name before confirming, above the keyboard with a done key.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -418,6 +486,8 @@
     {
       "id": "smeb6qe7",
       "file": "IMG_6838.png",
+      "title": "Edit tags with applied tag chip",
+      "description": "Edit Tags screen with a removable green tag chip under the name field and the keyboard.",
       "tags": [
         "Edit",
         "Search",
@@ -432,6 +502,8 @@
     {
       "id": "vgm78fms",
       "file": "IMG_6839.png",
+      "title": "Library saved list after tagging",
+      "description": "Saved tab with a single book row, tag icon in the corner and continue reading bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -446,6 +518,8 @@
     {
       "id": "x245b5z4",
       "file": "IMG_6840.png",
+      "title": "Tag list with book counts",
+      "description": "Tags screen with Edit link, a select tags hint and one tag row followed by empty ruled rows.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -459,6 +533,8 @@
     {
       "id": "n8dqekwc",
       "file": "IMG_6841.png",
+      "title": "Library filters for download and progress",
+      "description": "Expanded filter panel with checkboxes for downloaded audio, in progress, not started and finished.",
       "tags": [
         "Browse & Discover",
         "Checkbox",
@@ -473,6 +549,8 @@
     {
       "id": "yz0xnyej",
       "file": "IMG_6842.png",
+      "title": "Library sort options sheet",
+      "description": "Action sheet to sort by added, opened, progress or alphabetical, with the current one marked by arrows.",
       "tags": [
         "Browse & Discover",
         "Segmented Control",

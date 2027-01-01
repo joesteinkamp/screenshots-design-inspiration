@@ -15,6 +15,8 @@
     {
       "id": "y0e69yz7",
       "file": "1__AwN7_gxmJgDNTsPi0fNog.png",
+      "title": "Project calendar as dated call list",
+      "description": "Calendar tab listing expert calls grouped by date with time ranges and linked roles, under a timezone notice and demo data banner.",
       "tags": [
         "Calendar",
         "Tab",
@@ -29,6 +31,8 @@
     {
       "id": "dgtv3b9a",
       "file": "Inex-One-platform-2.png",
+      "title": "Project overview with brief and call analytics",
+      "description": "Dark sidebar app with a long research brief on the left and a progress donut, stat tiles and team member list on the right.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -43,6 +47,8 @@
     {
       "id": "ww98h7qv",
       "file": "Screen Shot 2021-12-16 at 7.34.21 PM.png",
+      "title": "Sign up form with password confirmation",
+      "description": "Centered card over pale cube shapes with email, two password fields, privacy checkbox, Sign Up button and a back to login link.",
       "tags": [
         "Signup",
         "Button",
@@ -54,6 +60,8 @@
     {
       "id": "f7zswpct",
       "file": "Screen Shot 2021-12-16 at 7.35.00 PM.png",
+      "title": "Unregistered organization signup error",
+      "description": "Card with a filing drawer illustration saying the email domain is not a customer, with a support chat prompt open at lower left.",
       "tags": [
         "Error",
         "Banner",
@@ -68,6 +76,8 @@
     {
       "id": "kwtcewrs",
       "file": "a1.png",
+      "title": "Project status overview with team contacts",
+      "description": "Overview with an in progress, on hold or closed switch, project detail rows, a half-gauge of call progress and team contact cards.",
       "tags": [
         "Home",
         "Avatar"
@@ -77,6 +87,8 @@
     {
       "id": "szwjpyk8",
       "file": "a2.png",
+      "title": "Expert shortlist table with ratings and statuses",
+      "description": "Experts tab with status filter, search and download above rows of titles, companies, fees, networks, dot ratings and status pills.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -91,6 +103,8 @@
     {
       "id": "69hy5kfv",
       "file": "fake-availabilities.png",
+      "title": "Call availability picker on week calendar",
+      "description": "Modal week grid where the expert's open slots are outlined in green and your chosen times are solid purple blocks, with Save and Exit.",
       "tags": [
         "Calendar",
         "Grid List",
@@ -105,6 +119,8 @@
     {
       "id": "gtnqy1pt",
       "file": "fake-en-network-selection.png",
+      "title": "Expert network selection step with vendor cards",
+      "description": "Second step of project creation with four checked network cards showing price and regions, a selection count gauge and Publish.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -118,6 +134,8 @@
     {
       "id": "va1ncb8w",
       "file": "fake-expert-list (1).png",
+      "title": "Expert table with unread chat badge",
+      "description": "Smaller capture of an expert list with hourly fees, date added, rating dots and Available or Completed pills; the Chat tab shows a badge.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -132,6 +150,8 @@
     {
       "id": "2bn923f9",
       "file": "fake-expert-list.png",
+      "title": "Expert table of available candidates",
+      "description": "The same expert list and chat badge exported at a larger size, showing five rows with empty checkboxes, Upload and Download.",
       "tags": [
         "Dashboard",
         "Table",
@@ -146,6 +166,8 @@
     {
       "id": "xb99zaxn",
       "file": "transcripts.png",
+      "title": "Call transcript with audio playback bar",
+      "description": "Expert call transcript with color-coded speaker tags, word-level progress highlighting, an Export button and a waveform player with speed control.",
       "tags": [
         "Chat Detail",
         "Avatar",

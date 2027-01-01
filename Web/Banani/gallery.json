@@ -13,6 +13,8 @@
     {
       "id": "tz3d2cm2",
       "file": "Screenshot 2025-03-13 at 9.05.34 PM.png",
+      "title": "Personalization questions with empty dropdowns",
+      "description": "Centred onboarding form with role and goal selects unfilled and a disabled Continue button.",
       "tags": [
         "Signup",
         "Dropdown Menu",
@@ -24,6 +26,8 @@
     {
       "id": "8jhfj15a",
       "file": "Screenshot 2025-03-13 at 9.05.42 PM.png",
+      "title": "Personalization questions answered",
+      "description": "Same onboarding form with role and goal chosen and the Continue button enabled.",
       "tags": [
         "Signup",
         "Dropdown Menu",
@@ -35,6 +39,8 @@
     {
       "id": "emsp6m9m",
       "file": "Screenshot 2025-03-13 at 9.05.50 PM.png",
+      "title": "New design prompt box with suggestions",
+      "description": "Empty text area with mobile or web toggle, a disabled Generate button and screen-type suggestion chips.",
       "tags": [
         "Signup",
         "Text Field",
@@ -49,6 +55,8 @@
     {
       "id": "0egq28q7",
       "file": "Screenshot 2025-03-13 at 9.06.24 PM.png",
+      "title": "Typed design prompt ready to generate",
+      "description": "Prompt box holding a browse screen request, web selected and the Generate button now blue.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -62,6 +70,8 @@
     {
       "id": "ewm0gh24",
       "file": "Screenshot 2025-03-13 at 9.06.27 PM.png",
+      "title": "Free trial offer with customer logos",
+      "description": "Trial pitch with a struck-through price, three checks, Continue and Skip buttons, used-by logos and a quote.",
       "tags": [
         "Signup",
         "Button",
@@ -72,6 +82,8 @@
     {
       "id": "m439c3cc",
       "file": "Screenshot 2025-03-13 at 9.06.36 PM.png",
+      "title": "Design canvas while screen is generating",
+      "description": "Dark editor with screen list, color and font pickers, a blank purple frame and a loading spinner in the edit panel.",
       "tags": [
         "Canvas",
         "Accordion",
@@ -86,6 +98,8 @@
     {
       "id": "gtydrch7",
       "file": "Screenshot 2025-03-13 at 9.07.27 PM.png",
+      "title": "Generated screen in AI design editor",
+      "description": "Dark canvas showing a generated content library page, theme pickers at left and edit prompt and version panels at right.",
       "tags": [
         "Browse & Discover",
         "Card",

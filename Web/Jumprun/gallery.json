@@ -15,6 +15,8 @@
     {
       "id": "254s9zyj",
       "file": "Screenshot 2024-03-28 at 2.11.52 PM.png",
+      "title": "Card canvas with onboarding explanations",
+      "description": "Dark left rail of canvases beside a masonry of help cards with screenshots, a Canvas and Data Sources switch and an add button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -29,6 +31,8 @@
     {
       "id": "7e6sn8mq",
       "file": "Screenshot 2024-03-28 at 2.12.02 PM.png",
+      "title": "Canvas of product launch charts and table",
+      "description": "Dashboard cards with a linked product table, a category bar chart, a rising line chart and a text update.",
       "tags": [
         "Dashboard",
         "Card",
@@ -43,6 +47,8 @@
     {
       "id": "h5e0vk40",
       "file": "Screenshot 2024-03-28 at 2.12.08 PM.png",
+      "title": "Canvas of gadget reviews with videos",
+      "description": "Masonry cards pairing review summaries with embedded video players, plus a bar chart of popular sites.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -57,6 +63,8 @@
     {
       "id": "0fjcxe4t",
       "file": "Screenshot 2024-03-28 at 2.12.15 PM.png",
+      "title": "Trip planner canvas with itinerary table",
+      "description": "Cards with a day-by-day itinerary table, a two-language phrase list and an embedded map.",
       "tags": [
         "Home",
         "Card",
@@ -71,6 +79,8 @@
     {
       "id": "8qfbcysx",
       "file": "Screenshot 2024-03-28 at 2.12.25 PM.png",
+      "title": "New canvas modal with empty fields",
+      "description": "Dialog with title and instruction placeholders, smart or DIY mode radios, one web search source, boost tiles and Create Canvas.",
       "tags": [
         "Canvas",
         "Button",
@@ -84,6 +94,8 @@
     {
       "id": "bcz3s59c",
       "file": "Screenshot 2024-03-28 at 2.15.24 PM.png",
+      "title": "Source type dropdown in canvas form",
+      "description": "Filled title and instructions, with the source selector open offering web search, website, video and social options.",
       "tags": [
         "Add & Create",
         "Dropdown Menu",
@@ -97,6 +109,8 @@
     {
       "id": "tbsmk2nx",
       "file": "Screenshot 2024-03-28 at 2.15.55 PM.png",
+      "title": "Canvas form with two search sources",
+      "description": "Creation dialog with two web search rows filled in, each with a refresh boost toggle and delete icon.",
       "tags": [
         "Canvas",
         "Button",
@@ -111,6 +125,8 @@
     {
       "id": "bw0br11c",
       "file": "Screenshot 2024-03-28 at 2.16.45 PM.png",
+      "title": "Canvas form with three mixed sources",
+      "description": "A website URL source added below two search queries, and the Add another source link greyed out.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -125,6 +141,8 @@
     {
       "id": "nzp4nf0s",
       "file": "Screenshot 2024-03-28 at 2.25.53 PM.png",
+      "title": "Generated comparison canvas with metrics table",
+      "description": "New company comparison dashboard with a key metrics table, news summary with photo and the tops of two charts.",
       "tags": [
         "Dashboard",
         "Card",
@@ -139,6 +157,8 @@
     {
       "id": "8z34mbwx",
       "file": "Screenshot 2024-03-28 at 2.26.02 PM.png",
+      "title": "Comparison canvas with sales and profit charts",
+      "description": "Scrolled cards showing a two-series area line chart, grouped financial bars, commentary and a map.",
       "tags": [
         "Dashboard",
         "Card",
@@ -153,6 +173,8 @@
     {
       "id": "98q958q3",
       "file": "Screenshot 2024-03-28 at 2.26.15 PM.png",
+      "title": "Comparison canvas with map and news",
+      "description": "Further down: an embedded world map card with links beside article summaries with photos.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -167,6 +189,8 @@
     {
       "id": "b3fe6hzj",
       "file": "Screenshot 2024-03-28 at 2.26.38 PM.png",
+      "title": "Edit canvas modal over dashboard",
+      "description": "Dialog with prefilled title and instructions, a note pointing to data sources, boost options and an Update Canvas button.",
       "tags": [
         "Edit",
         "Button",
@@ -179,6 +203,8 @@
     {
       "id": "fntc4fef",
       "file": "Screenshot 2024-03-28 at 2.26.42 PM.png",
+      "title": "Data sources table for a canvas",
+      "description": "Data Sources tab listing two searches and one website with boost icons, type, last analyzed time and edit and delete actions.",
       "tags": [
         "Dashboard",
         "Card",
@@ -193,6 +219,8 @@
     {
       "id": "hc7wdvph",
       "file": "Screenshot 2024-03-28 at 2.26.47 PM.png",
+      "title": "Add menu with component or data source",
+      "description": "Source table with the blue plus button's small menu open, offering Component or Data Source.",
       "tags": [
         "Home",
         "Button",
@@ -207,6 +235,8 @@
     {
       "id": "6js2xg84",
       "file": "Screenshot 2024-03-28 at 2.30.50 PM.png",
+      "title": "Data sources table with never analyzed rows",
+      "description": "Five sources including a newly added website and social query whose last analyzed column reads Never.",
       "tags": [
         "Dashboard",
         "Card",
@@ -221,6 +251,8 @@
     {
       "id": "3v36jvca",
       "file": "Screenshot 2024-03-28 at 2.37.23 PM.png",
+      "title": "Refreshed canvas with financial metrics table",
+      "description": "Updated comparison dashboard with financial rows side by side, a flat two-line sales chart and a deliveries chart below.",
       "tags": [
         "Dashboard",
         "Card",
@@ -235,6 +267,8 @@
     {
       "id": "0n8ztqtc",
       "file": "Screenshot 2024-03-28 at 2.37.58 PM.png",
+      "title": "Canvas with delivery bar chart and map",
+      "description": "Scrolled cards with car photo summaries, a red and black bar chart and an embedded factory location map.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -249,6 +283,8 @@
     {
       "id": "p3s6ezws",
       "file": "Screenshot 2024-03-28 at 2.39.10 PM.png",
+      "title": "New component modal with instructions field",
+      "description": "Small dialog over the dimmed canvas with type and size selects, an instructions textarea and Create Component.",
       "tags": [
         "News Feed",
         "Dropdown Menu",
@@ -262,6 +298,8 @@
     {
       "id": "7g9wbc7r",
       "file": "Screenshot 2024-03-28 at 2.39.13 PM.png",
+      "title": "Component type dropdown open in modal",
+      "description": "New component dialog with the type menu listing small card, table, timeseries, bar chart and map.",
       "tags": [
         "Add & Create",
         "Dropdown Menu",

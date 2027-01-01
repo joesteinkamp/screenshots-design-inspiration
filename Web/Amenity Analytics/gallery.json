@@ -14,6 +14,8 @@
     {
       "id": "twngshhz",
       "file": "0fe1ef967c4f370e468c4e09b6354bbbc1ba8048a35e161b0a3db0255afeb0ee.png",
+      "title": "Print paper size selection dialog",
+      "description": "Small modal with letter, A4 and other radios and a do not show again box, over a dimmed earnings transcript.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -25,6 +27,8 @@
     {
       "id": "n0rjjr2t",
       "file": "203f32089913ef71c424477ffda5e84eaac7d7dbd982fa0be5d8b5ec91a1717a.png",
+      "title": "Transcript viewer with company search circled",
+      "description": "Portfolio table with score sparklines and change values, document type sidebar, lens selector and a hand-drawn circle on search.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -39,6 +43,8 @@
     {
       "id": "m7fhqfdg",
       "file": "26ef934a600dab1b8f3b398ccfa13f8071dcbde381c6fe3e316101ce03044894.png",
+      "title": "Airline question topics dashboard grid",
+      "description": "Analytics view with dashboard list and six company panels, each a small table of question topics and counts.",
       "tags": [
         "Dashboard",
         "Table",
@@ -52,6 +58,8 @@
     {
       "id": "vjddqa1a",
       "file": "40a7ab632e8355e990ccc7139415722271210e6439ec8d36af83d85beaa77a93.png",
+      "title": "Expanded company row with key drivers",
+      "description": "Drill-down with red and green mini bar charts, recent transcript links circled and a score trend area chart.",
       "tags": [
         "Dashboard",
         "Card",
@@ -65,6 +73,8 @@
     {
       "id": "dcbpdhc5",
       "file": "4286675b342d17862ea1f68749234f561cb6d849616d72b33e18129ed74cf705.png",
+      "title": "Filing viewer with section navigation circled",
+      "description": "Annual report reader with events and sections tabs, section items circled by hand and the document at right.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -78,6 +88,8 @@
     {
       "id": "9ewvpj39",
       "file": "5ab4d751f4b5f1fb698db211bdca8280e7952cdea86373b1ae5300179004bc4c.png",
+      "title": "Add annotation dialog on earnings transcript",
+      "description": "Modal with quoted highlight, note field, category dropdown and positive or negative toggle, over a sentiment-colored call.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -92,6 +104,8 @@
     {
       "id": "e8xhvbfq",
       "file": "5be4b4be17c9ce2c4c3ee42d_Transcripts-Small.jpg",
+      "title": "Sentiment-colored transcript with key drivers",
+      "description": "Earnings call with green and red sentences and a left panel counting positive and negative financial events.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -103,6 +117,8 @@
     {
       "id": "166nwgbd",
       "file": "5be4b56b723c05fad619831d_Transcripts-Mid.jpg",
+      "title": "Earnings transcript beside positive driver events",
+      "description": "Call transcript with green and red sentences and a key drivers panel of tagged events. Duplicate of another capture.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -117,6 +133,8 @@
     {
       "id": "2n6cq6sv",
       "file": "5be4b5a9620c1d5b425c1cef_Dashboard-Small.jpg",
+      "title": "Portfolio table of sentiment scores",
+      "description": "Card table with ticker, region, score, percent change, call date and transcript links, plus a calculation source dropdown.",
       "tags": [
         "Dashboard",
         "Table",
@@ -130,6 +148,8 @@
     {
       "id": "e53gqf4v",
       "file": "5be4b5b517c9ce4eab3ee48f_Dashboard - Expand Zoom-small.jpg",
+      "title": "Expanded portfolio row with magnified chart",
+      "description": "Company drill-down with colored driver tags and recent transcripts, a circular zoom on the score line chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -144,6 +164,8 @@
     {
       "id": "v6sfw737",
       "file": "5be4b5ca7f4582e34c4b27a1_Transcripts-Zoom-Small.jpg",
+      "title": "Magnified key driver events callout",
+      "description": "Transcript view with a circular zoom showing positive and negative counts and tagged financial events.",
       "tags": [
         "Dashboard",
         "Card",
@@ -158,6 +180,8 @@
     {
       "id": "czcsmjgr",
       "file": "5be4b610723c0528c4198367_Transcripts Edit-Small (1).jpg",
+      "title": "Highlighted text annotation popup",
+      "description": "Dialog with the selected phrase, why it matters field, category select, sentiment toggle and Save over a dimmed transcript.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -171,6 +195,8 @@
     {
       "id": "j5g7casq",
       "file": "5be4b610723c0528c4198367_Transcripts Edit-Small.jpg",
+      "title": "Highlight annotation dialog over dimmed transcript",
+      "description": "Modal with selected phrase, why it matters field, category select, sentiment toggle and Save. Duplicate of another capture.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -185,6 +211,8 @@
     {
       "id": "py82yp34",
       "file": "5c18d1de2b500752a4e6212f_Dashboard - Template.jpg",
+      "title": "Cropped company drill-down with score line",
+      "description": "Partial portfolio table with company name and driver tags blank, recent transcript links and a score change line chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -199,6 +227,8 @@
     {
       "id": "2sv4m01w",
       "file": "76a1110a886ec0e9ef51369ed87f6d10c09233b59ee2322eb84f553ed2b2392c.png",
+      "title": "Document year filter on driver drill-down",
+      "description": "Expanded company panel with driver bars, an open most recent dropdown circled and a zigzag score chart.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -212,6 +242,8 @@
     {
       "id": "tgtsn5ak",
       "file": "7afac5029a18ab2423261fbcd8868951c6bae499b834f5c0ec5cf7d0a170302b.png",
+      "title": "Earnings call list with score sparklines",
+      "description": "Table of companies with sector, last document date, area sparklines and score change in red or green.",
       "tags": [
         "Dashboard",
         "Table",
@@ -224,6 +256,8 @@
     {
       "id": "8cr91sc7",
       "file": "82b33005a865f191df5963aa1798755cc414125beb4f26caacb539d8d315dd32.png",
+      "title": "Annual filing reader with collapsed sections",
+      "description": "Filing cover page beside a sections tab listing four collapsed parts, with copy link and disabled annotation.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -237,6 +271,8 @@
     {
       "id": "g5vzx2zs",
       "file": "889fd320493d3fd3e7a67972bf7cca4b76491cf01bcd3925a8dcaccce665ccc0.png",
+      "title": "Conference presentations category circled",
+      "description": "Viewer with a hand-drawn circle around a transcript type in the sidebar, beside the scored company table.",
       "tags": [
         "Dashboard",
         "Table",
@@ -251,6 +287,8 @@
     {
       "id": "cnw1cmx5",
       "file": "8ffc7fe5a3f32c4f789dfb1fbcb8df4534eb3168f188245e7a4de8a00917c4b5.png",
+      "title": "Company search autocomplete in transcript viewer",
+      "description": "Typed company name with a dropdown of matching tickers over an empty results table and document type sidebar.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -265,6 +303,8 @@
     {
       "id": "zm19fts8",
       "file": "99db1ffe1c0b9b136f8fb34fdccd5174c27ea46c72326561ca585005a3821ae7.png",
+      "title": "Declining score trend drill-down",
+      "description": "Company panel with driver bar charts, four call links and an area chart falling from positive to negative.",
       "tags": [
         "Dashboard",
         "Table",
@@ -279,6 +319,8 @@
     {
       "id": "9m99vpyt",
       "file": "Screen Shot 2019-10-07 at 10.15.59 PM.png",
+      "title": "Portfolio setup modal in video tutorial",
+      "description": "Zoomed onboarding dialog asking to pick companies, with Cancel and Continue and a video player bar below.",
       "tags": [
         "Signup",
         "Button",
@@ -290,6 +332,8 @@
     {
       "id": "387ez81z",
       "file": "Screen Shot 2019-10-07 at 10.16.10 PM.png",
+      "title": "Set up your portfolio onboarding dialog",
+      "description": "Centered modal with folder illustration and company picker over a dimmed empty transcript viewer.",
       "tags": [
         "Signup",
         "Button",
@@ -301,6 +345,8 @@
     {
       "id": "9pf2x1zj",
       "file": "Screen Shot 2019-10-07 at 10.16.29 PM.png",
+      "title": "Viewer with first company added",
+      "description": "Table with a single company row and sparkline, sidebar of transcript types and an empty area below.",
       "tags": [
         "Dashboard",
         "Table",
@@ -315,6 +361,8 @@
     {
       "id": "7xnvf8nw",
       "file": "Screen Shot 2019-10-07 at 10.16.50 PM.png",
+      "title": "Adding a second company by search",
+      "description": "Autocomplete list of similarly named companies over the one-row portfolio table.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -328,6 +376,8 @@
     {
       "id": "tdyxkr8k",
       "file": "Screen Shot 2019-10-07 at 10.17.16 PM.png",
+      "title": "Five-company portfolio with downward sparklines",
+      "description": "Earnings call table with five rows of score area charts and red change values, plus a chat launcher.",
       "tags": [
         "Dashboard",
         "Table",
@@ -342,6 +392,8 @@
     {
       "id": "ydpknnp2",
       "file": "Screen Shot 2019-10-07 at 10.18.34 PM.png",
+      "title": "Longer portfolio table with mixed score trends",
+      "description": "Nine companies with sector, date, sparklines and red or green score change in a scrolling list.",
       "tags": [
         "Dashboard",
         "Table",
@@ -356,6 +408,8 @@
     {
       "id": "26cn53bt",
       "file": "Screen Shot 2019-10-07 at 10.20.02 PM.png",
+      "title": "Expanded row with five driver bar charts",
+      "description": "Company panel showing red and green driver bars, four call transcript links and a score line chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -370,6 +424,8 @@
     {
       "id": "wxcfvkx2",
       "file": "Screen Shot 2019-10-07 at 10.20.35 PM.png",
+      "title": "Driver bar chart hover tooltip",
+      "description": "Expanded company panel with a tooltip showing date and event count over one red bar.",
       "tags": [
         "Dashboard",
         "Card",
@@ -384,6 +440,8 @@
     {
       "id": "hnfd4n1m",
       "file": "Screen Shot 2019-10-07 at 10.21.05 PM.png",
+      "title": "Transcript reader with event category counts",
+      "description": "Left panel of categories with positive and negative pills beside a call transcript with red and green sentences.",
       "tags": [
         "Dashboard",
         "Card",
@@ -398,6 +456,8 @@
     {
       "id": "y097m4e2",
       "file": "Screen Shot 2019-10-07 at 10.22.39 PM.png",
+      "title": "Empty state offering two portfolio methods",
+      "description": "Onboarding view with dotted arrows to search tickers or upload an existing portfolio, including import buttons.",
       "tags": [
         "Home",
         "Text Field",
@@ -412,6 +472,8 @@
     {
       "id": "76639xyb",
       "file": "Screen Shot 2019-10-07 at 10.23.00 PM.png",
+      "title": "Import portfolio modal with video instructions",
+      "description": "Dialog with numbered steps and an embedded video on the left and a spreadsheet drop zone on the right.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -425,6 +487,8 @@
     {
       "id": "e0rn8500",
       "file": "Screen Shot 2019-10-07 at 10.23.26 PM.png",
+      "title": "Portfolio import success confirmation",
+      "description": "Modal with green check icon, count of tickers imported and a show portfolio button, with a large video caption.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -438,6 +502,8 @@
     {
       "id": "6rz838pf",
       "file": "Screen Shot 2019-10-08 at 8.29.27 AM.png",
+      "title": "Transcript with hide similar events option",
+      "description": "Events sidebar with a checkbox, sort control and category counts beside a sentiment-highlighted call.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -452,6 +518,8 @@
     {
       "id": "v4yww4xp",
       "file": "Screen Shot 2019-10-08 at 8.29.36 AM.png",
+      "title": "Portfolio table sorted by company name",
+      "description": "Five companies with score area charts and change values, transcript type sidebar and chat launcher.",
       "tags": [
         "Dashboard",
         "Table",
@@ -466,6 +534,8 @@
     {
       "id": "n7f2cc8c",
       "file": "Screen Shot 2019-10-08 at 8.30.05 AM.png",
+      "title": "Expanded market position events list",
+      "description": "Sidebar category opened into tagged event cards with related event counts, next to the transcript.",
       "tags": [
         "Dashboard",
         "Card",
@@ -480,6 +550,8 @@
     {
       "id": "ht67m6hm",
       "file": "Screen Shot 2019-10-08 at 8.30.17 AM.png",
+      "title": "Selected event jumping to transcript passage",
+      "description": "A highlighted product launch card in the sidebar with the transcript scrolled to the matching shaded phrase.",
       "tags": [
         "Dashboard",
         "Card",
@@ -494,6 +566,8 @@
     {
       "id": "wbc39ryw",
       "file": "Screen Shot 2019-10-08 at 8.30.42 AM.png",
+      "title": "Financial events list with negative items",
+      "description": "Open financial category with red-dotted cards for missed expectations and currency, beside scrolled call text.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -508,6 +582,8 @@
     {
       "id": "ghxrs04s",
       "file": "Screen Shot 2019-10-08 at 8.31.15 AM.png",
+      "title": "Participants tab with speaker title tooltip",
+      "description": "Management speakers listed in the sidebar, one hovered to show a role tooltip, transcript highlights at right.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -522,6 +598,8 @@
     {
       "id": "7dh6322g",
       "file": "Screen Shot 2019-10-08 at 8.31.34 AM.png",
+      "title": "Transcript scrolled to a selected speaker",
+      "description": "Participants list with one speaker hovered and the transcript showing that speaker's remarks, questions section collapsed.",
       "tags": [
         "Dashboard",
         "Card",
@@ -536,6 +614,8 @@
     {
       "id": "dnvxbma5",
       "file": "Screen Shot 2019-10-08 at 8.31.50 AM.png",
+      "title": "Participants list with Q&A section expanded",
+      "description": "Speaker sidebar showing management names and numbered question and answer entries beside the call text.",
       "tags": [
         "Dashboard",
         "Card",
@@ -550,6 +630,8 @@
     {
       "id": "bvr4yfs9",
       "file": "Screen Shot 2019-10-08 at 8.32.03 AM.png",
+      "title": "Question and answer exchange in transcript",
+      "description": "Sidebar of alternating Q and A speakers and a transcript with red question and blue answer labels.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -562,6 +644,8 @@
     {
       "id": "f0xtbrrj",
       "file": "Screen Shot 2019-10-08 at 8.41.16 AM.png",
+      "title": "Annotation button coach mark tooltip",
+      "description": "Transcript header button with a blue tip explaining how to add missing highlights, over category counts.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -576,6 +660,8 @@
     {
       "id": "ha2nxa1r",
       "file": "Screen Shot 2019-10-08 at 8.41.35 AM.png",
+      "title": "Empty add annotation form",
+      "description": "Dialog with yellow highlighted quote, blank importance field, category set to other and positive toggle, Clear and Apply.",
       "tags": [
         "Article Detail",
         "Button",
@@ -589,6 +675,8 @@
     {
       "id": "8c7gyzh6",
       "file": "Screen Shot 2019-10-08 at 8.42.01 AM.png",
+      "title": "Annotation form with typed note",
+      "description": "Add annotation dialog with a short comment entered, category dropdown and positive selected, over a dimmed transcript.",
       "tags": [
         "Add & Create",
         "Button",
@@ -602,6 +690,8 @@
     {
       "id": "29ayvk1h",
       "file": "Screen Shot 2019-10-08 at 8.42.22 AM.png",
+      "title": "Annotated sentence shown as positive highlight",
+      "description": "Transcript with the newly marked passage in green, annotation button active and the event count in the sidebar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -616,6 +706,8 @@
     {
       "id": "zg8dckeb",
       "file": "Screen Shot 2019-10-08 at 9.28.10 AM.png",
+      "title": "Search page with trending query cards",
+      "description": "Query bar with company, period and document filters, a row of suggested query cards and an empty state.",
       "tags": [
         "Dashboard",
         "Card",
@@ -630,6 +722,8 @@
     {
       "id": "8bj82zmd",
       "file": "Screen Shot 2019-10-08 at 9.29.10 AM.png",
+      "title": "Query field autocomplete suggestions",
+      "description": "Small dropdown of three product terms under the search input, partly covering the trending query cards.",
       "tags": [
         "Dashboard",
         "Card",
@@ -643,6 +737,8 @@
     {
       "id": "nps40aj8",
       "file": "Screen Shot 2019-10-08 at 9.29.24 AM.png",
+      "title": "Keyword search results table by company",
+      "description": "Trending cards above a results table with ticker, region, event date, match links and positive and negative counts.",
       "tags": [
         "Dashboard",
         "Table",
@@ -657,6 +753,8 @@
     {
       "id": "1gg5f2n0",
       "file": "Screen Shot 2019-10-08 at 9.29.53 AM.png",
+      "title": "Company filter popover with portfolio checkbox",
+      "description": "Document search with trending query cards and a faded results table, with the Companies filter open showing a portfolio-only checkbox, company search and Save.",
       "tags": [
         "Dashboard",
         "Card",
@@ -671,6 +769,8 @@
     {
       "id": "9gbanman",
       "file": "Screen Shot 2019-10-08 at 9.30.06 AM.png",
+      "title": "Keyword search results with trending queries",
+      "description": "Search bar with company, date and document filters, a carousel of trending query cards and a two-row table of match, positive and negative counts per company.",
       "tags": [
         "Dashboard",
         "Card",
@@ -685,6 +785,8 @@
     {
       "id": "jvw1gkcy",
       "file": "Screen Shot 2019-10-08 at 9.30.33 AM.png",
+      "title": "Key drivers for a call with positive hits",
+      "description": "Search result drill-down with a back link, View Document button and two collapsible driver groups, each holding one green positive sentence.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -698,6 +800,8 @@
     {
       "id": "zcbxfeby",
       "file": "Screen Shot 2019-10-08 at 9.30.49 AM.png",
+      "title": "Key drivers with positive and negative sentences",
+      "description": "Drill-down of keyword hits in an earnings call, with an expanded financial group listing many sentences marked by red or green dots and highlighted phrases.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -712,6 +816,8 @@
     {
       "id": "wrb9j13q",
       "file": "a3deedd3f357e657905068bce194bf99b6af40bf7f100f675e3c920b71355460.png",
+      "title": "Transcript viewer with deception events panel",
+      "description": "Earnings call transcript with red and green highlighted passages, beside a left panel of detected events with deception tags and print, link and annotation actions.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -726,6 +832,8 @@
     {
       "id": "3n6tnkdf",
       "file": "ba93b6c76303f964febd15328be0e0525e533ff19165b6767e58fc8c6eee7b20.png",
+      "title": "Company score table with outlined sortable headers",
+      "description": "Viewer with document-type sidebar, import portfolio and lens dropdowns, and a company table with score sparklines and changes; the header row is circled.",
       "tags": [
         "Dashboard",
         "Table",
@@ -740,6 +848,8 @@
     {
       "id": "vtqtntr6",
       "file": "c7f79509319c092571ee74ee12e73b57da1b08f05788713c5b04273375c3cc81.png",
+      "title": "Login form with Google sign-in option",
+      "description": "Narrow sign-in card with logo header, a Log in with Google button, email and password fields, a forgot password link and a full-width Log in bar.",
       "tags": [
         "Login",
         "Button",
@@ -752,6 +862,8 @@
     {
       "id": "ev1medg3",
       "file": "c869d7a632a9f3d5a0d75440e3ddcd6e3092a45dd762f909e7cde284e0f1eed0.png",
+      "title": "Company table row hover with delete icon",
+      "description": "Earnings call company list sorted by sector with score sparklines; one hovered row reveals a trash icon, circled as an annotation.",
       "tags": [
         "Dashboard",
         "Table",
@@ -766,6 +878,8 @@
     {
       "id": "rhyfwxep",
       "file": "c9b5edf6752f0cfb32eb8a5978fa7abffb30e7f6a47555d7f0d106ef5a3d28b2.png",
+      "title": "Transcript Q&A with evasive language event selected",
+      "description": "Call transcript split into questions and answers, with a left list of tagged behaviour events and the selected one's sentence highlighted in the text.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -779,6 +893,8 @@
     {
       "id": "e5ezbxa2",
       "file": "ce904cca9f27dbd6180d4ec48ff540ca9dcf05d70dded6b41dbb21847f312ae7.png",
+      "title": "Expanded company row with driver trend charts",
+      "description": "Table row opened to show small positive and negative bar charts per driver, a list of recent documents and a line chart of score changes.",
       "tags": [
         "Dashboard",
         "Card",
@@ -793,6 +909,8 @@
     {
       "id": "kdacqc40",
       "file": "d322b0c30e8ee28e859da9bf6c4e994f8d30401bda631aedb3195d79e0cfc0ab.png",
+      "title": "Transcript with event category sentiment counts",
+      "description": "Earnings call text on the right and an Events panel on the left listing categories with green positive and red negative count pills.",
       "tags": [
         "News Feed",
         "Accordion",
@@ -806,6 +924,8 @@
     {
       "id": "r27fb24s",
       "file": "db731f85962a72cbc1666617892baa22eba3c2e6c5518c4d8015a1b9d63f4353.png",
+      "title": "Table row with no documents found warning",
+      "description": "Cropped company table where a single row shows a warning icon, a no documents found message and a Learn more link.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -818,6 +938,8 @@
     {
       "id": "wq7nx2a2",
       "file": "e10877d0e148ce1716af76314fdb9450d51b515017b16ebae894c52468dd8f91.png",
+      "title": "Single-company score row with sparkline",
+      "description": "Cropped earnings call table with one company row showing sector, last document date, a downward score sparkline and a negative change.",
       "tags": [
         "Dashboard",
         "Table",
@@ -830,6 +952,8 @@
     {
       "id": "1jhd5dzw",
       "file": "eb28a7f7361c30cdcba745ef4064ec7eb98424b9f42618d96dc37706ca4ebafb.png",
+      "title": "Document types filter dropdown with checkboxes",
+      "description": "Close-up of the open document type filter, with grouped checkboxes for transcripts and filings, one selected, and Clear and Apply buttons.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -841,6 +965,8 @@
     {
       "id": "mt26hp6t",
       "file": "ec9df78af955651275090491099f37c9da0de225cf467fe3e77085b8f3efc7d6.png",
+      "title": "Date range filter with disabled longer options",
+      "description": "Close-up of the open date range filter with radio buttons where only three months is active, longer ranges greyed out, and a Save button.",
       "tags": [
         "Select",
         "Radio Button",
@@ -852,6 +978,8 @@
     {
       "id": "kz5gbfvc",
       "file": "f3659f0b74fddabb451d1b1475f5a5d11026d46c2e796fd87fd4f3536bc15c12.png",
+      "title": "Company driver trends and score history chart",
+      "description": "Expanded table detail with five driver bar charts by quarter, a most recent documents list and an area line chart of score over time.",
       "tags": [
         "Dashboard",
         "Table",
@@ -866,6 +994,8 @@
     {
       "id": "p7xp0jx5",
       "file": "f71efba309fb9a566a4a02c6bd2d261495be4f0740a5cba0242880fbffadc482.png",
+      "title": "Event category accordion with count pills",
+      "description": "Close-up of the transcript side panel with Events and Participants tabs, a hide-duplicates checkbox and expandable categories with positive and negative counts.",
       "tags": [
         "Dashboard",
         "Card",
@@ -879,6 +1009,8 @@
     {
       "id": "6q48a53b",
       "file": "screencapture-help-amenityanalytics-hc-en-us-articles-360024289574-Deception-Defintions-and-Glossary-2019-10-08-09_52_15.png",
+      "title": "Help article glossary of deception event types",
+      "description": "Help center article with a left article list, a two-column table of event types and descriptions, a helpfulness vote, related links and a dark footer.",
       "tags": [
         "Browse & Discover",
         "Table",

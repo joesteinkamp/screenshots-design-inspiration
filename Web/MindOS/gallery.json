@@ -15,6 +15,8 @@
     {
       "id": "4m6kk2da",
       "file": "Screenshot 2024-03-28 at 12.16.27 PM.png",
+      "title": "Login split with assistant pitch carousel",
+      "description": "Marketing carousel with illustration at left and sign-in panel at right with single sign-on, email, password and sign up link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -29,6 +31,8 @@
     {
       "id": "ybsz6nr3",
       "file": "Screenshot 2024-03-28 at 12.16.42 PM.png",
+      "title": "Name your AI assistant onboarding",
+      "description": "Centred gradient screen with avatar icon, greeting, large name input with arrow button and Skip Onboarding.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -41,6 +45,8 @@
     {
       "id": "g04we7vq",
       "file": "Screenshot 2024-03-28 at 12.16.52 PM.png",
+      "title": "Choose assistant avatar carousel",
+      "description": "Onboarding card with a horizontal row of 3D character options, make my own link and a confirm arrow.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -54,6 +60,8 @@
     {
       "id": "b1a7tc86",
       "file": "Screenshot 2024-03-28 at 12.17.02 PM.png",
+      "title": "Choose assistant voice options",
+      "description": "Onboarding card with four voice buttons in a two-by-two grid, one selected, and a customised voice link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -65,6 +73,8 @@
     {
       "id": "62hgtd63",
       "file": "Screenshot 2024-03-28 at 12.17.30 PM.png",
+      "title": "Tell the assistant your name and email",
+      "description": "Final onboarding form with a preferred name field, locked email and a Let's begin arrow.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -78,6 +88,8 @@
     {
       "id": "47mvjf0h",
       "file": "Screenshot 2024-03-28 at 12.17.35 PM.png",
+      "title": "Assistant home with getting started checklist",
+      "description": "Note capture options beside a 3D avatar, with a floating checklist panel offering credits for first tasks.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -92,6 +104,8 @@
     {
       "id": "57w9me7j",
       "file": "Screenshot 2024-03-28 at 12.18.52 PM.png",
+      "title": "Assistant home with four capture buttons",
+      "description": "Greeting with thought, link, document and image buttons, chat input, side icons and a large 3D character at right.",
       "tags": [
         "Home",
         "Avatar",
@@ -106,6 +120,8 @@
     {
       "id": "1t34nqh1",
       "file": "Screenshot 2024-03-28 at 12.19.06 PM.png",
+      "title": "Note a thought modal",
+      "description": "Small dialog with text area, Cancel and disabled Save over the dimmed assistant home.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -119,6 +135,8 @@
     {
       "id": "j4mbs3mf",
       "file": "Screenshot 2024-03-28 at 12.21.33 PM.png",
+      "title": "Saved link note beside capture panel",
+      "description": "Note document with link and resource card at left, capture buttons and talk about this chip in the side column.",
       "tags": [
         "Home",
         "Button",
@@ -133,6 +151,8 @@
     {
       "id": "0b76xppn",
       "file": "Screenshot 2024-03-28 at 12.22.05 PM.png",
+      "title": "Note view with article summary chat",
+      "description": "Same note with the side panel showing a question, long AI summary, source chip and quick note buttons.",
       "tags": [
         "Home",
         "Avatar",
@@ -147,6 +167,8 @@
     {
       "id": "5e6zdddg",
       "file": "Screenshot 2024-03-28 at 12.22.41 PM.png",
+      "title": "Empty to-do list beside chat",
+      "description": "Task panel with To-Do and Automations toggle, add task input and illustrated empty state, chat at right.",
       "tags": [
         "Home",
         "Button",
@@ -161,6 +183,8 @@
     {
       "id": "r2j2vdwk",
       "file": "Screenshot 2024-03-28 at 12.22.48 PM.png",
+      "title": "Abilities toggle cards panel",
+      "description": "Illustrated capability cards for realtime search and email with a toggle and connect button, next to the chat.",
       "tags": [
         "Home",
         "Avatar",
@@ -175,6 +199,8 @@
     {
       "id": "37z5nxy1",
       "file": "Screenshot 2024-03-28 at 12.23.47 PM.png",
+      "title": "Memories notes grid with news chat",
+      "description": "Notes and Databases tabs with search, New button and one note card, beside a reply listing news with link preview.",
       "tags": [
         "Home",
         "Avatar",
@@ -189,6 +215,8 @@
     {
       "id": "nb3v259w",
       "file": "Screenshot 2024-03-28 at 12.24.06 PM.png",
+      "title": "Full-width chat with avatar and sources",
+      "description": "Expanded conversation with numbered news results, link preview card and the 3D character at right.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -203,6 +231,8 @@
     {
       "id": "6ev5k3vy",
       "file": "Screenshot 2024-03-28 at 12.25.01 PM.png",
+      "title": "Chat answer saved as note document",
+      "description": "Note page containing the numbered news summary at left while the same chat continues in the right panel.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -217,6 +247,8 @@
     {
       "id": "5h6t13wr",
       "file": "Screenshot 2024-03-28 at 12.25.18 PM.png",
+      "title": "AI team overlay with empty slot",
+      "description": "Top sheet showing the personal assistant card, a placeholder mannequin to add members and create or marketplace buttons.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -231,6 +263,8 @@
     {
       "id": "ccxtr03p",
       "file": "Screenshot 2024-03-28 at 12.25.39 PM.png",
+      "title": "Custom agent builder basics tab",
+      "description": "Build mode with promo banner, name field, avatar picker and voice toggle, a saved toast and test chat at right.",
       "tags": [
         "Account Setup",
         "Button",
@@ -244,6 +278,8 @@
     {
       "id": "n2y00st0",
       "file": "Screenshot 2024-03-28 at 12.25.42 PM.png",
+      "title": "Agent builder knowledge sources tab",
+      "description": "Memories tab with add webpages and documents buttons, empty illustration and a search engine toggle.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -258,6 +294,8 @@
     {
       "id": "5bcpna30",
       "file": "Screenshot 2024-03-28 at 12.25.45 PM.png",
+      "title": "Agent builder tools and API tab",
+      "description": "Abilities tab with Tools, Workflow and Autopilot switch, add from library and API development buttons, empty state.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -272,6 +310,8 @@
     {
       "id": "zgm6fj0y",
       "file": "Screenshot 2024-03-28 at 12.25.54 PM.png",
+      "title": "Workflow creation template chooser canvas",
+      "description": "Blank canvas with test run and exit, and a panel offering create from scratch or template cards.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -285,6 +325,8 @@
     {
       "id": "kty4rxz6",
       "file": "Screenshot 2024-03-28 at 12.25.58 PM.png",
+      "title": "Autopilot features marked coming soon",
+      "description": "Abilities sub-tab listing code autopilot, self learning and teamwork descriptions, each flagged as not yet available.",
       "tags": [
         "Guided Tour & Tutorial",
         "Tab",
@@ -298,6 +340,8 @@
     {
       "id": "psv3szs2",
       "file": "Screenshot 2024-03-28 at 12.26.01 PM.png",
+      "title": "Agent builder advanced instructions tab",
+      "description": "Advances tab with skill usage and general instruction inputs, add shortcut button and progress footer.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -312,6 +356,8 @@
     {
       "id": "39h49txm",
       "file": "Screenshot 2024-03-28 at 12.26.04 PM.png",
+      "title": "Publish agent destination choice",
+      "description": "Publish tab with two radio cards for team or marketplace and a disabled Publish button.",
       "tags": [
         "Publish",
         "Button",

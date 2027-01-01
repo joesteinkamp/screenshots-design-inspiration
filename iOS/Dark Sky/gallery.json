@@ -16,6 +16,8 @@
     {
       "id": "tsnf1hr5",
       "file": "IMG_4232.PNG.png",
+      "title": "Current weather with hourly timeline",
+      "description": "Dark forecast screen with location search, temperature and feels-like, a mini map, next-hour note and an hourly condition bar.",
       "tags": [
         "Home",
         "Card",
@@ -28,6 +30,8 @@
     {
       "id": "1dg12w4q",
       "file": "IMG_4233.PNG.png",
+      "title": "Weekly forecast with temperature range bars",
+      "description": "Dark daily forecast with metric filter pills, sunset countdown, rain chance and horizontal high-low bars per day.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -41,6 +45,8 @@
     {
       "id": "3tejdv6c",
       "file": "IMG_4234.PNG.png",
+      "title": "Weather for a city without radar coverage",
+      "description": "Dark forecast for a second saved location with mini map, a next-hour unavailable note and hourly temperatures.",
       "tags": [
         "Home",
         "Map Pin",
@@ -53,6 +59,8 @@
     {
       "id": "hjr6g78q",
       "file": "IMG_4235.PNG.png",
+      "title": "Precipitation radar map with timeline scrubber",
+      "description": "Full-screen regional map with precipitation and temperature toggle, intensity legend, locate button and playback timeline.",
       "tags": [
         "Map",
         "Map Pin",
@@ -67,6 +75,8 @@
     {
       "id": "n49745tq",
       "file": "IMG_4236.PNG.png",
+      "title": "Crowdsourced weather report form",
+      "description": "Dark report screen with condition tiles, Mostly Cloudy selected, checkboxes for lightning, fog and hail, and Submit.",
       "tags": [
         "Feature Info",
         "Button",

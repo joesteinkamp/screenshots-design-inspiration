@@ -13,6 +13,8 @@
     {
       "id": "assz237w",
       "file": "manus-dashboard-analytics-preview-2026-09-15.png",
+      "title": "Agent building app beside blurred analytics tab",
+      "description": "Chat with agent progress at left and a project dashboard at right with a blurred traffic chart, publish-to-collect message and a Database tooltip.",
       "tags": [
         "Dashboard",
         "Charts",
@@ -29,12 +31,16 @@
     {
       "id": "qgayvv7n",
       "file": "manus-dashboard-build-2026-09-15.mp4",
+      "title": "Website build in progress placeholder",
+      "description": "Agent chat with full task sidebar, a thinking status and project card, and a preview pane saying the site is still being built.",
       "tags": [],
       "hash": "cf6ebc4b668e5525"
     },
     {
       "id": "6nschh59",
       "file": "manus-task-completed-2026-09-15.png",
+      "title": "Finished build with restricted site in preview",
+      "description": "Completed task with next steps and a result card at left; the preview shows a blocked site page asking for an access exception with justification and duration.",
       "tags": [
         "Chat Detail",
         "Chat Bot",
@@ -54,6 +60,8 @@
     {
       "id": "fx0wa71q",
       "file": "manus-task-plan-and-todo-2026-09-15.png",
+      "title": "Agent to-do list popover during build",
+      "description": "Building state with a five-item task checklist popped up above the message box and an empty preview pane.",
       "tags": [
         "Chat Detail",
         "Chat Bot",

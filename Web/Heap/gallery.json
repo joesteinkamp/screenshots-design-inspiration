@@ -15,6 +15,8 @@
     {
       "id": "tbyma9w9",
       "file": "Screen Shot 2020-04-25 at 11.37.33 PM.png",
+      "title": "Empty funnel analysis query builder",
+      "description": "Analytics funnel setup with two unchosen steps, filter, group, compare and date range rows, Run Query button, sidebar nav and a reset workspace tooltip.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -29,6 +31,8 @@
     {
       "id": "wqevpj05",
       "file": "screenshot-heapanalytics.com-2020.04.23-12_04_11.png",
+      "title": "Product welcome modal over reports page",
+      "description": "Onboarding dialog with isometric illustration, product explanation and Start button for a guided walkthrough, over a dimmed reports page.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -43,6 +47,8 @@
     {
       "id": "5mxr64y2",
       "file": "screenshot-heapanalytics.com-2020.04.23-12_04_25.png",
+      "title": "Walkthrough modal introducing suggested reports",
+      "description": "Centered tour step inviting the user to explore template reports, with a Next button, over dimmed saved and suggested report columns.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -57,6 +63,8 @@
     {
       "id": "7554bk7q",
       "file": "screenshot-heapanalytics.com-2020.04.23-12_04_36.png",
+      "title": "Coach mark tooltip pointing at report templates",
+      "description": "Reports page with saved reports on the left and question-style template cards on the right, with a dark tour tooltip explaining the template library.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -71,6 +79,8 @@
     {
       "id": "mbzbcqkf",
       "file": "screenshot-heapanalytics.com-2020.04.23-12_04_46.png",
+      "title": "Tour tooltip prompting a report search",
+      "description": "Dark coach mark anchored under the report search field asking the user to type a suggested term, beside the template card list.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -85,6 +95,8 @@
     {
       "id": "dxkyayjb",
       "file": "screenshot-heapanalytics.com-2020.04.23-12_04_59.png",
+      "title": "Report search with empty results state",
+      "description": "Typed search showing a no results message for saved reports, one matching suggested template on the right, and a tour tooltip pointing to it.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -99,6 +111,8 @@
     {
       "id": "faj936zr",
       "file": "screenshot-heapanalytics.com-2020.04.25-23_32_38.png",
+      "title": "Dashboard switcher popover on reports page",
+      "description": "Sidebar Dashboards flyout with search field and create new option, over saved reports and a template card expanded into an event question.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -113,6 +127,8 @@
     {
       "id": "xh5my9re",
       "file": "screenshot-heapanalytics.com-2020.04.25-23_32_50.png",
+      "title": "Event picker dropdown with filter search",
+      "description": "Open event selector grouped into built-in, autotrack and uncategorized events with definitions, inside a suggested report setup card.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -127,6 +143,8 @@
     {
       "id": "r2kc1az4",
       "file": "screenshot-heapanalytics.com-2020.04.25-23_33_15.png",
+      "title": "Empty graph analysis query builder",
+      "description": "Graph setup form with metric, filters, group by, compare, date range and trailing average rows above a Run Query button and blank results area.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -141,6 +159,8 @@
     {
       "id": "55rdzg8b",
       "file": "screenshot-heapanalytics.com-2020.04.25-23_34_58.png",
+      "title": "Event detail with occurrence line chart",
+      "description": "Events list in a middle column and selected event detail showing counts, notes, a daily line chart and a horizontal bar breakdown by path.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -155,6 +175,8 @@
     {
       "id": "5ev1f59w",
       "file": "screenshot-heapanalytics.com-2020.04.25-23_36_15.png",
+      "title": "Configured three-step funnel query",
+      "description": "Funnel builder with three chosen steps, a path condition, device group by and Save as Report, with the result chart title starting below.",
       "tags": [
         "Dashboard",
         "Accordion",

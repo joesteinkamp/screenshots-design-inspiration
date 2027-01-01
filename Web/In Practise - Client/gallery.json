@@ -15,6 +15,8 @@
     {
       "id": "xnmcpe2h",
       "file": "Screen Shot 2021-12-16 at 4.14.27 PM.png",
+      "title": "Split signup card with optional password",
+      "description": "Rounded two-panel card on a navy network pattern: value statement at left, email, optional password and Subscribe at right.",
       "tags": [
         "Signup",
         "Text Field",
@@ -27,6 +29,8 @@
     {
       "id": "hcarb54k",
       "file": "Screen Shot 2021-12-16 at 4.14.49 PM.png",
+      "title": "Quote interstitial with continue button",
+      "description": "Centered white card on a navy background showing a large italic investor quote with its source and a Continue button.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -39,6 +43,8 @@
     {
       "id": "rmk48gwq",
       "file": "Screen Shot 2021-12-16 at 4.15.04 PM.png",
+      "title": "Plan selection and card payment, paid plan",
+      "description": "Two-column checkout with a monthly or yearly switch, the paid plan card selected, and name and card fields above a pay button.",
       "tags": [
         "Checkout",
         "Button",
@@ -50,6 +56,8 @@
     {
       "id": "1zy04wpe",
       "file": "Screen Shot 2021-12-16 at 4.15.09 PM.png",
+      "title": "Plan selection with free tier chosen",
+      "description": "The same checkout with the free plan selected, the paid card greyed out, only empty name fields and a continue button.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -61,6 +69,8 @@
     {
       "id": "a3tt83wh",
       "file": "Screen Shot 2021-12-16 at 4.15.17 PM.png",
+      "title": "Free plan checkout with validated name fields",
+      "description": "Free tier selected and both name fields filled with green checkmarks above the continue with limited plan button.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -72,6 +82,8 @@
     {
       "id": "ww5wa7x8",
       "file": "Screen Shot 2021-12-16 at 4.15.24 PM.png",
+      "title": "Check your email verification screen",
+      "description": "Two-panel card asking to confirm by email, with a resend link and support note, beside a faded portrait with a quote.",
       "tags": [
         "Verification",
         "Button",
@@ -82,6 +94,8 @@
     {
       "id": "wtk2t3v5",
       "file": "Screen Shot 2021-12-16 at 4.31.54 PM.png",
+      "title": "Research library with search and content filters",
+      "description": "Free tier banner, large search bar, a feed of tagged interview cards and a right sidebar of content type checkboxes.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -96,6 +110,8 @@
     {
       "id": "rd1sevg1",
       "file": "Screen Shot 2021-12-16 at 4.33.58 PM.png",
+      "title": "Interview feed with company and industry filters",
+      "description": "Scrolled library with article cards beside searchable radio lists for related companies and industries.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -110,6 +126,8 @@
     {
       "id": "wdj5f8dd",
       "file": "Screen Shot 2021-12-16 at 4.34.07 PM.png",
+      "title": "Scrolled list of tagged interview cards",
+      "description": "Single column of research cards with content type badges, dates and document or microphone icons, with the sidebar area empty.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -123,6 +141,8 @@
     {
       "id": "r3t1m5aa",
       "file": "Screen Shot 2021-12-16 at 4.34.23 PM.png",
+      "title": "End of library feed with load more",
+      "description": "Last article cards, a Load more button and a footer of account, compliance, explore and other link boxes.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -137,6 +157,8 @@
     {
       "id": "qkas1t7v",
       "file": "Screen Shot 2021-12-16 at 4.34.43 PM.png",
+      "title": "Free plan upgrade page with two prices",
+      "description": "Large headline stating the current free plan above monthly and yearly pricing cards, the yearly one highlighted with a struck-through price.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -149,6 +171,8 @@
     {
       "id": "spk00rf2",
       "file": "Screen Shot 2021-12-16 at 4.34.47 PM.png",
+      "title": "Paid tier benefits list and site footer",
+      "description": "Lower part of the upgrade page with subscribe buttons, three short benefit lines, a support note and the boxed footer.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -163,6 +187,8 @@
     {
       "id": "zk9y63h8",
       "file": "Screen Shot 2021-12-16 at 4.35.31 PM.png",
+      "title": "Anonymous expert profile with interviews",
+      "description": "Expert page headed by a job title and robot avatar, a project proposal button, company chips, bio and one linked interview.",
       "tags": [
         "Product Detail",
         "Avatar",
@@ -177,6 +203,8 @@
     {
       "id": "qsqdjh84",
       "file": "Screen Shot 2021-12-16 at 4.35.53 PM.png",
+      "title": "Library search results with transcript extracts",
+      "description": "Typed query in the large search bar returning cards that include interview excerpt snippets, with content filters at right.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -191,6 +219,8 @@
     {
       "id": "pz6wsf9a",
       "file": "Screen Shot 2021-12-16 at 4.36.08 PM.png",
+      "title": "Interview article header with reasons to read",
+      "description": "Article page with a title card, a checklist of why the interview matters, share and print icons and a subscribe sidebar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -205,6 +235,8 @@
     {
       "id": "myczrtyb",
       "file": "Screen Shot 2021-12-16 at 4.36.30 PM.png",
+      "title": "Expert bio block above interview transcript",
+      "description": "Scrolled article with a biography panel and profile button, a disclaimer opening the transcript and a subscribe sidebar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -219,6 +251,8 @@
     {
       "id": "n0t8k6yj",
       "file": "Screen Shot 2021-12-16 at 4.36.36 PM.png",
+      "title": "Named expert profile with company chips",
+      "description": "Expert page with name, former role, proposal button, three related company chips and a long biography.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -232,6 +266,8 @@
     {
       "id": "5qbrvc8a",
       "file": "Screen Shot 2021-12-16 at 6.58.58 PM.png",
+      "title": "End of interview transcript with footer",
+      "description": "Closing transcript paragraphs with bold questions, a subscribe and like sidebar, and the footer link boxes.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -246,6 +282,8 @@
     {
       "id": "dp9eqx4g",
       "file": "Screen Shot 2021-12-16 at 6.59.31 PM.png",
+      "title": "Transcript end with article liked state",
+      "description": "Closing interview paragraphs and boxed footer beside a sidebar where the like button has turned green and reads as liked.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -260,6 +298,8 @@
     {
       "id": "anckp4bv",
       "file": "Screen Shot 2021-12-16 at 6.59.46 PM.png",
+      "title": "Account settings with subscription pricing cards",
+      "description": "Settings page with a large title band, monthly and yearly plan cards and the start of editable personal detail rows.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -271,6 +311,8 @@
     {
       "id": "c3jgd4ny",
       "file": "Screen Shot 2021-12-16 at 6.59.54 PM.png",
+      "title": "Referral link and notification preferences",
+      "description": "Settings sections with a copyable executive referral link, checkbox options for email or platform alerts, a company watchlist search and Save.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -285,6 +327,8 @@
     {
       "id": "1pgmmmc2",
       "file": "Screen Shot 2021-12-16 at 7.00.02 PM.png",
+      "title": "Change email and password settings",
+      "description": "Bottom of settings with a read-only current email, manual change instructions, password reset links and the site footer.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -298,6 +342,8 @@
     {
       "id": "ajebfagy",
       "file": "Screen Shot 2021-12-16 at 7.01.11 PM.png",
+      "title": "Empty notifications page with sidebar",
+      "description": "Notifications view with a one-item side menu, Mark all as seen button and an end of notifications message above the footer.",
       "tags": [
         "Home",
         "Tab",
@@ -312,6 +358,8 @@
     {
       "id": "0gsg0y2b",
       "file": "Screen Shot 2021-12-16 at 7.06.51 PM.png",
+      "title": "Email verification message in webmail",
+      "description": "Branded verification email opened in an inbox, with an investor quote above a blue panel and an orange Verify email address button.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -326,6 +374,8 @@
     {
       "id": "8dnsthkc",
       "file": "screenshot-5.png",
+      "title": "New project request form, cropped",
+      "description": "Close crop of a project request with a selected one-to-one interview option, a validated executive fee row and a target company field.",
       "tags": [
         "News Feed",
         "Button",
@@ -338,6 +388,8 @@
     {
       "id": "y0bxarpc",
       "file": "screenshot-6.png",
+      "title": "Crowdfunded interview cards with progress bars",
+      "description": "Stacked interview project cards with navy headers, amount raised against a goal, percentage bars and Fund buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -351,6 +403,8 @@
     {
       "id": "m2k90jdt",
       "file": "screenshot-7.png",
+      "title": "Community question thread for interview",
+      "description": "Card with one posted question, a Reply link and a textarea with a greyed Propose a question button.",
       "tags": [
         "Post Detail",
         "Text Field",

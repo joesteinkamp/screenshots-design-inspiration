@@ -15,6 +15,8 @@
     {
       "id": "6n3s6vkx",
       "file": "Screen Shot 2021-10-22 at 12.00.26 PM.png",
+      "title": "Transcript search with suggested questions",
+      "description": "Interview transcript search page with an Ask a question box opening a list of suggested questions about a company.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -27,6 +29,8 @@
     {
       "id": "4g7jdatb",
       "file": "Screen Shot 2021-10-22 at 12.00.37 PM.png",
+      "title": "Question search results with highlighted passages",
+      "description": "Result cards from interview transcripts with answering sentences highlighted, date, confidence score and accept or dismiss controls.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -41,6 +45,8 @@
     {
       "id": "jz49sbcj",
       "file": "Screen Shot 2021-10-22 at 12.00.45 PM.png",
+      "title": "Search results beside source document preview",
+      "description": "Highlighted transcript excerpts on the left and the source page on the right with matching highlights, page pager and download.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -55,6 +61,8 @@
     {
       "id": "2yg2sqg9",
       "file": "Screen Shot 2021-10-22 at 12.01.00 PM.png",
+      "title": "Search results for competitor differentiation question",
+      "description": "Stacked transcript cards answering how the company differs from rivals, with highlighted sentences and bolded query terms.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -69,6 +77,8 @@
     {
       "id": "8e08cg09",
       "file": "Screen Shot 2021-10-22 at 12.01.11 PM.png",
+      "title": "Search results for product use cases",
+      "description": "Transcript excerpt cards from interviewees in various companies, highlighting passages about how the product is used.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -81,6 +91,8 @@
     {
       "id": "qk250mne",
       "file": "Screen Shot 2021-10-22 at 12.01.29 PM.png",
+      "title": "Search results on product strengths",
+      "description": "Transcript cards answering what makes the product great, with highlighted praise, confidence percentages and show more like this links.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -92,6 +104,8 @@
     {
       "id": "9qz26beq",
       "file": "Screen Shot 2021-10-22 at 12.01.40 PM.png",
+      "title": "Search results on product weaknesses",
+      "description": "Transcript cards with Q and A style excerpts, highlighting passages about limitations, each with a confidence score.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -106,6 +120,8 @@
     {
       "id": "5b1npg7f",
       "file": "Screen Shot 2021-10-22 at 12.01.51 PM.png",
+      "title": "Search results on employee satisfaction",
+      "description": "Transcript excerpts highlighting remarks on whether staff like working at the company, shown as stacked cards with document titles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -120,6 +136,8 @@
     {
       "id": "2kmveqft",
       "file": "Screen Shot 2021-10-22 at 12.02.04 PM.png",
+      "title": "Search results on company culture",
+      "description": "Transcript cards highlighting descriptions of workplace values and meeting habits in answer to a culture question.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -134,6 +152,8 @@
     {
       "id": "p2tc34h5",
       "file": "Screen Shot 2021-10-22 at 12.02.15 PM.png",
+      "title": "Search results on customer churn reasons",
+      "description": "Transcript cards answering why customers leave, with highlighted passages about switching and pricing sensitivity.",
       "tags": [
         "Browse & Discover",
         "Card",

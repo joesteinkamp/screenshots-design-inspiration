@@ -14,6 +14,8 @@
     {
       "id": "1p17cfq2",
       "file": "Screen Shot 2021-01-07 at 7.56.10 AM.png",
+      "title": "Team project list with details sidebar",
+      "description": "Design tool file browser with team nav, a project card with thumbnails and right panel for upgrade and members.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -28,6 +30,8 @@
     {
       "id": "1fvvcyzw",
       "file": "Screen Shot 2021-01-07 at 7.56.17 AM.png",
+      "title": "Team members table with one owner",
+      "description": "Members tab with name, email and permission columns, a single row and an Invite link.",
       "tags": [
         "Canvas",
         "Accordion",
@@ -42,6 +46,8 @@
     {
       "id": "wpze1gwk",
       "file": "Screen Shot 2021-01-07 at 7.56.20 AM.png",
+      "title": "Team settings with upgrade prompt",
+      "description": "Settings tab with admin dashboard, profile handle and shared library links and an Upgrade plan button.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -55,6 +61,8 @@
     {
       "id": "9jgxdwpq",
       "file": "Screen Shot 2021-01-07 at 7.56.25 AM.png",
+      "title": "Libraries modal with library toggle off",
+      "description": "Popup over team settings listing one style library with a switch, style count and search.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -69,6 +77,8 @@
     {
       "id": "9cqjdkm5",
       "file": "Screen Shot 2021-01-07 at 7.56.28 AM.png",
+      "title": "Library style preview, not yet enabled",
+      "description": "Libraries popup detail showing type samples, colour swatches and effects with the Enable switch off.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -82,6 +92,8 @@
     {
       "id": "w8ezsy8b",
       "file": "Screen Shot 2021-01-07 at 7.56.32 AM.png",
+      "title": "Library style preview with toggle enabled",
+      "description": "Same library swatch view with the Enable switch now turned on.",
       "tags": [
         "Settings & Preferences",
         "Segmented Control",
@@ -95,6 +107,8 @@
     {
       "id": "2dqn1tav",
       "file": "Screen Shot 2021-01-07 at 7.56.37 AM.png",
+      "title": "Editor seat overview and upgrade page",
+      "description": "Full page with team name, editor count, upgrade box and editor table with downgrade button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -109,6 +123,8 @@
     {
       "id": "5j9ghw95",
       "file": "Screen Shot 2021-01-07 at 7.56.44 AM.png",
+      "title": "Team name dropdown menu",
+      "description": "Small dark menu under the team title offering rename, change icon and delete team.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -122,6 +138,8 @@
     {
       "id": "ddb7rdn6",
       "file": "Screen Shot 2021-01-07 at 7.56.55 AM.png",
+      "title": "Project file thumbnail grid",
+      "description": "Three-column grid of design files with previews and edit dates, team nav and contributor panel.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -135,6 +153,8 @@
     {
       "id": "35snjgnz",
       "file": "Screen Shot 2021-01-07 at 7.57.28 AM.png",
+      "title": "Design canvas with pages panel",
+      "description": "Editor with page list and frames on the left, process diagrams on canvas and background settings on the right.",
       "tags": [
         "Canvas",
         "Card",
@@ -148,6 +168,8 @@
     {
       "id": "85gfrkgp",
       "file": "Screen Shot 2021-01-07 at 7.57.40 AM.png",
+      "title": "Canvas with frame layer hovered",
+      "description": "Editor with pages collapsed, layer row showing lock and visibility icons and the frame outlined.",
       "tags": [
         "Canvas",
         "Card",
@@ -161,6 +183,8 @@
     {
       "id": "78ecftrk",
       "file": "Screen Shot 2021-01-07 at 7.57.46 AM.png",
+      "title": "Assets panel with local component thumbnails",
+      "description": "Editor with Assets tab showing a two-column grid of components next to the diagram canvas.",
       "tags": [
         "Canvas",
         "Card",
@@ -175,6 +199,8 @@
     {
       "id": "vrx5dsy1",
       "file": "Screen Shot 2021-01-07 at 7.57.51 AM.png",
+      "title": "Libraries dialog inside the editor",
+      "description": "Modal listing current file publish and toggles for team, personal and public component libraries.",
       "tags": [
         "Canvas",
         "Card",
@@ -189,6 +215,8 @@
     {
       "id": "w4828abm",
       "file": "Screen Shot 2021-01-07 at 7.57.54 AM.png",
+      "title": "Assets panel in list view",
+      "description": "Components shown as named rows instead of thumbnails, beside the process diagrams.",
       "tags": [
         "Canvas",
         "Card",
@@ -202,6 +230,8 @@
     {
       "id": "8rw3jjw5",
       "file": "Screen Shot 2021-01-07 at 7.58.10 AM.png",
+      "title": "Prototype interaction details popover",
+      "description": "Selected group with a connection line and a panel setting on-click scroll-to action and animation.",
       "tags": [
         "Canvas",
         "Button",
@@ -216,6 +246,8 @@
     {
       "id": "d2x5na7g",
       "file": "Screen Shot 2021-01-07 at 7.58.21 AM.png",
+      "title": "Prototype starting frame dropdown",
+      "description": "Prototype tab with a dark menu of frames, one checked, and connection instructions.",
       "tags": [
         "Canvas",
         "Card",
@@ -230,6 +262,8 @@
     {
       "id": "ja26z9et",
       "file": "Screen Shot 2021-01-07 at 7.58.25 AM.png",
+      "title": "Prototype device size dropdown list",
+      "description": "Long dark menu of phone, tablet and watch presets with dimensions, None selected.",
       "tags": [
         "Canvas",
         "Card",
@@ -243,6 +277,8 @@
     {
       "id": "f20974vw",
       "file": "Screen Shot 2021-01-07 at 7.58.32 AM.png",
+      "title": "Inspect tab with CSS output",
+      "description": "Selected group on canvas with width, height and position values and generated CSS in the right panel.",
       "tags": [
         "Canvas",
         "Card",
@@ -256,6 +292,8 @@
     {
       "id": "5dsjh509",
       "file": "Screen Shot 2021-01-07 at 7.58.59 AM.png",
+      "title": "Text layer selected with type settings",
+      "description": "Zoomed canvas with a heading label selected and alignment, constraints, font and fill properties.",
       "tags": [
         "Canvas",
         "Text Field",
@@ -270,6 +308,8 @@
     {
       "id": "meyr5vpg",
       "file": "Screen Shot 2021-01-07 at 7.59.08 AM.png",
+      "title": "Rotated shape selected with fill and stroke",
+      "description": "Zoomed diagram with one diamond selected and its size, rotation, fill and stroke values.",
       "tags": [
         "Canvas",
         "Card",
@@ -284,6 +324,8 @@
     {
       "id": "2ywz85vd",
       "file": "Screen Shot 2021-01-07 at 7.59.27 AM.png",
+      "title": "Keyboard shortcuts drawer in editor",
+      "description": "Dark bottom panel with category tabs and three essential shortcuts with key caps below the canvas.",
       "tags": [
         "Canvas",
         "Card",

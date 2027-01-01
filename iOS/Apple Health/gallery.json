@@ -19,6 +19,8 @@
     {
       "id": "rswwk1e9",
       "file": "20181207_024819000_iOS.png",
+      "title": "What's new modal introducing watch ECG",
+      "description": "Card modal over a dimmed health calendar with a watch photo, explanation of the heart rhythm feature, a Set Up button and Dismiss link.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -29,6 +31,8 @@
     {
       "id": "0x4pnjzq",
       "file": "20181207_024825000_iOS.png",
+      "title": "ECG setup step asking date of birth",
+      "description": "Onboarding screen with a wrist and watch photo, heading, explanation, a required date of birth row and a disabled Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -39,6 +43,8 @@
     {
       "id": "ee56kf5a",
       "file": "20181207_024839000_iOS.png",
+      "title": "ECG explainer with heart illustration",
+      "description": "Onboarding step answering how the feature works, with an illustration of a heart, pulse trace and watch, body text and Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -52,6 +58,8 @@
     {
       "id": "zd9fkw8d",
       "file": "20181207_024939000_iOS.png",
+      "title": "ECG limitations warning checklist",
+      "description": "Safety step listing what the app cannot detect with red cross icons and a yellow caution item, above a Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -63,6 +71,8 @@
     {
       "id": "v2vpzxjh",
       "file": "20181207_025104000_iOS.png",
+      "title": "ECG setup complete with first result",
+      "description": "Final onboarding step showing a recording card with average heart rate and waveform, a link to rhythm notifications and Done.",
       "tags": [
         "News Feed",
         "Text Field",

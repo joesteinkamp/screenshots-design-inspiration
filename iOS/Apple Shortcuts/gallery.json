@@ -22,6 +22,8 @@
     {
       "id": "770g184f",
       "file": "IMG_8421.png",
+      "title": "What's new sheet for automations",
+      "description": "Dark welcome sheet listing automations, gallery and voice features with icons above a blue Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -33,6 +35,8 @@
     {
       "id": "k4e4y4nz",
       "file": "IMG_8422.png",
+      "title": "Shortcut library tile grid, dark mode",
+      "description": "Dark My Shortcuts page with search and a two-column grid of colored tiles, each with icon and overflow button.",
       "tags": [
         "Home",
         "Card",
@@ -47,6 +51,8 @@
     {
       "id": "zw4ajtmt",
       "file": "IMG_8423.png",
+      "title": "Home automation triggers list, dark mode",
+      "description": "Dark Automation tab listing arrive, sunset, leave and weekday time triggers with icon flows and chevrons.",
       "tags": [
         "Home",
         "Button",
@@ -59,6 +65,8 @@
     {
       "id": "wqd38ak1",
       "file": "IMG_8424.png",
+      "title": "Shortcut gallery with suggestions, dark",
+      "description": "Dark gallery with search, a featured accessibility banner, one-tap app shortcut rows and category carousels.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -72,6 +80,8 @@
     {
       "id": "07437mdc",
       "file": "IMG_8425.png",
+      "title": "Widget shortcut category carousels",
+      "description": "Dark category page with sections of horizontally scrolling colored cards, descriptions, plus buttons and See All links.",
       "tags": [
         "Home",
         "Card",
@@ -85,6 +95,8 @@
     {
       "id": "h5r3z9x7",
       "file": "IMG_8426.png",
+      "title": "Add shortcut preview sheet, dark",
+      "description": "Dark detail sheet with icon, description, editable run name, action count row and an Add Shortcut button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -95,6 +107,8 @@
     {
       "id": "wyx2asqe",
       "file": "IMG_8427.png",
+      "title": "Added to library confirmation overlay",
+      "description": "Translucent checkmark toast centered over the dimmed widget shortcuts gallery, confirming the shortcut was added.",
       "tags": [
         "Confirmation",
         "Button",
@@ -107,6 +121,8 @@
     {
       "id": "dgm4c38k",
       "file": "IMG_8428.png",
+      "title": "News source action sheet from shortcut",
+      "description": "Dark bottom action sheet listing five news sources and Cancel over a dimmed shortcut grid.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -120,6 +136,8 @@
     {
       "id": "890676ed",
       "file": "IMG_8429.png",
+      "title": "Article picker sheet from shortcut run",
+      "description": "Dark modal asking which articles to open, with search, headline links with timestamps, Cancel and Done.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -133,6 +151,8 @@
     {
       "id": "28bsmhwp",
       "file": "IMG_8430.png",
+      "title": "Shortcut library tile grid, light mode",
+      "description": "Light My Shortcuts page with Edit, add button, search and two columns of colored action tiles.",
       "tags": [
         "Home",
         "Card",
@@ -147,6 +167,8 @@
     {
       "id": "r0bg6rwn",
       "file": "IMG_8431.png",
+      "title": "Home automation triggers list, light mode",
+      "description": "Light Automation tab with a short explanation and a grouped list of home and time based triggers, one disabled.",
       "tags": [
         "Home",
         "Button",
@@ -159,6 +181,8 @@
     {
       "id": "9j46wgew",
       "file": "IMG_8432.png",
+      "title": "Widget shortcuts carousels in light mode",
+      "description": "Light gallery category scrolled to web and music sections with side-scrolling colored cards and plus buttons.",
       "tags": [
         "Home",
         "Button",
@@ -172,6 +196,8 @@
     {
       "id": "hhybtncs",
       "file": "IMG_8433.png",
+      "title": "Add shortcut preview sheet, light",
+      "description": "Light detail sheet describing a news shortcut, with name field, sixteen-action row and a blue Add Shortcut button.",
       "tags": [
         "Action Option",
         "Button",
@@ -182,6 +208,8 @@
     {
       "id": "qdbqbzr2",
       "file": "IMG_8434.png",
+      "title": "Quick shortcuts full-width card list",
+      "description": "Light See All page stacking colored cards with icon, name, one-line description and plus button.",
       "tags": [
         "Home",
         "Card",

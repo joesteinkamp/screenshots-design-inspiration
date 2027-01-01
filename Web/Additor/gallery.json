@@ -14,6 +14,8 @@
     {
       "id": "60v3ypsx",
       "file": "Screen Shot 2019-11-03 at 8.49.18 PM.png",
+      "title": "Video clip and blank note split view",
+      "description": "Modal split in two: a paused talk video on the left and an empty editor with a slash-command hint on the right, with tag and width icons in the header.",
       "tags": [
         "Video Player",
         "Avatar",
@@ -28,6 +30,8 @@
     {
       "id": "e9mz6e4f",
       "file": "Screen Shot 2019-11-03 at 8.49.31 PM.png",
+      "title": "Adding the first tag to a saved video",
+      "description": "Video and notes split view with the tag icon active and an empty tag input opened under the title.",
       "tags": [
         "Video Player",
         "Avatar",
@@ -42,6 +46,8 @@
     {
       "id": "4bpcer0e",
       "file": "Screen Shot 2019-11-03 at 8.49.52 PM.png",
+      "title": "Tagged video with new tag input focused",
+      "description": "Video and notes split view showing four topic tag chips, a badge count on the tag icon and the cursor in the add-tag field.",
       "tags": [
         "Product Detail",
         "Avatar",
@@ -56,6 +62,8 @@
     {
       "id": "6yg345ds",
       "file": "Screen Shot 2019-11-03 at 8.50.04 PM.png",
+      "title": "Removable tag chip on hover in video view",
+      "description": "Video and notes split view where one of four tag chips is hovered and shows a remove cross.",
       "tags": [
         "Product Detail",
         "Avatar",
@@ -70,6 +78,8 @@
     {
       "id": "9cvqxyab",
       "file": "Screen Shot 2019-11-03 at 8.50.15 PM.png",
+      "title": "Video expanded to full modal width",
+      "description": "Saved video filling the whole modal with its title and tag chips above, the note pane collapsed.",
       "tags": [
         "Video Player",
         "Avatar",
@@ -84,6 +94,8 @@
     {
       "id": "35nva510",
       "file": "Screen Shot 2019-11-03 at 8.50.35 PM.png",
+      "title": "Wiki page with section actions menu open",
+      "description": "Collaborative page with purple channel sidebar, cover image, a quote block and link preview cards, and a section menu offering copy, move, duplicate and archive.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -98,6 +110,8 @@
     {
       "id": "dpsv4h01",
       "file": "Screen Shot 2019-11-03 at 8.50.54 PM.png",
+      "title": "Share page popover with public link toggle",
+      "description": "Share popover over a page with a whale cover image: invite field, public URL access switched on, copyable link, and permission and password selectors, beside a purple sidebar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -112,6 +126,8 @@
     {
       "id": "avyvmew3",
       "file": "Screen Shot 2019-11-03 at 8.51.29 PM.png",
+      "title": "Public read-only page with signup bar",
+      "description": "Shared page seen by a visitor, with a full-width whale cover, section outline on the left, a quote block and a bottom bar inviting them to create a workspace.",
       "tags": [
         "Home",
         "Banner",
@@ -125,6 +141,8 @@
     {
       "id": "2g85cwgc",
       "file": "Screen Shot 2019-11-03 at 8.51.53 PM.png",
+      "title": "Delete page confirmation dialog",
+      "description": "Confirmation modal warning that all page content will be lost, with Cancel and red Delete buttons, over a dimmed channel page grid and purple sidebar.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -136,6 +154,8 @@
     {
       "id": "0888kq8r",
       "file": "Screen Shot 2019-11-03 at 8.52.04 PM.png",
+      "title": "Channel page grid with sidebar collapsed",
+      "description": "Channel view with a row of page tiles, including an add tile, a blank page and two image covers, with the sidebar hidden behind a menu icon.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -150,6 +170,8 @@
     {
       "id": "1033spgf",
       "file": "Screen Shot 2019-11-03 at 8.52.15 PM.png",
+      "title": "Product updates announcement dropdown",
+      "description": "Updates panel dropped from the bell icon with a dated announcement, illustration and letter about planned downtime, over the channel's page tiles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -164,6 +186,8 @@
     {
       "id": "48ywhaqg",
       "file": "Screen Shot 2019-11-03 at 8.52.59 PM.png",
+      "title": "Sidebar page search with highlighted match",
+      "description": "Sidebar search filtering the channel tree to one matching page with the typed letters bolded, beside the channel's page tiles.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -178,6 +202,8 @@
     {
       "id": "hxgyyw1w",
       "file": "Screen Shot 2019-11-03 at 8.53.31 PM.png",
+      "title": "Workspace switcher menu open",
+      "description": "Dropdown from the workspace name listing workspace settings, members and channels, an invite link, personal account settings and sign out, over the page grid.",
       "tags": [
         "Account Setup",
         "Dropdown Menu",
@@ -191,6 +217,8 @@
     {
       "id": "9cyt6pq1",
       "file": "Screen Shot 2019-11-03 at 8.56.35 PM.png",
+      "title": "Manage channels settings table",
+      "description": "Settings screen with dark sidebar, a Create new channel button, channel search and a one-row table with creation date and overflow menu.",
       "tags": [
         "Account Setup",
         "Button",
@@ -205,6 +233,8 @@
     {
       "id": "q25ynede",
       "file": "Screen Shot 2019-11-03 at 8.57.37 PM.png",
+      "title": "Create channel modal with empty fields",
+      "description": "Dialog over the channel settings asking for a channel name and description, with the Create button disabled.",
       "tags": [
         "Add & Create",
         "Button",
@@ -216,6 +246,8 @@
     {
       "id": "k028p6ej",
       "file": "Screen Shot 2019-11-03 at 8.59.08 PM.png",
+      "title": "Manage members table with invite button",
+      "description": "Workspace members settings with an Invite new members button, member search and a single owner row showing account type.",
       "tags": [
         "Account Setup",
         "Button",
@@ -230,6 +262,8 @@
     {
       "id": "mgwahdgk",
       "file": "Screen Shot 2019-11-03 at 8.59.21 PM.png",
+      "title": "Workspace settings with delete workspace section",
+      "description": "Settings form for workspace avatar, name and URL, followed by an irreversible deletion warning and an outlined red delete button.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -242,6 +276,8 @@
     {
       "id": "0ngnks8w",
       "file": "Screen Shot 2019-11-03 at 8.59.43 PM.png",
+      "title": "Account settings profile and password",
+      "description": "Personal settings with avatar, name and job fields, email address, an expandable password section and a disabled delete account button.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -255,6 +291,8 @@
     {
       "id": "x8dn3dnh",
       "file": "Screen Shot 2019-11-03 at 9.00.41 PM.png",
+      "title": "In-app feedback popover to the team",
+      "description": "Feedback panel dropped from a header icon with an empty text area, an email reply checkbox and Submit button, over the channel page grid.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -269,6 +307,8 @@
     {
       "id": "f6vxc4yq",
       "file": "screencapture-app-additor-io-check-in-start-with-workspaces-2019-11-03-20_46_29.png",
+      "title": "Choose a workspace after sign-in",
+      "description": "Centered card listing a joined workspace with a checkbox, a create new workspace row and a Done button, flanked by line illustrations.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -282,6 +322,8 @@
     {
       "id": "145ew0ej",
       "file": "screencapture-jsteinka-additor-io-2019-11-03-20_46_43.png",
+      "title": "Workspace home with stats and recent items",
+      "description": "Home dashboard in three columns: content counts, recently added page covers and recently added link cards, with an illustration and invite and guide links below.",
       "tags": [
         "Home",
         "Avatar",
@@ -296,6 +338,8 @@
     {
       "id": "mfn8y2yv",
       "file": "screencapture-jsteinka-additor-io-channel-QKjD7IQE-2019-11-03-20_47_39.png",
+      "title": "Channel page grid with no favorites",
+      "description": "Channel view with an add tile and two image-covered pages; the sidebar's favorites section says there is none yet.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -310,6 +354,8 @@
     {
       "id": "gxpgw79f",
       "file": "screencapture-jsteinka-additor-io-channel-QKjD7IQE-2019-11-03-20_48_26.png",
+      "title": "Channel page grid with starred page",
+      "description": "Channel view after adding a blank page, showing four tiles with one starred and listed under favorites in the sidebar.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -324,6 +370,8 @@
     {
       "id": "g1mfe0t8",
       "file": "screencapture-jsteinka-additor-io-page-77yR5h0ya0Q-2019-11-03-20_47_48.png",
+      "title": "Blank new page with placeholder section",
+      "description": "Empty untitled page with placeholder title, description and section text, plus two large buttons to add a note or a card.",
       "tags": [
         "Kanban Board",
         "Tab",
@@ -338,6 +386,8 @@
     {
       "id": "nja8d7rb",
       "file": "screencapture-jsteinka-additor-io-page-77yR5h0ya0Q-2019-11-03-20_48_07.png",
+      "title": "Slash command menu in note editor",
+      "description": "New page with a command list open under the note block, offering headings, lists, checklist, quote, code, image, table and embed.",
       "tags": [
         "Home",
         "Button",
@@ -352,6 +402,8 @@
     {
       "id": "z30jhk3p",
       "file": "screencapture-jsteinka-additor-io-page-NSV9jQQ2-2019-11-03-20_48_38.png",
+      "title": "Full published wiki page with checklist",
+      "description": "Tall view of a page with whale cover, quote section, link cards, body text and a checklist of questions, beside the purple sidebar.",
       "tags": [
         "Browse & Discover",
         "Card",

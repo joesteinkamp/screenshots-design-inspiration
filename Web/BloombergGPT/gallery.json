@@ -14,6 +14,8 @@
     {
       "id": "sz6hz521",
       "file": "1_3gRaxyQSy-N0kX_nNXwxrQ.png",
+      "title": "Code editor running a market data query",
+      "description": "Dark IDE with a Python script above console output listing tickers, dates, prices and moving averages.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -27,6 +29,8 @@
     {
       "id": "37qfa1fm",
       "file": "1_IxTPm8QGx2n4BdUoZa5ZIQ.png",
+      "title": "Code editor with long analysis prompt",
+      "description": "Dark IDE showing a multi-line natural language prompt in Python and the model's answer in the run console.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -37,6 +41,8 @@
     {
       "id": "jz9yam91",
       "file": "FsjPDesWwAAHlXB.jpeg",
+      "title": "Paper figure of query language examples",
+      "description": "Document figure, not an app UI, pairing plain requests with generated data query syntax and a caption.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -47,6 +53,8 @@
     {
       "id": "f76ym9e0",
       "file": "FsjPDfEWAAEACE6.jpeg",
+      "title": "Paper figure of headline suggestions",
+      "description": "Document figure, not an app UI, showing news passages as inputs and generated headlines, with a caption.",
       "tags": [
         "Article Detail",
         "Text Field",

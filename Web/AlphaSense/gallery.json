@@ -15,6 +15,8 @@
     {
       "id": "ysj13157",
       "file": "Screen Shot 2019-10-02 at 10.28.56 PM.png",
+      "title": "Document search with proximity setting tooltip",
+      "description": "Dense research search with dark filter bar, trend chart and result list, keyword hits column and document reader, with a tooltip explaining keyword proximity.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -30,6 +32,8 @@
     {
       "id": "3pwb31p5",
       "file": "Screen Shot 2019-10-02 at 10.29.03 PM.png",
+      "title": "Keyword proximity slider set within 15 words",
+      "description": "Popover with a proximity slider and anywhere, titles or annotations radios, plus an explanatory tooltip over the search workspace.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -44,6 +48,8 @@
     {
       "id": "thpdw1sq",
       "file": "Screen Shot 2019-10-02 at 10.29.15 PM.png",
+      "title": "Keyword proximity widened to 300 words",
+      "description": "Proximity popover with its slider near the far end and the scope radio options, over results and the document reader.",
       "tags": [
         "Dashboard",
         "Search",
@@ -59,6 +65,8 @@
     {
       "id": "mbyc4vnt",
       "file": "Screen Shot 2019-10-02 at 10.29.22 PM.png",
+      "title": "Keyword proximity set to no limit",
+      "description": "Proximity popover with the slider at maximum, labelled no proximity limit.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -73,6 +81,8 @@
     {
       "id": "rbsavcth",
       "file": "Screen Shot 2019-10-02 at 10.29.48 PM.png",
+      "title": "Company autocomplete dropdown in search bar",
+      "description": "Typing in the company field shows suggested companies tagged private or acquired, over the three-pane search view.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -89,6 +99,8 @@
     {
       "id": "fh1wrpft",
       "file": "Screen Shot 2019-10-02 at 10.29.59 PM.png",
+      "title": "Company chip added to search bar",
+      "description": "Search bar holding one company chip beside the keyword query, before running the search over current results.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -103,6 +115,8 @@
     {
       "id": "n9554s61",
       "file": "Screen Shot 2019-10-02 at 10.30.16 PM.png",
+      "title": "Two company filter chips in search",
+      "description": "Search bar with a company chip and a ticker chip, document pane outlined in blue as focused.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -119,6 +133,8 @@
     {
       "id": "jks03nt8",
       "file": "Screen Shot 2019-10-02 at 10.30.23 PM.png",
+      "title": "Expanded company chip input box",
+      "description": "Company search field enlarged into a multi-line box holding two chips, overlapping the document header.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -133,6 +149,8 @@
     {
       "id": "dq8x0z97",
       "file": "Screen Shot 2019-10-02 at 10.30.57 PM.png",
+      "title": "No documents found empty search state",
+      "description": "All three panes empty, with a no results message in the list and placeholder explanations for keyword hits and document viewer.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -147,6 +165,8 @@
     {
       "id": "j4mntwq8",
       "file": "Screen Shot 2019-10-02 at 10.32.37 PM.png",
+      "title": "Company entity results with press release",
+      "description": "Results filtered to one company with an entity header and document table, beside a large press release reader without a hits column.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -161,6 +181,8 @@
     {
       "id": "44dkxj2w",
       "file": "Screen Shot 2019-10-02 at 10.32.55 PM.png",
+      "title": "Notes panel open with release date tooltip",
+      "description": "Press release reader squeezed by a right notes column asking to select a note, while a result row shows a release date tooltip.",
       "tags": [
         "Article Detail",
         "Button",
@@ -175,6 +197,8 @@
     {
       "id": "jh0k4hr9",
       "file": "Screen Shot 2019-10-02 at 10.33.02 PM.png",
+      "title": "Sources filter tooltip over company results",
+      "description": "Tooltip explaining that the sources filter limits results by document type, above the company results and reader.",
       "tags": [
         "News Feed",
         "Button",
@@ -189,6 +213,8 @@
     {
       "id": "024cn75y",
       "file": "Screen Shot 2019-10-02 at 10.33.21 PM.png",
+      "title": "Create search alert modal",
+      "description": "Dialog with alert name, real time, intra-day or weekly schedule, delivery time selector and a disabled create button.",
       "tags": [
         "Action Option",
         "Button",
@@ -201,6 +227,8 @@
     {
       "id": "q1sxynbt",
       "file": "Screen Shot 2019-10-02 at 10.33.31 PM.png",
+      "title": "Alert delivery time dropdown open",
+      "description": "Create alert dialog with a scrollable list of quarter-hour delivery times.",
       "tags": [
         "Action Option",
         "Button",
@@ -215,6 +243,8 @@
     {
       "id": "dgt4e9xf",
       "file": "Screen Shot 2019-10-02 at 10.34.20 PM.png",
+      "title": "Saved searches menu with industry list",
+      "description": "Nested flyout with search categories, a search box, empty saved searches and expandable industry presets.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -227,6 +257,8 @@
     {
       "id": "63dp50wg",
       "file": "Screen Shot 2019-10-02 at 10.34.55 PM.png",
+      "title": "My content document list with annotation counts",
+      "description": "Wide table of previously annotated transcripts with company, source, title, pages and last activity, beside an empty viewer.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -241,6 +273,8 @@
     {
       "id": "74t3pckd",
       "file": "Screen Shot 2019-10-02 at 10.36.16 PM.png",
+      "title": "Broker report open from content list",
+      "description": "Document list with tags like downgrade and estimates, and a bank research report page rendered at right.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -256,6 +290,8 @@
     {
       "id": "ehys34by",
       "file": "Screen Shot 2019-10-02 at 10.37.50 PM.png",
+      "title": "Research report with my annotations column",
+      "description": "Compact result list, a column of highlighted annotation excerpts and the broker report reader.",
       "tags": [
         "Home",
         "Table",
@@ -270,6 +306,8 @@
     {
       "id": "mhpt0nk5",
       "file": "Screen Shot 2019-10-02 at 10.38.07 PM.png",
+      "title": "Annotations, report and notes in four columns",
+      "description": "Result list, annotation highlights, zoomed-out report pages and an empty note selection panel side by side.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -284,6 +322,8 @@
     {
       "id": "fk2ybd1j",
       "file": "Screen Shot 2019-10-02 at 10.39.13 PM.png",
+      "title": "Empty notes page with first-note prompt",
+      "description": "Notes section with search and new note icon, an empty title list prompting creation and a blank editor area.",
       "tags": [
         "Home",
         "Search Bar",
@@ -297,6 +337,8 @@
     {
       "id": "ajdb6g0z",
       "file": "Screen Shot 2019-10-02 at 10.39.21 PM.png",
+      "title": "User settings and help flyout menu",
+      "description": "Gear menu on the dark rail listing account, preferences, groups, logout and help links, over the empty notes page.",
       "tags": [
         "Home",
         "Button",
@@ -309,6 +351,8 @@
     {
       "id": "m5tmgc2w",
       "file": "Screen Shot 2019-10-02 at 10.39.41 PM.png",
+      "title": "Preferences modal for sharing and timezone",
+      "description": "Dialog with timezone select, document and annotation sharing checkboxes, a trend chart option, Cancel and Save.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -323,6 +367,8 @@
     {
       "id": "bxwbkx74",
       "file": "Screen Shot 2019-10-02 at 10.40.32 PM.png",
+      "title": "FAQ modal on search syntax",
+      "description": "Scrollable help dialog with numbered answers on boolean operators, text filters, broker and sector search.",
       "tags": [
         "Help & Support",
         "Text Field"
@@ -332,6 +378,8 @@
     {
       "id": "p8v0dvhj",
       "file": "Screen Shot 2019-10-02 at 10.40.41 PM.png",
+      "title": "FAQ modal scrolled to alerts section",
+      "description": "Same help dialog scrolled to watchlists, saved searches and email alert frequency, with Close.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -343,6 +391,8 @@
     {
       "id": "0aeaypqc",
       "file": "Screen Shot 2019-10-02 at 4.18.05 PM.png",
+      "title": "Search results before selecting a document",
+      "description": "Trend chart and compact result list on the left with placeholder keyword hits and document viewer panes.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -357,6 +407,8 @@
     {
       "id": "2b35nvce",
       "file": "Screen Shot 2019-10-02 at 4.18.52 PM.png",
+      "title": "Wide result list with titles and chart",
+      "description": "List view with company names, sources and document titles under a stacked trend chart, beside an empty viewer.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -371,6 +423,8 @@
     {
       "id": "dj0gkvtr",
       "file": "Screen Shot 2019-10-02 at 8.00.11 PM.png",
+      "title": "Press release selected with keyword hits",
+      "description": "Selected result row, keyword hit snippets with highlights and a large document heading in the reader.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -387,6 +441,8 @@
     {
       "id": "4s5ta9ey",
       "file": "Screen Shot 2019-10-02 at 8.00.33 PM.png",
+      "title": "Watchlist filter dropdown with help tooltip",
+      "description": "Watchlist checklist with edit pencils and Add New Watchlist, plus a tooltip describing the filter.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -401,6 +457,8 @@
     {
       "id": "p42p17z3",
       "file": "Screen Shot 2019-10-02 at 8.00.59 PM.png",
+      "title": "Keyword hit actions with highlighted passage",
+      "description": "A hit card reveals Copy Link and Add to Note while the matching sentences are highlighted in the document.",
       "tags": [
         "Browse & Discover",
         "Dashboard",
@@ -417,6 +475,8 @@
     {
       "id": "kve1xbxj",
       "file": "Screen Shot 2019-10-02 at 8.01.30 PM.png",
+      "title": "Full screen document reader tooltip",
+      "description": "Result list hidden, leaving keyword hits and a wide highlighted document, with a tooltip on the full screen button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -431,6 +491,8 @@
     {
       "id": "61mxbvh3",
       "file": "Screen Shot 2019-10-02 at 8.01.53 PM.png",
+      "title": "Additional keyword search field in hits",
+      "description": "Keyword hits column with a focused search box for more terms and a red close button on the highlighted document.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -447,6 +509,8 @@
     {
       "id": "314x9mxw",
       "file": "Screen Shot 2019-10-02 at 8.03.11 PM.png",
+      "title": "In-document search results for new term",
+      "description": "Hits column listing passages that match a typed extra keyword, each highlighted, next to the reader.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -463,6 +527,8 @@
     {
       "id": "r87p8h5y",
       "file": "Screen Shot 2019-10-02 at 8.03.49 PM.png",
+      "title": "Timeframe filter dropdown with date presets",
+      "description": "Radio list of date ranges from seven days to custom, with a long help tooltip, over the search workspace.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -476,6 +542,8 @@
     {
       "id": "21vtkftz",
       "file": "Screen Shot 2019-10-02 at 8.04.17 PM.png",
+      "title": "Sources filter two-column checkbox panel",
+      "description": "Open source filter with categories on the left and document types on the right, with only and unselect links.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -490,6 +558,8 @@
     {
       "id": "vch8mrxt",
       "file": "Screen Shot 2019-10-02 at 8.05.45 PM.png",
+      "title": "Excluded insider filings option with tooltip",
+      "description": "Sources panel expanding insider ownership forms, unchecked, with a tooltip explaining they are excluded by default.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -504,6 +574,8 @@
     {
       "id": "hfzh4n5d",
       "file": "Screen Shot 2019-10-02 at 8.06.02 PM.png",
+      "title": "Industries and sectors filter tree open",
+      "description": "Searchable two-column checklist of sectors and sub-industries, all selected, with a help tooltip.",
       "tags": [
         "Browse & Discover",
         "Segmented Control",
@@ -518,6 +590,8 @@
     {
       "id": "3kfbn9cp",
       "file": "Screen Shot 2019-10-02 at 8.07.22 PM.png",
+      "title": "Countries and regions filter panel",
+      "description": "Searchable checklist of regions beside individual countries, all ticked, with only links.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -532,6 +606,8 @@
     {
       "id": "9tk1tz4p",
       "file": "Screen Shot 2019-10-02 at 8.07.31 PM.png",
+      "title": "Market cap filter radio options",
+      "description": "Dropdown of preset company size thresholds and a custom range, with an explanatory tooltip.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -548,6 +624,8 @@
     {
       "id": "38e62nz6",
       "file": "Screen Shot 2019-10-02 at 8.07.41 PM.png",
+      "title": "Tags filter dropdown with tag checklist",
+      "description": "Tag filter with search, all, mine or team radios and a list of unchecked tags.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -564,6 +642,8 @@
     {
       "id": "pze48nfs",
       "file": "Screen Shot 2019-10-02 at 8.07.53 PM.png",
+      "title": "Text filters options with tooltip",
+      "description": "Small filter menu with a checkbox to exclude recurring hits and a tooltip about language-processing filters.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -578,6 +658,8 @@
     {
       "id": "p3wt2ndc",
       "file": "Screen Shot 2019-10-02 at 8.11.16 PM.png",
+      "title": "Highlight mode tooltip on toolbar",
+      "description": "Active purple highlighter icon in the document toolbar with a Highlight Mode tooltip over the reader.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -592,6 +674,8 @@
     {
       "id": "q6xfz2j6",
       "file": "Screen Shot 2019-10-02 at 8.13.36 PM.png",
+      "title": "Saved highlight with comment card",
+      "description": "Purple highlighted paragraph with an annotation popup offering delete and edit, and a my annotations column.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -608,6 +692,8 @@
     {
       "id": "2a6tawm7",
       "file": "Screen Shot 2019-10-02 at 8.13.50 PM.png",
+      "title": "Text selection toolbar with no notes",
+      "description": "Selected paragraph raising a dark floating toolbar for highlight, comment, search, link and note, showing a no notes message.",
       "tags": [
         "News Feed",
         "Article Detail",
@@ -623,6 +709,8 @@
     {
       "id": "164wf7vh",
       "file": "Screen Shot 2019-10-02 at 8.15.35 PM.png",
+      "title": "Add tags to document modal",
+      "description": "Dialog with separate personal and team tag fields, Cancel and a disabled Save, over a dimmed reader.",
       "tags": [
         "News Feed",
         "Card",
@@ -637,6 +725,8 @@
     {
       "id": "83hph8b3",
       "file": "Screen Shot 2019-10-02 at 8.18.39 PM.png",
+      "title": "Bookmarked document in search results",
+      "description": "Purple bookmark icon active in the toolbar, a marker on the result row and a count of one in My Content.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -651,6 +741,8 @@
     {
       "id": "8m6nyzdh",
       "file": "Screen Shot 2019-10-02 at 8.18.46 PM.png",
+      "title": "My content tab with one bookmark",
+      "description": "List filtered to a single saved document with last activity date, hits column and reader.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -662,6 +754,8 @@
     {
       "id": "bmk89gk1",
       "file": "Screen Shot 2019-10-02 at 8.19.18 PM.png",
+      "title": "Send document link dialog",
+      "description": "Modal with a document summary, copy link option, recipient user field, optional note and buttons.",
       "tags": [
         "Article Detail",
         "Button",
@@ -675,6 +769,8 @@
     {
       "id": "khr76cy8",
       "file": "Screen Shot 2022-03-10 at 1.17-1.png",
+      "title": "Industry filter over expert call transcript",
+      "description": "Redesigned layout with watchlist sidebar and transcript, industry checklist open with one sector unchecked.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -689,6 +785,8 @@
     {
       "id": "xhwbkdzc",
       "file": "Screen Shot 2022-03-10 at 1.17-2.png",
+      "title": "Partial country selection on expert transcript",
+      "description": "Region checklist with some countries checked and one hovered, over an expert call summary and transcript.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -703,6 +801,8 @@
     {
       "id": "t7fwxctj",
       "file": "Screen Shot 2022-03-10 at 1.17.png",
+      "title": "Perspective filter checklist for expert calls",
+      "description": "Dropdown of interviewee relationships such as competitor or customer, over a company call list and transcript.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -718,6 +818,8 @@
     {
       "id": "jwkznfe7",
       "file": "Screen Shot 2022-03-10 at 1.18.png",
+      "title": "Custom date range dual calendar picker",
+      "description": "Timeframe menu with presets and a from and to calendar pair with typed date fields, over expert calls.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -732,6 +834,8 @@
     {
       "id": "r7gtss6b",
       "file": "Screen Shot 2022-03-10 at 1.19.png",
+      "title": "Keyword search autocomplete suggestions",
+      "description": "Typing in the keyword box shows a long list of related phrases above the expert call transcript.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -746,6 +850,8 @@
     {
       "id": "7z7y8183",
       "file": "Screen Shot 2022-03-10 at 1.21.png",
+      "title": "Search summary with document trend chart",
+      "description": "Results list beside a summary report with tabs, a trend chart, three expert call cards and a company table.",
       "tags": [
         "Dashboard",
         "Table",
@@ -760,6 +866,8 @@
     {
       "id": "c7yd5n9d",
       "file": "Screen Shot 2022-03-10 at 1.22.png",
+      "title": "Company hover card in search summary",
+      "description": "Company table with pagination and a popover of company profile figures with a View Profile link.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -774,6 +882,8 @@
     {
       "id": "nffhk6q6",
       "file": "Screen Shot 2022-03-10 at 1.23-1.png",
+      "title": "Bank profile preview card in results",
+      "description": "Hover card beside the company table with description, market figures and categories, below expert call cards.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -788,6 +898,8 @@
     {
       "id": "pnc0tbk4",
       "file": "Screen Shot 2022-03-10 at 1.23-2.png",
+      "title": "Company profile overview with key figures",
+      "description": "Company page with tabs, overview stats and social links, related companies table and acquisitions.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -802,6 +914,8 @@
     {
       "id": "y4qy5w8f",
       "file": "Screen Shot 2022-03-10 at 1.23-3.png",
+      "title": "Company profile page, taller capture",
+      "description": "Same company overview in a taller view showing the call list, key figures, other companies and acquisitions tables.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -816,6 +930,8 @@
     {
       "id": "3yx9j4jr",
       "file": "Screen Shot 2022-03-10 at 1.23.png",
+      "title": "Regions and industries breakdown tables",
+      "description": "Search summary scrolled to paginated tables of document counts by industry and by region, with data partner logos.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -830,6 +946,8 @@
     {
       "id": "gv3g572s",
       "file": "Screen Shot 2022-03-10 at 1.25.png",
+      "title": "Acquisitions and investments tables on profile",
+      "description": "Company profile scrolled to acquisition and investment tables and the start of a peer comparison.",
       "tags": [
         "Dashboard",
         "Table",
@@ -844,6 +962,8 @@
     {
       "id": "42ymwxs2",
       "file": "Screen Shot 2022-03-10 at 1.26.png",
+      "title": "Peer comparison with heat-colored metrics",
+      "description": "Peer table with green and red cells, an add ticker field and a small document trend bar chart.",
       "tags": [
         "Dashboard",
         "Table",
@@ -858,6 +978,8 @@
     {
       "id": "bdj7jd0h",
       "file": "Screen Shot 2022-03-10 at 1.27.png",
+      "title": "Expert call insights with KPI sentiment pies",
+      "description": "Call list, insights column of KPIs and topics with sentiment pie icons, and the transcript with summary and expert bio.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -874,6 +996,8 @@
     {
       "id": "4q6435sm",
       "file": "Screen Shot 2022-03-10 at 1.29.png",
+      "title": "KPI sort options dropdown in insights",
+      "description": "Insights column with the sort menu open, offering score, mentions and sentiment orders, some greyed out.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -890,6 +1014,8 @@
     {
       "id": "dtdknmwr",
       "file": "Screen Shot 2022-03-10 at 1.30-1.png",
+      "title": "Expanded topic with highlighted mentions",
+      "description": "One topic opened in the insights column with positive and negative filter pills and highlighted passages.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -906,6 +1032,8 @@
     {
       "id": "dcmzczbr",
       "file": "Screen Shot 2022-03-10 at 1.30.png",
+      "title": "Selected KPI showing supporting quotes",
+      "description": "A KPI row highlighted blue and expanded into quoted commentary with highlighted terms, beside the transcript.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -922,6 +1050,8 @@
     {
       "id": "fhr990v6",
       "file": "Screen Shot 2022-03-10 at 1.31-1.png",
+      "title": "Topic mentions with summary line highlighted",
+      "description": "Long list of topic passages, the matching call summary point highlighted in the document and a link copied button.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -938,6 +1068,8 @@
     {
       "id": "hv2rv4p1",
       "file": "Screen Shot 2022-03-10 at 1.31-2.png",
+      "title": "Company mention scope popover",
+      "description": "Dropdown choosing all company mentions or only primary documents, with a learn more link, over the insights view.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -952,6 +1084,8 @@
     {
       "id": "dgtgvrxv",
       "file": "Screen Shot 2022-03-10 at 1.31.png",
+      "title": "Topic passages on bookmarked expert call",
+      "description": "Insights column showing topic excerpts, with the transcript bookmarked and a summary point highlighted.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -966,6 +1100,8 @@
     {
       "id": "dzh1knwf",
       "file": "Screen Shot 2022-03-10 at 1.32-1.png",
+      "title": "Blank search with placeholder panes",
+      "description": "Before searching: narrow document list and wide viewer panes, each with an icon and explanatory text.",
       "tags": [
         "Kanban Board",
         "Card",
@@ -979,6 +1115,8 @@
     {
       "id": "yzrp97gp",
       "file": "Screen Shot 2022-03-10 at 1.32.png",
+      "title": "No results beside company overview card",
+      "description": "Empty document list with a no documents message, while the summary pane still shows the company's key figures.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -993,6 +1131,8 @@
     {
       "id": "d16ftmyt",
       "file": "Screen Shot 2022-03-10 at 11.34.png",
+      "title": "Intro tour modal with video",
+      "description": "Onboarding popup with welcome text, embedded getting started video, step count, Snooze and Take the Tour, over expert calls.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -1007,6 +1147,8 @@
     {
       "id": "1865qggj",
       "file": "Screen Shot 2022-03-10 at 11.37-1.png",
+      "title": "Full-width expert call transcript",
+      "description": "Document reader with lists collapsed, showing call summary, table of contents, expert bio tabs and timestamped transcript.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1020,6 +1162,8 @@
     {
       "id": "63gqfsn7",
       "file": "Screen Shot 2022-03-10 at 11.37.png",
+      "title": "Latest expert calls dashboard with transcript",
+      "description": "Sidebar of followed companies and topics, a feed of recent calls and the selected transcript.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1034,6 +1178,8 @@
     {
       "id": "37nhvnjj",
       "file": "Screen Shot 2022-03-10 at 11.38.png",
+      "title": "Expert employment history tab expanded",
+      "description": "Wide transcript with the employment history tab listing past roles and the full table of contents.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1048,6 +1194,8 @@
     {
       "id": "1gv3fnhs",
       "file": "Screen Shot 2022-03-10 at 11.45.png",
+      "title": "Highlight color picker in toolbar",
+      "description": "Highlight mode popover with none, yellow, cyan, green and purple swatches over the expert transcript.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1062,6 +1210,8 @@
     {
       "id": "ey2j1yhe",
       "file": "Screen Shot 2022-03-10 at 11.46-1.png",
+      "title": "Empty tag modal over highlighted transcript",
+      "description": "Add tags dialog with blank personal and team fields and disabled Save, above a transcript with green and purple highlights.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1072,6 +1222,8 @@
     {
       "id": "h2s9mdx5",
       "file": "Screen Shot 2022-03-10 at 11.46.png",
+      "title": "Transcript with multicolor highlights",
+      "description": "Reading view with green and purple highlighted sentences and a floating audio player with close.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1086,6 +1238,8 @@
     {
       "id": "th0r344r",
       "file": "Screen Shot 2022-03-10 at 11.47.png",
+      "title": "Tag modal with personal and team chips",
+      "description": "Add tags dialog filled with purple tag chips and Save enabled, over the dimmed highlighted transcript.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1100,6 +1254,8 @@
     {
       "id": "d3bf89v2",
       "file": "Screen Shot 2022-03-10 at 11.48-1.png",
+      "title": "Document details hover card in call list",
+      "description": "Popover showing perspective, page count, companies, release time, tags and annotation count for the selected call.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1114,6 +1270,8 @@
     {
       "id": "p9600wrs",
       "file": "Screen Shot 2022-03-10 at 11.48.png",
+      "title": "Tagged call with audio mini player",
+      "description": "Selected call row shows tag and note badges, tag chips in the header and a floating player over the transcript.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1128,6 +1286,8 @@
     {
       "id": "670vne4c",
       "file": "Screen Shot 2022-03-10 at 11.50.png",
+      "title": "Annotation popup on highlighted sentence",
+      "description": "Purple highlighted line with a comment card offering delete and edit, beside employment history and the call feed.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1142,6 +1302,8 @@
     {
       "id": "bpa3ep19",
       "file": "Screen Shot 2022-03-10 at 11.51.png",
+      "title": "Long table of contents and job history",
+      "description": "Customer interview with a fifteen item contents list and expanded employment history above the transcript.",
       "tags": [
         "Browse & Discover",
         "Article Detail",
@@ -1157,6 +1319,8 @@
     {
       "id": "ejw0pwm2",
       "file": "Screen Shot 2022-03-10 at 11.53.png",
+      "title": "Audio playback with speed control",
+      "description": "Transcript with the inline audio player playing, progress bar and a playback speed button.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1171,6 +1335,8 @@
     {
       "id": "2eg9b45k",
       "file": "Screen Shot 2022-03-10 at 11.54.png",
+      "title": "Sentiment highlighting turned on",
+      "description": "Call headline partly shaded green with the sentiment toggle active and a floating audio player.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -1185,6 +1351,8 @@
     {
       "id": "w8khc1h8",
       "file": "Screen Shot 2022-03-10 at 11.55-1.png",
+      "title": "Add companies modal with ticker autocomplete",
+      "description": "Dialog searching a ticker with suggestions and delivery time selectors, over a dimmed transcript with a highlight toolbar.",
       "tags": [
         "Dashboard",
         "Search",
@@ -1201,6 +1369,8 @@
     {
       "id": "yy562eyj",
       "file": "Screen Shot 2022-03-10 at 11.55.png",
+      "title": "Add to dashboard menu and highlight toolbar",
+      "description": "Plus menu offering companies, industries or keywords, an in-document search tab and a dark highlight color toolbar on the transcript.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1215,6 +1385,8 @@
     {
       "id": "35w233y8",
       "file": "Screen Shot 2022-03-10 at 11.57-1.png",
+      "title": "Overwrite existing saved search confirmation",
+      "description": "Small dialog saying a search with that name already exists, with Cancel and Overwrite, over a dimmed expert call view.",
       "tags": [
         "Dashboard",
         "Button",
@@ -1229,6 +1401,8 @@
     {
       "id": "j9t6y5mc",
       "file": "Screen Shot 2022-03-10 at 11.57.png",
+      "title": "Add industries modal with alert schedule",
+      "description": "Dialog with industry chips, never, real time, daily or weekly email radios, two delivery times and Save.",
       "tags": [
         "Add & Create",
         "Button",
@@ -1241,6 +1415,8 @@
     {
       "id": "s8bv5h32",
       "file": "screencapture-research-alpha-sense-2019-10-02-16_15_11.png",
+      "title": "Blank workspace before first search",
+      "description": "Dark filter bar over a document list and document viewer, both showing placeholder icons and explanations.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -1253,6 +1429,8 @@
     {
       "id": "wf4bf5yy",
       "file": "screencapture-research-alpha-sense-2019-10-02-16_30_03.png",
+      "title": "Empty My Content tab state",
+      "description": "My content tab with a message that nothing has been uploaded or added, beside placeholder hits and viewer panes.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -1267,6 +1445,8 @@
     {
       "id": "kzek664n",
       "file": "screencapture-research-alpha-sense-2019-10-02-19_59_10.png",
+      "title": "Empty Shared with Me tab state",
+      "description": "Shared tab saying no content has been shared, with placeholder keyword hits and document viewer columns.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -1281,6 +1461,8 @@
     {
       "id": "rgs9ys30",
       "file": "screencapture-research-alpha-sense-2019-10-02-22_31_10.png",
+      "title": "Tall company tearsheet with financials and funding",
+      "description": "Full-length company profile with segments, fundamentals, peer table, acquisitions and a funding bar chart, beside a narrow result list.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1295,6 +1477,8 @@
     {
       "id": "tsfbm0by",
       "file": "screencapture-research-alpha-sense-login-userid-2019-10-02-16_14_20.png",
+      "title": "Split sign-in page with device mockups",
+      "description": "User ID sign-in form on the left and a dark marketing panel showing laptop and phone mockups with a demo request link.",
       "tags": [
         "Login",
         "Button",
@@ -1309,6 +1493,8 @@
     {
       "id": "23c3ekc3",
       "file": "z_extras_1 (1).png",
+      "title": "Feature collage of search and fundamentals",
+      "description": "Marketing composite of a keyword search bar, financial table, keyword hit cards and an add content menu.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1323,6 +1509,8 @@
     {
       "id": "44a708s5",
       "file": "z_extras_1.png",
+      "title": "Feature collage with revenue chart exhibit",
+      "description": "Composite graphic of a search bar, a bar and line chart from a research report and highlighted keyword hits.",
       "tags": [
         "Dashboard",
         "Badge",
@@ -1337,6 +1525,8 @@
     {
       "id": "56vfxh7c",
       "file": "z_extras_2.png",
+      "title": "Feature collage of filing redline comparison",
+      "description": "Composite with a blackline filing showing added and changed text, a company score list and a search bar.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -1346,6 +1536,8 @@
     {
       "id": "ckznwycv",
       "file": "z_extras_3 (1).png",
+      "title": "Feature collage of alert email and scores",
+      "description": "Composite of a ticker search, an email-style document list with Read buttons and a company relevance score table.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -1360,6 +1552,8 @@
     {
       "id": "fk8nmb4s",
       "file": "z_extras_3.png",
+      "title": "Feature collage with monthly results chart",
+      "description": "Composite showing ticker chips, a stacked monthly document chart with trend line and a watchlist symbol table.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1374,6 +1568,8 @@
     {
       "id": "69we1nbf",
       "file": "z_extras_471x0w.jpg",
+      "title": "Phone promo with highlighted research report",
+      "description": "Dark app store slide headlined about diving into research, over a phone showing a report with yellow highlights.",
       "tags": [
         "Browse & Discover",
         "Text Field"
@@ -1383,6 +1579,8 @@
     {
       "id": "q54zyg83",
       "file": "z_extras_690x0w (1).jpg",
+      "title": "Phone promo for advanced search filters",
+      "description": "App store slide with a phone search sheet showing source and region checkboxes.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -1395,6 +1593,8 @@
     {
       "id": "nsmfvezp",
       "file": "z_extras_690x0w (2).jpg",
+      "title": "Angled phone mockup of mobile search results",
+      "description": "Tilted phone showing a scrollable result list with relevance bars, share and download icons and a sort link.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1409,6 +1609,8 @@
     {
       "id": "sym5sab2",
       "file": "z_extras_690x0w (3).jpg",
+      "title": "Mobile promo hero with tilted results list",
+      "description": "App store slide with logo and an on-the-go headline beside an angled phone listing documents and a search bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1422,6 +1624,8 @@
     {
       "id": "31awq0q4",
       "file": "z_extras_690x0w.jpg",
+      "title": "Phone promo with swipeable keyword hits",
+      "description": "App store slide of a mobile report reader with highlighted passage and a bottom carousel of keyword hit cards.",
       "tags": [
         "Browse & Discover",
         "Text Field"
@@ -1431,6 +1635,8 @@
     {
       "id": "dmzrtep1",
       "file": "z_extras_939x0w (1).jpg",
+      "title": "Tablet promo with keyword hit carousel",
+      "description": "Tablet report reader with a highlighted paragraph and horizontal keyword hit cards along the bottom.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1444,6 +1650,8 @@
     {
       "id": "6cetcnbz",
       "file": "z_extras_939x0w (2).jpg",
+      "title": "Tablet promo for advanced search filters",
+      "description": "Tablet search sheet with source and region checklists and recent or saved tabs on the right.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -1458,6 +1666,8 @@
     {
       "id": "wcxdxr53",
       "file": "z_extras_939x0w (3).jpg",
+      "title": "Tilted tablet showing search result scores",
+      "description": "Angled tablet crop of result rows with relevance bars and download status icons, on a dark background.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1471,6 +1681,8 @@
     {
       "id": "pmaj5tnx",
       "file": "z_extras_939x0w (4).jpg",
+      "title": "Tablet promo hero with document list",
+      "description": "Dark slide with the on-the-go headline and an angled tablet listing dated documents with sources.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1484,6 +1696,8 @@
     {
       "id": "b3x0gdet",
       "file": "z_extras_939x0w.jpg",
+      "title": "Tablet promo of full research report",
+      "description": "Dive into research slide showing a tablet with a long report and highlighted summary paragraph.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -1493,6 +1707,8 @@
     {
       "id": "0hk28244",
       "file": "z_extras_AS-RSS-how-to-4x.gif",
+      "title": "How-to cover for adding RSS feeds",
+      "description": "Blue tutorial title card beside a cropped source filter with a magnified circle on the RSS feeds checkbox.",
       "tags": [
         "Browse & Discover",
         "Checkbox",
@@ -1506,6 +1722,8 @@
     {
       "id": "h13zjfqm",
       "file": "z_extras_AS-Sentiment-LP-v2.png",
+      "title": "Laptop hero with sentiment-highlighted transcript",
+      "description": "Dark banner with a laptop showing a transcript shaded green and red beside result and trend panels.",
       "tags": [
         "Dashboard",
         "Card",
@@ -1520,6 +1738,8 @@
     {
       "id": "gdv2bdrg",
       "file": "z_extras_Alpha-sense-Mactro-Trends-image-2.png",
+      "title": "Zoomed sentiment highlighting in transcript text",
+      "description": "Large callout of transcript sentences shaded light and dark green for positive statements, on blue.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -1529,6 +1749,8 @@
     {
       "id": "a1zhzxtv",
       "file": "z_extras_Brexit-Sentiment-Analysis-1.png",
+      "title": "Promo of sentiment scores in result list",
+      "description": "Blue graphic with a result table showing green and red score changes and a crop of a transcript search with trend chart.",
       "tags": [
         "Browse & Discover",
         "Dashboard",
@@ -1545,6 +1767,8 @@
     {
       "id": "0wz5ptck",
       "file": "z_extras_Jan-Sentiment-Blog-New-4.png",
+      "title": "Sentiment trend cards across several banks",
+      "description": "Five side-by-side panels with overall score, change from previous quarter and a trend line for each company.",
       "tags": [
         "Dashboard",
         "Card",
@@ -1557,6 +1781,8 @@
     {
       "id": "zb4010px",
       "file": "z_extras_NB-Step-02-1.png",
+      "title": "Tutorial slide for opening split notes view",
+      "description": "Blue instruction card with a magnified Your Notes button cropped from the document toolbar.",
       "tags": [
         "Note Detail",
         "Button",
@@ -1568,6 +1794,8 @@
     {
       "id": "dd4a3k6e",
       "file": "z_extras_NB-Step-03.png",
+      "title": "Tutorial slide for adding snippets to notes",
+      "description": "Blue instruction card beside a keyword hits panel with an Add to Open Note button on a highlighted passage.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1580,6 +1808,8 @@
     {
       "id": "p8twgg5c",
       "file": "z_extras_Notebook-blog-cover.png",
+      "title": "Notes editor promo with magnified rail icon",
+      "description": "Blue graphic with a cropped notes list and rich text editor, a circle enlarging the notes icon and note titles.",
       "tags": [
         "Home",
         "Search Bar",
@@ -1594,6 +1824,8 @@
     {
       "id": "3h0b7bk3",
       "file": "z_extras_RSS-Blog-Cover.png",
+      "title": "Add custom RSS feed dialog promo",
+      "description": "Blue composite of a URL and category dialog beside the source filter, with the Add Feed button magnified.",
       "tags": [
         "Add & Create",
         "Button",
@@ -1607,6 +1839,8 @@
     {
       "id": "bfb83wm0",
       "file": "z_extras_Sentiment-Analysis-Healthcare-Macro.png",
+      "title": "Promo crop of trend chart and scores",
+      "description": "Blue graphic overlaying a monthly transcript chart card on an enlarged list of tickers with score changes.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1621,6 +1855,8 @@
     {
       "id": "tfd7qxyz",
       "file": "z_extras_Sentiment-Jan-Sell-Side-2-1.png",
+      "title": "Earnings call with sentiment shading on",
+      "description": "Transcript document with green and red highlighted phrases and a Hide Sentiment button in the reader toolbar.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -1635,6 +1871,8 @@
     {
       "id": "zsjt4evm",
       "file": "z_extras_Sentiment-Sell-Side-1-1.png",
+      "title": "Investor day question transcript with sentiment",
+      "description": "Question and answer transcript with positive sentences in green and negative ones in red, Hide Sentiment active.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -1648,6 +1886,8 @@
     {
       "id": "aq28krwp",
       "file": "z_extras_background@2x.jpg",
+      "title": "Two angled phones showing mobile app",
+      "description": "Product render of stacked phones, one with search results and one with a highlighted document, on white.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1662,6 +1902,8 @@
     {
       "id": "6a9rqp38",
       "file": "z_extras_blackline1.png",
+      "title": "Filing redline comparison side by side",
+      "description": "Blackline view of an annual report against the prior one, with numbered additions in green, deletions in red and a legend.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -1671,6 +1913,8 @@
     {
       "id": "gvffsw7k",
       "file": "z_extras_blackline2.png",
+      "title": "Redline view with large deleted passages",
+      "description": "Two-column filing comparison scrolled to a long removed section in red and underlined text with highlighted terms.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -1680,6 +1924,8 @@
     {
       "id": "q60js9rz",
       "file": "z_extras_candied fruit.png",
+      "title": "Real-time alert named and ready to create",
+      "description": "Create alert dialog with a typed name, real time schedule and delivery note, over a dimmed annual report search.",
       "tags": [
         "Action Option",
         "Button",
@@ -1692,6 +1938,8 @@
     {
       "id": "cdg1xj3c",
       "file": "z_extras_corporates.png",
+      "title": "Feature collage with source counts",
+      "description": "Composite of a company score table, a small document count card and highlighted keyword hit snippets.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1704,6 +1952,8 @@
     {
       "id": "kfshf399",
       "file": "z_extras_financials.png",
+      "title": "Feature collage with search bars and chart",
+      "description": "Composite stacking a three-ticker search bar, a dark monthly results chart and a second keyword search bar.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -1716,6 +1966,8 @@
     {
       "id": "fvmmzfjc",
       "file": "z_extras_hero (1).png",
+      "title": "Desktop render showing company financials page",
+      "description": "All-in-one computer mockup with keyboard and mouse displaying a company profile with financial tables.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1730,6 +1982,8 @@
     {
       "id": "5kmvwkw9",
       "file": "z_extras_hero.png",
+      "title": "Desktop render showing report with charts",
+      "description": "Angled computer mockup displaying search results, keyword hits and a research report with four charts.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1744,6 +1998,8 @@
     {
       "id": "5ybz9r2r",
       "file": "z_extras_screen@2x (1).png",
+      "title": "Device frame hero with quarterly filing search",
+      "description": "Cropped device showing a keyword and ticker search, results chart, highlighted hits and a regulatory filing cover page.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -1758,6 +2014,8 @@
     {
       "id": "6cstwcfv",
       "file": "z_extras_screen@2x.png",
+      "title": "Device frame hero with research exhibits",
+      "description": "Cropped device with result list, keyword hits and a report page showing two revenue and subscriber charts.",
       "tags": [
         "Dashboard",
         "Table",
@@ -1772,6 +2030,8 @@
     {
       "id": "dgymscg4",
       "file": "z_extras_sentiment-Jan-sell-side-3.png",
+      "title": "Sentiment trend widget with point tooltip",
+      "description": "Close-up dark card with overall score, quarter change, a net sentiment line chart and a dated hover tooltip.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -1784,6 +2044,8 @@
     {
       "id": "dxdrpssm",
       "file": "z_extras_sentiment-features.png",
+      "title": "Collage of sentiment search features",
+      "description": "Composite of a ticker search, highlighted negative and positive text, a score change table and a sentiment trend card.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1795,6 +2057,8 @@
     {
       "id": "2cf93sg3",
       "file": "z_extras_sentiment-jan-sell-side-4.png",
+      "title": "Earnings calls sorted by sentiment change",
+      "description": "Zoomed result table of transcripts with score and percent change columns in red and green, first row selected.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -1808,6 +2072,8 @@
     {
       "id": "x7yz7rj9",
       "file": "z_extras_sentiment-stock-price-hooker-furniture-1.png",
+      "title": "Stock drop matched to negative sentiment",
+      "description": "Blue composite of a falling stock price card, a sentiment trend panel with tooltip and red-highlighted transcript text.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -1817,6 +2083,8 @@
     {
       "id": "013ba7ff",
       "file": "z_extras_sentiment-stock-price-progress-software.png",
+      "title": "Stock rise matched to positive sentiment",
+      "description": "Composite of a rising price chart, sentiment panel showing improvement and green-highlighted earnings remarks.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -1829,6 +2097,8 @@
     {
       "id": "3vf75qqv",
       "file": "z_extras_sentiment-stock-price-roku.png",
+      "title": "Streaming company price and upbeat sentiment",
+      "description": "Composite for a streaming stock showing a climbing chart, a positive score change card and green transcript highlights.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -1840,6 +2110,8 @@
     {
       "id": "42cjbtyz",
       "file": "z_extras_sentiment-stock-price-victrex.png",
+      "title": "Price decline alongside sharply negative score",
+      "description": "Composite with a dropping price chart, a large negative score change and red-shaded transcript passages.",
       "tags": [
         "Article Detail",
         "Text Field"

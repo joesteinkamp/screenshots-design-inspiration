@@ -15,6 +15,8 @@
     {
       "id": "w0wrgrc1",
       "file": "Screen Shot 2021-09-23 at 9.19.13 AM.png",
+      "title": "Terms of service acceptance page",
+      "description": "Two-column legal page with audience headings beside linked terms, a yes or no toggle and an Accept button, with footer links.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -27,6 +29,8 @@
     {
       "id": "mqvt3h14",
       "file": "Screen Shot 2021-09-23 at 9.19.19 AM.png",
+      "title": "Cloud apps dashboard empty state",
+      "description": "Developer platform home with no apps yet: a panel with Create new app button and a language guide dropdown, plus account switcher and New menu.",
       "tags": [
         "Signup",
         "Button",
@@ -39,6 +43,8 @@
     {
       "id": "5w124692",
       "file": "Screen Shot 2021-09-23 at 9.19.28 AM.png",
+      "title": "Account switcher dropdown with team prompt",
+      "description": "Open personal and teams menu with a card encouraging creation of a first team, over the empty apps dashboard.",
       "tags": [
         "Account Setup",
         "Button",
@@ -51,6 +57,8 @@
     {
       "id": "7x7h3q5a",
       "file": "Screen Shot 2021-09-23 at 9.19.38 AM.png",
+      "title": "App launcher menu over empty dashboard",
+      "description": "Grid-icon menu open at top right listing dashboard, data, clips, elements, documentation and support links.",
       "tags": [
         "Dashboard",
         "Button",
@@ -63,6 +71,8 @@
     {
       "id": "hyegdexm",
       "file": "Screen Shot 2021-09-23 at 9.19.47 AM.png",
+      "title": "Create new app form",
+      "description": "Centered short form with app name field, region select with flag, add to pipeline button and Create app button.",
       "tags": [
         "Signup",
         "Button",
@@ -75,6 +85,8 @@
     {
       "id": "w6srj65p",
       "file": "screencapture-dashboard-heroku-apps-sg-jira-comments-settings-2019-05-02-11_31_04.png",
+      "title": "Delete app confirmation modal requiring name",
+      "description": "Destructive dialog asking the user to type the app name before the delete button enables, over a dimmed app settings page.",
       "tags": [
         "Delete",
         "Dialog",

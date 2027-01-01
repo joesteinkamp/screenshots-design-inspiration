@@ -16,6 +16,8 @@
     {
       "id": "jtaybgg9",
       "file": "Screenshot 2026-07-10 at 9.00.12 PM.png",
+      "title": "Desktop onboarding welcome splash screen",
+      "description": "Dark macOS setup window with a centred logo, beta badge, tagline, terms note, an option to bring existing data and a Get Started button.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -28,6 +30,8 @@
     {
       "id": "rxa1zjmv",
       "file": "Screenshot 2026-07-10 at 9.00.24 PM.png",
+      "title": "Onboarding core features grid with emoji picker preview",
+      "description": "Dark onboarding step with text on the left and feature tiles on the right, one tile playing a preview of the emoji and symbol grid.",
       "tags": [
         "Home",
         "Dark Mode",
@@ -43,6 +47,8 @@
     {
       "id": "py267c68",
       "file": "Screenshot 2026-07-10 at 9.00.29 PM.png",
+      "title": "Onboarding core features tile grid",
+      "description": "Dark onboarding step with a heading and Open Manual button beside tiles for app launcher, file search, calculator, clipboard, snippets and emoji.",
       "tags": [
         "Home",
         "Action Option",
@@ -55,6 +61,8 @@
     {
       "id": "c6p1vt6s",
       "file": "Screenshot 2026-07-10 at 9.00.38 PM.png",
+      "title": "Onboarding AI features with enable toggle",
+      "description": "Dark setup step pairing an Enable AI switch and privacy pills with preview tiles for quick AI, agents, chat, memory and commands.",
       "tags": [
         "Home",
         "Action Option",
@@ -70,6 +78,8 @@
     {
       "id": "fp9txvc7",
       "file": "Screenshot 2026-07-10 at 9.00.49 PM.png",
+      "title": "Onboarding step to install first extensions",
+      "description": "Dark setup step with extension cards carrying download icons, a thousands-more tile of app logos, and Skip for now and Install All actions.",
       "tags": [
         "Home",
         "Button",
@@ -82,6 +92,8 @@
     {
       "id": "xvbgpb25",
       "file": "Screenshot 2026-07-10 at 9.01.07 PM.png",
+      "title": "Onboarding system permissions checklist",
+      "description": "Dark setup step with rows for open at login, accessibility, files and calendar access, each with a toggle or Grant Access button.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -97,6 +109,8 @@
     {
       "id": "1p6zmn6e",
       "file": "Screenshot 2026-07-10 at 9.01.33 PM.png",
+      "title": "Onboarding newsletter and community links",
+      "description": "Dark setup step with an email sign-up field above rows to join Slack, follow on X and subscribe on YouTube, each with a button.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -109,6 +123,8 @@
     {
       "id": "j86gj666",
       "file": "Screenshot 2026-07-10 at 9.01.37 PM.png",
+      "title": "Onboarding hotkey recording step",
+      "description": "Final dark setup step showing an option key and an empty key slot, with buttons to replace Spotlight or record a new hotkey.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -121,6 +137,8 @@
     {
       "id": "rt6krw2x",
       "file": "Screenshot 2026-07-10 at 9.01.45 PM.png",
+      "title": "Command palette with suggestions list",
+      "description": "Light launcher window with a search field, Suggestions and Commands rows with app icons, and a floating bar for open command and actions.",
       "tags": [
         "Account Setup",
         "Guided Tour & Tutorial",

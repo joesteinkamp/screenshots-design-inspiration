@@ -15,6 +15,8 @@
     {
       "id": "01sxdfna",
       "file": "Screenshot 2024-03-27 at 3.35.11 PM.png",
+      "title": "Investing signup step, no choices yet",
+      "description": "Gradient-blurred onboarding card with first name field, usage option chips and a disabled next button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -27,6 +29,8 @@
     {
       "id": "tgm6y4fa",
       "file": "Screenshot 2024-03-27 at 3.35.25 PM.png",
+      "title": "Investing signup with usage chips selected",
+      "description": "Same card with a name entered, three black selected chips and the next button enabled.",
       "tags": [
         "Signup",
         "Button",
@@ -38,6 +42,8 @@
     {
       "id": "86e9e86b",
       "file": "Screenshot 2024-03-27 at 3.35.50 PM.png",
+      "title": "AI assistant personality setup with preview",
+      "description": "Split card with persona, answer length and thinking options beside a sample chat answer.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -52,6 +58,8 @@
     {
       "id": "60jwnm79",
       "file": "Screenshot 2024-03-27 at 3.35.58 PM.png",
+      "title": "Empty stock watchlist picker",
+      "description": "Onboarding card with three blank slots, search field and a grid of ticker logo tiles.",
       "tags": [
         "Account Setup",
         "Button",
@@ -65,6 +73,8 @@
     {
       "id": "pvza7dds",
       "file": "Screenshot 2024-03-27 at 3.36.11 PM.png",
+      "title": "Stock watchlist with three picks",
+      "description": "Selected tickers fill the logo slots and turn their tiles black; next button enabled.",
       "tags": [
         "Account Setup",
         "Button",
@@ -78,6 +88,8 @@
     {
       "id": "7148v9sw",
       "file": "Screenshot 2024-03-27 at 3.36.16 PM.png",
+      "title": "Referral source step before finishing setup",
+      "description": "Final onboarding card with channel buttons and a disabled finish button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -89,6 +101,8 @@
     {
       "id": "7st318f3",
       "file": "Screenshot 2024-03-27 at 3.36.23 PM.png",
+      "title": "Investing chat home with starter prompts",
+      "description": "Large greeting, coach tooltip, four suggested question cards, topic chips and an ask box over a soft gradient.",
       "tags": [
         "Home",
         "Button",
@@ -103,6 +117,8 @@
     {
       "id": "51h8zsrf",
       "file": "Screenshot 2024-03-27 at 3.37.16 PM.png",
+      "title": "Assistant building a research plan",
+      "description": "Chat panel with the user's question, a working status pill and Stop Thinking button.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -115,6 +131,8 @@
     {
       "id": "awp6ajzj",
       "file": "Screenshot 2024-03-27 at 3.50.39 PM.png",
+      "title": "Finished stock comparison research answer",
+      "description": "Long bulleted response with outlook and comparison sections above the input, with chat history at left.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -126,6 +144,8 @@
     {
       "id": "zwfd1exy",
       "file": "Screenshot 2024-03-27 at 3.50.56 PM.png",
+      "title": "Answer feedback and follow-up suggestions",
+      "description": "End of a response with good, okay, bad rating, share icons and three suggested next questions.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -140,6 +160,8 @@
     {
       "id": "2vj8wd1s",
       "file": "Screenshot 2024-03-27 at 3.56.02 PM.png",
+      "title": "Follow-up answer on expansion plans",
+      "description": "Second research reply with factories, markets and challenges sections and a rating row.",
       "tags": [
         "Chat Detail",
         "Text Field",

@@ -15,6 +15,8 @@
     {
       "id": "0avcmd72",
       "file": "23845da0-9e43-4ef3-818f-c97886d88ae5.jpeg",
+      "title": "Publishing dashboard with revenue and member stats",
+      "description": "Admin home with left sidebar, monthly recurring revenue chart with tooltip, member sparklines, getting-started cards and activity feed.",
       "tags": [
         "Dashboard",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "sq48j59n",
       "file": "30969026-ac12-4606-ae89-7b7aeb122bba.jpeg",
+      "title": "Post preview with publish and email options",
+      "description": "Promo view of email and mobile previews of an article, with a publish popover for scheduling and choosing recipients, on pink.",
       "tags": [
         "Article Detail",
         "Button",
@@ -43,6 +47,8 @@
     {
       "id": "320eftkr",
       "file": "4ac17491-889d-4bea-928f-9c82ac7e89e1.jpeg",
+      "title": "Collage of publication theme designs",
+      "description": "Dark background gallery of several blog and newsletter theme homepages with hero images and subscribe fields.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -57,6 +63,8 @@
     {
       "id": "nnzgzdfp",
       "file": "7faf1fd4-c6e8-4471-bafb-c550c4f7d011.jpeg",
+      "title": "Blog theme homepage with newsletter email",
+      "description": "Publication homepage with subscribe field, featured and latest articles, overlapped by the emailed version of a post.",
       "tags": [
         "Home",
         "Avatar",
@@ -71,6 +79,8 @@
     {
       "id": "0aytqyvc",
       "file": "Tiers-Screenshot@2x-3.png",
+      "title": "Membership signup with three pricing tiers",
+      "description": "Signup card with name and email fields, monthly or yearly toggle and three selectable plan columns, the first chosen.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -82,6 +92,8 @@
     {
       "id": "a1bmevar",
       "file": "b45b8ad3-e56d-4843-a2d4-4c8863e24ae2.jpeg",
+      "title": "Post editor with insert block menu",
+      "description": "Distraction-free writing view with headline, body and image, and a plus-button menu of content card types.",
       "tags": [
         "Article Detail",
         "Button",
@@ -95,6 +107,8 @@
     {
       "id": "e22gnd3p",
       "file": "b4c25c5a-4694-4cc2-819e-8fac6ddbf056.jpeg",
+      "title": "Member list with detail card overlay",
+      "description": "Members table with open rates and locations, overlapped by one member's profile card showing email stats and activity.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -109,6 +123,8 @@
     {
       "id": "7g3fhb19",
       "file": "bea58519-6fdc-4c55-ba97-9db50a88db92.jpeg",
+      "title": "Dark mode posts list with delivery stats",
+      "description": "Framed dark admin list of posts with sends, open rates, status pills and filter menus, with a paid members tooltip.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -123,6 +139,8 @@
     {
       "id": "3zp91asy",
       "file": "email-design-new.png",
+      "title": "Email newsletter design settings with preview",
+      "description": "Modal with header image, toggles, font selects and footer text on the left and a live email preview on the right.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -137,6 +155,8 @@
     {
       "id": "3pcv4xfz",
       "file": "email-without-publishing.png",
+      "title": "Send email popover on promo post",
+      "description": "Editor for a discount announcement with a merge tag and a panel for sending now or later and toggling recipient groups.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -150,6 +170,8 @@
     {
       "id": "40be2dxa",
       "file": "filtering-members.png",
+      "title": "Member filter builder popover",
+      "description": "Members list with an open filter panel of three field, operator and value rows, Add filter, Reset all and Apply.",
       "tags": [
         "Filter & Sort",
         "Dropdown Menu",
@@ -162,6 +184,8 @@
     {
       "id": "96ykcca3",
       "file": "home-screenshot_hub16a8f8cd368011dde6bde1c63bdcb1f_730392_2400x0_resize_box_2.png",
+      "title": "Publishing dashboard in dark mode",
+      "description": "Dark admin home with recurring revenue chart, member sparklines, quick action cards, top members and activity feed.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -176,6 +200,8 @@
     {
       "id": "batnyr0d",
       "file": "post-list-3000.png",
+      "title": "Posts table in dark mode, full window",
+      "description": "Edge-to-edge dark posts list with sidebar, filter dropdowns, send and open columns and scheduled, draft and published pills.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -190,6 +216,8 @@
     {
       "id": "v7sm8ev9",
       "file": "private-communities.png",
+      "title": "Invite-only membership setting with portal preview",
+      "description": "Settings page with portal customization and subscription access select, next to the resulting popup saying the site is invite-only.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -203,6 +231,8 @@
     {
       "id": "kemx3bqh",
       "file": "segmented-email.png",
+      "title": "Publish panel targeting member segments",
+      "description": "Close-up of the publish popover with schedule options, recipient toggles and removable segment tags.",
       "tags": [
         "Publish",
         "Button",

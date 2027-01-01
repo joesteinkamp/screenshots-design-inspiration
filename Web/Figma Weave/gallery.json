@@ -17,6 +17,8 @@
     {
       "id": "y54dfqs8",
       "file": "Screenshot 2026-08-26 at 7.31.31 AM.png",
+      "title": "Dark workspace home with no files",
+      "description": "Sidebar and workflow template thumbnails above a nothing here yet message with a Create New File button.",
       "tags": [
         "Home",
         "Empty State",
@@ -36,6 +38,8 @@
     {
       "id": "n4xvgy09",
       "file": "Screenshot 2026-08-26 at 7.32.00 AM.png",
+      "title": "Read-only node workflow overview",
+      "description": "Dark canvas of connected prompt, image and video nodes with a banner offering to duplicate to own files.",
       "tags": [
         "Canvas",
         "Feature Info",
@@ -52,6 +56,8 @@
     {
       "id": "4bye3psc",
       "file": "Screenshot 2026-08-26 at 7.32.37 AM.png",
+      "title": "Zoomed prompt and image model nodes",
+      "description": "Close-up of read-only workflow showing prompt text cards wired to image generation and 3D nodes.",
       "tags": [
         "Canvas",
         "Editable Text",
@@ -67,6 +73,8 @@
     {
       "id": "pst9prec",
       "file": "Screenshot 2026-08-26 at 7.33.17 AM.png",
+      "title": "Audio feature coach mark on canvas",
+      "description": "Editable node graph with left icon rail and a white popover announcing audio generation with Try it out.",
       "tags": [
         "Canvas",
         "Feature Info",
@@ -83,6 +91,8 @@
     {
       "id": "qqrvnhe5",
       "file": "Screenshot 2026-08-26 at 7.33.49 AM.png",
+      "title": "Node search and quick access panel",
+      "description": "Side panel with search, input-to-output filter and tiles for prompt, import, export and models beside the graph.",
       "tags": [
         "Search",
         "Browse & Discover",
@@ -100,6 +110,8 @@
     {
       "id": "gfr3d028",
       "file": "Screenshot 2026-08-26 at 7.33.54 AM.png",
+      "title": "Quick access panel from history tab",
+      "description": "Panel with quick access tiles and shared library note, history icon highlighted, next to the node graph.",
       "tags": [
         "Timeline & History",
         "Browse & Discover",
@@ -117,6 +129,8 @@
     {
       "id": "gv8xw0hv",
       "file": "Screenshot 2026-08-26 at 7.34.14 AM.png",
+      "title": "Saved library and toolbox panel",
+      "description": "Side panel with empty shared library message above editing tool tiles such as crop and compositor.",
       "tags": [
         "Browse & Discover",
         "Side Navigation",
@@ -133,6 +147,8 @@
     {
       "id": "nzbz8cb4",
       "file": "Screenshot 2026-08-26 at 7.34.32 AM.png",
+      "title": "Editing toolbox tile panel",
+      "description": "Two-column grid of editing tools including levels, blur, channels and video to GIF beside the canvas.",
       "tags": [
         "Browse & Discover",
         "Tile",
@@ -148,6 +164,8 @@
     {
       "id": "frkfhgf7",
       "file": "Screenshot 2026-08-26 at 7.34.47 AM.png",
+      "title": "Image generation model picker panel",
+      "description": "Left panel of logo tiles for text-to-image models next to the node workflow.",
       "tags": [
         "Browse & Discover",
         "Tile",
@@ -164,6 +182,8 @@
     {
       "id": "fbwcwjsz",
       "file": "Screenshot 2026-08-26 at 7.35.03 AM.png",
+      "title": "Video model picker with new badges",
+      "description": "Left panel listing video generation models as tiles, some marked new, beside the graph.",
       "tags": [
         "Browse & Discover",
         "Tile",
@@ -180,6 +200,8 @@
     {
       "id": "6nfghra4",
       "file": "Screenshot 2026-08-26 at 7.35.41 AM.png",
+      "title": "3D model picker panel",
+      "description": "Tiles of 3D generation and texture models in a side panel next to the workflow canvas.",
       "tags": [
         "Browse & Discover",
         "Tile",
@@ -196,6 +218,8 @@
     {
       "id": "36ebmgtv",
       "file": "Screenshot 2026-08-26 at 7.35.59 AM.png",
+      "title": "Audio model picker by category",
+      "description": "Side panel grouping models into music, voiceover, sound effects and voice cloning.",
       "tags": [
         "Browse & Discover",
         "Tile",
@@ -212,6 +236,8 @@
     {
       "id": "xv1yaj79",
       "file": "Screenshot 2026-08-26 at 7.36.05 AM.png",
+      "title": "Community models panel",
+      "description": "Grid of text-labelled community model tiles for upscaling, control and video in the left panel.",
       "tags": [
         "Browse & Discover",
         "Tile",
@@ -227,6 +253,8 @@
     {
       "id": "4qe6g0qz",
       "file": "Screenshot 2026-08-26 at 7.36.16 AM.png",
+      "title": "Generated assets gallery panel",
+      "description": "Two-column thumbnails of generated images in the left panel, one broken, beside the node graph.",
       "tags": [
         "Browse & Discover",
         "Gallery",

@@ -15,6 +15,8 @@
     {
       "id": "mtpcsh2y",
       "file": "Screenshot 2025-09-12 at 9.00.24 AM.png",
+      "title": "Workflow builder canvas with branching steps",
+      "description": "Node-based workflow editor with left sidebar: file upload and selection steps feed a conditional that splits into buyer and supplier prompt and response branches.",
       "tags": [
         "Home",
         "Accordion",
@@ -29,6 +31,8 @@
     {
       "id": "1b4zcvg4",
       "file": "Screenshot 2025-09-12 at 9.00.37 AM.png",
+      "title": "Empty workflow builder canvas",
+      "description": "New unpublished workflow with a blank dotted canvas, a single Add step button, left sidebar with a feature announcement card and disabled Test and Publish.",
       "tags": [
         "Home",
         "Accordion",
@@ -43,6 +47,8 @@
     {
       "id": "ae0p89ay",
       "file": "Screenshot 2025-09-12 at 9.00.52 AM.png",
+      "title": "Edit workflow details modal with warning",
+      "description": "Dialog with a yellow confidentiality warning above fields for workflow name, practice area tags and description, with the name being typed.",
       "tags": [
         "Edit",
         "Settings & Preferences",
@@ -57,6 +63,8 @@
     {
       "id": "b1zpg0zg",
       "file": "Screenshot 2025-09-12 at 9.01.04 AM.png",
+      "title": "Practice area tag dropdown in workflow form",
+      "description": "Zoomed workflow details form with a dropdown open under the tag field, listing practice areas to add beside the selected one.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -68,6 +76,8 @@
     {
       "id": "g92ffg4a",
       "file": "Screenshot 2025-09-12 at 9.01.21 AM.png",
+      "title": "Completed workflow description before saving",
+      "description": "Workflow details dialog filled with two practice area tags and a description with character count, an empty notes box, and Cancel and Save buttons.",
       "tags": [
         "Add & Create",
         "Text Field",
@@ -79,6 +89,8 @@
     {
       "id": "4rbqn7gr",
       "file": "Screenshot 2025-09-12 at 9.01.31 AM.png",
+      "title": "Add step menu of workflow block types",
+      "description": "Popover above an Add step button grouping blocks into user input, AI action, logic and output, with AI, logic and output options greyed out.",
       "tags": [
         "Action Option",
         "Dropdown Menu",
@@ -90,6 +102,8 @@
     {
       "id": "vp18xgm3",
       "file": "Screenshot 2025-09-12 at 9.01.39 AM.png",
+      "title": "Solid near-black image with no interface",
+      "description": "A uniform near-black image with no visible text, controls or interface elements.",
       "tags": [
         "Dark Mode",
         "Sidebar Navigation",
@@ -102,6 +116,8 @@
     {
       "id": "e2sppvxc",
       "file": "Screenshot 2025-09-12 at 9.01.55 AM.png",
+      "title": "File upload step settings panel",
+      "description": "Right panel configuring an upload block with an empty focused message field, number of files and accepted file type checkboxes, next to the canvas.",
       "tags": [
         "Edit",
         "Button",
@@ -114,6 +130,8 @@
     {
       "id": "3pv0r907",
       "file": "Screenshot 2025-09-12 at 9.02.04 AM.png",
+      "title": "Accepted file type checkboxes in upload settings",
+      "description": "Upload block settings with the Documents group expanded and checked, listing individual formats, above other collapsed file type groups.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -126,6 +144,8 @@
     {
       "id": "beej2nw1",
       "file": "Screenshot 2025-09-12 at 9.02.16 AM.png",
+      "title": "Workflow draft with unsaved changes banner",
+      "description": "Canvas holding one selected file upload block and Add step button, under a bar warning of unsaved changes with Revert and Save Changes.",
       "tags": [
         "Canvas",
         "Button",
@@ -139,6 +159,8 @@
     {
       "id": "c1kxr01m",
       "file": "Screenshot 2025-09-12 at 9.02.35 AM.png",
+      "title": "Selection list step question configuration",
+      "description": "Right panel for a selection list block with a typed question, an empty list name field and an Add option button, beside the canvas.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -151,6 +173,8 @@
     {
       "id": "qrgp76f3",
       "file": "Screenshot 2025-09-12 at 9.02.45 AM.png",
+      "title": "Conditional block with two empty branches",
+      "description": "Zoomed canvas where upload and selection steps lead to a conditional with two unnamed condition branches, each ending in Add step.",
       "tags": [
         "Canvas",
         "Button",
@@ -164,6 +188,8 @@
     {
       "id": "cayvnzbd",
       "file": "Screenshot 2025-09-12 at 9.03.06 AM.png",
+      "title": "Condition value picker with search",
+      "description": "Conditional settings panel with variable and value selects, and an open dropdown with search, checkboxes and Clear all for choosing the matching value.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -177,6 +203,8 @@
     {
       "id": "0trzr1d0",
       "file": "Screenshot 2025-09-12 at 9.03.15 AM.png",
+      "title": "Add step menu with prompt tooltip",
+      "description": "Block menu under a branch with the AI Prompt option hovered and a dark tooltip explaining it, beside the sidebar and canvas.",
       "tags": [
         "Home",
         "Button",
@@ -190,6 +218,8 @@
     {
       "id": "13kvrp3g",
       "file": "Screenshot 2025-09-12 at 9.03.25 AM.png",
+      "title": "Prompt block editor while typing instructions",
+      "description": "Right panel with a partly typed prompt, character count, context add button and model select, next to the branching canvas showing an error marker.",
       "tags": [
         "Home",
         "File Upload",
@@ -201,6 +231,8 @@
     {
       "id": "6kav8ekz",
       "file": "Screenshot 2025-09-12 at 9.03.35 AM.png",
+      "title": "AI model selector dropdown in prompt settings",
+      "description": "Open model menu listing an Auto recommended choice and three named models with use-case notes, over the prompt configuration panel.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -214,6 +246,8 @@
     {
       "id": "28610ds1",
       "file": "Screenshot 2025-09-12 at 9.04.11 AM.png",
+      "title": "Finished prompt with document context variable",
+      "description": "Prompt panel with a long completed instruction, the uploaded file variable attached as context, Auto model and a default output label.",
       "tags": [
         "Other Content",
         "Text Field",
@@ -224,6 +258,8 @@
     {
       "id": "66gcmdck",
       "file": "Screenshot 2025-09-12 at 9.04.25 AM.png",
+      "title": "New prompt block on buyer branch",
+      "description": "Zoomed canvas with a selected AI prompt block added under one conditional branch, its output label and an Add step button below.",
       "tags": [
         "Canvas",
         "Card",
@@ -238,6 +274,8 @@
     {
       "id": "2dbgjdzz",
       "file": "Screenshot 2025-09-12 at 9.04.44 AM.png",
+      "title": "Naming output of supplier branch prompt",
+      "description": "Supplier-side prompt block selected on the canvas while the right panel shows its instruction, context, model and a custom output label.",
       "tags": [
         "Home",
         "Text Field",
@@ -249,6 +287,8 @@
     {
       "id": "yt5pmktp",
       "file": "Screenshot 2025-09-12 at 9.04.53 AM.png",
+      "title": "Saving workflow with response block settings",
+      "description": "Full builder view of the completed two-branch flow with a response output panel open on the right and the cursor on Save Changes.",
       "tags": [
         "Home",
         "Button",
@@ -263,6 +303,8 @@
     {
       "id": "66wy4jmy",
       "file": "Screenshot 2025-09-12 at 9.05.12 AM.png",
+      "title": "Drag and drop file into workflow chat",
+      "description": "Assistant thread running a workflow, with a PDF being dragged onto a Drop to upload area in the bottom composer.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -277,6 +319,8 @@
     {
       "id": "84rn4wes",
       "file": "Screenshot 2025-09-12 at 9.05.23 AM.png",
+      "title": "Chat question answered from option list",
+      "description": "Workflow chat showing the uploaded PDF and a follow-up question, with a bottom card offering two selectable party options.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -288,6 +332,8 @@
     {
       "id": "t4en2zqh",
       "file": "Screenshot 2025-09-12 at 9.05.32 AM.png",
+      "title": "Contract red flag analysis with sources",
+      "description": "Completed workflow answer with headed findings and bulleted amendments, a numbered Sources card on the right, and Share and Export actions.",
       "tags": [
         "Home",
         "Accordion",
@@ -302,6 +348,8 @@
     {
       "id": "5awr7tx0",
       "file": "Screenshot 2025-09-12 at 9.05.42 AM.png",
+      "title": "Workflow run in working state",
+      "description": "Chat thread with uploaded PDF and chosen answer, followed by a Working status with an Assessing query progress step and spinner.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -313,6 +361,8 @@
     {
       "id": "sr4pnx4k",
       "file": "Screenshot 2025-09-12 at 9.05.51 AM.png",
+      "title": "Streaming legal analysis adding citations",
+      "description": "Long answer being generated with numbered sections, a skeleton Sources card loading on the right and a Cancel control in the composer.",
       "tags": [
         "Home",
         "Accordion",
@@ -327,6 +377,8 @@
     {
       "id": "rm3d4j4v",
       "file": "Screenshot 2025-09-12 at 9.06.11 AM.png",
+      "title": "Workflow access menu in builder header",
+      "description": "Zoomed builder with the Access button menu open, offering Manage build access and a disabled Manage run access.",
       "tags": [
         "Action Option",
         "Button",
@@ -339,6 +391,8 @@
     {
       "id": "q8c92551",
       "file": "Screenshot 2025-09-12 at 9.06.15 AM.png",
+      "title": "Manage build access modal with autocomplete",
+      "description": "Sharing dialog with a name typed into the access field, a suggestion dropdown, permission level select and a list of owner and editors.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -351,6 +405,8 @@
     {
       "id": "pmqktvcz",
       "file": "Screenshot 2025-09-12 at 9.06.27 AM.png",
+      "title": "Workflow published success modal",
+      "description": "Confirmation dialog with green check, an invite field for run access and a list of users with write or read permission.",
       "tags": [
         "Confirmation",
         "Button",
@@ -362,6 +418,8 @@
     {
       "id": "dqtmnbrd",
       "file": "Screenshot 2025-09-12 at 9.06.40 AM.png",
+      "title": "Workflow template library card grid",
+      "description": "Workflows gallery with filter tabs, output and practice area dropdowns, search, and a four-column grid of template cards showing step counts.",
       "tags": [
         "Browse & Discover",
         "Card",

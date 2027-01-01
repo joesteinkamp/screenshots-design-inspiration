@@ -13,6 +13,8 @@
     {
       "id": "7txz2pew",
       "file": "hmrc-all-facts-report_1.png",
+      "title": "Financial report editor with XBRL revisions",
+      "description": "Document editor with outline tree, statement of changes in equity table and a revisions panel with All Facts Report highlighted.",
       "tags": [
         "Dashboard",
         "Table",
@@ -27,6 +29,8 @@
     {
       "id": "j9j4k7vh",
       "file": "hmrc-reviewing-blacklines_3.png",
+      "title": "XBRL report generation in progress",
+      "description": "Browser window with the report cover page and a side panel showing a revision generating at 75 percent, highlighted.",
       "tags": [
         "Home",
         "Accordion",
@@ -41,6 +45,8 @@
     {
       "id": "ks9ttznj",
       "file": "workiva-automate-process-hero-en.png",
+      "title": "Linked figures from statement to summary",
+      "description": "Financial statement editor with green highlighted cells connected by lines to a floating year-to-date income table.",
       "tags": [
         "Code Editor",
         "Table",
@@ -55,6 +61,8 @@
     {
       "id": "1c3evw6j",
       "file": "workiva-internalauditmanagement-ss1-en.jpg",
+      "title": "Risk assessment sheet with comments",
+      "description": "Spreadsheet of risk statements with color-coded likelihood and impact dropdowns beside a comment thread.",
       "tags": [
         "Dashboard",
         "Table",
@@ -69,6 +77,8 @@
     {
       "id": "wg3gre2v",
       "file": "workiva-internalauditmanagement-ss4-en.jpg",
+      "title": "Audit testing checklist with attachments",
+      "description": "Three panes: audit outline, procedure rows with pass, fail or observation status, and a file attachment tree.",
       "tags": [
         "Kanban Board",
         "Accordion",
@@ -83,6 +93,8 @@
     {
       "id": "0wgvdat0",
       "file": "workiva-services-hero-en.png",
+      "title": "Report editor with support illustration",
+      "description": "Quarterly statement document with a locked section outline, question mark overlays on figures and a headset agent graphic.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -97,6 +109,8 @@
     {
       "id": "8q0hkdtr",
       "file": "workiva-statutory-reporting-hero-en.png",
+      "title": "Multilingual cash flow statement editor",
+      "description": "Document editor showing a cash flow table with section outline and a globe badge with country flags overlaid.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -111,6 +125,8 @@
     {
       "id": "xaqe5z2z",
       "file": "workiva-sustainabilityreporting-ss2-en.jpg",
+      "title": "Visual query builder with table joins",
+      "description": "Data query screen with parameter filters, left join relationship rows between fields and a side list of dimension and data tables.",
       "tags": [
         "Dashboard",
         "Accordion",

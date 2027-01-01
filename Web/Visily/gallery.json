@@ -13,6 +13,8 @@
     {
       "id": "50kkf2ys",
       "file": "Screenshot 2025-03-13 at 9.42.20 PM.png",
+      "title": "New workspace setup with use case choices",
+      "description": "Onboarding card with the workspace name on the left and stacked options for what the design tool will be used for.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -27,6 +29,8 @@
     {
       "id": "qs6pw8za",
       "file": "Screenshot 2025-03-13 at 9.42.30 PM.png",
+      "title": "Role selection onboarding question",
+      "description": "Centred card with a two-column grid of job role buttons and a step counter of two of four.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -38,6 +42,8 @@
     {
       "id": "495bee9k",
       "file": "Screenshot 2025-03-13 at 9.42.35 PM.png",
+      "title": "Company size onboarding question",
+      "description": "Card with employee count ranges in two columns, step three of four with arrows.",
       "tags": [
         "Guided Tour & Tutorial",
         "Segmented Control",
@@ -49,6 +55,8 @@
     {
       "id": "4akexfap",
       "file": "Screenshot 2025-03-13 at 9.42.38 PM.png",
+      "title": "Referral source onboarding question",
+      "description": "Final of four questions asking how you heard of the product, with channel buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -60,6 +68,8 @@
     {
       "id": "557afnz4",
       "file": "Screenshot 2025-03-13 at 9.42.43 PM.png",
+      "title": "Choose first task tile grid",
+      "description": "Start screen with large tiles for high or low fidelity UI and diagrams, and smaller generate and import tiles.",
       "tags": [
         "Guided Tour & Tutorial",
         "Card",
@@ -74,6 +84,8 @@
     {
       "id": "w0p679kd",
       "file": "Screenshot 2025-03-13 at 9.43.51 PM.png",
+      "title": "Template library intro modal",
+      "description": "Popup promoting web and mobile templates with a Got it button over the dimmed template browser.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -86,6 +98,8 @@
     {
       "id": "gamj3xs3",
       "file": "Screenshot 2025-03-13 at 9.43.58 PM.png",
+      "title": "App template gallery browser",
+      "description": "Modal with Screens, Apps, Flows and Diagrams tabs, search, web or mobile toggle and colourful template cards.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -100,6 +114,8 @@
     {
       "id": "8gxrywry",
       "file": "Screenshot 2025-03-13 at 9.45.40 PM.png",
+      "title": "Screen template selected in filtered gallery",
+      "description": "Search and filter screen templates with one ticked and an Add 1 template button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -114,6 +130,8 @@
     {
       "id": "hm6fg9tr",
       "file": "Screenshot 2025-03-13 at 9.45.50 PM.png",
+      "title": "Add menu tooltip in design editor",
+      "description": "Canvas editor with the Add menu open for wireframes and diagrams and a first coachmark beside it.",
       "tags": [
         "Home",
         "Accordion",
@@ -128,6 +146,8 @@
     {
       "id": "vet1zvdv",
       "file": "Screenshot 2025-03-13 at 9.45.53 PM.png",
+      "title": "UI library tooltip in design editor",
+      "description": "Second coachmark pointing at the elements panel of basic and smart components beside a canvas mockup.",
       "tags": [
         "Home",
         "Accordion",
@@ -142,6 +162,8 @@
     {
       "id": "jvt3dm08",
       "file": "Screenshot 2025-03-13 at 9.45.57 PM.png",
+      "title": "Canvas overview with welcome guide board",
+      "description": "Editor zoomed out showing an annotated getting started board with sticky notes next to an imported screen.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -156,6 +178,8 @@
     {
       "id": "29qq07ez",
       "file": "Screenshot 2025-03-13 at 9.46.31 PM.png",
+      "title": "AI assistant panel with suggested actions",
+      "description": "Editor with an image selected, a floating image toolbar and an AI chat listing generate and modify options.",
       "tags": [
         "Home",
         "Accordion",
@@ -170,6 +194,8 @@
     {
       "id": "f2h0p77p",
       "file": "Screenshot 2025-03-13 at 9.46.38 PM.png",
+      "title": "AI text to design platform choice",
+      "description": "Assistant chat asking what to generate, with mobile app, website and web app tiles and credit cost.",
       "tags": [
         "Home",
         "Accordion",
@@ -184,6 +210,8 @@
     {
       "id": "bem9cn4q",
       "file": "Screenshot 2025-03-13 at 9.47.16 PM.png",
+      "title": "AI chat choosing entire app or screen",
+      "description": "Chat history with a follow-up offering Entire app or Single screen tiles after picking a web app.",
       "tags": [
         "Home",
         "Accordion",
@@ -198,6 +226,8 @@
     {
       "id": "rv29y35f",
       "file": "Screenshot 2025-03-13 at 9.47.22 PM.png",
+      "title": "AI chat prompt field for screen description",
+      "description": "Assistant panel with a text area to describe the screen and dropdowns for platform and scope.",
       "tags": [
         "Home",
         "Accordion",

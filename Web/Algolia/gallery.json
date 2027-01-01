@@ -15,6 +15,8 @@
     {
       "id": "zhpehxn9",
       "file": "Screen Shot 2021-08-04 at 8.29.57 PM.png",
+      "title": "Stacked bar operations chart with tooltip",
+      "description": "Monitoring page with a dark sidebar, stacked daily bars of operation types, a hover tooltip breakdown and a second single-series chart below.",
       "tags": [
         "Dashboard",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "nex8w2py",
       "file": "Screen Shot 2021-08-04 at 8.30.04 PM.png",
+      "title": "Index and record operations monitoring charts",
+      "description": "Two stacked bar charts with checkbox series filters and day, month, year toggles, one showing a multi-row tooltip.",
       "tags": [
         "Dashboard",
         "Table",
@@ -43,6 +47,8 @@
     {
       "id": "1znaqc2x",
       "file": "Screen Shot 2021-08-04 at 8.30.21 PM.png",
+      "title": "Distributed search network world map",
+      "description": "Infrastructure page with region map and latency legend, a performance side card, a plan limit warning and replica slider.",
       "tags": [
         "Dashboard",
         "Map Pin",
@@ -57,6 +63,8 @@
     {
       "id": "brkf7g2f",
       "file": "Screen Shot 2021-08-04 at 8.30.40 PM.png",
+      "title": "Locked rules feature upsell page",
+      "description": "Promo page in the dashboard with headline, video card, trial and learn more buttons and an illustration of visual merchandising cards.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -71,6 +79,8 @@
     {
       "id": "57s7bqdk",
       "file": "Screen Shot 2021-08-04 at 8.30.45 PM.png",
+      "title": "AI synonym suggestions upsell page",
+      "description": "Locked feature pitch with headline, Contact us button and a diagram of a word linked to its synonyms.",
       "tags": [
         "Home",
         "Card",
@@ -85,6 +95,8 @@
     {
       "id": "0p1yfhhy",
       "file": "Screen Shot 2021-08-04 at 8.30.48 PM.png",
+      "title": "Personalization feature upsell with persona illustration",
+      "description": "Locked feature page with video card, trial button and an illustration of two personas getting different results for one search.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -99,6 +111,8 @@
     {
       "id": "tvn90g06",
       "file": "Screen Shot 2021-08-04 at 8.31.02 PM.png",
+      "title": "Account menu open with beta toggle",
+      "description": "Pop-up menu from the sidebar user with settings, notifications, team, a beta interface switch and logout, over an upsell page.",
       "tags": [
         "Home",
         "Avatar",
@@ -113,6 +127,8 @@
     {
       "id": "cdc26w68",
       "file": "Screen Shot 2021-08-04 at 8.32.21 PM.png",
+      "title": "Personalization upsell in beta navigation",
+      "description": "Same personalization pitch inside a light two-level sidebar grouped into configure, observe and enhance.",
       "tags": [
         "Home",
         "Search Bar",
@@ -127,6 +143,8 @@
     {
       "id": "qzf6qkb2",
       "file": "Screen Shot 2021-08-04 at 8.32.27 PM.png",
+      "title": "Welcome overview with search and recommend stats",
+      "description": "Light overview home with greeting, quick links and metric cards with sparklines for search and recommendations.",
       "tags": [
         "Dashboard",
         "Card",
@@ -141,6 +159,8 @@
     {
       "id": "zqe8cxmz",
       "file": "Screen Shot 2021-08-04 at 8.32.37 PM.png",
+      "title": "Overview platform card with top indices",
+      "description": "Record total with sparkline above a table of the largest indices by queries and records.",
       "tags": [
         "Dashboard",
         "Table",
@@ -154,6 +174,8 @@
     {
       "id": "c53tz96c",
       "file": "Screen Shot 2021-08-04 at 8.32.46 PM.png",
+      "title": "Index browser with facets and record",
+      "description": "Search index page with tabs, task progress, search box, facet checkboxes and a record's key-value fields, in light navigation.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -168,6 +190,8 @@
     {
       "id": "kfsjh28d",
       "file": "Screen Shot 2021-08-04 at 8.33.22 PM.png",
+      "title": "Indices list with status and replicas",
+      "description": "Table of indices with green status dots, replica notes, last build and record counts, plus sort, filter and Create Index.",
       "tags": [
         "Dashboard",
         "Table",
@@ -182,6 +206,8 @@
     {
       "id": "32g2ybmm",
       "file": "Screen Shot 2021-08-04 at 8.34.05 PM.png",
+      "title": "Organization applications table",
+      "description": "Organization settings with one application row showing plan, indices, usage, records and cluster, and a New application button.",
       "tags": [
         "Dashboard",
         "Table",
@@ -196,6 +222,8 @@
     {
       "id": "h8te8nfk",
       "file": "Screen Shot 2021-08-04 at 8.35.32 PM.png",
+      "title": "Team members with permission tags",
+      "description": "Team settings table with member avatars, owner and pending badges, permission chips and row menus.",
       "tags": [
         "Account Setup",
         "Button",
@@ -210,6 +238,8 @@
     {
       "id": "zm1eqvm9",
       "file": "Screen Shot 2021-08-04 at 8.36.09 PM.png",
+      "title": "Add team members modal with permissions",
+      "description": "Three-step invite dialog for emails, application access and a permission checklist, with a plan limitation warning.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -224,6 +254,8 @@
     {
       "id": "7rys2jnp",
       "file": "Screen Shot 2021-08-04 at 8.36.46 PM.png",
+      "title": "Personal account details settings form",
+      "description": "Form sections for personal information, two-factor status, password change, connected accounts and account deletion.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -238,6 +270,8 @@
     {
       "id": "0t1k8qt4",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (1).png",
+      "title": "Index setup task list drawer",
+      "description": "Right drawer with a progress bar and four onboarding tasks, the last with a Configure button, over a dimmed index.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -252,6 +286,8 @@
     {
       "id": "p8dyazkm",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (10).png",
+      "title": "Empty A/B testing page",
+      "description": "Empty state explaining how to prepare a test, with documentation links and New test buttons.",
       "tags": [
         "Dashboard",
         "Button",
@@ -266,6 +302,8 @@
     {
       "id": "813kkkxw",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (11).png",
+      "title": "Semantic answers feature access request page",
+      "description": "Promo page for question answering with Request Access and Learn More buttons and a support article illustration.",
       "tags": [
         "Home",
         "Banner",
@@ -280,6 +318,8 @@
     {
       "id": "fjffn3g6",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (12).png",
+      "title": "Stop words dictionary table",
+      "description": "Dictionaries page with language selector, tabs, an add-word search field and an alphabetical list with disable and delete icons.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -294,6 +334,8 @@
     {
       "id": "p5twxt7p",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (13).png",
+      "title": "Usage monitoring with records area chart",
+      "description": "Monitoring usage tab with a records area chart and a search requests bar chart, each with period toggles.",
       "tags": [
         "Dashboard",
         "Badge",
@@ -308,6 +350,8 @@
     {
       "id": "bts1zmcf",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (2).png",
+      "title": "Index record browser in dark sidebar",
+      "description": "Browse tab of an index with facet filters and a single record's attributes, in the classic dark navigation.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -322,6 +366,8 @@
     {
       "id": "qwt93t5r",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (3).png",
+      "title": "Searchable attributes configuration list",
+      "description": "Index configuration with settings menu and a draggable attribute list with ordered dropdowns and delete buttons.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -336,6 +382,8 @@
     {
       "id": "4z1qr95j",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (4).png",
+      "title": "Index statistics tab with records chart",
+      "description": "Stats tab with jump links, a flat records area chart and the start of a search operations chart.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -350,6 +398,8 @@
     {
       "id": "rb3ycwh9",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (5).png",
+      "title": "Index search and total operation bar charts",
+      "description": "Two daily bar charts of operations with series checkboxes, scrolled within an index's statistics.",
       "tags": [
         "Dashboard",
         "Card",
@@ -364,6 +414,8 @@
     {
       "id": "9j0amteg",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (6).png",
+      "title": "Events setup introduction with integrations",
+      "description": "Events hub with dismissible banner, collapsible intro with two actions and cards for four ways to send events.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -378,6 +430,8 @@
     {
       "id": "mmpyt3wz",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (7).png",
+      "title": "Search analytics overview with low-user warning",
+      "description": "Analytics tab with date range, an orange warning banner and metric cards, some showing no tracked data.",
       "tags": [
         "Dashboard",
         "Card",
@@ -392,6 +446,8 @@
     {
       "id": "mqctt33w",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (8).png",
+      "title": "Analytics results table with zero click rate",
+      "description": "Results tab listing top returned records with counts, click-through and conversion columns, and an events banner.",
       "tags": [
         "Dashboard",
         "Table",
@@ -406,6 +462,8 @@
     {
       "id": "8ef4g6c3",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (9).png",
+      "title": "Recommendations API product promo page",
+      "description": "Promo page with video card, Contact Sales button and illustrated related and frequently bought product cards.",
       "tags": [
         "Product Detail",
         "Card",
@@ -420,6 +478,8 @@
     {
       "id": "32brvn52",
       "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop).png",
+      "title": "Usage overview dashboard with metric sparklines",
+      "description": "Overview with plan usage totals, a list of metrics each with a sparkline and the start of a top indices table.",
       "tags": [
         "Dashboard",
         "Card",
@@ -434,6 +494,8 @@
     {
       "id": "v53wy5er",
       "file": "www.algolia.com_users_sign_in(Desktop).png",
+      "title": "Login form with social and SSO options",
+      "description": "Centered login with email, password, remember me, three provider buttons, SSO and a cookie notice bubble.",
       "tags": [
         "Login",
         "Button",

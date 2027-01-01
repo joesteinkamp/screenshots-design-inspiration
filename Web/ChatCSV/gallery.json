@@ -15,6 +15,8 @@
     {
       "id": "k30vct4c",
       "file": "Screenshot 2024-03-27 at 3.17.20 PM.png",
+      "title": "Empty state with create new chat button",
+      "description": "Blank chat workspace with a single centred Create new chat button and a top bar holding panel toggles and Send feedback.",
       "tags": [
         "Home",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "2p5zwv16",
       "file": "Screenshot 2024-03-27 at 3.17.40 PM.png",
+      "title": "Attach a file empty state for data chat",
+      "description": "Centred upload card with Attach file button and sample data link above a message composer showing no files selected.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -38,6 +42,8 @@
     {
       "id": "0wbxzrt1",
       "file": "Screenshot 2024-03-27 at 3.26.27 PM.png",
+      "title": "Data summary response still generating",
+      "description": "Chat with a user request and a partially streamed reply, thumbs rating row and a Stop generating button above the composer.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -51,6 +57,8 @@
     {
       "id": "55dx6pzm",
       "file": "Screenshot 2024-03-27 at 3.26.44 PM.png",
+      "title": "Numbered explanation of financial data metrics",
+      "description": "Completed chat answer with a numbered list of bolded metrics, rating row, Re-run response and Share buttons.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -61,6 +69,8 @@
     {
       "id": "cdn8z4vx",
       "file": "Screenshot 2024-03-27 at 3.32.20 PM.png",
+      "title": "Follow-up question for a single data value",
+      "description": "Chat scrolled to the end of a long numbered list, followed by a question about one row and a one-line answer.",
       "tags": [
         "Chat Detail",
         "Avatar",

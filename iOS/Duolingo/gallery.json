@@ -14,6 +14,8 @@
     {
       "id": "5fv7968t",
       "file": "IMG_1616.PNG",
+      "title": "Splash screen with owl face on green",
+      "description": "Launch screen filled with solid green, showing the owl mascot's face in the centre and the white wordmark near the bottom.",
       "tags": [
         "Home",
         "Avatar",
@@ -25,6 +27,8 @@
     {
       "id": "n6g4f0c5",
       "file": "IMG_1617.PNG",
+      "title": "Welcome screen with get started and sign-in",
+      "description": "Dark welcome screen with the owl mascot, wordmark and a free-forever tagline above stacked Get started and I already have an account buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -36,6 +40,8 @@
     {
       "id": "6x5vmwyk",
       "file": "IMG_1618.PNG",
+      "title": "Sign-in form with disabled button",
+      "description": "Dark login screen with grouped email and password fields, a show-password icon, a greyed Sign in button, Forgot password link and terms at the bottom.",
       "tags": [
         "Login",
         "Button",
@@ -47,6 +53,8 @@
     {
       "id": "9av0v3s0",
       "file": "IMG_1619.PNG",
+      "title": "Account was created with Google notice",
+      "description": "Sign-in recovery screen stating the account was made with Google, showing a default avatar and address with a Sign in with Google button pinned low.",
       "tags": [
         "Account Setup",
         "Button",
@@ -59,6 +67,8 @@
     {
       "id": "8phmc0v1",
       "file": "IMG_1620.PNG",
+      "title": "Notification pre-permission prompt over skill tree",
+      "description": "Dimmed lesson tree with an in-app alert explaining that notifications warn when the daily goal is at risk, with a single OK button.",
       "tags": [
         "Notifications",
         "Dialog",
@@ -70,6 +80,8 @@
     {
       "id": "a8fvnx23",
       "file": "IMG_1621.PNG",
+      "title": "System notification permission alert over skill tree",
+      "description": "Dimmed lesson tree behind the iOS alert asking to send notifications, with Don't Allow and Allow buttons.",
       "tags": [
         "Permission",
         "Dialog",
@@ -81,6 +93,8 @@
     {
       "id": "nv07xf6q",
       "file": "IMG_1622.PNG",
+      "title": "Spanish level placement question, unanswered",
+      "description": "Onboarding question with four stacked level choices, a Help find my level link and a disabled Confirm button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -91,6 +105,8 @@
     {
       "id": "bqfqgptp",
       "file": "IMG_1623.PNG",
+      "title": "Spanish level placement with option selected",
+      "description": "Level question with the second choice outlined in blue and the Confirm button now enabled in green.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -101,6 +117,8 @@
     {
       "id": "9ev47cpm",
       "file": "IMG_1624.PNG",
+      "title": "Placement result sheet showing course percentage",
+      "description": "Bottom sheet over the dimmed level question with a 10% progress ring, the owl, an explanation of skipped content, Start learning and Cancel.",
       "tags": [
         "Quiz",
         "Button",
@@ -114,6 +132,8 @@
     {
       "id": "bwdg3km3",
       "file": "IMG_1625.PNG",
+      "title": "Preparing your course loading screen",
+      "description": "Loading step with a dancing owl and a checklist confirming the daily goal and how much of the course starts unlocked.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -124,6 +144,8 @@
     {
       "id": "bxzfa8tr",
       "file": "IMG_1626.PNG",
+      "title": "Skill tree with lesson popover open",
+      "description": "Course home with circular skill nodes and a popover on one skill showing level crowns, lesson count, Tips and a Start button with XP.",
       "tags": [
         "Home",
         "Avatar",
@@ -138,6 +160,8 @@
     {
       "id": "365v83na",
       "file": "IMG_1627.PNG",
+      "title": "Grammar tips page with example cards",
+      "description": "Scrollable tips sheet for a clothing skill explaining plurals and possessives, with audio example cards pairing Spanish, English and shoe pictures.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -152,6 +176,8 @@
     {
       "id": "ykye3fhc",
       "file": "IMG_1628.PNG",
+      "title": "Grammar tips end with shirt illustrations",
+      "description": "Bottom of the tips sheet showing hanger illustrations of one and three shirts with possessive forms, above a Start lesson button.",
       "tags": [
         "Quiz",
         "Avatar",
@@ -166,6 +192,8 @@
     {
       "id": "vgqaaypf",
       "file": "IMG_1629.PNG",
+      "title": "Picture vocabulary quiz, no answer chosen",
+      "description": "New-word exercise asking which is the t-shirt, with a two-by-two grid of illustrated cards, lesson progress bar, hearts and a disabled Check button.",
       "tags": [
         "Quiz",
         "Card",
@@ -179,6 +207,8 @@
     {
       "id": "3dpstrb6",
       "file": "IMG_1630.PNG",
+      "title": "Picture vocabulary quiz with card selected",
+      "description": "The t-shirt picture quiz with one card highlighted in blue and the Check button enabled.",
       "tags": [
         "Quiz",
         "Button",
@@ -191,6 +221,8 @@
     {
       "id": "fzardqwy",
       "file": "IMG_1631.PNG",
+      "title": "Correct answer banner on picture quiz",
+      "description": "Picture quiz after checking, with a bottom feedback panel reading Excellent, a report flag and a Continue button.",
       "tags": [
         "Quiz",
         "Button",
@@ -205,6 +237,8 @@
     {
       "id": "86pr65ab",
       "file": "IMG_1632.PNG",
+      "title": "Two-in-a-row streak on correct picture answer",
+      "description": "Picture quiz asking for the dress, marked correct with an Amazing banner and a 2 in a row label above the progress bar.",
       "tags": [
         "Quiz",
         "Button",
@@ -219,6 +253,8 @@
     {
       "id": "5g0d5vek",
       "file": "IMG_1633.PNG",
+      "title": "Sentence translation with tap-a-word coach mark",
+      "description": "Translation exercise dimmed behind a tooltip telling the learner to tap a word for its meaning, with a character speaking the sentence.",
       "tags": [
         "Quiz",
         "Button",
@@ -231,6 +267,8 @@
     {
       "id": "h8f340qx",
       "file": "IMG_1634.PNG",
+      "title": "Translation exercise showing a word hint",
+      "description": "Translate-this-sentence screen with a hint bubble under an underlined word, empty answer lines and a bank of word tiles.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -241,6 +279,8 @@
     {
       "id": "jwd6txbm",
       "file": "IMG_1635.PNG",
+      "title": "Completed word-tile translation marked correct",
+      "description": "Word tiles assembled into the answer on ruled lines, empty slots left in the bank, and a Great job feedback panel with Continue.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -255,6 +295,8 @@
     {
       "id": "94ahx34b",
       "file": "IMG_1636.PNG",
+      "title": "Stories library grid with XP rewards",
+      "description": "Stories tab with a short intro and a two-column grid of illustrated story icons grouped into sets, each labelled with XP.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -267,6 +309,8 @@
     {
       "id": "wn4jz5e6",
       "file": "IMG_1637.PNG",
+      "title": "Story title card before the first line",
+      "description": "Opening of an interactive story with a coffee illustration, its title, a progress bar and a Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -279,6 +323,8 @@
     {
       "id": "ap9wp564",
       "file": "IMG_1638.PNG",
+      "title": "Story first narration line with audio",
+      "description": "Story screen with the title art above a narrator sentence with a speaker icon and dotted word hints, and Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -291,6 +337,8 @@
     {
       "id": "d7ts3ttn",
       "file": "IMG_1639.PNG",
+      "title": "Story comprehension check answered correctly",
+      "description": "Dialogue bubbles with character avatars followed by a multiple-choice meaning question, the chosen box ticked green and a Great job panel.",
       "tags": [
         "Quiz",
         "Button",
@@ -302,6 +350,8 @@
     {
       "id": "9f5gmdte",
       "file": "IMG_1640.PNG",
+      "title": "Story select-the-missing-phrase question",
+      "description": "Story dialogue with three phrase options, the correct one outlined green and the others faded, above a Continue feedback panel.",
       "tags": [
         "Quiz",
         "Button",
@@ -312,6 +362,8 @@
     {
       "id": "8wmf3p7f",
       "file": "IMG_1641.PNG",
+      "title": "End session confirmation sheet during story",
+      "description": "Dimmed story behind a bottom sheet with a teary owl warning that progress will be lost, with Go back and a red End session link.",
       "tags": [
         "Confirmation",
         "Button",
@@ -323,6 +375,8 @@
     {
       "id": "2t7v6ffd",
       "file": "IMG_1642.PNG",
+      "title": "Interstitial pillowcase ad after a lesson",
+      "description": "Full-screen ad with a note that advertising funds the mission, a product photo and Open button, and a Go ad free link below.",
       "tags": [
         "Add & Create",
         "Banner",
@@ -334,6 +388,8 @@
     {
       "id": "9g3hf5nd",
       "file": "IMG_1643.PNG",
+      "title": "Profile with complete-your-profile card",
+      "description": "Profile tab with a dismissible setup prompt, joined date and country, a two-by-two statistics grid and a Friends section with Add friends.",
       "tags": [
         "My Account & Profile",
         "Button",
@@ -348,6 +404,8 @@
     {
       "id": "xbvg5d9a",
       "file": "IMG_1644.PNG",
+      "title": "Locked leaderboard with lesson progress",
+      "description": "Leagues tab in locked state with shield art, a 1 of 10 lessons progress bar, skeleton ranking rows and a Start a lesson button.",
       "tags": [
         "Leaderboard",
         "Badge",
@@ -362,6 +420,8 @@
     {
       "id": "v95cwz8j",
       "file": "IMG_1645.PNG",
+      "title": "News feed with illustrated tip cards",
+      "description": "News tab listing dated cards with large illustrations, one suggesting an avatar change and one promoting the paid Plus plan.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -376,6 +436,8 @@
     {
       "id": "w0decyp2",
       "file": "IMG_1646.PNG",
+      "title": "Gem shop with Plus banner and streak freeze",
+      "description": "Shop tab with gem balance, a blue subscription trial banner, a free chest earned by watching an ad and a priced streak freeze item.",
       "tags": [
         "Home",
         "Button",

@@ -15,6 +15,8 @@
     {
       "id": "ed22av0m",
       "file": "screenshot-gitlab.com-2020.04.03-13_10_15.png",
+      "title": "Projects list with trial promo banner",
+      "description": "Own projects tabs with name filter and sort, rows showing role badges and counts, under a dismissible free trial banner.",
       "tags": [
         "Home",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "0rd2yfpm",
       "file": "screenshot-gitlab.com-2020.04.03-13_10_45.png",
+      "title": "Repository overview with file table",
+      "description": "Project details page with left navigation, commit and storage stats, clone button, latest commit and a short file list.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -43,6 +47,8 @@
     {
       "id": "jjbwze79",
       "file": "screenshot-gitlab.com-2020.04.03-13_11_33.png",
+      "title": "Project wiki empty state",
+      "description": "Illustration of an open book with explanation and Create your first page button beside the expanded project sidebar.",
       "tags": [
         "Home",
         "Avatar",
@@ -57,6 +63,8 @@
     {
       "id": "erzhh0r6",
       "file": "screenshot-gitlab.com-2020.04.03-13_11_53.png",
+      "title": "Wiki empty state with collapsed sidebar",
+      "description": "Wiki introduction empty state with the side navigation shrunk to icons and a merge requests tooltip in the top bar.",
       "tags": [
         "Feature Info",
         "Illustration",
@@ -70,6 +78,8 @@
     {
       "id": "a8qrmzzf",
       "file": "screenshot-gitlab.com-2020.04.03-13_14_07.png",
+      "title": "To-do list of merge request mentions",
+      "description": "Filterable to-do and done tabs with rows of avatars, merged tags, comment excerpts and a Done button each.",
       "tags": [
         "Home",
         "Card",
@@ -84,6 +94,8 @@
     {
       "id": "wc1wa3rm",
       "file": "screenshot-gitlab.com-2020.04.03-13_14_21.png",
+      "title": "Merge requests filter with no results",
+      "description": "Assignee filter token applied, status tabs at zero and an illustrated no results message.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -98,6 +110,8 @@
     {
       "id": "zmbcmqx3",
       "file": "screenshot-gitlab.com-2020.04.03-13_14_32.png",
+      "title": "Assignee filter token user dropdown",
+      "description": "Merge request search bar with a list of users and None or Any options open under the assignee token.",
       "tags": [
         "Dashboard",
         "Dropdown Menu",
@@ -111,6 +125,8 @@
     {
       "id": "4zrvkg3k",
       "file": "screenshot-gitlab.com-2020.04.03-13_14_42.png",
+      "title": "Recent searches dropdown on filter bar",
+      "description": "Empty merge request results with the recent searches menu open showing one saved query and a clear option.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -125,6 +141,8 @@
     {
       "id": "rb8zdadx",
       "file": "screenshot-gitlab.com-2020.04.03-13_14_51.png",
+      "title": "Global search shortcuts menu open",
+      "description": "Top search field focused with quick links for assigned and created issues and merge requests over an empty list.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -139,6 +157,8 @@
     {
       "id": "b8v52zzh",
       "file": "screenshot-gitlab.com-2020.04.03-13_15_13.png",
+      "title": "Global search results on projects tab",
+      "description": "Search page with term, group and project selects, count tabs and a list of matching projects.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -152,6 +172,8 @@
     {
       "id": "q8vdfrn7",
       "file": "screenshot-gitlab.com-2020.04.03-13_16_36.png",
+      "title": "User search results with identicons",
+      "description": "Users tab listing avatars with display names and handles in a single column.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -166,6 +188,8 @@
     {
       "id": "6xf1mrs2",
       "file": "screenshot-gitlab.com-2020.04.03-13_17_17.png",
+      "title": "Merge request search results list",
+      "description": "Large linked titles with merged badges, request numbers and description excerpts, with a toolbar tooltip.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -179,6 +203,8 @@
     {
       "id": "2ydrqn3g",
       "file": "screenshot-gitlab.com-2020.04.03-13_17_33.png",
+      "title": "Projects mega menu with frequently visited",
+      "description": "Top navigation dropdown with project links, a search field and one recent project over search results.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -193,6 +219,8 @@
     {
       "id": "1x9ag9qr",
       "file": "screenshot-gitlab.com-2020.04.03-13_17_41.png",
+      "title": "Groups menu with empty frequent list",
+      "description": "Groups dropdown with search and a note that often visited groups will appear here.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -207,6 +235,8 @@
     {
       "id": "8pdg2nxn",
       "file": "screenshot-gitlab.com-2020.04.03-13_17_49.png",
+      "title": "More navigation dropdown open",
+      "description": "Small top-bar menu listing activity, milestones, snippets, environments, operations and security over search results.",
       "tags": [
         "Search",
         "Dropdown Menu",

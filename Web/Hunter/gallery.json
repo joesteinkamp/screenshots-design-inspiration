@@ -15,6 +15,8 @@
     {
       "id": "9tra205h",
       "file": "Screen Shot 2020-03-31 at 5.45.23 PM.png",
+      "title": "Landing hero search with company autocomplete",
+      "description": "Marketing home page with centered headline and domain search box, an open suggestion list with result counts per company, and a row of customer logos.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -28,6 +30,8 @@
     {
       "id": "2s8sfzyr",
       "file": "Screen Shot 2020-03-31 at 6.10.13 PM.png",
+      "title": "Email finder page with domain suggestions",
+      "description": "Public tool page with a name field and a partly typed domain, showing a company suggestion dropdown above feature copy.",
       "tags": [
         "Product Detail",
         "Search Bar",
@@ -40,6 +44,8 @@
     {
       "id": "vs508pxj",
       "file": "Screen Shot 2020-03-31 at 8.26.09 PM.png",
+      "title": "Domain search results list of email addresses",
+      "description": "Logged-in search results with type radios, department chips, CSV export and rows of people with verified badges, add buttons and source counts.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -54,6 +60,8 @@
     {
       "id": "18p5e53a",
       "file": "Screen Shot 2020-03-31 at 8.35.58 PM.png",
+      "title": "Browser extension popup listing found emails",
+      "description": "Toolbar extension panel with the common email pattern, department chips, contact rows with source counts, a lead list picker and request quota.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -68,6 +76,8 @@
     {
       "id": "tbx056ra",
       "file": "Screen Shot 2020-03-31 at 8.36.25 PM.png",
+      "title": "Extension popup with expanded contact sources",
+      "description": "Extension panel with a person searched by name, showing their profile, a Save button and dated web source links, one marked removed.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -82,6 +92,8 @@
     {
       "id": "v5g5xb8w",
       "file": "screenshot-hunter.io-2020.03.31-18_10_45.png",
+      "title": "Email finder result for a named person",
+      "description": "Public finder with name and domain filled, returning one guessed address noted as not found on the web and a link to other domain results.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -95,6 +107,8 @@
     {
       "id": "s4phmhs2",
       "file": "screenshot-hunter.io-2020.03.31-18_13_50.png",
+      "title": "Email verification result marked invalid",
+      "description": "Public verifier showing a red cross Invalid verdict with format, type, server and email status rows colored green or red.",
       "tags": [
         "Verification",
         "Text Field",
@@ -107,6 +121,8 @@
     {
       "id": "yfb7vzdd",
       "file": "screenshot-hunter.io-2020.03.31-18_14_17.png",
+      "title": "Free account signup with Google or email",
+      "description": "Minimal signup card with a Google button, an OR divider, a work email field, Continue button and terms links.",
       "tags": [
         "Signup",
         "Button",
@@ -119,6 +135,8 @@
     {
       "id": "11p0bdng",
       "file": "screenshot-hunter.io-2020.03.31-18_14_43.png",
+      "title": "First search coach mark after account creation",
+      "description": "Empty domain search with a blue tooltip suggesting an example domain, a browser extension promo card and an account created toast.",
       "tags": [
         "Account Setup",
         "Button",
@@ -132,6 +150,8 @@
     {
       "id": "vsg4q6jz",
       "file": "screenshot-hunter.io-2020.03.31-20_24_56.png",
+      "title": "Search results with success tooltip",
+      "description": "Domain results with a blue coach mark at the result count congratulating the first search and offering Next; no leads saved yet.",
       "tags": [
         "Search",
         "Button",
@@ -146,6 +166,8 @@
     {
       "id": "wnfctnss",
       "file": "screenshot-hunter.io-2020.03.31-20_25_43.png",
+      "title": "Lead saved toast during search tour",
+      "description": "Results list with the first row checked as saved, a bottom-left toast with Undo, the results coach mark and a My leads tray count of one.",
       "tags": [
         "Search",
         "Button",
@@ -160,6 +182,8 @@
     {
       "id": "pa1xhxbr",
       "file": "screenshot-hunter.io-2020.03.31-20_25_54.png",
+      "title": "Coach mark pointing at email sources",
+      "description": "Onboarding tooltip over the first result's source link explaining that addresses are public, with a Got it button.",
       "tags": [
         "Search",
         "Banner",
@@ -174,6 +198,8 @@
     {
       "id": "rxx1gpbs",
       "file": "screenshot-hunter.io-2020.03.31-20_26_45.png",
+      "title": "Saved leads tray open over search results",
+      "description": "Search results with several rows checked and a bottom-left popover listing the saved leads by name and address.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -188,6 +214,8 @@
     {
       "id": "3b8tegpx",
       "file": "screenshot-hunter.io-2020.03.31-20_27_44.png",
+      "title": "Current lead list selector over results",
+      "description": "Scrolled result rows with a bottom-left popover holding a dropdown that picks which list saved leads go into.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -202,6 +230,8 @@
     {
       "id": "8jvb7sxy",
       "file": "screenshot-hunter.io-2020.03.31-20_27_55.png",
+      "title": "Create new lead list form",
+      "description": "Small centered card with a single list name field and a Create the list button on an otherwise empty page.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -212,6 +242,8 @@
     {
       "id": "fp8prm12",
       "file": "screenshot-hunter.io-2020.03.31-20_28_10.png",
+      "title": "CRM usage survey with list created toast",
+      "description": "Interstitial card asking whether a CRM is used, with unselected Yes and No boxes, a continue button and a success toast.",
       "tags": [
         "Signup",
         "Button",
@@ -224,6 +256,8 @@
     {
       "id": "zhdgktp2",
       "file": "screenshot-hunter.io-2020.03.31-20_28_26.png",
+      "title": "CRM usage survey with No selected",
+      "description": "Same workflow question card with the No option outlined and checked and the Continue to my leads button fully active.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -236,6 +270,8 @@
     {
       "id": "09e1370e",
       "file": "screenshot-hunter.io-2020.03.31-20_28_36.png",
+      "title": "Leads table with multiple lists tooltip",
+      "description": "All leads table with list and filter sidebar, and a blue coach mark beside the add list button suggesting separate lists.",
       "tags": [
         "Feature Info",
         "Toast",
@@ -250,6 +286,8 @@
     {
       "id": "x4bh0010",
       "file": "screenshot-hunter.io-2020.03.31-20_28_45.png",
+      "title": "Leads table with lists and filters",
+      "description": "Sidebar of lists, filters, connected apps and import tools beside a table of leads with company, position, created time and bulk actions.",
       "tags": [
         "Dashboard",
         "Table",
@@ -264,6 +302,8 @@
     {
       "id": "mwt4g39c",
       "file": "screenshot-hunter.io-2020.03.31-20_30_02.png",
+      "title": "Column picker dropdown on leads table",
+      "description": "Leads table with a Columns menu open, showing checkboxes for displayed fields and an Update button.",
       "tags": [
         "Dashboard",
         "Table",
@@ -277,6 +317,8 @@
     {
       "id": "5kjqm1xe",
       "file": "screenshot-hunter.io-2020.03.31-20_30_14.png",
+      "title": "New lead form with basic fields",
+      "description": "Centered card with a back arrow, required email, name, company and position fields, a Show more fields link and Create button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -289,6 +331,8 @@
     {
       "id": "b117am3s",
       "file": "screenshot-hunter.io-2020.03.31-20_30_28.png",
+      "title": "New lead form with all fields expanded",
+      "description": "Longer lead form adding phone, country, domain, industry, social profile fields and a list selector, with a Show less link.",
       "tags": [
         "Signup",
         "Text Field",
@@ -302,6 +346,8 @@
     {
       "id": "mbbesbse",
       "file": "screenshot-hunter.io-2020.03.31-20_30_42.png",
+      "title": "Bulk task type chooser",
+      "description": "Card with three clickable rows with icons and chevrons for bulk domain search, email finding and email verification.",
       "tags": [
         "Action Option",
         "Button",
@@ -313,6 +359,8 @@
     {
       "id": "npzqn55h",
       "file": "screenshot-hunter.io-2020.03.31-20_31_00.png",
+      "title": "Empty in-app email verifier",
+      "description": "Single card with one address input, a Verify button and a short instruction below, under the top navigation.",
       "tags": [
         "Verification",
         "Text Field",
@@ -324,6 +372,8 @@
     {
       "id": "cg01t784",
       "file": "screenshot-hunter.io-2020.03.31-20_31_26.png",
+      "title": "In-app verifier showing invalid address result",
+      "description": "Verifier card inside the logged-in app with a red Invalid verdict and colored rows for format, type, server and email status.",
       "tags": [
         "Verification",
         "Text Field",
@@ -335,6 +385,8 @@
     {
       "id": "8r8856h9",
       "file": "screenshot-hunter.io-2020.03.31-20_32_03.png",
+      "title": "Email finder result with web sources",
+      "description": "Found address with Save and Email buttons, company logo and a long dated list of source links, with an empty leads tray.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -349,6 +401,8 @@
     {
       "id": "448nhs6c",
       "file": "screenshot-hunter.io-2020.03.31-20_32_15.png",
+      "title": "Found email saved as lead with toast",
+      "description": "Finder result where Save has turned into a green Saved state, with an Undo toast and a lead tray count of one.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -363,6 +417,8 @@
     {
       "id": "wjkvet77",
       "file": "screenshot-hunter.io-2020.03.31-20_32_25.png",
+      "title": "Empty domain search with notification dot",
+      "description": "Single search card with type radios and hint text, a red dot on the account avatar and the leads tray at bottom left.",
       "tags": [
         "Search",
         "Text Field",
@@ -375,6 +431,8 @@
     {
       "id": "68ycbn3v",
       "file": "screenshot-hunter.io-2020.03.31-20_33_43.png",
+      "title": "Account menu with request quota meter",
+      "description": "Account dropdown open over search results, showing free plan usage bar, upgrade button, account, API and what's new links and log out.",
       "tags": [
         "Search",
         "Search Bar",
@@ -389,6 +447,8 @@
     {
       "id": "eee2fdan",
       "file": "screenshot-hunter.io-2020.03.31-20_34_07.png",
+      "title": "Account settings with profile and password",
+      "description": "Settings page with side menu and a card for member info, an incomplete billing warning, time zone, set password and delete account.",
       "tags": [
         "Account Setup",
         "Button",
@@ -400,6 +460,8 @@
     {
       "id": "7f22ehr7",
       "file": "screenshot-hunter.io-2020.03.31-20_34_17.png",
+      "title": "Usage settings with request chart and breakdown",
+      "description": "Usage tab with a flat line chart, monthly request count and tables splitting requests by type and source.",
       "tags": [
         "Dashboard",
         "Table",
@@ -411,6 +473,8 @@
     {
       "id": "r7rgmf62",
       "file": "screenshot-hunter.io-2020.03.31-20_34_28.png",
+      "title": "Team settings with invite form",
+      "description": "Team tab with a panel listing team benefits and an email invitation field above a member table with status and requests.",
       "tags": [
         "Account Setup",
         "Button",
@@ -421,6 +485,8 @@
     {
       "id": "40w7zwte",
       "file": "screenshot-hunter.io-2020.03.31-20_34_37.png",
+      "title": "Billing settings with no saved information",
+      "description": "Billing tab split into billing information and payment card columns, both empty, with an edit button and an invoices note.",
       "tags": [
         "Billing",
         "Button",
@@ -431,6 +497,8 @@
     {
       "id": "ac1m1y0q",
       "file": "screenshot-hunter.io-2020.03.31-20_34_46.png",
+      "title": "Connected applications empty state",
+      "description": "Settings tab with a placeholder icon, 'No application, yet' message and a button to connect a new application.",
       "tags": [
         "Account Setup",
         "Button",
@@ -441,6 +509,8 @@
     {
       "id": "we9dnenb",
       "file": "screenshot-hunter.io-2020.03.31-20_34_54.png",
+      "title": "Integration picker with app tiles",
+      "description": "Two-column grid of CRM and automation integrations with logos, and a separate tile to send email through Gmail.",
       "tags": [
         "Home",
         "Button",

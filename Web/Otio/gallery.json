@@ -14,6 +14,8 @@
     {
       "id": "ahb2x3ek",
       "file": "Screenshot 2024-03-28 at 4.05.48 PM.png",
+      "title": "Onboarding usage question modal, dark",
+      "description": "Modal over a blurred dark library asking how the tool will be used, with illustrated study, work and personal choices and Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -28,6 +30,8 @@
     {
       "id": "z15qhaec",
       "file": "Screenshot 2024-03-28 at 4.05.55 PM.png",
+      "title": "Empty library with upload dropzone",
+      "description": "Dark mode first-run library with a dashed upload or paste link area and three numbered steps explaining summarize and chat.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -42,6 +46,8 @@
     {
       "id": "f84hfte9",
       "file": "Screenshot 2024-03-28 at 4.05.59 PM.png",
+      "title": "Upload file or paste link dialog",
+      "description": "Dark modal with upload and paste link tabs, a drag and drop zone, supported formats and three explanatory steps.",
       "tags": [
         "Upload & Download",
         "Button",
@@ -56,6 +62,8 @@
     {
       "id": "s0vr3jdp",
       "file": "Screenshot 2024-03-28 at 4.06.40 PM.png",
+      "title": "Library with one imported PDF card",
+      "description": "Dark mode library with all, notes and imports tabs, tag filters, import and new note tiles, a file card and Start chat.",
       "tags": [
         "Home",
         "Card",
@@ -70,6 +78,8 @@
     {
       "id": "p4ytggtr",
       "file": "Screenshot 2024-03-28 at 4.06.46 PM.png",
+      "title": "PDF viewer beside empty chat panel",
+      "description": "Dark split workspace with a research report open in a PDF viewer on the left and an ask a question box on the right.",
       "tags": [
         "Article Detail",
         "Button",
@@ -84,6 +94,8 @@
     {
       "id": "fngyhezc",
       "file": "Screenshot 2024-03-28 at 4.07.29 PM.png",
+      "title": "Chat answer comparing company to competitors",
+      "description": "PDF report beside a chat in which the assistant replies to a competitor question with a numbered, bolded list.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -98,6 +110,8 @@
     {
       "id": "9h43vmxw",
       "file": "Screenshot 2024-03-28 at 4.07.37 PM.png",
+      "title": "AI summary view replacing PDF beside chat",
+      "description": "Document pane switched to a bulleted summary with section headings, next to the continuing chat answer.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -112,6 +126,8 @@
     {
       "id": "zkp3etb2",
       "file": "Screenshot 2024-03-28 at 4.08.39 PM.png",
+      "title": "Assistant says document lacks the answer",
+      "description": "PDF and chat split view where a follow-up about cash flow gets a reply that the report does not provide it.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -126,6 +142,8 @@
     {
       "id": "jk5n0vmy",
       "file": "Screenshot 2024-03-28 at 4.10.11 PM.png",
+      "title": "Chat listing three critical success areas",
+      "description": "PDF viewer beside a chat answer that enumerates three factors with bold headings and explanations.",
       "tags": [
         "Article Detail",
         "Button",

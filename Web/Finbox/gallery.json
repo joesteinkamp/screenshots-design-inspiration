@@ -15,6 +15,8 @@
     {
       "id": "4kqhe205",
       "file": "Screenshot 2024-04-10 at 11.09.00 AM.png",
+      "title": "Company overview with fair value and health",
+      "description": "Light dashboard of cards: price data, profile with strengths and warnings, fair value ranges and health grades.",
       "tags": [
         "Dashboard",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "h1zbayya",
       "file": "Screenshot 2024-04-10 at 11.09.19 AM.png",
+      "title": "Price history, data explorer and financials cards",
+      "description": "Scrolled company page with a one month line chart, metric sparklines and a multi-period financial statement table.",
       "tags": [
         "Dashboard",
         "Card",
@@ -43,6 +47,8 @@
     {
       "id": "8mxvs35q",
       "file": "Screenshot 2024-04-10 at 11.09.25 AM.png",
+      "title": "Peer benchmarks, news and empty notes",
+      "description": "Bottom of a company page with dot range benchmarks, a news list and an add a new note prompt.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -57,6 +63,8 @@
     {
       "id": "5nw59w56",
       "file": "Screenshot 2024-04-10 at 11.09.37 AM.png",
+      "title": "Company page footer with one saved note",
+      "description": "Same peer benchmark and news cards, with the analyst notes card now holding a short dated entry.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -71,6 +79,8 @@
     {
       "id": "zgv2sbs2",
       "file": "Screenshot 2024-04-10 at 11.09.45 AM.png",
+      "title": "Create a watchlist choice screen",
+      "description": "Empty watchlists page offering two cards: fork an idea portfolio or build a custom list.",
       "tags": [
         "Account Setup",
         "Button",
@@ -82,6 +92,8 @@
     {
       "id": "yjsgaekg",
       "file": "Screenshot 2024-04-10 at 11.09.49 AM.png",
+      "title": "New watchlist choice modal dialog",
+      "description": "Dimmed page behind a modal repeating the two options to fork ideas or create a custom watchlist.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -94,6 +106,8 @@
     {
       "id": "v1vfwnfv",
       "file": "Screenshot 2024-04-10 at 11.09.56 AM.png",
+      "title": "Investment idea gallery with return sliders",
+      "description": "Filter sidebar of range sliders and checkboxes beside a three-column grid of portfolio cards with sparklines.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -108,6 +122,8 @@
     {
       "id": "x2b8gz7y",
       "file": "Screenshot 2024-04-10 at 11.10.07 AM.png",
+      "title": "Confirm importing idea into watchlist modal",
+      "description": "Dialog over the dimmed idea gallery asking to start a watchlist from its stocks, with yes and cancel buttons.",
       "tags": [
         "Confirmation",
         "Button",
@@ -119,6 +135,8 @@
     {
       "id": "epx61bnf",
       "file": "Screenshot 2024-04-10 at 11.10.14 AM.png",
+      "title": "Watchlist market view with valuation gauges",
+      "description": "Table of holdings with price change, fair value upside and colored rating bars under view tabs.",
       "tags": [
         "Dashboard",
         "Table",
@@ -133,6 +151,8 @@
     {
       "id": "ah0k8ry5",
       "file": "Screenshot 2024-04-10 at 11.10.26 AM.png",
+      "title": "Watchlist risk metrics table",
+      "description": "Risk tab listing beta, debt and capital ratios and distress score for each holding.",
       "tags": [
         "Dashboard",
         "Table",
@@ -147,6 +167,8 @@
     {
       "id": "asw8arm2",
       "file": "Screenshot 2024-04-10 at 11.10.29 AM.png",
+      "title": "Watchlist efficiency margins table",
+      "description": "Efficiency tab comparing margins, returns on capital and tax rate across holdings.",
       "tags": [
         "Dashboard",
         "Table",
@@ -161,6 +183,8 @@
     {
       "id": "b3dgx1tq",
       "file": "Screenshot 2024-04-10 at 11.10.32 AM.png",
+      "title": "Watchlist forecast projections table",
+      "description": "Projections tab with forecast revenue, income, earnings per share and growth for each holding.",
       "tags": [
         "Dashboard",
         "Table",
@@ -175,6 +199,8 @@
     {
       "id": "y62cky2n",
       "file": "Screenshot 2024-04-10 at 11.10.36 AM.png",
+      "title": "Watchlist health score rating bars",
+      "description": "Health tab with good, fair and weak labels over small colored gauges and numeric scores per stock.",
       "tags": [
         "Dashboard",
         "Table",
@@ -189,6 +215,8 @@
     {
       "id": "q2e6bnze",
       "file": "Screenshot 2024-04-10 at 11.11.15 AM.png",
+      "title": "Watchlist analysis dashboard with distributions",
+      "description": "Summary stats, performance against an index, ranking table, upside histogram and sector breakdown bars.",
       "tags": [
         "Dashboard",
         "Card",
@@ -203,6 +231,8 @@
     {
       "id": "x3qrdd05",
       "file": "Screenshot 2024-04-10 at 11.11.43 AM.png",
+      "title": "Top investment ideas browsing page",
+      "description": "Return filter sliders and investor type checkboxes beside forkable portfolio cards, no dialog open.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -217,6 +247,8 @@
     {
       "id": "2jqjf5mp",
       "file": "Screenshot 2024-04-10 at 11.11.48 AM.png",
+      "title": "Famous investor portfolio detail dashboard",
+      "description": "Investor overview, holdings value chart, performance against an index, top holdings table and upside histogram.",
       "tags": [
         "Dashboard",
         "Card",
@@ -231,6 +263,8 @@
     {
       "id": "d7pd29f1",
       "file": "Screenshot 2024-04-10 at 11.11.58 AM.png",
+      "title": "Stock screener rule builder with results",
+      "description": "Three filter rules with operators above region chips and a results table, showing a match count.",
       "tags": [
         "Suggestions & Similar Items",
         "Accordion",
@@ -245,6 +279,8 @@
     {
       "id": "ze24eemf",
       "file": "Screenshot 2024-04-10 at 11.12.31 AM.png",
+      "title": "Data explorer metric index for a company",
+      "description": "Company and metric search fields above category tabs and a three-column list of metric names.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -259,6 +295,8 @@
     {
       "id": "ehwzvkk8",
       "file": "Screenshot 2024-04-10 at 11.12.40 AM.png",
+      "title": "Single metric explainer with benchmarks",
+      "description": "Metric history line chart, formula and worked calculation blocks, and a competitor comparison table.",
       "tags": [
         "Dashboard",
         "Card",
@@ -273,6 +311,8 @@
     {
       "id": "1ckxpavd",
       "file": "Screenshot 2024-04-10 at 11.12.45 AM.png",
+      "title": "Empty chart builder prompting add metric",
+      "description": "Metric list sidebar and date controls beside a blank canvas with an inbox icon and Add a metric button.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -287,6 +327,8 @@
     {
       "id": "g494rhbz",
       "file": "Screenshot 2024-04-10 at 11.12.50 AM.png",
+      "title": "Edit chart metrics modal with field cards",
+      "description": "Dialog with search, category tabs and a two-column list of metric identifiers over the dimmed chart builder.",
       "tags": [
         "Dashboard",
         "Search Bar",
@@ -300,6 +342,8 @@
     {
       "id": "gf59heqw",
       "file": "Screenshot 2024-04-10 at 11.13.01 AM.png",
+      "title": "Enterprise value line chart with tooltip",
+      "description": "Chart builder plotting five years of one metric with a date tooltip and removable metric chip.",
       "tags": [
         "Charts",
         "Accordion",
@@ -314,6 +358,8 @@
     {
       "id": "yrq0hbx1",
       "file": "Screenshot 2024-04-10 at 11.13.09 AM.png",
+      "title": "Saved work page empty state",
+      "description": "Single All tab over a panel saying nothing is here yet, explaining saved models and charts will appear.",
       "tags": [
         "Empty State",
         "Banner",
@@ -325,6 +371,8 @@
     {
       "id": "km6dg0pn",
       "file": "Screenshot 2024-04-10 at 11.13.48 AM.png",
+      "title": "Global company search dropdown open",
+      "description": "Search popover with upticks, downticks and earnings watch columns and a shortcut tip, over empty saved work.",
       "tags": [
         "Browse & Discover",
         "Search Bar",

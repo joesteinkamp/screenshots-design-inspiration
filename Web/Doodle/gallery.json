@@ -13,6 +13,8 @@
     {
       "id": "t21cnx41",
       "file": "screencapture-doodle-create-2019-08-22-21_23_21.png",
+      "title": "Create poll step one with occasion details",
+      "description": "Centred wizard card with title, optional location and note fields and a disabled Continue button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -24,6 +26,8 @@
     {
       "id": "fk6tzmdq",
       "file": "screencapture-doodle-create-options-2019-08-22-21_18_26.png",
+      "title": "Poll time options on empty week calendar",
+      "description": "Step two of poll creation with month, week and text tabs over an empty weekly time grid and disabled Continue.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -38,6 +42,8 @@
     {
       "id": "ek1bm9h2",
       "file": "screencapture-doodle-create-options-2019-08-22-21_18_58.png",
+      "title": "Poll week calendar with selected time slots",
+      "description": "Week grid with several blue time blocks placed, time zone note and an enabled green Continue button.",
       "tags": [
         "Calendar",
         "Button",
@@ -52,6 +58,8 @@
     {
       "id": "7vaq3kpz",
       "file": "screencapture-doodle-create-settings-2019-08-22-21_20_53.png",
+      "title": "Poll settings with locked premium options",
+      "description": "Checkbox settings in two columns, free voting rules on the left and a highlighted premium panel of deadline, reminders and contacts.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -66,6 +74,8 @@
     {
       "id": "nvse40gv",
       "file": "screencapture-doodle-poll-2s32txmvuuk7ray9-2019-08-22-21_21_31.png",
+      "title": "Poll page with invite box and voting table",
+      "description": "Narrow poll page with email invite panel, poll details and a date option table with an unchecked participant row.",
       "tags": [
         "Home",
         "Button",
@@ -80,6 +90,8 @@
     {
       "id": "tgnvb3bv",
       "file": "screencapture-doodle-poll-2s32txmvuuk7ray9-2019-08-22-21_21_55.png",
+      "title": "Poll voting with one option ticked",
+      "description": "Same poll page with one date column highlighted green and checked, and a green Send button enabled.",
       "tags": [
         "Invite & Refer Friends",
         "Button",
@@ -94,6 +106,8 @@
     {
       "id": "np85jp03",
       "file": "screencapture-doodle-poll-2s32txmvuuk7ray9-confirmation-2019-08-22-21_22_45.png",
+      "title": "Vote thank-you page with premium upsell",
+      "description": "Confirmation card with Back to poll, an illustration, a checklist of paid features and a free trial button above ads.",
       "tags": [
         "Feature Info",
         "Button",

@@ -22,6 +22,8 @@
     {
       "id": "az3bxch2",
       "file": "20180423_165043000_iOS.png",
+      "title": "Welcome screen with Facebook or create account",
+      "description": "Teal gradient launch screen with logo, greeting, Continue with Facebook and Create account pills and legal links.",
       "tags": [
         "Signup",
         "Button",
@@ -33,6 +35,8 @@
     {
       "id": "q3g385wh",
       "file": "20180423_165048000_iOS.png",
+      "title": "More sign up options list",
+      "description": "Teal screen with pill buttons for Facebook, Google and Weibo and an outlined Create account button.",
       "tags": [
         "Signup",
         "Button",
@@ -44,6 +48,8 @@
     {
       "id": "q1tttrv8",
       "file": "20180423_165058000_iOS.png",
+      "title": "Sign up name step with keyboard",
+      "description": "Teal form asking for first and last name with a round next arrow and the keyboard open.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -55,6 +61,8 @@
     {
       "id": "261r4t6r",
       "file": "20180423_165111000_iOS.png",
+      "title": "Sign up email step with marketing toggle",
+      "description": "Email field with a marketing opt-in switch turned on, next arrow and keyboard on a teal background.",
       "tags": [
         "Signup",
         "Text Field",
@@ -67,6 +75,8 @@
     {
       "id": "kba27cff",
       "file": "20180423_165133000_iOS.png",
+      "title": "Email already in use error state",
+      "description": "Email step turned orange-red with a bottom error banner saying the account exists and offering Log in.",
       "tags": [
         "Signup",
         "Button",
@@ -78,6 +88,8 @@
     {
       "id": "nrhsya0t",
       "file": "20180423_165213000_iOS.png",
+      "title": "Create password step with requirements",
+      "description": "Teal password screen stating length and symbol rules, with a Show toggle, next arrow and keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -89,6 +101,8 @@
     {
       "id": "fct2djdw",
       "file": "20180423_165231000_iOS.png",
+      "title": "Birthday step with date wheel",
+      "description": "Birthday screen noting the age requirement, with an empty field, next arrow and date scroll wheel.",
       "tags": [
         "Signup",
         "Date Picker",
@@ -100,6 +114,8 @@
     {
       "id": "5ps44ver",
       "file": "20180423_165245000_iOS.png",
+      "title": "Log in form with passwordless option",
+      "description": "Teal login with email and password, Forgot password link, a Log in without password pill and keyboard.",
       "tags": [
         "Login",
         "Button",
@@ -111,6 +127,8 @@
     {
       "id": "rhgybzbd",
       "file": "20180423_165310000_iOS.png",
+      "title": "Notification opt-in priming screen",
+      "description": "White screen with a chat icon, heading asking to turn on notifications, a Yes button and a Skip button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -121,6 +139,8 @@
     {
       "id": "wq0jvg4x",
       "file": "20180423_165319000_iOS.png",
+      "title": "System notification permission over priming",
+      "description": "iOS notification permission dialog over the dimmed opt-in screen.",
       "tags": [
         "Permission",
         "Button",
@@ -132,6 +152,8 @@
     {
       "id": "rbv94p2a",
       "file": "20180423_165329000_iOS.png",
+      "title": "Explore home with categories and feature promo",
+      "description": "Travel explore tab with a search bar, date and guest chips, horizontal category cards, a large Plus promo and bottom tabs.",
       "tags": [
         "Home",
         "Search Bar",
@@ -146,6 +168,8 @@
     {
       "id": "a4stnrt3",
       "file": "20180423_165338000_iOS.png",
+      "title": "Homes around the world listing grid",
+      "description": "Explore feed with a two-by-two grid of stays showing photos, hearts, prices and ratings, and a Show all button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -160,6 +184,8 @@
     {
       "id": "at4nsarc",
       "file": "20180423_165415000_iOS.png",
+      "title": "Profile tab with completion progress steps",
+      "description": "Profile screen with avatar, segmented progress bar for remaining steps and menu rows with icons.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -173,6 +199,8 @@
     {
       "id": "qfvfk07n",
       "file": "20180425_131908000_iOS.png",
+      "title": "Listing detail with sticky check availability",
+      "description": "Stay page with hero photo, title, host avatar, guest and bed facts, description and a price bar with Check availability.",
       "tags": [
         "Product Detail",
         "Avatar",
@@ -184,6 +212,8 @@
     {
       "id": "a7gp35km",
       "file": "20180425_131955000_iOS.png",
+      "title": "Similar homes and experiences on listing",
+      "description": "Scrolled listing page with a carousel of similar stays, experience photo cards and the sticky booking bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -198,6 +228,8 @@
     {
       "id": "wm7a4xf4",
       "file": "20180521_150526000_iOS.png",
+      "title": "Notification permission over settings toggles",
+      "description": "iOS notification dialog over a dimmed notification settings page with push, message and reminder switches.",
       "tags": [
         "Permission",
         "Dialog",
@@ -209,6 +241,8 @@
     {
       "id": "7h2j7p20",
       "file": "20180718_193458000_iOS.png",
+      "title": "Password too short inline error",
+      "description": "Create password screen with masked characters, a white error banner about minimum length, Next and keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -222,6 +256,8 @@
     {
       "id": "ce03thaz",
       "file": "20180718_194032000_iOS.png",
+      "title": "Password reset email sent alert",
+      "description": "Dialog saying to check email for a reset link, over the dimmed forgot password form.",
       "tags": [
         "Signup",
         "Button",
@@ -234,6 +270,8 @@
     {
       "id": "1dn5hfyt",
       "file": "20181210_021437000_iOS.png",
+      "title": "Welcome screen with create account outline",
+      "description": "Teal landing with logo, bold greeting, Facebook button, outlined Create account, More options and legal links.",
       "tags": [
         "Signup",
         "Button",
@@ -245,6 +283,8 @@
     {
       "id": "vkxn4vcw",
       "file": "20181210_021443000_iOS.png",
+      "title": "Log in with saved password autofill",
+      "description": "Login form with email and password fields, emailed link option, Log in button and keyboard password suggestion.",
       "tags": [
         "Login",
         "Button",
@@ -256,6 +296,8 @@
     {
       "id": "vcz8e8jt",
       "file": "20181210_021456000_iOS.png",
+      "title": "Turn on notifications priming with Skip",
+      "description": "White opt-in screen with a chat icon, heading, short reason, a filled Yes button and an outlined Skip button.",
       "tags": [
         "Signup",
         "Button",
@@ -266,6 +308,8 @@
     {
       "id": "gqbpn49e",
       "file": "20181210_021500000_iOS.png",
+      "title": "Notification alert over opt-in screen",
+      "description": "iOS permission dialog for notifications on top of the dimmed priming page.",
       "tags": [
         "Permission",
         "Dialog",
@@ -277,6 +321,8 @@
     {
       "id": "tfb77y7q",
       "file": "20181210_021503000_iOS.png",
+      "title": "Contact sync priming screen",
+      "description": "Opt-in page with a sync icon, explanation of how contacts are used, Sync contacts and Skip buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -287,6 +333,8 @@
     {
       "id": "wjfq49ka",
       "file": "20181210_021513000_iOS.png",
+      "title": "Explore home with personal greeting",
+      "description": "Explore tab with search bar, a question greeting the user by name, category cards and a large promo with Explore Homes button.",
       "tags": [
         "Home",
         "Search Bar",
@@ -301,6 +349,8 @@
     {
       "id": "x277f906",
       "file": "20181210_021541000_iOS.png",
+      "title": "Full-bleed campaign story with date chip",
+      "description": "Photo of a hillside village with a large 19 for 19 campaign title, a back bar, Dates chip and bottom tabs.",
       "tags": [
         "Home",
         "Banner",
@@ -314,6 +364,8 @@
     {
       "id": "psgmdaqm",
       "file": "20181210_021556000_iOS.png",
+      "title": "Date range calendar overlay",
+      "description": "Select dates sheet with a scrolling two-month calendar, today circled, a Clear link and Show results.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -327,6 +379,8 @@
     {
       "id": "z16bb4f3",
       "file": "20181210_021622000_iOS.png",
+      "title": "Location permission alert on explore",
+      "description": "iOS location access dialog with usage reason over the dimmed explore home.",
       "tags": [
         "Permission",
         "Dialog",
@@ -338,6 +392,8 @@
     {
       "id": "tkmn7g97",
       "file": "20181210_021626000_iOS.png",
+      "title": "Explore home with date and guest chips",
+      "description": "Explore tab showing Dates and Guests chips under search, greeting, category cards and a home promo.",
       "tags": [
         "Home",
         "Search Bar",
@@ -352,6 +408,8 @@
     {
       "id": "2txr77kv",
       "file": "20181210_021635000_iOS.png",
+      "title": "Destination search with type chips",
+      "description": "Search screen with a city typed, category filter chips, Nearby and recent searches above the keyboard.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -366,6 +424,8 @@
     {
       "id": "szc3c28s",
       "file": "20181210_021642000_iOS.png",
+      "title": "City homes results with verified grid",
+      "description": "Results for homes in a city with date, guest and filter chips, a two-column listing grid and a floating map button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -380,6 +440,8 @@
     {
       "id": "4gcy1kcj",
       "file": "20181210_021659000_iOS.png",
+      "title": "Filters with trip type and price histogram",
+      "description": "Full-screen filter sheet with toggles for instant book and trip type, a price range slider with histogram and results button.",
       "tags": [
         "Filter & Sort",
         "Button",
@@ -391,6 +453,8 @@
     {
       "id": "3rzdxc0v",
       "file": "20181210_021703000_iOS.png",
+      "title": "Filters for home type and room counts",
+      "description": "Filter list with home type checkboxes and plus and minus steppers for beds, bedrooms and bathrooms.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -404,6 +468,8 @@
     {
       "id": "2agbhr0j",
       "file": "20181210_021705000_iOS.png",
+      "title": "Filters for superhost and amenities",
+      "description": "Filter section with a Superhost toggle, accessibility link and amenity checkboxes.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -416,6 +482,8 @@
     {
       "id": "d814dk8m",
       "file": "20181210_021708000_iOS.png",
+      "title": "Filters for facilities and property type",
+      "description": "Scrolled filter list of facility and property type checkboxes above the show homes button.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -427,6 +495,8 @@
     {
       "id": "43tksm4r",
       "file": "20181210_021713000_iOS.png",
+      "title": "Filters for unique homes and house rules",
+      "description": "Checkbox filters for boats, castles, tiny houses and similar, then house rules and the results button.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -439,6 +509,8 @@
     {
       "id": "fqcq8gv6",
       "file": "20181212_041313000_iOS.png",
+      "title": "Welcome back with continue as account",
+      "description": "Teal welcome screen offering to continue with a saved Google account or use another, with legal links.",
       "tags": [
         "Signup",
         "Button",

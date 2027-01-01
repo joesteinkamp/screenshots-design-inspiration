@@ -14,6 +14,8 @@
     {
       "id": "ecep3nj8",
       "file": "Screen Shot 2020-08-17 at 6.48.02 PM.png",
+      "title": "Site setup loading screen",
+      "description": "Dark full-screen interstitial saying the new workspace is almost ready, with a spinner and platform credit.",
       "tags": [
         "Loading",
         "Text Field",
@@ -25,6 +27,8 @@
     {
       "id": "jq8ms0b4",
       "file": "Screen Shot 2020-08-17 at 6.48.15 PM.png",
+      "title": "Team site home with welcome post",
+      "description": "New team blog with sidebar filters and members, a what's happening composer and an onboarding post about inviting people.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -39,6 +43,8 @@
     {
       "id": "16zj2qnr",
       "file": "Screen Shot 2020-08-17 at 6.48.42 PM.png",
+      "title": "Inline post editor with formatting toolbar",
+      "description": "Focused empty composer showing block and text formatting controls and a Post button above the welcome post.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -53,6 +59,8 @@
     {
       "id": "ag1zgz2f",
       "file": "Screen Shot 2020-08-17 at 6.49.06 PM.png",
+      "title": "Status update typed before posting",
+      "description": "Composer holding a large heading-style line about returning from vacation, with toolbar and Post button.",
       "tags": [
         "Home",
         "Avatar",
@@ -67,6 +75,8 @@
     {
       "id": "49m16f98",
       "file": "Screen Shot 2020-08-17 at 6.49.18 PM.png",
+      "title": "New post published at top of feed",
+      "description": "Feed with the fresh update showing Reply, Following and Like buttons above the older welcome post.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -81,6 +91,8 @@
     {
       "id": "64j9d3tj",
       "file": "Screen Shot 2020-08-17 at 6.49.27 PM.png",
+      "title": "Empty inline reply editor under post",
+      "description": "Comment thread expanded with a blank rich text box, Cancel and Reply buttons.",
       "tags": [
         "Home",
         "Button",
@@ -95,6 +107,8 @@
     {
       "id": "a1k6zwwf",
       "file": "Screen Shot 2020-08-17 at 6.49.37 PM.png",
+      "title": "Mention autocomplete while replying",
+      "description": "Reply box with a partial at-mention typed and a suggestion popup showing the matching teammate.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -108,6 +122,8 @@
     {
       "id": "exdkee2c",
       "file": "Screen Shot 2020-08-17 at 6.49.47 PM.png",
+      "title": "Reply drafted with a username mention",
+      "description": "Comment editor with the completed mention and a short message, ready to send.",
       "tags": [
         "Home",
         "Button",
@@ -122,6 +138,8 @@
     {
       "id": "0d0g0k8y",
       "file": "Screen Shot 2020-08-17 at 6.49.59 PM.png",
+      "title": "Posted comment with highlighted mention",
+      "description": "Published reply under the update with the mention shown as a purple chip and reply and like links.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -136,6 +154,8 @@
     {
       "id": "mqng31ww",
       "file": "Screen Shot 2020-08-17 at 6.50.04 PM.png",
+      "title": "My mentions filtered feed",
+      "description": "Sidebar filter selected, showing only the post and comment thread that mention the user.",
       "tags": [
         "Browse & Discover",
         "Checkbox",
@@ -150,6 +170,8 @@
     {
       "id": "xajjfpcf",
       "file": "Screen Shot 2020-08-17 at 6.50.18 PM.png",
+      "title": "All caught up on new comments",
+      "description": "Empty state with a large check mark and return to home link, with the new comments filter selected.",
       "tags": [
         "Home",
         "Avatar",
@@ -164,6 +186,8 @@
     {
       "id": "h11t7qmz",
       "file": "Screen Shot 2020-08-17 at 6.50.22 PM.png",
+      "title": "All caught up on new posts",
+      "description": "Same empty check mark state with the new posts filter highlighted in the sidebar.",
       "tags": [
         "Home",
         "Avatar",
@@ -177,6 +201,8 @@
     {
       "id": "60zp9a5n",
       "file": "Screen Shot 2020-08-17 at 6.50.32 PM.png",
+      "title": "Dark slide-out menu with documents and links",
+      "description": "Feed with the sidebar switched to a dark menu showing an empty documents section and a learn more link.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -191,6 +217,8 @@
     {
       "id": "1kr7k780",
       "file": "Screen Shot 2020-08-17 at 6.50.41 PM.png",
+      "title": "Editor welcome guide, website introduction",
+      "description": "First slide of a three-step modal over a dimmed page editor, with text beside a block layout illustration and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -205,6 +233,8 @@
     {
       "id": "pha9gsr8",
       "file": "Screen Shot 2020-08-17 at 6.50.45 PM.png",
+      "title": "Editor welcome guide, adding content",
+      "description": "Second guide slide explaining the plus button, with a block picker illustration, Previous and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -219,6 +249,8 @@
     {
       "id": "zxs8hhn6",
       "file": "Screen Shot 2020-08-17 at 6.50.47 PM.png",
+      "title": "Editor welcome guide, previewing the site",
+      "description": "Final guide slide about preview with a page wireframe illustration and a Get started button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -233,6 +265,8 @@
     {
       "id": "kgjfbyda",
       "file": "Screen Shot 2020-08-17 at 6.50.51 PM.png",
+      "title": "Blank page editor with settings sidebar",
+      "description": "Empty title and body fields with toolbar, disabled Publish and a page panel for visibility, permalink and image.",
       "tags": [
         "Edit",
         "Text Field",
@@ -247,6 +281,8 @@
     {
       "id": "k2g4tejg",
       "file": "Screen Shot 2020-08-17 at 6.51.34 PM.png",
+      "title": "Pre-publish check panel for a page",
+      "description": "Filled page about weekly team routines with a right panel asking to confirm visibility and timing before Publish.",
       "tags": [
         "Home",
         "Text Field",
@@ -261,6 +297,8 @@
     {
       "id": "2bx5myrt",
       "file": "Screen Shot 2020-08-17 at 6.51.38 PM.png",
+      "title": "Page publishing in progress button state",
+      "description": "Page editor side panel with an animated Updating button, Cancel and a loading spinner.",
       "tags": [
         "Home",
         "Text Field",
@@ -274,6 +312,8 @@
     {
       "id": "tmy3gcx1",
       "file": "Screen Shot 2020-08-17 at 6.51.40 PM.png",
+      "title": "Page published confirmation with share link",
+      "description": "Panel saying the page is live with its address, View Page and Copy Link, plus a dark toast at bottom left.",
       "tags": [
         "Home",
         "Button",
@@ -286,6 +326,8 @@
     {
       "id": "dfp6tm60",
       "file": "Screen Shot 2020-08-17 at 6.51.46 PM.png",
+      "title": "Published team document with contributors",
+      "description": "Document view with dark sidebar listing the page, short weekly schedule, contributor with revision count and Like.",
       "tags": [
         "Home",
         "Button",
@@ -300,6 +342,8 @@
     {
       "id": "wh4fjnc0",
       "file": "Screen Shot 2020-08-17 at 6.51.58 PM.png",
+      "title": "Keyboard shortcuts overlay with key caps",
+      "description": "Centered white modal on a darkened page listing single-key commands for search, compose, reply and navigation.",
       "tags": [
         "Action Option",
         "Button",
@@ -310,6 +354,8 @@
     {
       "id": "vrfr235h",
       "file": "Screen Shot 2020-08-17 at 6.52.15 PM.png",
+      "title": "Notifications drawer with category tabs",
+      "description": "Right panel open from the bell with all, unread, comments, follows and likes tabs and today's items over the feed.",
       "tags": [
         "Browse & Discover",
         "Avatar",

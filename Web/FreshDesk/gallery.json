@@ -15,6 +15,8 @@
     {
       "id": "dcm6vfhc",
       "file": "cjick58j501o0imfzgv7yktmo-website-support-2x.full.png",
+      "title": "Feedback widget with suggested help articles",
+      "description": "Popup support form with email, name, subject, rich text message and issue type, next to a panel of matching article suggestions as the subject is typed.",
       "tags": [
         "Feedback",
         "Text Field",
@@ -26,6 +28,8 @@
     {
       "id": "42ptez61",
       "file": "cjiu71kz1000dz6fzhxsqv04p-sla-management.full.png",
+      "title": "SLA policy editor with priority targets",
+      "description": "Admin form with name and description, then a table setting response and resolution times, business hours and escalation toggles per priority.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -39,6 +43,8 @@
     {
       "id": "9xx4bt7s",
       "file": "cjiu71m7q001bz6fz4wb9pxws-ticket-list.full.png",
+      "title": "Ticket inbox with right filter panel",
+      "description": "Helpdesk queue in a browser frame: icon sidebar, ticket rows with status tags and priority dropdowns, and a column of filter selects, fading at the bottom.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -53,6 +59,8 @@
     {
       "id": "qxx9tc24",
       "file": "cjojuanc4005asgg0tby651ye-collaborations-made-stronger-2x-88fe9a6e.full.png",
+      "title": "Agent assignment picker on a ticket",
+      "description": "Ticket detail with a popover for choosing group and agent over the properties column, and a highlighted Discuss button on a dimmed page.",
       "tags": [
         "Action Option",
         "Button",
@@ -66,6 +74,8 @@
     {
       "id": "tsgfadsm",
       "file": "cjojup2t9002pugfzylwzskn1-answers-made-available-faster-2x-28ee3cb8.full.png",
+      "title": "Help center home with getting started cards",
+      "description": "Support portal with tab navigation, two illustrated cards for setup help and community, a knowledge base section and a chat bubble.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -80,6 +90,8 @@
     {
       "id": "8gmhvbb8",
       "file": "cjojux6fu0049tnfz0otiywnq-insights-made-more-accessible-2x-b65acc39.full.png",
+      "title": "Dashboard editor with widget library panel",
+      "description": "Support metrics dashboard in edit mode with score cards, satisfaction faces, leaderboard and bar chart, and a right-side library of widgets to add.",
       "tags": [
         "Dashboard",
         "Card",
@@ -94,6 +106,8 @@
     {
       "id": "rc2t8k4s",
       "file": "cjqmb041a007mrmg06h4sh3l2-conversations-made-easier.full.png",
+      "title": "Filtered ticket list in card view",
+      "description": "All tickets as cards with avatars, status tags, priority and assignee, beside applied filter chips for agent, created time, status and type.",
       "tags": [
         "Home",
         "Card",
@@ -108,6 +122,8 @@
     {
       "id": "921m86xw",
       "file": "cjqnq367r00yaecg0dcha200t-view-insights-at-a-glance-new-2x-ec9b5a83.full.png",
+      "title": "Support metrics dashboard with agent charts",
+      "description": "Grid of ticket counts and response time cards above horizontal bar charts of open tickets by agent, type and priority.",
       "tags": [
         "Dashboard",
         "Card",
@@ -122,6 +138,8 @@
     {
       "id": "r6vme1q1",
       "file": "cjselv63r000glvg0dv8o3z7e-ticket-list.full.png",
+      "title": "Ticket list with empty filter fields",
+      "description": "Card-view queue of phone and email tickets with a filter column set mostly to Any and a field search, fading out at the bottom.",
       "tags": [
         "Dashboard",
         "Card",
@@ -136,6 +154,8 @@
     {
       "id": "vw6scq1g",
       "file": "cjselxyyw003ulvg0onyiktqs-phone-support.full.png",
+      "title": "Live call center queue monitor",
+      "description": "Three columns listing callers waiting, calls in conversation with talk times, and agents, with an active call control bar at bottom right.",
       "tags": [
         "Dashboard",
         "Card",
@@ -150,6 +170,8 @@
     {
       "id": "gr1jcssn",
       "file": "cjsem2ln4003e39g027bwyly3-chat-support.full.png",
+      "title": "Floating chat widget with ticket history",
+      "description": "Messaging popup over a placeholder ticket list, with a conversation switcher, past tickets, collapsible customer details and a reply box.",
       "tags": [
         "Home",
         "Card",
@@ -164,6 +186,8 @@
     {
       "id": "afnwvk79",
       "file": "cjvnnm56b00qy69g0d25utdil-collaboration-webpage-2.full.png",
+      "title": "Internal discussion drawer beside a ticket",
+      "description": "Phone-reported ticket with a right-side team chat panel showing short mentions and replies and a message input.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -176,6 +200,8 @@
     {
       "id": "6xtjtdt9",
       "file": "cjvp3hj4o00cqk3g03pg338s7-collaboration-webpage-1.full.png",
+      "title": "Team chat thread with quoted replies",
+      "description": "Ticket in a browser frame with a discussion panel holding a longer agent conversation, quoted messages and participant avatars.",
       "tags": [
         "Home",
         "Button",
@@ -190,6 +216,8 @@
     {
       "id": "eankek6j",
       "file": "cjvp3iegd00ehk3g01t9v2s99-collaboration-shared-ownership.full.png",
+      "title": "Internal group assignment dropdown on ticket",
+      "description": "Ticket properties with a searchable group list open, showing member counts and chevrons, beside collapsed app panels on the right.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -203,6 +231,8 @@
     {
       "id": "8rm1asbh",
       "file": "cjvp3j6kf00e4jfg01oq3gu2k-collaboration-webpage-parent-child.full.png",
+      "title": "Create child ticket slide-over form",
+      "description": "Right drawer over a dimmed ticket with priority, prefilled description, subject, contact, status and assignment fields.",
       "tags": [
         "Action Option",
         "Button",
@@ -215,6 +245,8 @@
     {
       "id": "8vs8ks1c",
       "file": "cjvp3ju0600g6jfg0hcxw7whf-collaboration-webpage-tracker.full.png",
+      "title": "Link ticket to tracker drawer",
+      "description": "Slide-over with a contact filter and search, and a list of recent tracker tickets with group, agent and status.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -226,6 +258,8 @@
     {
       "id": "78c6n5wd",
       "file": "cjx071men00kfbog0pavh833z-email-support.full.png",
+      "title": "Email reply composer with product dropdown",
+      "description": "Ticket conversation with an inline reply editor and a properties column showing due dates and an open product select.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -237,6 +271,8 @@
     {
       "id": "kmszh8zg",
       "file": "cjx7grlxm01r47og0mzjwe6pt-screenshot-2019-06-22-at-5-19-57-pm.full.png",
+      "title": "Analytics report library in grid view",
+      "description": "Curated reports shown as thumbnail cards with mini donut, table, bar and stat previews, with a New Report button and pagination.",
       "tags": [
         "Dashboard",
         "Card",
@@ -251,6 +287,8 @@
     {
       "id": "qx81rq2h",
       "file": "cjx8u54lx028x8hg0jhn1dup8-custom-reports.full.png",
+      "title": "Line chart report builder with configure panel",
+      "description": "Custom report with a chart type select and line chart on the left, metrics, filters and group-by controls on the right, and a collapsed table.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -265,6 +303,8 @@
     {
       "id": "ds03qphg",
       "file": "cjxczh6q501rhagg0d396txkr-spot-problems-and-react-quickly-2x.full.png",
+      "title": "Field service report with stat widgets",
+      "description": "Curated dashboard with a status donut, ticket counts needing attention or unassigned, and a weekly line chart, with Export PDF.",
       "tags": [
         "Dashboard",
         "Badge",
@@ -278,6 +318,8 @@
     {
       "id": "dpzq0rff",
       "file": "cjxebl4db00o77wg0kiakjmr2-screenshot-2019-06-26-at-3-35-50-pm.full.png",
+      "title": "Ticket creation rules list with toggles",
+      "description": "Automations page with tabs, numbered rule cards with enable switches and last-modified rows, a New rule button and an explanatory side column.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -292,6 +334,8 @@
     {
       "id": "4c14249g",
       "file": "cjxebs1lq00r07wg09pmbgz5x-automatic-ticket-1.full.png",
+      "title": "Ticket assignment mode radio options",
+      "description": "Close-up of round robin, load balanced and skill based options, the last selected with a tickets-per-agent limit dropdown.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -303,6 +347,8 @@
     {
       "id": "x2b9x77x",
       "file": "cjxebztpw00tu7wg04bfeaykx-priorit.full.png",
+      "title": "Rule condition builder with keyword chips",
+      "description": "Close-up of match any or all radios, field and operator selects, a tag input holding keywords, a match case toggle and add condition.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -317,6 +363,8 @@
     {
       "id": "9pb355hc",
       "file": "cjxec1pzs00uy8fg0ax0gysn0-requester-notification.full.png",
+      "title": "Requester email notification toggle list",
+      "description": "Notification settings tabs above rows of email events, each with an on/off switch and Edit button, one switch locked.",
       "tags": [
         "Settings & Preferences",
         "Tab",
@@ -329,6 +377,8 @@
     {
       "id": "61gh85kn",
       "file": "cjxec2wbw00vf8kg0kqzfjesv-action.full.png",
+      "title": "Automation trigger performer and event picker",
+      "description": "Close-up rule section with radios for who performed an action and two selects defining a feedback event, plus Add new event.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -341,6 +391,8 @@
     {
       "id": "ttn0chje",
       "file": "cjxekrw4z01hc7wg09cu3k70j-share-context-with-field-teams-with-appointments-2x.full.png",
+      "title": "Create service task drawer with appointment",
+      "description": "Slide-over beside a field visit ticket with product notes, appointment start and end, technician, status and priority, and Create actions.",
       "tags": [
         "Action Option",
         "Button",
@@ -354,6 +406,8 @@
     {
       "id": "4fra4bea",
       "file": "cjxvuq4po049y3jg0ktpi6ps5-fsm-screenshot-2x.full.png",
+      "title": "Field service admin with spotlighted cards",
+      "description": "Onboarding highlight over technicians and service groups cards, with reports card and intro video banner dimmed around them.",
       "tags": [
         "Home",
         "Card",
@@ -368,6 +422,8 @@
     {
       "id": "bsydzfze",
       "file": "cjypnhnyy00jwslfzf4ndj0jj-automations.full.png",
+      "title": "Automation rules page with ordering guidance",
+      "description": "Ticket creation tab listing ordered if-then rules with enable switches, Reorder and New rule buttons, and help text saying first match wins.",
       "tags": [
         "Settings & Preferences",
         "Accordion",

@@ -17,6 +17,8 @@
     {
       "id": "f3338gy3",
       "file": "20180716_122544000_iOS.png",
+      "title": "Location services priming dialog",
+      "description": "Custom card with a location arrow icon, explanation for forecasts and Cancel or Allow on a blue gradient.",
       "tags": [
         "Permission",
         "Button",
@@ -27,6 +29,8 @@
     {
       "id": "m78qyy20",
       "file": "20180716_122553000_iOS.png",
+      "title": "Help menu for bugs and suggestions",
+      "description": "Instabug feedback sheet offering report a problem, suggest an improvement, talk to us and Cancel over a blurred gradient.",
       "tags": [
         "Feedback",
         "Button",
@@ -37,6 +41,8 @@
     {
       "id": "ms766kry",
       "file": "20180716_122557000_iOS.png",
+      "title": "System location permission on gradient",
+      "description": "Native alert with while using, always allow and don't allow options over a dimmed blue gradient.",
       "tags": [
         "Permission",
         "Button",
@@ -48,6 +54,8 @@
     {
       "id": "dndhjbdk",
       "file": "20180716_122603000_iOS.png",
+      "title": "Finding location loading screen",
+      "description": "Blue gradient with a white map pin, small shadow and Finding Location label.",
       "tags": [
         "Loading",
         "Loading Indicator",
@@ -59,6 +67,8 @@
     {
       "id": "kjcsbvbh",
       "file": "20180716_122609000_iOS.png",
+      "title": "Push notification priming over forecast",
+      "description": "Custom card with a bell icon asking to enable weather alerts, with Cancel and Allow, over the forecast.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -70,6 +80,8 @@
     {
       "id": "1kk65j8j",
       "file": "20180716_122614000_iOS.png",
+      "title": "System notification prompt over forecast",
+      "description": "Native notifications permission alert with Don't Allow and Allow over the dimmed current weather screen.",
       "tags": [
         "Permission",
         "Dialog",
@@ -81,6 +93,8 @@
     {
       "id": "j8e5m3vz",
       "file": "20180716_122623000_iOS.png",
+      "title": "Current weather with hourly curve",
+      "description": "Illustrated sun and clouds, large temperature, condition summary, hourly temperature curve with rain chances and a details card.",
       "tags": [
         "Home",
         "Icon",
@@ -91,6 +105,8 @@
     {
       "id": "khcagzqt",
       "file": "20180716_122645000_iOS.png",
+      "title": "Weather details and week overview bars",
+      "description": "Scrolled forecast with hourly strip, humidity and visibility card and a weekly list with temperature range bars.",
       "tags": [
         "Home",
         "Card",
@@ -105,6 +121,8 @@
     {
       "id": "bwy6m5h6",
       "file": "20180716_122650000_iOS.png",
+      "title": "Precipitation, sun and wind cards",
+      "description": "Forecast bottom with precipitation intensity chart, sunrise to sunset arc, moon phase, wind readings and data source credit.",
       "tags": [
         "Home",
         "Card",
@@ -119,6 +137,8 @@
     {
       "id": "dd3rvsz2",
       "file": "20180716_122728000_iOS.png",
+      "title": "Onboarding greeting from cloud mascot",
+      "description": "Blue intro page with a smiling cloud on a white card, greeting and page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -130,6 +150,8 @@
     {
       "id": "ewvg9rx4",
       "file": "20180716_122733000_iOS.png",
+      "title": "Onboarding page about sunny alerts",
+      "description": "Orange intro page with a smiling sun card saying it will notify on warm sunny weather.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -140,6 +162,8 @@
     {
       "id": "kkpth37a",
       "file": "20180716_122737000_iOS.png",
+      "title": "Onboarding page about temperature safety",
+      "description": "Blue intro page with two thermometers, snowflake and drop illustration about cold and hot weather.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -150,6 +174,8 @@
     {
       "id": "xjpt1wmx",
       "file": "20180716_122741000_iOS.png",
+      "title": "Final onboarding page with Get Started",
+      "description": "Orange intro page with a hiker illustration about activity and clothing advice and a Get Started link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -163,6 +189,8 @@
     {
       "id": "qaaq8523",
       "file": "20180716_122745000_iOS.png",
+      "title": "Location alert over empty weather card",
+      "description": "Native location prompt over a dimmed weather card with placeholder values and unit toggle.",
       "tags": [
         "Permission",
         "Button",
@@ -177,6 +205,8 @@
     {
       "id": "c3z6zbfn",
       "file": "20180716_122750000_iOS.png",
+      "title": "Simple current temperature card",
+      "description": "Orange screen with a white card showing a cloud and sun icon, large temperature, condition, rain and humidity percentages.",
       "tags": [
         "Home",
         "Icon",
@@ -187,6 +217,8 @@
     {
       "id": "msehazba",
       "file": "20180716_122800000_iOS.png",
+      "title": "Weather advice card suggesting a walk",
+      "description": "Second page of the weather card with the icon and two lines of advice about the air and going for a walk.",
       "tags": [
         "Home",
         "Icon",

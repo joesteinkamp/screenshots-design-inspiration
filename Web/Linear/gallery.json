@@ -15,6 +15,8 @@
     {
       "id": "8ap3rzfc",
       "file": "Screen Shot 2021-08-04 at 8.01.26 PM.png",
+      "title": "Issue search before typing",
+      "description": "Dark search view with empty query field and a single recent issue listed beside the team sidebar.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -29,6 +31,8 @@
     {
       "id": "9z7ptqz3",
       "file": "Screen Shot 2021-08-04 at 8.01.41 PM.png",
+      "title": "Search results with highlighted matches",
+      "description": "Typed query returns two issue rows with the matched word highlighted, showing priority, ID and date.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -43,6 +47,8 @@
     {
       "id": "c3p2kdgf",
       "file": "Screen Shot 2021-08-04 at 8.02.48 PM.png",
+      "title": "Filter command menu over search results",
+      "description": "Floating palette listing filter by content, status, priority, assignee, subscriber, creator and label.",
       "tags": [
         "Filter & Sort",
         "Dropdown Menu",
@@ -54,6 +60,8 @@
     {
       "id": "j16kvjze",
       "file": "Screen Shot 2021-08-04 at 8.02.57 PM.png",
+      "title": "Status filter picker with issue counts",
+      "description": "Palette with a single to-do checkbox option and its count, plus a row for statuses with no matching issues.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -68,6 +76,8 @@
     {
       "id": "mr1tmkcb",
       "file": "Screen Shot 2021-08-04 at 8.03.21 PM.png",
+      "title": "Empty notification inbox",
+      "description": "Inbox view with only a centered checkmark and a no notifications message, dark mode.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -82,6 +92,8 @@
     {
       "id": "2dy5myhp",
       "file": "Screen Shot 2021-08-04 at 8.03.48 PM.png",
+      "title": "Assigned issues intro card",
+      "description": "First-visit explainer for the personal issue list with a keyboard shortcut hint and Ok button, under Assigned, Created and Subscribed tabs.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -96,6 +108,8 @@
     {
       "id": "ksm2zy5n",
       "file": "Screen Shot 2021-08-04 at 8.04.01 PM.png",
+      "title": "Custom views empty state",
+      "description": "Stacked-layers illustration beside text explaining saved filtered views, with a Create a view button.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -110,6 +124,8 @@
     {
       "id": "1e06zgxg",
       "file": "Screen Shot 2021-08-04 at 8.04.21 PM.png",
+      "title": "Project timeline with no projects",
+      "description": "Empty timeline with month and week header, Active and Closed tabs, folder icon and create project link.",
       "tags": [
         "Dashboard",
         "Side Navigation",
@@ -124,6 +140,8 @@
     {
       "id": "2xcjy0hx",
       "file": "Screen Shot 2021-08-04 at 8.04.56 PM.png",
+      "title": "New project modal over timeline",
+      "description": "Compact dialog with name and description fields, status, lead, members and date chips, and a create button.",
       "tags": [
         "Add & Create",
         "Button",
@@ -137,6 +155,8 @@
     {
       "id": "8y017k16",
       "file": "Screen Shot 2021-08-04 at 8.05.21 PM.png",
+      "title": "Timeline after creating a project",
+      "description": "One project row and its bar on the timeline, with a success toast in the lower right linking to it.",
       "tags": [
         "Kanban Board",
         "Side Navigation",
@@ -149,6 +169,8 @@
     {
       "id": "jjws59zv",
       "file": "linear.app_jtdesign_welcome (1).png",
+      "title": "Theme chooser with dark selected",
+      "description": "Onboarding step with light and dark preview cards, dark outlined, Continue button and progress dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -162,6 +184,8 @@
     {
       "id": "jkd1q70n",
       "file": "linear.app_jtdesign_welcome (2).png",
+      "title": "Theme chooser with light selected",
+      "description": "The same style picker rendered in light mode with the light preview card outlined.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -174,6 +198,8 @@
     {
       "id": "axj2bmgh",
       "file": "linear.app_jtdesign_welcome (3).png",
+      "title": "Command menu shortcut tutorial",
+      "description": "Onboarding step showing two large keyboard keys for opening the command menu and a Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -185,6 +211,8 @@
     {
       "id": "4d5w1hr2",
       "file": "linear.app_jtdesign_welcome (4).png",
+      "title": "Connect GitHub onboarding step",
+      "description": "GitHub logo, a three-point checklist of what the integration does, an authenticate button and a skip link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -196,6 +224,8 @@
     {
       "id": "66sfzfm1",
       "file": "linear.app_jtdesign_welcome (5).png",
+      "title": "Invite co-workers onboarding step",
+      "description": "Email list textarea with a send invites button inside a card, and Continue below, dark mode.",
       "tags": [
         "Invite Teammates",
         "Text Field",
@@ -208,6 +238,8 @@
     {
       "id": "x4xpdd8r",
       "file": "linear.app_jtdesign_welcome(Desktop) (1).png",
+      "title": "Onboarding complete with next steps",
+      "description": "All-set screen with three tip columns on inviting the team, integrations and keyboard shortcuts, plus an open app button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -220,6 +252,8 @@
     {
       "id": "tx8wyxvk",
       "file": "linear.app_jtdesign_welcome(Desktop) (2).png",
+      "title": "Active issues explainer over issue list",
+      "description": "Dialog with three status icons describing active work, layered on a ten-item to-do list.",
       "tags": [
         "Kanban Board",
         "Accordion",
@@ -234,6 +268,8 @@
     {
       "id": "3jxfg71v",
       "file": "linear.app_jtdesign_welcome(Desktop) (3).png",
+      "title": "Issue list with desktop app toast",
+      "description": "Ten starter issues grouped under to-do, with a lower-right card promoting the desktop download.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -248,6 +284,8 @@
     {
       "id": "w0tng760",
       "file": "linear.app_jtdesign_welcome(Desktop) (4).png",
+      "title": "Active issue list grouped by status",
+      "description": "Dense dark table of ten to-do issues with priority bars, IDs, titles, dates and assignee icons.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -262,6 +300,8 @@
     {
       "id": "n4jm9yw7",
       "file": "linear.app_jtdesign_welcome(Desktop) (5).png",
+      "title": "Assignee picker dropdown on issue row",
+      "description": "Small popover on the first issue offering unassigned or a team member, opened from the avatar column.",
       "tags": [
         "Home",
         "Accordion",
@@ -276,6 +316,8 @@
     {
       "id": "axxzgvb1",
       "file": "linear.app_jtdesign_welcome(Desktop) (6).png",
+      "title": "Issue detail overlay with embedded video",
+      "description": "Welcome issue opened in a panel with description, video player and a right column for status, priority, assignee and labels.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -290,6 +332,8 @@
     {
       "id": "7n6r9m7z",
       "file": "linear.app_jtdesign_welcome(Desktop) (7).png",
+      "title": "Priority dropdown on issue detail",
+      "description": "Popover in the issue panel listing no priority, urgent, high, medium and low, with high highlighted.",
       "tags": [
         "Home",
         "Button",
@@ -304,6 +348,8 @@
     {
       "id": "6gt4jdmb",
       "file": "linear.app_jtdesign_welcome(Desktop) (8).png",
+      "title": "Welcome issue detail with high priority",
+      "description": "Same issue panel as the video overlay view, with no menu open and priority shown as high.",
       "tags": [
         "Home",
         "Accordion",
@@ -318,6 +364,8 @@
     {
       "id": "7bccz64g",
       "file": "linear.app_jtdesign_welcome(Desktop).png",
+      "title": "Subscribe to product updates step",
+      "description": "Onboarding card with a weekly email toggle turned off, a social follow button and Continue.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -330,6 +378,8 @@
     {
       "id": "0x71mwfb",
       "file": "linear.app_jtdesign_welcome.png",
+      "title": "Onboarding welcome with Get Started",
+      "description": "Centered logo, large welcome headline, one-line pitch and a single button above progress dots, dark mode.",
       "tags": [
         "Guided Tour & Tutorial",
         "Logo",

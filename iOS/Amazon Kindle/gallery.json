@@ -18,6 +18,8 @@
     {
       "id": "nayydmbh",
       "file": "IMG_8148.png",
+      "title": "E-reader sign in form",
+      "description": "Web-style sign-in with email and password fields, show password checkbox, Sign-In and create account buttons.",
       "tags": [
         "Login",
         "Button",
@@ -30,6 +32,8 @@
     {
       "id": "c3f9sndt",
       "file": "IMG_8149.png",
+      "title": "Two-step verification code entry",
+      "description": "Verification page asking for a one-time password from an authenticator app, with a remember browser checkbox.",
       "tags": [
         "Verification",
         "Checkbox",
@@ -42,6 +46,8 @@
     {
       "id": "0x7hgg09",
       "file": "IMG_8150.png",
+      "title": "Reading app welcome with Get Started",
+      "description": "Night-sky welcome with a silhouette of a child reading under a tree, intro text and a Get Started button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -55,6 +61,8 @@
     {
       "id": "8gs5kexx",
       "file": "IMG_8151.png",
+      "title": "Discover books store with recommendations",
+      "description": "Store modal with search, a Prime promo banner, category links and book cover carousels.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -67,6 +75,8 @@
     {
       "id": "86n79jyg",
       "file": "IMG_8152.png",
+      "title": "Reading home with library and charts",
+      "description": "Home tab with search, notification badge, library covers, a bestseller row and a reading goal section.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -81,6 +91,8 @@
     {
       "id": "pnxqty33",
       "file": "IMG_8153.png",
+      "title": "Notifications list of reading nudges",
+      "description": "Notification feed with icon or cover, title, text and date per row, and delete and close controls.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -94,6 +106,8 @@
     {
       "id": "rjerf50b",
       "file": "IMG_8154.png",
+      "title": "Library cover grid with downloaded tab",
+      "description": "Library tab with search, All and Downloaded tabs, filter and sort icons and a three-column cover grid.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -108,6 +122,8 @@
     {
       "id": "15brd286",
       "file": "IMG_8155.png",
+      "title": "Welcome alert over book store",
+      "description": "Dialog with an orange OK button explaining the app reads purchased books, over the dimmed Discover page.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dialog",
@@ -119,6 +135,8 @@
     {
       "id": "gqjk3wvw",
       "file": "IMG_8156.png",
+      "title": "Store genre side drawer",
+      "description": "Slide-out menu with lists, storefront, book genres and subscription sections over the Discover page.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -130,6 +148,8 @@
     {
       "id": "g018y0n2",
       "file": "IMG_8157.png",
+      "title": "More tab with sync and settings",
+      "description": "Menu list with community, reading insights, sync, settings and help rows.",
       "tags": [
         "Home",
         "Button",
@@ -143,6 +163,8 @@
     {
       "id": "fkbz5fv9",
       "file": "IMG_8158.png",
+      "title": "Library row with book downloading",
+      "description": "Home tab where one cover is dimmed with a cancel cross while it downloads, above a bestseller row.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -157,6 +179,8 @@
     {
       "id": "1techrv7",
       "file": "IMG_8159.png",
+      "title": "Library row with download complete tick",
+      "description": "Home tab with a check badge on the just-downloaded cover in the library carousel.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -171,6 +195,8 @@
     {
       "id": "bh6rsjrh",
       "file": "IMG_8160.png",
+      "title": "Book opened with tap hint banner",
+      "description": "Reader showing a cover page with a top banner explaining to tap the middle for font and reading options.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -182,6 +208,8 @@
     {
       "id": "dssc0djh",
       "file": "IMG_8161.png",
+      "title": "Reader coach mark for text settings",
+      "description": "Dimmed reader with toolbar and a step one of two tooltip pointing to the Aa button, with Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -192,6 +220,8 @@
     {
       "id": "jp3ckkve",
       "file": "IMG_8162.png",
+      "title": "Reader coach mark for closing book",
+      "description": "Step two tooltip pointing to the down arrow in the reader toolbar, with a Done button.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -203,6 +233,8 @@
     {
       "id": "6w3q0kf3",
       "file": "IMG_8163.png",
+      "title": "Distraction-free reading page",
+      "description": "Full-screen serif book text on white with only location and percentage in the footer.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -213,6 +245,8 @@
     {
       "id": "awp7jd4k",
       "file": "IMG_8164.png",
+      "title": "In-book search field with keyboard",
+      "description": "Empty search box asking for a word or phrase, Cancel link and keyboard over a blank area.",
       "tags": [
         "Search",
         "Search Bar",
@@ -225,6 +259,8 @@
     {
       "id": "08jdcy4t",
       "file": "IMG_8165.png",
+      "title": "In-book search results with highlighted matches",
+      "description": "List of passages with location numbers and the matched word underlined in bold, plus Google and Wikipedia links.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -234,6 +270,8 @@
     {
       "id": "ccqvqy1e",
       "file": "IMG_8166.png",
+      "title": "Reading appearance panel, light",
+      "description": "Bottom panel with brightness slider, text size buttons, font row, page color swatches and line spacing, White selected.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -247,6 +285,8 @@
     {
       "id": "t1mrc20d",
       "file": "IMG_8167.png",
+      "title": "Reading appearance panel, dark",
+      "description": "Book page in white-on-black with the appearance panel and the Black theme swatch selected.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -260,6 +300,8 @@
     {
       "id": "j1fvnkrs",
       "file": "IMG_8168.png",
+      "title": "Sepia page color in appearance panel",
+      "description": "Reader text on a cream background with the Sepia swatch outlined in the settings panel.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -273,6 +315,8 @@
     {
       "id": "e1zp4fyd",
       "file": "IMG_8169.png",
+      "title": "Green page color with tight spacing",
+      "description": "Reader on pale green with the Green swatch selected and the narrowest line spacing.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -286,6 +330,8 @@
     {
       "id": "4b3z8nah",
       "file": "IMG_8170.png",
+      "title": "Appearance panel at minimum brightness",
+      "description": "Reader and settings panel heavily darkened with the brightness slider dragged to the far left.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -299,6 +345,8 @@
     {
       "id": "cw0yay1q",
       "file": "IMG_8171.png",
+      "title": "Green page with medium line spacing",
+      "description": "Appearance panel with the middle line spacing option selected on a green page.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -312,6 +360,8 @@
     {
       "id": "scdv43hh",
       "file": "IMG_8172.png",
+      "title": "Green page with wide line spacing",
+      "description": "Appearance panel with the widest line spacing selected, showing looser text above.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -325,6 +375,8 @@
     {
       "id": "t8pwz497",
       "file": "IMG_8173.png",
+      "title": "Font picker list in reader",
+      "description": "Scrollable list of typefaces each set in its own style, with a tick on the current one, inside the appearance panel.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -339,6 +391,8 @@
     {
       "id": "mpxjn2yq",
       "file": "IMG_8174.png",
+      "title": "Reader at largest text size",
+      "description": "Very large serif text on green with the increase size button disabled in the appearance panel.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -352,6 +406,8 @@
     {
       "id": "mg7kpq9y",
       "file": "IMG_8175.png",
+      "title": "Reader at smallest text size",
+      "description": "Dense small text filling the green page with the decrease size button disabled.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -365,6 +421,8 @@
     {
       "id": "9exn141w",
       "file": "IMG_8176.png",
+      "title": "Notebook with a single bookmark",
+      "description": "My Notebook listing one bookmark with location, a star and overflow menu, plus filter, share and close icons.",
       "tags": [
         "Note Detail",
         "Button",
@@ -377,6 +435,8 @@
     {
       "id": "5jw6a0m8",
       "file": "IMG_8177.png",
+      "title": "Notebook filter sheet by highlight color",
+      "description": "Bottom sheet over the notebook with a Starred toggle and highlight color rows with counts.",
       "tags": [
         "Note Detail",
         "Button",
@@ -390,6 +450,8 @@
     {
       "id": "b7smmyan",
       "file": "IMG_8178.png",
+      "title": "Reader toolbar with bookmark added",
+      "description": "Green page with top toolbar, book title, filled bookmark icon and a bottom progress scrubber.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -399,6 +461,8 @@
     {
       "id": "wqswttkt",
       "file": "IMG_8179.png",
+      "title": "Reader overflow menu with recommend and X-Ray",
+      "description": "Small dropdown under the more icon offering to recommend the book or open X-Ray.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -408,6 +472,8 @@
     {
       "id": "wzj9m7fc",
       "file": "IMG_8180.png",
+      "title": "X-Ray all items glossary",
+      "description": "X-Ray panel with All Items tab, entries on the current page and in the book with short definitions.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -418,6 +484,8 @@
     {
       "id": "vbcz1b56",
       "file": "IMG_8181.png",
+      "title": "X-Ray people tab with biographies",
+      "description": "X-Ray list filtered to people mentioned in the book, each with a short excerpt.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -428,6 +496,8 @@
     {
       "id": "4x0sjjam",
       "file": "IMG_8182.png",
+      "title": "X-Ray terms tab definitions",
+      "description": "X-Ray list filtered to terms, split into current page and whole book with counts.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -438,6 +508,8 @@
     {
       "id": "099c2dwe",
       "file": "IMG_8183.png",
+      "title": "Bookmarked page with blue ribbon",
+      "description": "Green reading page with a blue bookmark ribbon at the top right and location and percentage in the footer.",
       "tags": [
         "Article Detail",
         "Text Field",

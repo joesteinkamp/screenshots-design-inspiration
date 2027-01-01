@@ -7,6 +7,8 @@
     {
       "id": "8vs2qhmy",
       "file": "Screen Shot 2021-12-16 at 9.07.35 PM.png",
+      "title": "Live projects list with per-project metrics",
+      "description": "Expert network dashboard with a purple top bar and stacked project cards showing prospects, experts, upcoming calls and current bill, plus a messaging tab.",
       "tags": [
         "Dashboard",
         "Card",
@@ -20,6 +22,8 @@
     {
       "id": "ddgzv9xq",
       "file": "Screen Shot 2021-12-16 at 9.07.46 PM.png",
+      "title": "Autobooking setup step one, connect calendar",
+      "description": "Two-step configuration page with a card asking to connect an Outlook account and a privacy notice card to the right.",
       "tags": [
         "Signup",
         "Button",
@@ -33,6 +37,8 @@
     {
       "id": "gh3c58ev",
       "file": "Screen Shot 2021-12-16 at 9.08.04 PM.png",
+      "title": "Autobooking scheduling preferences form",
+      "description": "Second setup step with dropdowns for notice period, booking window, call hours and lunch break, a Save preferences button and a calendar connected toast.",
       "tags": [
         "Settings & Preferences",
         "Slider",
@@ -47,6 +53,8 @@
     {
       "id": "j8t6bdsp",
       "file": "Screen Shot 2021-12-16 at 9.08.22 PM.png",
+      "title": "Saved autobooking settings with connected calendar",
+      "description": "Autobooking page listing the connected calendar with a Remove link and read-only booking preferences with an Update link, beside a privacy notice.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -58,6 +66,8 @@
     {
       "id": "r3yssbb2",
       "file": "Screen Shot 2021-12-16 at 9.08.35 PM.png",
+      "title": "Project list showing next scheduled call",
+      "description": "Live project cards scrolled down, the last one highlighted with a next call date and non-zero prospect, expert, call and billing figures.",
       "tags": [
         "Dashboard",
         "Card",
@@ -71,6 +81,8 @@
     {
       "id": "25hrpbbw",
       "file": "Screen Shot 2021-12-16 at 9.08.50 PM.png",
+      "title": "Project experts tab with candidate bio",
+      "description": "Project page with stage tabs, an expert profile card offering Schedule Call and Long-term engagement, and a right column with sourcing counts and upcoming calls.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -85,6 +97,8 @@
     {
       "id": "ankzmap8",
       "file": "Screen Shot 2021-12-16 at 9.09.05 PM.png",
+      "title": "Expert card with schedule call button",
+      "description": "Scrolled experts list showing one profile grouped under an angle, with bio, action buttons with Schedule Call pressed, and an explanatory side note.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -97,6 +111,8 @@
     {
       "id": "rzxqdb96",
       "file": "Screen Shot 2021-12-16 at 9.09.16 PM.png",
+      "title": "Schedule call modal with three booking methods",
+      "description": "Full-screen overlay with three option cards: Autobook, highlighted as recommended, Provide Availability and Request Availability.",
       "tags": [
         "Action Option",
         "Button",
@@ -109,6 +125,8 @@
     {
       "id": "zw09ga31",
       "file": "Screen Shot 2021-12-16 at 9.09.30 PM.png",
+      "title": "Choose call participants and duration",
+      "description": "Autobooking step with a checklist of colleagues, some without connected calendars, duration chips, a privacy notice, expert timezone and Autobook a call button.",
       "tags": [
         "Call",
         "Checkbox",
@@ -122,6 +140,8 @@
     {
       "id": "7t75th9z",
       "file": "Screen Shot 2021-12-16 at 9.09.58 PM.png",
+      "title": "Call pending compliance review with toast",
+      "description": "Call detail page with an In Review banner and Cancel the Call button, expert bio, a participants column and a sent-to-compliance confirmation toast.",
       "tags": [
         "Home",
         "Avatar",

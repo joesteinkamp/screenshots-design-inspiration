@@ -14,6 +14,8 @@
     {
       "id": "38k2ce60",
       "file": "Screen Shot 2019-10-05 at 2.00.24 PM.png",
+      "title": "Landing page hero with company autocomplete",
+      "description": "Marketing home page with an open search suggestion list showing company names and tickers over a red hero with a Get Started button.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -27,6 +29,8 @@
     {
       "id": "x0gav0m5",
       "file": "Screen Shot 2019-10-05 at 2.00.53 PM.png",
+      "title": "Premium upsell modal for watched companies",
+      "description": "Dimmed company page behind a modal with three feature columns and a Start Free Trial button.",
       "tags": [
         "Feature Info",
         "Button",
@@ -37,6 +41,8 @@
     {
       "id": "01kdykb3",
       "file": "Screen Shot 2019-10-05 at 2.04.02 PM.png",
+      "title": "Filing viewer with text selection toolbar",
+      "description": "Registration filing cover page beside an exhibits sidebar, with selected text showing Save and Link actions and locked download options.",
       "tags": [
         "Home",
         "Button",
@@ -51,6 +57,8 @@
     {
       "id": "55t10367",
       "file": "Screen Shot 2019-10-07 at 10.52.56 AM.png",
+      "title": "Saved highlight with clear and link popover",
+      "description": "Filing prospectus page with a yellow highlighted passage and a small popover offering Clear or Link.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -65,6 +73,8 @@
     {
       "id": "qmr7y1dn",
       "file": "Screen Shot 2019-10-07 at 10.53.10 AM.png",
+      "title": "Shareable link popover for highlight",
+      "description": "Highlighted passage with a popover containing a selected URL field, a back arrow and an open-link icon.",
       "tags": [
         "Home",
         "Table of Contents",
@@ -79,6 +89,8 @@
     {
       "id": "ywhexr50",
       "file": "Screen Shot 2019-10-07 at 10.53.24 AM.png",
+      "title": "Selected passage with save and link actions",
+      "description": "Blue text selection in a filing document with a floating Save and Link popover above it.",
       "tags": [
         "Article Detail",
         "Button",
@@ -93,6 +105,8 @@
     {
       "id": "3epzps1s",
       "file": "Screen Shot 2019-10-07 at 11.00.09 AM.png",
+      "title": "Highlighted paragraph in scrolled filing",
+      "description": "Close view of filing pages with bulleted text, one bullet marked in yellow, and the sidebar mostly out of view.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -103,6 +117,8 @@
     {
       "id": "46jbpddp",
       "file": "Screen Shot 2019-10-07 at 11.01.05 AM.png",
+      "title": "Loading banner while jumping to highlight",
+      "description": "Filing cover page with a yellow please-wait bar at the top saying the highlighted portion is coming.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -117,6 +133,8 @@
     {
       "id": "75cdb73m",
       "file": "Screen Shot 2019-10-07 at 11.05.06 AM.png",
+      "title": "Choose a filing to compare against",
+      "description": "Modal over a dimmed annual report listing earlier quarterly and annual filings with period and filing dates.",
       "tags": [
         "Product Detail",
         "Table",
@@ -131,6 +149,8 @@
     {
       "id": "qb5md5hn",
       "file": "Screen Shot 2019-10-07 at 11.05.14 AM.png",
+      "title": "Pick exhibit for filing comparison",
+      "description": "Second comparison step in a modal with a back link and four exhibits with page counts from the selected quarterly report.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -145,6 +165,8 @@
     {
       "id": "ghy4aczx",
       "file": "Screen Shot 2019-10-07 at 11.05.20 AM.png",
+      "title": "Comparison generating loading notice",
+      "description": "Faded exhibit picker with a blue banner saying the comparison may take several minutes.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -158,6 +180,8 @@
     {
       "id": "bkpnt0xp",
       "file": "Screen Shot 2019-10-07 at 11.05.56 AM.png",
+      "title": "Redline document comparison view",
+      "description": "Two filings merged with added text in green and deleted text in red, a legend and newer and older exhibit cards in the sidebar.",
       "tags": [
         "Article Detail",
         "Button",
@@ -171,6 +195,8 @@
     {
       "id": "wrdxmfs0",
       "file": "Screen Shot 2019-10-07 at 11.06.25 AM.png",
+      "title": "Transcripts blocked during free trial modal",
+      "description": "Dimmed list of earnings call transcripts by year with a modal explaining they are unavailable and offering to end the trial.",
       "tags": [
         "Error",
         "Dialog",
@@ -182,6 +208,8 @@
     {
       "id": "tj5fhapp",
       "file": "screencapture-bamsec-2019-10-07-10_42_58.png",
+      "title": "Email activation pending screen",
+      "description": "Minimal page with a logo, a box asking to click the emailed activation link, and resend and log out links.",
       "tags": [
         "Verification",
         "Text Field",
@@ -193,6 +221,8 @@
     {
       "id": "2b0cxt6b",
       "file": "screencapture-bamsec-2019-10-07-10_43_59.png",
+      "title": "Signed-in home with no companies yet",
+      "description": "Search hero above empty Recent Companies and Watched Companies boxes explaining email alerts.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -207,6 +237,8 @@
     {
       "id": "kkftrge4",
       "file": "screencapture-bamsec-2019-10-07-11_07_20.png",
+      "title": "Home feed for two watched companies",
+      "description": "Search hero over watched and recent company lists, one watch suggestion and a table of latest filings.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -221,6 +253,8 @@
     {
       "id": "dmnfd6pf",
       "file": "screencapture-bamsec-2019-10-07-11_08_21.png",
+      "title": "Home feed with three watch suggestions",
+      "description": "Same home layout with three suggested companies to watch and a longer recent companies list beside the latest documents table.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -235,6 +269,8 @@
     {
       "id": "xf4aqmdf",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-05-14_00_31.png",
+      "title": "Logged-out company filings by category",
+      "description": "Company page with stock price header, section nav and filing tables, some titles blurred and a Free Trial button in the top bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -249,6 +285,8 @@
     {
       "id": "tea38njp",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-05-14_07_08.png",
+      "title": "Company filings with inline filter fields",
+      "description": "Categorized filing tables where each section has a filter input open for date, form type or title.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -263,6 +301,8 @@
     {
       "id": "7hhesr61",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-07-10_45_13.png",
+      "title": "Categorized company filings when signed in",
+      "description": "Company page with all titles readable, a Business Overview nav item and prospectus, ownership, news and other tables.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -277,6 +317,8 @@
     {
       "id": "ar6n8pre",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-07-10_45_25.png",
+      "title": "Expanded prospectus list on company page",
+      "description": "Filing categories with the registrations table fully expanded to many older rows, a reset icon and a filter field.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -291,6 +333,8 @@
     {
       "id": "qme7egkt",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-07-10_45_51.png",
+      "title": "Filtering registrations by form type",
+      "description": "Prospectus table filtered by a typed form code to three rows, with a link to search that text in all filings.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -304,6 +348,8 @@
     {
       "id": "256q7h3x",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-07-10_47_02.png",
+      "title": "Filtered filings on a watched company",
+      "description": "Same form-type filter on the company page, with the header button now reading Watching.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -317,6 +363,8 @@
     {
       "id": "s4wwkgky",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-articles-of-incorporation-2019-10-05-14_02_25.png",
+      "title": "Articles of incorporation exhibit list",
+      "description": "Key exhibits view listing charter and bylaw documents with page counts and source forms, dates blurred for logged-out visitors.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -331,6 +379,8 @@
     {
       "id": "x2jwq625",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-articles-of-incorporation-2019-10-07-10_51_24.png",
+      "title": "Charter exhibit list with visible filing dates",
+      "description": "Signed-in articles of incorporation list with page counts, source forms and dates on every row.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -345,6 +395,8 @@
     {
       "id": "8gbhh070",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-business-overview-2019-10-07-10_50_44.png",
+      "title": "Business overview tab not available",
+      "description": "Company page with Business Overview and Properties tabs showing a single message that no overview exists.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -359,6 +411,8 @@
     {
       "id": "cc5nvnq5",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-chronological-2019-10-05-14_01_01.png",
+      "title": "Chronological filings with blurred titles",
+      "description": "Logged-out view with two long columns, non-ownership and ownership filings, many descriptions blurred out.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -373,6 +427,8 @@
     {
       "id": "7af9fncc",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-chronological-2019-10-07-10_47_12.png",
+      "title": "Chronological filings in two columns",
+      "description": "Signed-in view listing non-ownership and ownership filings side by side with form codes, descriptions and dates.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -387,6 +443,8 @@
     {
       "id": "sqm66q57",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-credit-agreements-2019-10-05-14_02_36.png",
+      "title": "Credit agreements list with locked date",
+      "description": "Logged-out key exhibits view with a single credit agreement row whose date is blurred behind a lock.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -401,6 +459,8 @@
     {
       "id": "szwf48th",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-credit-agreements-2019-10-07-10_51_35.png",
+      "title": "Credit agreements exhibit, single row",
+      "description": "Signed-in key exhibits view with one credit agreement, its page count, source form and date.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -415,6 +475,8 @@
     {
       "id": "g5vzzk5k",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-highlights-2019-10-07-10_51_16.png",
+      "title": "Highlights page empty state",
+      "description": "Your Highlights section with a paragraph explaining that highlighted text in documents gets collected here.",
       "tags": [
         "Home",
         "Accordion",
@@ -429,6 +491,8 @@
     {
       "id": "5q31d22y",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-highlights-2019-10-07-11_01_57.png",
+      "title": "Saved highlights from one registration filing",
+      "description": "Highlights list grouped under a single filing header, each row a truncated saved passage.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -443,6 +507,8 @@
     {
       "id": "nwrfnzyw",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-highlights-2019-10-07-11_03_23.png",
+      "title": "Highlights grouped by two filings",
+      "description": "Saved passages organised under two filing headers, a prospectus supplement and an initial registration.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -457,6 +523,8 @@
     {
       "id": "6d012x6y",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-indentures-2019-10-05-14_02_45.png",
+      "title": "Indentures list for logged-out visitor",
+      "description": "Indentures exhibit view with one row, its date locked, and a Free Trial button in the top bar.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -471,6 +539,8 @@
     {
       "id": "skarzcb3",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-indentures-2019-10-07-10_51_41.png",
+      "title": "Indentures exhibit with filing date",
+      "description": "Signed-in indentures view with a single dated exhibit row under the key exhibits nav.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -485,6 +555,8 @@
     {
       "id": "xf41b00e",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-insider-transactions-2019-10-07-10_48_00.png",
+      "title": "Insider open market purchases table",
+      "description": "Transactions table with green purchase rows, grouped fund entities, prices and values, plus a color legend and plan rule note.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -499,6 +571,8 @@
     {
       "id": "c4whn244",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-insider-transactions-2019-10-07-10_48_09.png",
+      "title": "Insider transaction filters panel open",
+      "description": "Checkbox filters for years, officers, directors, others and transaction types above the green purchase table.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -513,6 +587,8 @@
     {
       "id": "mr63vnjr",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-insider-transactions-2019-10-07-10_48_40.png",
+      "title": "Unfiltered insider transactions long table",
+      "description": "Very tall table of conversions, receipts, cancellations and purchases with grouped fund owners and green purchase rows.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -527,6 +603,8 @@
     {
       "id": "j04m6253",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-material-contracts-2019-10-05-14_02_54.png",
+      "title": "Material contracts list, dates locked",
+      "description": "Long exhibit table with numbers, titles, page counts and source forms, with every date blurred for a visitor.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -541,6 +619,8 @@
     {
       "id": "mjgpnbd8",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-material-contracts-2019-10-07-10_51_48.png",
+      "title": "Material contracts exhibit table",
+      "description": "Signed-in list of contract exhibits with page counts, source forms and dates, one visited row greyed.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -555,6 +635,8 @@
     {
       "id": "g2x5wp67",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-ownership-2019-10-05-14_01_11.png",
+      "title": "Ownership by owner with locked dates",
+      "description": "Very tall page of small filing tables grouped under each owner, with blank titles and dates blurred behind locks.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -566,6 +648,8 @@
     {
       "id": "k3q1jkdd",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-ownership-2019-10-07-10_47_21.png",
+      "title": "Ownership filings grouped by owner",
+      "description": "Signed-in long page with a small table of forms and dates under each owner name.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -579,6 +663,8 @@
     {
       "id": "xvhdffj5",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-plans-of-reorg-2019-10-05-14_03_04.png",
+      "title": "Reorganization plans empty for visitor",
+      "description": "Logged-out key exhibits view for reorganization and merger plans saying there are no filings.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -592,6 +678,8 @@
     {
       "id": "3yb0a3t6",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-plans-of-reorg-2019-10-07-10_51_57.png",
+      "title": "No reorganization or merger filings",
+      "description": "Signed-in empty state in a single box under the reorganization plans heading.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -606,6 +694,8 @@
     {
       "id": "6ky4cntr",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-transcripts-2019-10-05-14_01_31.png",
+      "title": "No transcripts available empty state",
+      "description": "Transcripts section saying none exist for the company, with a Let us know link.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -620,6 +710,8 @@
     {
       "id": "8q132agg",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-transcripts-2019-10-07-10_48_56.png",
+      "title": "Report an issue support modal",
+      "description": "Dimmed page behind a dialog with an Ask Support to Email Me button and a message box with Cancel and Send.",
       "tags": [
         "Help & Support",
         "Dialog",
@@ -631,6 +723,8 @@
     {
       "id": "2jhrrxsc",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-underwriting-agreements-2019-10-05-14_03_12.png",
+      "title": "Underwriting agreement row, logged out",
+      "description": "Underwriting agreements view with one exhibit whose date is blurred and a visitor navigation bar.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -645,6 +739,8 @@
     {
       "id": "asf7wn7p",
       "file": "screencapture-bamsec-companies-1561550-datadog-inc-underwriting-agreements-2019-10-07-10_52_03.png",
+      "title": "Underwriting agreements exhibit list",
+      "description": "Signed-in view with a single dated underwriting agreement row and a Filter button.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -659,6 +755,8 @@
     {
       "id": "8wh8frk2",
       "file": "screencapture-bamsec-companies-320193-apple-inc-business-overview-2019-10-07-11_06_42.png",
+      "title": "Long business overview from annual report",
+      "description": "Very tall company page rendering the business description as headed text sections, with a section list on the right.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -671,6 +769,8 @@
     {
       "id": "qqd05n5h",
       "file": "screencapture-bamsec-companies-320193-apple-inc-business-overview-2019-10-07-11_06_57.png",
+      "title": "Business overview properties tab",
+      "description": "Company page with a Properties tab showing two paragraphs from the annual report, a section list and source link.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -685,6 +785,8 @@
     {
       "id": "dqa3fnv1",
       "file": "screencapture-bamsec-companies-320193-apple-inc-transcripts-2019-10-07-11_06_08.png",
+      "title": "Multi-year call transcript list",
+      "description": "Very tall transcripts page grouping earnings and conference calls by calendar year, with revision dates and lock icons.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -699,6 +801,8 @@
     {
       "id": "b5sjydwk",
       "file": "screencapture-bamsec-filing-110465919051351-2019-10-07-10_47_38.png",
+      "title": "Ownership change form in filing viewer",
+      "description": "Government beneficial ownership form with transaction tables and footnotes beside a filing sidebar.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -713,6 +817,8 @@
     {
       "id": "e91cmc1k",
       "file": "screencapture-bamsec-filing-119312519240411-13-2019-10-07-10_46_30.png",
+      "title": "Compensation policy exhibit with full file list",
+      "description": "Exhibit document viewer with a long sidebar of exhibits and graphic files next to a director compensation policy.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -726,6 +832,8 @@
     {
       "id": "0h6gfqdg",
       "file": "screencapture-bamsec-filing-119312519252216-2-2019-10-05-14_05_02.png",
+      "title": "Specimen stock certificate exhibit",
+      "description": "Filing viewer showing both sides of a specimen share certificate, front artwork above and transfer form below.",
       "tags": [
         "Article Detail",
         "Button",
@@ -740,6 +848,8 @@
     {
       "id": "95dtcdp4",
       "file": "screencapture-bamsec-filing-119312519252216-2019-10-05-14_03_42.png",
+      "title": "Full-length registration filing document",
+      "description": "Very tall view of a securities registration filing with cover page, numbered items, exhibit table and signatures beside the sidebar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -750,6 +860,8 @@
     {
       "id": "w74wkma6",
       "file": "screencapture-bamsec-filing-119312519252216-6-2019-10-05-14_05_28.png",
+      "title": "Certificate image file with actions unavailable",
+      "description": "Graphic file view of a specimen stock certificate, with print, PDF, tables and compare marked unavailable in the sidebar.",
       "tags": [
         "Product Detail",
         "Avatar",
@@ -764,6 +876,8 @@
     {
       "id": "dsrjveff",
       "file": "screencapture-bamsec-forgot-password-2019-10-07-09_18_26.png",
+      "title": "Forgot password email form",
+      "description": "Centred card asking for an email to send a reset link, with a login link and green button.",
       "tags": [
         "Forgot Password",
         "Text Field",
@@ -776,6 +890,8 @@
     {
       "id": "6kv9e3sh",
       "file": "screencapture-bamsec-fulltext-search-1561550-2019-10-07-10_46_02.png",
+      "title": "Document search results with query tips",
+      "description": "Results grouped by filing category with counts in a left column, and a panel explaining phrase, group and boolean search syntax.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -790,6 +906,8 @@
     {
       "id": "w9s2bd3r",
       "file": "screencapture-bamsec-fulltext-search-1561550-2019-10-07-10_46_20.png",
+      "title": "Search hit highlighted inside a document",
+      "description": "Three panes: grouped results, a matching snippet list and the document with the searched term marked green.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -804,6 +922,8 @@
     {
       "id": "jz9asy47",
       "file": "screencapture-bamsec-login-2019-10-07-09_18_08.png",
+      "title": "Log in form with register link",
+      "description": "Centred email and password card with a forgot password link, green button and a separate register box.",
       "tags": [
         "Login",
         "Button",
@@ -815,6 +935,8 @@
     {
       "id": "0p6nqkbp",
       "file": "screencapture-bamsec-register-2019-10-07-09_18_33.png",
+      "title": "Free trial sign-up with plan and card",
+      "description": "Single card form with name, email and password, annual or monthly radio tiles and payment card fields.",
       "tags": [
         "Signup",
         "Text Field",
@@ -825,6 +947,8 @@
     {
       "id": "xmwrkgk6",
       "file": "screencapture-bamsec-settings-account-2019-10-07-09_18_59.png",
+      "title": "Account settings name and email",
+      "description": "Settings page with side tabs and a small card editing name and email with a Save button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -837,6 +961,8 @@
     {
       "id": "7ybp1a6x",
       "file": "screencapture-bamsec-settings-billing-2019-10-07-09_19_21.png",
+      "title": "Billing page for unsubscribed account",
+      "description": "Subscription card stating not subscribed with a Resubscribe button, above empty upcoming payment and history.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -847,6 +973,8 @@
     {
       "id": "h2wt4f37",
       "file": "screencapture-bamsec-settings-billing-2019-10-07-12_45_49.png",
+      "title": "Trial ending notice with keep button",
+      "description": "Billing tab showing the premium access end date, card on file and a button to not cancel at trial end.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -857,6 +985,8 @@
     {
       "id": "7qy4z8mq",
       "file": "screencapture-bamsec-settings-feed-2019-10-07-09_19_33.png",
+      "title": "Documents feed settings paywalled",
+      "description": "Settings card saying a subscription is required to customise the documents feed, with a billing link.",
       "tags": [
         "Home",
         "Button",
@@ -869,6 +999,8 @@
     {
       "id": "pb8w43pb",
       "file": "screencapture-bamsec-settings-feed-2019-10-07-11_08_27.png",
+      "title": "Feed category checkbox matrix",
+      "description": "Grid of watched companies against filing categories with green checkboxes and a save button for the home feed.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -882,6 +1014,8 @@
     {
       "id": "jbs7qxjp",
       "file": "screencapture-bamsec-settings-notifications-2019-10-07-09_19_28.png",
+      "title": "Email alerts blocked without subscription",
+      "description": "Two settings cards explaining that alerts and per-company customisation require resubscribing.",
       "tags": [
         "Account Setup",
         "Button",
@@ -895,6 +1029,8 @@
     {
       "id": "xt4t70eg",
       "file": "screencapture-bamsec-settings-notifications-2019-10-07-11_08_35.png",
+      "title": "Email alert preferences and category grid",
+      "description": "Yes or no toggles, alert address field and a company-by-category checkbox matrix with save buttons.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -909,6 +1045,8 @@
     {
       "id": "n7xekbbx",
       "file": "screencapture-bamsec-settings-security-2019-10-07-09_19_08.png",
+      "title": "Change password with field error and sessions",
+      "description": "Password form showing a required field error above current and other logged-in session lists.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -921,6 +1059,8 @@
     {
       "id": "f9dvdwck",
       "file": "screencapture-help-bamsec-docs-documents-feed-2019-10-07-10_44_47.png",
+      "title": "Help article about the documents feed",
+      "description": "Help center with topic nav, explanatory text, example screenshots and a table of contents.",
       "tags": [
         "Home",
         "Table",
@@ -933,6 +1073,8 @@
     {
       "id": "xcyw9974",
       "file": "screencapture-help-bamsec-docs-set-up-email-alerts-2019-10-07-10_44_33.png",
+      "title": "Help article for setting up email alerts",
+      "description": "Long documentation page with steps, callout boxes, a sample alert email and related articles.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -947,6 +1089,8 @@
     {
       "id": "06xrp2rd",
       "file": "screencapture-help-bamsec-docs-watched-list-2019-10-07-10_44_19.png",
+      "title": "Help article on watched companies",
+      "description": "Documentation page with an embedded video overview and screenshots for adding and removing companies.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -961,6 +1105,8 @@
     {
       "id": "btb6r52k",
       "file": "screencapture-mail-google-mail-u-0-2019-10-07-10_43_47.png",
+      "title": "Trial account activation email",
+      "description": "Printed webmail message with an Activate Account button and a bulleted list of product features.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -971,6 +1117,8 @@
     {
       "id": "t3c30gnr",
       "file": "screencapture-mail-google-mail-u-0-2019-10-07-12_45_24.png",
+      "title": "Plain-text onboarding check-in email",
+      "description": "Short personal follow-up email after sign-up offering help, shown in a webmail print view.",
       "tags": [
         "Emails & Messages",
         "Button",

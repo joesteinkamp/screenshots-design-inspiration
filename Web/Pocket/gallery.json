@@ -15,6 +15,8 @@
     {
       "id": "ptxnaq9m",
       "file": "Screen Shot 2019-11-03 at 10.00.05 AM.png",
+      "title": "Bulk selection mode on saved articles",
+      "description": "Card grid with two items ticked and tinted, and a top bar with tag, favorite, archive, delete and Done.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "g1ambk5p",
       "file": "Screen Shot 2019-11-03 at 10.00.17 AM.png",
+      "title": "Empty shared inbox popover",
+      "description": "Dropdown under the mail icon explaining that shared items will appear, over the reading list grid.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -43,6 +47,8 @@
     {
       "id": "maxvzyd0",
       "file": "Screen Shot 2019-11-03 at 10.00.33 AM.png",
+      "title": "Profile menu with theme and layout options",
+      "description": "Avatar dropdown with account links, three color theme circles and sort and list view toggles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -57,6 +63,8 @@
     {
       "id": "fmp89cm4",
       "file": "Screen Shot 2019-11-03 at 10.00.50 AM.png",
+      "title": "Discover feed of recommended stories",
+      "description": "Three-column story cards with Save buttons, sidebar filters and Discover tab active.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -71,6 +79,8 @@
     {
       "id": "zqp03ws6",
       "file": "Screen Shot 2019-11-03 at 10.01.02 AM.png",
+      "title": "Topic explore search landing page",
+      "description": "Centered headline, search field, red search button and example queries under a topic navigation bar.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -83,6 +93,8 @@
     {
       "id": "xvdbqj3v",
       "file": "Screen Shot 2019-11-03 at 10.01.11 AM.png",
+      "title": "Design topic page with trending cards",
+      "description": "Topic feed of cards with Trending badges, source, date, excerpt and save counts.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -97,6 +109,8 @@
     {
       "id": "rpq15t2a",
       "file": "Screen Shot 2019-11-03 at 8.27.22 AM.png",
+      "title": "Reader view of a saved article",
+      "description": "Distraction-free article with title, byline, view original link and a top row of item actions.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -108,6 +122,8 @@
     {
       "id": "v1njsvd9",
       "file": "Screen Shot 2019-11-03 at 8.27.35 AM.png",
+      "title": "Highlight card popping from the margin",
+      "description": "Highlighted passages in reader view with a side card quoting the saved text.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -117,6 +133,8 @@
     {
       "id": "39pzc91e",
       "file": "Screen Shot 2019-11-03 at 8.27.47 AM.png",
+      "title": "Reader with yellow highlighted passages",
+      "description": "Article scrolled to highlighted sentences and bullets, with a small margin marker.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -126,6 +144,8 @@
     {
       "id": "5z26kty0",
       "file": "Screen Shot 2019-11-03 at 8.36.51 AM.png",
+      "title": "My highlights sidebar open in reader",
+      "description": "Left panel listing the saved highlight beside the marked-up article and a collapse arrow.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -135,6 +155,8 @@
     {
       "id": "m2sgy8s6",
       "file": "Screen Shot 2019-11-03 at 8.37.08 AM.png",
+      "title": "Highlight menu with delete and share",
+      "description": "Highlights panel with an overflow popup offering delete or share.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -148,6 +170,8 @@
     {
       "id": "gbvbs6ev",
       "file": "Screen Shot 2019-11-03 at 8.40.25 AM.png",
+      "title": "Text appearance popover in reader",
+      "description": "Font menu with typeface, background color circles, size slider and a premium unlock link.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -159,6 +183,8 @@
     {
       "id": "jhwjwtt3",
       "file": "Screen Shot 2019-11-03 at 9.58.27 AM.png",
+      "title": "Saved reading list grid",
+      "description": "Default list of article cards in three columns with sidebar filters and header icons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -173,6 +199,8 @@
     {
       "id": "ddvyjsjy",
       "file": "Screen Shot 2019-11-03 at 9.58.39 AM.png",
+      "title": "Archive view of saved articles",
+      "description": "Same card grid filtered to archived items, one with a highlight count.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -187,6 +215,8 @@
     {
       "id": "zf20s3rs",
       "file": "Screen Shot 2019-11-03 at 9.58.47 AM.png",
+      "title": "Favorites filter with starred cards",
+      "description": "Filtered grid with an all items dropdown, star badges and highlight counts.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -201,6 +231,8 @@
     {
       "id": "7qrtr0jw",
       "file": "Screen Shot 2019-11-03 at 9.58.55 AM.png",
+      "title": "Highlights filter showing annotated articles",
+      "description": "Grid limited to articles with highlights, each card showing its highlight count.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -215,6 +247,8 @@
     {
       "id": "5rqtnp63",
       "file": "Screen Shot 2019-11-03 at 9.59.08 AM.png",
+      "title": "Tag browser with untagged items",
+      "description": "Sidebar replaced by a searchable tag list, including reading time tags, beside the card grid.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -229,6 +263,8 @@
     {
       "id": "qjfrttd1",
       "file": "Screen Shot 2019-11-03 at 9.59.22 AM.png",
+      "title": "Articles content-type filter",
+      "description": "Card grid with the Articles sidebar filter active and an all items dropdown.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -243,6 +279,8 @@
     {
       "id": "ar08ht72",
       "file": "Screen Shot 2019-11-03 at 9.59.29 AM.png",
+      "title": "Videos filter with playable thumbnails",
+      "description": "Saved videos grid with play overlays, source and duration, and the Videos sidebar filter active.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -257,6 +295,8 @@
     {
       "id": "2bsghaje",
       "file": "Screen Shot 2019-11-03 at 9.59.37 AM.png",
+      "title": "Empty search bar replacing header",
+      "description": "Top navigation swapped for a blank search field with Cancel and Search above the reading list.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -271,6 +311,8 @@
     {
       "id": "827ya7gb",
       "file": "Screen Shot 2019-11-03 at 9.59.45 AM.png",
+      "title": "Search results within saved list",
+      "description": "Typed query with scope dropdown, sort icon and matching article cards in three columns.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -285,6 +327,8 @@
     {
       "id": "tj9g09z4",
       "file": "Screen Shot 2019-11-03 at 9.59.52 AM.png",
+      "title": "Save a URL input in header",
+      "description": "Header turned into a link field with Cancel and Save above the saved cards.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -299,6 +343,8 @@
     {
       "id": "v0990yev",
       "file": "screenshot-app.getpocket.com-2020.04.07-09_28_18.png",
+      "title": "Highlights view with premium upsell",
+      "description": "Annotated article grid with an Upgrade header button and a promo block in the sidebar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -313,6 +359,8 @@
     {
       "id": "15tw7wk8",
       "file": "screenshot-app.getpocket.com-2020.04.07-09_28_35.png",
+      "title": "Tag list beside my list with upgrade",
+      "description": "Searchable tag sidebar with none selected, Upgrade button and article card grid.",
       "tags": [
         "Browse & Discover",
         "Card",

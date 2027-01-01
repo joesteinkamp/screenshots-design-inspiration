@@ -14,6 +14,8 @@
     {
       "id": "q9c4048n",
       "file": "Screen Shot 2021-12-16 at 9.28.29 PM.png",
+      "title": "Research account sign-up with pricing aside",
+      "description": "Sign-up form with Google option and password rules on the left, and a starting price box with four illustrated service descriptions on the right.",
       "tags": [
         "Signup",
         "Button",
@@ -28,6 +30,8 @@
     {
       "id": "h4bmyrte",
       "file": "Screen Shot 2021-12-16 at 9.28.51 PM.png",
+      "title": "Account activation email",
+      "description": "Email opened in an inbox with a centred logo, short activation message, blue Activate Account button and researcher sign-up link.",
       "tags": [
         "Signup",
         "Button",
@@ -39,6 +43,8 @@
     {
       "id": "kq13fasn",
       "file": "Screen Shot 2021-12-16 at 9.28.59 PM.png",
+      "title": "Welcome survey with chip choices",
+      "description": "Onboarding form asking company website, profession and referral source as outlined selectable chips, with Continue disabled and a Skip link.",
       "tags": [
         "Signup",
         "Text Field",
@@ -50,6 +56,8 @@
     {
       "id": "k2v11pfn",
       "file": "Screen Shot 2021-12-16 at 9.29.11 PM.png",
+      "title": "Welcome survey with two chips selected",
+      "description": "Same onboarding survey with a profession and a referral source filled in as selected chips.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -62,6 +70,8 @@
     {
       "id": "s7dh3wfc",
       "file": "Screen Shot 2021-12-16 at 9.29.28 PM.png",
+      "title": "Research request intake, empty prompt",
+      "description": "First step of a project brief with a large text area, attach files, a disabled Next button and a progress checklist on the right.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -73,6 +83,8 @@
     {
       "id": "20vd66m8",
       "file": "Screen Shot 2021-12-16 at 9.29.38 PM.png",
+      "title": "Research request intake with typed answer",
+      "description": "Same brief step with text entered, Next enabled and the answer echoed under the first item of the project checklist.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -84,6 +96,8 @@
     {
       "id": "1g8wkff7",
       "file": "Screen Shot 2021-12-16 at 9.29.48 PM.png",
+      "title": "Intake step asking how research is used",
+      "description": "Second brief step with an empty text area showing an example placeholder, Back and disabled Next, and one checklist item complete.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -96,6 +110,8 @@
     {
       "id": "5c55f96f",
       "file": "Screen Shot 2021-12-16 at 9.29.58 PM.png",
+      "title": "Research goal answered, ready to continue",
+      "description": "How will you use this information step with typed text, Next enabled and the answer summarised in the project checklist.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -109,6 +125,8 @@
     {
       "id": "vkgnyb68",
       "file": "Screen Shot 2021-12-16 at 9.30.04 PM.png",
+      "title": "Optional ideal response step",
+      "description": "Brief step asking what the ideal report looks like, with an example placeholder, attach files and an enabled Next beside the half-filled checklist.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -120,6 +138,8 @@
     {
       "id": "jae6g9g5",
       "file": "Screen Shot 2021-12-16 at 9.30.11 PM.png",
+      "title": "Prior findings step with button tooltip",
+      "description": "Optional step asking what was already found, with empty text area, a hover tooltip on Next and three checklist items done.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -133,6 +153,8 @@
     {
       "id": "dmhgrp8m",
       "file": "Screen Shot 2021-12-16 at 9.30.19 PM.png",
+      "title": "Choose analyst tier cards",
+      "description": "Two radio cards compare an industry specialist marked most popular with a generalist, each with hourly rate and benefits, before any selection.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -147,6 +169,8 @@
     {
       "id": "v4fvw0be",
       "file": "Screen Shot 2021-12-16 at 9.30.27 PM.png",
+      "title": "Specialist selected with industry grid",
+      "description": "Analyst chooser with the specialist card expanded into a three-by-three grid of industry options above the generalist card.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -160,6 +184,8 @@
     {
       "id": "eyseyemf",
       "file": "Screen Shot 2021-12-16 at 9.30.41 PM.png",
+      "title": "Specialist industry and fallback options",
+      "description": "Scrolled analyst chooser with one industry tile selected and radios for what happens if no specialist is available within 24 hours.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -174,6 +200,8 @@
     {
       "id": "nc22r2fj",
       "file": "Screen Shot 2021-12-16 at 9.30.54 PM.png",
+      "title": "Confirm project with budget and discount",
+      "description": "Checkout-style page with budget input and hours estimate, donation discount toggle, rate summary boxes and a sticky Submit project bar.",
       "tags": [
         "Checkout",
         "Text Field",
@@ -185,6 +213,8 @@
     {
       "id": "ckeamzk5",
       "file": "Screen Shot 2021-12-16 at 9.30.59 PM.png",
+      "title": "Project add-ons, card and next steps",
+      "description": "Lower confirm page with paid speed-up toggles, an empty credit card section, what to expect bullets and the sticky submit bar.",
       "tags": [
         "Checkout",
         "Button",
@@ -196,6 +226,8 @@
     {
       "id": "tdnw659b",
       "file": "Screen Shot 2021-12-16 at 9.31.10 PM.png",
+      "title": "Research library with one draft",
+      "description": "Library page listing a single draft project with date and Draft tag, with a New project button in the header.",
       "tags": [
         "Home",
         "Button",
@@ -208,6 +240,8 @@
     {
       "id": "68qamkfq",
       "file": "Screen Shot 2021-12-16 at 9.31.17 PM.png",
+      "title": "Library with account menu open",
+      "description": "Project library with the avatar dropdown showing home, library, settings, FAQ, about and log out.",
       "tags": [
         "Home",
         "Button",
@@ -221,6 +255,8 @@
     {
       "id": "w37n49m8",
       "file": "Screen Shot 2021-12-16 at 9.31.28 PM.png",
+      "title": "Research home with project starter buttons",
+      "description": "Welcome back dashboard with a custom project button, four colored project type pills, a recent drafts list and popular research sidebar.",
       "tags": [
         "Home",
         "Button",
@@ -233,6 +269,8 @@
     {
       "id": "78pvd5wh",
       "file": "Screen Shot 2021-12-16 at 9.31.50 PM.png",
+      "title": "Research report header and first section",
+      "description": "Long-form report page with title, contributors, read time, share icons and a numbered part one, with a collapsed table of contents button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -247,6 +285,8 @@
     {
       "id": "qcwk1kwt",
       "file": "Screen Shot 2021-12-16 at 9.31.56 PM.png",
+      "title": "Report with table of contents opened",
+      "description": "Same report top with a left contents sidebar listing parts and subsections.",
       "tags": [
         "Article Detail",
         "Accordion",
@@ -261,6 +301,8 @@
     {
       "id": "rannwady",
       "file": "Screen Shot 2021-12-16 at 9.32.18 PM.png",
+      "title": "Report findings section with bulleted data",
+      "description": "Scrolled report on part two with contents sidebar, subheading, underlined linked figures and a bulleted list of statistics.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -270,6 +312,8 @@
     {
       "id": "dkg09e9h",
       "file": "Screen Shot 2021-12-16 at 9.32.25 PM.png",
+      "title": "Support chat modal over blurred report",
+      "description": "Centred contact form with a message box, note about scope changes and Send button, with the report blurred behind.",
       "tags": [
         "Help & Support",
         "Text Field",

@@ -15,6 +15,8 @@
     {
       "id": "ttpajg4h",
       "file": "Screen Shot 2021-08-11 at 9.19.50 AM.png",
+      "title": "Business and courier promos with city map",
+      "description": "Food delivery landing section with three illustrated calls to action above a map of cities with pins.",
       "tags": [
         "Home",
         "Banner",
@@ -29,6 +31,8 @@
     {
       "id": "n27sj3v8",
       "file": "Screen Shot 2021-08-11 at 9.19.57 AM.png",
+      "title": "Cities map with alphabetical city list",
+      "description": "Map of delivery pins with one city highlighted, followed by a four-column list of city links.",
       "tags": [
         "Map",
         "Map Pin",
@@ -42,6 +46,8 @@
     {
       "id": "b72krj00",
       "file": "Screen Shot 2021-08-11 at 9.20.11 AM.png",
+      "title": "City food delivery landing with hero",
+      "description": "Illustrated food banner with address field and Find Food, then breadcrumbs, intro text and category cards.",
       "tags": [
         "Home",
         "Banner",
@@ -56,6 +62,8 @@
     {
       "id": "14a6fg5h",
       "file": "Screen Shot 2021-08-11 at 9.20.21 AM.png",
+      "title": "Food category grid on city page",
+      "description": "City delivery page with two rows of illustrated cuisine tiles and the start of a local favourites section.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -70,6 +78,8 @@
     {
       "id": "p5x71yjq",
       "file": "Screen Shot 2021-08-11 at 9.20.40 AM.png",
+      "title": "Restaurant carousels by collection",
+      "description": "Rows of restaurant photo cards with offers, ratings and delivery times for national, exclusive and fast picks.",
       "tags": [
         "Shop & Storefront",
         "Card",
@@ -84,6 +94,8 @@
     {
       "id": "hq3jcwx6",
       "file": "Screen Shot 2021-08-11 at 9.22.20 AM.png",
+      "title": "Restaurant menu page too far to deliver",
+      "description": "Burger restaurant page with a dimmed hero warning about distance, menu category tabs and priced item cards.",
       "tags": [
         "Shop & Storefront",
         "Banner",
@@ -98,6 +110,8 @@
     {
       "id": "493wptga",
       "file": "Screen Shot 2021-08-11 at 9.22.27 AM.png",
+      "title": "Menu section grid with sticky category tabs",
+      "description": "Breakfast meals shown as three columns of item cards with prices and photos under a pinned category bar and cart.",
       "tags": [
         "Shop & Storefront",
         "Card",
@@ -112,6 +126,8 @@
     {
       "id": "yvza92r9",
       "file": "Screen Shot 2021-08-11 at 9.23.13 AM.png",
+      "title": "Meal detail modal with drink selection",
+      "description": "Item dialog with a large food photo, required drink choice, customize link, quantity stepper and add to order button.",
       "tags": [
         "Product Detail",
         "Card",
@@ -126,6 +142,8 @@
     {
       "id": "wgaazdbw",
       "file": "Screen Shot 2021-08-11 at 9.23.21 AM.png",
+      "title": "Meal options with ingredient quantity steppers",
+      "description": "Scrolled item modal with drink radio options and plus and minus controls for each included ingredient.",
       "tags": [
         "Order Detail",
         "Accordion",
@@ -140,6 +158,8 @@
     {
       "id": "gzbvd7hf",
       "file": "Screen Shot 2021-08-11 at 9.23.26 AM.png",
+      "title": "Ingredient maxed with updated price",
+      "description": "Item modal with one topping raised to five, its plus button disabled and the add button total increased.",
       "tags": [
         "Order Detail",
         "Accordion",
@@ -154,6 +174,8 @@
     {
       "id": "hg2eb3ve",
       "file": "Screen Shot 2021-08-11 at 9.23.35 AM.png",
+      "title": "Cart popover over restaurant menu",
+      "description": "Floating cart panel with one item and modifiers and a checkout button, the added menu card outlined with a count.",
       "tags": [
         "Shop & Storefront",
         "Card",
@@ -168,6 +190,8 @@
     {
       "id": "7dj28e1e",
       "file": "Screen Shot 2021-08-11 at 9.23.50 AM.png",
+      "title": "Delivery checkout with map and summary",
+      "description": "Two-column checkout with route map, address, delivery time and payment on the left and totals, tip chips and Place order.",
       "tags": [
         "Checkout",
         "Map Pin",
@@ -182,6 +206,8 @@
     {
       "id": "755sqfrs",
       "file": "Screen Shot 2021-08-11 at 9.23.59 AM.png",
+      "title": "Checkout scrolled to order items",
+      "description": "Lower checkout view showing delivery, payment, promo code and the item list beside the order total and tip.",
       "tags": [
         "Order Confirmation",
         "Button",

@@ -16,6 +16,8 @@
     {
       "id": "bw4v89pd",
       "file": "Screenshot 2026-07-10 at 9.37.13 PM.png",
+      "title": "Terminal welcome with agent or plain choice",
+      "description": "Split dark onboarding with two option cards, agent features or terminal only, and a code preview on the right.",
       "tags": [
         "Home",
         "Account Setup",
@@ -31,6 +33,8 @@
     {
       "id": "q3x8qjd0",
       "file": "Screenshot 2026-07-10 at 9.37.15 PM.png",
+      "title": "AI setup choice with dimmed Next",
+      "description": "Options for the built-in agent or third party agents, with a muted Next button and step dots.",
       "tags": [
         "Home",
         "Action Option",
@@ -46,6 +50,8 @@
     {
       "id": "jh1csy04",
       "file": "Screenshot 2026-07-10 at 9.37.17 PM.png",
+      "title": "AI setup choice with active Next",
+      "description": "Same built-in versus third party agent cards with an enabled Next button beside the product preview.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -60,6 +66,8 @@
     {
       "id": "cpbx6cnf",
       "file": "Screenshot 2026-07-10 at 9.37.21 PM.png",
+      "title": "Agent default model and autonomy settings",
+      "description": "Setup step with a model dropdown and full, partial or none autonomy cards, next to an enlarged code diff.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -75,6 +83,8 @@
     {
       "id": "j69f3bg9",
       "file": "Screenshot 2026-07-10 at 9.37.27 PM.png",
+      "title": "AI access subscription or later",
+      "description": "Dark step offering a paid plan marked best value or setting up later, with a preview on the right.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -90,6 +100,8 @@
     {
       "id": "35rq2av5",
       "file": "Screenshot 2026-07-10 at 9.37.34 PM.png",
+      "title": "Tab style and panel customization step",
+      "description": "Cards for vertical or horizontal tabs, tools panel and code review beside a large terminal preview.",
       "tags": [
         "Account Setup",
         "Action Option",
@@ -106,6 +118,8 @@
     {
       "id": "6jwj4k44",
       "file": "Screenshot 2026-07-10 at 9.37.50 PM.png",
+      "title": "Terminal theme picker",
+      "description": "List of four themes with colour dots, dark selected, an OS sync checkbox and a Get Warping button.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -121,6 +135,8 @@
     {
       "id": "x4gpjp5w",
       "file": "Screenshot 2026-07-10 at 9.37.53 PM.png",
+      "title": "Connect account to enable AI",
+      "description": "Step asking to sign in for AI features with privacy links, Skip for now and Continue.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -136,6 +152,8 @@
     {
       "id": "ev718rbq",
       "file": "Screenshot 2026-07-10 at 9.39.37 PM.png",
+      "title": "Terminal mode coachmark and router promo",
+      "description": "Dark terminal with tab sidebar, a blue tip about running commands and a promo card for custom model routing.",
       "tags": [
         "Home",
         "Action Option",
@@ -148,6 +166,8 @@
     {
       "id": "zeb9ry9s",
       "file": "Screenshot 2026-07-10 at 9.40.10 PM.png",
+      "title": "Agent mode coachmark in terminal",
+      "description": "Second blue tip explaining agent conversations, with Back to terminal and Finish, over the prompt bar.",
       "tags": [
         "Account Setup",
         "Action Option",
@@ -161,6 +181,8 @@
     {
       "id": "ga5az7cf",
       "file": "Screenshot 2026-07-10 at 9.40.18 PM.png",
+      "title": "Empty new agent conversation screen",
+      "description": "Agent view with shortcut hints, a placeholder prompt, out of credits warning and the router promo card.",
       "tags": [
         "Account Setup",
         "Action Option",

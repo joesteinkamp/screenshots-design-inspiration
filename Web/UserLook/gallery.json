@@ -15,6 +15,8 @@
     {
       "id": "af4waeqp",
       "file": "Screen Shot 2020-04-21 at 2.45.01 PM.png",
+      "title": "Microphone permission prompt for usability test",
+      "description": "Yellow instruction screen asking to allow voice recording, with the browser's Block and Allow permission popup.",
       "tags": [
         "Permission",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "jqxkdp9a",
       "file": "Screen Shot 2020-04-21 at 2.45.22 PM.png",
+      "title": "Test setup finished, start test",
+      "description": "Green full-width screen with a Setup Finished message and a Start Test button under the prototype link.",
       "tags": [
         "Account Setup",
         "Button",
@@ -36,6 +40,8 @@
     {
       "id": "wkn9vbvt",
       "file": "Screen Shot 2020-04-21 at 2.45.37 PM.png",
+      "title": "Participant welcome and tips modal",
+      "description": "Dialog welcoming a study participant with think-aloud tips in a scrollable list and a Start Test button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -47,6 +53,8 @@
     {
       "id": "24wgcvzr",
       "file": "Screen Shot 2020-04-21 at 2.46.08 PM.png",
+      "title": "Recorder window microphone level test",
+      "description": "Floating orange recorder window with volume bars, microphone select and Record My Screen button over the test page.",
       "tags": [
         "Account Setup",
         "Button",
@@ -58,6 +66,8 @@
     {
       "id": "5gez2w9s",
       "file": "Screen Shot 2020-04-21 at 2.46.18 PM.png",
+      "title": "Screen share picker before recording",
+      "description": "System dialog to choose which screen to share, with two thumbnails, on top of the recorder window.",
       "tags": [
         "Account Setup",
         "Button",
@@ -71,6 +81,8 @@
     {
       "id": "q1nsbt69",
       "file": "screenshot-userlook.co-2020.04.21-14_42_20.png",
+      "title": "Study participant email entry screen",
+      "description": "Thank you page explaining browser setup, with an email field and a disabled Start Test Setup button.",
       "tags": [
         "Signup",
         "Button",
@@ -81,6 +93,8 @@
     {
       "id": "bx1y15ja",
       "file": "screenshot-userlook.co-2020.04.21-14_43_01.png",
+      "title": "Waiting for extension install state",
+      "description": "Green screen saying it is waiting for the browser extension to install, with a Try again link.",
       "tags": [
         "Loading",
         "Text Field",

@@ -16,6 +16,8 @@
     {
       "id": "htrwmjv0",
       "file": "20180721_030929000_iOS.png",
+      "title": "Enable location services priming screen",
+      "description": "Illustration of a map with heart pin, a short explanation of finding nearby things to do and a green Ok, got it button.",
       "tags": [
         "Permission",
         "Icon",
@@ -27,6 +29,8 @@
     {
       "id": "ek8hz5kb",
       "file": "20180721_030937000_iOS.png",
+      "title": "City discover home with search and photo",
+      "description": "Travel experiences home with city selector, search over a skyline photo, a Things to Do row, notification prompt card and bottom tabs.",
       "tags": [
         "Home",
         "Button",
@@ -41,6 +45,8 @@
     {
       "id": "gbjbkzd0",
       "file": "20180721_030945000_iOS.png",
+      "title": "Top experiences carousel with city pass",
+      "description": "Scrolled discover tab with a city pass card and price in a horizontal carousel, progress line and a dismissible home city prompt.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -55,6 +61,8 @@
     {
       "id": "73jnxaza",
       "file": "20180721_030951000_iOS.png",
+      "title": "Top experiences carousel on top seller",
+      "description": "Same discover carousel swiped to an attraction ticket card with top seller label, star rating, heart and price.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -69,6 +77,8 @@
     {
       "id": "r6vr7v6q",
       "file": "20180721_031015000_iOS.png",
+      "title": "Things to do page with date strip",
+      "description": "Orange header, a featured attraction photo, and an all experiences section with filter, sort and map controls above a date strip.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -83,6 +93,8 @@
     {
       "id": "m79txj8v",
       "file": "20180721_031040000_iOS.png",
+      "title": "All experiences list scrolled by date",
+      "description": "Things to do list with filter, sort and map bar, a month-divided date strip and city pass cards with price.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -97,6 +109,8 @@
     {
       "id": "hx0fv2xc",
       "file": "20180721_031044000_iOS.png",
+      "title": "Sort experiences by popularity or distance",
+      "description": "Full-screen sorting panel with Popularity ticked, Distance, a close button and a green Apply button.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -108,6 +122,8 @@
     {
       "id": "1g59rz4z",
       "file": "20180721_031048000_iOS.png",
+      "title": "Experience filter panel with collapsed groups",
+      "description": "Filter screen with collapsible categories, subcategories and features, a happening now option, Reset link and Apply button.",
       "tags": [
         "Filter & Sort",
         "Button",
@@ -119,6 +135,8 @@
     {
       "id": "bzy87fjq",
       "file": "20180721_031135000_iOS.png",
+      "title": "City event picks home feed",
+      "description": "Eventbrite home with a gradient header naming the city, large event poster cards with share and heart buttons and four tab icons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -133,6 +151,8 @@
     {
       "id": "yvjpm9nz",
       "file": "20180721_031158000_iOS.png",
+      "title": "Event detail with sticky tickets button",
+      "description": "Eventbrite event page with poster, title, organiser, date, venue and price rows, and a gradient Tickets button with share and heart.",
       "tags": [
         "Event Detail",
         "Button",
@@ -146,6 +166,8 @@
     {
       "id": "wgdnp2z8",
       "file": "20180721_031202000_iOS.png",
+      "title": "Event page scrolled to about and map",
+      "description": "Eventbrite event detail showing venue, price, a truncated About text with Read more, a location map and a sticky Tickets button.",
       "tags": [
         "Event Detail",
         "Button",
@@ -159,6 +181,8 @@
     {
       "id": "49q0txdj",
       "file": "20180721_031218000_iOS.png",
+      "title": "Event search with city and mood prompts",
+      "description": "Eventbrite search tab with an illustrated gradient header, sentence-style city and mood selectors and a Find Things To Do button.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -172,6 +196,8 @@
     {
       "id": "6d9df8bk",
       "file": "20180721_031223000_iOS.png",
+      "title": "Location picker with popular cities",
+      "description": "Where? screen with use current location link, the selected city ticked and a list of popular cities with regions, in Eventbrite.",
       "tags": [
         "Search",
         "Button",
@@ -183,6 +209,8 @@
     {
       "id": "mtcry345",
       "file": "20180721_031231000_iOS.png",
+      "title": "Mood category picker with large labels",
+      "description": "Eventbrite full-screen list asking what you're in the mood for, with Anything ticked and categories in large light type.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -194,6 +222,8 @@
     {
       "id": "47afk8z3",
       "file": "20180721_031240000_iOS.png",
+      "title": "Food and drink event search results",
+      "description": "Eventbrite result list with filter icon, date tabs, event count and rows of thumbnail, title, time, venue, share and heart.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -208,6 +238,8 @@
     {
       "id": "dajg17hy",
       "file": "20180721_031245000_iOS.png",
+      "title": "Event results with search keyboard open",
+      "description": "Eventbrite results list with empty search field focused, date tabs and a third-party keyboard covering the lower half.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -222,6 +254,8 @@
     {
       "id": "ebabe6rp",
       "file": "20180721_031255000_iOS.png",
+      "title": "Keyword search results for events",
+      "description": "Eventbrite results for a typed food keyword, with a smaller event count, date tabs and thumbnail rows with share and like.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -236,6 +270,8 @@
     {
       "id": "fms03g9f",
       "file": "20180721_031339000_iOS.png",
+      "title": "Class location map and related events",
+      "description": "Eventbrite class detail scrolled to a venue map with pin and a horizontal carousel of related event cards.",
       "tags": [
         "Event Detail",
         "Map Pin",
@@ -250,6 +286,8 @@
     {
       "id": "qx2nqyrc",
       "file": "20180721_031350000_iOS.png",
+      "title": "Full class description text page",
+      "description": "Eventbrite read-more view with a truncated title, long description, skills covered, teacher bio and restrictions.",
       "tags": [
         "Event Detail",
         "Text Field",
@@ -260,6 +298,8 @@
     {
       "id": "kkp3km97",
       "file": "20180721_031409000_iOS.png",
+      "title": "Empty likes tab with category chips",
+      "description": "Eventbrite Likes tab with gradient wave header, a nothing planned yet message and six category pill buttons.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -273,6 +313,8 @@
     {
       "id": "n0bs36d8",
       "file": "20180721_031416000_iOS.png",
+      "title": "Profile with list of purchased tickets",
+      "description": "Eventbrite profile with photo placeholder, ticket and like counts and a list of upcoming and past tickets with thumbnails.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -285,6 +327,8 @@
     {
       "id": "w1geyv4z",
       "file": "20180721_031557000_iOS.png",
+      "title": "Mobile ticket with QR code",
+      "description": "Eventbrite ticket view with a QR code, ticket count, holder and event details, calendar and map links and order information.",
       "tags": [
         "Event Detail",
         "Button",
@@ -295,6 +339,8 @@
     {
       "id": "285m9tty",
       "file": "20180721_031606000_iOS.png",
+      "title": "Profile tickets list with scroll indicator",
+      "description": "The same Eventbrite profile ticket list, differing only by a visible vertical scrollbar on the right edge.",
       "tags": [
         "My Account & Profile",
         "Avatar",

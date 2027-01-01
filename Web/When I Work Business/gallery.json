@@ -14,6 +14,8 @@
     {
       "id": "nz172fks",
       "file": "Screen Shot 2018-02-20 at 9.10.16 AM.png",
+      "title": "Free sign-up form with feature highlights",
+      "description": "Landing page with a five field signup card on the left and headline, feature icons and press logos.",
       "tags": [
         "Signup",
         "Button",
@@ -25,6 +27,8 @@
     {
       "id": "ygctmmas",
       "file": "Screen Shot 2018-02-20 at 9.11.39 AM.png",
+      "title": "Sign-up workplace field with address autocomplete",
+      "description": "Partly filled signup form showing a Google-powered dropdown of matching business locations.",
       "tags": [
         "Signup",
         "Text Field",
@@ -38,6 +42,8 @@
     {
       "id": "m1yx31be",
       "file": "Screen Shot 2018-02-20 at 9.11.48 AM.png",
+      "title": "Sign-up employee count dropdown open",
+      "description": "Native select listing team size ranges over the filled free signup form.",
       "tags": [
         "Signup",
         "Dropdown Menu",
@@ -49,6 +55,8 @@
     {
       "id": "12n7nw7w",
       "file": "Screen Shot 2018-02-20 at 9.12.05 AM.png",
+      "title": "Set password card with requirements",
+      "description": "Centred form with new and confirm fields, show password checkbox, rule checklist and disabled button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -60,6 +68,8 @@
     {
       "id": "1ncatkat",
       "file": "Screen Shot 2018-02-20 at 9.12.34 AM.png",
+      "title": "Scheduler setup wizard welcome step",
+      "description": "Modal over a dimmed schedule with step breadcrumbs, intro text and a week start day select.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -73,6 +83,8 @@
     {
       "id": "bqe1sy0m",
       "file": "Screen Shot 2018-02-20 at 9.12.47 AM.png",
+      "title": "Week start day dropdown in setup wizard",
+      "description": "Welcome modal with the weekday list open and Monday highlighted.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dropdown Menu",
@@ -85,6 +97,8 @@
     {
       "id": "v4nheqr8",
       "file": "Screen Shot 2018-02-20 at 9.12.57 AM.png",
+      "title": "Add employees wizard step, empty rows",
+      "description": "Modal table of name, email and positions with one row filled and three placeholder rows.",
       "tags": [
         "Signup",
         "Accordion",
@@ -98,6 +112,8 @@
     {
       "id": "82hwxtsk",
       "file": "Screen Shot 2018-02-20 at 9.13.08 AM.png",
+      "title": "Creating a position tag in setup wizard",
+      "description": "Add employees step with a typed position and an Add suggestion below the field.",
       "tags": [
         "Signup",
         "Button",
@@ -110,6 +126,8 @@
     {
       "id": "ss5aywpa",
       "file": "Screen Shot 2018-02-20 at 9.13.36 AM.png",
+      "title": "Reusing a position tag for second employee",
+      "description": "Employee rows where one has a green position chip and the next shows it as a suggestion.",
       "tags": [
         "Signup",
         "Button",
@@ -121,6 +139,8 @@
     {
       "id": "r9at295v",
       "file": "Screen Shot 2018-02-20 at 9.13.48 AM.png",
+      "title": "Adding a second new position in wizard",
+      "description": "Second employee row with a new role typed and an Add suggestion under the first person's chip.",
       "tags": [
         "Signup",
         "Button",
@@ -134,6 +154,8 @@
     {
       "id": "smghncx6",
       "file": "Screen Shot 2018-02-20 at 9.14.09 AM.png",
+      "title": "Shift templates wizard step",
+      "description": "Modal explaining reusable shifts with empty time and position rows, an add more link, Back and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -148,6 +170,8 @@
     {
       "id": "c9zaa1rn",
       "file": "Screen Shot 2018-02-20 at 9.14.22 AM.png",
+      "title": "Shift time autocomplete in template step",
+      "description": "Typing a digit opens a list of quarter-hour morning and evening start times in the template form.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -161,6 +185,8 @@
     {
       "id": "hp3cjw4k",
       "file": "Screen Shot 2018-02-20 at 9.14.33 AM.png",
+      "title": "Shift end time suggestions in template step",
+      "description": "A typed start time with an end-time dropdown of quarter hours inside the shift template wizard.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -174,6 +200,8 @@
     {
       "id": "9sxakc6x",
       "file": "Screen Shot 2018-02-20 at 9.14.58 AM.png",
+      "title": "Assigning positions to shift templates",
+      "description": "Template rows with times filled, a manager chip and a position autocomplete offering an existing or new role.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -187,6 +215,8 @@
     {
       "id": "nd5yk068",
       "file": "Screen Shot 2018-02-20 at 9.16.05 AM.png",
+      "title": "Assign first shift wizard step",
+      "description": "Final setup modal with a clickable olive shift block to add to the schedule, plus Back and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -199,6 +229,8 @@
     {
       "id": "eb40g8hp",
       "file": "Screen Shot 2018-02-20 at 9.16.18 AM.png",
+      "title": "Setup complete overlay with finish schedule button",
+      "description": "Black celebration card over the dimmed scheduler offering to finish the schedule, edit or get help.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -209,6 +241,8 @@
     {
       "id": "e2hm1ha2",
       "file": "Screen Shot 2018-02-20 at 9.17.46 AM.png",
+      "title": "Published week scheduler with one shift",
+      "description": "Team grid with position filters, job sites and a status box showing everything is published.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -223,6 +257,8 @@
     {
       "id": "9zq8ha9e",
       "file": "Screen Shot 2018-02-20 at 9.17.53 AM.png",
+      "title": "Assign shift popover with qualified template",
+      "description": "Popover on a grid cell offering one matching shift, custom shift creation and a time off button.",
       "tags": [
         "Action Option",
         "Button",
@@ -236,6 +272,8 @@
     {
       "id": "cx13h0nw",
       "file": "Screen Shot 2018-02-20 at 9.17.58 AM.png",
+      "title": "Assign shift popover including less qualified",
+      "description": "Expanded popover listing qualified and other shift templates above a create custom shift button.",
       "tags": [
         "Dashboard",
         "Button",
@@ -250,6 +288,8 @@
     {
       "id": "77swd9gc",
       "file": "Screen Shot 2018-02-20 at 9.18.08 AM.png",
+      "title": "Request time off form, unpaid all day",
+      "description": "Modal with all or partial day radios, type select, start and end dates, employee chip and message box.",
       "tags": [
         "Action Option",
         "Button",
@@ -263,6 +303,8 @@
     {
       "id": "4472vzpc",
       "file": "Screen Shot 2018-02-20 at 9.18.21 AM.png",
+      "title": "Time off type dropdown open",
+      "description": "Request modal with a select listing unpaid, paid, sick and holiday options.",
       "tags": [
         "Action Option",
         "Dropdown Menu",
@@ -277,6 +319,8 @@
     {
       "id": "qftb1vtv",
       "file": "Screen Shot 2018-02-20 at 9.18.28 AM.png",
+      "title": "Paid time off request with hours field",
+      "description": "Time off modal set to paid leave, which adds a paid hours input beside the dates.",
       "tags": [
         "Action Option",
         "Button",
@@ -290,6 +334,8 @@
     {
       "id": "6a2byyvg",
       "file": "Screen Shot 2018-02-20 at 9.18.37 AM.png",
+      "title": "Sick leave request modal",
+      "description": "Time off form with sick selected, paid hours field, date range and Send request button.",
       "tags": [
         "Action Option",
         "Button",
@@ -303,6 +349,8 @@
     {
       "id": "6q82vekd",
       "file": "Screen Shot 2018-02-20 at 9.18.44 AM.png",
+      "title": "Holiday time off request modal",
+      "description": "Time off form with holiday chosen as the type, dates, paid hours and an empty message.",
       "tags": [
         "Action Option",
         "Button",
@@ -316,6 +364,8 @@
     {
       "id": "7gkh6sm7",
       "file": "Screen Shot 2018-02-20 at 9.18.59 AM.png",
+      "title": "Partial day time off request",
+      "description": "Time off modal with partial day selected, showing one date plus start and end time inputs.",
       "tags": [
         "Action Option",
         "Button",
@@ -329,6 +379,8 @@
     {
       "id": "nbvq5367",
       "file": "Screen Shot 2018-02-20 at 9.19.38 AM.png",
+      "title": "Scheduler with unpublished change to notify",
+      "description": "Gold publish and notify box, a time off block and a striped draft shift on the week grid.",
       "tags": [
         "Dashboard",
         "Button",
@@ -343,6 +395,8 @@
     {
       "id": "dd8bja4z",
       "file": "Screen Shot 2018-02-20 at 9.19.46 AM.png",
+      "title": "Schedule notifications sent success banner",
+      "description": "Green bar across the top confirming notifications, above the now published weekly schedule.",
       "tags": [
         "Kanban Board",
         "Button",
@@ -357,6 +411,8 @@
     {
       "id": "1f3mmnbe",
       "file": "Screen Shot 2018-02-20 at 9.20.02 AM.png",
+      "title": "Manager chat welcome panel over scheduler",
+      "description": "Chat introduction dropdown about group discussions and announcements, with an email or text option and Start chatting.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -371,6 +427,8 @@
     {
       "id": "7ka1eep5",
       "file": "Screen Shot 2018-02-20 at 9.20.11 AM.png",
+      "title": "Manager chat list with group thread",
+      "description": "Dark dropdown with send email or text, new chat button and a single workplace group over the schedule.",
       "tags": [
         "Dashboard",
         "Button",
@@ -385,6 +443,8 @@
     {
       "id": "8686esey",
       "file": "Screen Shot 2018-02-20 at 9.20.21 AM.png",
+      "title": "Empty group chat with message composer",
+      "description": "Chat window showing only the system intro message, a text field, add photo and disabled send.",
       "tags": [
         "Dashboard",
         "Button",
@@ -399,6 +459,8 @@
     {
       "id": "10cj12h8",
       "file": "Screen Shot 2018-02-20 at 9.20.51 AM.png",
+      "title": "Group chat after first message delivered",
+      "description": "Thread with the intro note and one sent greeting marked delivered, over the weekly schedule.",
       "tags": [
         "Dashboard",
         "Button",
@@ -413,6 +475,8 @@
     {
       "id": "4arvvm6d",
       "file": "Screen Shot 2018-02-20 at 9.21.01 AM.png",
+      "title": "New chat recipient picker",
+      "description": "Panel to name a chat and choose people, with one coworker listed and a Next button.",
       "tags": [
         "Dashboard",
         "Button",
@@ -427,6 +491,8 @@
     {
       "id": "1krgd88g",
       "file": "Screen Shot 2018-02-20 at 9.21.20 AM.png",
+      "title": "Chat recipient filters by position",
+      "description": "Filter popover with position and schedule checkboxes over the new chat contact list.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -441,6 +507,8 @@
     {
       "id": "ngz2x2sw",
       "file": "Screen Shot 2018-02-20 at 9.21.30 AM.png",
+      "title": "Send email message to everyone modal",
+      "description": "Message dialog with email, text or both tabs, recipient chip, subject and body fields and logs button.",
       "tags": [
         "Action Option",
         "Button",
@@ -454,6 +522,8 @@
     {
       "id": "h0dh06kn",
       "file": "Screen Shot 2018-02-20 at 9.21.36 AM.png",
+      "title": "Team text message modal with credits",
+      "description": "Text tab with credits remaining, upgrade prompt, recipients, a character-limited message and send button.",
       "tags": [
         "Chat Bot",
         "Button",
@@ -466,6 +536,8 @@
     {
       "id": "saekzrw9",
       "file": "Screen Shot 2018-02-20 at 9.21.43 AM.png",
+      "title": "Send by both email and text modal",
+      "description": "Combined tab with subject and message fields, credit notice, upgrade button and Send message.",
       "tags": [
         "Action Option",
         "Button",
@@ -479,6 +551,8 @@
     {
       "id": "kcnqeedh",
       "file": "Screen Shot 2018-02-20 at 9.22.02 AM.png",
+      "title": "Outgoing text and email alert logs",
+      "description": "Two stacked table cards logging SMS messages and emails sent in the last seven days, with recipient, subject and time, under a top nav and promo banner.",
       "tags": [
         "Dashboard",
         "Table",
@@ -493,6 +567,8 @@
     {
       "id": "p6sgtyyr",
       "file": "Screen Shot 2018-02-20 at 9.22.09 AM.png",
+      "title": "Pick your industry modal with empty field",
+      "description": "Modal over dimmed alert logs asking what best describes the business, with an empty select, a note about free text credits and a disabled Confirm button.",
       "tags": [
         "Signup",
         "Button",
@@ -505,6 +581,8 @@
     {
       "id": "rg0mmskx",
       "file": "Screen Shot 2018-02-20 at 9.22.16 AM.png",
+      "title": "Industry selection dropdown open in modal",
+      "description": "Pick-your-industry modal with its select expanded into a grouped, scrollable list of business categories such as entertainment and seasonal.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dropdown Menu",
@@ -515,6 +593,8 @@
     {
       "id": "hb5k1s4m",
       "file": "Screen Shot 2018-02-20 at 9.23.10 AM.png",
+      "title": "Job sites upgrade modal over scheduler",
+      "description": "Two-column paywall modal with a building illustration, View pricing plans button and a bulleted list of premium features, over a dimmed weekly schedule.",
       "tags": [
         "Feature Info",
         "Banner",
@@ -526,6 +606,8 @@
     {
       "id": "z2hx0q3x",
       "file": "Screen Shot 2018-02-20 at 9.23.17 AM.png",
+      "title": "Billing plan page with scheduling service only",
+      "description": "Plan page with a premium upgrade card showing per-user price, annual savings and Upgrade now, a Services panel with Attendance inactive, and invoice history.",
       "tags": [
         "Account Setup",
         "Button",
@@ -539,6 +621,8 @@
     {
       "id": "y4zwxnqy",
       "file": "Screen Shot 2018-02-20 at 9.23.32 AM.png",
+      "title": "Billing plan page with attendance service added",
+      "description": "Same plan and invoice layout with both Scheduling and Attendance tiles selected, which raises the per-user price and annual savings.",
       "tags": [
         "Account Setup",
         "Button",
@@ -552,6 +636,8 @@
     {
       "id": "kmqgrj20",
       "file": "Screen Shot 2018-02-20 at 9.23.54 AM.png",
+      "title": "Getting started dashboard with today's schedule",
+      "description": "Dashboard with three setup cards for adding a logo, inviting employees and configuring features, above an hourly timeline showing today's shift.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -565,6 +651,8 @@
     {
       "id": "p5bnxg9w",
       "file": "Screen Shot 2018-02-20 at 9.24.16 AM.png",
+      "title": "Time off requests list with accepted request",
+      "description": "Requests table with one accepted time off entry, a search box, Export and Request time off buttons, and pagination.",
       "tags": [
         "Dashboard",
         "Button",
@@ -579,6 +667,8 @@
     {
       "id": "pjmptk9j",
       "file": "Screen Shot 2018-02-20 at 9.24.27 AM.png",
+      "title": "Accepted time off request with activity thread",
+      "description": "Request detail with date and hours, a Deny button, year-to-date PTO, sick and holiday totals, and a side conversation panel with message input.",
       "tags": [
         "Dashboard",
         "Button",
@@ -593,6 +683,8 @@
     {
       "id": "xhn5qjdj",
       "file": "Screen Shot 2018-02-20 at 9.24.43 AM.png",
+      "title": "Requests list with settings gear menu open",
+      "description": "Time off requests table with the top-nav gear dropdown expanded, listing employees, positions, shift templates, forms, schedules, job sites and time clock.",
       "tags": [
         "Dashboard",
         "Button",
@@ -607,6 +699,8 @@
     {
       "id": "safar10q",
       "file": "Screen Shot 2018-02-20 at 9.24.52 AM.png",
+      "title": "Employee management table with settings sidebar",
+      "description": "Employees page with left settings menu, search and Add employee button, a dismissible tip banner, and a table of positions, last login and row actions.",
       "tags": [
         "Dashboard",
         "Button",
@@ -621,6 +715,8 @@
     {
       "id": "zs2h8ash",
       "file": "Screen Shot 2018-02-20 at 9.25.00 AM.png",
+      "title": "Positions list with favorites drop zone",
+      "description": "Positions settings page listing color-coded roles with edit actions, a tip banner, and a My Positions box for dragging favorites.",
       "tags": [
         "Dashboard",
         "Button",
@@ -635,6 +731,8 @@
     {
       "id": "9a1ewxn5",
       "file": "Screen Shot 2018-02-20 at 9.25.07 AM.png",
+      "title": "Multiple schedules upsell above schedules list",
+      "description": "Settings page with a promo card containing a video preview and upgrade button, above a schedules table with only the default schedule.",
       "tags": [
         "Dashboard",
         "Button",
@@ -649,6 +747,8 @@
     {
       "id": "z4bs2jsc",
       "file": "Screen Shot 2018-02-20 at 9.25.17 AM.png",
+      "title": "Shift templates table with tip banner",
+      "description": "Shift templates settings listing two color-coded shifts with unpaid break, position and schedule, plus an Add shift template button.",
       "tags": [
         "Dashboard",
         "Button",
@@ -663,6 +763,8 @@
     {
       "id": "52r04w9n",
       "file": "Screen Shot 2018-02-20 at 9.25.28 AM.png",
+      "title": "Edit shift template modal",
+      "description": "Modal with time, unpaid break, color picker, position, schedule and notes fields, and Delete and Save buttons over the dimmed template list.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -677,6 +779,8 @@
     {
       "id": "cd0fpqr4",
       "file": "Screen Shot 2018-02-20 at 9.25.37 AM.png",
+      "title": "Job sites upgrade page with video preview",
+      "description": "Job Sites settings in locked state, a single card explaining offsite scheduling with an upgrade button beside an embedded product video.",
       "tags": [
         "Dashboard",
         "Button",
@@ -691,6 +795,8 @@
     {
       "id": "nt2cq5qd",
       "file": "Screen Shot 2018-02-20 at 9.26.01 AM.png",
+      "title": "HR templates page with email capture popup",
+      "description": "Marketing resource library dimmed behind a popup offering the entire HR toolkit download in exchange for an email address.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -702,6 +808,8 @@
     {
       "id": "20grm8ge",
       "file": "Screen Shot 2018-02-20 at 9.26.09 AM.png",
+      "title": "HR templates and forms resource library",
+      "description": "Marketing page with a photo hero, a three-column grid of downloadable Word and PDF templates with short descriptions, and a floating social share bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -716,6 +824,8 @@
     {
       "id": "3n7b16g7",
       "file": "Screen Shot 2018-02-20 at 9.26.21 AM.png",
+      "title": "Time clock free trial modal",
+      "description": "Large promo modal for time clock and attendance with a 30-day trial button, play button, three feature callouts and a timesheet preview.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -728,6 +838,8 @@
     {
       "id": "qm8wqrbq",
       "file": "Screen Shot 2018-02-20 at 9.49.49 AM.png",
+      "title": "Profile settings with account menu open",
+      "description": "My Profile onboarding page with contact form and alert checkboxes, and the top-right user dropdown listing profile, availability, billing and logout.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -742,6 +854,8 @@
     {
       "id": "1fm09ry5",
       "file": "Screen Shot 2018-02-20 at 9.50.11 AM.png",
+      "title": "Profile and alert preferences onboarding",
+      "description": "Getting started page with two to-do cards, a profile form with photo upload and privacy toggle, and email or mobile alert preference rows.",
       "tags": [
         "Account Setup",
         "Accordion",
@@ -756,6 +870,8 @@
     {
       "id": "3r7b0hd3",
       "file": "Screen Shot 2018-02-20 at 9.50.20 AM.png",
+      "title": "Alert preferences with shift reminder timing",
+      "description": "Profile page scrolled down to the full list of email and mobile alert checkboxes, including overtime alerts and an hours-before-shift reminder field.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -769,6 +885,8 @@
     {
       "id": "61fwj18m",
       "file": "Screen Shot 2018-02-20 at 9.50.58 AM.png",
+      "title": "Two-week personal schedule calendar",
+      "description": "Employee schedule as a two-week grid with one highlighted shift, date navigation, calendar sync, availability and print controls.",
       "tags": [
         "Calendar",
         "Button",
@@ -783,6 +901,8 @@
     {
       "id": "grt6331z",
       "file": "Screen Shot 2018-02-20 at 9.51.09 AM.png",
+      "title": "Availability calendar with welcome tooltip",
+      "description": "Month calendar marking each day available all day, with a first-run popover explaining availability and a Next button.",
       "tags": [
         "Calendar",
         "Button",
@@ -797,6 +917,8 @@
     {
       "id": "b738yj4m",
       "file": "Screen Shot 2018-02-20 at 9.51.17 AM.png",
+      "title": "Availability preference explainer popover",
+      "description": "Final onboarding tip over the availability month grid, saying availability is a preference and not a guarantee, with a Done button.",
       "tags": [
         "Calendar",
         "Button",
@@ -810,6 +932,8 @@
     {
       "id": "212rhh1z",
       "file": "Screen Shot 2018-02-20 at 9.52.28 AM.png",
+      "title": "My availability month calendar, all day open",
+      "description": "Default availability view with a person selector, month picker and arrows above a grid where every day reads available all day.",
       "tags": [
         "Calendar",
         "Button",
@@ -824,6 +948,8 @@
     {
       "id": "jvg9bamx",
       "file": "Screen Shot 2018-02-20 at 9.52.38 AM.png",
+      "title": "Availability person selector dropdown open",
+      "description": "Availability calendar with the top-left selector expanded to switch between your own availability and a teammate's.",
       "tags": [
         "Calendar",
         "Button",
@@ -837,6 +963,8 @@
     {
       "id": "d5t6y72d",
       "file": "Screen Shot 2018-02-20 at 9.52.50 AM.png",
+      "title": "Add preference link on hovered calendar day",
+      "description": "Availability month grid with one date hovered, showing a small green Add preference action in that cell.",
       "tags": [
         "Calendar",
         "Button",
@@ -851,6 +979,8 @@
     {
       "id": "04xc8x5b",
       "file": "Screen Shot 2018-02-20 at 9.53.00 AM.png",
+      "title": "Add availability popover, unavailable weekly",
+      "description": "Popover beside a selected date with unavailable or prefer radios, all-day toggle, time range, weekly repeat with one weekday checked, and Save.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -865,6 +995,8 @@
     {
       "id": "dyh0h2g4",
       "file": "Screen Shot 2018-02-20 at 9.53.34 AM.png",
+      "title": "Add availability popover, preferred weekdays",
+      "description": "Same date popover set to prefer to work, with the five weekdays checked for a weekly repeat and a time range.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -879,6 +1011,8 @@
     {
       "id": "tjxrb6ng",
       "file": "Screen Shot 2018-02-20 at 9.53.44 AM.png",
+      "title": "Repeat frequency dropdown in availability form",
+      "description": "Add availability popover with the Every select open, offering day, week or two weeks.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -893,6 +1027,8 @@
     {
       "id": "690n6529",
       "file": "Screen Shot 2018-02-20 at 9.53.53 AM.png",
+      "title": "Repeat end dropdown in availability form",
+      "description": "Add availability popover with the Repeat ends select open, offering never or on a date.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -907,6 +1043,8 @@
     {
       "id": "6790n3ja",
       "file": "Screen Shot 2018-02-20 at 9.54.03 AM.png",
+      "title": "Calendar with saved weekday preferred hours",
+      "description": "Availability month grid where upcoming weekdays show a preferred time range with an icon, and the chosen day is outlined.",
       "tags": [
         "Calendar",
         "Button",
@@ -919,6 +1057,8 @@
     {
       "id": "zx2jes07",
       "file": "Screen Shot 2018-02-20 at 9.54.45 AM.png",
+      "title": "Calendar with preferred and unavailable hours",
+      "description": "Availability grid with preferred daytime ranges on weekdays and a second unavailable evening block stacked on Wednesdays.",
       "tags": [
         "Calendar",
         "Button",
@@ -931,6 +1071,8 @@
     {
       "id": "jbx33exp",
       "file": "Screen Shot 2018-02-20 at 9.55.12 AM.png",
+      "title": "General app settings with feature toggles",
+      "description": "Settings page with left tabs, logo and account fields, time zone and format selects, and toggle sections for chat, time off requests and availability.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -944,6 +1086,8 @@
     {
       "id": "32z29m2n",
       "file": "Screen Shot 2018-02-20 at 9.55.20 AM.png",
+      "title": "Scheduling settings page",
+      "description": "Settings tab with checkboxes for preferred hours and schedule visibility, split shift select, and toggles for swaps and shift acknowledgement.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -958,6 +1102,8 @@
     {
       "id": "d7zh33wq",
       "file": "Screen Shot 2018-02-20 at 9.55.33 AM.png",
+      "title": "Scheduling settings with help tooltip",
+      "description": "Same scheduling settings with a hover tooltip on the shift acknowledgement info icon explaining the option.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -972,6 +1118,8 @@
     {
       "id": "hkt57kcr",
       "file": "Screen Shot 2018-02-20 at 9.56.38 AM.png",
+      "title": "Integrations page empty state",
+      "description": "Integrations settings with an intro, See all integrations button and logo cluster, above an empty active list with a street illustration and marketplace link.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -986,6 +1134,8 @@
     {
       "id": "eg57pb34",
       "file": "Screen Shot 2018-02-20 at 9.56.47 AM.png",
+      "title": "Integrations marketplace with candidates",
+      "description": "Grid of available payroll and POS integration cards with Learn more buttons, followed by a voting section of candidate integrations.",
       "tags": [
         "Dashboard",
         "Card",
@@ -1000,6 +1150,8 @@
     {
       "id": "q5hqrzra",
       "file": "Screen Shot 2018-02-20 at 9.57.04 AM.png",
+      "title": "Candidate integration voting card grid",
+      "description": "Three-column grid of partner logo cards with diagonal Candidate ribbons and interest buttons, scrolled well down the list.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1013,6 +1165,8 @@
     {
       "id": "h88tygaw",
       "file": "Screen Shot 2018-02-20 at 9.57.24 AM.png",
+      "title": "Integration vote recorded with thank you",
+      "description": "Candidate integration grid where one card's button has changed to a thank-you message after voting.",
       "tags": [
         "Browse & Discover",
         "Card",

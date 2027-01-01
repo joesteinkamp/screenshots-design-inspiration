@@ -13,6 +13,8 @@
     {
       "id": "97h0z40w",
       "file": "screenshot-www.nytimes.com-2020.04.07-13_53_13.png",
+      "title": "Newspaper homepage with outbreak death map",
+      "description": "Serif masthead, section nav and a lead headline over a multi-column grid with a US spike map and tabs.",
       "tags": [
         "News Feed",
         "Banner",
@@ -27,6 +29,8 @@
     {
       "id": "5xa7qyj5",
       "file": "screenshot-www.nytimes.com-2020.04.07-13_53_41.png",
+      "title": "Live updates article with free access banner",
+      "description": "Centred live-blog headline and summary under a topic nav, with a free access banner along the bottom.",
       "tags": [
         "Article Detail",
         "Button",
@@ -41,6 +45,8 @@
     {
       "id": "1ae8bcqm",
       "file": "screenshot-www.nytimes.com-2020.04.07-13_53_54.png",
+      "title": "Key points box under sticky nav",
+      "description": "Scrolled live article with a bordered bulleted summary of linked headlines above a large photo.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -50,6 +56,8 @@
     {
       "id": "khc1mwrh",
       "file": "screenshot-www.nytimes.com-2020.04.07-13_54_17.png",
+      "title": "Full-length live article capture, very tall",
+      "description": "Extremely tall, narrow thumbnail of a whole article with photos, shaded update blocks; text unreadable.",
       "tags": [
         "News Feed",
         "Text Field",

@@ -15,6 +15,8 @@
     {
       "id": "cr0ddyjd",
       "file": "4.06-ACCOUNT-CHANGE.png.original.png",
+      "title": "Deals table with account updated toast",
+      "description": "Laptop mockup of a pipeline spreadsheet with an inline-edited row and a green toast confirming the account update.",
       "tags": [
         "Dashboard",
         "Table",
@@ -29,6 +31,8 @@
     {
       "id": "5dv7ks4g",
       "file": "DealsPageLaptopGIFStill.png.original.png",
+      "title": "Deals table confirming CRM save",
+      "description": "The editable deals grid with a green toast saying all changes were saved to the CRM.",
       "tags": [
         "Dashboard",
         "Table",
@@ -43,6 +47,8 @@
     {
       "id": "cx1bfvgn",
       "file": "LSSHomepageDealsCarouselGIFandDealsHeaderGIF_v3.gif.original.gif",
+      "title": "Inline editing a deal row",
+      "description": "Deals table with a hovered row turned into amount, date, stage and forecast inputs, names shown as links.",
       "tags": [
         "Dashboard",
         "Table",
@@ -57,6 +63,8 @@
     {
       "id": "j5t2vbvn",
       "file": "Laptop1v2.png.original.png",
+      "title": "Deals pipeline table with buyer avatars",
+      "description": "Read state of the team's open deals with stacked buyer circle photos and the cursor hovering over one.",
       "tags": [
         "Dashboard",
         "Table",
@@ -71,6 +79,8 @@
     {
       "id": "d2srejxw",
       "file": "Laptop2v2.png.original.png",
+      "title": "Dragging a contact into buyer roles",
+      "description": "Modal with saved leads at left and role drop zones; a contact card is mid-drag over the highlighted executive slot.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -85,6 +95,8 @@
     {
       "id": "fv8ppwts",
       "file": "LinkedIn-Customer-Lists.png",
+      "title": "Lead results with save-to-list menu",
+      "description": "Filter sidebar, result count tabs and profile rows with an open menu of lead lists.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -99,6 +111,8 @@
     {
       "id": "67h5r0kd",
       "file": "QLruNHQXbiXbVlaq.png",
+      "title": "Lead search results with filter sidebar",
+      "description": "Lead results with a keyword box and collapsible filters at left, result count tabs on top, and profile rows with Save buttons and shared connections.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -113,6 +127,8 @@
     {
       "id": "2gwyky99",
       "file": "Slide-17-Notes.png.original.png",
+      "title": "Lead notes history modal",
+      "description": "Laptop mockup of a dimmed lead profile behind a modal listing dated notes with see more links and an Add note button.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -124,6 +140,8 @@
     {
       "id": "jwt3vmp1",
       "file": "advanced-search-laptop-dsk.png",
+      "title": "Advanced lead search filter grid",
+      "description": "Laptop mockup of an overlay with empty filter boxes grouped into profile, role, company and other filters, a Search button and a team leads toggle.",
       "tags": [
         "Search",
         "Accordion",
@@ -138,6 +156,8 @@
     {
       "id": "2t730e1g",
       "file": "cq5dam.web.4096.4096 (1).jpeg",
+      "title": "Lead profile with highlight cards",
+      "description": "Laptop mockup of a lead profile with Save and InMail buttons, current and past roles, and cards for shared groups, best introduction path and recent activity.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -152,6 +172,8 @@
     {
       "id": "041ny1kw",
       "file": "cq5dam.web.4096.4096 (2).jpeg",
+      "title": "InMail composer with icebreaker tips on profile",
+      "description": "Lead profile with a floating message window open at lower right, an icebreaker suggestion carousel under the draft, and tag chips on the profile.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -166,6 +188,8 @@
     {
       "id": "vkrbrak2",
       "file": "cq5dam.web.4096.4096 (3).jpeg",
+      "title": "Introduction paths modal with people list",
+      "description": "Modal over a dimmed profile listing people who can make an introduction, with category tabs and an Ask for an introduction link per row.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -179,6 +203,8 @@
     {
       "id": "3rycgk33",
       "file": "cq5dam.web.4096.4096.jpeg",
+      "title": "Company account page with recommended leads",
+      "description": "Laptop mockup of a company profile with Save button, People and News tabs, and a three-column grid of recommended lead cards.",
       "tags": [
         "Home",
         "Avatar",
@@ -193,6 +219,8 @@
     {
       "id": "z4a3s37r",
       "file": "dynamics365-screenshot-dsk.png.original.png",
+      "title": "Profile card embedded in CRM org chart",
+      "description": "Marketing photo of a laptop showing a CRM org chart, with an enlarged side panel profile card and a Save in Sales Navigator button.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -206,6 +234,8 @@
     {
       "id": "6w3g7q7j",
       "file": "homepage-alerts-screenshot-dsk.png.original.png",
+      "title": "Home alerts feed with enlarged alerts panel",
+      "description": "Home dashboard on a laptop with a zoomed callout of alerts for a promotion, a shared list and a funding news item, each with an action button.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -220,6 +250,8 @@
     {
       "id": "b7hzwvj5",
       "file": "homepage-coach-screenshot-dsk.png.original.png",
+      "title": "Home dashboard with coaching progress card",
+      "description": "Home feed on a laptop with an enlarged coach card showing a level progress bar, suggested actions to try and a profile view count.",
       "tags": [
         "Home",
         "Avatar",
@@ -234,6 +266,8 @@
     {
       "id": "kda80a1p",
       "file": "list-workflow-screenshot-dsk.png.original.png",
+      "title": "Save to list dropdown zoomed in",
+      "description": "Laptop photo of lead results with selected rows and a circular magnifier over the Save to list menu listing custom lead lists.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -247,6 +281,8 @@
     {
       "id": "ge8gktsj",
       "file": "sales-updates-dsk.png.original.png",
+      "title": "Legacy updates feed highlighting job change",
+      "description": "Older home feed on a laptop with dimmed sidebars, spotlighting update filters, a lead job-change card and shared company articles.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -261,6 +297,8 @@
     {
       "id": "vw907gm2",
       "file": "search-screenshot-dsk.png.original.png",
+      "title": "Keyword search suggestions zoomed in",
+      "description": "Laptop photo of lead results with a magnified keyword field showing Also try and Did you mean suggestions.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -274,6 +312,8 @@
     {
       "id": "q8kgnhsb",
       "file": "wvmp-dsk.png.original.png",
+      "title": "Who viewed your profile list",
+      "description": "Laptop mockup of a list of recent profile viewers with photos, connection details, and Save as lead or Message buttons.",
       "tags": [
         "Browse & Discover",
         "Avatar",

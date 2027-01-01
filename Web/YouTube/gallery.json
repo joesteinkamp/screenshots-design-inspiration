@@ -14,6 +14,8 @@
     {
       "id": "r5bbnbx6",
       "file": "Screen Shot 2021-05-12 at 8.31.39 AM.png",
+      "title": "Video home feed with expanded sidebar",
+      "description": "Home grid of video thumbnails under topic chips, with the full left sidebar and one slot not yet loaded.",
       "tags": [
         "Home",
         "Avatar",
@@ -28,6 +30,8 @@
     {
       "id": "gbjk2zhg",
       "file": "Screen Shot 2021-05-12 at 8.32.03 AM.png",
+      "title": "Video home with mini rail and hover preview",
+      "description": "Home grid with a collapsed icon sidebar and one thumbnail playing a hover preview with watch later and queue buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -42,6 +46,8 @@
     {
       "id": "g6b0vma6",
       "file": "Screen Shot 2021-05-12 at 8.32.26 AM.png",
+      "title": "Explore page with category tiles",
+      "description": "Grid of category tiles such as trending, music and sports above a creator spotlight row and trending videos list.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -56,6 +62,8 @@
     {
       "id": "8eeew9hd",
       "file": "Screen Shot 2021-05-12 at 8.32.43 AM.png",
+      "title": "Trending videos list with tabs",
+      "description": "Trending page with Now, Music, Gaming and Movies tabs, large list rows with descriptions and a creator carousel.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -70,6 +78,8 @@
     {
       "id": "rcb0hk8t",
       "file": "Screen Shot 2021-05-12 at 8.33.10 AM.png",
+      "title": "News topic channel with carousels",
+      "description": "Channel page with red banner, subscribe button, tabs and horizontal rows of top stories and live news streams.",
       "tags": [
         "Home",
         "Avatar",
@@ -84,6 +94,8 @@
     {
       "id": "xs9bb76n",
       "file": "Screen Shot 2021-05-12 at 8.33.26 AM.png",
+      "title": "Subscriptions feed grouped by day",
+      "description": "Subscriptions grid of recent uploads under a Today heading, with manage and grid or list view toggles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -98,6 +110,8 @@
     {
       "id": "716mtbv7",
       "file": "Screen Shot 2021-05-12 at 8.33.39 AM.png",
+      "title": "Library page with history and watch later",
+      "description": "Video library with rows of history and watch later thumbnails, left navigation and a right column of account counts.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -112,6 +126,8 @@
     {
       "id": "3nffcx0e",
       "file": "Screen Shot 2021-05-12 at 8.33.58 AM.png",
+      "title": "Library playlists and liked videos",
+      "description": "Scrolled library with a grid of playlist thumbnails showing video counts, a Show more link and a liked videos row.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -126,6 +142,8 @@
     {
       "id": "1xe35b07",
       "file": "Screen Shot 2021-05-12 at 8.34.13 AM.png",
+      "title": "Watch history with management panel",
+      "description": "History list grouped by day with descriptions, beside a side panel to search, choose history type, clear or pause.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -140,6 +158,8 @@
     {
       "id": "c47xyzyg",
       "file": "Screen Shot 2021-05-12 at 8.34.20 AM.png",
+      "title": "New creator studio announcement modal",
+      "description": "Illustrated dialog welcoming users to the redesigned studio with a Learn more button over a dimmed content page.",
       "tags": [
         "Feature Info",
         "Illustration",
@@ -151,6 +171,8 @@
     {
       "id": "8ppcrcbm",
       "file": "Screen Shot 2021-05-12 at 8.34.25 AM.png",
+      "title": "Channel content empty state",
+      "description": "Studio content tab with table headers, an illustration, no content available message and Upload videos button.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -165,6 +187,8 @@
     {
       "id": "jrhfpgam",
       "file": "Screen Shot 2021-05-12 at 8.34.30 AM.png",
+      "title": "Channel dashboard for a new creator",
+      "description": "Studio dashboard with an upload prompt card, zeroed analytics summary, creator news video and what's new list.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -179,6 +203,8 @@
     {
       "id": "dnywxmv7",
       "file": "Screen Shot 2021-05-12 at 8.34.37 AM.png",
+      "title": "Channel playlists with feature callout",
+      "description": "Playlist table with visibility and counts, and a blue coach mark pointing at Customization in the sidebar.",
       "tags": [
         "Dashboard",
         "Playlists",
@@ -193,6 +219,8 @@
     {
       "id": "p0rfcdw9",
       "file": "Screen Shot 2021-05-12 at 8.34.42 AM.png",
+      "title": "Playlists table with row hover actions",
+      "description": "Channel playlists list where the hovered row swaps its title for edit and view icons.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -207,6 +235,8 @@
     {
       "id": "jxhw4myz",
       "file": "Screen Shot 2021-05-12 at 8.34.52 AM.png",
+      "title": "Channel analytics with no views",
+      "description": "Analytics overview with a headline about zero views, metric tabs, flat line chart and a realtime side panel.",
       "tags": [
         "Dashboard",
         "Tab",
@@ -221,6 +251,8 @@
     {
       "id": "3cfwj2pk",
       "file": "Screen Shot 2021-05-12 at 8.34.56 AM.png",
+      "title": "Comments empty state with spam notice",
+      "description": "Comments page with no results illustration and a blue tooltip saying likely spam moved to the bottom.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -235,6 +267,8 @@
     {
       "id": "vjkxyh3k",
       "file": "Screen Shot 2021-05-12 at 8.34.59 AM.png",
+      "title": "Comment filter feature coach mark",
+      "description": "Empty comments page with a blue popover introducing filters under an applied I haven't responded chip.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -249,6 +283,8 @@
     {
       "id": "eqsa7ty3",
       "file": "Screen Shot 2021-05-12 at 8.35.01 AM.png",
+      "title": "No comments found with filter applied",
+      "description": "Published comments tab with one filter chip, a binoculars illustration and a suggestion to remove filters.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -262,6 +298,8 @@
     {
       "id": "psdnvz1m",
       "file": "Screen Shot 2021-05-12 at 8.35.04 AM.png",
+      "title": "Comment filter menu open",
+      "description": "Filter dropdown listing search, questions, subscriber and membership options over the empty comments page.",
       "tags": [
         "Dashboard",
         "Dropdown Menu",
@@ -276,6 +314,8 @@
     {
       "id": "n092trxa",
       "file": "Screen Shot 2021-05-12 at 8.35.11 AM.png",
+      "title": "Subtitles table with no videos",
+      "description": "Channel subtitles page with All, Drafts and Published tabs and empty column headers.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -290,6 +330,8 @@
     {
       "id": "w5b5bn70",
       "file": "Screen Shot 2021-05-12 at 8.35.13 AM.png",
+      "title": "Copyright removal requests empty state",
+      "description": "Copyright page with a cat illustration, nothing to see message, help links and a New removal request action.",
       "tags": [
         "Account Setup",
         "Button",
@@ -304,6 +346,8 @@
     {
       "id": "fgvdj948",
       "file": "Screen Shot 2021-05-12 at 8.35.16 AM.png",
+      "title": "Monetization eligibility progress",
+      "description": "Partner program pitch with illustration, gauges for subscribers and watch hours against requirements, and a notify button.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -318,6 +362,8 @@
     {
       "id": "q32zd6xe",
       "file": "Screen Shot 2021-05-12 at 8.35.18 AM.png",
+      "title": "Channel layout customization settings",
+      "description": "Customization layout tab with cards to add a trailer or featured video and draggable homepage sections.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -332,6 +378,8 @@
     {
       "id": "97ekmeb5",
       "file": "Screen Shot 2021-05-12 at 8.35.27 AM.png",
+      "title": "Audio library track table",
+      "description": "Free music list with genre, mood, artist, duration and license columns, a terms banner and a download link on the hovered row.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -346,6 +394,8 @@
     {
       "id": "hqc2px7v",
       "file": "Screen Shot 2021-05-12 at 8.35.34 AM.png",
+      "title": "Studio settings dialog over audio library",
+      "description": "Settings modal with a category list and a default currency select, above the dimmed track table.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -358,6 +408,8 @@
     {
       "id": "cv40pgh1",
       "file": "Screen Shot 2021-05-12 at 8.35.42 AM.png",
+      "title": "Audio library with collapsed icon sidebar",
+      "description": "Full-width music track table with the studio navigation reduced to an icon rail.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -372,6 +424,8 @@
     {
       "id": "12jpvt35",
       "file": "Screen Shot 2021-05-12 at 8.36.03 AM.png",
+      "title": "Purchased movies and shows",
+      "description": "Movies section on the Purchased tab with posters of owned films and a row of owned series.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -385,6 +439,8 @@
     {
       "id": "ad29fmcc",
       "file": "Screen Shot 2021-05-12 at 8.36.12 AM.png",
+      "title": "Movie browse page with recommendations",
+      "description": "Browse tab with poster carousels of recommended and free films, each tagged buy, rent or free with ads.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -399,6 +455,8 @@
     {
       "id": "hppqdeag",
       "file": "Screen Shot 2021-05-12 at 8.36.35 AM.png",
+      "title": "Watch later playlist page",
+      "description": "Playlist layout with a cover and Play all panel at left and a draggable, sortable video list.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -413,6 +471,8 @@
     {
       "id": "ehjz07ap",
       "file": "Screen Shot 2021-05-12 at 8.36.44 AM.png",
+      "title": "Watch later with playlists sidebar expanded",
+      "description": "Same playlist page with the sidebar showing all saved playlists and one video row hovered with a menu.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -427,6 +487,8 @@
     {
       "id": "e8hhffnt",
       "file": "Screen Shot 2021-05-12 at 8.36.59 AM.png",
+      "title": "Music channel home with live stream",
+      "description": "Channel page with banner, subscribe state and tabs, a featured live radio video and an uploads carousel.",
       "tags": [
         "Home",
         "Avatar",
@@ -441,6 +503,8 @@
     {
       "id": "8qwyjjds",
       "file": "Screen Shot 2021-05-12 at 8.37.06 AM.png",
+      "title": "Channel videos tab upload grid",
+      "description": "Videos tab showing a five-column thumbnail grid of uploads with Play all and Sort by controls.",
       "tags": [
         "Browse & Discover",
         "Tab",
@@ -455,6 +519,8 @@
     {
       "id": "vhrapnc4",
       "file": "Screen Shot 2021-05-12 at 8.37.29 AM.png",
+      "title": "Channel community posts with poll",
+      "description": "Community tab feed with a text post, three-option radio poll and reaction counts.",
       "tags": [
         "Account Setup",
         "Button",
@@ -469,6 +535,8 @@
     {
       "id": "94ztyrdw",
       "file": "Screen Shot 2021-05-12 at 8.37.36 AM.png",
+      "title": "Channel subscriptions avatar grid",
+      "description": "Channels tab listing other channels as circular avatars with subscriber counts and Subscribe buttons.",
       "tags": [
         "Home",
         "Avatar",
@@ -483,6 +551,8 @@
     {
       "id": "ece9q9x5",
       "file": "Screen Shot 2021-05-12 at 8.37.44 AM.png",
+      "title": "Channel About tab with description",
+      "description": "About tab with a link-filled description in the main column and join date, view count and report flag in a stats column.",
       "tags": [
         "Account Setup",
         "Button",
@@ -496,6 +566,8 @@
     {
       "id": "z0fsczsn",
       "file": "Screen Shot 2021-05-12 at 8.37.50 AM.png",
+      "title": "Channel About tab with search field open",
+      "description": "Same About tab with the in-channel search input expanded next to the tab row.",
       "tags": [
         "Account Setup",
         "Button",
@@ -510,6 +582,8 @@
     {
       "id": "9wqkkeac",
       "file": "Screen Shot 2021-05-12 at 8.37.59 AM.png",
+      "title": "Account settings overview",
+      "description": "Settings page with left category list, illustrated heading, channel links, connected account and membership sections.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -523,6 +597,8 @@
     {
       "id": "qeqm2hev",
       "file": "Screen Shot 2021-05-12 at 8.38.07 AM.png",
+      "title": "Navigation drawer open over settings",
+      "description": "Slide-out menu with subscriptions, more services, settings, help and footer links over the dimmed account page.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -537,6 +613,8 @@
     {
       "id": "9q6de0j2",
       "file": "Screen Shot 2021-05-12 at 8.38.18 AM.png",
+      "title": "Notification preference toggles",
+      "description": "Settings notifications page with an illustration and a column of switches for subscriptions, comments, mentions and shares.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -549,6 +627,8 @@
     {
       "id": "qfacen25",
       "file": "Screen Shot 2021-05-12 at 8.38.26 AM.png",
+      "title": "Playback and captions settings",
+      "description": "Playback page with checkboxes for info cards and captions and radio options for the AV1 codec.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -562,6 +642,8 @@
     {
       "id": "qnh705hh",
       "file": "Screen Shot 2021-05-12 at 8.38.33 AM.png",
+      "title": "Privacy settings for playlists",
+      "description": "Privacy page with two switches to keep playlists and subscriptions private and a paragraph about ads.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -574,6 +656,8 @@
     {
       "id": "mwv1wbc6",
       "file": "Screen Shot 2021-05-12 at 8.38.41 AM.png",
+      "title": "Connected apps list with connect buttons",
+      "description": "Settings list of game accounts, each with logo, short description and Connect button.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -585,6 +669,8 @@
     {
       "id": "bk35tetc",
       "file": "Screen Shot 2021-05-12 at 8.38.56 AM.png",
+      "title": "Video player watch page, dark",
+      "description": "Large playing video with control bar above title, like and share actions and related topic chips in dark mode.",
       "tags": [
         "Video Player",
         "Avatar",
@@ -599,6 +685,8 @@
     {
       "id": "t80bm9yg",
       "file": "Screen Shot 2021-05-12 at 8.39.05 AM.png",
+      "title": "Comments and up next list, dark",
+      "description": "Scrolled watch page with description, join tooltip, pinned and other comments, and a column of related videos in dark mode.",
       "tags": [
         "Browse & Discover",
         "Button",

@@ -15,6 +15,8 @@
     {
       "id": "fjdsvrb0",
       "file": "Screenshot 2024-11-29 at 9.42.29 AM.png",
+      "title": "Meeting recording preferences with calendar preview",
+      "description": "Onboarding step with radio options for which meetings to record and who gets summaries, beside a demo day calendar of meetings to be joined.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -29,6 +31,8 @@
     {
       "id": "yzm4manr",
       "file": "Screenshot 2024-11-29 at 9.42.35 AM.png",
+      "title": "Name the meeting assistant with live preview",
+      "description": "Onboarding step with name and profile image fields, Back and Continue buttons, and a preview card of how the assistant appears in meetings.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -41,6 +45,8 @@
     {
       "id": "pbmy3px4",
       "file": "Screenshot 2024-11-29 at 9.42.43 AM.png",
+      "title": "Connect knowledge sources, none connected",
+      "description": "Onboarding step with four integration cards for drive, notes, SharePoint and wiki sources, a disabled Continue button and a skip link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Card",
@@ -53,6 +59,8 @@
     {
       "id": "ymf1s4d5",
       "file": "Screenshot 2024-11-29 at 9.42.58 AM.png",
+      "title": "Connect knowledge sources, one syncing",
+      "description": "Same four integration cards with the first marked connected and syncing, and the primary button changed to Complete.",
       "tags": [
         "Guided Tour & Tutorial",
         "Card",
@@ -65,6 +73,8 @@
     {
       "id": "y68sbb08",
       "file": "Screenshot 2024-11-29 at 9.43.06 AM.png",
+      "title": "Upgrade plan modal with three pricing tiers",
+      "description": "Overlay comparing Free, Team and Enterprise columns with an annual savings toggle, feature checklists and a button per plan.",
       "tags": [
         "Pricing",
         "Button",
@@ -77,6 +87,8 @@
     {
       "id": "sz4851v2",
       "file": "Screenshot 2024-11-29 at 9.43.16 AM.png",
+      "title": "AI assistant home with suggested task cards",
+      "description": "Workspace start page with left sidebar, assistant tabs, cards for meeting summaries and demo tasks, a knowledge search panel and a prompt composer.",
       "tags": [
         "Home",
         "Card",
@@ -91,6 +103,8 @@
     {
       "id": "935xbfw4",
       "file": "Screenshot 2024-11-30 at 9.46.41 AM.png",
+      "title": "Integration ready email with suggested questions",
+      "description": "Email in an inbox view announcing a finished file sync, followed by sample questions drawn from documents, each with an ask button.",
       "tags": [
         "Emails & Messages",
         "Button",

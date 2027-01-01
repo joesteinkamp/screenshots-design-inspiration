@@ -15,6 +15,8 @@
     {
       "id": "ppx8pfkj",
       "file": "20180220_004649000_iOS.png",
+      "title": "Ask manager to set up account form",
+      "description": "Manager details screen with explanation, business name and email fields, contacts button, Send Reminder and a wait option.",
       "tags": [
         "Signup",
         "Button",
@@ -25,6 +27,8 @@
     {
       "id": "e3wxnrmp",
       "file": "20180220_004700000_iOS.png",
+      "title": "Missing business name validation alert",
+      "description": "Dimmed manager reminder form with an alert asking to enter a business name.",
       "tags": [
         "Signup",
         "Button",
@@ -36,6 +40,8 @@
     {
       "id": "2cg1fhtg",
       "file": "20180220_004742000_iOS.png",
+      "title": "Reminder sent thank-you screen",
+      "description": "Welcome screen with logo, confirmation that the manager was reminded and a log in button.",
       "tags": [
         "Signup",
         "Button",
@@ -46,6 +52,8 @@
     {
       "id": "wha0ye51",
       "file": "20180220_012430000_iOS.png",
+      "title": "Me tab with unscheduled shift button",
+      "description": "Employee hub with avatar initials, green Start Unscheduled Shift button and grouped rows for shifts, time off and settings.",
       "tags": [
         "Home",
         "Button",
@@ -60,6 +68,8 @@
     {
       "id": "4hwvzzpj",
       "file": "20180220_012438000_iOS.png",
+      "title": "Empty news feed with refresh link",
+      "description": "All Posts feed with no posts, a Refresh link, Filter and add buttons and a five-item tab bar.",
       "tags": [
         "Empty State",
         "Text Field",
@@ -70,6 +80,8 @@
     {
       "id": "7vwqce0y",
       "file": "20180220_012442000_iOS.png",
+      "title": "Blank new post composer",
+      "description": "New post screen with an empty Share With row, Cancel and Post, and Attach Photos above the tab bar.",
       "tags": [
         "News Feed",
         "Button",
@@ -83,6 +95,8 @@
     {
       "id": "mknnfk7p",
       "file": "20180220_012445000_iOS.png",
+      "title": "Post audience picker with nothing selected",
+      "description": "Share With list with search, all locations option, one location and employees with initial avatars and radio circles.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -97,6 +111,8 @@
     {
       "id": "j0g4cefk",
       "file": "20180220_012450000_iOS.png",
+      "title": "Post audience picker with location checked",
+      "description": "Share With list where a single location row is highlighted and ticked above the unselected employees.",
       "tags": [
         "Browse & Discover",
         "Checkbox",
@@ -111,6 +127,8 @@
     {
       "id": "c6a82jmf",
       "file": "20180220_012453000_iOS.png",
+      "title": "New post with audience chosen",
+      "description": "Composer showing the selected location in the Share With row, an empty body and Attach Photos.",
       "tags": [
         "Post Detail",
         "Button",
@@ -123,6 +141,8 @@
     {
       "id": "5taa9sb4",
       "file": "20180220_012456000_iOS.png",
+      "title": "Photo access alert in image picker",
+      "description": "Dimmed select images grid with a camera tile and a system alert requesting photo library access.",
       "tags": [
         "Permission",
         "Dialog",
@@ -134,6 +154,8 @@
     {
       "id": "dt7k2w14",
       "file": "20180220_012501000_iOS.png",
+      "title": "Image picker grid before selecting",
+      "description": "Select Images screen with a camera tile and a grid of recent screenshots, Cancel and Done, and the tab bar.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -148,6 +170,8 @@
     {
       "id": "s3wkxryn",
       "file": "20180220_012509000_iOS.png",
+      "title": "Image picker with one photo selected",
+      "description": "Same grid titled one image selected, with a numbered blue badge on the chosen thumbnail.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -162,6 +186,8 @@
     {
       "id": "j4desk8n",
       "file": "20180220_012518000_iOS.png",
+      "title": "New post with attached image, no text",
+      "description": "Composer with audience set, empty body, an attached thumbnail with remove button and a plus tile for more.",
       "tags": [
         "News Feed",
         "Button",
@@ -175,6 +201,8 @@
     {
       "id": "5k0vz2pr",
       "file": "20180220_012522000_iOS.png",
+      "title": "Missing post message validation alert",
+      "description": "Dimmed composer with an alert asking for a text message before the memo can be posted.",
       "tags": [
         "News Feed",
         "Button",
@@ -186,6 +214,8 @@
     {
       "id": "sevqrgah",
       "file": "20180220_012528000_iOS.png",
+      "title": "Typing post text with Clear and Done bar",
+      "description": "New post body with a typed test word, an accessory bar with Clear and Done and the keyboard.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -199,6 +229,8 @@
     {
       "id": "e6c278m7",
       "file": "20180220_012531000_iOS.png",
+      "title": "Completed post with text and image",
+      "description": "Composer with audience, typed text and one image thumbnail beside an add tile, ready to post.",
       "tags": [
         "News Feed",
         "Button",
@@ -212,6 +244,8 @@
     {
       "id": "fn586ctz",
       "file": "20180220_012534000_iOS.png",
+      "title": "News feed with one new post",
+      "description": "All Posts feed showing a single just-posted item with author initials, audience, text and image thumbnail.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -226,6 +260,8 @@
     {
       "id": "px69b0e0",
       "file": "20180220_012548000_iOS.png",
+      "title": "Post detail with empty comments",
+      "description": "Single post with delete icon, image and timestamp, a No Comments band and a comment field with Post button.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -240,6 +276,8 @@
     {
       "id": "3y6ctk71",
       "file": "20180220_012558000_iOS.png",
+      "title": "Empty employee directory for a location",
+      "description": "People tab with search and a message that the location has no employees, plus a Refresh link.",
       "tags": [
         "Empty State",
         "Search Bar",
@@ -251,6 +289,8 @@
     {
       "id": "djny32pr",
       "file": "20180220_012603000_iOS.png",
+      "title": "Empty schedule day with date strip",
+      "description": "Schedule tab with a horizontal date strip, weather icon on the selected day and a no shifts message with Refresh.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -261,6 +301,8 @@
     {
       "id": "ves33rmc",
       "file": "20180220_012606000_iOS.png",
+      "title": "Personal task categories list",
+      "description": "Tasks tab with two rows, My Tasks and Assigned Tasks, marked by coloured dots above the tab bar.",
       "tags": [
         "Home",
         "Button",
@@ -273,6 +315,8 @@
     {
       "id": "jtyjr52j",
       "file": "690x0w-1.jpg",
+      "title": "Promo slide for assigning tasks",
+      "description": "App store slide headlined about getting things done, over a tilted phone with a checked task list and one row lifted out.",
       "tags": [
         "Home",
         "Text Field",
@@ -284,6 +328,8 @@
     {
       "id": "tdcafc9z",
       "file": "690x0w-2.jpg",
+      "title": "Promo slide for publishing rosters",
+      "description": "Marketing slide about ditching manual rosters, with a tilted phone day schedule and an enlarged shift row.",
       "tags": [
         "Home",
         "Avatar",
@@ -298,6 +344,8 @@
     {
       "id": "nhw3tmn5",
       "file": "690x0w-3.jpg",
+      "title": "Promo slide for finding shift replacements",
+      "description": "Marketing slide about a sick call, showing a tilted employee screen with an enlarged Find Replacement button.",
       "tags": [
         "Home",
         "Button",
@@ -312,6 +360,8 @@
     {
       "id": "gxcdkwvc",
       "file": "690x0w-4.jpg",
+      "title": "Demo news feed of announcements",
+      "description": "All Posts list with three logo-avatar announcements, one with a photo, and a blue four-item tab bar.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -326,6 +376,8 @@
     {
       "id": "dk1pjadn",
       "file": "690x0w-5.jpg",
+      "title": "Start unscheduled shift with area selector",
+      "description": "Profile screen with large round photo, area selection field, big green start button, empty shifts note and Log Out.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -337,6 +389,8 @@
     {
       "id": "1skys3sb",
       "file": "690x0w-6.jpg",
+      "title": "Team list with shift status filter",
+      "description": "Segmented control for all, on shift and scheduled, search field and people rows with coloured status dots and A-Z index.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -351,6 +405,8 @@
     {
       "id": "7d1734r6",
       "file": "690x0w-7.jpg",
+      "title": "Watch team avatar grid with status dots",
+      "description": "Smartwatch screen showing a venue name and a grid of round staff photos with red, green and amber dots.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -366,6 +422,8 @@
     {
       "id": "048ggq00",
       "file": "690x0w-8.jpg",
+      "title": "Watch on-shift detail with break and finish",
+      "description": "Smartwatch shift card with photo, On Shift status and start time above yellow Break and red Finish buttons.",
       "tags": [
         "Action Option",
         "Button",
@@ -380,6 +438,8 @@
     {
       "id": "tfjss79d",
       "file": "690x0w-9.jpg",
+      "title": "Watch team list with start times",
+      "description": "Smartwatch list of three staff with photos, status dots and shift times under a venue heading.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -394,6 +454,8 @@
     {
       "id": "jngt2xxd",
       "file": "690x0w.jpg",
+      "title": "Promo slide for team announcements",
+      "description": "Marketing slide on team communication with a tilted news feed and an enlarged post carrying a PDF attachment.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -408,6 +470,8 @@
     {
       "id": "2kjfq9z2",
       "file": "690x0w.png",
+      "title": "Promo slide for managing staff on phone",
+      "description": "Marketing slide about managing a team from anywhere, with a tilted people list and an enlarged scheduled-staff row.",
       "tags": [
         "Home",
         "Avatar",
@@ -420,6 +484,8 @@
     {
       "id": "w2g46nf5",
       "file": "942x0w-1.png",
+      "title": "Tablet promo slide for assigned tasks",
+      "description": "Get things done slide showing a tilted tablet with split task categories and a checked assigned-task list.",
       "tags": [
         "Home",
         "Text Field",
@@ -432,6 +498,8 @@
     {
       "id": "jth12z8q",
       "file": "942x0w-2.png",
+      "title": "Tablet promo slide for replacing late staff",
+      "description": "Sick call slide with a tablet split view of the day's staff and a highlighted Find Replacement button.",
       "tags": [
         "Home",
         "Card",
@@ -447,6 +515,8 @@
     {
       "id": "sxjpapgj",
       "file": "942x0w-3.png",
+      "title": "Tablet promo slide for team management",
+      "description": "Manage from anywhere slide with a tablet people directory, detail pane and an enlarged scheduled employee row.",
       "tags": [
         "Home",
         "Avatar",
@@ -461,6 +531,8 @@
     {
       "id": "zbhtwt0r",
       "file": "942x0w-4.png",
+      "title": "Tablet promo slide for editing shifts",
+      "description": "Manual rosters slide showing a tablet schedule with a shift edit pane and Find Replacement and Delete Shift buttons.",
       "tags": [
         "Home",
         "Avatar",
@@ -475,6 +547,8 @@
     {
       "id": "63f27bgf",
       "file": "942x0w.png",
+      "title": "Tablet promo slide for team communication",
+      "description": "Marketing slide with a tilted tablet news feed, comment pane with confirmation bar and an enlarged announcement with PDF.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -490,6 +564,8 @@
     {
       "id": "cpx2n5hs",
       "file": "Screen Shot 2018-02-19 at 6.48.56 PM.png",
+      "title": "Welcome email with temporary login details",
+      "description": "Webmail message welcoming a new account holder, listing a temporary password, kiosk PIN and a settings link.",
       "tags": [
         "Signup",
         "Text Field",
@@ -501,6 +577,8 @@
     {
       "id": "kpp1bwgn",
       "file": "Screen Shot 2018-02-19 at 6.49.38 PM.png",
+      "title": "Web login split with dashboard promo",
+      "description": "Desktop sign-in page with email, password and social login buttons on the left and a new dashboard banner on the right.",
       "tags": [
         "Login",
         "Button",
@@ -515,6 +593,8 @@
     {
       "id": "bav52td2",
       "file": "Screen Shot 2018-02-19 at 6.49.46 PM.png",
+      "title": "Resend activation email modal on login",
+      "description": "Dimmed web login page with a dialog holding an email field and Send button to resend the activation letter.",
       "tags": [
         "Signup",
         "Text Field",
@@ -526,6 +606,8 @@
     {
       "id": "6pvrtjfm",
       "file": "Screen Shot 2018-02-19 at 6.50.06 PM.png",
+      "title": "Access request invite email to admin",
+      "description": "Webmail notification with the logo saying someone asked to join a business account and asking the admin to invite them.",
       "tags": [
         "Emails & Messages",
         "Text Field",
@@ -539,6 +621,8 @@
     {
       "id": "m5c1x8ek",
       "file": "employee-scheduling@2x.jpg",
+      "title": "Hand holding phone with day schedule",
+      "description": "Marketing photo of a phone showing a date strip and shift list grouped into open, late and on shift.",
       "tags": [
         "Calendar",
         "Avatar",
@@ -553,6 +637,8 @@
     {
       "id": "ermd4jmp",
       "file": "everythin-in-ipad.png",
+      "title": "Tablet mockup holding a selfie photo",
+      "description": "Product render of a tilted tablet whose screen shows only a photo of a person taking a selfie, with no interface.",
       "tags": [
         "Home",
         "Avatar",
@@ -564,6 +650,8 @@
     {
       "id": "gdgrejn1",
       "file": "feature-ipad-task-perspective@2x.png",
+      "title": "Tablet render of assigned tasks split view",
+      "description": "Angled tablet mockup with a blue side rail, task groups and assigned tasks, with selected items lifted off the screen.",
       "tags": [
         "Home",
         "Accordion",
@@ -578,6 +666,8 @@
     {
       "id": "jwgck8x7",
       "file": "features-clock-on.png",
+      "title": "Hand holding phone with shift profile",
+      "description": "Marketing photo against a blurred crowd of a phone showing a profile with shift action buttons and a menu list.",
       "tags": [
         "My Account & Profile",
         "Button",
@@ -591,6 +681,8 @@
     {
       "id": "2thmdnvh",
       "file": "features-communication-bg.png",
+      "title": "Tablet on shelf showing news feed",
+      "description": "Lifestyle photo of a propped tablet with a posts feed and detail pane beside a yellow instrument and flowers.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -605,6 +697,8 @@
     {
       "id": "vgk822fq",
       "file": "features-phone-schedule-perspective@2x.png",
+      "title": "Isometric phone with live shift list",
+      "description": "Angled phone render showing a date strip and open, late and on-shift staff, with rows raised from the screen.",
       "tags": [
         "Home",
         "Card",
@@ -619,6 +713,8 @@
     {
       "id": "rhdw1gnc",
       "file": "swap-shift@2x.png",
+      "title": "Two phones showing shift swap flow",
+      "description": "Isometric render of one phone with a swap or offer shift action sheet and another choosing a colleague's shift.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -634,6 +730,8 @@
     {
       "id": "s6fsxfmp",
       "file": "tasking-performance@2x.jpg",
+      "title": "Hand holding phone with task checklist",
+      "description": "Faded marketing photo of a phone listing personal tasks with checkboxes and avatars.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -648,6 +746,8 @@
     {
       "id": "3pbc4fz6",
       "file": "timeclock-timesheets@2x.jpg",
+      "title": "Hands holding tablet with shift calendar",
+      "description": "Photo of a tablet showing a month calendar with shift labels, a today sidebar and break and end shift buttons.",
       "tags": [
         "Calendar",
         "Button",
@@ -662,6 +762,8 @@
     {
       "id": "8598wkcr",
       "file": "unnamed-1.png",
+      "title": "Android promo slide for team directory",
+      "description": "Manage from anywhere slide with a tilted Android people list and an enlarged row showing call and task actions.",
       "tags": [
         "Home",
         "Avatar",
@@ -676,6 +778,8 @@
     {
       "id": "7j1qynre",
       "file": "unnamed-2.png",
+      "title": "Android promo slide for shift details",
+      "description": "Sick call slide with a tilted Android shift form and an enlarged pink Find Replacement button.",
       "tags": [
         "Action Option",
         "Button",
@@ -686,6 +790,8 @@
     {
       "id": "r1zjdm58",
       "file": "unnamed-3.png",
+      "title": "Android promo slide for task list",
+      "description": "Get things done slide showing Android My Tasks and Assigned tabs with one completed task lifted out.",
       "tags": [
         "Home",
         "Card",
@@ -700,6 +806,8 @@
     {
       "id": "1eeeedb3",
       "file": "unnamed-4.png",
+      "title": "Android promo slide for news feed",
+      "description": "Team communication slide with a tilted Android news feed and an enlarged post with a PDF attachment.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -714,6 +822,8 @@
     {
       "id": "k28j5c0t",
       "file": "unnamed-5.png",
+      "title": "Android tablet shift menu with break buttons",
+      "description": "Branded slide with a tablet showing the signed-in worker, yellow and red break buttons and shift and time off rows.",
       "tags": [
         "Home",
         "Button",
@@ -728,6 +838,8 @@
     {
       "id": "jhjbenat",
       "file": "unnamed-6.png",
+      "title": "Android tablet schedule grouped by status",
+      "description": "Branded slide with a tablet showing a date strip, weather line and late, on shift and timesheet groups.",
       "tags": [
         "Home",
         "Avatar",
@@ -743,6 +855,8 @@
     {
       "id": "ha7kqhrh",
       "file": "unnamed.png",
+      "title": "Android promo slide for weekly schedules",
+      "description": "Ditch manual schedules slide with a tilted Android week strip and shifts grouped by area, one row enlarged.",
       "tags": [
         "Home",
         "Button",
@@ -757,6 +871,8 @@
     {
       "id": "z6mssbcv",
       "file": "workplace-communication@2x.jpg",
+      "title": "Handheld tablet with announcements and shift timer",
+      "description": "Photo of a tablet showing a filterable posts feed with a requires confirmation tag and break and end shift buttons.",
       "tags": [
         "News Feed",
         "Avatar"

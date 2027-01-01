@@ -14,6 +14,8 @@
     {
       "id": "gxtjzfd4",
       "file": "Screen Shot 2018-01-18 at 3.54.49 PM.png",
+      "title": "Post a job sign-up modal",
+      "description": "Empty form over a dimmed page with name, company, email, password, split phone fields, consent and a button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -25,6 +27,8 @@
     {
       "id": "10h5x15s",
       "file": "Screen Shot 2018-01-18 at 3.57.58 PM.png",
+      "title": "Filled job posting registration form",
+      "description": "Same modal completed, with the last phone field focused and the terms box still unchecked.",
       "tags": [
         "Signup",
         "Text Field",
@@ -37,6 +41,8 @@
     {
       "id": "pw4bpynj",
       "file": "Screen Shot 2018-01-18 at 3.58.09 PM.png",
+      "title": "Business details form after registering",
+      "description": "Thank-you heading above job description, address, workers per week and use case fields with Send.",
       "tags": [
         "Signup",
         "Text Field",
@@ -48,6 +54,8 @@
     {
       "id": "mbjnf0p3",
       "file": "Screen Shot 2018-01-18 at 3.58.54 PM.png",
+      "title": "Business address autocomplete suggestions",
+      "description": "Typing in the address field opens a list of matching places under the onboarding form.",
       "tags": [
         "Signup",
         "Text Field",
@@ -59,6 +67,8 @@
     {
       "id": "4xc09j8g",
       "file": "Screen Shot 2018-01-18 at 3.59.02 PM.png",
+      "title": "Business form with address and headcount",
+      "description": "Address and weekly workers filled in while the job description still shows its placeholder.",
       "tags": [
         "Signup",
         "Text Field",
@@ -70,6 +80,8 @@
     {
       "id": "th8kaq4y",
       "file": "Screen Shot 2018-01-18 at 3.59.21 PM.png",
+      "title": "Business form with job description typed",
+      "description": "Description, address and worker count completed, with the use case select not yet chosen.",
       "tags": [
         "Signup",
         "Text Field",
@@ -81,6 +93,8 @@
     {
       "id": "6eqjt5n1",
       "file": "Screen Shot 2018-01-18 at 3.59.30 PM.png",
+      "title": "Use case dropdown open on business form",
+      "description": "Native select showing three ways to use temporary workers over the filled form.",
       "tags": [
         "Signup",
         "Text Field",
@@ -91,6 +105,8 @@
     {
       "id": "5xqk1m54",
       "file": "Screen Shot 2018-01-18 at 3.59.53 PM.png",
+      "title": "Account pending approval screen",
+      "description": "Thank-you message saying the new account is being reviewed, with a circular loading animation.",
       "tags": [
         "Confirmation",
         "Loading Indicator",

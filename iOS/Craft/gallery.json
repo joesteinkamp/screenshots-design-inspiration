@@ -17,6 +17,8 @@
     {
       "id": "ffs4n1py",
       "file": "IMG_1764.PNG",
+      "title": "Welcome screen with user-written taglines",
+      "description": "Dark onboarding screen with a heading, stacked quote cards with underlined phrases describing the app, and a Get Started button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -27,6 +29,8 @@
     {
       "id": "5w82gb4b",
       "file": "IMG_1765.PNG",
+      "title": "Email sign-up with Apple option and keyboard",
+      "description": "Dark sign-up step with a large email placeholder, Continue and Continue with Apple buttons, terms links and the keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -39,6 +43,8 @@
     {
       "id": "qg7yvz2f",
       "file": "IMG_1766.PNG",
+      "title": "Emailed verification code entry",
+      "description": "Dark code step with six dash slots, a spam folder hint, and a number keypad offering a code autofill suggestion.",
       "tags": [
         "Verification",
         "Text Field",
@@ -51,6 +57,8 @@
     {
       "id": "3t7t89kd",
       "file": "IMG_1767.PNG",
+      "title": "Empty name entry with disabled Continue",
+      "description": "Dark onboarding step with blank first and last name rows, a greyed Continue button and a contact autofill suggestion above the keyboard.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -62,6 +70,8 @@
     {
       "id": "gxpzs1ej",
       "file": "IMG_1768.PNG",
+      "title": "Filled name entry with Continue enabled",
+      "description": "Dark name step with both first and last name filled in and the blue Continue button active above the keyboard.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -73,6 +83,8 @@
     {
       "id": "ag7sg41w",
       "file": "IMG_1769.PNG",
+      "title": "All set screen before the tutorial",
+      "description": "Dark screen with a short All Set message announcing a walkthrough of the basics and a Get Started button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -83,6 +95,8 @@
     {
       "id": "1aefsap6",
       "file": "IMG_1770.PNG",
+      "title": "Drag and drop tutorial before moving block",
+      "description": "Interactive dark lesson asking to long press a highlighted block and move it to the top, with Skip and a disabled Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -93,6 +107,8 @@
     {
       "id": "qwcrbkfg",
       "file": "IMG_1771.PNG",
+      "title": "Drag and drop tutorial completed",
+      "description": "The highlighted block now sits above the lesson text, a Reset link appears and the Next button is enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -103,6 +119,8 @@
     {
       "id": "rmdfxbza",
       "file": "IMG_1772.PNG",
+      "title": "Styling tutorial prompting a swipe",
+      "description": "Dark lesson with a highlighted block asking to swipe left or right to change its style, Skip and a disabled Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -113,6 +131,8 @@
     {
       "id": "t16qpt77",
       "file": "IMG_1773.PNG",
+      "title": "Selected block with bottom action toolbar",
+      "description": "Styling lesson in selection mode with radio circles, one block selected and a toolbar for style, add content, edit, actions and delete.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -123,6 +143,8 @@
     {
       "id": "4yz8504z",
       "file": "IMG_1774.PNG",
+      "title": "Block style panel with body selected",
+      "description": "Bottom formatting panel with heading, body and page styles, list and indent buttons, focus and block toggles and a color picker.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -134,6 +156,8 @@
     {
       "id": "7hcptxb8",
       "file": "IMG_1775.PNG",
+      "title": "Style panel applying a toggle list",
+      "description": "Formatting panel with the toggle button active, showing a disclosure triangle on the selected block and a Reset link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -147,6 +171,8 @@
     {
       "id": "wfpzwara",
       "file": "IMG_1776.PNG",
+      "title": "Style panel applying focus bar decoration",
+      "description": "Formatting panel with Focus and Block both active, adding a blue left bar to the selected block.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -160,6 +186,8 @@
     {
       "id": "ka5nsk0w",
       "file": "IMG_1777.PNG",
+      "title": "Text style sheet with title to card options",
+      "description": "Expanded bottom panel offering title, subtitle, heading, strong, body, caption, page and card styles, with body selected.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -170,6 +198,8 @@
     {
       "id": "1wg0jnsh",
       "file": "IMG_1778.PNG",
+      "title": "Styling tutorial completed with Next enabled",
+      "description": "The lesson block now has a focus bar and background, selection is cleared, and the blue Next button is active.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -180,6 +210,8 @@
     {
       "id": "z2qc56cr",
       "file": "IMG_1779.PNG",
+      "title": "Tutorial recap with start using button",
+      "description": "Dark final onboarding page recapping drag to organise and swipe to style, mentioning a guide, with a Start Using button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -190,6 +222,8 @@
     {
       "id": "e2m13wt3",
       "file": "IMG_1780.PNG",
+      "title": "All documents grid with audience carousel",
+      "description": "Dark document library with two page preview cards, a dismissible use-case carousel card and a bottom bar with search, compose and profile.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -204,6 +238,8 @@
     {
       "id": "sg85a34f",
       "file": "IMG_1781.PNG",
+      "title": "Getting started document top with page cards",
+      "description": "Dark document page with intro text, a download link, an Adding Content section of nested page cards and a bottom input bar.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -217,6 +253,8 @@
     {
       "id": "snjb6vrx",
       "file": "IMG_1782.PNG",
+      "title": "Nested page cards for adding and styling",
+      "description": "Scrolled guide document with image-topped subpage cards grouped under Adding Content and Styling Content.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -231,6 +269,8 @@
     {
       "id": "kb3mw21h",
       "file": "IMG_1783.PNG",
+      "title": "Subpage on adding text with shortcuts",
+      "description": "Dark document with breadcrumb, paragraphs about adding text and a Shortcuts section showing key chips and highlighted list names.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -242,6 +282,8 @@
     {
       "id": "q81jdfpb",
       "file": "IMG_1784.PNG",
+      "title": "Page options menu with quick actions",
+      "description": "Bottom sheet over a document with page style, share and export and page info rows, plus tiles for search, quick open and spelling.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -254,6 +296,8 @@
     {
       "id": "ytp1xgjt",
       "file": "IMG_1785.PNG",
+      "title": "Page options menu scrolled to tips tile",
+      "description": "Same page menu with the tile row scrolled sideways to show quick open, spelling and tips and tricks.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -265,6 +309,8 @@
     {
       "id": "v1keh97j",
       "file": "IMG_1786.PNG",
+      "title": "Quick open search with recent documents",
+      "description": "Search panel dropped over a document with an empty field, one recent document, Cancel and the keyboard open.",
       "tags": [
         "Guided Tour & Tutorial",
         "Search Bar",
@@ -277,6 +323,8 @@
     {
       "id": "x4qd6ga4",
       "file": "IMG_1787.PNG",
+      "title": "Quick open results with create action",
+      "description": "Search for a typed word listing a create action and matching text blocks, each with a breadcrumb path and a PRO badge.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -291,6 +339,8 @@
     {
       "id": "ww63tmfn",
       "file": "IMG_1788.PNG",
+      "title": "Pro upsell sheet for in-document search",
+      "description": "Paywall sheet with a playing demo video, short explanation, Try Pro for Free button and Not now link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -304,6 +354,8 @@
     {
       "id": "sqv0f3a8",
       "file": "IMG_1789.PNG",
+      "title": "Spelling language selection sheet",
+      "description": "Bottom sheet listing a disabled option and spell-check languages, with English (United States) checked.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dropdown Menu",
@@ -316,6 +368,8 @@
     {
       "id": "85e70581",
       "file": "IMG_1790.PNG",
+      "title": "How to use help topics sheet",
+      "description": "Sheet of icon cards for getting started, styling, organising, sharing and hidden gems, with an FAQ link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -328,6 +382,8 @@
     {
       "id": "0qt2v6p4",
       "file": "IMG_1791.PNG",
+      "title": "Editing document with keyboard and format bar",
+      "description": "Dark editor with a cursor below a keyboard shortcut list, a formatting accessory row, Done button and the keyboard.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -339,6 +395,8 @@
     {
       "id": "jx7qpbgs",
       "file": "IMG_1792.PNG",
+      "title": "Insert content tray with photo and sketch",
+      "description": "Editor with a bottom tray of insert tiles for library, camera, Unsplash and sketch below a shortcuts list.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -353,6 +411,8 @@
     {
       "id": "jwvft62z",
       "file": "IMG_1793.PNG",
+      "title": "Insert content tray scrolled to scan and code",
+      "description": "Same editor with the insert tray scrolled to scan, files, code, formula and plain text tiles.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -367,6 +427,8 @@
     {
       "id": "jddvgyxb",
       "file": "IMG_1794.PNG",
+      "title": "Plain text block editor with preview tabs",
+      "description": "Empty editor sheet over a document with Cancel, Edit and Preview segments, Done, a plain text label and the keyboard.",
       "tags": [
         "Edit",
         "Button",
@@ -379,6 +441,8 @@
     {
       "id": "ch66h1wq",
       "file": "IMG_1795.PNG",
+      "title": "Sidebar with folders and document shortcuts",
+      "description": "Dark navigation screen with an account switcher, All Documents, Starred, Inbox, a folders list with add button and bottom bar.",
       "tags": [
         "Home",
         "Button",
@@ -393,6 +457,8 @@
     {
       "id": "bmrmb29r",
       "file": "IMG_1796.PNG",
+      "title": "Account and space switcher popup",
+      "description": "Dimmed sidebar with a bottom popup showing the current account checked, Add New Space and Preferences.",
       "tags": [
         "Home",
         "Button",
@@ -407,6 +473,8 @@
     {
       "id": "jg5p69nz",
       "file": "IMG_1797.PNG",
+      "title": "Published creatives page in in-app browser",
+      "description": "Web page opened inside the app with a studio photo, highlighted intro text, a numbered list and browser navigation bar.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -418,6 +486,8 @@
     {
       "id": "cnmfq1cy",
       "file": "IMG_1798.PNG",
+      "title": "Web gallery of sample document cards",
+      "description": "In-app browser scrolled to large gradient cards previewing a design case study, a feature proposal and interface guidelines.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -432,6 +502,8 @@
     {
       "id": "7bqqj6tq",
       "file": "IMG_1799.PNG",
+      "title": "Shared web document about Mac apps",
+      "description": "In-app browser view of a published article with device mockup image, linked note callout and body text.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -443,6 +515,8 @@
     {
       "id": "n6jctczc",
       "file": "IMG_1800.PNG",
+      "title": "Paragraph selected on web page with copy menu",
+      "description": "A highlighted paragraph on a published document with a floating pill offering a disabled Comment and Copy.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -454,6 +528,8 @@
     {
       "id": "gpq866sy",
       "file": "IMG_1801.PNG",
+      "title": "Contents copied toast on shared page",
+      "description": "Published document in the in-app browser with a blue toast confirming the contents were copied.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -465,6 +541,8 @@
     {
       "id": "m18jhkb4",
       "file": "IMG_1802.PNG",
+      "title": "Multi-select block with editing toolbar",
+      "description": "Welcome document in selection mode with radio circles, a selected bullet and a toolbar for style, add content, edit, actions and delete.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -477,6 +555,8 @@
     {
       "id": "atwjs14v",
       "file": "IMG_1803.PNG",
+      "title": "Single block opened as its own page",
+      "description": "Focused page showing one bullet's text with a breadcrumb to the parent document and a bottom input bar.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -488,6 +568,8 @@
     {
       "id": "8s70xqgz",
       "file": "IMG_1804.PNG",
+      "title": "Typing the first comment on a block",
+      "description": "Comment thread with the quoted block, No Comments label, a filled input with active send button and the keyboard.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -499,6 +581,8 @@
     {
       "id": "cjev0r80",
       "file": "IMG_1805.PNG",
+      "title": "Posted comment with keyboard still open",
+      "description": "Comment thread showing one new comment under the quoted block, with resolve and delete icons and an empty input.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -512,6 +596,8 @@
     {
       "id": "schc018f",
       "file": "IMG_1806.PNG",
+      "title": "Document showing inline comment indicator",
+      "description": "Welcome document where a bullet carries an avatar and one comment marker beneath it, with the bottom input bar.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field"
@@ -521,6 +607,8 @@
     {
       "id": "y38vcp9r",
       "file": "IMG_1807.PNG",
+      "title": "Comment thread with one comment, keyboard closed",
+      "description": "Block comment view with the quoted text, one posted comment, resolve and delete icons and the input docked at the bottom.",
       "tags": [
         "Note Detail",
         "Avatar",

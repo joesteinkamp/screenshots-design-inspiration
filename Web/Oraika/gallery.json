@@ -14,6 +14,8 @@
     {
       "id": "6prkfngh",
       "file": "desktop_1.8bdb465f.png",
+      "title": "Review analytics home with keyphrase chips",
+      "description": "Weekly overview with four stat tiles, bar and donut charts of activities, a word cloud, green and red phrase chips and a recent review.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -27,6 +29,8 @@
     {
       "id": "0xn4dsq8",
       "file": "desktop_2.49c21333.png",
+      "title": "Activity insight tables with filter bar",
+      "description": "Insight page with dropdown filters, two tables of positive, neutral, negative counts and ratings per activity, and total review tiles.",
       "tags": [
         "Dashboard",
         "Table",
@@ -41,6 +45,8 @@
     {
       "id": "4fr05qc1",
       "file": "desktop_3.be380af2.png",
+      "title": "Review data dashboard with many charts",
+      "description": "Dense analytics page with filters, donut charts for emotion and categories, a trend line and horizontal bar charts.",
       "tags": [
         "Dashboard",
         "Progress Indicator",
@@ -55,6 +61,8 @@
     {
       "id": "6zgf3b3e",
       "file": "original (1).png",
+      "title": "Positive and negative key phrase lists",
+      "description": "Text analysis page with date and entity filters above two panels of green and red phrase pills.",
       "tags": [
         "Dashboard",
         "Card",
@@ -69,6 +77,8 @@
     {
       "id": "pmq08rpm",
       "file": "original (2).png",
+      "title": "Sentiment monitoring dashboard with time series",
+      "description": "Grafana-style dashboard with filter variables, a row of donut distributions and a wide multi-series area chart with legend.",
       "tags": [
         "Dashboard",
         "Progress Indicator",
@@ -83,6 +93,8 @@
     {
       "id": "43smzetv",
       "file": "original.png",
+      "title": "Bank sentiment leaderboard with ranked bars",
+      "description": "Leaderboard page with a date filter chip, three top-five bar charts, an entity popularity donut and a ranking of active apps.",
       "tags": [
         "Dashboard",
         "Badge",

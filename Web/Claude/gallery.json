@@ -13,6 +13,8 @@
     {
       "id": "g37h70y5",
       "file": "Screenshot 2026-04-20 at 8.31.49 AM.png",
+      "title": "Assistant introduction with three principles",
+      "description": "Zoomed onboarding screen with a starburst logo, greeting, three illustrated points about chatting, company approval and no ads, and an I understand button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -24,6 +26,8 @@
     {
       "id": "xj74t8tn",
       "file": "Screenshot 2026-04-20 at 8.32.03 AM.png",
+      "title": "Full-window assistant welcome and terms",
+      "description": "Desktop window showing the whole welcome screen at smaller scale, with three icon-led points left of centre and generous blank space.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -35,6 +39,8 @@
     {
       "id": "11ve0ga2",
       "file": "Screenshot 2026-04-20 at 8.32.10 AM.png",
+      "title": "Preferred name confirmation input",
+      "description": "Onboarding step asking how to address the user, with a focused single-line field pre-filled with a name and an arrow submit button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -46,6 +52,8 @@
     {
       "id": "mnc09ba8",
       "file": "Screenshot 2026-04-20 at 8.32.19 AM.png",
+      "title": "Work function dropdown during onboarding",
+      "description": "Team question with an open select listing job functions, one hovered, below a starburst logo.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dropdown Menu",
@@ -56,6 +64,8 @@
     {
       "id": "afrg2d1p",
       "file": "Screenshot 2026-04-20 at 8.32.26 AM.png",
+      "title": "Team selected with confirm button",
+      "description": "Same team question with a function chosen in the dropdown and a dark Go team button beneath.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -66,6 +76,8 @@
     {
       "id": "nvvy2p7y",
       "file": "Screenshot 2026-04-20 at 8.32.30 AM.png",
+      "title": "Focus area chips with none selected",
+      "description": "Onboarding step offering six icon chips to pick up to three interests, with the Start chatting button disabled.",
       "tags": [
         "Action Option",
         "Button",
@@ -77,6 +89,8 @@
     {
       "id": "bc4tjttx",
       "file": "Screenshot 2026-04-20 at 8.32.42 AM.png",
+      "title": "Focus area chips with three selected",
+      "description": "Interest picker with three chips check-marked, the remaining chips faded and Start chatting enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Checkbox",
@@ -88,6 +102,8 @@
     {
       "id": "6dbmwgmk",
       "file": "Screenshot 2026-04-20 at 8.32.51 AM.png",
+      "title": "Suggested first prompts after onboarding",
+      "description": "All-set screen with an install card for a coding tool, three starter prompt rows and a link to use your own topic.",
       "tags": [
         "Home",
         "Card",
@@ -101,6 +117,8 @@
     {
       "id": "ck7kef7r",
       "file": "Screenshot 2026-04-20 at 8.33.00 AM.png",
+      "title": "First chat with sidebar feature tooltip",
+      "description": "New conversation with the sent starter prompt, a loading starburst, a blue callout about the sidebar and a reply composer.",
       "tags": [
         "Chat Bot",
         "Avatar",
@@ -115,6 +133,8 @@
     {
       "id": "tksrc6rr",
       "file": "Screenshot 2026-04-20 at 8.39.48 AM.png",
+      "title": "Clarifying question card with checkboxes",
+      "description": "Chat with an inline question card above the input offering multi-select creative work options, Skip and a disabled submit arrow.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -129,6 +149,8 @@
     {
       "id": "417n2fv1",
       "file": "Screenshot 2026-04-20 at 8.40.00 AM.png",
+      "title": "Question card with three options checked",
+      "description": "Same multi-select question with three boxes ticked, a selected count and an active submit arrow.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -142,6 +164,8 @@
     {
       "id": "k7hyndw5",
       "file": "Screenshot 2026-04-20 at 8.40.07 AM.png",
+      "title": "Second question with numbered answer options",
+      "description": "Step two of the question card listing numbered single-choice answers, a free-text row and keyboard hints below.",
       "tags": [
         "Chat Bot",
         "Button",
@@ -155,6 +179,8 @@
     {
       "id": "h1189bbj",
       "file": "Screenshot 2026-04-20 at 8.42.31 AM.png",
+      "title": "Follow-up question about the feel of work",
+      "description": "Chat showing earlier answers as a message bubble, a reply, and a numbered card asking about the mood of the user's work.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -168,6 +194,8 @@
     {
       "id": "gtxk75ty",
       "file": "Screenshot 2026-04-20 at 8.42.42 AM.png",
+      "title": "Follow-up question about creative block",
+      "description": "Numbered question card, second of two, asking what unsticks a creative block, under the prior answers and reply.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -182,6 +210,8 @@
     {
       "id": "9gnn1w0j",
       "file": "Screenshot 2026-04-20 at 8.44.07 AM.png",
+      "title": "Generated creative style profile in chat",
+      "description": "Reply rendered as a profile with a persona title, four trait cards, medium tags and spectrum bars above the composer.",
       "tags": [
         "Chat Bot",
         "Avatar",
@@ -196,6 +226,8 @@
     {
       "id": "40d0jnn4",
       "file": "Screenshot 2026-09-02 at 9.21.34 PM.png",
+      "title": "Morning brief intro modal in dark mode",
+      "description": "Dark carousel modal with a sample daily brief card, headline about starting caught up, page dots and Next, over a dimmed app.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dark Mode",
@@ -209,6 +241,8 @@
     {
       "id": "2pw27vk7",
       "file": "Screenshot 2026-09-02 at 9.21.37 PM.png",
+      "title": "Job role picker modal, none selected",
+      "description": "Dark modal asking what work the user does, with two columns of role buttons, Back and Next.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -222,6 +256,8 @@
     {
       "id": "azesfv43",
       "file": "Screenshot 2026-09-02 at 9.21.40 PM.png",
+      "title": "Job role picker with Design selected",
+      "description": "Same dark role modal with one role button highlighted white before continuing.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -235,6 +271,8 @@
     {
       "id": "xtvqf2b2",
       "file": "Screenshot 2026-09-02 at 9.21.43 PM.png",
+      "title": "Connect tools step for the daily brief",
+      "description": "Dark modal listing email, calendar, drive and chat integrations, three checked as connected and one with a plus to add.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -249,6 +287,8 @@
     {
       "id": "9t43zhd5",
       "file": "Screenshot 2026-09-02 at 9.21.51 PM.png",
+      "title": "Morning brief settings with two topics",
+      "description": "Dark modal to choose brief sections and delivery time, showing two default topics, an add row and Schedule brief.",
       "tags": [
         "Set",
         "Dark Mode",
@@ -264,6 +304,8 @@
     {
       "id": "yc1xerz2",
       "file": "Screenshot 2026-09-02 at 9.22.31 PM.png",
+      "title": "Morning brief settings with custom topic",
+      "description": "Brief tuning modal with a third user-added news topic in the list, delivery time field and Schedule brief button.",
       "tags": [
         "Set",
         "Dark Mode",
@@ -279,6 +321,8 @@
     {
       "id": "mm5jsxwd",
       "file": "Screenshot_2026-07-24_at_1_19_51_PM_anon.png",
+      "title": "Admin analytics on adoption and agentic use",
+      "description": "Organisation analytics with adoption bar chart, stickiness block, skills and connectors tables and an actions-per-prompt line chart.",
       "tags": [
         "Dashboard",
         "Multi-Column Layout",
@@ -293,6 +337,8 @@
     {
       "id": "423444b0",
       "file": "Screenshot_2026-07-24_at_1_23_09_PM_anon.png",
+      "title": "Analytics on time saved and spend",
+      "description": "Analytics scroll showing outcome tiles, a time-saved estimator, spend concentration bars and cumulative spend with projection.",
       "tags": [
         "Dashboard",
         "Multi-Column Layout",
@@ -307,6 +353,8 @@
     {
       "id": "xkzarcf5",
       "file": "Screenshot_2026-07-24_at_1_23_19_PM_anon.png",
+      "title": "Total spend and spend by model charts",
+      "description": "Cumulative spend area chart with dashed projection and product table above a line chart of spend by model.",
       "tags": [
         "Dashboard",
         "Multi-Column Layout",
@@ -321,6 +369,8 @@
     {
       "id": "0pfa0vnh",
       "file": "Screenshot_2026-07-24_at_1_23_32_PM_anon.png",
+      "title": "Analytics chat with template chips",
+      "description": "Admin page for querying usage data in natural language, with a composer and five topic chips in an otherwise empty view.",
       "tags": [
         "Chat Bot",
         "Text Field",
@@ -334,6 +384,8 @@
     {
       "id": "bhmwy1en",
       "file": "Screenshot_2026-07-24_at_1_24_08_PM_anon.png",
+      "title": "Chat usage analytics with top members",
+      "description": "Analytics section with metric tiles, a daily chats line chart and a member ranking with blurred addresses.",
       "tags": [
         "Dashboard",
         "Multi-Column Layout",
@@ -349,6 +401,8 @@
     {
       "id": "23nafkcm",
       "file": "Screenshot_2026-07-24_at_1_24_20_PM_anon.png",
+      "title": "Projects and artifacts usage metrics",
+      "description": "Scrolled analytics with zero and low-count tiles, project tables, an empty artifacts-by-type card and blurred member list.",
       "tags": [
         "Dashboard",
         "Multi-Column Layout",
@@ -363,6 +417,8 @@
     {
       "id": "xzqxg7br",
       "file": "Screenshot_2026-07-24_at_1_24_44_PM_anon.png",
+      "title": "Coding tool analytics with no activity",
+      "description": "Productivity tab with zero accepted lines and accept rate, two blank charts, a month switcher and an empty team table.",
       "tags": [
         "Dashboard",
         "Multi-Column Layout",
@@ -378,6 +434,8 @@
     {
       "id": "egkh86av",
       "file": "Screenshot_2026-07-24_at_1_24_55_PM_anon.png",
+      "title": "Design product analytics with flat zero chart",
+      "description": "Three active user tiles at zero above a line chart lying flat, with range toggles and product navigation.",
       "tags": [
         "Dashboard",
         "Multi-Column Layout",
@@ -391,6 +449,8 @@
     {
       "id": "vfmpb7t8",
       "file": "Screenshot_2026-07-24_at_1_26_19_PM_anon.png",
+      "title": "Agent sessions analytics with zero usage",
+      "description": "Sessions tiles at zero, a flat daily active users chart, a blurred member table and an empty files-by-category card.",
       "tags": [
         "Dashboard",
         "Multi-Column Layout",
@@ -406,6 +466,8 @@
     {
       "id": "32nfa96b",
       "file": "Screenshot_2026-07-24_at_1_28_23_PM_anon.png",
+      "title": "Enterprise billing with plan and invoices",
+      "description": "Organisation billing settings showing plan and seats, cancellation notice, usage credits, blurred addresses and an invoice table.",
       "tags": [
         "Billing",
         "Multi-Column Layout",
@@ -421,6 +483,8 @@
     {
       "id": "cw914x3q",
       "file": "Screenshot_2026-07-24_at_1_28_29_PM_anon.png",
+      "title": "Per-member spend limits table",
+      "description": "Usage settings with a spend progress bar, permission toggles and a member table of limits and month-to-date spend, names blurred.",
       "tags": [
         "Settings & Preferences",
         "Multi-Column Layout",
@@ -436,6 +500,8 @@
     {
       "id": "7f25qqxn",
       "file": "Screenshot_2026-07-24_at_1_28_45_PM_anon.png",
+      "title": "Spend limits by group with services table",
+      "description": "Usage and spend limits on the group tab, showing one seat group and an automated service row, both unlimited.",
       "tags": [
         "Settings & Preferences",
         "Multi-Column Layout",

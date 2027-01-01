@@ -15,6 +15,8 @@
     {
       "id": "3vjx7ds2",
       "file": "Screen Shot 2019-11-03 at 7.26.56 PM.png",
+      "title": "Library search with search-by options open",
+      "description": "Research homepage with a bookshelf photo hero and search bar; a two-column dropdown offers the field to search and how words should match.",
       "tags": [
         "Home",
         "Search Bar",
@@ -28,6 +30,8 @@
     {
       "id": "3jj95rp8",
       "file": "Screen Shot 2019-11-03 at 7.27.28 PM.png",
+      "title": "Library search with result type filter open",
+      "description": "Homepage hero search bar with the Show dropdown expanded, offering all results, primary sources or peer-reviewed, above a Take a tour button.",
       "tags": [
         "Home",
         "Search Bar",
@@ -41,6 +45,8 @@
     {
       "id": "72pq58e8",
       "file": "Screen Shot 2019-11-03 at 7.27.52 PM.png",
+      "title": "Library search box with recent query suggestion",
+      "description": "Focused search field on a bookshelf hero page showing one suggestion row with its query, search type and result scope.",
       "tags": [
         "Home",
         "Search Bar",
@@ -54,6 +60,8 @@
     {
       "id": "wvtchmzj",
       "file": "Screen Shot 2019-11-03 at 7.29.11 PM.png",
+      "title": "Search results with filter sidebar and type tabs",
+      "description": "Results page with a left sidebar of keyword chips and filters, tabs counting books, journals, magazines and newspapers, and a numbered book list.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -68,6 +76,8 @@
     {
       "id": "g4avx1ng",
       "file": "Screen Shot 2019-11-03 at 7.30.09 PM.png",
+      "title": "Adding a second keyword in search sidebar",
+      "description": "Search results with an inline text field in the sidebar where a new keyword is being typed, with confirm and cancel buttons.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -82,6 +92,8 @@
     {
       "id": "2gvw7k7s",
       "file": "Screen Shot 2019-11-03 at 7.30.41 PM.png",
+      "title": "Search results narrowed by two keywords",
+      "description": "Numbered book results after an And keyword was added: two removable chips in the sidebar and lower counts on the source type tabs.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -96,6 +108,8 @@
     {
       "id": "0jj3f8k9",
       "file": "Screen Shot 2019-11-03 at 7.33.07 PM.png",
+      "title": "Online book reader on copyright page",
+      "description": "Reading view with a toolbar of save, cite and display icons, serif legal text, side paging arrows and a page scrubber along the bottom.",
       "tags": [
         "Article Detail",
         "Button",
@@ -110,6 +124,8 @@
     {
       "id": "vs6cen7z",
       "file": "Screen Shot 2019-11-03 at 7.33.35 PM.png",
+      "title": "Add a note popover in book reader",
+      "description": "Book title page in the reader with an empty note box floating over it, showing a character countdown and Save and Cancel buttons.",
       "tags": [
         "Article Detail",
         "Button",
@@ -122,6 +138,8 @@
     {
       "id": "xpz1svye",
       "file": "Screen Shot 2019-11-03 at 7.34.04 PM.png",
+      "title": "Trial member warning dialog in book reader",
+      "description": "Modal over a dimmed book page warning that work will be lost on leaving, with links to buy access or log in and an OK button.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -133,6 +151,8 @@
     {
       "id": "cxw1vmvz",
       "file": "Screen Shot 2019-11-03 at 7.34.14 PM.png",
+      "title": "Book reader title page with free sample banner",
+      "description": "Reader showing a title page under a free sample join banner, with a margin note marker, toolbar icons and bottom page slider.",
       "tags": [
         "Article Detail",
         "Button",
@@ -147,6 +167,8 @@
     {
       "id": "az7ymj5c",
       "file": "Screen Shot 2019-11-03 at 7.34.26 PM.png",
+      "title": "Editing an existing margin note in reader",
+      "description": "Note popover filled with text over the book page, with Save, Cancel and a red Delete link below the remaining character count.",
       "tags": [
         "Article Detail",
         "Button",
@@ -159,6 +181,8 @@
     {
       "id": "9hfd0nmb",
       "file": "Screen Shot 2019-11-03 at 7.34.42 PM.png",
+      "title": "Delete note confirmation inside popover",
+      "description": "The note popover replaced by a delete question with Yes, delete and Cancel buttons and a caution that it cannot be undone.",
       "tags": [
         "Article Detail",
         "Button",
@@ -172,6 +196,8 @@
     {
       "id": "rdws5hht",
       "file": "Screen Shot 2019-11-03 at 7.35.12 PM.png",
+      "title": "Saved items side panel with empty bookmarks",
+      "description": "Book reader with a left drawer tabbed into bookmarks, highlights and notes, and citations, showing the empty state that explains bookmarking.",
       "tags": [
         "Article Detail",
         "Button",
@@ -186,6 +212,8 @@
     {
       "id": "zbwdwtdf",
       "file": "Screen Shot 2019-11-03 at 7.35.40 PM.png",
+      "title": "Table of contents popover in book reader",
+      "description": "Scrollable contents panel dropping from a toolbar icon, listing chapters as links with page numbers over the title page.",
       "tags": [
         "Article Detail",
         "Table of Contents",
@@ -199,6 +227,8 @@
     {
       "id": "d1kb6r28",
       "file": "Screen Shot 2019-11-03 at 7.35.54 PM.png",
+      "title": "Reader display settings with view modes",
+      "description": "Settings popover offering typeface select, text size minus and plus with reset, and day, sepia and night reading modes.",
       "tags": [
         "Article Detail",
         "Button",
@@ -213,6 +243,8 @@
     {
       "id": "kbae02s7",
       "file": "Screen Shot 2019-11-03 at 7.36.18 PM.png",
+      "title": "Search within book popover",
+      "description": "Small popover from the reader toolbar holding a single search field for finding text inside the open book.",
       "tags": [
         "Article Detail",
         "Button",
@@ -227,6 +259,8 @@
     {
       "id": "rp2q081b",
       "file": "Screen Shot 2019-11-03 at 7.36.39 PM.png",
+      "title": "Dictionary lookup popover before any search",
+      "description": "Look up a word panel with an input, Dictionary and Thesaurus tabs and a prompt to submit a word, over the book page.",
       "tags": [
         "Article Detail",
         "Button",
@@ -241,6 +275,8 @@
     {
       "id": "pxyv9b48",
       "file": "Screen Shot 2019-11-03 at 7.36.59 PM.png",
+      "title": "Dictionary lookup results in book reader",
+      "description": "Look up a word panel with a typed term and a scrollable numbered list of matching dictionary entries under the Dictionary tab.",
       "tags": [
         "Article Detail",
         "Button",
@@ -255,6 +291,8 @@
     {
       "id": "g7haetmk",
       "file": "Screen Shot 2019-11-03 at 7.37.20 PM.png",
+      "title": "Print page options popover in reader",
+      "description": "Print panel with checkboxes to include highlights and margin notes, a Print this page button and a link explaining the one-page limit.",
       "tags": [
         "Article Detail",
         "Button",
@@ -269,6 +307,8 @@
     {
       "id": "s2f0nt6y",
       "file": "Screen Shot 2019-11-03 at 7.37.25 PM.png",
+      "title": "Highlighting help modal with browser chrome",
+      "description": "Reader help dialog with three numbered steps and two illustrations of selecting text, captured with the browser tabs and address bar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -283,6 +323,8 @@
     {
       "id": "p39k76n7",
       "file": "Screen Shot 2019-11-03 at 7.37.34 PM.png",
+      "title": "Reader help modal on how to highlight",
+      "description": "Dialog over the dimmed book page explaining tap-first, tap-last text selection with two illustrations and an OK, got it button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -295,6 +337,8 @@
     {
       "id": "ybzjgq2s",
       "file": "Screen Shot 2019-11-03 at 7.39.04 PM.png",
+      "title": "Library search bar dropped over book reader",
+      "description": "Search overlay slid down above the reader, with a back to results link, search field, search-by and show selects and a close icon.",
       "tags": [
         "Article Detail",
         "Button",
@@ -309,6 +353,8 @@
     {
       "id": "5qg6m7ra",
       "file": "Screen Shot 2019-11-03 at 7.41.01 PM.png",
+      "title": "Research topic page with collapsed definition",
+      "description": "Topic page with breadcrumbs, an encyclopedia definition faded behind Show more, selected books with preview buttons and a related topics sidebar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -323,6 +369,8 @@
     {
       "id": "ntfmermk",
       "file": "Screen Shot 2019-11-03 at 7.41.11 PM.png",
+      "title": "Research topic page with expanded definition",
+      "description": "Same topic layout with the definition fully open, its source citation and a Show less toggle above the list of selected books.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -337,6 +385,8 @@
     {
       "id": "edxtm35r",
       "file": "screencapture-questia-2019-11-03-19_26_15.png",
+      "title": "Full-length library marketing homepage",
+      "description": "Very tall landing page: search hero, alternating blue, dark and white feature bands with device mockups, video tiles and a closing signup banner.",
       "tags": [
         "Home",
         "Banner",
@@ -351,6 +401,8 @@
     {
       "id": "r8cspwwc",
       "file": "screencapture-questia-library-107614932-pleasure-with-products-beyond-usability-2019-11-03-19_32_25.png",
+      "title": "Book details page with excerpt and sidebar",
+      "description": "Book page with cover, Read preview button, synopsis, long excerpt and related titles, beside a subscribe box, book details and contents list.",
       "tags": [
         "Article Detail",
         "Button",
@@ -365,6 +417,8 @@
     {
       "id": "88kksf1z",
       "file": "screencapture-questia-library-art-and-architecture-2019-11-03-19_39_55.png",
+      "title": "Subject browse page with subcategory lists",
+      "description": "Category page with a short intro and Show more, then two columns of links: subcategories with counts and a long list of topics.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -379,6 +433,8 @@
     {
       "id": "m8jatq5a",
       "file": "screencapture-questia-searchglobal-2019-11-03-19_31_42.png",
+      "title": "Full search results list with filter sidebar",
+      "description": "Tall capture of ten numbered book results with preview buttons, source type tabs, a column of filters on the left and a load more button.",
       "tags": [
         "Browse & Discover",
         "Search Bar",

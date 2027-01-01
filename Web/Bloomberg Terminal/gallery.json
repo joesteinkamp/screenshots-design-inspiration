@@ -14,6 +14,8 @@
     {
       "id": "az1j85gx",
       "file": "0.png",
+      "title": "Terminal welcome screen with headlines",
+      "description": "Black launch screen with date, quote, event promotion banners and a scrolling news feed.",
       "tags": [
         "Home",
         "Banner",
@@ -27,6 +29,8 @@
     {
       "id": "p5ahn053",
       "file": "1.jpg",
+      "title": "Security keycard hardware diagram",
+      "description": "Line drawing of a device's front and back with labelled screen, swipe sensor, power button, light sensor and serial number.",
       "tags": [
         "Other Content",
         "Icon",
@@ -37,6 +41,8 @@
     {
       "id": "sc2dds1a",
       "file": "10.png",
+      "title": "Historical beta regression scatter plot",
+      "description": "Dense black terminal with a scatter plot and fitted line, histograms, price chart and a statistics column.",
       "tags": [
         "Dashboard",
         "Table",
@@ -51,6 +57,8 @@
     {
       "id": "evnmw49r",
       "file": "11.png",
+      "title": "Commodity map of refineries",
+      "description": "World satellite map with blue facility markers and a side list of toggleable data layers.",
       "tags": [
         "Map",
         "Map Pin",
@@ -65,6 +73,8 @@
     {
       "id": "6wx9q5yj",
       "file": "12.png",
+      "title": "Option valuation pricing inputs",
+      "description": "Terminal pricing form with results and greeks above editable orange fields for a call option.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -79,6 +89,8 @@
     {
       "id": "22t3mmym",
       "file": "13.png",
+      "title": "Taylor rule interest rate model",
+      "description": "Estimate and spread summary beside two time-series charts and an editable formula along the bottom.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -92,6 +104,8 @@
     {
       "id": "rakz0yt8",
       "file": "14.png",
+      "title": "Economic release calendar agenda",
+      "description": "Dated table of economic events with period, survey, actual, prior and revised columns.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -106,6 +120,8 @@
     {
       "id": "85rwevej",
       "file": "15.png",
+      "title": "Economic indicator category dropdown open",
+      "description": "Data watch table with an open two-column menu of indicator groups over quarterly and monthly values.",
       "tags": [
         "Browse & Discover",
         "Segmented Control",
@@ -117,6 +133,8 @@
     {
       "id": "dd5e6mgp",
       "file": "16.png",
+      "title": "Economic forecasts by year",
+      "description": "Table of GDP and price indicators across years with actuals and forecasts, above related news headlines.",
       "tags": [
         "Dashboard",
         "Table",
@@ -130,6 +148,8 @@
     {
       "id": "hpddzh2g",
       "file": "17.png",
+      "title": "Recession probability forecast distribution",
+      "description": "Summary statistics, a histogram with bell curve and a table of contributor estimates.",
       "tags": [
         "Dashboard",
         "Table",
@@ -140,6 +160,8 @@
     {
       "id": "5fsj2w55",
       "file": "18.png",
+      "title": "Supply chain relationship diagram",
+      "description": "Network chart with a central company, suppliers fanning out on the left, customers on the right and peers below.",
       "tags": [
         "Dashboard",
         "Card",
@@ -154,6 +176,8 @@
     {
       "id": "v6abpvy6",
       "file": "19.png",
+      "title": "Security function menu directory",
+      "description": "Overlay listing numbered functions with codes under headings such as overview, analysis, charting and derivatives.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -166,6 +190,8 @@
     {
       "id": "4grc8089",
       "file": "2.png",
+      "title": "Top news headlines page",
+      "description": "Numbered timestamped headlines in sections, a side column with a spotlight chart and a live feed below.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -180,6 +206,8 @@
     {
       "id": "xvt7bent",
       "file": "20.png",
+      "title": "Security description company overview",
+      "description": "Tabbed profile with business summary, price chart, estimates, dividend and corporate info blocks.",
       "tags": [
         "News Feed",
         "Text Field"
@@ -189,6 +217,8 @@
     {
       "id": "a4v58ngy",
       "file": "21.png",
+      "title": "One-year price and volume chart",
+      "description": "Full-width area chart with volume bars, date range buttons and compare, actions and edit menus.",
       "tags": [
         "Dashboard",
         "Table",
@@ -203,6 +233,8 @@
     {
       "id": "aehwwp4d",
       "file": "22.png",
+      "title": "Relative valuation peer comparison",
+      "description": "Revenue segment bars and metric range markers above a table comparing the company with peers.",
       "tags": [
         "Dashboard",
         "Table",
@@ -217,6 +249,8 @@
     {
       "id": "5g3axj5g",
       "file": "23.png",
+      "title": "Security finder results list",
+      "description": "Numbered search results across asset classes with description, category and sub-category columns.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -229,6 +263,8 @@
     {
       "id": "yz087abe",
       "file": "24.png",
+      "title": "Equity screening criteria builder",
+      "description": "Saved and popular screens at left with criteria categories, an add field and selected filters with match counts.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -240,6 +276,8 @@
     {
       "id": "hkny1xfh",
       "file": "25.png",
+      "title": "ETF search results with flow bars",
+      "description": "Filter chips and aggregates above a fund table with tabs, green and red inline flow bars and news ticker.",
       "tags": [
         "Dashboard",
         "Table",
@@ -254,6 +292,8 @@
     {
       "id": "nsnthz7r",
       "file": "26.png",
+      "title": "Fund screening criteria builder",
+      "description": "Universe and holdings criteria links, a field input and selected criteria with match counts.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -266,6 +306,8 @@
     {
       "id": "28bd1sdg",
       "file": "27.png",
+      "title": "Price chart with event markers and tooltip",
+      "description": "Line chart with blue event flags, an open popup listing news items and volume bars below.",
       "tags": [
         "Charts",
         "Button",
@@ -280,6 +322,8 @@
     {
       "id": "g4k3xynf",
       "file": "28.png",
+      "title": "Chart content panel with overlay toggles",
+      "description": "Multi-year price chart with shaded purple period and a side panel of series checkboxes such as dividends and volume.",
       "tags": [
         "Dashboard",
         "Table",
@@ -294,6 +338,8 @@
     {
       "id": "drbk6823",
       "file": "29.png",
+      "title": "Index member weightings table",
+      "description": "Numbered list of index constituents with name, weight, shares and price, grouped-by and date controls.",
       "tags": [
         "Dashboard",
         "Table",
@@ -305,6 +351,8 @@
     {
       "id": "m6mnp552",
       "file": "3.png",
+      "title": "Global macro movers heat map",
+      "description": "Columns of red and green tiles for equity indices, currencies, bonds, commodities and credit spreads with sparklines.",
       "tags": [
         "Dashboard",
         "Card",
@@ -317,6 +365,8 @@
     {
       "id": "xrax1m6n",
       "file": "30.png",
+      "title": "Sovereign credit ratings by country",
+      "description": "Agency long and short term ratings table for euro zone countries with rating news underneath.",
       "tags": [
         "Dashboard",
         "Table",
@@ -330,6 +380,8 @@
     {
       "id": "v8aat9ea",
       "file": "31.png",
+      "title": "Portfolio holdings editor with returns",
+      "description": "Terminal table of positions with cost, market value and percentage change, editable orange cells and margin fields.",
       "tags": [
         "Dashboard",
         "Table",
@@ -341,6 +393,8 @@
     {
       "id": "m4sz5ery",
       "file": "32.png",
+      "title": "Portfolio trade ticket form",
+      "description": "Order form with security, portfolio, buy details, currency conversion and notes fields.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -355,6 +409,8 @@
     {
       "id": "k3etwnbp",
       "file": "33.png",
+      "title": "Spreadsheet template for portfolio upload",
+      "description": "Excel sheet with yellow instruction rows and a long list of holdings with identifiers and values.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -369,6 +425,8 @@
     {
       "id": "amfcgddj",
       "file": "34.png",
+      "title": "Spreadsheet Builder table type dialog",
+      "description": "Excel add-in dialog over an empty sheet offering blank, historical and intraday data tables.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -383,6 +441,8 @@
     {
       "id": "9975gxna",
       "file": "35.png",
+      "title": "Select securities wizard step in Excel",
+      "description": "Add-in dialog with numbered steps, a tree of security sources and an empty selected list.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -394,6 +454,8 @@
     {
       "id": "61q4x7bc",
       "file": "4.png",
+      "title": "World equity indices monitor",
+      "description": "Indices grouped by region with sparklines, values, red change cells and valuation ratios.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -408,6 +470,8 @@
     {
       "id": "gyfefbsx",
       "file": "5.png",
+      "title": "World bond spreads with range markers",
+      "description": "Regional table of yields and spreads with dot range plots comparing current to average.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -422,6 +486,8 @@
     {
       "id": "ednv5dss",
       "file": "6.png",
+      "title": "Cryptocurrency monitor with intraday charts",
+      "description": "Intro text, crypto and futures quote tables, two price area charts and related headlines.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -436,6 +502,8 @@
     {
       "id": "4fgh1603",
       "file": "7.png",
+      "title": "Implied rate hike probability table",
+      "description": "Meeting-by-meeting probability grid with a historical line chart of hike, hold and cut odds.",
       "tags": [
         "Dashboard",
         "Table",
@@ -450,6 +518,8 @@
     {
       "id": "avyf943a",
       "file": "8.png",
+      "title": "Inflation breakeven rankings bar list",
+      "description": "Largest and smallest breakeven rates as numbered rows with green horizontal bars and filter dropdowns.",
       "tags": [
         "Dashboard",
         "Table",
@@ -461,6 +531,8 @@
     {
       "id": "w3anhg0w",
       "file": "9.png",
+      "title": "Investment factor performance monitor",
+      "description": "Table of style factors with returns over several periods in green and red.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -473,6 +545,8 @@
     {
       "id": "tg86t3x8",
       "file": "ALL-HOLDERS.png",
+      "title": "Institutional holders ownership table",
+      "description": "Tabbed security ownership view ranking holders with position, percent outstanding, change and filing date.",
       "tags": [
         "Dashboard",
         "Table",
@@ -486,6 +560,8 @@
     {
       "id": "3398za4t",
       "file": "OWN.png",
+      "title": "Ownership summary in four panels",
+      "description": "Institutional and insider statistics with geographic and holder-type breakdowns compared against a past date.",
       "tags": [
         "Dashboard",
         "Table",
@@ -499,6 +575,8 @@
     {
       "id": "35wx6qvz",
       "file": "Ownership-on-menu-1.png",
+      "title": "Function menu with circled ownership item",
+      "description": "Numbered function menu with a hand-drawn red oval around the ownership summary entry.",
       "tags": [
         "Home",
         "Text Field",
@@ -510,6 +588,8 @@
     {
       "id": "egb0e4y9",
       "file": "Screen Shot 2019-10-07 at 10.24.42 PM.png",
+      "title": "Command line autocomplete for portfolio",
+      "description": "Typed code opens suggestions of matching functions and securities over a news window.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -523,6 +603,8 @@
     {
       "id": "ag694sbf",
       "file": "Screen Shot 2019-10-07 at 10.25.03 PM.png",
+      "title": "Portfolio administration list",
+      "description": "Floating window with a side menu and one test portfolio row, over a headlines page.",
       "tags": [
         "Dashboard",
         "Button",
@@ -536,6 +618,8 @@
     {
       "id": "qaynpabc",
       "file": "Screen Shot 2019-10-07 at 10.25.31 PM.png",
+      "title": "New portfolio positions in floating window",
+      "description": "Holdings table with prices, FX rates and market values layered over top news.",
       "tags": [
         "Dashboard",
         "Table",
@@ -550,6 +634,8 @@
     {
       "id": "kc17jjps",
       "file": "Screen Shot 2020-07-10 at 2.35.45 PM.png",
+      "title": "News story window beside risk analytics",
+      "description": "Layered desktop windows with an opinion article on the left and a sector holdings table on the right.",
       "tags": [
         "News Feed",
         "Dashboard",
@@ -565,6 +651,8 @@
     {
       "id": "xxvkcd4v",
       "file": "Screen Shot 2020-07-10 at 2.36.53 PM.png",
+      "title": "Autocomplete suggestions in multi-window desktop",
+      "description": "Typed command opens function and security suggestions over one window, with portfolio analytics alongside.",
       "tags": [
         "Home",
         "Browse & Discover",
@@ -580,6 +668,8 @@
     {
       "id": "skqdhq2n",
       "file": "Screen Shot 2020-07-10 at 2.37.12 PM.png",
+      "title": "Top news and portfolio side by side",
+      "description": "Tiled terminal windows with a headline list and spotlight chart next to a sector weighting table.",
       "tags": [
         "Home",
         "Button",
@@ -594,6 +684,8 @@
     {
       "id": "gygy0c33",
       "file": "Screen Shot 2020-07-10 at 2.37.23 PM.png",
+      "title": "Floating chat manager over news windows",
+      "description": "Instant messaging window with room list, conversation and feed of help desk posts above other panels.",
       "tags": [
         "News Feed",
         "Chat Detail",
@@ -610,6 +702,8 @@
     {
       "id": "6xeryc1g",
       "file": "Screen Shot 2020-07-10 at 2.37.35 PM.png",
+      "title": "Terminal mail inbox in layered windows",
+      "description": "Message list with senders and subjects over chat and analytics windows.",
       "tags": [
         "News Feed",
         "Emails & Messages",
@@ -626,6 +720,8 @@
     {
       "id": "t01grrab",
       "file": "Screen Shot 2020-07-10 at 2.38.53 PM.png",
+      "title": "Compose message with attached news story",
+      "description": "Message editor with recipient chip, attachment and orange body area, next to an open chat window.",
       "tags": [
         "Chat Detail",
         "News Feed",
@@ -642,6 +738,8 @@
     {
       "id": "p3jfz89w",
       "file": "Screen Shot 2020-07-10 at 2.39.39 PM.png",
+      "title": "Date picker on an inflation index chart",
+      "description": "Line chart window with a small calendar open at the start date, beside a chat panel.",
       "tags": [
         "Dashboard",
         "Button",
@@ -656,6 +754,8 @@
     {
       "id": "7ydqx2yx",
       "file": "Screen Shot 2020-07-10 at 2.40.21 PM.png",
+      "title": "Custom toolbar buttons editor dialog",
+      "description": "Grey system dialog for editing button labels and key sequences over terminal search results.",
       "tags": [
         "Home",
         "Button",
@@ -670,6 +770,8 @@
     {
       "id": "tchn1wnk",
       "file": "Screen Shot 2020-07-10 at 2.41.02 PM.png",
+      "title": "Tab tooltip on company description",
+      "description": "Company profile window with a hover tooltip on a tab, alongside an open chat conversation.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -684,6 +786,8 @@
     {
       "id": "6ytqr7f0",
       "file": "Screen Shot 2020-07-10 at 2.41.30 PM.png",
+      "title": "Window menu with screen options submenu",
+      "description": "Context menu with zoom, presentation and log off items and an open submenu to save, send or export.",
       "tags": [
         "Dashboard",
         "Button",
@@ -698,6 +802,8 @@
     {
       "id": "bdhjjm01",
       "file": "Screen Shot 2020-07-10 at 2.42.07 PM.png",
+      "title": "Chart annotation toolbar on price graph",
+      "description": "One-year line chart with a vertical drawing tools palette open, next to portfolio analytics.",
       "tags": [
         "Dashboard",
         "Table",
@@ -712,6 +818,8 @@
     {
       "id": "f5egq0k4",
       "file": "Screen Shot 2020-07-10 at 2.42.37 PM.png",
+      "title": "Ticker hover card in watchlist worksheet",
+      "description": "Top performers worksheet with green and red cells and a tooltip describing the hovered security.",
       "tags": [
         "Dashboard",
         "Table",
@@ -726,6 +834,8 @@
     {
       "id": "zyht3ek6",
       "file": "Screen Shot 2020-07-10 at 2.42.46 PM.png",
+      "title": "Linked watchlist, news feed and chart",
+      "description": "Worksheet on the left drives a company news list and price chart on the right.",
       "tags": [
         "Dashboard",
         "Table",
@@ -740,6 +850,8 @@
     {
       "id": "6tewfk16",
       "file": "Screen Shot 2020-07-10 at 2.43.20 PM.png",
+      "title": "Airline headlines linked to selected ticker",
+      "description": "Selecting an added airline row updates the news feed and falling price chart, with a sorting resumed toast.",
       "tags": [
         "Dashboard",
         "Table",
@@ -754,6 +866,8 @@
     {
       "id": "y502syhh",
       "file": "Screen Shot 2020-07-10 at 2.43.30 PM.png",
+      "title": "News story popup with mini dashboard",
+      "description": "Floating article window with headline list and small price and volume tiles above the watchlist and feed.",
       "tags": [
         "Dashboard",
         "Table",
@@ -768,6 +882,8 @@
     {
       "id": "ske4pe2e",
       "file": "Screen Shot 2020-07-10 at 2.43.57 PM.png",
+      "title": "News and research menu with linked feed",
+      "description": "Directory window of news functions open beside a software company's headline feed and the worksheet.",
       "tags": [
         "Dashboard",
         "News Feed",
@@ -784,6 +900,8 @@
     {
       "id": "j5at3kd7",
       "file": "Screen Shot 2020-07-10 at 2.46.54 PM.png",
+      "title": "Credit analysis tearsheet in Excel",
+      "description": "Spreadsheet add-in report with metric tables and two line charts chosen from dropdowns.",
       "tags": [
         "Dashboard",
         "Table",
@@ -798,6 +916,8 @@
     {
       "id": "7f5xt394",
       "file": "Screen Shot 2020-07-10 at 2.51.38 PM.png",
+      "title": "Help page and top news windows stacked",
+      "description": "Function help window with contents tree and a headlines window layered over an Excel tearsheet.",
       "tags": [
         "Home",
         "Dashboard",
@@ -813,6 +933,8 @@
     {
       "id": "9rqesq2a",
       "file": "Screen Shot 2020-07-10 at 2.52.56 PM.png",
+      "title": "Tabbed company description in app window",
+      "description": "Terminal window with toolbar buttons and a security profile with summary, price chart, estimates and management blocks.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -827,90 +949,214 @@
     {
       "id": "4e91456k",
       "file": "Screenshot 2024-04-22 at 10.00.18 AM.png",
-      "tags": [],
+      "title": "Featured economic and media revenue data table",
+      "description": "Dark terminal data library with a left menu and a yearly table of macro drivers and industry revenue metrics, each row with a sparkline and expandable groups.",
+      "tags": [
+        "Dashboard",
+        "Dark Mode",
+        "Side Navigation",
+        "Table",
+        "Tree"
+      ],
       "hash": "99355fe92d8d143b"
     },
     {
       "id": "c5fmn8x9",
       "file": "Screenshot 2024-04-22 at 10.00.47 AM.png",
-      "tags": [],
+      "title": "TV network owners market share table",
+      "description": "Market share view with Media Networks tab selected, listing TV, advertising and affiliate revenue by company across years with sparklines and a left menu.",
+      "tags": [
+        "Dashboard",
+        "Dark Mode",
+        "Tab",
+        "Side Navigation",
+        "Table",
+        "Tree"
+      ],
       "hash": "83010cd3a44270c3"
     },
     {
       "id": "9290c82y",
       "file": "Screenshot 2024-04-22 at 10.01.24 AM.png",
-      "tags": [],
+      "title": "Film studio owners market share table",
+      "description": "Market share view on the Filmed Entertainment tab, with studio and home entertainment revenues by company, yearly columns, sparklines and box office notes.",
+      "tags": [
+        "Dashboard",
+        "Dark Mode",
+        "Tab",
+        "Side Navigation",
+        "Table",
+        "Tree"
+      ],
       "hash": "c275e9f48c8c0f36"
     },
     {
       "id": "2gn5h6f7",
       "file": "Screenshot 2024-04-22 at 10.01.45 AM.png",
-      "tags": [],
+      "title": "Macro data table with advertising drivers",
+      "description": "Macro data library page with grouped rows for population, consumer spending and advertising drivers, yearly value columns and sparklines beside a left menu.",
+      "tags": [
+        "Dashboard",
+        "Dark Mode",
+        "Side Navigation",
+        "Table",
+        "Select"
+      ],
       "hash": "3c3a0d20504c2d78"
     },
     {
       "id": "345nmaqf",
       "file": "Screenshot 2024-04-22 at 10.01.59 AM.png",
-      "tags": [],
+      "title": "Industry TV revenue streams breakdown table",
+      "description": "Industry data view with tabs for networks, film and box office, showing a nested tree of television advertising, affiliate and retransmission revenue by year.",
+      "tags": [
+        "Dashboard",
+        "Dark Mode",
+        "Tab",
+        "Side Navigation",
+        "Table",
+        "Tree"
+      ],
       "hash": "e259f6938b0bb49d"
     },
     {
       "id": "myw4r029",
       "file": "Screenshot 2024-04-22 at 10.02.49 AM.png",
-      "tags": [],
+      "title": "Select companies checklist dialog over data",
+      "description": "Modal dialog over a dimmed company data table, listing company names with checkboxes, three ticked, and Update, Clear and Close buttons.",
+      "tags": [
+        "Select",
+        "Filter & Sort",
+        "Dark Mode",
+        "Dialog",
+        "Checkbox",
+        "Table"
+      ],
       "hash": "3046117d1758f98e"
     },
     {
       "id": "fx9vxqx8",
       "file": "Screenshot 2024-04-22 at 10.08.27 AM.png",
-      "tags": [],
+      "title": "Automobile industry research dashboard",
+      "description": "Sector home with left menu, outlook thesis, numbered featured and recent research headlines, and a right column of key indicators and competitor stock changes.",
+      "tags": [
+        "Dashboard",
+        "News Feed",
+        "Dark Mode",
+        "Side Navigation",
+        "Table"
+      ],
       "hash": "0b5dd81dc3c9395f"
     },
     {
       "id": "gfqj86dy",
       "file": "Screenshot 2024-04-22 at 10.11.48 AM.png",
-      "tags": [],
+      "title": "ESG research dashboard with indicators",
+      "description": "Full window ESG sector home with an outlook summary, featured research, a long dated list of recent articles, and a right column of ESG indicators.",
+      "tags": [
+        "Dashboard",
+        "News Feed",
+        "Dark Mode",
+        "Side Navigation",
+        "Stacked List"
+      ],
       "hash": "e33f80033ca81a8f"
     },
     {
       "id": "cgpddjvk",
       "file": "Screenshot 2024-04-22 at 10.12.14 AM.png",
-      "tags": [],
+      "title": "ESG emissions ratio table by sector",
+      "description": "Company data view with Emissions Ratio sub-tab, an expandable sector tree of greenhouse gas per sales across years, left menu and much empty black space below.",
+      "tags": [
+        "Dashboard",
+        "Dark Mode",
+        "Tab",
+        "Side Navigation",
+        "Table",
+        "Tree"
+      ],
       "hash": "7d89c76be1355a53"
     },
     {
       "id": "ed015xbb",
       "file": "Screenshot 2024-04-22 at 10.12.48 AM.png",
-      "tags": [],
+      "title": "ESG total emissions data drilled to companies",
+      "description": "Emissions Data sub-tab with an expanded sector tree down to individual telecom carriers, one row highlighted, showing yearly totals in million metric tonnes.",
+      "tags": [
+        "Dashboard",
+        "Dark Mode",
+        "Tab",
+        "Side Navigation",
+        "Table",
+        "Tree"
+      ],
       "hash": "941adb2288108525"
     },
     {
       "id": "78mymqr0",
       "file": "Screenshot 2024-04-22 at 9.58.44 AM.png",
-      "tags": [],
+      "title": "Command line autocomplete for functions and securities",
+      "description": "Typed command opens a suggestion dropdown grouped into functions, securities and searches, with the first function highlighted over a partly hidden line chart.",
+      "tags": [
+        "Search",
+        "Command Palette",
+        "Dark Mode",
+        "Combobox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
       "hash": "dd3d9a95a723ecd8"
     },
     {
       "id": "ajj7t1td",
       "file": "Screenshot 2024-04-22 at 9.59.00 AM.png",
-      "tags": [],
+      "title": "All research home with sector menu",
+      "description": "Research landing page with a numbered sector and topic menu, region filter tabs, critical themes and a timestamped list of recent headlines.",
+      "tags": [
+        "News Feed",
+        "Home",
+        "Dark Mode",
+        "Side Navigation",
+        "Segmented Control",
+        "Stacked List"
+      ],
       "hash": "ec9ff155544f5b31"
     },
     {
       "id": "dbsdcehp",
       "file": "Screenshot 2024-04-22 at 9.59.26 AM.png",
-      "tags": [],
+      "title": "Communications sector research headlines",
+      "description": "Research list filtered to Communications, with an indented industry tree in the left menu, region tabs, critical themes and timestamped recent headlines.",
+      "tags": [
+        "News Feed",
+        "Browse & Discover",
+        "Dark Mode",
+        "Side Navigation",
+        "Tree",
+        "Stacked List"
+      ],
       "hash": "f725274a0f7c89e0"
     },
     {
       "id": "7bmcxbgw",
       "file": "Screenshot 2024-04-22 at 9.59.47 AM.png",
-      "tags": [],
+      "title": "Entertainment industry dashboard with primer chart",
+      "description": "Sector home with left menu, an industry primer summary and thumbnail line chart, themes and recent research lists, and key indicators and competitors on the right.",
+      "tags": [
+        "Dashboard",
+        "News Feed",
+        "Dark Mode",
+        "Side Navigation",
+        "Table",
+        "Thumbnail"
+      ],
       "hash": "9f77fd06890f3b8f"
     },
     {
       "id": "bgpwpwwr",
       "file": "export.png",
+      "title": "Export to Excel options dialog",
+      "description": "Dark modal with export mode checkboxes, holder-type filter grid, view mode radios and Export and Cancel.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -925,6 +1171,8 @@
     {
       "id": "0gp9cyhv",
       "file": "image (1).png",
+      "title": "Company filings document list",
+      "description": "Keyword, form and date filters above a table of filings with form type, dates, language and size.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -938,6 +1186,8 @@
     {
       "id": "2y54zhce",
       "file": "image (2).png",
+      "title": "Mergers and acquisitions deal analysis",
+      "description": "Dashboard of largest deals, industry and region breakdowns, adviser league table and an activity trend chart.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -952,6 +1202,8 @@
     {
       "id": "6p93x15p",
       "file": "image (3).png",
+      "title": "Equity screening results spreadsheet",
+      "description": "Screened securities table with market cap, price, ratios and returns, and grouping and zoom controls.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -966,6 +1218,8 @@
     {
       "id": "87ctmb0d",
       "file": "image (4).png",
+      "title": "Industry research overview for telecom",
+      "description": "Sidebar of analysis sections, featured chart and article, news lists and key indicator and competitor columns.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -979,6 +1233,8 @@
     {
       "id": "ts2xt5r6",
       "file": "image.png",
+      "title": "Annotated diagram of terminal screen areas",
+      "description": "News screen with labels pointing to the toolbar, command line, function area and information panel.",
       "tags": [
         "News Feed",
         "Toolbar",
@@ -993,6 +1249,8 @@
     {
       "id": "bcx6vyvw",
       "file": "insider-trams.png",
+      "title": "Insider transactions plotted on price chart",
+      "description": "Ownership tab with filters, largest trade rows and a price line covered in red sell and green buy markers.",
       "tags": [
         "Charts",
         "Table",

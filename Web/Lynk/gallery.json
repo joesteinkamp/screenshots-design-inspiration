@@ -15,6 +15,8 @@
     {
       "id": "zf7wb52q",
       "file": "Screen Shot 2021-12-16 at 9.33.29 PM.png",
+      "title": "Expert sign-up split screen with photo",
+      "description": "Registration page with a desk photo at left and at right an intro, professional network sign-up button, email field and disabled Continue.",
       "tags": [
         "Signup",
         "Avatar",
@@ -28,6 +30,8 @@
     {
       "id": "7kaxtfvj",
       "file": "Screen Shot 2021-12-16 at 9.33.43 PM.png",
+      "title": "Social sign-up consent modal, unchecked",
+      "description": "Dialog over the dimmed sign-up page explaining profile sync, with an unticked terms checkbox and a disabled Continue button.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -41,6 +45,8 @@
     {
       "id": "r1q70bvg",
       "file": "Screen Shot 2021-12-16 at 9.33.46 PM.png",
+      "title": "Social sign-up consent modal, terms accepted",
+      "description": "Same consent dialog with the terms checkbox ticked and the purple Continue button enabled, above a Cancel link.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -54,6 +60,8 @@
     {
       "id": "0b03hxmz",
       "file": "Screen Shot 2021-12-16 at 9.33.49 PM.png",
+      "title": "Third-party account authorisation screen",
+      "description": "Professional network OAuth page listing the permissions requested by the app, with Cancel and Allow buttons.",
       "tags": [
         "Account Setup",
         "Button",
@@ -67,6 +75,8 @@
     {
       "id": "3d45s2s8",
       "file": "Screen Shot 2021-12-16 at 9.34.00 PM.png",
+      "title": "Personal details step with validation errors",
+      "description": "Step 1 of 5 onboarding form with photo upload, name fields and industry, location, language and phone fields marked as required.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -78,6 +88,8 @@
     {
       "id": "0nza1cs5",
       "file": "Screen Shot 2021-12-16 at 9.35.23 PM.png",
+      "title": "Work history step with compliance notice",
+      "description": "Step 2 form headed by an orange accuracy warning, a years of experience selector and a position card with required field errors.",
       "tags": [
         "Signup",
         "Text Field",
@@ -90,6 +102,8 @@
     {
       "id": "0n0g55gm",
       "file": "Screen Shot 2021-12-16 at 9.35.27 PM.png",
+      "title": "Empty work experience entry form",
+      "description": "Card with position, board directorship checkbox, company, location, dates and responsibilities fields, errors shown and Save Edits disabled.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -101,6 +115,8 @@
     {
       "id": "kqe4d715",
       "file": "Screen Shot 2021-12-16 at 9.35.48 PM.png",
+      "title": "Filled work experience form ready to save",
+      "description": "Position card completed with company, country and start date, currently working ticked and Save Edits enabled.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -114,6 +130,8 @@
     {
       "id": "dxm3djp0",
       "file": "Screen Shot 2021-12-16 at 9.35.55 PM.png",
+      "title": "Saved experience card with add another",
+      "description": "Work history step showing a summary card with edit pencil, an Add another experience button, and Back and Next.",
       "tags": [
         "Account Setup",
         "Button",
@@ -126,6 +144,8 @@
     {
       "id": "0vg4m6h5",
       "file": "Screen Shot 2021-12-16 at 9.36.03 PM.png",
+      "title": "Expertise step empty form with errors",
+      "description": "Step 3 form asking for business expertise, organisations and countries, with required warnings and a disabled save button.",
       "tags": [
         "Signup",
         "Dropdown Menu",
@@ -138,6 +158,8 @@
     {
       "id": "znhvhvgb",
       "file": "Screen Shot 2021-12-16 at 9.36.22 PM.png",
+      "title": "Expertise form with selected chips",
+      "description": "Expertise chosen from the dropdown with company and country added as removable chips and Save Edits enabled.",
       "tags": [
         "Signup",
         "Dropdown Menu",
@@ -150,6 +172,8 @@
     {
       "id": "ay9afpvg",
       "file": "Screen Shot 2021-12-16 at 9.36.28 PM.png",
+      "title": "Saved expertise summary with add another",
+      "description": "Expertise step showing a summary card with chips and edit pencil, an Add another expertise button, Back and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -161,6 +185,8 @@
     {
       "id": "t41sc5qe",
       "file": "Screen Shot 2021-12-16 at 9.36.35 PM.png",
+      "title": "Topic tags step with required tooltip",
+      "description": "Step 4 of 5 onboarding with an empty tag field, a please fill out tooltip, Back and a disabled Next.",
       "tags": [
         "Signup",
         "Text Field",
@@ -172,6 +198,8 @@
     {
       "id": "mtet48qn",
       "file": "Screen Shot 2021-12-16 at 9.36.45 PM.png",
+      "title": "Topic tag autocomplete suggestions open",
+      "description": "Typing in the tag field opens a suggestion list of matching role tags, the first highlighted purple.",
       "tags": [
         "Guided Tour & Tutorial",
         "Combobox",
@@ -184,6 +212,8 @@
     {
       "id": "ges6tq1y",
       "file": "Screen Shot 2021-12-16 at 9.36.52 PM.png",
+      "title": "Topic tag added as removable chip",
+      "description": "Topic step with one selected tag chip below the field and the Next button now enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -197,6 +227,8 @@
     {
       "id": "tdf32y2n",
       "file": "Screen Shot 2021-12-16 at 9.36.58 PM.png",
+      "title": "Professional summary textarea step",
+      "description": "Final onboarding step with a card holding a large empty summary box, character counter and disabled Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -208,6 +240,8 @@
     {
       "id": "99jtqr4d",
       "file": "Screen Shot 2021-12-16 at 9.37.06 PM.png",
+      "title": "Opportunity interests checkbox list",
+      "description": "Card asking for more information with stacked checkbox rows for consultations, projects, speaking, surveys and board roles.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -219,6 +253,8 @@
     {
       "id": "1aaprq06",
       "file": "Screen Shot 2021-12-16 at 9.37.16 PM.png",
+      "title": "Compliance tutorial intro over city skyline",
+      "description": "Full-bleed skyline background with headline, three icons for tutorial topics, a Start Tutorial button and language selector.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -232,6 +268,8 @@
     {
       "id": "3d88sasa",
       "file": "Screen Shot 2021-12-16 at 9.37.27 PM.png",
+      "title": "Training module one text card",
+      "description": "White reading card on a skyline background explaining expert obligations with bullets, and a vertical progress dot rail.",
       "tags": [
         "Feature Info",
         "Text Field"
@@ -241,6 +279,8 @@
     {
       "id": "gges5fbd",
       "file": "Screen Shot 2021-12-16 at 9.37.34 PM.png",
+      "title": "Quiz question on changing industry sector",
+      "description": "Multiple choice question with three stacked answer buttons over a skyline, the first hovered in white.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -252,6 +292,8 @@
     {
       "id": "jwx12ekd",
       "file": "Screen Shot 2021-12-16 at 9.37.40 PM.png",
+      "title": "Correct answer feedback in purple card",
+      "description": "The chosen answer expands into a purple card with a check icon, explanation and Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -264,6 +306,8 @@
     {
       "id": "vfgdv52k",
       "file": "Screen Shot 2021-12-16 at 9.37.48 PM.png",
+      "title": "Quiz question on self-identification",
+      "description": "Question about how to identify yourself in a consultation with three grey answer buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -277,6 +321,8 @@
     {
       "id": "thvdkq16",
       "file": "Screen Shot 2021-12-16 at 9.38.04 PM.png",
+      "title": "Incorrect answer feedback in red card",
+      "description": "Selected answer turns into a red card with a cross icon, explanation of why it is wrong and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -289,6 +335,8 @@
     {
       "id": "rffp47zs",
       "file": "Screen Shot 2021-12-16 at 9.38.11 PM.png",
+      "title": "Quiz question on joining a government agency",
+      "description": "Two-option question below the previous red feedback card, on the skyline background with progress dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -301,6 +349,8 @@
     {
       "id": "dfd9wcw2",
       "file": "Screen Shot 2021-12-16 at 9.38.15 PM.png",
+      "title": "Correct feedback for government employment question",
+      "description": "Purple feedback card with a long explanation about extra obligations and a Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -311,6 +361,8 @@
     {
       "id": "nv3zz12a",
       "file": "Screen Shot 2021-12-16 at 9.38.22 PM.png",
+      "title": "Quiz question about a direct engagement offer",
+      "description": "Two-option question about a user approaching the expert directly, first option hovered.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -324,6 +376,8 @@
     {
       "id": "r9m3rmgc",
       "file": "Screen Shot 2021-12-16 at 9.38.30 PM.png",
+      "title": "Wrong answer for agreeing to direct work",
+      "description": "Red incorrect card under the direct engagement question, advising to inform the platform.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -336,6 +390,8 @@
     {
       "id": "9rnzss2k",
       "file": "Screen Shot 2021-12-16 at 9.38.37 PM.png",
+      "title": "Quiz question on restrictive firm policy",
+      "description": "Three-option question about employer rules on outside consulting, with the middle option hovered.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -346,6 +402,8 @@
     {
       "id": "jf44qcpw",
       "file": "Screen Shot 2021-12-16 at 9.38.43 PM.png",
+      "title": "Incorrect feedback for declining consultation",
+      "description": "Red card explaining that declining is allowed but eligibility should be checked with the firm.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -358,6 +416,8 @@
     {
       "id": "txsg833p",
       "file": "Screen Shot 2021-12-16 at 9.38.51 PM.png",
+      "title": "Quiz question on undisclosed employer information",
+      "description": "Yes or no question about sharing non-public information from a past employer, with the No option hovered.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -368,6 +428,8 @@
     {
       "id": "2ksvrpqj",
       "file": "Screen Shot 2021-12-16 at 9.39.02 PM.png",
+      "title": "Confidential information training module",
+      "description": "Long reading card with definitions, bullet lists and an expandable examples accordion, over the skyline.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -378,6 +440,8 @@
     {
       "id": "3mevraj3",
       "file": "Screen Shot 2021-12-16 at 9.39.16 PM.png",
+      "title": "Incorrect answer on former employer consultation",
+      "description": "Red feedback card about lasting non-disclosure duties, with the next question starting below.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -390,6 +454,8 @@
     {
       "id": "r8ba4z02",
       "file": "Screen Shot 2021-12-16 at 9.39.19 PM.png",
+      "title": "Quiz scenario about advisory retainer offer",
+      "description": "Long scenario question with two answer buttons, the first hovered, and module two marked in the dot rail.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -402,6 +468,8 @@
     {
       "id": "vpaffvq0",
       "file": "Screen Shot 2021-12-16 at 9.39.24 PM.png",
+      "title": "Incorrect answer on discussing confidential matters",
+      "description": "Question on whether confidential information can ever be shared, with a short red feedback card and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -413,6 +481,8 @@
     {
       "id": "txrnkxqb",
       "file": "Screen Shot 2021-12-16 at 9.39.28 PM.png",
+      "title": "Conflicts of interest training module",
+      "description": "Third module reading card listing conflict situations with a contact link, followed by the first question.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -423,6 +493,8 @@
     {
       "id": "z7x87w9d",
       "file": "Screen Shot 2021-12-16 at 9.39.33 PM.png",
+      "title": "Long-answer quiz on software product views",
+      "description": "Question with three tall answer buttons containing full sentences, the middle one hovered.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -433,6 +505,8 @@
     {
       "id": "z16y3nmc",
       "file": "Screen Shot 2021-12-16 at 9.39.38 PM.png",
+      "title": "Quiz with numbered documents and four options",
+      "description": "Question listing five agreement and handbook types, answered with four lettered combinations stacked below.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -444,6 +518,8 @@
     {
       "id": "3mqhsw56",
       "file": "Screen Shot 2021-12-16 at 9.39.44 PM.png",
+      "title": "Quiz question on eligibility after job change",
+      "description": "Yes, No or It depends question about consulting eligibility after moving companies, third option hovered.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -456,6 +532,8 @@
     {
       "id": "pf7d1byg",
       "file": "Screen Shot 2021-12-16 at 9.39.51 PM.png",
+      "title": "Quiz question about pending acquisition or listing",
+      "description": "Two-option scenario on consulting while the employer is being acquired or going public.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -466,6 +544,8 @@
     {
       "id": "4wmjn5ts",
       "file": "Screen Shot 2021-12-16 at 9.39.57 PM.png",
+      "title": "Quiz question on mid-call conflict",
+      "description": "Asks what to do when a consultation drifts toward a conflict of interest, with decline or answer buttons.",
       "tags": [
         "Action Option",
         "Button",
@@ -476,6 +556,8 @@
     {
       "id": "8schb1yz",
       "file": "Screen Shot 2021-12-16 at 9.40.03 PM.png",
+      "title": "Quiz question on competitor consultation request",
+      "description": "Yes or No question about advising a direct competitor, shown under the previous red feedback card.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -487,6 +569,8 @@
     {
       "id": "vz28xt27",
       "file": "Screen Shot 2021-12-16 at 9.40.10 PM.png",
+      "title": "Incorrect answer about advising a competitor",
+      "description": "Red feedback card stating this is a conflict of interest and the request should be refused, with Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -499,6 +583,8 @@
     {
       "id": "0ss9jtj8",
       "file": "Screen Shot 2021-12-16 at 9.40.18 PM.png",
+      "title": "Anti-bribery and corruption training module",
+      "description": "Fourth module reading card on gifts and government officials above a long scenario question.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -512,6 +598,8 @@
     {
       "id": "4ktjwpk6",
       "file": "Screen Shot 2021-12-16 at 9.40.27 PM.png",
+      "title": "Quiz scenario on gifts for policy information",
+      "description": "Long telecom policy scenario with Yes and No buttons, No hovered, over the skyline.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -524,6 +612,8 @@
     {
       "id": "yeh4zbsf",
       "file": "Screen Shot 2021-12-16 at 9.40.34 PM.png",
+      "title": "Profession selection tile grid in tutorial",
+      "description": "Fifth module asks which regulated profession applies, as a two-column grid of answer tiles with a full-width none option.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -536,6 +626,8 @@
     {
       "id": "hy6p17yy",
       "file": "Screen Shot 2021-12-16 at 9.40.42 PM.png",
+      "title": "Profession-specific restriction confirmation card",
+      "description": "Chosen profession expands into a purple card warning against giving investment advice, with a Done button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -549,6 +641,8 @@
     {
       "id": "zgdc0j92",
       "file": "Screen Shot 2021-12-16 at 9.40.49 PM.png",
+      "title": "Supplemental member terms agreement page",
+      "description": "Long legal text with language selector and a sticky footer holding contact link and a disabled agree button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -559,6 +653,8 @@
     {
       "id": "1517g8h7",
       "file": "Screen Shot 2021-12-16 at 9.40.58 PM.png",
+      "title": "Tutorial completion screen with profile button",
+      "description": "You're all set message centred on the skyline background with a Go to my profile button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -570,6 +666,8 @@
     {
       "id": "qgshsks2",
       "file": "Screen Shot 2021-12-16 at 9.41.09 PM.png",
+      "title": "Expert knowledge profile header and summary",
+      "description": "Portal profile with avatar initial, view and call counts, a summary card with contact details and editable sections.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -584,6 +682,8 @@
     {
       "id": "v4483ags",
       "file": "Screen Shot 2021-12-16 at 9.41.16 PM.png",
+      "title": "Profile sections for expertise, topics, work history",
+      "description": "Scrolled profile with sticky identity bar and cards for business expertise, topic tags and employment, each with add or edit links.",
       "tags": [
         "My Account & Profile",
         "Text Field",
@@ -598,6 +698,8 @@
     {
       "id": "vbwc84cs",
       "file": "Screen Shot 2021-12-16 at 9.41.27 PM.png",
+      "title": "Unanswered questions list table",
+      "description": "Q&A page sorted by most recent, with rows of status pills, question titles and View Question links.",
       "tags": [
         "Browse & Discover",
         "Table",
@@ -612,6 +714,8 @@
     {
       "id": "rym5jr90",
       "file": "Screen Shot 2021-12-16 at 9.41.39 PM.png",
+      "title": "Question detail with submit answer prompt",
+      "description": "Single question card with topic tag, followed by an invitation to answer and a Submit an answer button.",
       "tags": [
         "Quiz",
         "Button",
@@ -622,6 +726,8 @@
     {
       "id": "mr4pw6ta",
       "file": "Screen Shot 2021-12-16 at 9.42.10 PM.png",
+      "title": "Circles dropdown showing compliance status",
+      "description": "Navigation popover over the question list with terms renewal, completed tutorial and incomplete payment setup rows.",
       "tags": [
         "Home",
         "Dropdown Menu",
@@ -634,6 +740,8 @@
     {
       "id": "wwm5temh",
       "file": "Screen Shot 2021-12-16 at 9.42.19 PM.png",
+      "title": "Payment provider redirect setup page",
+      "description": "Card announcing a redirect to a payout partner with a proceed button and account help, beside a benefits panel.",
       "tags": [
         "Signup",
         "Button",
@@ -644,6 +752,8 @@
     {
       "id": "bywzvm2e",
       "file": "Screen Shot 2021-12-16 at 9.42.26 PM.png",
+      "title": "Change email address modal with validation",
+      "description": "Dialog over the dimmed question list with locked current email, invalid new email warning, disabled Update and Cancel.",
       "tags": [
         "Account Setup",
         "Text Field",

@@ -13,6 +13,8 @@
     {
       "id": "gscyg2qb",
       "file": "Scout-2.png",
+      "title": "Browser extension panel on a social profile",
+      "description": "Sales sidebar over a greyed skeleton of a profile page, showing a contact record, account fields, activity and Run Play.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -27,6 +29,8 @@
     {
       "id": "wps3nybn",
       "file": "Scout-4.png",
+      "title": "Extension email history panel beside inbox",
+      "description": "Sidebar listing recent account email threads with search and Run Play, over a placeholder mail inbox.",
       "tags": [
         "Emails & Messages",
         "Avatar",
@@ -41,6 +45,8 @@
     {
       "id": "6w592e1g",
       "file": "abm-quick-cards-screenshot.png",
+      "title": "Account dashboard with question quick cards",
+      "description": "Dashboard with section nav, cards grouped under engagement questions and highlight profiles of people with recent activity.",
       "tags": [
         "Dashboard",
         "Card",
@@ -55,6 +61,8 @@
     {
       "id": "zgyffz7h",
       "file": "actions-screenshot-april-2019-1.png",
+      "title": "Bulk actions drawer for selected accounts",
+      "description": "Engagement heatmap and checked account rows with a right panel listing play, list, partner and CRM actions.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -68,6 +76,8 @@
     {
       "id": "1xd3nqph",
       "file": "actions-screenshot-april-2019.png",
+      "title": "Weekly digest report email",
+      "description": "Inbox view of a branded digest with a summary banner and a table of newly qualified accounts and engagement minutes.",
       "tags": [
         "Emails & Messages",
         "Avatar",
@@ -81,6 +91,8 @@
     {
       "id": "w8q8wjj8",
       "file": "bg-abm-scorecard-account-journey-flat.png",
+      "title": "Account journey funnel by tier",
+      "description": "Three side-by-side horizontal bar funnels for account tiers above a funnel history table.",
       "tags": [
         "Dashboard",
         "Table",
@@ -93,6 +105,8 @@
     {
       "id": "jmfqht3g",
       "file": "engage-abm-analytics.png",
+      "title": "People heatmap by department and seniority",
+      "description": "Blue matrix of people counts by department and role with preset controls, above a contacts table.",
       "tags": [
         "Dashboard",
         "Table",
@@ -106,6 +120,8 @@
     {
       "id": "k303xh30",
       "file": "engage-engagement-minutes.png",
+      "title": "Engagement minute trend with heatmap",
+      "description": "Weekly area chart above a green department by role heatmap with row and column selectors.",
       "tags": [
         "Dashboard",
         "Table",
@@ -120,6 +136,8 @@
     {
       "id": "wwma2tx8",
       "file": "laptop_mockup-abm-engagement-product-buying-group.png",
+      "title": "Stacked engagement chart with hover breakdown",
+      "description": "Laptop mockup showing a grouped area chart with a week tooltip totalling categories, over a heatmap.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -133,6 +151,8 @@
     {
       "id": "s8qg03y7",
       "file": "screen-engage-most-engaged_tn.png",
+      "title": "Most engaged accounts sparkline list",
+      "description": "Two columns of blurred account names with weekly bar sparklines and minute badges, followed by a heatmap.",
       "tags": [
         "Dashboard",
         "Table",
@@ -144,6 +164,8 @@
     {
       "id": "xtf087jv",
       "file": "screen-engage-mqa-funnel_tn.png",
+      "title": "Qualified accounts report with funnel",
+      "description": "Stacked cards with a weekly bar chart, an inverted status funnel and a selectable accounts table.",
       "tags": [
         "Dashboard",
         "Table",
@@ -157,6 +179,8 @@
     {
       "id": "657tz79h",
       "file": "screen-engage-mqa-rules_tn.png",
+      "title": "Account qualification rules configuration",
+      "description": "Form with mode and exclusion selects and a table pairing account lists with rule definitions, match any and add buttons.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -169,6 +193,8 @@
     {
       "id": "p18y3gmz",
       "file": "screen-foundation-integrations.png",
+      "title": "Create data source integration picker",
+      "description": "Modal over dimmed settings with coloured tiles for CRM and marketing automation connectors.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -182,6 +208,8 @@
     {
       "id": "gzadvdbh",
       "file": "screen-foundation-l2a_tn.png",
+      "title": "Matched leads panel on a CRM record",
+      "description": "Faded account fields beside highlighted cards listing matched leads and contacts with titles and View All.",
       "tags": [
         "Home",
         "Card",
@@ -196,6 +224,8 @@
     {
       "id": "xgks9nj5",
       "file": "selectors-screenshot-april-2019-1.png",
+      "title": "List builder with stacked filter conditions",
+      "description": "Selector tab with numbered AND rules and a nested campaign condition, saved filters and fields on the right.",
       "tags": [
         "Filter & Sort",
         "Accordion",

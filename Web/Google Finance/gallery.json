@@ -15,6 +15,8 @@
     {
       "id": "eg5nkxq4",
       "file": "Screen Shot 2021-05-13 at 1.31.03 PM.png",
+      "title": "Market overview with watchlist movers",
+      "description": "Market index chips, a big search pill, a table of top movers, news list and an earnings calendar card.",
       "tags": [
         "Home",
         "Card",
@@ -29,6 +31,8 @@
     {
       "id": "59bd50xx",
       "file": "Screen Shot 2021-05-13 at 1.31.06 PM.png",
+      "title": "Navigation drawer with watchlists and active stocks",
+      "description": "Left drawer listing home, watchlists and most active tickers with changes, slid over the market overview page.",
       "tags": [
         "Dashboard",
         "Card",
@@ -43,6 +47,8 @@
     {
       "id": "506hd9w0",
       "file": "Screen Shot 2021-05-13 at 1.40.07 PM.png",
+      "title": "Stock detail page with intraday chart",
+      "description": "Quote header with tags and Follow, a green price chart with range tabs, compare chips, news and key stats.",
       "tags": [
         "Dashboard",
         "Card",
@@ -57,6 +63,8 @@
     {
       "id": "vwdg6a7s",
       "file": "Screen Shot 2021-05-13 at 1.40.12 PM.png",
+      "title": "Stock news list with key stats",
+      "description": "Scrolled quote page with headlines and thumbnails on the left, statistics and an about card on the right.",
       "tags": [
         "News Feed",
         "Card",
@@ -71,6 +79,8 @@
     {
       "id": "2k2rvaxx",
       "file": "Screen Shot 2021-05-13 at 1.40.18 PM.png",
+      "title": "Quarterly financial performance chart and table",
+      "description": "Revenue and net income bars by quarter above a year-over-year table and a related stocks carousel.",
       "tags": [
         "Dashboard",
         "Card",
@@ -84,6 +94,8 @@
     {
       "id": "geaj86v9",
       "file": "Screen Shot 2021-05-13 at 1.40.44 PM.png",
+      "title": "Added to watchlist confirmation popover",
+      "description": "Quote page where the button reads Following and a small added to watchlist message drops below it.",
       "tags": [
         "Dashboard",
         "Card",
@@ -98,6 +110,8 @@
     {
       "id": "y80ps3n3",
       "file": "Screen Shot 2021-05-13 at 1.40.49 PM.png",
+      "title": "Watchlist selection menu under Following",
+      "description": "Dropdown from the Following button with a checked watchlist and a New watchlist option over the chart.",
       "tags": [
         "Dashboard",
         "Button",

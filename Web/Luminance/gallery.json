@@ -14,6 +14,8 @@
     {
       "id": "8z36wthf",
       "file": "Rectangle-1.png",
+      "title": "Clause analysis comparing similar provisions",
+      "description": "Low-resolution contract review overlay with the highlighted clause at left, scored similar provisions with compare buttons, and a review checklist sidebar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -27,6 +29,8 @@
     {
       "id": "5kce7jdp",
       "file": "Rectangle-2.png",
+      "title": "Create clause tags dialog",
+      "description": "Close-up dialog with a tag name chip, the selected warranty paragraph, unchecked similar paragraph suggestions and a bulk create tags button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -40,6 +44,8 @@
     {
       "id": "mjytppgg",
       "file": "Rectangle-3.png",
+      "title": "Document analytics dashboard with world map",
+      "description": "Small blurred dashboard with a large document count, type bar, regional map, language donut, anomaly dot matrix, clause bars and a cluster scatter.",
       "tags": [
         "Dashboard",
         "Card",
@@ -54,6 +60,8 @@
     {
       "id": "yyj8w24e",
       "file": "Rectangle-4.png",
+      "title": "Cropped regional activity bubble map",
+      "description": "Enlarged, blurry crop of a dashboard widget plotting blue bubbles of different sizes on a grey world map.",
       "tags": [
         "Dashboard",
         "Map Pin",
@@ -66,6 +74,8 @@
     {
       "id": "yhrcgjz6",
       "file": "Rectangle-5.png",
+      "title": "Blurred anomaly dot matrix crop",
+      "description": "Enlarged, soft crop of an anomalies widget with clause and date anomaly rows and yellow to orange dots sized by amount.",
       "tags": [
         "Browse & Discover",
         "Badge",
@@ -78,6 +88,8 @@
     {
       "id": "r4jkzh2q",
       "file": "Rectangle-6.png",
+      "title": "Anomalies widget with three rows",
+      "description": "Close-up of an anomaly dot matrix showing wording, missing clause and unusual period rows with orange and red circles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -90,6 +102,8 @@
     {
       "id": "kn119p4n",
       "file": "Rectangle-7.png",
+      "title": "Confidentiality clause review with starred provision",
+      "description": "Clause analysis panel with green and red highlighted wording, similarity percentage circles, compare buttons and a protection review checklist.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -104,6 +118,8 @@
     {
       "id": "tvabkny4",
       "file": "Rectangle-8.png",
+      "title": "Bulk clause tagging suggestion popup",
+      "description": "Enlarged tagging popup with a ticked warranty clause, paragraph suggestions with a dismiss link and a blue create button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -117,6 +133,8 @@
     {
       "id": "hbf923xa",
       "file": "Rectangle.png",
+      "title": "Contract portfolio visualisation overview",
+      "description": "Blurred grid of charts with an action rail: document total, type stack, activity map, language donut, anomalies, clause ranking and spatial clusters.",
       "tags": [
         "Dashboard",
         "Progress Indicator",
@@ -131,6 +149,8 @@
     {
       "id": "shk09vy8",
       "file": "ai-driven-negotiation.png",
+      "title": "Word processor add-in flagging contract clauses",
+      "description": "Agreement with green, yellow and red highlighted text beside a review sidebar counting unacceptable, non-standard, acceptable and missing clauses.",
       "tags": [
         "Home",
         "Text Field",
@@ -143,6 +163,8 @@
     {
       "id": "24sb4h3g",
       "file": "automated-compliance.png",
+      "title": "Framed clause comparison promo shot",
+      "description": "Marketing framing of a full contract clause analysis screen: source clause at left, similar provisions with scores and a review panel at right.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -157,6 +179,8 @@
     {
       "id": "kvmxnyks",
       "file": "autopilot.png",
+      "title": "Auto-amended contract sent notification callout",
+      "description": "Highlighted agreement in a word processor with an enlarged callout saying the amended contract was sent to the counterparty for review.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -171,6 +195,8 @@
     {
       "id": "xt85tyh6",
       "file": "bespoke-concepts.png",
+      "title": "Clause tag modal over searched contract",
+      "description": "Dimmed document viewer with keyword search hits in a right panel and a modal tagging liability paragraphs with similar suggestions.",
       "tags": [
         "Code Editor",
         "Button",
@@ -184,6 +210,8 @@
     {
       "id": "b941bpgk",
       "file": "business-wide-automation.png",
+      "title": "Suggested amendments results with accept checkboxes",
+      "description": "Results card with a findings donut and a table of clauses, suggested changes and accept checkboxes, with Go Back and Apply Changes.",
       "tags": [
         "Home",
         "Card",
@@ -198,6 +226,8 @@
     {
       "id": "512csqvf",
       "file": "conceptual-understanding.png",
+      "title": "Highlighted cluster region popup heatmap",
+      "description": "Modal over a dimmed coding view showing an enlarged grid of blue squares with cluster and tagged counts.",
       "tags": [
         "Dashboard",
         "Card",
@@ -209,6 +239,8 @@
     {
       "id": "gdzy1e9z",
       "file": "corporate.png",
+      "title": "Contract insights dashboard with expiry alerts",
+      "description": "Dashboard with team filters and tabs, tiles for contract counts, parties, types, jurisdiction map, clauses, term chart, expiry alerts and time spent.",
       "tags": [
         "Dashboard",
         "Card",
@@ -223,6 +255,8 @@
     {
       "id": "ntetdpy5",
       "file": "diligence.png",
+      "title": "Document analytics with folder breakdown chart",
+      "description": "Full visualisation view with document total, folder bars, type stack, map, language donut, anomalies, clause ranking and cluster scatter.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -237,6 +271,8 @@
     {
       "id": "qcnvrc2k",
       "file": "discovery.png",
+      "title": "Email cluster bubble map with preview",
+      "description": "Large scatter of blue bubbles with a hover card previewing one message, and side charts for page count, dates sent, addresses and upload date.",
       "tags": [
         "Dashboard",
         "Card",
@@ -251,6 +287,8 @@
     {
       "id": "rnczvq0a",
       "file": "early-case-assessment.png",
+      "title": "Email investigation dashboard with sender charts",
+      "description": "Framed discovery dashboard with dark sidebar, document total, upload bars, file format donut and ranked email sender and recipient bars.",
       "tags": [
         "Dashboard",
         "Card",
@@ -265,6 +303,8 @@
     {
       "id": "fh661hv7",
       "file": "legal-grade-chatbot.png",
+      "title": "Ask AI about contract liability provisions",
+      "description": "Word processor add-in chat answering a summary question, enlarged in a callout over the highlighted agreement.",
       "tags": [
         "Home",
         "Text Field",
@@ -279,6 +319,8 @@
     {
       "id": "vw3fve6e",
       "file": "ms-word-Integrated.png",
+      "title": "Contract metadata sidebar in word processor",
+      "description": "Confidentiality agreement with one definition selected and an add-in panel listing contract type, file info, clause counts and other extracted fields.",
       "tags": [
         "Home",
         "Text Field",
@@ -293,6 +335,8 @@
     {
       "id": "ddfk2h8b",
       "file": "pii-detection.png",
+      "title": "Litigation report with hyperlinked source references",
+      "description": "Word processor draft report with yellow highlighted citations and a link tooltip over one of them.",
       "tags": [
         "Home",
         "Text Field",
@@ -307,6 +351,8 @@
     {
       "id": "6gnkk50h",
       "file": "repository.png",
+      "title": "Framed contract overview tiles for negotiations",
+      "description": "Marketing framing of the insights dashboard with division pills, contract totals, party bars, type list, map, clause counts and alerts.",
       "tags": [
         "Dashboard",
         "Card",
@@ -321,6 +367,8 @@
     {
       "id": "1x1dkdrs",
       "file": "technology-assisted-review.png",
+      "title": "Relevance coding histogram with cluster grid",
+      "description": "Machine coding view with a red and green relevance distribution chart, label legend, task details and a small cluster heatmap.",
       "tags": [
         "Dashboard",
         "Table",
@@ -335,6 +383,8 @@
     {
       "id": "y1e2sjkz",
       "file": "workflow-editor.png",
+      "title": "Contract approval workflow node editor",
+      "description": "Workflow editor with condition and action panel at left and a flow canvas branching from a review node into coloured status cards.",
       "tags": [
         "Canvas",
         "Card",
@@ -348,6 +398,8 @@
     {
       "id": "dyh2mcnf",
       "file": "workflow-tool.png",
+      "title": "Allocate to task modal with sync dropdown",
+      "description": "Dialog over a dimmed filtered dashboard naming a review task, with reviewer and condition columns and an open sync mode dropdown.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",

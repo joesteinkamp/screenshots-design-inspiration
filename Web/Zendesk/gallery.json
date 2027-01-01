@@ -13,6 +13,8 @@
     {
       "id": "bays655f",
       "file": "2b4c5987-559d-439b-ab66-d2bb476a368e.png",
+      "title": "Return ticket with customer order panel",
+      "description": "Agent ticket workspace with properties column, reply composer, side conversations and a right panel of purchase, loyalty and voucher data.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -27,6 +29,8 @@
     {
       "id": "zj8xyfws",
       "file": "a1f280f2-059b-48c4-8840-1b28f13d6d5c (1).png",
+      "title": "Ticket views list with hover preview",
+      "description": "Returns queue with view sidebar, ticket table and a popover previewing a pending ticket's latest comment.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -41,6 +45,8 @@
     {
       "id": "ywfce04d",
       "file": "a1f280f2-059b-48c4-8840-1b28f13d6d5c.png",
+      "title": "Returns queue with pending ticket popover",
+      "description": "Full-width ticket list view with saved views and counts, play button and a hovered row preview card.",
       "tags": [
         "Dashboard",
         "Accordion",
@@ -55,6 +61,8 @@
     {
       "id": "tw6x1dgn",
       "file": "sell_support_assign_suggested.png",
+      "title": "Chat ticket with sales assign dropdown",
+      "description": "Chat conversation beside a sales app panel whose Assign to search is open with suggested and distribution options.",
       "tags": [
         "Chat Detail",
         "Dropdown Menu",
@@ -68,6 +76,8 @@
     {
       "id": "sy0heyfg",
       "file": "sell_support_send_note_to_sales_support.png",
+      "title": "Chat ticket with new lead panel",
+      "description": "Conversation with an internal lead-created note, reply editor and a side card of lead details with Send note to sales.",
       "tags": [
         "Home",
         "Accordion",
@@ -82,6 +92,8 @@
     {
       "id": "s7zj9eys",
       "file": "support-screenshot-2x.png",
+      "title": "Order status ticket with bot suggestions",
+      "description": "Ticket thread with suggested help articles and an agent reply, beside customer contact details and interaction history.",
       "tags": [
         "Chat Bot",
         "Button",
@@ -96,6 +108,8 @@
     {
       "id": "t4v6yfpv",
       "file": "uc_social_message_full3A.png",
+      "title": "WhatsApp conversation ticket with timeline",
+      "description": "Messaging ticket with new messages divider, WhatsApp composer and a right column of customer profile and interaction timeline.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -110,6 +124,8 @@
     {
       "id": "fq28nrnw",
       "file": "zendesk CTI cloudtalk.png",
+      "title": "Agent dashboard with phone dialer open",
+      "description": "Home dashboard of ticket stats and attention list with a CloudTalk calling widget keypad floating at right.",
       "tags": [
         "Dashboard",
         "Button",

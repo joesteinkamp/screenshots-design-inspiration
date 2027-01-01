@@ -14,6 +14,8 @@
     {
       "id": "8fatdkth",
       "file": "10_Navigation-color-change.png",
+      "title": "Dark to light inbox redesign comparison",
+      "description": "Two shared inbox layouts joined by an arrow, the older one with a dark navigation column and the newer one fully light.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -28,6 +30,8 @@
     {
       "id": "2ny4x1ac",
       "file": "1_Inbox-before-and-after.png",
+      "title": "Labelled before and after inbox redesign",
+      "description": "Handwritten Before and After labels over two inbox screenshots, a purple top-bar layout and a pale sidebar layout.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -42,6 +46,8 @@
     {
       "id": "da2trfzf",
       "file": "2_Inbox-beta-designs.png",
+      "title": "Four inbox design iterations in a grid",
+      "description": "Two-by-two set of help desk inbox variants, three with a purple top tab bar and one with a dark side column.",
       "tags": [
         "Chat Detail",
         "User / Group Profile",
@@ -57,6 +63,8 @@
     {
       "id": "r3ckfmcp",
       "file": "3_Inbox-workflow.png",
+      "title": "Shared inbox with dark sidebar and notes",
+      "description": "Four-column help desk view with dark inbox navigation, conversation list, chat thread with a yellow internal note and a customer detail panel.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -71,6 +79,8 @@
     {
       "id": "5dxqnw6q",
       "file": "4_Inbox-new-look.png",
+      "title": "Light inbox with patterned conversation background",
+      "description": "Four-column inbox with a pale sidebar, doodle-textured chat area, reply and note tabs and collapsible customer details.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -85,6 +95,8 @@
     {
       "id": "p4ysyqb9",
       "file": "5_side-by-side-change.png",
+      "title": "Purple inbox to light redesign with arrow",
+      "description": "Small side-by-side of a purple top-navigation inbox and its light multi-column successor, connected by an arrow.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -99,6 +111,8 @@
     {
       "id": "wez4w4gb",
       "file": "5c09905dc083d9a86cf8fec0_Intercom - Step 1-p-1080.png",
+      "title": "Marketing homepage with email capture hero",
+      "description": "Announcement bar, headline and email field with Get Started beside a colorful hand-drawn illustration, and a customer logo row.",
       "tags": [
         "Home",
         "Illustration",
@@ -113,6 +127,8 @@
     {
       "id": "appfkmwn",
       "file": "5c0990621835a87f6e5d4624_Intercom - Step 2-p-1080.png",
+      "title": "Three-tier plan picker with category tabs",
+      "description": "First step of trial signup with goal tabs and three pricing columns, the middle one highlighted, each listing features.",
       "tags": [
         "Pricing",
         "Button",
@@ -126,6 +142,8 @@
     {
       "id": "251je06q",
       "file": "5c0990651835a840655d4628_Intercom - Step 3-p-1080.png",
+      "title": "Account creation step with trial summary",
+      "description": "Step 2 of a four-step header with Google registration and form fields on the left and a trial summary and testimonial sidebar.",
       "tags": [
         "Signup",
         "Button",
@@ -139,6 +157,8 @@
     {
       "id": "znea3snc",
       "file": "5c099067a4a5b04d6a12223c_Intercom - Step 4-p-1080.png",
+      "title": "Trial add-on upsell with summary sidebar",
+      "description": "Add-ons step listing bot products with icons, checklists and Add to trial buttons, a Continue button and running totals.",
       "tags": [
         "Signup",
         "Button",
@@ -149,6 +169,8 @@
     {
       "id": "fg33h6mh",
       "file": "5c09906e88bb06695ee5c219_Intercom - Step 5-p-1080.png",
+      "title": "Free trial payment step with order summary",
+      "description": "Card and country fields with a green start button and reassurance checks, beside totals that include one removable add-on.",
       "tags": [
         "Signup",
         "Button",
@@ -160,6 +182,8 @@
     {
       "id": "vqhg6hw8",
       "file": "5c0990756a418182b94ae1fb_Intercom - Step 6-p-1080.png",
+      "title": "Welcome modal listing subscribed products",
+      "description": "Dialog over the dimmed start guide describing three products with icons next to a celebratory illustration and a ready button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -173,6 +197,8 @@
     {
       "id": "ah6defe9",
       "file": "All-the-context-you-need.-.png",
+      "title": "Support conversation with ticket history panel",
+      "description": "Inbox with conversation list, refund chat thread, reply composer and a right panel of past tickets, lead notes and qualification.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -187,6 +213,8 @@
     {
       "id": "e55ta6ww",
       "file": "Intercom-App-Store-launch.png",
+      "title": "App store directory with integration cards",
+      "description": "Public integrations page with illustration and search, a category menu and rows of popular and new app cards.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -201,6 +229,8 @@
     {
       "id": "04tm0ca5",
       "file": "Intercom-messages.png",
+      "title": "Automated messages table with engagement rates",
+      "description": "List of live auto messages with audience rules, sender avatars and sent, opened, clicked and replied columns.",
       "tags": [
         "Dashboard",
         "Table",
@@ -215,6 +245,8 @@
     {
       "id": "dabpt06c",
       "file": "IntercomDeveloperHubAuthentication.png",
+      "title": "Developer app authentication and permissions",
+      "description": "Developer hub settings with side menu, access token and OAuth sections and a two-column checklist of granted permissions.",
       "tags": [
         "Settings & Preferences",
         "Accordion",
@@ -229,6 +261,8 @@
     {
       "id": "w222y0w4",
       "file": "c2572231-4bf3-601f-aab1-3e66d61539c0.png",
+      "title": "Users table with attribute filters",
+      "description": "People view with blue segment tabs, attribute filter sidebar, bulk message and tag actions and a dense table of 581 users.",
       "tags": [
         "Dashboard",
         "Table",
