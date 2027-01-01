@@ -5,7 +5,14 @@ const l = images.length;
 
 for(var i = 0; i < l; i++) {
   images[i].addEventListener("click", function(e) {
-    if (e.target.tagName === 'A' || e.target.closest('a')) return;
+    // The caption's title opens the example like the rest of the tile: on a wide
+    // tile it sits right under the pointer, and it is the keyboard's way in.
+    // Other links, and opening in a new tab, keep their own meaning.
+    const link = e.target.closest('a');
+    if (link) {
+      if (!link.matches('.shot-link') || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+    }
     // A video showing its own controls (reduced motion) is being operated, not opened.
     if (e.target.tagName === 'VIDEO' && e.target.controls) return;
 

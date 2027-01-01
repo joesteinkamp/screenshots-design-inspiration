@@ -214,6 +214,8 @@ document.addEventListener('DOMContentLoaded', function () {
         list-style: none;
         padding: 0;
         display: grid;
+        /* Without the 0 a long URL widens the page on phones instead of truncating. */
+        grid-template-columns: minmax(0, 1fr);
         gap: 16px;
     }
 

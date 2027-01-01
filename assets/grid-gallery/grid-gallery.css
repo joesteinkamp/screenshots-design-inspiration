@@ -95,6 +95,7 @@
 .gg-caption {
   flex: 1;
   min-width: 0;
+  max-width: 48rem;
   max-height: 30vh;
   overflow: auto;
   padding: var(--spacing-sm);

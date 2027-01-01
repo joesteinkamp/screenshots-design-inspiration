@@ -92,7 +92,7 @@
                         {% if shot.id or shot.title or shot.description or shot.tags.size > 0 %}
                         <div class="shot-info">
                             {% if shot.id %}
-                            <a class="shot-link" href="#{{ shot.id }}">{% if shot.title %}<span class="shot-name">{{ shot.title | escape }}</span><span class="visually-hidden">, link to this example</span>{% else %}Link to this example<span class="visually-hidden"> {{ shot.id }}</span>{% endif %}</a>
+                            <a class="shot-link" href="#{{ shot.id }}">{% if shot.title %}<span class="shot-name">{{ shot.title | escape }}</span><span class="visually-hidden">, open this example</span>{% else %}Open this example<span class="visually-hidden"> {{ shot.id }}</span>{% endif %}</a>
                             {% elsif shot.title %}
                             <span class="shot-title">{{ shot.title | escape }}</span>
                             {% endif %}
