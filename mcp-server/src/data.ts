@@ -1,89 +1,159 @@
-import { Product, ProductsIndex } from "./types.js";
+import type {
+  Library,
+  LibraryJson,
+  Product,
+  ProductsJson,
+  Screenshot,
+} from "./types.js";
 
-const DEFAULT_BASE_URL =
-  "https://screenshots.designknowledgebase.com";
-const INDEX_PATH = "/api/products.json";
+const DEFAULT_BASE_URL = "https://screenshots.designknowledgebase.com";
+const LIBRARY_PATH = "/api/library.json";
+const PRODUCTS_PATH = "/api/products.json";
 
-let cachedIndex: ProductsIndex | null = null;
-let cachedAt = 0;
 const CACHE_TTL_MS = 60 * 60 * 1000; // 1 hour
+const INDEX_TIMEOUT_MS = 30_000;
+const IMAGE_TIMEOUT_MS = 20_000;
+
+/** SCREENSHOTS_TIMEOUT_MS, when set, replaces both fetch timeouts. */
+function timeoutMs(fallback: number): number {
+  const override = Number(process.env.SCREENSHOTS_TIMEOUT_MS);
+  return Number.isInteger(override) && override > 0 ? override : fallback;
+}
+
+let cached: { library: Promise<Library>; at: number } | null = null;
 
 function getBaseUrl(): string {
-  return process.env.SCREENSHOTS_BASE_URL || DEFAULT_BASE_URL;
+  return (process.env.SCREENSHOTS_BASE_URL || DEFAULT_BASE_URL).replace(/\/+$/, "");
 }
 
-export async function fetchIndex(): Promise<ProductsIndex> {
+export function fetchLibrary(): Promise<Library> {
   const now = Date.now();
-  if (cachedIndex && now - cachedAt < CACHE_TTL_MS) {
-    return cachedIndex;
+  if (cached && now - cached.at < CACHE_TTL_MS) {
+    return cached.library;
   }
 
-  const baseUrl = getBaseUrl();
-  const url = `${baseUrl}${INDEX_PATH}`;
-  const res = await fetch(url);
-  if (!res.ok) {
-    throw new Error(`Failed to fetch products index: ${res.status} ${res.statusText} from ${url}`);
-  }
-
-  const index = (await res.json()) as ProductsIndex;
-  // The Jekyll generator derives base_url from site.config url/baseurl, which
-  // are unset in this repo — so the published index ships with base_url: "".
-  // Fall back to the host we fetched the index from so image and gallery URLs
-  // are absolute and fetchable.
-  if (!index.base_url || !/^https?:\/\//i.test(index.base_url)) {
-    index.base_url = baseUrl;
-  }
-  cachedIndex = index;
-  cachedAt = now;
-  return cachedIndex;
+  const entry = { library: loadLibrary(getBaseUrl()), at: now };
+  cached = entry;
+  // A failed load must not be served for the next hour.
+  entry.library.catch(() => {
+    if (cached === entry) cached = null;
+  });
+  return entry.library;
 }
 
-export function buildTagIndex(products: Product[]): Map<string, Product[]> {
-  const tagIndex = new Map<string, Product[]>();
-  for (const product of products) {
-    for (const tag of product.tags) {
-      const key = tag.toLowerCase();
-      if (!tagIndex.has(key)) {
-        tagIndex.set(key, []);
-      }
-      tagIndex.get(key)!.push(product);
-    }
+/** Returns null on 404. Every other failure throws. */
+async function fetchJson<T>(url: string): Promise<T | null> {
+  try {
+    const res = await fetch(url, { signal: AbortSignal.timeout(timeoutMs(INDEX_TIMEOUT_MS)) });
+    if (res.status === 404) return null;
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+    return (await res.json()) as T;
+  } catch (err) {
+    throw new Error(`Failed to fetch ${url}: ${err instanceof Error ? err.message : String(err)}`);
   }
-  return tagIndex;
 }
 
-export interface ScreenshotMatch {
-  product: Product;
-  image: string;
-  tags: string[];
+async function loadLibrary(host: string): Promise<Library> {
+  const library = await fetchJson<LibraryJson>(host + LIBRARY_PATH);
+  if (library) {
+    return buildLibrary("library", library.base_url, host, fromLibraryJson(library));
+  }
+
+  // The site has not published library.json yet.
+  const index = await fetchJson<ProductsJson>(host + PRODUCTS_PATH);
+  if (!index) {
+    throw new Error(`Failed to fetch the screenshot index: ${host}${PRODUCTS_PATH} was not found`);
+  }
+  return buildLibrary("products", index.base_url, host, fromProductsJson(index));
 }
 
-export function buildScreenshotTagIndex(
+const compare = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
+
+function buildLibrary(
+  source: Library["source"],
+  baseUrl: string | undefined,
+  host: string,
   products: Product[]
-): Map<string, ScreenshotMatch[]> {
-  const index = new Map<string, ScreenshotMatch[]>();
+): Library {
+  products.sort(
+    (a, b) =>
+      compare(a.name.toLowerCase(), b.name.toLowerCase()) ||
+      compare(a.platform, b.platform) ||
+      compare(a.path, b.path)
+  );
+
+  const byId: Library["byId"] = new Map();
   for (const product of products) {
-    if (!product.image_tags) continue;
-    for (const [filename, tags] of Object.entries(product.image_tags)) {
-      const imagePath = product.images.find((img) => img.endsWith(`/${filename}`)) || `${product.path}/${filename}`;
-      for (const tag of tags) {
-        const key = tag.toLowerCase();
-        if (!index.has(key)) {
-          index.set(key, []);
-        }
-        index.get(key)!.push({ product, image: imagePath, tags });
-      }
+    product.screenshots.sort((a, b) => compare(a.file, b.file));
+    for (const screenshot of product.screenshots) {
+      if (screenshot.id) byId.set(screenshot.id, { product, screenshot });
     }
   }
-  return index;
+
+  // Jekyll derives base_url from site.config url/baseurl, which can be unset.
+  // Fall back to the host the index came from so every URL is absolute.
+  const base_url =
+    baseUrl && /^https?:\/\//i.test(baseUrl) ? baseUrl.replace(/\/+$/, "") : host;
+
+  return { source, base_url, products, byId };
 }
 
-export function imageUrl(baseUrl: string, imagePath: string): string {
-  // Image paths may contain spaces and special chars — encode each segment
-  const encoded = imagePath
-    .split("/")
-    .map((seg) => encodeURIComponent(seg))
-    .join("/");
+const typeOf = (file: string): Screenshot["type"] => (/\.mp4$/i.test(file) ? "video" : "image");
+
+function fromLibraryJson(json: LibraryJson): Product[] {
+  return json.products.map((p) => ({
+    name: p.name,
+    platform: p.platform,
+    path: p.path,
+    gallery_url: p.gallery_url,
+    category: p.category || undefined,
+    styles: p.styles ?? [],
+    tags: p.tags ?? [],
+    screenshots: (p.screenshots ?? []).map((s) => ({
+      id: s.id,
+      file: s.file,
+      title: s.title,
+      description: s.description,
+      tags: s.tags ?? [],
+      form_factor: s.form_factor,
+      type: s.type ?? typeOf(s.file),
+    })),
+  }));
+}
+
+function fromProductsJson(json: ProductsJson): Product[] {
+  return json.products.map((p) => {
+    const imageTags = p.image_tags ?? {};
+    // `images` stops at 10 and `image_tags` names only tagged files, so the
+    // full set of examples is the union of the two.
+    const files = new Set([
+      ...(p.images ?? []).map((path) => path.slice(path.lastIndexOf("/") + 1)),
+      ...Object.keys(imageTags),
+    ]);
+    const tablet = new Set(p.tablet_images);
+    const foldable = new Set(p.foldable_images);
+
+    return {
+      name: p.name,
+      platform: p.platform,
+      path: p.path,
+      gallery_url: p.gallery_url,
+      styles: [],
+      tags: p.tags ?? [],
+      screenshots: [...files].map((file) => ({
+        file,
+        tags: Object.hasOwn(imageTags, file) ? imageTags[file] : [],
+        form_factor: tablet.has(file) ? "tablet" : foldable.has(file) ? "foldable" : undefined,
+        type: typeOf(file),
+      })),
+    };
+  });
+}
+
+/** Absolute URL for a site-relative path, encoding each segment. */
+export function siteUrl(baseUrl: string, path: string): string {
+  // File and folder names hold spaces, U+202F and other special characters.
+  const encoded = path.replace(/^\/+/, "").split("/").map(encodeURIComponent).join("/");
   return `${baseUrl}/${encoded}`;
 }
 
@@ -91,7 +161,7 @@ export async function fetchImageAsBase64(
   url: string
 ): Promise<{ data: string; mimeType: string } | null> {
   try {
-    const res = await fetch(url);
+    const res = await fetch(url, { signal: AbortSignal.timeout(timeoutMs(IMAGE_TIMEOUT_MS)) });
     if (!res.ok) return null;
 
     const contentType = res.headers.get("content-type") || "image/png";
@@ -102,23 +172,4 @@ export async function fetchImageAsBase64(
   } catch {
     return null;
   }
-}
-
-export function productSummary(product: Product, baseUrl: string) {
-  const summary: Record<string, unknown> = {
-    name: product.name,
-    platform: product.platform,
-    tags: product.tags,
-    image_count: product.image_count,
-    gallery_url: `${baseUrl}${product.gallery_url}`,
-    // Pre-encoded direct URLs for each screenshot — callers should prefer
-    // these over constructing URLs from `gallery_url` + filename, because
-    // filenames may contain non-ASCII whitespace (e.g. U+202F) that requires
-    // specific percent-encoding.
-    download_urls: product.images.map((img) => imageUrl(baseUrl, img)),
-  };
-  if (product.image_tags && Object.keys(product.image_tags).length > 0) {
-    summary.image_tags = product.image_tags;
-  }
-  return summary;
 }

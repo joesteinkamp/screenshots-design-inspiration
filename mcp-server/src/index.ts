@@ -3,11 +3,15 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { registerTools } from "./tools.js";
+import { INSTRUCTIONS } from "./instructions.js";
 
-const server = new McpServer({
-  name: "design-screenshots",
-  version: "1.1.1",
-});
+const server = new McpServer(
+  {
+    name: "design-screenshots",
+    version: "1.1.1",
+  },
+  { instructions: INSTRUCTIONS }
+);
 
 registerTools(server);
 
