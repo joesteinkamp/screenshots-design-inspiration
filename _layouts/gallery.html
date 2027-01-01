@@ -10,7 +10,7 @@
         {% endif %}
 
 
-        <h1>{{ page.gallery-directory }}</h1>
+        <h1>{{ page.gallery-directory | escape }}</h1>
 
         {% comment %}
           This gallery's own platform, taken from the first URL segment rather
@@ -42,70 +42,73 @@
         {% endfor %}
         </ul>
 
-        {% if page.tags != null %}
-            <ul class="tags">
-                {% for tag in page.tags %}
-                    <li>
-                        <a href="https://screenshots.designknowledgebase.com/search/?q={{ tag | downcase | uri_escape }}">
-                            {{ tag }}
-                        </a>
-                    </li>
-                {% endfor %}
-            </ul>
+        {% if page.category or page.styles.size > 0 or page.tags.size > 0 %}
+            <dl class="facets">
+                {% if page.category %}
+                <div>
+                    <dt>Category</dt>
+                    <dd><ul class="tags">
+                        <li><a href="{{ '/search/' | relative_url }}?q={{ page.category | downcase | url_encode }}">{{ page.category | escape }}</a></li>
+                    </ul></dd>
+                </div>
+                {% endif %}
+                {% if page.styles.size > 0 %}
+                <div>
+                    <dt>Style</dt>
+                    <dd><ul class="tags">
+                        {% for style in page.styles %}
+                        <li><a href="{{ '/search/' | relative_url }}?q={{ style | downcase | url_encode }}">{{ style | escape }}</a></li>
+                        {% endfor %}
+                    </ul></dd>
+                </div>
+                {% endif %}
+                {% if page.tags.size > 0 %}
+                <div>
+                    <dt>Tags</dt>
+                    <dd><ul class="tags">
+                        {% for tag in page.tags %}
+                        <li><a href="{{ '/search/' | relative_url }}?q={{ tag | downcase | url_encode }}">{{ tag | escape }}</a></li>
+                        {% endfor %}
+                    </ul></dd>
+                </div>
+                {% endif %}
+            </dl>
         {% endif %}
 
+        {% comment %}
+          Each wrapper's id is its example's permanent id, so #<id> links to it.
+          The wrappers must stay the only children of .gg-box: the lightbox walks
+          between them with next/previousElementSibling.
+        {% endcomment %}
         <div class="gg-container">
             <div class="grid gg-box">
-                {% for image in page.gallery_images %}
-                    {% if image.extname contains 'png' or image.extname contains 'PNG' or image.extname contains 'jpg' or image.extname contains 'JPG' or image.extname contains 'jpeg' or image.extname contains 'JPEG' or image.extname contains 'gif' or image.extname contains 'GIF' %}
-                        {% assign img_tags = "" %}
-                        {% if page.image_tags %}
-                            {% assign img_filename = image.name %}
-                            {% assign found_tags = page.image_tags[img_filename] %}
-                            {% if found_tags %}
-                                {% assign img_tags = found_tags | join: "," %}
+                {% for shot in page.gallery_images %}
+                    <div class="media-wrapper media {{ shot.classes }}"{% if shot.id %} id="{{ shot.id }}"{% endif %}>
+                        {% if shot.type == 'video' %}
+                        <video class="media {{ shot.classes }}" autoplay="autoplay" muted="muted" loop="loop" playsinline="" src="{{ site.baseurl }}{{ shot.src | escape }}" aria-label="{{ shot.alt | escape }}"></video>
+                        {% else %}
+                        <img class="media {{ shot.classes }}" src="{{ site.baseurl }}{{ shot.src | escape }}" alt="{{ shot.alt | escape }}"{% if shot.tags.size > 0 %} data-tags="{{ shot.tags | join: ',' | escape }}"{% endif %} />
+                        {% endif %}
+                        {% if shot.id or shot.title or shot.description or shot.tags.size > 0 %}
+                        <div class="shot-info">
+                            {% if shot.id %}
+                            <a class="shot-link" href="#{{ shot.id }}">{% if shot.title %}{{ shot.title | escape }}<span class="visually-hidden">, link to this example</span>{% else %}Link to this example<span class="visually-hidden"> {{ shot.id }}</span>{% endif %}</a>
+                            {% elsif shot.title %}
+                            <span class="shot-title">{{ shot.title | escape }}</span>
                             {% endif %}
-                        {% endif %}
-                        {% comment %}
-                          The platform class drives both the filter chips above
-                          and the card geometry in style.scss. Derive it from the
-                          image's own first path segment, so a gallery holding
-                          shots from more than one platform still classes each
-                          image correctly.
-                        {% endcomment %}
-                        {% assign img_platform = image.path | remove_first: '/' | split: '/' | first | downcase %}
-                        {% comment %}
-                          Tablet captures sit inside phone galleries, so they'd
-                          otherwise be squeezed into a phone-width column. See
-                          scripts/mark-tablet-screenshots.mjs.
-                        {% endcomment %}
-                        {% assign shape = "" %}
-                        {% if page.tablet_images and page.tablet_images contains image.name %}
-                            {% assign shape = " tablet" %}
-                        {% endif %}
-                        {% comment %}
-                          Unfolded foldable captures are near-square; like
-                          tablets they'd otherwise be squeezed into the phone
-                          column. See scripts/mark-foldable-screenshots.mjs.
-                        {% endcomment %}
-                        {% if page.foldable_images and page.foldable_images contains image.name %}
-                            {% assign shape = " foldable" %}
-                        {% endif %}
-                            <div class="media-wrapper media {{ img_platform }}{{ shape }}">
-                                <img class="media {{ img_platform }}{{ shape }}" src="{{ site.baseurl }}{{ image.path }}" alt="image" {% if img_tags != "" %}data-tags="{{ img_tags }}"{% endif %} />
-                                {% if img_tags != "" %}
-                                <div class="image-tags">
-                                    {% for tag in found_tags %}
-                                    <span class="image-tag">{{ tag }}</span>
-                                    {% endfor %}
-                                </div>
-                                {% endif %}
+                            {% if shot.description %}
+                            <p class="shot-description">{{ shot.description | escape }}</p>
+                            {% endif %}
+                            {% if shot.tags.size > 0 %}
+                            <div class="image-tags">
+                                {% for tag in shot.tags %}
+                                <span class="image-tag">{{ tag | escape }}</span>
+                                {% endfor %}
                             </div>
-                    {% elsif image.extname contains 'mp4' %}
-                        <div class="media-wrapper media web">
-                            <video class="media web" autoplay="autoplay" muted="muted" loop="loop" playsinline="" src="{{ site.baseurl }}{{ image.path }}" alt="video"></video>
+                            {% endif %}
                         </div>
-                    {% endif %}
+                        {% endif %}
+                    </div>
                 {% endfor %}
             </div>
         </div>
@@ -146,6 +149,41 @@
       selector: ".grid",
       darkMode: true
     });
+    </script>
+
+    <script>
+    // Screenshots carry no width/height, so everything above a linked example
+    // grows as it loads and the browser's first jump lands in the wrong place.
+    // Keep re-landing on layout changes until the visitor takes over.
+    // (Marking the example, and showing it past the filters, is CSS :target.)
+    (function () {
+        var following = true;
+
+        function land() {
+            if (!following) return;
+            var el = document.getElementById(location.hash.slice(1));
+            if (el && el.classList.contains('media-wrapper')) {
+                el.scrollIntoView({ block: 'start', behavior: 'auto' });
+            }
+        }
+
+        ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function (type) {
+            window.addEventListener(type, function () { following = false; }, { passive: true, capture: true });
+        });
+        window.addEventListener('hashchange', function () { following = true; land(); });
+        window.addEventListener('load', land);
+        if (window.ResizeObserver) new ResizeObserver(land).observe(document.body);
+        land();
+
+        // Looping video is motion: let reduced-motion visitors start it themselves.
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            Array.prototype.forEach.call(document.querySelectorAll('.grid video'), function (video) {
+                video.removeAttribute('autoplay');
+                video.pause();
+                video.controls = true;
+            });
+        }
+    })();
     </script>
 
 

@@ -1,25 +1,31 @@
 module Jekyll
+  # What the gallery layout draws, one entry per example, so the template only
+  # has to escape and print.
   class GalleryImagesGenerator < Generator
     safe true
     priority :low
 
-    IMAGE_EXTENSIONS = ['.png', '.jpg', '.jpeg', '.gif', '.mp4'].freeze
-
     def generate(site)
-      # Group static files by directory once, so gallery layouts don't
-      # scan ~10k site.static_files for every gallery page.
-      images_by_dir = Hash.new { |h, k| h[k] = [] }
-      site.static_files.each do |file|
-        ext = File.extname(file.name).downcase
-        next unless IMAGE_EXTENSIONS.include?(ext)
-        images_by_dir[File.dirname(file.relative_path)] << file
-      end
-
       site.pages.each do |page|
         next unless page.data['layout'] == 'gallery'
-        dir = "/#{File.dirname(page.path)}"
-        page.data['gallery_images'] = images_by_dir[dir]
+
+        product = Jekyll::Records.find(site, File.dirname(page.relative_path))
+        next unless product
+
+        page.data['gallery_images'] = product.screenshots.map { |shot| view(product, shot) }
       end
+    end
+
+    private
+
+    def view(product, shot)
+      kind = shot.image? ? 'screenshot' : 'screen recording'
+      shot.to_data.merge(
+        'src' => "/#{product.path}/#{shot.file}".gsub(/[%#?]/) { |c| format('%%%02X', c.ord) },
+        # Drives the filter chips and the card geometry in style.scss.
+        'classes' => [product.platform.downcase, shot.form_factor].compact.join(' '),
+        'alt' => shot.title || "#{product.name} #{kind}"
+      )
     end
   end
 end

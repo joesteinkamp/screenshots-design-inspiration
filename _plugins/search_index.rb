@@ -13,6 +13,10 @@ require 'fileutils'
 # Running the same extraction in Ruby once, at generate-time, skips Liquid
 # entirely and lets the browser fetch the resulting JSON asynchronously.
 #
+# Titles, descriptions and screenshot tags ship as one list of distinct words
+# per product. Results never show them and Lunr ignores word order, so repeating
+# them would only grow a file every search visitor downloads.
+#
 # We write the JSON file directly to site.dest in :post_write rather than
 # via PageWithoutAFile because that path renders the file through Liquid,
 # and any `{% ... %}` or `{{ ... }}` snippets that survive the body strip
@@ -63,6 +67,8 @@ module Jekyll
         tags = Array(data['tags']).compact.map { |t| sanitize(t.to_s) }
         gallery_directory = sanitize(data['gallery-directory'].to_s)
 
+        styles = Array(data['styles']).compact.map { |s| sanitize(s.to_s) }
+
         image_tags = []
         raw_image_tags = data['image_tags']
         if raw_image_tags.is_a?(Hash)
@@ -71,6 +77,7 @@ module Jekyll
             values.each { |v| image_tags << sanitize(v.to_s) }
           end
         end
+        image_tags.uniq!
 
         body = ''
         if gallery_directory.empty?
@@ -90,10 +97,20 @@ module Jekyll
           'url' => "#{site_url}#{page.url}",
           'title' => sanitize(data['title'].to_s),
           'gallery-directory' => gallery_directory,
+          'category' => sanitize(data['category'].to_s),
+          'styles' => styles,
           'tags' => tags,
           'image_tags' => image_tags,
+          'captions' => caption_words(data['screenshots']),
           'body' => body,
         }
+      end
+
+      def caption_words(screenshots)
+        words = Array(screenshots).flat_map do |shot|
+          "#{shot['title']} #{shot['description']}".downcase.scan(/[[:alnum:]]+(?:['’-][[:alnum:]]+)*/)
+        end
+        words.uniq.join(' ')
       end
 
       def strip_body(raw)

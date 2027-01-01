@@ -6,6 +6,8 @@ const l = images.length;
 for(var i = 0; i < l; i++) {
   images[i].addEventListener("click", function(e) {
     if (e.target.tagName === 'A' || e.target.closest('a')) return;
+    // A video showing its own controls (reduced motion) is being operated, not opened.
+    if (e.target.tagName === 'VIDEO' && e.target.controls) return;
 
     var currentImg = this;
     const parentItem = currentImg.parentElement, screenItem = document.createElement('div');
@@ -13,103 +15,55 @@ for(var i = 0; i < l; i++) {
     container.prepend(screenItem);
     if (parentItem.hasAttribute('data-theme')) screenItem.setAttribute("data-theme", "dark");
     
-    function getRoute(el) {
-        if (el.tagName === 'IMG' || el.tagName === 'VIDEO') return el.src;
-        const child = el.querySelector('img, video');
-        return child ? child.src : '';
-    }
-
-    var route = getRoute(currentImg);
     root.style.overflow = 'hidden';
     screenItem.innerHTML = '<div class="gg-image"></div><div class="gg-close gg-btn">&times</div><div class="gg-next gg-btn">&rarr;</div><div class="gg-prev gg-btn">&larr;</div>';
     
-    const first = getRoute(images[0]), last = getRoute(images[l-1]);
-    const imgItem = document.querySelector(".gg-image"), prevBtn = document.querySelector(".gg-prev"), nextBtn = document.querySelector(".gg-next"), close = document.querySelector(".gg-close");
-    
-    var fileExt = route.split('.').pop();
+    const imgItem = screenItem.querySelector(".gg-image"), prevBtn = screenItem.querySelector(".gg-prev"), nextBtn = screenItem.querySelector(".gg-next"), close = screenItem.querySelector(".gg-close");
 
-    if (fileExt === "mp4") {
-      imgItem.innerHTML = '<video class="media web" autoplay="autoplay" muted="muted" loop="loop" playsinline="" src="' + route + '"></video>';
-    }
-    else {
-      imgItem.innerHTML = '<img src="' + route + '">';
+    function show(item) {
+      currentImg = item;
+      const media = item.querySelector('img, video') || item;
+      let node;
+      if (media.tagName === 'VIDEO') {
+        node = document.createElement('video');
+        node.className = 'media web';
+        node.muted = node.loop = node.playsInline = true;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) node.controls = true;
+        else node.autoplay = true;
+        node.setAttribute('aria-label', media.getAttribute('aria-label') || '');
+      } else {
+        node = document.createElement('img');
+        node.alt = media.alt;
+      }
+      node.src = media.src;
+      imgItem.replaceChildren(node);
+      prevBtn.hidden = item === images[0];
+      nextBtn.hidden = item === images[l - 1];
     }
 
-    if (l > 1) {
-      if (route == first) {
-        prevBtn.hidden = true;
-        var prevImg = false;
-        var nextImg = currentImg.nextElementSibling;
-      }
-      else if (route == last) {
-        nextBtn.hidden = true;
-        var nextImg = false;
-        var prevImg = currentImg.previousElementSibling;
-      }
-      else {
-        var prevImg = currentImg.previousElementSibling;
-        var nextImg = currentImg.nextElementSibling;
-      }
+    function prev() { if (currentImg.previousElementSibling) show(currentImg.previousElementSibling); }
+    function next() { if (currentImg.nextElementSibling) show(currentImg.nextElementSibling); }
+
+    function onKey(e) {
+      if (e.keyCode == 37 || e.keyCode == 38) prev();
+      if (e.keyCode == 39 || e.keyCode == 40) next();
+      if (e.keyCode == 27 ) hide();
     }
-    else {
-      prevBtn.hidden = true;
-      nextBtn.hidden = true;
+
+    function hide() {
+      root.style.overflow = 'auto';
+      // Or every earlier lightbox keeps answering the arrow keys.
+      root.removeEventListener("keydown", onKey);
+      screenItem.remove();
     }
 
     screenItem.addEventListener("click", function(e) {
       if (e.target == this || e.target == close) hide();
     });
-
-    root.addEventListener("keydown", function(e) {
-      if (e.keyCode == 37 || e.keyCode == 38) prev();
-      if (e.keyCode == 39 || e.keyCode == 40) next();
-      if (e.keyCode == 27 ) hide();
-    });
-
+    root.addEventListener("keydown", onKey);
     prevBtn.addEventListener("click", prev);
     nextBtn.addEventListener("click", next);
-
-    function prev() {
-      prevImg = currentImg.previousElementSibling;
-      var route = getRoute(prevImg);
-      var fileExt = route.split('.').pop();
-
-      if (fileExt === "mp4") {
-        imgItem.innerHTML = '<video class="media web" autoplay="autoplay" muted="muted" loop="loop" playsinline="" src="' + route + '"></video>';
-      }
-      else {
-        imgItem.innerHTML = '<img src="' + route + '">';
-      }
-
-      currentImg = currentImg.previousElementSibling;
-      var mainImg = document.querySelector(".gg-image > .media") || document.querySelector(".gg-image > img");
-      var mainSrc = mainImg.src;
-      nextBtn.hidden = false;
-      prevBtn.hidden = mainSrc === first;
-    };
-
-    function next() {
-      nextImg = currentImg.nextElementSibling;
-      var route = getRoute(nextImg);
-      var fileExt = route.split('.').pop();
-
-      if (fileExt === "mp4") {
-        imgItem.innerHTML = '<video class="media web" autoplay="autoplay" muted="muted" loop="loop" playsinline="" src="' + route + '"></video>';
-      }
-      else {
-        imgItem.innerHTML = '<img src="' + route + '">';
-      }
-      currentImg = currentImg.nextElementSibling;
-      var mainImg = document.querySelector(".gg-image > .media") || document.querySelector(".gg-image > img");
-      var mainSrc = mainImg.src;
-      prevBtn.hidden = false;
-      nextBtn.hidden = mainSrc === last;
-    };
-
-    function hide() {
-      root.style.overflow = 'auto';
-      screenItem.remove();
-    };
+    show(currentImg);
   });
 }
 

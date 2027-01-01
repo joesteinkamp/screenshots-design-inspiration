@@ -7,61 +7,32 @@ permalink: /tags/
 <h1>Tags</h1>
 
 {% comment %}
-=======================
-The following part extracts all the tags from your pages, so that you do not need to manually collect your tags to a place.
-=======================
+  The groups come from _plugins/tag_groups.rb. Every value is from a gallery
+  record, so all of it is escaped.
 {% endcomment %}
-{% assign rawtags = "" %}
-{% for page in site.pages %}
-	{% assign ttags = page.tags | join:'|' | append:'|' %}
-	{% assign rawtags = rawtags | append:ttags %}
-{% endfor %}
-{% assign rawtags = rawtags | split:'|' | sort %}
+<div class="tag-index">
+    <ul class="tags">
+    {% for group in site.data.tag_groups %}
+        <li><a href="#{{ group.id }}">{{ group.label }}</a></li>
+    {% endfor %}
+    </ul>
 
-{% comment %}
-=======================
-The following part removes dulpicated tags and invalid tags like blank tag.
-=======================
-{% endcomment %}
-{% assign tags = "" %}
-{% for tag in rawtags %}
-	{% if tag != "" %}
-		{% if tags == "" %}
-			{% assign tags = tag | split:'|' %}
-		{% endif %}
-		{% unless tags contains tag %}
-			{% assign tags = tags | join:'|' | append:'|' | append:tag | split:'|' %}
-		{% endunless %}
-	{% endif %}
-{% endfor %}
+    {% for group in site.data.tag_groups %}
+        <h2 id="{{ group.id }}">{{ group.label }}</h2>
+        <ul class="tags">
+        {% for tag in group.tags %}
+            <li><a href="#{{ tag.id | escape }}">{{ tag.name | escape }}</a></li>
+        {% endfor %}
+        </ul>
 
-
-{% comment %}
-=======================
-The purpose of this snippet is to list all the tags you have in your site.
-=======================
-{% endcomment %}
-<ul>
-{% for tag in tags %}
-	<li><a href="#{{ tag | slugify }}"> {{ tag }} </a></li>
-{% endfor %}
-</ul>
-
-
-{% comment %}
-=======================
-The purpose of this snippet is to list all your pages posted with a certain tag.
-=======================
-{% endcomment %}
-{% for tag in tags %}
-	<h2 id="{{ tag | slugify }}">{{ tag }}</h2>
-	<ul>
-	 {% for page in site.pages %}
-		 {% if page.tags contains tag %}
-		 <li>
-		    <a href="{{ page.url }}">{{ page.gallery-directory }}</a>
-		 </li>
-		 {% endif %}
-	 {% endfor %}
-	</ul>
-{% endfor %}
+        {% for tag in group.tags %}
+            {% for alias in tag.aliases %}<span id="{{ alias | escape }}" class="anchor-alias"></span>{% endfor %}
+            <h3 id="{{ tag.id | escape }}">{{ tag.name | escape }} <small>{{ group.label }}</small></h3>
+            <ul>
+            {% for product in tag.products %}
+                <li><a href="{{ product.url | relative_url }}">{{ product.name | escape }}</a></li>
+            {% endfor %}
+            </ul>
+        {% endfor %}
+    {% endfor %}
+</div>
