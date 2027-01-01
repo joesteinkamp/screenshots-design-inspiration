@@ -1,30 +1,31 @@
 # shellcheck shell=bash
 #
-# Resolves which Qwen2.5-VL GGUF pair the tagger should use. Sourced by
+# Resolves which GGUF pair the tagger should use. Sourced by
 # download-tagger-model.sh and start-local-tagger.sh so both always agree —
 # downloading one size and serving another is an easy mistake to make.
 #
-#   TAGGER_MODEL_SIZE=3b   (default) ~3.3 GB. Roughly 1 min/screenshot on a
-#                          4-core CI runner; the size CI is budgeted around.
-#   TAGGER_MODEL_SIZE=7b             ~6.0 GB. Better tags, ~2.5x slower. Worth
-#                          it locally, far too slow for a CPU-only runner.
+#   TAGGER_MODEL_SIZE=4b   (default) Qwen3.5-4B, ~3.4 GB. What CI uses.
+#   TAGGER_MODEL_SIZE=3b             Qwen2.5-VL-3B, ~3.3 GB. Previous default.
+#   TAGGER_MODEL_SIZE=7b             Qwen2.5-VL-7B, ~6.0 GB. Previous
+#                                    higher-quality option.
 #
 # An explicit TAGGER_MODEL_REPO / TAGGER_MODEL_FILE / TAGGER_MMPROJ_FILE still
 # wins, so pinning a quant we don't enumerate here doesn't need a code change.
 
-TAGGER_MODEL_SIZE="${TAGGER_MODEL_SIZE:-3b}"
+TAGGER_MODEL_SIZE="$(printf '%s' "${TAGGER_MODEL_SIZE:-4b}" | tr '[:upper:]' '[:lower:]')"
 
-case "$(printf '%s' "$TAGGER_MODEL_SIZE" | tr '[:upper:]' '[:lower:]')" in
-  3b) _tagger_size_tag="3B" ;;
-  7b) _tagger_size_tag="7B" ;;
+case "$TAGGER_MODEL_SIZE" in
+  4b) _tagger_model="Qwen3.5-4B";             _tagger_mmproj_quant="Q8_0" ;;
+  3b) _tagger_model="Qwen2.5-VL-3B-Instruct"; _tagger_mmproj_quant="f16" ;;
+  7b) _tagger_model="Qwen2.5-VL-7B-Instruct"; _tagger_mmproj_quant="f16" ;;
   *)
-    echo "Unknown TAGGER_MODEL_SIZE '${TAGGER_MODEL_SIZE}' (expected '3b' or '7b')." >&2
+    echo "Unknown TAGGER_MODEL_SIZE '${TAGGER_MODEL_SIZE}' (expected '4b', '3b' or '7b')." >&2
     exit 1
     ;;
 esac
 
-TAGGER_MODEL_REPO="${TAGGER_MODEL_REPO:-ggml-org/Qwen2.5-VL-${_tagger_size_tag}-Instruct-GGUF}"
-TAGGER_MODEL_FILE="${TAGGER_MODEL_FILE:-Qwen2.5-VL-${_tagger_size_tag}-Instruct-Q4_K_M.gguf}"
-TAGGER_MMPROJ_FILE="${TAGGER_MMPROJ_FILE:-mmproj-Qwen2.5-VL-${_tagger_size_tag}-Instruct-f16.gguf}"
+TAGGER_MODEL_REPO="${TAGGER_MODEL_REPO:-ggml-org/${_tagger_model}-GGUF}"
+TAGGER_MODEL_FILE="${TAGGER_MODEL_FILE:-${_tagger_model}-Q4_K_M.gguf}"
+TAGGER_MMPROJ_FILE="${TAGGER_MMPROJ_FILE:-mmproj-${_tagger_model}-${_tagger_mmproj_quant}.gguf}"
 
-unset _tagger_size_tag
+unset _tagger_model _tagger_mmproj_quant

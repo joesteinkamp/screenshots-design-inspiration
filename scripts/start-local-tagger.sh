@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 #
-# Starts a local llama.cpp server hosting Qwen2.5-VL for screenshot tagging.
+# Starts a local llama.cpp server hosting a vision model for screenshot tagging.
 # Used by `npm run auto-tag:local` and the auto-tag GitHub Actions workflow.
 #
-# Defaults to the 3B weights; set TAGGER_MODEL_SIZE=7b for better tags at
-# roughly 2.5x the time per screenshot. See scripts/lib/tagger-model.sh.
+# Defaults to Qwen3.5-4B; TAGGER_MODEL_SIZE=3b|7b selects the older Qwen2.5-VL
+# weights. See scripts/lib/tagger-model.sh.
 #
 # Two runtimes, picked automatically (override with TAGGER_RUNTIME):
 #
@@ -31,10 +31,10 @@ source "${SCRIPT_DIR}/lib/tagger-model.sh"
 
 MODEL_FILE="$TAGGER_MODEL_FILE"
 MMPROJ_FILE="$TAGGER_MMPROJ_FILE"
-IMAGE="${LLAMA_SERVER_IMAGE:-ghcr.io/ggml-org/llama.cpp:server}"
+IMAGE="${LLAMA_SERVER_IMAGE:-ghcr.io/ggml-org/llama.cpp:server-b13880}"
 PORT="${LOCAL_TAGGER_PORT:-8080}"
-# Prompt now embeds the full 173-tag taxonomy (~7k tokens) + one image
-# (~1.5k tokens) + room for reply. 16k keeps everything in context.
+# Prompt embeds the full 173-tag taxonomy (~5k tokens) + one image (up to
+# ~1.5k tokens) + room for reply. 16k keeps everything in context.
 CTX_SIZE="${LLAMA_CTX_SIZE:-16384}"
 # Default to every core the box has. The hardcoded 4 this used to carry left
 # most of a developer laptop idle; set LLAMA_THREADS to pin it.

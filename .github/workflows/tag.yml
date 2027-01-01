@@ -1,7 +1,7 @@
 name: Auto-tag screenshots
 
-# The tagger runs a vision model on a CPU-only runner — roughly a minute per
-# screenshot at 3B — so a large backlog takes hours. It used to sit inside
+# The tagger runs a vision model on a CPU-only runner, so a large backlog
+# takes hours. It used to sit inside
 # deploy.yml, which meant the site could not publish until every new
 # screenshot was tagged, and a backlog big enough to hit the 6h job ceiling
 # lost all of its work and never converged.
@@ -22,9 +22,9 @@ on:
         required: false
         default: '45'
       model_size:
-        description: 'Tagger model size (3b or 7b)'
+        description: 'Tagger model: 4b (Qwen3.5), or 3b / 7b (Qwen2.5-VL)'
         required: false
-        default: '3b'
+        default: '4b'
 
 permissions:
   contents: write
@@ -36,12 +36,16 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TAGGER_MODEL_SIZE: ${{ github.event.inputs.model_size || '3b' }}
+  TAGGER_MODEL_SIZE: ${{ github.event.inputs.model_size || '4b' }}
   # Pinned rather than auto-detected: the runner has no llama-server binary, so
   # auto would land on Docker anyway, but saying so keeps CI from silently
   # changing runtime if that ever stops being true.
   TAGGER_RUNTIME: docker
-  LLAMA_SERVER_IMAGE: ghcr.io/ggml-org/llama.cpp:server
+  # Pinned: prompt caching for Qwen3.5 depends on where llama-server places
+  # context checkpoints, which has changed between builds. When bumping, check
+  # that the second screenshot's "prompt eval" in the server log is hundreds
+  # of tokens, not thousands.
+  LLAMA_SERVER_IMAGE: ghcr.io/ggml-org/llama.cpp:server-b13880
   LLAMA_CTX_SIZE: "16384"
   MAX_MINUTES: ${{ github.event.inputs.max_minutes || '45' }}
 
@@ -70,7 +74,7 @@ jobs:
 
       # Cheap filesystem scan, no model server needed. Everything below is
       # conditional on it so a run with nothing to do costs seconds instead of
-      # a 3.3GB download.
+      # a 3.4GB download.
       - name: Count untagged screenshots
         id: backlog
         run: |

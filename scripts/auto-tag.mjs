@@ -10,7 +10,7 @@
  *
  * Two backends are supported:
  *   - `gemini`  Google Gemini Vision API (needs GEMINI_API_KEY)
- *   - `local`   Local Qwen2.5-VL via llama.cpp's llama-server (no API key,
+ *   - `local`   Local Qwen3.5-4B via llama.cpp's llama-server (no API key,
  *               talks to an OpenAI-compatible /v1/chat/completions endpoint)
  *
  * If --backend is not supplied, `local` is used when LOCAL_TAGGER_URL is set
@@ -28,7 +28,7 @@
  *   node scripts/auto-tag.mjs --concurrency 4     # parallel requests (GPU)
  *   node scripts/auto-tag.mjs --count-untagged    # report backlog, tag nothing
  *
- * On a CPU-only CI runner a 7B model needs minutes per screenshot, so a full
+ * On a CPU-only CI runner a vision model is slow per screenshot, so a full
  * pass over a large backlog cannot finish inside a job's time limit. Use
  * --max-minutes: the run stops at the deadline having already written every
  * product it completed, and the next run resumes with whatever is still
@@ -37,6 +37,8 @@
  */
 
 import fs from "node:fs";
+import http from "node:http";
+import https from "node:https";
 import path from "node:path";
 import { loadPlatforms } from "./lib/platforms.mjs";
 import {
@@ -370,10 +372,13 @@ function formatTaxonomyForPrompt(byType) {
   return lines.join("\n");
 }
 
+// Split in two so the local backend can cache it: `instructions` carries the
+// whole taxonomy and is byte-identical for every screenshot, `subject` is the
+// only part that varies. Keep anything product-specific out of `instructions`.
 function buildPrompt(productName, platform, taxonomy) {
   const vocab = formatTaxonomyForPrompt(taxonomy.byType);
-  return `You are tagging a single screenshot for a design-inspiration gallery.
-The screenshot is from "${productName}" (${platform} platform).
+  const subject = `Tag this screenshot. It is from "${productName}" (${platform} platform).`;
+  const instructions = `You are tagging a single screenshot for a design-inspiration gallery.
 
 You MUST pick tags from the controlled vocabulary below. DO NOT invent new tags. DO NOT paraphrase. Copy each tag string EXACTLY as written (same spelling, casing, punctuation).
 
@@ -404,6 +409,7 @@ Return ONLY a JSON object with exactly the shape:
 {"screens": [...], "ui_elements": [...], "title": "...", "description": "..."}
 
 No explanation, no markdown fences. Base every tag on what is actually in the screenshot — do not invent tags and do not add a tag just because it would commonly fit this kind of app.`;
+  return { instructions, subject };
 }
 
 // A caption that breaks the limits is left out; the tags are still good.
@@ -478,7 +484,8 @@ async function createGeminiBackend(taxonomy) {
       const img = readImageBase64(imagePath);
       if (!img) return null;
       const part = { inlineData: { mimeType: img.mimeType, data: img.data } };
-      const prompt = buildPrompt(productName, platform, taxonomy);
+      const { instructions, subject } = buildPrompt(productName, platform, taxonomy);
+      const prompt = `${instructions}\n\n${subject}`;
 
       let text;
       for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
@@ -541,6 +548,37 @@ function buildTagJsonSchema(taxonomy) {
   };
 }
 
+// POST JSON without fetch(): Node's fetch aborts if response headers take over
+// 5 minutes, and a CPU runner can need that long for the first, uncached prompt.
+// http.request has no default timeout; the job's own timeout is the backstop.
+function postJson(url, body) {
+  const client = url.startsWith("https:") ? https : http;
+  const payload = JSON.stringify(body);
+  return new Promise((resolve, reject) => {
+    const fail = (err) => reject(new Error(`fetch failed: ${err.message}`));
+    const req = client.request(
+      url,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Content-Length": Buffer.byteLength(payload),
+        },
+      },
+      (res) => {
+        const chunks = [];
+        res.on("data", (c) => chunks.push(c));
+        res.on("error", fail);
+        res.on("end", () =>
+          resolve({ status: res.statusCode, text: Buffer.concat(chunks).toString("utf-8") })
+        );
+      }
+    );
+    req.on("error", fail);
+    req.end(payload);
+  });
+}
+
 async function createLocalBackend(serverUrl, taxonomy) {
   // Ping /health to make sure llama-server is up before we start tagging.
   try {
@@ -568,19 +606,22 @@ async function createLocalBackend(serverUrl, taxonomy) {
         return null;
       }
       const dataUrl = `data:${img.mimeType};base64,${img.data}`;
-      const prompt = buildPrompt(productName, platform, taxonomy);
+      const { instructions, subject } = buildPrompt(productName, platform, taxonomy);
 
       const body = {
         // model field is ignored by llama-server but required by some clients
-        model: "qwen2.5-vl",
+        model: "local-tagger",
+        // The taxonomy goes in the system message so it is processed once and
+        // reused for every screenshot. Qwen3.5's recurrent state can only be
+        // rewound to a checkpoint, and llama-server places one where the last
+        // user message starts — with the taxonomy inside the user message,
+        // every request re-processes all of it.
         messages: [
+          { role: "system", content: instructions },
           {
             role: "user",
-            // Text BEFORE image: the ~8k-token taxonomy prefix is identical
-            // across every call, so llama.cpp's prompt cache can reuse it.
-            // Only the image (~1.5k tokens) needs re-embedding per request.
             content: [
-              { type: "text", text: prompt },
+              { type: "text", text: subject },
               { type: "image_url", image_url: { url: dataUrl } },
             ],
           },
@@ -588,6 +629,10 @@ async function createLocalBackend(serverUrl, taxonomy) {
         temperature: 0.1,
         max_tokens: 768,
         cache_prompt: true,
+        // Qwen3.5 reasons before answering by default, which would eat
+        // max_tokens before any JSON appears. Templates without this switch
+        // (Qwen2.5-VL) ignore it.
+        chat_template_kwargs: { enable_thinking: false },
         // llama.cpp server converts this to a GBNF grammar, forcing the model
         // to emit `{"screens": [...], "ui_elements": [...]}` with picks drawn
         // from the controlled vocabulary.
@@ -600,18 +645,13 @@ async function createLocalBackend(serverUrl, taxonomy) {
       let text;
       for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
         try {
-          const res = await fetch(`${serverUrl}/v1/chat/completions`, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(body),
-          });
-          if (!res.ok) {
-            const errText = await res.text().catch(() => "");
-            const err = new Error(`HTTP ${res.status}: ${errText.slice(0, 200)}`);
+          const res = await postJson(`${serverUrl}/v1/chat/completions`, body);
+          if (res.status !== 200) {
+            const err = new Error(`HTTP ${res.status}: ${res.text.slice(0, 200)}`);
             err.status = res.status;
             throw err;
           }
-          const json = await res.json();
+          const json = JSON.parse(res.text);
           text = json.choices?.[0]?.message?.content || "";
           break;
         } catch (err) {

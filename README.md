@@ -202,7 +202,7 @@ Two backends are supported:
 
 | Backend | When to use | Requires |
 |---|---|---|
-| `local` (default in CI) | No API key, fully reproducible builds | Docker + 3.3GB (3B) or 6GB (7B) disk for model weights |
+| `local` (default in CI) | No API key, fully reproducible builds | Docker + 3.4GB disk for model weights |
 | `gemini` | Faster on a laptop without local model setup | `GEMINI_API_KEY` env var |
 
 Check the backlog at any time — a cheap filesystem scan, no model server needed:
@@ -211,12 +211,12 @@ Check the backlog at any time — a cheap filesystem scan, no model server neede
 npm run auto-tag:count     # {"products":19,"images":205}
 ```
 
-### Running locally (local backend, Qwen2.5-VL via llama.cpp)
+### Running locally (local backend, Qwen3.5-4B via llama.cpp)
 
-Defaults to the **3B** weights, the same size CI uses:
+Defaults to **Qwen3.5-4B**, the same model CI uses:
 
 ```bash
-npm run tagger:download    # one-time, ~3.3GB into scripts/.models/ (gitignored)
+npm run tagger:download    # one-time, ~3.4GB into scripts/.models/ (gitignored)
 npm run tagger:start       # starts llama-server on :8080
 npm run auto-tag:local
 npm run tagger:stop
@@ -231,7 +231,7 @@ npm run tagger:stop
 
 Force one with `TAGGER_RUNTIME=native|docker`. If neither is available the script says so and points at both fixes. Other knobs: `LLAMA_THREADS` (defaults to every core), `LLAMA_GPU_LAYERS` (defaults to 99, i.e. offload everything), `LOCAL_TAGGER_PORT`.
 
-For better tags at roughly 2.5x the time per screenshot, use the 7B weights. The two sizes have different filenames, so both can live in `scripts/.models/` and you can switch without redownloading:
+The previous Qwen2.5-VL weights are still available as `3b` and `7b`. Filenames differ per model, so they can all live in `scripts/.models/` and you can switch without redownloading:
 
 ```bash
 npm run tagger:download:7b
@@ -239,7 +239,7 @@ npm run tagger:start:7b
 npm run auto-tag:local
 ```
 
-Any `TAGGER_MODEL_SIZE=3b|7b` works as an env var on the underlying scripts. `LLAMA_THREADS` defaults to every core on the machine.
+Any `TAGGER_MODEL_SIZE=4b|3b|7b` works as an env var on the underlying scripts. `LLAMA_THREADS` defaults to every core on the machine.
 
 Draining a large backlog locally is much faster than waiting for CI to chip away at it — a laptop has more cores, and with a GPU you can raise the request concurrency (the local backend serializes by default because CPU parallelism just thrashes):
 
@@ -258,9 +258,9 @@ npm run auto-tag
 
 ### In CI
 
-`.github/workflows/tag.yml` runs the tagger on its own schedule — **not** as part of the deploy. Every 6 hours it caches the 3B weights, runs `llama-server` in Docker, and tags for a fixed wall-clock budget (45 minutes by default), then commits whatever it finished. No API key required.
+`.github/workflows/tag.yml` runs the tagger on its own schedule — **not** as part of the deploy. Every 6 hours it caches the Qwen3.5-4B weights, runs a pinned `llama-server` in Docker, and tags for a fixed wall-clock budget (45 minutes by default), then commits whatever it finished. No API key required.
 
-The budget is the important part. A vision model on a CPU-only runner needs about a minute per screenshot, so a large backlog cannot be cleared in one job. `--max-minutes` makes the run stop cleanly with its completed work already written, and the next run resumes from whatever is still untagged. The backlog drains over several runs instead of being lost to a job timeout.
+The budget is the important part. A vision model is slow on a CPU-only runner, so a large backlog cannot be cleared in one job. `--max-minutes` makes the run stop cleanly with its completed work already written, and the next run resumes from whatever is still untagged. The backlog drains over several runs instead of being lost to a job timeout.
 
 Trigger a run early, or give it a longer budget, from the Actions tab (**Auto-tag screenshots** → *Run workflow*), which takes `max_minutes` and `model_size` inputs.
 
