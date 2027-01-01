@@ -39,8 +39,10 @@ export interface Product {
    * freeform list, category and style words included.
    */
   tags: string[];
-  /** Every example, sorted by file name. */
+  /** Every example the index names, sorted by file name. */
   screenshots: Screenshot[];
+  /** Examples products.json counts but does not name: untagged, past its cap. */
+  unlisted_count?: number;
 }
 
 export interface Library {
@@ -91,6 +93,7 @@ export interface ProductsJson {
     gallery_url: string;
     tags?: string[];
     images?: string[];
+    image_count?: number;
     /** Every tagged file, including those past the 10-image cap. */
     image_tags?: Record<string, string[]>;
     tablet_images?: string[];

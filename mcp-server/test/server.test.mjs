@@ -94,7 +94,7 @@ const PRODUCTS = {
       // One listed file is untagged; the U+202F name and a webp are tagged
       // only, past the cap.
       images: [...oldFiles.slice(0, 9), "untagged.png"].map((f) => `Web/Old Co/${f}`),
-      image_count: 24,
+      image_count: 28, // two more are untagged past the cap, so named nowhere
       image_tags: Object.fromEntries(
         [...oldFiles, NNBSP_FILE, "extra.webp"].map((f) => [f, ["Dashboard"]])
       ),
@@ -432,6 +432,12 @@ describe("fallback to products.json when library.json is 404", () => {
     const recovered = shots.find((s) => s.filename === NNBSP_FILE);
     assert.equal((await fetch(recovered.download_url)).status, 200);
     assert.equal(ctx.site.requests.at(-1), `/Web/Old Co/${NNBSP_FILE}`);
+  });
+
+  test("counts the examples the old index does not name", async () => {
+    const result = await ctx.call("get_product_screenshots", { product: "Old Co", include_images: false });
+    assert.equal(result.image_count, 26);
+    assert.equal(result.unlisted_count, 2);
   });
 
   test("says what it cannot do instead of returning a bare zero", async () => {

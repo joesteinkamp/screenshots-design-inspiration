@@ -196,6 +196,8 @@ function productHead(library: Library, p: Product) {
     tags: p.tags,
     image_count: p.screenshots.length,
     video_count: videos || undefined,
+    // Only on the old index: examples that exist but cannot be listed.
+    unlisted_count: p.unlisted_count,
     gallery_url: galleryUrl(library, p),
   };
 }

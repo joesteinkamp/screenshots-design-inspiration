@@ -143,6 +143,7 @@ function checkRecord(context, product, record, raw, result) {
 
 export function checkRecords(root, explicitPaths) {
   const scope = selected(root, explicitPaths);
+  const named = new Set((explicitPaths ?? []).map((p) => path.resolve(root, p).normalize("NFC")));
   const products = listProducts(root);
 
   // Ids are unique across the whole repo, so all records are read even when
@@ -179,7 +180,16 @@ export function checkRecords(root, explicitPaths) {
     if (raw === null) {
       // Not an error: an image-only or old-style contribution is still fine.
       if (!listExampleFiles(product.dir).length) continue;
-      result.warnings.push({ rule: "no-record", file, line: 1, message: "No gallery.json yet; sync creates it." });
+      // Named but absent: the change being checked deleted it. Sync would
+      // rebuild the record with new ids for anything ever renamed or moved.
+      if (named.has(file.normalize("NFC"))) {
+        result.errors.push({
+          rule: "deleted-record",
+          file,
+          line: 1,
+          message: "gallery.json was deleted but its screenshots remain. Restore it: it holds their permanent ids.",
+        });
+      } else result.warnings.push({ rule: "no-record", file, line: 1, message: "No gallery.json yet; sync creates it." });
     } else if (failure) {
       result.errors.push({
         rule: "json-parse-error",

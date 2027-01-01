@@ -16,6 +16,7 @@
  *   node scripts/validate-frontmatter.mjs --fix        # apply fixes in place
  *   node scripts/validate-frontmatter.mjs --json       # machine report to stdout
  *   node scripts/validate-frontmatter.mjs --paths=Web/Superhuman/gallery.json
+ *   node scripts/validate-frontmatter.mjs --paths-file=FILE   # NUL-separated, any file name
  *
  * Exit codes:
  *   0 — everything clean (or everything fixable; see below)
@@ -40,6 +41,10 @@ function parseArgs() {
     else if (a === "--json") flags.json = true;
     else if (a === "--paths" && args[i + 1]) flags.paths = args[++i].split(",");
     else if (a.startsWith("--paths=")) flags.paths = a.slice("--paths=".length).split(",");
+    // `git diff -z` output. Commas are legal in folder names, so CI uses this.
+    else if (a.startsWith("--paths-file=")) {
+      flags.paths = fs.readFileSync(a.slice("--paths-file=".length), "utf-8").split("\0").filter(Boolean);
+    }
   }
   return flags;
 }

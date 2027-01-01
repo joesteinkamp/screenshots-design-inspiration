@@ -65,6 +65,34 @@ test("validator: reports each record problem with a file and line", (t) => {
   assert.ok(first.line > 1);
 });
 
+test("validator: --paths-file takes folder names with commas", (t) => {
+  const root = fixture(t, { "Web/Acme, Inc/a.png": "1", "Web/Other/b.png": "2" });
+  sync(root);
+  edit(root, "Web/Acme, Inc", (r) => (r.category = "Food"));
+  write(root, "changed", "Web/Acme, Inc/gallery.json\0");
+  const result = report(root, "--paths-file=changed");
+  assert.equal(result.code, 1);
+  assert.deepEqual(result.errors, ["unknown-category"]);
+  assert.equal(result.json.results.length, 1);
+});
+
+test("validator: deleting a record fails while its screenshots remain", (t) => {
+  const root = fixture(t, { "Web/Acme/a.png": "1", "Web/Acme/index.html": "---\nlayout: gallery\n---\n" });
+  sync(root);
+  fs.rmSync(path.join(root, "Web/Acme/gallery.json"));
+  write(root, "changed", "Web/Acme/gallery.json\0");
+  const deleted = report(root, "--paths-file=changed");
+  assert.equal(deleted.code, 1);
+  assert.deepEqual(deleted.errors, ["deleted-record"]);
+
+  // A new product without a record yet is fine, and so is removing it all.
+  write(root, "changed", "Web/Acme/index.html\0");
+  assert.equal(report(root, "--paths-file=changed").code, 0);
+  fs.rmSync(path.join(root, "Web/Acme"), { recursive: true });
+  write(root, "changed", "Web/Acme/gallery.json\0Web/Acme/index.html\0");
+  assert.equal(report(root, "--paths-file=changed").code, 0);
+});
+
 test("validator: invalid JSON fails, and YAML repairs still work", (t) => {
   const root = fixture(t, {
     "Web/Acme/gallery.json": '{\n  "name": "Acme",\n}\n',

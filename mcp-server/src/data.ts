@@ -125,7 +125,8 @@ function fromProductsJson(json: ProductsJson): Product[] {
   return json.products.map((p) => {
     const imageTags = p.image_tags ?? {};
     // `images` stops at 10 and `image_tags` names only tagged files, so the
-    // full set of examples is the union of the two.
+    // fullest set of examples is the union. Untagged files past the cap are
+    // named nowhere, so they are counted instead of silently dropped.
     const files = new Set([
       ...(p.images ?? []).map((path) => path.slice(path.lastIndexOf("/") + 1)),
       ...Object.keys(imageTags),
@@ -140,6 +141,7 @@ function fromProductsJson(json: ProductsJson): Product[] {
       gallery_url: p.gallery_url,
       styles: [],
       tags: p.tags ?? [],
+      unlisted_count: Math.max(0, (p.image_count ?? 0) - files.size) || undefined,
       screenshots: [...files].map((file) => ({
         file,
         tags: Object.hasOwn(imageTags, file) ? imageTags[file] : [],
