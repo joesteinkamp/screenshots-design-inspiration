@@ -124,12 +124,14 @@ function fromLibraryJson(json: LibraryJson): Product[] {
 function fromProductsJson(json: ProductsJson): Product[] {
   return json.products.map((p) => {
     const imageTags = p.image_tags ?? {};
-    // `images` stops at 10 and `image_tags` names only tagged files, so the
-    // fullest set of examples is the union. Untagged files past the cap are
+    // `images` stops at 10 and the other lists name only some files, so the
+    // fullest set of examples is the union. Other files past the cap are
     // named nowhere, so they are counted instead of silently dropped.
     const files = new Set([
       ...(p.images ?? []).map((path) => path.slice(path.lastIndexOf("/") + 1)),
       ...Object.keys(imageTags),
+      ...(p.tablet_images ?? []),
+      ...(p.foldable_images ?? []),
     ]);
     const tablet = new Set(p.tablet_images);
     const foldable = new Set(p.foldable_images);

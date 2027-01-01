@@ -94,11 +94,11 @@ const PRODUCTS = {
       // One listed file is untagged; the U+202F name and a webp are tagged
       // only, past the cap.
       images: [...oldFiles.slice(0, 9), "untagged.png"].map((f) => `Web/Old Co/${f}`),
-      image_count: 28, // two more are untagged past the cap, so named nowhere
+      image_count: 29, // two more are named in none of the lists
       image_tags: Object.fromEntries(
         [...oldFiles, NNBSP_FILE, "extra.webp"].map((f) => [f, ["Dashboard"]])
       ),
-      tablet_images: ["old-020.png"],
+      tablet_images: ["old-020.png", "tablet-only.png"],
     },
   ],
 };
@@ -425,7 +425,7 @@ describe("fallback to products.json when library.json is 404", () => {
       "screenshots",
       10
     );
-    const expected = [...oldFiles, "untagged.png", NNBSP_FILE, "extra.webp"];
+    const expected = [...oldFiles, "untagged.png", NNBSP_FILE, "extra.webp", "tablet-only.png"];
     assert.deepEqual(shots.map((s) => s.filename), [...expected].sort());
     assert.ok(shots.every((s) => s.id === undefined && s.page_url === undefined));
     assert.equal(shots.find((s) => s.filename === "old-020.png").form_factor, "tablet");
@@ -436,7 +436,7 @@ describe("fallback to products.json when library.json is 404", () => {
 
   test("counts the examples the old index does not name", async () => {
     const result = await ctx.call("get_product_screenshots", { product: "Old Co", include_images: false });
-    assert.equal(result.image_count, 26);
+    assert.equal(result.image_count, 27);
     assert.equal(result.unlisted_count, 2);
   });
 

@@ -13,6 +13,11 @@ for(var i = 0; i < l; i++) {
     var currentImg = this;
     // A modal <dialog>: the page behind is inert and Escape closes it natively.
     const parentItem = currentImg.parentElement, screenItem = document.createElement('dialog');
+    if (!screenItem.showModal) {
+      // Too old for <dialog>: the plain file beats a locked page.
+      location.href = (this.querySelector('img, video') || this).src;
+      return;
+    }
     screenItem.id = "gg-screen";
     container.prepend(screenItem);
     if (parentItem.hasAttribute('data-theme')) screenItem.setAttribute("data-theme", "dark");
@@ -63,6 +68,12 @@ for(var i = 0; i < l; i++) {
       captionBox.scrollTop = 0;
     }
 
+    // The nearest example that no filter hides.
+    function neighbour(item, direction) {
+      do item = item[direction]; while (item && !item.getClientRects().length);
+      return item;
+    }
+
     function show(item) {
       const focused = document.activeElement, inCaption = captionBox.contains(focused);
       currentImg = item;
@@ -82,8 +93,8 @@ for(var i = 0; i < l; i++) {
       imgItem.replaceChildren(node);
       screenItem.setAttribute('aria-label', media.getAttribute('aria-label') || media.alt || 'Example');
       caption(item);
-      prevBtn.hidden = item === images[0];
-      nextBtn.hidden = item === images[l - 1];
+      prevBtn.hidden = !neighbour(item, 'previousElementSibling');
+      nextBtn.hidden = !neighbour(item, 'nextElementSibling');
       // Focus must not vanish with the link or button it was on.
       if (inCaption) (captionBox.querySelector('a') || close).focus();
       else if (focused === prevBtn && prevBtn.hidden) (nextBtn.hidden ? close : nextBtn).focus();
@@ -93,8 +104,12 @@ for(var i = 0; i < l; i++) {
       else captionBox.removeAttribute('tabindex');
     }
 
-    function prev() { if (currentImg.previousElementSibling) show(currentImg.previousElementSibling); }
-    function next() { if (currentImg.nextElementSibling) show(currentImg.nextElementSibling); }
+    function step(direction) {
+      const item = neighbour(currentImg, direction);
+      if (item) show(item);
+    }
+    function prev() { step('previousElementSibling'); }
+    function next() { step('nextElementSibling'); }
 
     function onKey(e) {
       // Arrows belong to a focused video's controls, and up/down to a scrolling caption.
