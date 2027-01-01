@@ -13,6 +13,8 @@
     {
       "id": "qp2ygqzj",
       "file": "iOS_20180401_140038000.png",
+      "title": "Lock screen timecard deadline notification",
+      "description": "Dark lock screen over a mountain wallpaper with one push notification warning that hours remain to submit a shift timecard.",
       "tags": [
         "Home",
         "Banner",
@@ -25,6 +27,8 @@
     {
       "id": "587gf87d",
       "file": "iOS_20180413_121433000.png",
+      "title": "Stacked shift availability push notifications",
+      "description": "Notification list filled with repeated line cook shift alerts for various dates, each a few hours old.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -37,6 +41,8 @@
     {
       "id": "k0q0w3mw",
       "file": "iOS_20180511_220942000.png",
+      "title": "Notification prompt over dimmed onboarding",
+      "description": "The iOS notification permission alert over the first, green page of a four-page onboarding carousel with Skip and Next.",
       "tags": [
         "Permission",
         "Dialog",
@@ -48,6 +54,8 @@
     {
       "id": "yfhbaf9y",
       "file": "iOS_20180511_220946000.png",
+      "title": "Welcome onboarding page for hourly work",
+      "description": "First carousel page with a phone mockup on green, welcome heading, short pitch, Skip and Next buttons and page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -59,6 +67,8 @@
     {
       "id": "nzc067x6",
       "file": "iOS_20180511_220949000.png",
+      "title": "Onboarding page on browsing shift marketplace",
+      "description": "Carousel page on orange with a phone mockup of a shift calendar, text about weekly pay, Skip and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -69,6 +79,8 @@
     {
       "id": "aw8fbjbh",
       "file": "iOS_20180511_220956000.png",
+      "title": "Onboarding page listing shift venue types",
+      "description": "Carousel page on blue with a shift detail mockup and text naming events, hotels and warehouses.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -79,6 +91,8 @@
     {
       "id": "tng48e9j",
       "file": "iOS_20180511_220959000.png",
+      "title": "Final onboarding page to apply with Done",
+      "description": "Last carousel page on purple with a profile mockup, getting started text, and Skip and Done buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -89,6 +103,8 @@
     {
       "id": "aceazq18",
       "file": "iOS_20180511_221009000.png",
+      "title": "Photo splash with login button only",
+      "description": "Full-bleed grayscale street photo with logo, large headline about the future of work and one outlined Login button.",
       "tags": [
         "Home",
         "Banner",
@@ -100,6 +116,8 @@
     {
       "id": "njjf8vzf",
       "file": "iOS_20180620_173639000.png",
+      "title": "Online skills shift detail with map",
+      "description": "Shift detail with a map header, rows for skill, pay rate, office address and time, then a description above the tab bar.",
       "tags": [
         "Other Content",
         "Button",
@@ -112,6 +130,8 @@
     {
       "id": "eq5s9zkv",
       "file": "iOS_20180620_173649000.png",
+      "title": "Shift description with skill test links",
+      "description": "Shift detail scrolled into long text explaining how to add skills, with pay rates per role and test links.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -123,6 +143,8 @@
     {
       "id": "qv0vxnbn",
       "file": "iOS_20180620_173655000.png",
+      "title": "Shift description with server and cook tests",
+      "description": "Further down the description, listing server and cook test links, then meeting location and onsite contact.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -134,6 +156,8 @@
     {
       "id": "n4h0mzea",
       "file": "iOS_20180620_173659000.png",
+      "title": "Shift requirements with add to waitlist",
+      "description": "Bottom of a shift detail with location, contact, a uniform requirements card and a full-width Add to Waitlist button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -145,6 +169,8 @@
     {
       "id": "3a7w6rda",
       "file": "iOS_20180814_175641000.png",
+      "title": "SMS shift alert with unsubscribe replies",
+      "description": "Messages thread with a shift offer link, followed by Stop and Start replies and unsubscribe and resubscribe confirmations.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -158,6 +184,8 @@
     {
       "id": "1kxvjecj",
       "file": "iOS_20180814_175700000.png",
+      "title": "SMS notice that a shift changed",
+      "description": "Messages thread with a text saying an upcoming shift changed, a details link and a welcome message about notifications.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -170,6 +198,8 @@
     {
       "id": "grb75vtc",
       "file": "iOS_20180907_160309000.png",
+      "title": "Notification prompt on first onboarding page",
+      "description": "iOS notification alert over the dimmed green welcome page, with four page dots and Skip and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dialog",
@@ -181,6 +211,8 @@
     {
       "id": "9w49a4rc",
       "file": "iOS_20180907_160314000.png",
+      "title": "Green welcome slide with phone mockup",
+      "description": "Welcome carousel page with the branded splash inside a phone mockup on green, Skip and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -191,6 +223,8 @@
     {
       "id": "zr87xt8s",
       "file": "iOS_20180907_160319000.png",
+      "title": "Orange slide showing weekly shift calendar",
+      "description": "Second onboarding page, with a calendar of available shifts in a phone mockup on orange.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -201,6 +235,8 @@
     {
       "id": "jsvk9813",
       "file": "iOS_20180907_160325000.png",
+      "title": "Blue slide showing a shift detail mockup",
+      "description": "Third onboarding page, with venue types described under a shift detail mockup on blue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -211,6 +247,8 @@
     {
       "id": "3f1am4zr",
       "file": "iOS_20180907_160329000.png",
+      "title": "Purple getting started slide with Got It",
+      "description": "Last onboarding page with a single full-width Got It button in place of Skip and Done.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -223,6 +261,8 @@
     {
       "id": "3n2zkenj",
       "file": "iOS_20180907_160336000.png",
+      "title": "Splash with join and login buttons",
+      "description": "Grayscale street photo splash with headline and two stacked buttons, a filled Join and an outlined Login.",
       "tags": [
         "Home",
         "Button",
@@ -236,6 +276,8 @@
     {
       "id": "cyzsbz95",
       "file": "iOS_20180907_160339000.png",
+      "title": "Email and password login form",
+      "description": "Login screen with back bar, two empty fields, a faded green Login button, forgot password link and a dev build number.",
       "tags": [
         "Login",
         "Button",
@@ -247,6 +289,8 @@
     {
       "id": "h60k1w8y",
       "file": "iOS_20180907_160507000.png",
+      "title": "Save password sheet over hours onboarding",
+      "description": "The iCloud Keychain save password sheet over a dimmed page introducing location-based clock in.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -259,6 +303,8 @@
     {
       "id": "ctkhtd9j",
       "file": "iOS_20180907_160513000.png",
+      "title": "Intro to clocking in with location",
+      "description": "Single onboarding page with a phone, map pin and stopwatch illustration, explanation and a Got It button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -270,6 +316,8 @@
     {
       "id": "9mqazqb0",
       "file": "iOS_20180907_160708000.png",
+      "title": "Home shift card ready to clock in",
+      "description": "Greeting above a card for today's dishwasher shift with pay, time, contact, Clock In and a not-working link.",
       "tags": [
         "Home",
         "Button",
@@ -280,6 +328,8 @@
     {
       "id": "msy37z42",
       "file": "iOS_20180907_160722000.png",
+      "title": "Enable location primer for clocking in",
+      "description": "Full-screen explainer with a blue pin, large heading, reason text, Allow Location Permissions button and Cancel.",
       "tags": [
         "Permission",
         "Button",
@@ -290,6 +340,8 @@
     {
       "id": "gj4k2tmz",
       "file": "iOS_20180907_160737000.png",
+      "title": "Location alert over clock-in primer",
+      "description": "The iOS while-using location alert over the dimmed enable your location screen.",
       "tags": [
         "Permission",
         "Button",
@@ -301,6 +353,8 @@
     {
       "id": "1vy3q179",
       "file": "iOS_20180907_160834000.png",
+      "title": "Confirm start time dialog with wheel picker",
+      "description": "Modal showing the clock-in time with Cancel and Save, over the dimmed shift card, with a time wheel below.",
       "tags": [
         "Action Option",
         "Button",
@@ -313,6 +367,8 @@
     {
       "id": "6mshx8h1",
       "file": "iOS_20180907_161332000.png",
+      "title": "Saving overlay while clocking in",
+      "description": "Shift card with a dark spinner labelled Saving covering the Clock In button.",
       "tags": [
         "Action Option",
         "Button",
@@ -324,6 +380,8 @@
     {
       "id": "6784kr0d",
       "file": "iOS_20180907_161348000.png",
+      "title": "Clocked in shift card with clock out",
+      "description": "Home card showing a green check with Clocked In and a Clock Out button, above the tab bar.",
       "tags": [
         "Home",
         "Button",
@@ -336,6 +394,8 @@
     {
       "id": "qk7pys4n",
       "file": "iOS_20180907_161421000.png",
+      "title": "Confirm end time dialog with wheel picker",
+      "description": "Modal showing the clock-out time with Cancel and Save over the clocked-in card, with a time wheel below.",
       "tags": [
         "Action Option",
         "Time Picker",
@@ -348,6 +408,8 @@
     {
       "id": "rpjhmt4x",
       "file": "iOS_20180907_161606000.png",
+      "title": "Saving overlay while clocking out",
+      "description": "Clocked-in shift card with a dark Saving spinner below the Clock Out button.",
       "tags": [
         "Home",
         "Button",
@@ -362,6 +424,8 @@
     {
       "id": "pnr14q9v",
       "file": "iOS_20180907_161722000.png",
+      "title": "Empty home screen after shift ends",
+      "description": "Home tab showing only the greeting and avatar on a blank grey background, with no shift card.",
       "tags": [
         "Home",
         "Avatar",
@@ -374,6 +438,8 @@
     {
       "id": "yrm5wy02",
       "file": "iOS_20181211_005531000.png",
+      "title": "Profile settings with alert categories",
+      "description": "Dark grouped settings with logo, support links, shift alerts, reminders, confirmations and updates rows, and logout.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -385,6 +451,8 @@
     {
       "id": "sg7pft74",
       "file": "iOS_20181211_010314000.png",
+      "title": "Bartender shift detail with estimated pay",
+      "description": "Shift detail with map, venue, total estimated pay, address, date and time, and a uniform requirement description.",
       "tags": [
         "Home",
         "Map Pin",
@@ -397,6 +465,8 @@
     {
       "id": "r4kx7dkn",
       "file": "iOS_20181211_212823000.png",
+      "title": "Profile network error with retry",
+      "description": "Error state on the profile tab: a centred network message and an outlined Retry button.",
       "tags": [
         "Error",
         "Text Field",
@@ -407,6 +477,8 @@
     {
       "id": "se67888z",
       "file": "iOS_20181211_212846000.png",
+      "title": "Settings with notifications unavailable",
+      "description": "Profile settings where the alerts section reads that notification settings are not available, with logout and version.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -417,6 +489,8 @@
     {
       "id": "r06xw5q6",
       "file": "iOS_20181211_212855000.png",
+      "title": "Network error alert while loading details",
+      "description": "iOS style error alert with OK over a dimmed blank screen titled Loading Details.",
       "tags": [
         "Error",
         "Dialog",
@@ -428,6 +502,8 @@
     {
       "id": "pewq4z7t",
       "file": "iOS_20181221_170150000.png",
+      "title": "SMS shift claim notice and reminders",
+      "description": "Messages thread starting with a claimed shift confirmation, then reminders with suggested arrival times and links.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -440,6 +516,8 @@
     {
       "id": "wv1nqh15",
       "file": "iOS_20181221_170155000.png",
+      "title": "SMS reminders for today, tomorrow and Monday",
+      "description": "Messages thread with three reminder texts for a test client shift, each with an arrival time and link.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -452,6 +530,8 @@
     {
       "id": "94fthg7p",
       "file": "iOS_20181222_170037000.png",
+      "title": "SMS reminders for today, Tuesday and tomorrow",
+      "description": "A similar reminder thread whose three texts name today, Tuesday and tomorrow, with different shift links.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -464,6 +544,8 @@
     {
       "id": "htj2jnfj",
       "file": "iOS_20190224_040853000.png",
+      "title": "Notification Center grouped shift reminders",
+      "description": "Lock screen with an expanded group of shift reminder notifications under Notification Center, with Show less and close controls.",
       "tags": [
         "Notifications",
         "Banner",
@@ -477,6 +559,8 @@
     {
       "id": "dwd0f90w",
       "file": "iOS_20190225_131939000.png",
+      "title": "Lock screen stack of timecard alerts",
+      "description": "Long stack of shift notifications about starting soon, ending, due timecards and new openings.",
       "tags": [
         "News Feed",
         "Card",
@@ -488,6 +572,8 @@
     {
       "id": "xv3158vg",
       "file": "iOS_20190226_205605000.png",
+      "title": "Claim shift with requirements agreement",
+      "description": "Bottom of an open shift detail with a requirements card, confirm button, greyed Claim Shift and a red No Thanks.",
       "tags": [
         "Signup",
         "Button",
@@ -499,6 +585,8 @@
     {
       "id": "y3hx01d0",
       "file": "iOS_20190226_205621000.png",
+      "title": "Reservation error alert on shift claim",
+      "description": "Error alert with OK over the dimmed shift detail after trying to claim the shift.",
       "tags": [
         "Error",
         "Dialog",
@@ -510,6 +598,8 @@
     {
       "id": "c4zy7sd5",
       "file": "iOS_20190519_233232000.png",
+      "title": "Help article about dropping a shift",
+      "description": "In-app browser showing a help centre article with breadcrumbs, search, author, Follow button and body text.",
       "tags": [
         "Help & Support",
         "Text Field",
@@ -524,6 +614,8 @@
     {
       "id": "kxq9s7fw",
       "file": "iOS_20190522_140711000.png",
+      "title": "Account chooser after login",
+      "description": "Welcome screen saying all accounts are in one place, with a list of business accounts to pick from.",
       "tags": [
         "Account Setup",
         "Button",
@@ -535,6 +627,8 @@
     {
       "id": "wm7yech8",
       "file": "iOS_20190522_140718000.png",
+      "title": "Feature intro for editing shift details",
+      "description": "Green onboarding card with a phone mockup of an edit shift form, explanation text and a Got It button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -545,6 +639,8 @@
     {
       "id": "6h47385y",
       "file": "iOS_20190522_140725000.png",
+      "title": "All rosters list filtered to now",
+      "description": "Manager roster list with Now, Upcoming and Past segments, two rows showing fill counts, site, date and times.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -557,6 +653,8 @@
     {
       "id": "8q250vwm",
       "file": "iOS_20190522_140730000.png",
+      "title": "Upcoming rosters list with fill counts",
+      "description": "Roster list on the Upcoming segment with several dated rows, each showing filled over needed positions.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -570,6 +668,8 @@
     {
       "id": "jsdy6y18",
       "file": "iOS_20190522_140738000.png",
+      "title": "Past rosters list",
+      "description": "Roster list on the Past segment with earlier dated shifts, fill fractions and a bottom tab bar.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -584,6 +684,8 @@
     {
       "id": "aejxcqe7",
       "file": "iOS_20190522_140922000.png",
+      "title": "Empty roster with no specialists assigned",
+      "description": "Roster detail with search and filter, a centred message that shifts are still unclaimed, and Contact Us.",
       "tags": [
         "Empty State",
         "Text Field",
@@ -595,6 +697,8 @@
     {
       "id": "qxmg1vt7",
       "file": "iOS_20190522_140927000.png",
+      "title": "Roster filter drawer with sections collapsed",
+      "description": "Right-side filter panel with Close and Clear and collapsed Position, Start Time and End Time rows.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -606,6 +710,8 @@
     {
       "id": "wf56kqnx",
       "file": "iOS_20190522_140938000.png",
+      "title": "Roster filter drawer with empty sections open",
+      "description": "The filter panel with all three sections toggled open, showing minus signs and no options beneath.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -617,6 +723,8 @@
     {
       "id": "wr49dt84",
       "file": "iOS_20190522_140952000.png",
+      "title": "Filter drawer listing a picker position",
+      "description": "Filter panel with Position expanded to one Picker option, over a dimmed roster with a worker card.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -630,6 +738,8 @@
     {
       "id": "3f3dvffb",
       "file": "iOS_20190522_140955000.png",
+      "title": "Filter drawer with position and time options",
+      "description": "All filter sections expanded, showing Picker and start and end time values, none selected.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -641,6 +751,8 @@
     {
       "id": "jphbvp5x",
       "file": "iOS_20190522_140958000.png",
+      "title": "Filter drawer with position selected",
+      "description": "The filter panel with a green check beside Picker and a count of one in the Position header.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -654,6 +766,8 @@
     {
       "id": "gqhsra54",
       "file": "iOS_20190522_141021000.png",
+      "title": "Break time entry modal with number pad",
+      "description": "Small Select A Break Time dialog with a minutes field and disabled Done, numeric keypad open.",
       "tags": [
         "Action Option",
         "Text Field",
@@ -666,6 +780,8 @@
     {
       "id": "19fh9ymn",
       "file": "iOS_20190522_141025000.png",
+      "title": "Action sheet of sent home and absence reasons",
+      "description": "Long iOS action sheet listing disciplinary send-home reasons, excused absence, no call no show and Cancel.",
       "tags": [
         "Action Option",
         "Button",
@@ -677,6 +793,8 @@
     {
       "id": "ps63hcwc",
       "file": "iOS_20190522_141109000.png",
+      "title": "Changes blocked within 48 hours alert",
+      "description": "Alert with OK and Contact Us explaining that late roster edits are not allowed, over a dimmed roster.",
       "tags": [
         "Error",
         "Dialog",
@@ -688,6 +806,8 @@
     {
       "id": "kst1911e",
       "file": "iOS_20190609_040646000.png",
+      "title": "Settings list for a property auction app",
+      "description": "Grouped settings from Auction.com with log in, bidder profile and QR code, legal documents, contact rows and a tab bar.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -700,6 +820,8 @@
     {
       "id": "mcpfz7cn",
       "file": "iOS_20190610_155320000.png",
+      "title": "My shifts list grouped by day",
+      "description": "Upcoming tab listing repeating picker shifts under date headers, with green checks, times, hourly rate and distance.",
       "tags": [
         "Home",
         "Card",
@@ -714,6 +836,8 @@
     {
       "id": "6pnevx5g",
       "file": "iOS_20190610_155337000.png",
+      "title": "Late drop warning for a repeating shift",
+      "description": "Modal showing late drop count, hours until start, an account freeze warning and Work Shifts or Drop Shifts buttons.",
       "tags": [
         "Notifications",
         "Text Field",
@@ -727,6 +851,8 @@
     {
       "id": "t9ns3xt9",
       "file": "iOS_20190610_155344000.png",
+      "title": "Type hours to confirm late drop",
+      "description": "Confirmation step with two empty digit boxes showing placeholder numbers and a dark number pad.",
       "tags": [
         "Verification",
         "Text Field",
@@ -738,6 +864,8 @@
     {
       "id": "szc022c2",
       "file": "iOS_20190610_155347000.png",
+      "title": "Late drop confirmation with digits entered",
+      "description": "The typed hours fill both boxes and a red Late Drop button for the whole series appears.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -748,6 +876,8 @@
     {
       "id": "srf3q4f2",
       "file": "iOS_20190610_155350000.png",
+      "title": "Type shift count to drop series",
+      "description": "Drop series step asking for the number of remaining shifts, with empty digit boxes and a number pad.",
       "tags": [
         "Verification",
         "Text Field",
@@ -760,6 +890,8 @@
     {
       "id": "nxxvmzvj",
       "file": "iOS_20190610_155353000.png",
+      "title": "Drop series confirmation with count entered",
+      "description": "The shift count is typed into both boxes, with a red button to late drop all the shifts.",
       "tags": [
         "Action Option",
         "Text Field",
@@ -770,6 +902,8 @@
     {
       "id": "3evgxcxc",
       "file": "iOS_20190610_155401000.png",
+      "title": "Removed from shifts result with thumbs down",
+      "description": "Full-screen result with a thumbs-down illustration, red message about removal from shifts and a Close button.",
       "tags": [
         "Error",
         "Avatar",
@@ -781,6 +915,8 @@
     {
       "id": "z78wxjd9",
       "file": "iOS_20190610_155843000.png",
+      "title": "Past shifts history as cards",
+      "description": "Back-navigable list of completed shifts as cards with date, role and employer, above the tab bar.",
       "tags": [
         "Browse & Discover",
         "Card",

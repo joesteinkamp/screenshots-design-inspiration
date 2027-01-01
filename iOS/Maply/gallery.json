@@ -13,6 +13,8 @@
     {
       "id": "83thspee",
       "file": "20180613_125418000_iOS.png",
+      "title": "Teal welcome with social and email sign-in",
+      "description": "Wordmark and tagline on solid teal, a Facebook login button, email sign-up and sign-in links, skip and terms.",
       "tags": [
         "Signup",
         "Button",
@@ -25,6 +27,8 @@
     {
       "id": "16bxq6xa",
       "file": "20180613_125422000_iOS.png",
+      "title": "Create profile form with add photo",
+      "description": "Teal sign-up screen with avatar placeholder, underlined username, password and email fields and a Finish button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -37,6 +41,8 @@
     {
       "id": "trs546qv",
       "file": "20180613_125434000_iOS.png",
+      "title": "Teal email login with forgot button",
+      "description": "Wordmark above email and password fields with outlined Log In and Forgot buttons and a Cancel link.",
       "tags": [
         "Login",
         "Button",
@@ -48,6 +54,8 @@
     {
       "id": "0xrrakv9",
       "file": "20180613_125441000_iOS.png",
+      "title": "Map coach mark about finding events",
+      "description": "Dark tutorial card over a world map explaining that each dot is an event, with a mini map image and Got it.",
       "tags": [
         "Guided Tour & Tutorial",
         "Map Pin",
@@ -62,6 +70,8 @@
     {
       "id": "31qf53fj",
       "file": "20180613_125447000_iOS.png",
+      "title": "Map coach mark about emoji chat",
+      "description": "Dark tutorial card with a smiling emoji explaining messaging people at a place, over the world map.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -74,6 +84,8 @@
     {
       "id": "xb0hxd3e",
       "file": "20180613_125455000_iOS.png",
+      "title": "Location permission alert over map",
+      "description": "System dialog requesting location while using the app above a dimmed map with floating controls.",
       "tags": [
         "Permission",
         "Button",
@@ -85,6 +97,8 @@
     {
       "id": "h067gfej",
       "file": "20180613_125500000_iOS.png",
+      "title": "Neighbourhood map with floating controls",
+      "description": "Full-screen street map with current location, one event pin, Map and List toggle and circular profile, filter and add buttons.",
       "tags": [
         "Map",
         "Map Pin",
@@ -99,6 +113,8 @@
     {
       "id": "9bemdkmj",
       "file": "20180613_125515000_iOS.png",
+      "title": "Join maps coach mark over list",
+      "description": "Dark tutorial card explaining custom maps for events and tours, covering a list of joinable maps.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dialog",
@@ -110,6 +126,8 @@
     {
       "id": "xhj7pfpt",
       "file": "20180613_125522000_iOS.png",
+      "title": "Join custom maps list with search",
+      "description": "Search field above rows of community maps with round icons and short descriptions, the current one labelled.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -122,6 +140,8 @@
     {
       "id": "f0bcfqpq",
       "file": "20180613_125537000_iOS.png",
+      "title": "City map crowded with event pins",
+      "description": "City-wide map covered in colour-coded category pins, numbered clusters and emoji, with floating action buttons.",
       "tags": [
         "Map",
         "Map Pin",

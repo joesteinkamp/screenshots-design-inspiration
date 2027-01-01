@@ -153,6 +153,8 @@
     {
       "id": "s6ekbgnd",
       "file": "20180518_200432000_iOS.png",
+      "title": "Name entry filled in before Create Account",
+      "description": "Sign-up step with first and last name fields filled, a blue Create Account bar and keyboard suggestions below.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -164,6 +166,8 @@
     {
       "id": "7j9y1cw3",
       "file": "20180518_200446000_iOS.png",
+      "title": "Service marketplace explore home",
+      "description": "Explore tab with a search bar on a blue header, category tiles, recommended service cards, a themed row and bottom tabs.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -177,6 +181,8 @@
     {
       "id": "4xg108vy",
       "file": "20180518_202022000_iOS.png",
+      "title": "Location permission primer with map graphic",
+      "description": "Full-screen pre-prompt with a circular map illustration of people and a pin, an Allow Location Access button and Not Now link.",
       "tags": [
         "Permission",
         "Button",
@@ -188,6 +194,8 @@
     {
       "id": "vdxkkbv2",
       "file": "20180518_202025000_iOS.png",
+      "title": "System location prompt over permission primer",
+      "description": "iOS alert asking for location while using the app, shown over the dimmed Share your location screen.",
       "tags": [
         "Permission",
         "Button",
@@ -199,6 +207,8 @@
     {
       "id": "mp1dw5dg",
       "file": "20180518_202030000_iOS.png",
+      "title": "Empty projects list with Start a Project",
+      "description": "Projects tab with no items: stacked card illustration, explanation, a blue Start a Project button and a plus icon in the header.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -211,6 +221,8 @@
     {
       "id": "8emj6ryx",
       "file": "20180518_202033000_iOS.png",
+      "title": "Empty messages inbox with speech bubbles",
+      "description": "Messages tab with no conversations, showing a chat bubble illustration and a line explaining where pro messages appear.",
       "tags": [
         "Browse & Discover",
         "Icon",
@@ -223,6 +235,8 @@
     {
       "id": "fszgtf16",
       "file": "20180518_202039000_iOS.png",
+      "title": "Account tab with avatar and push prompt",
+      "description": "You tab with placeholder avatar and edit pencil, rows for account, notifications, help and log out, and an inline Allow Push Notifications button.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -236,6 +250,8 @@
     {
       "id": "b0sh2h4v",
       "file": "20180518_202917000_iOS.png",
+      "title": "Intake flow intro for finding house cleaners",
+      "description": "Start of a request questionnaire with a location pin icon, headline, short explanation, close X and a Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -247,6 +263,8 @@
     {
       "id": "gp03acm3",
       "file": "20180518_202926000_iOS.png",
+      "title": "Bedroom count radio list question",
+      "description": "Questionnaire step with a progress line, a question about bedrooms, six radio options and a disabled Next button.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -258,6 +276,8 @@
     {
       "id": "szs3yh94",
       "file": "20180518_202931000_iOS.png",
+      "title": "Bathroom count question, nothing selected",
+      "description": "Questionnaire step listing one to five bathrooms as radio rows, all empty, with Next disabled.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -270,6 +290,8 @@
     {
       "id": "n1sbg1sa",
       "file": "20180518_202939000_iOS.png",
+      "title": "Bathroom count question with option selected",
+      "description": "The bathroom radio list with the first option selected and the Next button now enabled.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -281,6 +303,8 @@
     {
       "id": "f5qbm2j0",
       "file": "20180518_202942000_iOS.png",
+      "title": "Home square footage range question",
+      "description": "Questionnaire step with a long radio list of square footage ranges and a disabled Next button.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -292,6 +316,8 @@
     {
       "id": "kwkbfhzt",
       "file": "20180518_202945000_iOS.png",
+      "title": "Cleaning service type question with note",
+      "description": "Radio choice of standard, deep or move out cleaning under a question with an explanatory note, Next disabled.",
       "tags": [
         "Signup",
         "Text Field",
@@ -303,6 +329,8 @@
     {
       "id": "v8757x5d",
       "file": "20180518_202951000_iOS.png",
+      "title": "Add-on services checkbox question",
+      "description": "Multi-select step for extra cleaning tasks with one checkbox ticked and the Next button enabled.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -314,6 +342,8 @@
     {
       "id": "mf6psget",
       "file": "20180518_202954000_iOS.png",
+      "title": "Pets in the home yes or no question",
+      "description": "Questionnaire step with two radio answers about cats or dogs and a disabled Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Radio Button",
@@ -325,6 +355,8 @@
     {
       "id": "ddgz5b8t",
       "file": "20180518_202959000_iOS.png",
+      "title": "Service timing question, unanswered",
+      "description": "Radio list of when the service is needed, from the next few days to specific dates, with Next disabled.",
       "tags": [
         "Action Option",
         "Radio Button",
@@ -336,6 +368,8 @@
     {
       "id": "afsybrhf",
       "file": "20180518_203015000_iOS.png",
+      "title": "Service timing question with week selected",
+      "description": "The timing radio list with the Within a week option chosen and Next enabled.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -347,6 +381,8 @@
     {
       "id": "qb18rszc",
       "file": "20180518_203018000_iOS.png",
+      "title": "Preferred time slots checkbox question",
+      "description": "Multi-select list of five times of day with all checkboxes empty and Next disabled.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -358,6 +394,8 @@
     {
       "id": "d2f2y6e5",
       "file": "20180518_203024000_iOS.png",
+      "title": "Preferred time slots with morning checked",
+      "description": "The time-of-day checklist with the morning slot ticked and the Next button enabled.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -369,6 +407,8 @@
     {
       "id": "0aw1vkk3",
       "file": "20180518_203027000_iOS.png",
+      "title": "Cleaning frequency radio question",
+      "description": "Questionnaire step asking how often the house should be cleaned, with once, weekly, biweekly and monthly radio options.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -380,6 +420,8 @@
     {
       "id": "n95x85af",
       "file": "20180518_203031000_iOS.png",
+      "title": "Open notes question with progress percentage",
+      "description": "Free-text step inviting extra details for the cleaner, showing percent complete under the header and an enabled Next button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -390,6 +432,8 @@
     {
       "id": "g163bfgz",
       "file": "20180518_203041000_iOS.png",
+      "title": "Zip code confirmation step, empty",
+      "description": "Location confirmation question with a single centered zip code field and a disabled Next button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -401,6 +445,8 @@
     {
       "id": "27epyvd4",
       "file": "20180518_203047000_iOS.png",
+      "title": "Zip code entry with numeric keypad",
+      "description": "Location step with a zip code typed, a blue Next bar and the number pad open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -413,6 +459,8 @@
     {
       "id": "xwezy79z",
       "file": "20180518_203100000_iOS.png",
+      "title": "Request sent screen asking for push alerts",
+      "description": "Confirmation with an illustration of a phone listing rated quotes, an Allow Push Notifications button and Not Now.",
       "tags": [
         "Feature Info",
         "Illustration",
@@ -424,6 +472,8 @@
     {
       "id": "ef98nn3c",
       "file": "20180518_203103000_iOS.png",
+      "title": "Notification prompt while finding matches",
+      "description": "iOS notification alert over a dimmed page with a spinner saying the best matches are being found.",
       "tags": [
         "Permission",
         "Dialog",
@@ -435,6 +485,8 @@
     {
       "id": "qq9kq0y7",
       "file": "20180518_203109000_iOS.png",
+      "title": "Matched cleaners list with quote prices",
+      "description": "List of matched businesses with avatar, unread badge, star rating, review count and price on the right of each row.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -448,6 +500,8 @@
     {
       "id": "77r5eryy",
       "file": "20180518_204853000_iOS.png",
+      "title": "Quote chat with price card and quick replies",
+      "description": "Conversation with a pro showing an itemized total price bubble, a list of suggested quick replies and a message composer.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -460,6 +514,8 @@
     {
       "id": "cgz1jga3",
       "file": "20180518_204942000_iOS.png",
+      "title": "Service pro profile with rating breakdown",
+      "description": "Pro profile with photo, low star rating, about text, business facts, review distribution bars and a sticky Message the Pro button.",
       "tags": [
         "Product Detail",
         "Rating Control",
@@ -474,6 +530,8 @@
     {
       "id": "cxyt59r4",
       "file": "20180518_204946000_iOS.png",
+      "title": "Pro reviews and FAQ section",
+      "description": "Scrolled profile with a star histogram, one written review and business FAQ answers above a sticky message button.",
       "tags": [
         "Product Detail",
         "Rating Control",
@@ -486,6 +544,8 @@
     {
       "id": "37n7pp0s",
       "file": "20180518_205003000_iOS.png",
+      "title": "Messages inbox with one unread quote",
+      "description": "Messages tab with a single conversation row showing unread dot, service, price and preview, and a badge on the tab.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -500,6 +560,8 @@
     {
       "id": "s6a16qyc",
       "file": "20180518_215419000_iOS.png",
+      "title": "Match notification email with next steps",
+      "description": "Email in a mail app announcing matched house cleaners, with a headline, bullet list of next steps and a reply bar.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -510,6 +572,8 @@
     {
       "id": "13jmkv23",
       "file": "20180518_215424000_iOS.png",
+      "title": "Email list of matched pros with prices",
+      "description": "Email body listing cleaning businesses with round photos, linked names, total prices and chevrons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -523,6 +587,8 @@
     {
       "id": "nn4n1b2c",
       "file": "20180518_215432000_iOS.png",
+      "title": "Email View Quotes button and recommendations",
+      "description": "Lower part of the match email with a blue View Quotes button and photo cards recommending other services.",
       "tags": [
         "Product Detail",
         "Button",
@@ -537,6 +603,8 @@
     {
       "id": "h1kmjsjt",
       "file": "20180518_215441000_iOS.png",
+      "title": "Email footer with store badges",
+      "description": "End of a marketing email with two service photo cards, app store badges, social icons and company footer.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -551,6 +619,8 @@
     {
       "id": "g56fz94m",
       "file": "20180518_215501000_iOS.png",
+      "title": "Welcome email after signing up",
+      "description": "Welcome message in a mail app with greeting, thank-you copy, help links and the start of a find-a-pro section.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -565,6 +635,8 @@
     {
       "id": "1hnk80r7",
       "file": "20180518_215509000_iOS.png",
+      "title": "Email service suggestions with sign-in button",
+      "description": "Email showing catering and dog grooming photo tiles, a Sign in to your account button and app store badges.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -579,6 +651,8 @@
     {
       "id": "wj1qgf7b",
       "file": "20180518_225252000_iOS.png",
+      "title": "New quote received email",
+      "description": "Email telling the user a cleaner sent a quote, with details, a View Quote and Reply button and recommendations below.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -592,6 +666,8 @@
     {
       "id": "0sh0109y",
       "file": "20181210_021058000_iOS.png",
+      "title": "Welcome screen asking new or returning user",
+      "description": "Landing page with value headline, a first time primary button, a returning user outline button and a link for professionals.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -604,6 +680,8 @@
     {
       "id": "0a4eqtvr",
       "file": "20181210_021100000_iOS.png",
+      "title": "Returning user email login with social options",
+      "description": "Login step with an empty email field, an Or divider, legal text and Facebook and Google buttons.",
       "tags": [
         "Signup",
         "Text Field",
@@ -616,6 +694,8 @@
     {
       "id": "92t88v7w",
       "file": "20181210_021123000_iOS.png",
+      "title": "Password entry with autofill keyboard",
+      "description": "Login step with filled email and masked password, Forgot password link, Log in bar and keyboard offering saved passwords.",
       "tags": [
         "Login",
         "Button",
@@ -627,6 +707,8 @@
     {
       "id": "48qwbxcf",
       "file": "20181210_021130000_iOS.png",
+      "title": "Face ID and save password prompts stacked",
+      "description": "Face ID permission alert and iCloud Keychain save password sheet both layered over a dimmed updated terms screen.",
       "tags": [
         "Permission",
         "Button",
@@ -638,6 +720,8 @@
     {
       "id": "1v3qfv0b",
       "file": "20181210_021134000_iOS.png",
+      "title": "Save password sheet over updated terms",
+      "description": "iCloud Keychain sheet with Save Password and Not Now at the bottom of a dimmed terms of use update modal.",
       "tags": [
         "Signup",
         "Button",
@@ -649,6 +733,8 @@
     {
       "id": "hb4w2999",
       "file": "20181210_021138000_iOS.png",
+      "title": "Updated terms acceptance modal, unchecked",
+      "description": "Modal with a blue headline panel, links to terms and privacy policy, an empty agreement checkbox and an Accept button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -660,6 +746,8 @@
     {
       "id": "k0vvjdrr",
       "file": "20181210_021147000_iOS.png",
+      "title": "Log out warning when terms not accepted",
+      "description": "Alert with Continue and Log Out over the terms modal, explaining that login requires accepting the updated policies.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -672,6 +760,8 @@
     {
       "id": "3nadeehg",
       "file": "20181210_021151000_iOS.png",
+      "title": "Updated terms modal with agreement checked",
+      "description": "The terms update modal with the agreement box marked with an X above the Accept button.",
       "tags": [
         "Confirmation",
         "Button",
@@ -683,6 +773,8 @@
     {
       "id": "m8kwm1jf",
       "file": "20181210_021156000_iOS.png",
+      "title": "Personalized explore home with greeting",
+      "description": "Explore tab with search bar, a large to-do list question, category tiles, recommended service cards and bottom navigation.",
       "tags": [
         "Home",
         "Search Bar",
@@ -696,6 +788,8 @@
     {
       "id": "gyx1h42e",
       "file": "20181210_021210000_iOS.png",
+      "title": "Share your location primer screen",
+      "description": "Location pre-prompt with circular map illustration, headline, Allow Location Access button and Not Now link.",
       "tags": [
         "Permission",
         "Button",
@@ -706,6 +800,8 @@
     {
       "id": "mwj3afxv",
       "file": "20181210_021213000_iOS.png",
+      "title": "Location access alert over map primer",
+      "description": "iOS location permission alert with Don't Allow and Allow centered over the dimmed location primer.",
       "tags": [
         "Permission",
         "Button",
@@ -717,6 +813,8 @@
     {
       "id": "0fq5mtg6",
       "file": "20181210_021231000_iOS.png",
+      "title": "Logo designer search results with estimates",
+      "description": "Provider list with filter pills for zip, pricing and filters; rows show photo, rating, value or demand badge and estimated cost.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -731,6 +829,8 @@
     {
       "id": "zdy6pq11",
       "file": "20181210_021239000_iOS.png",
+      "title": "Filter by zip code with number pad",
+      "description": "Filters modal with a single zip code field filled in, a Done link and the numeric keypad open.",
       "tags": [
         "Search",
         "Text Field",
@@ -742,6 +842,8 @@
     {
       "id": "5p1hpdjf",
       "file": "20181210_021247000_iOS.png",
+      "title": "Pricing filter by organization type",
+      "description": "Modal with two radio options for personal or business customers and a close X, mostly blank below.",
       "tags": [
         "Pricing",
         "Radio Button",
@@ -753,6 +855,8 @@
     {
       "id": "jpj7m0p7",
       "file": "20181210_021251000_iOS.png",
+      "title": "Travel preference checkbox filters",
+      "description": "Filters modal with three checked travel preference boxes and a Reset all filters link.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -764,6 +868,8 @@
     {
       "id": "fw4brs19",
       "file": "20181210_021313000_iOS.png",
+      "title": "Designer profile with availability check",
+      "description": "Provider profile with photo and rating, starting cost, zip field, Check Availability button, about text and business facts.",
       "tags": [
         "Product Detail",
         "Avatar",
@@ -776,6 +882,8 @@
     {
       "id": "pj3tszz0",
       "file": "20181210_021316000_iOS.png",
+      "title": "Five-star review summary and comments",
+      "description": "Profile section with Contact and Request a call buttons, star distribution bars and three short written reviews.",
       "tags": [
         "Reviews & Ratings",
         "Rating Control",
@@ -789,6 +897,8 @@
     {
       "id": "da8913be",
       "file": "20181210_021321000_iOS.png",
+      "title": "Provider credentials, portfolio and FAQs",
+      "description": "Profile section showing background check, a row of portfolio thumbnails and question-and-answer text.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -799,6 +909,8 @@
     {
       "id": "s7k7y1cq",
       "file": "20181210_021407000_iOS.png",
+      "title": "New quote chat with suggested replies",
+      "description": "Conversation header with business rating, an itemized price bubble, a stacked list of quick reply options and an idle composer.",
       "tags": [
         "Chat Detail",
         "Avatar",

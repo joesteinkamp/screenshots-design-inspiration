@@ -12,6 +12,8 @@
     {
       "id": "s6q60nq4",
       "file": "20190107_132153000_iOS.png",
+      "title": "My applets list with filter and rating prompt",
+      "description": "Applet cards in brand colours under All and Services tabs, with a filter field, an On status, a Rate Applet prompt and bottom tabs.",
       "tags": [
         "Home",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "zjq7ejgg",
       "file": "20190107_132209000_iOS.png",
+      "title": "Discover feed with featured applet carousel",
+      "description": "Discovery tab with a large politics collection banner and page dots above a blue applet card showing user count and linked service.",
       "tags": [
         "Home",
         "Button",
@@ -40,6 +44,8 @@
     {
       "id": "yvr46zsq",
       "file": "20190107_132213000_iOS.png",
+      "title": "Activity tab empty notification state",
+      "description": "Activity screen with bell, Everything and Errors tabs and a centred message that notification applets have never run, with an explore link.",
       "tags": [
         "Empty State",
         "Text Field",
@@ -51,6 +57,8 @@
     {
       "id": "3f2smvr7",
       "file": "20190107_132222000_iOS.png",
+      "title": "Connected services colour tile grid",
+      "description": "My Applets on the Services tab, a three-column grid of solid colour tiles with white icons and service names.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -64,6 +72,8 @@
     {
       "id": "ebvvtyv7",
       "file": "20190107_132309000_iOS.png",
+      "title": "New applet intro modal over blur",
+      "description": "Blue dialog over a blurred builder explaining how to combine a trigger and action service, with an outlined Start button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -74,6 +84,8 @@
     {
       "id": "fb0z0z3h",
       "file": "20190107_132312000_iOS.png",
+      "title": "Applet builder choose trigger step",
+      "description": "Full-screen builder spelling if this then that in huge type, with the word this highlighted blue and a plus button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -85,6 +97,8 @@
     {
       "id": "1md8ctg5",
       "file": "20190107_132329000_iOS.png",
+      "title": "Trigger service picker grid",
+      "description": "Blue header with a search field above a three-column grid of popular trigger services, followed by all services.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -97,6 +111,8 @@
     {
       "id": "hxccwy84",
       "file": "20190107_132454000_iOS.png",
+      "title": "Choose trigger options for reminders service",
+      "description": "Purple screen with the service icon and explanation, then a stack of four large purple trigger buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -107,6 +123,8 @@
     {
       "id": "f10r1rs3",
       "file": "20190107_132509000_iOS.png",
+      "title": "Applet builder with trigger set, add action",
+      "description": "The if this then that builder with the trigger replaced by a service icon and edit button, and that highlighted as the next step.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -118,6 +136,8 @@
     {
       "id": "qz3dv17b",
       "file": "20190107_132513000_iOS.png",
+      "title": "Action service picker grid",
+      "description": "Blue header with search above a grid of popular action services such as mail, drive, notifications and calendar.",
       "tags": [
         "Action Option",
         "Button",
@@ -132,6 +152,8 @@
     {
       "id": "advfvbqs",
       "file": "20190107_132521000_iOS.png",
+      "title": "Choose action options for spreadsheet service",
+      "description": "Navy screen with the spreadsheet service icon and explanation above two large buttons to add a row or update a cell.",
       "tags": [
         "Feature Info",
         "Button",
@@ -143,6 +165,8 @@
     {
       "id": "xf3d3raa",
       "file": "20190107_132534000_iOS.png",
+      "title": "Configure action form with ingredient chips",
+      "description": "Action settings card with spreadsheet name, formatted row made of variable chips and separators, and folder path fields.",
       "tags": [
         "Action Option",
         "Text Field",
@@ -154,6 +178,8 @@
     {
       "id": "hh4tr9r6",
       "file": "20190107_132558000_iOS.png",
+      "title": "Applet preview with notification toggle",
+      "description": "Large blue applet card with its generated sentence title and Edit title link, a notification toggle below and a Finish button.",
       "tags": [
         "Action Option",
         "Button",
@@ -165,6 +191,8 @@
     {
       "id": "xzkhhqzv",
       "file": "20190107_132602000_iOS.png",
+      "title": "Reminders permission alert over new applet",
+      "description": "System permission dialog asking for reminders access over a dimmed applet detail with an On switch and location sync banner.",
       "tags": [
         "Permission",
         "Button",
@@ -176,6 +204,8 @@
     {
       "id": "kqba1v9m",
       "file": "20190107_132609000_iOS.png",
+      "title": "Enabled applet with location sync banner",
+      "description": "Applet detail card with a large green On switch and a bottom blue banner about location assisted syncing with Got it and Not now.",
       "tags": [
         "Action Option",
         "Button",
@@ -188,6 +218,8 @@
     {
       "id": "16jz4kn1",
       "file": "20190107_132735000_iOS.png",
+      "title": "Applet detail with large turn on switch",
+      "description": "Purple applet card with description, author, user count and an oversized Turn on slider, with share and back above.",
       "tags": [
         "Feature Info",
         "Button",
@@ -199,6 +231,8 @@
     {
       "id": "9eztr3d3",
       "file": "20190107_133256000_iOS.png",
+      "title": "Applet turned on with recommendations",
+      "description": "Success heading followed by a vertical stack of green suggested applet cards with user counts and notification icons.",
       "tags": [
         "Browse & Discover",
         "Card",

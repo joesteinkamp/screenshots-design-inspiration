@@ -420,6 +420,8 @@
     {
       "id": "a906g8tn",
       "file": "IMG_1719.PNG",
+      "title": "Cross-promo for training club app",
+      "description": "Article end with a photo and app icon, Take It Further copy and a black Try NTC Today button.",
       "tags": [
         "Feature Info",
         "Avatar",
@@ -432,6 +434,8 @@
     {
       "id": "x4918t9y",
       "file": "IMG_1720.PNG",
+      "title": "Start run screen with map and goal",
+      "description": "Run tab with a guided run card, faded map, large yellow Start button, settings and music buttons and Set a Goal.",
       "tags": [
         "Home",
         "Button",
@@ -446,6 +450,8 @@
     {
       "id": "tcw01ebb",
       "file": "IMG_1721.PNG",
+      "title": "Goal type picker bottom sheet",
+      "description": "Bottom sheet offering Distance, Time or Speed goals over the dimmed run screen.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -456,6 +462,8 @@
     {
       "id": "prz6phfp",
       "file": "IMG_1722.PNG",
+      "title": "Run screen with distance goal set",
+      "description": "Large editable mileage target above the map and Start button, goal pill now reading Distance.",
       "tags": [
         "Home",
         "Button",
@@ -470,6 +478,8 @@
     {
       "id": "7nv2vd9a",
       "file": "IMG_1723.PNG",
+      "title": "Motion data access priming sheet",
+      "description": "Sheet with an activity icon explaining why motion and fitness data is needed, with Next and Dismiss.",
       "tags": [
         "Permission",
         "Button",
@@ -480,6 +490,8 @@
     {
       "id": "9jtc1zrg",
       "file": "IMG_1724.PNG",
+      "title": "Motion and fitness permission alert",
+      "description": "iOS alert requesting motion and fitness activity over the dimmed run screen.",
       "tags": [
         "Permission",
         "Button",
@@ -491,6 +503,8 @@
     {
       "id": "m3jq6vp4",
       "file": "IMG_1725.PNG",
+      "title": "Location permission alert before first run",
+      "description": "iOS location alert with a precise map preview and once, while using or don't allow choices.",
       "tags": [
         "Permission",
         "Button",
@@ -503,6 +517,8 @@
     {
       "id": "1hm8vpjj",
       "file": "IMG_1726.PNG",
+      "title": "Run screen centered on current location",
+      "description": "Start run screen with a street-level map and blue location dot behind the distance target.",
       "tags": [
         "Home",
         "Button",
@@ -517,6 +533,8 @@
     {
       "id": "wze1z67m",
       "file": "IMG_1727.PNG",
+      "title": "Shoe tagging feature introduction",
+      "description": "Full-screen shoe photo with a heading on tracking mileage per pair, Get Started button and close.",
       "tags": [
         "Home",
         "Hero Image",
@@ -528,6 +546,8 @@
     {
       "id": "90rq57k7",
       "file": "IMG_1728.PNG",
+      "title": "Select shoes sheet with add tile",
+      "description": "Bottom sheet to choose shoes for the run, containing only an Add Shoes tile.",
       "tags": [
         "Add & Create",
         "Button",
@@ -539,6 +559,8 @@
     {
       "id": "8memk5qx",
       "file": "IMG_1729.PNG",
+      "title": "Active run screen in yellow",
+      "description": "Live run with time, BPM and pace across the top, huge distance, pause button, page dots and Connect Music.",
       "tags": [
         "Home",
         "Button",
@@ -551,6 +573,8 @@
     {
       "id": "dgvwytxa",
       "file": "IMG_1730.PNG",
+      "title": "In-run controls panel",
+      "description": "Swipeable controls page with map and camera rows, auto-pause and audio feedback on, lock screen off, and elapsed time pill.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -564,6 +588,8 @@
     {
       "id": "g0e383jr",
       "file": "IMG_1731.PNG",
+      "title": "Empty splits table during run",
+      "description": "Splits page with mile, pace and change column headers, no rows yet, and a pill to return.",
       "tags": [
         "Home",
         "Button",
@@ -575,6 +601,8 @@
     {
       "id": "374f53xk",
       "file": "IMG_1732.PNG",
+      "title": "Choose music service screen",
+      "description": "Black screen with a large heading and two white buttons for Apple Music and Spotify.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -585,6 +613,8 @@
     {
       "id": "nf5rbq9g",
       "file": "IMG_1733.PNG",
+      "title": "Open Spotify confirmation alert",
+      "description": "iOS alert asking to open Spotify, over the dimmed music service chooser.",
       "tags": [
         "Permission",
         "Button",
@@ -596,6 +626,8 @@
     {
       "id": "274e8ce2",
       "file": "IMG_1734.PNG",
+      "title": "Paused run with map and stats",
+      "description": "Map in the top half, six run metrics in a grid, black stop and yellow resume buttons.",
       "tags": [
         "Home",
         "Map Pin",
@@ -609,6 +641,8 @@
     {
       "id": "3afqvjmq",
       "file": "IMG_1735.PNG",
+      "title": "Hold to end run tooltip",
+      "description": "Paused run screen with a toast over the map instructing to hold the stop button to finish.",
       "tags": [
         "Home",
         "Button",
@@ -623,6 +657,8 @@
     {
       "id": "12wdyfck",
       "file": "IMG_1736.PNG",
+      "title": "Save run for later coach mark",
+      "description": "Tooltip pointing at the bookmark icon over a dimmed guided run page with photo and Start button.",
       "tags": [
         "Action Option",
         "Dialog",
@@ -635,6 +671,8 @@
     {
       "id": "ckgdzsjq",
       "file": "IMG_1737.PNG",
+      "title": "Guided run detail with suggested music",
+      "description": "Guided run page with photo, blue section for overview and run details, and a playlist toggle.",
       "tags": [
         "Home",
         "Text Field",
@@ -647,6 +685,8 @@
     {
       "id": "qmh6az6y",
       "file": "IMG_1738.PNG",
+      "title": "Guided run coach bio and removal",
+      "description": "Lower guided run page with details, playlist switch, coach biography and a Remove Run button.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -660,6 +700,8 @@
     {
       "id": "04vy6mph",
       "file": "IMG_1739.PNG",
+      "title": "Run settings as icon grid",
+      "description": "Settings sheet with grouped tiles for indoor or outdoor, audio feedback, countdown, orientation, display and devices.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -674,6 +716,8 @@
     {
       "id": "kr93scsc",
       "file": "IMG_1740.PNG",
+      "title": "Watch setup permission checklist",
+      "description": "Setup sheet listing location, motion, notifications and health access, each with a green check, and Done.",
       "tags": [
         "Guided Tour & Tutorial",
         "Checkbox",
@@ -686,6 +730,8 @@
     {
       "id": "pdf26nzv",
       "file": "IMG_1741.PNG",
+      "title": "Timed run screen in dark mode",
+      "description": "Black live run view with a large elapsed time, progress line, pause button and Connect Music.",
       "tags": [
         "Timer & Clock",
         "Button",
@@ -698,6 +744,8 @@
     {
       "id": "xt11v9f2",
       "file": "IMG_1742.PNG",
+      "title": "Guided runs library links and stories",
+      "description": "Scrolled guided runs tab with rows for saved, recent, downloaded and all runs above athlete story cards.",
       "tags": [
         "Home",
         "Button",

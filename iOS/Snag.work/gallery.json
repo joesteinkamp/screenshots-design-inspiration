@@ -14,6 +14,8 @@
     {
       "id": "2jqwcsjj",
       "file": "20180627_172049000_iOS.png",
+      "title": "City launch landing page for shift work",
+      "description": "Mobile web page with a skyline illustration, launch announcement and a large button to apply to shifts in Washington DC.",
       "tags": [
         "Feature Info",
         "Icon",
@@ -25,6 +27,8 @@
     {
       "id": "bkxbevxk",
       "file": "20180627_172055000_iOS.png",
+      "title": "Flexible restaurant job posting on mobile web",
+      "description": "Job description page with a purple header, back and search, location and sections on flexible shifts and pay.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -36,6 +40,8 @@
     {
       "id": "zwwftwbc",
       "file": "20180627_172103000_iOS.png",
+      "title": "Job posting requirements with share and apply",
+      "description": "Posting scrolled to pay and candidate traits, with Share and Apply via Snag buttons at the bottom.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -47,6 +53,8 @@
     {
       "id": "e5rhky60",
       "file": "20180627_172117000_iOS.png",
+      "title": "Redirect to partner site modal",
+      "description": "Popup explaining that applying continues on another website, with close icon and Continue, over the job posting.",
       "tags": [
         "Signup",
         "Button",
@@ -57,6 +65,8 @@
     {
       "id": "dhcm8nw3",
       "file": "20180627_172131000_iOS.png",
+      "title": "Account creation gate before applying",
+      "description": "Sign in or sign up page with a how-it-works thumbnail, sign in link and email, password and ZIP fields.",
       "tags": [
         "Signup",
         "Button",
@@ -68,6 +78,8 @@
     {
       "id": "g40bbbjf",
       "file": "20180627_172139000_iOS.png",
+      "title": "Empty sign up form with consent boxes",
+      "description": "Web form with email, password and ZIP fields, checked remember me and job alert boxes, and a pink Sign up button.",
       "tags": [
         "Signup",
         "Button",
@@ -81,6 +93,8 @@
     {
       "id": "f8zpbc92",
       "file": "20180627_172340000_iOS.png",
+      "title": "Sign up form filled in",
+      "description": "The same registration form completed, with masked password and a Show toggle.",
       "tags": [
         "Signup",
         "Button",
@@ -95,6 +109,8 @@
     {
       "id": "44r6rehh",
       "file": "20180627_172354000_iOS.png",
+      "title": "Empty personal details form",
+      "description": "Title dropdown, name, birth date selects and three-part phone fields above Continue and benefit bullets.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -107,6 +123,8 @@
     {
       "id": "7qk9k02r",
       "file": "20180627_172518000_iOS.png",
+      "title": "Phone number entry with numeric keypad",
+      "description": "Zoomed web form typing a phone number in split fields with the number pad and Done bar.",
       "tags": [
         "Signup",
         "Button",
@@ -119,6 +137,8 @@
     {
       "id": "vafyvvzt",
       "file": "20180627_172926000_iOS.png",
+      "title": "Completed personal details form",
+      "description": "The personal details step with name, birth date and phone filled in, ready to Continue.",
       "tags": [
         "Signup",
         "Text Field",
@@ -131,6 +151,8 @@
     {
       "id": "xhzje106",
       "file": "20180627_172938000_iOS.png",
+      "title": "Text alert opt-in with empty number",
+      "description": "Consent step for application text messages with phone fields, opt-in and decline checkboxes and Continue.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -143,6 +165,8 @@
     {
       "id": "ptbznqsx",
       "file": "20180627_173012000_iOS.png",
+      "title": "Text alert opt-in with number prefilled",
+      "description": "The same text alert consent step with the phone number filled in and the opt-in box being ticked.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -155,6 +179,8 @@
     {
       "id": "jberpvz4",
       "file": "20180627_173023000_iOS.png",
+      "title": "One-click profile intro and about you",
+      "description": "Application page with an applying-for banner, a five-minute profile note and prefilled name and phone fields.",
       "tags": [
         "Signup",
         "Text Field",
@@ -167,6 +193,8 @@
     {
       "id": "8jv0m9ap",
       "file": "20180627_173028000_iOS.png",
+      "title": "Address and work authorization fields",
+      "description": "Profile form section with address, state, ZIP, date of birth and an unanswered work authorization select.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -180,6 +208,8 @@
     {
       "id": "hxa2439f",
       "file": "20180627_173615000_iOS.png",
+      "title": "Completed profile form before continue",
+      "description": "Full about-you form with contact, address, birth date and work authorization answered.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -193,6 +223,8 @@
     {
       "id": "63kb15c5",
       "file": "20180627_173627000_iOS.png",
+      "title": "Availability grid with transportation question",
+      "description": "Weekly grid of morning, afternoon and evening toggles per day, with a legend and transport dropdown below.",
       "tags": [
         "Signup",
         "Button",
@@ -205,6 +237,8 @@
     {
       "id": "x9sa3b4s",
       "file": "20180627_173640000_iOS.png",
+      "title": "Empty availability grid with hours field",
+      "description": "The When Can You Work step with no slots chosen, a transport select, weekly hours field and Continue.",
       "tags": [
         "Signup",
         "Button",
@@ -219,6 +253,8 @@
     {
       "id": "0gyc71c2",
       "file": "20180627_173854000_iOS.png",
+      "title": "Availability grid with selected time slots",
+      "description": "Several day and time circles filled green, with transportation and weekly hours answered.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -232,6 +268,8 @@
     {
       "id": "3h5jm2y7",
       "file": "20180627_173906000_iOS.png",
+      "title": "Work history step with add experience",
+      "description": "Where Have You Worked card with Add experience and Continue buttons above a footer link list.",
       "tags": [
         "Signup",
         "Button",
@@ -246,6 +284,8 @@
     {
       "id": "j93knpb7",
       "file": "20180627_173939000_iOS.png",
+      "title": "Add employment record form",
+      "description": "Form for business name, job title, industry, supervisor question and responsibilities, with required asterisks.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -257,6 +297,8 @@
     {
       "id": "t0ycdqyd",
       "file": "20180627_173943000_iOS.png",
+      "title": "Employment dates and reasons for leaving",
+      "description": "Lower half of the job history form with date selects, still-employed dropdown, reason checkboxes, Save and Cancel.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -270,6 +312,8 @@
     {
       "id": "0mwvz7g3",
       "file": "20180627_202954000_iOS.png",
+      "title": "Business name autocomplete with addresses",
+      "description": "Employer field with a suggestion list of store locations and addresses above the open keyboard.",
       "tags": [
         "Account Setup",
         "Button",
@@ -282,6 +326,8 @@
     {
       "id": "1qzy7wnb",
       "file": "20180627_203058000_iOS.png",
+      "title": "Industry wheel picker on agriculture",
+      "description": "Employment form with the industry select open as an iOS wheel near the start of the alphabetical list.",
       "tags": [
         "Signup",
         "Button",
@@ -294,6 +340,8 @@
     {
       "id": "gsejmwrd",
       "file": "20180627_203106000_iOS.png",
+      "title": "Industry wheel picker on food and restaurant",
+      "description": "The iOS wheel with Food and Restaurant highlighted under the employer and job title fields.",
       "tags": [
         "Account Setup",
         "Dropdown Menu",
@@ -306,6 +354,8 @@
     {
       "id": "hjm4t4pc",
       "file": "20180627_203110000_iOS.png",
+      "title": "Industry wheel picker on legal",
+      "description": "The industry wheel scrolled to Legal, with Done and field arrows above it.",
       "tags": [
         "Signup",
         "Button",
@@ -318,6 +368,8 @@
     {
       "id": "1cz3dhkp",
       "file": "20180627_203114000_iOS.png",
+      "title": "Industry wheel picker on retail",
+      "description": "The industry wheel scrolled to Retail among personal care and sales options.",
       "tags": [
         "Signup",
         "Button",
@@ -330,6 +382,8 @@
     {
       "id": "20dnddfr",
       "file": "20180627_203118000_iOS.png",
+      "title": "Industry wheel picker at end of list",
+      "description": "The industry wheel near its bottom with Wellness highlighted and Work at Home below.",
       "tags": [
         "Signup",
         "Text Field",
@@ -341,6 +395,8 @@
     {
       "id": "r8yq0qvs",
       "file": "20180627_203205000_iOS.png",
+      "title": "Current job with save and cancel",
+      "description": "Employment form with a start date and still employed set to yes, so no end date fields, above the site footer.",
       "tags": [
         "Account Setup",
         "Button",
@@ -355,6 +411,8 @@
     {
       "id": "2bcx9938",
       "file": "20180627_203215000_iOS.png",
+      "title": "Past job revealing end date fields",
+      "description": "Still employed set to no, showing end date selects and reason for leaving checkboxes.",
       "tags": [
         "Account Setup",
         "Date Picker",
@@ -368,6 +426,8 @@
     {
       "id": "v9f2359j",
       "file": "20180627_203231000_iOS.png",
+      "title": "Employment record with employer filled",
+      "description": "Form with the business and address locked in, job title, industry and supervisor answers chosen.",
       "tags": [
         "Signup",
         "Text Field",
@@ -382,6 +442,8 @@
     {
       "id": "459kddw3",
       "file": "20180627_203233000_iOS.png",
+      "title": "Job responsibilities text filled in",
+      "description": "Employment form with a short responsibilities entry, start date, current-job answer, Save and Cancel.",
       "tags": [
         "Account Setup",
         "Dropdown Menu",
@@ -394,6 +456,8 @@
     {
       "id": "1v0626tt",
       "file": "20180627_203241000_iOS.png",
+      "title": "Work history list with one entry",
+      "description": "Where Have You Worked card listing one role with an edit pencil and dates, plus Add experience and Continue.",
       "tags": [
         "Account Setup",
         "Button",
@@ -408,6 +472,8 @@
     {
       "id": "677erf23",
       "file": "20180627_203253000_iOS.png",
+      "title": "Education step with no schools",
+      "description": "What School Have You Attended card holding only Add school and Continue buttons.",
       "tags": [
         "Signup",
         "Button",
@@ -422,6 +488,8 @@
     {
       "id": "9hhdt4gt",
       "file": "20180627_203259000_iOS.png",
+      "title": "Add education record form",
+      "description": "Fields for school type, graduation, start and end dates, an enrolled checkbox and Save.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -434,6 +502,8 @@
     {
       "id": "9a70cdr9",
       "file": "20180627_203302000_iOS.png",
+      "title": "Education form actions and app store footer",
+      "description": "End of the education form with Save and Cancel, then footer links and both app store badges.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -448,6 +518,8 @@
     {
       "id": "9js1t2rd",
       "file": "20180627_203315000_iOS.png",
+      "title": "Screening questions intro for one-click apply",
+      "description": "Your Qualifications card explaining pre-checks, followed by yes or no dropdown questions.",
       "tags": [
         "Signup",
         "Text Field",
@@ -461,6 +533,8 @@
     {
       "id": "6enr16b0",
       "file": "20180627_203326000_iOS.png",
+      "title": "Yes or no screening questionnaire",
+      "description": "Numbered questions on experience, age, background check and bank account, each with an unanswered select and Continue.",
       "tags": [
         "Signup",
         "Text Field",
@@ -472,6 +546,8 @@
     {
       "id": "xe7qvv0m",
       "file": "20180627_203402000_iOS.png",
+      "title": "Screening questions above site footer",
+      "description": "Last three qualification questions with Continue, followed by the dark footer links.",
       "tags": [
         "Account Setup",
         "Dropdown Menu",
@@ -483,6 +559,8 @@
     {
       "id": "gx3t8xwh",
       "file": "20180627_203434000_iOS.png",
+      "title": "Application review starting with basic info",
+      "description": "Review and submit page with a saved-records banner, contact summary card with Edit and an availability card.",
       "tags": [
         "Account Setup",
         "Button",
@@ -495,6 +573,8 @@
     {
       "id": "mbqg4wjn",
       "file": "20180627_203438000_iOS.png",
+      "title": "Review summary of availability and work history",
+      "description": "Read-only availability grid with transport and hours notes, then work history and an education card.",
       "tags": [
         "Account Setup",
         "Checkbox",
@@ -508,6 +588,8 @@
     {
       "id": "20xde7k5",
       "file": "20180627_203443000_iOS.png",
+      "title": "Review summary with missing education nudge",
+      "description": "Education card with a yellow prompt to add it, then required qualifications answered with green checks.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -520,6 +602,8 @@
     {
       "id": "w8xg4c1w",
       "file": "20180627_203449000_iOS.png",
+      "title": "Qualification answers above submit button",
+      "description": "Green-check yes answers ending in a pink Submit application button and footer.",
       "tags": [
         "Account Setup",
         "Checkbox",
@@ -531,6 +615,8 @@
     {
       "id": "zb7wdv2p",
       "file": "20180627_203457000_iOS.png",
+      "title": "Download the app interstitial modal",
+      "description": "Popup with a phone mockup and benefit bullets offering Not now or Download, under an app banner.",
       "tags": [
         "Home",
         "Banner",
@@ -543,6 +629,8 @@
     {
       "id": "8skz5k7r",
       "file": "20180627_203504000_iOS.png",
+      "title": "Application submitted with recommended jobs",
+      "description": "Green success banner, encouragement card and a list of suggested jobs with Apply buttons.",
       "tags": [
         "Action Option",
         "Button",

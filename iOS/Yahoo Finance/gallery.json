@@ -15,6 +15,8 @@
     {
       "id": "zczqqcvq",
       "file": "20190112_230701000_iOS.png",
+      "title": "Onboarding welcome with portfolio illustration",
+      "description": "Welcome slide with a wireframe portfolio illustration, Get started button and sign in link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -26,6 +28,8 @@
     {
       "id": "f3tmffty",
       "file": "20190112_230706000_iOS.png",
+      "title": "Onboarding step to follow stock symbols",
+      "description": "Illustration above a symbol search and starrable ticker list, with Back, page dots and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -40,6 +44,8 @@
     {
       "id": "534gc8dj",
       "file": "20190112_230711000_iOS.png",
+      "title": "Onboarding request to turn on notifications",
+      "description": "Slide with a notification list illustration, reassurance text and a blue turn on button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -52,6 +58,8 @@
     {
       "id": "fd4n5zwk",
       "file": "20190112_230719000_iOS.png",
+      "title": "Notification permission alert during onboarding",
+      "description": "System allow notifications dialog over the dimmed onboarding slide.",
       "tags": [
         "Permission",
         "Dialog",
@@ -63,6 +71,8 @@
     {
       "id": "r7e8s66x",
       "file": "20190112_230722000_iOS.png",
+      "title": "Onboarding offer to link broker accounts",
+      "description": "Slide with a buy and sell illustration, explanation of broker linking and a Link account button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -74,6 +84,8 @@
     {
       "id": "h1hrtz2w",
       "file": "20190112_230730000_iOS.png",
+      "title": "Sign in required alert for broker linking",
+      "description": "Dialog with Sign in or Register and Not now, over the dimmed linking slide.",
       "tags": [
         "Signup",
         "Button",
@@ -86,6 +98,8 @@
     {
       "id": "0v2x9xb9",
       "file": "20190112_230736000_iOS.png",
+      "title": "Email sign in with alternate provider",
+      "description": "Sign in page with an email field, Next, trouble link, another provider button and sign up link.",
       "tags": [
         "Login",
         "Button",
@@ -98,6 +112,8 @@
     {
       "id": "w0695jpn",
       "file": "20190112_230749000_iOS.png",
+      "title": "Password entry for returning user",
+      "description": "Greeting with username, password field, Sign in button, forgot link and keyboard with password suggestion.",
       "tags": [
         "Login",
         "Button",
@@ -111,6 +127,8 @@
     {
       "id": "ya69jfgg",
       "file": "20190112_230832000_iOS.png",
+      "title": "Portfolio home with index ticker header",
+      "description": "Gradient header with quote search and three indexes, then collapsible watchlists, a linked brokerage row and tabs.",
       "tags": [
         "Home",
         "Card",
@@ -125,6 +143,8 @@
     {
       "id": "2wrf3tnr",
       "file": "20190112_230850000_iOS.png",
+      "title": "News feed with floating video player",
+      "description": "News tab with an autoplaying video pinned over the top, headline stories and a sponsored item.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -139,6 +159,8 @@
     {
       "id": "bpn246xd",
       "file": "20190112_230908000_iOS.png",
+      "title": "Explore watchlists with themed carousels",
+      "description": "Hero watchlist with Follow button above horizontal cards of top and worst performing themed stock lists.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -153,6 +175,8 @@
     {
       "id": "b108kp2d",
       "file": "20190112_230940000_iOS.png",
+      "title": "Markets overview with intraday index chart",
+      "description": "Region tabs, three index values, a line chart with range selector and a most active stocks list.",
       "tags": [
         "Dashboard",
         "Card",
@@ -167,6 +191,8 @@
     {
       "id": "jphmfwyf",
       "file": "20190112_231007000_iOS.png",
+      "title": "Notifications list of market news alerts",
+      "description": "Timestamped breaking news and morning brief alerts with icons and unread dots under an Older heading.",
       "tags": [
         "News Feed",
         "Card",
@@ -181,6 +207,8 @@
     {
       "id": "605vjs50",
       "file": "20190112_231020000_iOS.png",
+      "title": "Dark account drawer with tools",
+      "description": "Side menu with account header, account key, broker linking, notifications, settings, feedback and help.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -193,6 +221,8 @@
     {
       "id": "v3nh6nsc",
       "file": "20190112_231037000_iOS.png",
+      "title": "Themed watchlist detail with symbol table",
+      "description": "Photo header with Follow, description, a basic or details toggle and a table of symbols, weights and prices.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -207,6 +237,8 @@
     {
       "id": "6dcr60gf",
       "file": "20190112_231157000_iOS.png",
+      "title": "New chart features popup on stock page",
+      "description": "Modal with a chart illustration, feature list and View full chart button over a dimmed quote page.",
       "tags": [
         "Feature Info",
         "Button",
@@ -219,6 +251,8 @@
     {
       "id": "0fe29b9j",
       "file": "20190112_231230000_iOS.png",
+      "title": "Stock key statistics with range sliders",
+      "description": "Day and 52 week range bars above a two-column list of trading statistics and a conversations heading.",
       "tags": [
         "Product Detail",
         "Text Field",

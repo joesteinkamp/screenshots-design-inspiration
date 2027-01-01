@@ -15,6 +15,8 @@
     {
       "id": "ngsvvysk",
       "file": "Screenshot_20260730-194739.png",
+      "title": "Assistant home with greeting and input",
+      "description": "Empty chat with model picker, a sparkle mark and focus question over a blue gradient, and a rounded input with mic.",
       "tags": [
         "Home",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "7a35p1qe",
       "file": "Screenshot_20260730-194751.png",
+      "title": "Model picker dropdown with thinking option",
+      "description": "Assistant home with a dropdown of three models, two badged New and one checked, plus an extended thinking entry.",
       "tags": [
         "Home",
         "Button",
@@ -37,6 +41,8 @@
     {
       "id": "4ve6w4jf",
       "file": "Screenshot_20260730-194811.png",
+      "title": "Attach and create tools bottom sheet",
+      "description": "Half-height sheet with photos, camera, avatar and files tiles over a list of image, video, music, canvas and research tools.",
       "tags": [
         "Home",
         "Button",
@@ -47,6 +53,8 @@
     {
       "id": "2x3nad9f",
       "file": "Screenshot_20260730-194815.png",
+      "title": "Expanded tools sheet with personalization toggle",
+      "description": "Taller tools sheet including guided learning and a Labs personalization switch turned on.",
       "tags": [
         "Home",
         "Button",
@@ -58,6 +66,8 @@
     {
       "id": "g2h984sk",
       "file": "Screenshot_20260730-194821.png",
+      "title": "Navigation drawer with notebooks and recents",
+      "description": "Full-screen menu with new chat, search, feature links, notebooks, recent chats with pin icons and an account row with settings gear.",
       "tags": [
         "Home",
         "Button",
@@ -69,6 +79,8 @@
     {
       "id": "3ar9bf5g",
       "file": "Screenshot_20260730-194922.png",
+      "title": "Chat search with recent list and keyboard",
+      "description": "Search field focused over a dated list of recent conversations with the keyboard open.",
       "tags": [
         "Home",
         "Search Bar",
@@ -80,6 +92,8 @@
     {
       "id": "h2g5k6et",
       "file": "Screenshot_20260730-194945.png",
+      "title": "Agent task inbox with status filters",
+      "description": "Task agent list with all, scheduled and needs input chips, rows with summaries and unread dots, and a describe task input.",
       "tags": [
         "Home",
         "Button",
@@ -94,6 +108,8 @@
     {
       "id": "pm4ztkjr",
       "file": "Screenshot_20260730-195001.png",
+      "title": "Scheduled task run with thinking summary",
+      "description": "Conversation setting up a weekly planner, with a collapsed prompt bubble, reasoning toggle, schedule details list and follow-up input.",
       "tags": [
         "Home",
         "Button",
@@ -104,6 +120,8 @@
     {
       "id": "36px3ftt",
       "file": "Screenshot_20260730-195008.png",
+      "title": "Task menu for files and skills",
+      "description": "Task conversation with a small overflow popup offering Files and Skills & apps.",
       "tags": [
         "Home",
         "Button",
@@ -115,6 +133,8 @@
     {
       "id": "xj2nvmyk",
       "file": "Screenshot_20260730-195017.png",
+      "title": "Skills and apps sheet for a task",
+      "description": "Bottom sheet over a dimmed task thread listing two tools the run used, including schedules.",
       "tags": [
         "Home",
         "Button",
@@ -125,6 +145,8 @@
     {
       "id": "tnj6akfv",
       "file": "Screenshot_20260730-195030.png",
+      "title": "Daily brief intro with generate button",
+      "description": "Onboarding screen with avatar and app icons, three benefit rows about a personalized day summary and a Generate now button.",
       "tags": [
         "Home",
         "Button",
@@ -136,6 +158,8 @@
     {
       "id": "26nkeysv",
       "file": "Screenshot_20260730-195039.png",
+      "title": "Daily brief generating loading state",
+      "description": "Mostly blank screen with a spinner, a generating message and a note that a notification will arrive when ready.",
       "tags": [
         "Loading",
         "Progress Indicator",
@@ -147,6 +171,8 @@
     {
       "id": "qq8gttq0",
       "file": "Screenshot_20260730-195201.png",
+      "title": "Daily brief notification toggle sheet",
+      "description": "Bottom sheet with a notifications switch turned on, over the dimmed brief loading screen.",
       "tags": [
         "Loading",
         "Button",
@@ -158,6 +184,8 @@
     {
       "id": "z8x8j592",
       "file": "Screenshot_20260730-195215.png",
+      "title": "Image creation intro sheet",
+      "description": "Sheet over an image template gallery with overlapping sample photos, three how-it-works rows and a Try it button.",
       "tags": [
         "Home",
         "Button",
@@ -168,6 +196,8 @@
     {
       "id": "jd63jdf4",
       "file": "Screenshot_20260730-195220.png",
+      "title": "Image style template gallery in chat",
+      "description": "Grid of tall photo style cards such as bento and zen under a try a template heading, with a chat input.",
       "tags": [
         "Home",
         "Button",
@@ -180,6 +210,8 @@
     {
       "id": "9bqeng00",
       "file": "Screenshot_20260730-195226.png",
+      "title": "Template preview with selfie and photo options",
+      "description": "Bottom sheet showing a large zen garden sample image, a short instruction and Take selfie and Choose photo buttons.",
       "tags": [
         "Home",
         "Button",
@@ -190,6 +222,8 @@
     {
       "id": "76r0c68f",
       "file": "Screenshot_20260730-195237.png",
+      "title": "Video creation intro sheet",
+      "description": "Sheet with sample video stills, rows on combining media, adding yourself and refining, and a Try it button.",
       "tags": [
         "Home",
         "Button",
@@ -200,6 +234,8 @@
     {
       "id": "qgmpvm0s",
       "file": "Screenshot_20260730-195247.png",
+      "title": "Video templates with describe video composer",
+      "description": "Video template cards behind a floating composer with a Videos chip, prompt field and reference and format controls.",
       "tags": [
         "Home",
         "Chat Detail",
@@ -213,6 +249,8 @@
     {
       "id": "a9bk97c7",
       "file": "Screenshot_20260730-195303.png",
+      "title": "Library of documents and generated media",
+      "description": "Library with document cards carrying titles and dates above a three-column image grid.",
       "tags": [
         "Home",
         "Button",
@@ -227,6 +265,8 @@
     {
       "id": "hg4db43m",
       "file": "Screenshot_20260730-195314.png",
+      "title": "Custom assistants list with tabs",
+      "description": "Gems screen with all, yours and built-in tabs and rows with colored initial avatars and instruction previews.",
       "tags": [
         "Account Setup",
         "Button",
@@ -238,6 +278,8 @@
     {
       "id": "xes0fe27",
       "file": "Screenshot_20260730-195331.png",
+      "title": "Coding helper start screen with prompts",
+      "description": "Custom assistant page with icon, description, horizontally scrolling starter prompt cards and an input.",
       "tags": [
         "Home",
         "Button",
@@ -248,6 +290,8 @@
     {
       "id": "w00sezze",
       "file": "Screenshot_20260730-195347.png",
+      "title": "Name your notebook with keyboard",
+      "description": "New notebook step with a large empty name field, an explainer card, a disabled create button and keyboard.",
       "tags": [
         "Home",
         "Button",
@@ -259,6 +303,8 @@
     {
       "id": "6nyk3s2r",
       "file": "Screenshot_20260730-195400.png",
+      "title": "Empty notebook with add sources",
+      "description": "New test notebook with emoji icon, Sources pill, a note that chats will appear here and a chat input.",
       "tags": [
         "Home",
         "Button",
@@ -270,6 +316,8 @@
     {
       "id": "vesnqqdh",
       "file": "Screenshot_20260730-195415.png",
+      "title": "Add sources bottom sheet for notebook",
+      "description": "Sheet offering camera, gallery, files or cloud drive over the dimmed empty sources page.",
       "tags": [
         "Home",
         "Button",
@@ -281,6 +329,8 @@
     {
       "id": "bsjs6svy",
       "file": "Screenshot_20260730-195437.png",
+      "title": "Cloud drive file picker with recents",
+      "description": "Choose an item screen with recent, my drive and shared tabs, files grouped by date and a disabled Select button.",
       "tags": [
         "Home",
         "Button",
@@ -295,6 +345,8 @@
     {
       "id": "qgn0yr2a",
       "file": "Screenshot_20260730-195459.png",
+      "title": "Daily brief with top of mind items",
+      "description": "Personalized summary greeting the user, with bulleted priorities that each have action links and a quoted detail.",
       "tags": [
         "Home",
         "Button",
@@ -305,6 +357,8 @@
     {
       "id": "dtvxesks",
       "file": "Screenshot_20260730-195620.png",
+      "title": "Account menu with subscription and tools",
+      "description": "Account panel with avatar, manage account and switch account, then subscription, usage, activity, memory import and scheduled actions.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -319,6 +373,8 @@
     {
       "id": "cmyw7epd",
       "file": "Screenshot_20260730-195625.png",
+      "title": "Personal intelligence settings cards",
+      "description": "Settings page with cards for a memory switch turned on, connected apps and custom instructions.",
       "tags": [
         "Home",
         "Button",
@@ -330,6 +386,8 @@
     {
       "id": "yqxxvspz",
       "file": "Screenshot_20260730-195629.png",
+      "title": "Connected apps with workspace toggle",
+      "description": "Connected apps page with source filter chips and a card enabling email, calendar, docs and drive.",
       "tags": [
         "Account Setup",
         "Settings & Preferences",

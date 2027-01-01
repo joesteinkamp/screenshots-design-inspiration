@@ -14,6 +14,8 @@
     {
       "id": "1ny470wx",
       "file": "20180506_142324000_iOS.png",
+      "title": "Password security notice after internal bug",
+      "description": "Closable full-screen notice explaining that passwords were logged unmasked, with a Go to Settings button and Skip link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -25,6 +27,8 @@
     {
       "id": "8rrab6jz",
       "file": "20181120_145529000_iOS.png",
+      "title": "Steps to turn on push notifications",
+      "description": "Settings page explaining in two numbered steps how to enable notifications in iOS, with an Open iOS Settings button.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -37,6 +41,8 @@
     {
       "id": "q3w5tyva",
       "file": "20190616_133441000_iOS.png",
+      "title": "Timeline ranking options bottom sheet",
+      "description": "Dark mode sheet over a dimmed feed saying top posts show first, with see latest, content preferences and Cancel.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",

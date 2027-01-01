@@ -15,6 +15,8 @@
     {
       "id": "qjqva5xj",
       "file": "20191027_032649000_iOS.png",
+      "title": "Travel app splash with email or Facebook",
+      "description": "Blue gradient splash with route pin illustration, tagline, Continue with Email and Continue with Facebook buttons.",
       "tags": [
         "Signup",
         "Icon",
@@ -28,6 +30,8 @@
     {
       "id": "m1g77gce",
       "file": "20191027_032657000_iOS.png",
+      "title": "Email entry to log in",
+      "description": "Centred prompt with a single underlined email field, pill Next button and keyboard.",
       "tags": [
         "Login",
         "Text Field",
@@ -40,6 +44,8 @@
     {
       "id": "z1kq5ttq",
       "file": "20191027_032707000_iOS.png",
+      "title": "Four-box passcode entry with number pad",
+      "description": "One-time code step with sent note, four empty boxes, Log In button and numeric keypad.",
       "tags": [
         "Verification",
         "Button",
@@ -51,6 +57,8 @@
     {
       "id": "ek5x00qb",
       "file": "20191027_032718000_iOS.png",
+      "title": "Sign-up passcode email in dark mail client",
+      "description": "Dark mode email message with a one-time code, sign-up link and expiry note, shown inside a mail app.",
       "tags": [
         "Signup",
         "Text Field",
@@ -62,6 +70,8 @@
     {
       "id": "m2qzzhw0",
       "file": "20191027_032735000_iOS.png",
+      "title": "Wait before new code in-app banner",
+      "description": "Passcode screen with a floating notice at the top asking to wait before requesting another code.",
       "tags": [
         "Verification",
         "Banner",
@@ -74,6 +84,8 @@
     {
       "id": "6wqmx6jm",
       "file": "20191027_032817000_iOS.png",
+      "title": "Name entry step during sign up",
+      "description": "Asks for a name with a note it can change later, underlined field, Sign Up button and keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -85,6 +97,8 @@
     {
       "id": "wc5krbwc",
       "file": "20191027_032823000_iOS.png",
+      "title": "Notification alert over location primer",
+      "description": "Dark iOS notification alert on top of the dimmed location request map screen.",
       "tags": [
         "Permission",
         "Button",
@@ -96,6 +110,8 @@
     {
       "id": "b3yr4dvz",
       "file": "20191027_032825000_iOS.png",
+      "title": "Location primer with radar rings",
+      "description": "Faint map with concentric blue rings around an avatar, explanation, Allow Access pill and Skip for now.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -109,6 +125,8 @@
     {
       "id": "9vzsss9w",
       "file": "20191027_032827000_iOS.png",
+      "title": "Location alert with allow once option",
+      "description": "Dark iOS location permission alert over the dimmed radar ring primer.",
       "tags": [
         "Permission",
         "Button",
@@ -121,6 +139,8 @@
     {
       "id": "wv0ac0e7",
       "file": "20191027_032830000_iOS.png",
+      "title": "Discover people intro popup",
+      "description": "Rounded card with chat bubble artwork explaining that following people improves recommendations, with Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -133,6 +153,8 @@
     {
       "id": "s760rnfz",
       "file": "20191027_032832000_iOS.png",
+      "title": "People suggestions with connect Facebook",
+      "description": "Connect Facebook card above a profile card with a world map, city and tip counts and Follow button.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -144,6 +166,8 @@
     {
       "id": "286w41f4",
       "file": "20191027_032847000_iOS.png",
+      "title": "Featured profile cards with world maps",
+      "description": "Scrolling list of people cards, each with travel dots on a map, avatar, stats, bio and Follow.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -157,6 +181,8 @@
     {
       "id": "kk5y6dtk",
       "file": "20191027_032911000_iOS.png",
+      "title": "My Day itinerary feature intro",
+      "description": "Coach screen with a walking route illustration, explanation, Continue and a dark three-tab pill bar.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -167,6 +193,8 @@
     {
       "id": "mwg7jkpg",
       "file": "20191027_032918000_iOS.png",
+      "title": "Day plan ready toast over intro",
+      "description": "The My Day intro with a floating checkmark banner saying today's plan is ready.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -180,6 +208,8 @@
     {
       "id": "a80kcrdg",
       "file": "20191027_032925000_iOS.png",
+      "title": "Swipe to discover places intro",
+      "description": "Fanned icon cards with Skip and Add arrows explaining swiping to save places, above Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -191,6 +221,8 @@
     {
       "id": "5hmxc5vd",
       "file": "20191027_032930000_iOS.png",
+      "title": "Swipeable place card for a hotel",
+      "description": "Stacked photo cards with category tags, tip excerpt and sources, Ask Friends for Tips and bottom tabs.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -205,6 +237,8 @@
     {
       "id": "f7msnbft",
       "file": "20191027_032939000_iOS.png",
+      "title": "Swiping a place card left to skip",
+      "description": "Card tilted mid-swipe with a red cross bubble at the edge, revealing the next place behind.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -219,6 +253,8 @@
     {
       "id": "26sqdhv3",
       "file": "20191027_032943000_iOS.png",
+      "title": "Swiping a place card right to save",
+      "description": "Card dragged right showing a blue bookmark bubble, with the next coffee shop card underneath.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -233,6 +269,8 @@
     {
       "id": "43pesh9n",
       "file": "20191027_033047000_iOS.png",
+      "title": "Place detail with full photo header",
+      "description": "Large interior photo with page dots, name and tags over saved, must visit and visited round buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -247,6 +285,8 @@
     {
       "id": "p36kqb1k",
       "file": "20191027_033051000_iOS.png",
+      "title": "Place detail tips section",
+      "description": "Collapsed header above the three action buttons and stacked tip bubbles with their authors.",
       "tags": [
         "Product Detail",
         "Button",
@@ -260,6 +300,8 @@
     {
       "id": "jgpxv5xt",
       "file": "20191027_033100000_iOS.png",
+      "title": "Place detail contact and website tiles",
+      "description": "Add a tip box, closed status and dark tiles for address map, phone and website.",
       "tags": [
         "Product Detail",
         "Button",
@@ -273,6 +315,8 @@
     {
       "id": "8bvjnh0j",
       "file": "20191027_033104000_iOS.png",
+      "title": "Place transportation map and ride buttons",
+      "description": "Dark route map with walk, drive and transit times, Uber and Lyft order tiles and review scores.",
       "tags": [
         "Home",
         "Map Pin",
@@ -287,6 +331,8 @@
     {
       "id": "66y5wy2w",
       "file": "20191027_033108000_iOS.png",
+      "title": "Place review score tiles and hide settings",
+      "description": "Coloured rating tiles from three services, then hide and flag place options and data credits.",
       "tags": [
         "Product Detail",
         "Rating Control",
@@ -300,6 +346,8 @@
     {
       "id": "3r7bhx2v",
       "file": "20191027_033145000_iOS.png",
+      "title": "Wishlist feature intro with bookmark",
+      "description": "Bookmark card circled by stars, explanation of saving places and a Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -311,6 +359,8 @@
     {
       "id": "kf4rzmsm",
       "file": "20191027_033148000_iOS.png",
+      "title": "Wishlist of saved place cards",
+      "description": "Vertical photo cards with names, category tags, tip excerpts and a floating tab bar on Wishlist.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -325,6 +375,8 @@
     {
       "id": "k61xs2tt",
       "file": "20191027_033151000_iOS.png",
+      "title": "Saved place card context menu",
+      "description": "Popover over dimmed wishlist with remove, add tip, go now and share actions.",
       "tags": [
         "Action Option",
         "Button",
@@ -337,6 +389,8 @@
     {
       "id": "ychr5yk8",
       "file": "20191027_033158000_iOS.png",
+      "title": "City search with nearby card and keyboard",
+      "description": "Search field for cities, places or people above a nearby city banner and top cities, keyboard open.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -351,6 +405,8 @@
     {
       "id": "yzppqn0r",
       "file": "20191027_033206000_iOS.png",
+      "title": "Top cities as lettered banner cards",
+      "description": "City picker listing nearby and popular cities as coloured cards with distinct lettering.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -361,6 +417,8 @@
     {
       "id": "q874ecbr",
       "file": "20191027_033226000_iOS.png",
+      "title": "API error dialog with Try Again",
+      "description": "Dark overlay card saying the operation could not be completed, with an outlined Try Again button.",
       "tags": [
         "Error",
         "Toast",
@@ -372,6 +430,8 @@
     {
       "id": "g000ge91",
       "file": "20191027_033229000_iOS.png",
+      "title": "New user profile with zero stats",
+      "description": "Profile with world map, placeholder avatar, follower counts, Add Tips button and encouragement illustration.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -385,6 +445,8 @@
     {
       "id": "pwq8a7m5",
       "file": "20191027_033236000_iOS.png",
+      "title": "Settings with my info and social connect",
+      "description": "Settings list for photo, name, handle, bio and email, with Connect buttons for social accounts.",
       "tags": [
         "My Account & Profile",
         "Button",
@@ -397,6 +459,8 @@
     {
       "id": "m4s24gdd",
       "file": "20191027_033242000_iOS.png",
+      "title": "Notification preference toggles",
+      "description": "Settings scrolled to push and email notification switches, all on, above support links.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -408,6 +472,8 @@
     {
       "id": "pfzs910r",
       "file": "20191027_033245000_iOS.png",
+      "title": "Settings support links and log out",
+      "description": "End of settings with contact, terms, privacy, attribution and log out rows above a wordmark.",
       "tags": [
         "Settings & Preferences",
         "Button",

@@ -15,6 +15,8 @@
     {
       "id": "ve8hc282",
       "file": "20180220_185528000_iOS.png",
+      "title": "Onboarding step to add a profile photo",
+      "description": "White onboarding screen with a large circular camera placeholder, a line about helping coworkers recognise you, a green add photo button and Skip.",
       "tags": [
         "Account Setup",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "2dehjfpb",
       "file": "20180220_185531000_iOS.png",
+      "title": "Onboarding step introducing work availability",
+      "description": "White onboarding screen with a calendar and thumbs illustration, text on why availability matters, a Set Availability button and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -37,6 +41,8 @@
     {
       "id": "3xav36hm",
       "file": "20180220_185538000_iOS.png",
+      "title": "Availability calendar with all days open",
+      "description": "Month calendar above a day-by-day list where each date shows available all day and has a plus button to add an entry.",
       "tags": [
         "Calendar",
         "Button",
@@ -50,6 +56,8 @@
     {
       "id": "czgstj52",
       "file": "20180220_185548000_iOS.png",
+      "title": "Set unavailable hours with weekly repeat",
+      "description": "Availability form with unavailable selected, all day off, a time range, weekday chips for weekly repeat, end option and note field.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -64,6 +72,8 @@
     {
       "id": "2p5h3skf",
       "file": "20180220_185555000_iOS.png",
+      "title": "Preferred hours form with time picker open",
+      "description": "Availability form with prefer to work selected and an inline two-wheel start and end time picker above the weekly repeat settings.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -78,6 +88,8 @@
     {
       "id": "dyeb34ts",
       "file": "20180220_185618000_iOS.png",
+      "title": "Availability calendar with preferred hours marked",
+      "description": "Month calendar with green dots under upcoming dates and a list of recurring preferred time ranges for each day.",
       "tags": [
         "Calendar",
         "Button",
@@ -91,6 +103,8 @@
     {
       "id": "v1yyktrw",
       "file": "20180220_185620000_iOS.png",
+      "title": "Onboarding prompt to enable notifications",
+      "description": "White onboarding screen with a green bell illustration, a reason to allow schedule and message alerts, an enable button and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -102,6 +116,8 @@
     {
       "id": "j4zj4826",
       "file": "20180220_185625000_iOS.png",
+      "title": "Onboarding notification preferences with toggles",
+      "description": "Setup screen with text and email notification toggles, shift reminder and do not disturb rows, a Save Preferences button and Skip.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -113,6 +129,8 @@
     {
       "id": "0f0b4968",
       "file": "20180220_185642000_iOS.png",
+      "title": "Confirm upcoming shifts list",
+      "description": "Screen asking the worker to confirm scheduled shifts, showing one shift row grouped by date, with Confirm Shifts and Remind Me Later actions.",
       "tags": [
         "Action Option",
         "Button",
@@ -123,6 +141,8 @@
     {
       "id": "e1t7kcpg",
       "file": "20180220_185649000_iOS.png",
+      "title": "Shift details with confirm button",
+      "description": "Shift detail rows for date, time, location and position, a contact manager link for conflicts and a full-width Confirm Shift button.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -134,6 +154,8 @@
     {
       "id": "zn4zaqjp",
       "file": "20180220_185654000_iOS.png",
+      "title": "Employee dashboard with profile progress card",
+      "description": "Home dashboard of stacked cards for profile completion, next shift, requests, unread messages and availability, above a five-item tab bar.",
       "tags": [
         "Dashboard",
         "Card",
@@ -148,6 +170,8 @@
     {
       "id": "tdxqv518",
       "file": "20180220_185657000_iOS.png",
+      "title": "Team chat welcome popup",
+      "description": "Dimmed chat list behind a centred card with a speech bubble explaining workplace messaging, illustrated coworkers and a Start Chatting button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -162,6 +186,8 @@
     {
       "id": "zrvzk93w",
       "file": "20180220_185700000_iOS.png",
+      "title": "Chat list with one unread workplace thread",
+      "description": "Team messaging inbox with a single workplace conversation marked by a red dot, a compose icon and the chat tab badged.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -176,6 +202,8 @@
     {
       "id": "6s3hwq2v",
       "file": "20180220_185703000_iOS.png",
+      "title": "Workplace group chat thread with messages",
+      "description": "Conversation view with a recipient line, grey message bubbles with timestamps and read label, and a message composer with camera button.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -188,6 +216,8 @@
     {
       "id": "dptq452w",
       "file": "20180220_185751000_iOS.png",
+      "title": "Profile completion checklist",
+      "description": "Progress ring at forty percent above remaining setup tasks and completed items with green checks, with a red Dismiss This Guide link.",
       "tags": [
         "Account Setup",
         "Progress Indicator",
@@ -200,6 +230,8 @@
     {
       "id": "9d05zhh2",
       "file": "20180220_185802000_iOS.png",
+      "title": "Requests screen with accepted time off",
+      "description": "Requests grouped into needing action, awaiting others and other requests, with empty notes for the first two and an accepted time-off card.",
       "tags": [
         "Home",
         "Button",
@@ -210,6 +242,8 @@
     {
       "id": "0b5h7ny8",
       "file": "20180220_185805000_iOS.png",
+      "title": "New time off request form",
+      "description": "Blank request form with start and end date, time-off type, message field and a whole days or partial day segmented control.",
       "tags": [
         "Action Option",
         "Button",
@@ -221,6 +255,8 @@
     {
       "id": "7e0xn0sk",
       "file": "20180220_185814000_iOS.png",
+      "title": "New chat recipient picker",
+      "description": "Compose screen with optional chat name, To field with a filter button and an alphabetical coworker list.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -234,6 +270,8 @@
     {
       "id": "ma6xb7jw",
       "file": "20180220_185821000_iOS.png",
+      "title": "Recipient filter popover by position and location",
+      "description": "Popover over the new chat screen listing colour-coded positions and a location checkbox, with a Clear All link.",
       "tags": [
         "Filter & Sort",
         "Checkbox",
@@ -245,6 +283,8 @@
     {
       "id": "t50a0xsj",
       "file": "20180220_185829000_iOS.png",
+      "title": "Empty direct chat with keyboard open",
+      "description": "New one-to-one conversation with a smiling chat illustration, a prompt to start talking, an empty composer and the keyboard.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -257,6 +297,8 @@
     {
       "id": "bx01ejea",
       "file": "20180220_185838000_iOS.png",
+      "title": "Group chat with first sent message",
+      "description": "Group conversation that is mostly blank, with one green outgoing bubble marked delivered at the bottom and an info button in the header.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -270,6 +312,8 @@
     {
       "id": "nq93a1mn",
       "file": "20180220_185848000_iOS.png",
+      "title": "Group chat details with leave option",
+      "description": "Chat settings with a name field, Add Coworkers row, member list and a red Leave Conversation action.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -282,6 +326,8 @@
     {
       "id": "dr3sphes",
       "file": "20180220_185856000_iOS.png",
+      "title": "Photo library permission alert in chat",
+      "description": "System permission dialog asking for photo access, over a dimmed action sheet with Photo Library, Take Photo and Cancel.",
       "tags": [
         "Permission",
         "Dialog",
@@ -293,6 +339,8 @@
     {
       "id": "yvfne0bb",
       "file": "20180220_185903000_iOS.png",
+      "title": "Attach photo action sheet with recent thumbnails",
+      "description": "Bottom action sheet in a chat showing a strip of recent images above Photo Library, Take Photo and Cancel.",
       "tags": [
         "Media Editor",
         "Button",
@@ -304,6 +352,8 @@
     {
       "id": "gt1wx6fk",
       "file": "20180220_185908000_iOS.png",
+      "title": "Chat composer with attached screenshot preview",
+      "description": "Conversation with a selected image previewed inside the message box, a green Send link and the keyboard open.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -316,6 +366,8 @@
     {
       "id": "v7gsk5pd",
       "file": "20180220_185915000_iOS.png",
+      "title": "Camera permission alert over attach sheet",
+      "description": "System dialog requesting camera access for chat and profile pictures, shown over the photo action sheet in a dimmed conversation.",
       "tags": [
         "Permission",
         "Dialog",
@@ -327,6 +379,8 @@
     {
       "id": "vtym0dft",
       "file": "20180220_185916000_iOS.png",
+      "title": "Camera access dialog in chat, repeat capture",
+      "description": "Same camera permission alert over the dimmed attach sheet and conversation, with Don't Allow and OK buttons.",
       "tags": [
         "Permission",
         "Dialog",
@@ -338,6 +392,8 @@
     {
       "id": "y66r221t",
       "file": "20180220_185924000_iOS.png",
+      "title": "Camera viewfinder for a chat photo",
+      "description": "System camera in photo mode showing a woven fabric surface, with flash, shutter, flip camera and Cancel controls.",
       "tags": [
         "Media Editor",
         "Photo",
@@ -351,6 +407,8 @@
     {
       "id": "5vka5zdp",
       "file": "20180220_185930000_iOS.png",
+      "title": "Captured photo review with retake option",
+      "description": "Camera confirmation screen showing the taken picture of woven fabric with Retake and Use Photo buttons.",
       "tags": [
         "Media Editor",
         "Photo",
@@ -362,6 +420,8 @@
     {
       "id": "x1y4sey2",
       "file": "20180220_185933000_iOS.png",
+      "title": "Chat composer with camera photo attached",
+      "description": "Conversation with the just-taken photo previewed in the message box, a Send link and the keyboard open.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -375,6 +435,8 @@
     {
       "id": "jvpz8shj",
       "file": "20180220_185941000_iOS.png",
+      "title": "Chat list with group and workplace threads",
+      "description": "Messaging inbox with a workplace channel showing an image preview and a two-person group thread, chat tab active.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -388,6 +450,8 @@
     {
       "id": "ra7p5tg2",
       "file": "20180220_185946000_iOS.png",
+      "title": "More menu with account and workplace settings",
+      "description": "Grouped settings list with icons for profile, alerts, calendar sync, availability, hours and log out, then coworker and request rows.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -401,6 +465,8 @@
     {
       "id": "8ehtqhnx",
       "file": "20180220_190008000_iOS.png",
+      "title": "Empty alerts popover on dashboard",
+      "description": "Popover dropping from the bell icon with a No Alerts message, over the dimmed employee dashboard.",
       "tags": [
         "Dashboard",
         "Banner",
@@ -414,6 +480,8 @@
     {
       "id": "bw2kvsrr",
       "file": "690x0w-1.jpg",
+      "title": "Promo slide for sharing availability",
+      "description": "Green marketing slide with a headline above an outlined phone showing an availability calendar with unavailable and preferred entries.",
       "tags": [
         "Calendar",
         "Button",
@@ -427,6 +495,8 @@
     {
       "id": "r1ktaw8y",
       "file": "690x0w-2.jpg",
+      "title": "Promo slide for viewing team schedules",
+      "description": "Green marketing slide with a phone mockup of a weekly shift list, shift filter tabs and a total hours bar.",
       "tags": [
         "Home",
         "Button",
@@ -441,6 +511,8 @@
     {
       "id": "cvwce4xn",
       "file": "690x0w-3.jpg",
+      "title": "Promo slide for managing shift swaps",
+      "description": "Green marketing slide with a phone mockup of a swap request, checkable list of potential trades and Select All or None.",
       "tags": [
         "Home",
         "Button",
@@ -453,6 +525,8 @@
     {
       "id": "qethew8v",
       "file": "690x0w-4.jpg",
+      "title": "Promo slide for direct and group chat",
+      "description": "Green marketing slide with a phone mockup of a two-way message thread that includes a photo of a water bottle.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -466,6 +540,8 @@
     {
       "id": "7vhm6cwg",
       "file": "690x0w.jpg",
+      "title": "Promo slide for scheduling and time clock",
+      "description": "Green marketing slide with a phone mockup of the dashboard showing the next shift, a Clock Out button and coworker avatars.",
       "tags": [
         "Home",
         "Button",
@@ -480,6 +556,8 @@
     {
       "id": "rypm8cc1",
       "file": "942x0w-1.jpg",
+      "title": "Tablet promo for sharing availability",
+      "description": "Green marketing slide with a tablet outline showing a month calendar and daily unavailable entries.",
       "tags": [
         "Calendar",
         "Table",
@@ -495,6 +573,8 @@
     {
       "id": "pz6hya3s",
       "file": "942x0w-2.jpg",
+      "title": "Tablet promo for viewing team schedules",
+      "description": "Green marketing slide with a tablet outline showing a week of shift rows, filter tabs and a total hours bar.",
       "tags": [
         "Home",
         "Text Field",
@@ -508,6 +588,8 @@
     {
       "id": "d5e1ba3g",
       "file": "942x0w-3.jpg",
+      "title": "Tablet promo for managing shift swaps",
+      "description": "Green marketing slide with a tablet outline of a swap request with two potential trades ticked and a mostly empty area below.",
       "tags": [
         "Home",
         "Avatar",
@@ -522,6 +604,8 @@
     {
       "id": "52kwh60w",
       "file": "942x0w-4.jpg",
+      "title": "Tablet promo for direct and group chat",
+      "description": "Green marketing slide with a tablet outline of a message thread containing a photo of stacked binders.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -536,6 +620,8 @@
     {
       "id": "jjydfwg0",
       "file": "942x0w.jpg",
+      "title": "Tablet promo for attendance dashboard",
+      "description": "Green marketing slide with a tablet dashboard: next shift, geofence map with Clock Out, alert counts and an employee clock-in activity list.",
       "tags": [
         "Home",
         "Banner",
@@ -551,6 +637,8 @@
     {
       "id": "jd2v8sm9",
       "file": "unnamed-1.png",
+      "title": "Android promo for managing shift swaps",
+      "description": "Green marketing slide with an Android phone outline showing a swap request and checkbox list of shifts grouped by date.",
       "tags": [
         "Home",
         "Avatar",
@@ -564,6 +652,8 @@
     {
       "id": "jtgrjd2e",
       "file": "unnamed-2.png",
+      "title": "Android promo for sharing availability",
+      "description": "Green marketing slide with an Android phone outline of a month calendar and recurring unavailable entries.",
       "tags": [
         "Calendar",
         "Button",
@@ -577,6 +667,8 @@
     {
       "id": "f4fjgzcs",
       "file": "unnamed-3.png",
+      "title": "Android promo for viewing team schedules",
+      "description": "Green marketing slide with an Android phone outline of a weekly schedule with shift tabs, date strip and shift rows.",
       "tags": [
         "Home",
         "Banner",
@@ -591,6 +683,8 @@
     {
       "id": "mjk6xdyy",
       "file": "unnamed-4.png",
+      "title": "Android promo for direct and group chat",
+      "description": "Green marketing slide with an Android phone outline of a message thread about requesting time off.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -602,6 +696,8 @@
     {
       "id": "t409qenh",
       "file": "unnamed-5.png",
+      "title": "Android tablet promo for clock in dashboard",
+      "description": "Green marketing slide with an Android tablet dashboard showing next shift, location map with Clock In, open shifts and recognition links.",
       "tags": [
         "Home",
         "Banner",
@@ -617,6 +713,8 @@
     {
       "id": "m0kn0h36",
       "file": "unnamed-6.png",
+      "title": "Android tablet promo for shift swaps",
+      "description": "Green marketing slide with an Android tablet outline listing many ticked coworker shifts under a swap request.",
       "tags": [
         "Home",
         "Text Field",
@@ -630,6 +728,8 @@
     {
       "id": "nv2pwdf2",
       "file": "unnamed-7.png",
+      "title": "Android tablet promo for availability",
+      "description": "Green marketing slide with an Android tablet outline of a month calendar and day list with available and unavailable rows.",
       "tags": [
         "Calendar",
         "Button",
@@ -644,6 +744,8 @@
     {
       "id": "vah7az9r",
       "file": "unnamed-8.png",
+      "title": "Android tablet promo for team schedules",
+      "description": "Green marketing slide with an Android tablet outline of a weekly shift list with All, Open and My Shifts tabs.",
       "tags": [
         "Home",
         "Text Field",
@@ -656,6 +758,8 @@
     {
       "id": "9w3309pg",
       "file": "unnamed-9.png",
+      "title": "Android tablet promo for chat",
+      "description": "Green marketing slide with an Android tablet outline of a conversation with a binder photo and message composer.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -670,6 +774,8 @@
     {
       "id": "d8mgxfew",
       "file": "unnamed.png",
+      "title": "Android promo for scheduling and time clock",
+      "description": "Green marketing slide with an Android phone dashboard showing next shift, map with Clock In and coworkers working today.",
       "tags": [
         "Home",
         "Banner",

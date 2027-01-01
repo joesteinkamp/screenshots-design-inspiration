@@ -13,6 +13,8 @@
     {
       "id": "0g4p76hv",
       "file": "20180426_024037000_iOS.png",
+      "title": "Moving app onboarding about push a button",
+      "description": "First of three purple slides with a sofa illustration, headline, page arrows and a yellow Get started.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -24,6 +26,8 @@
     {
       "id": "gv1ewmph",
       "file": "20180426_024041000_iOS.png",
+      "title": "Onboarding slide showing movers and van",
+      "description": "Second slide explaining that movers do the heavy work, with furniture and van art and Get started.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -35,6 +39,8 @@
     {
       "id": "2tpkzen1",
       "file": "20180426_024046000_iOS.png",
+      "title": "Onboarding slide on damage coverage",
+      "description": "Third slide with checkmarked furniture illustration and coverage promise above Get started.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -48,6 +54,8 @@
     {
       "id": "csv39egp",
       "file": "20180426_024055000_iOS.png",
+      "title": "Phone number entry with dial pad",
+      "description": "Purple phone number step with Next in the header, explanation text and numeric keypad.",
       "tags": [
         "Signup",
         "Text Field",
@@ -59,6 +67,8 @@
     {
       "id": "t3w8dy4h",
       "file": "20180426_024107000_iOS.png",
+      "title": "Verification code with incoming text banner",
+      "description": "Code entry with resend link and keypad while a text message notification shows the code at top.",
       "tags": [
         "Verification",
         "Text Field",
@@ -70,6 +80,8 @@
     {
       "id": "e5mct119",
       "file": "20180426_024118000_iOS.png",
+      "title": "Complete profile form, empty",
+      "description": "Profile form with a Facebook autofill button, name and email fields, a prefilled phone number and Save.",
       "tags": [
         "Account Setup",
         "Button",
@@ -80,6 +92,8 @@
     {
       "id": "9zq9gant",
       "file": "20180426_024130000_iOS.png",
+      "title": "Profile form filling name with keyboard",
+      "description": "Complete profile form with first and last name typed, the last name focused and the keyboard open.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -91,6 +105,8 @@
     {
       "id": "z2wqskrn",
       "file": "20180426_024146000_iOS.png",
+      "title": "Location permission over move categories",
+      "description": "System location prompt over the dimmed category grid, explaining pickup uses the current position.",
       "tags": [
         "Permission",
         "Button",
@@ -102,6 +118,8 @@
     {
       "id": "2taezs8d",
       "file": "20180426_024149000_iOS.png",
+      "title": "Move type category tile grid",
+      "description": "Two-column illustrated tiles for store delivery, small move, storage, donation and junk removal.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -114,6 +132,8 @@
     {
       "id": "gg472qz3",
       "file": "20180426_024211000_iOS.png",
+      "title": "Welcome email from moving service",
+      "description": "Email open in a mail app with truck illustration header, Get started button, feature blocks and a reply bar.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -128,6 +148,8 @@
     {
       "id": "geqb0k7s",
       "file": "20180426_024223000_iOS.png",
+      "title": "Welcome email footer with app badges",
+      "description": "Lower part of the email with a free estimate call to action, app store badges, unsubscribe text and reply bar.",
       "tags": [
         "Home",
         "Button",
@@ -142,6 +164,8 @@
     {
       "id": "n8pfdnd8",
       "file": "20180426_024236000_iOS.png",
+      "title": "Pickup location pin on map",
+      "description": "Full map with a centered pickup pin, locate button, detected address row and Continue.",
       "tags": [
         "Map",
         "Map Pin",
@@ -156,6 +180,8 @@
     {
       "id": "mp93r0c0",
       "file": "20180426_024335000_iOS.png",
+      "title": "Destination step awaiting address",
+      "description": "Map with the pickup listed and an empty Enter Destination row and matching button.",
       "tags": [
         "Map",
         "Map Pin",
@@ -168,6 +194,8 @@
     {
       "id": "hmb68fjx",
       "file": "20180426_024354000_iOS.png",
+      "title": "Route preview with destination chosen",
+      "description": "Map drawing the route between two pins, with both addresses listed and Continue.",
       "tags": [
         "Map",
         "Map Pin",
@@ -182,6 +210,8 @@
     {
       "id": "rdtzdszv",
       "file": "20180426_024357000_iOS.png",
+      "title": "Vehicle choice between pickup, van, XL",
+      "description": "Movers illustration, advice text and three vehicle tiles along the bottom.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -195,6 +225,8 @@
     {
       "id": "0ad9dsc1",
       "file": "20180426_024405000_iOS.png",
+      "title": "Van details with size and rate",
+      "description": "Selected van with dimensions, suitability text, vehicle switcher, included movers, per-minute rate and Continue.",
       "tags": [
         "Product Detail",
         "Hero Image",
@@ -208,6 +240,8 @@
     {
       "id": "1jaq9at9",
       "file": "20180426_024410000_iOS.png",
+      "title": "Price estimate slider at single item",
+      "description": "Bottom card breaking down fare, mileage and labor into a total, with a load-size slider at the low end.",
       "tags": [
         "Checkout",
         "Slider",
@@ -221,6 +255,8 @@
     {
       "id": "z22nq7ke",
       "file": "20180426_024435000_iOS.png",
+      "title": "Price estimate slider at room full",
+      "description": "Same estimate card with the slider moved to a room of items, raising labor time and total.",
       "tags": [
         "Checkout",
         "Button",
@@ -232,6 +268,8 @@
     {
       "id": "nb61ftve",
       "file": "20180426_024445000_iOS.png",
+      "title": "Pickup time picker set to today",
+      "description": "Vehicle summary and rate above a wheel picker with arrival within 30 minutes selected.",
       "tags": [
         "Checkout",
         "Button",
@@ -243,6 +281,8 @@
     {
       "id": "7wzsg6vv",
       "file": "20180426_024453000_iOS.png",
+      "title": "Pickup time wheel with future date",
+      "description": "Time wheel scrolled to a later date and morning hour window, above Continue.",
       "tags": [
         "Checkout",
         "Button",
@@ -255,6 +295,8 @@
     {
       "id": "a4v2kq07",
       "file": "20180426_024511000_iOS.png",
+      "title": "Describe your move with photo upload",
+      "description": "Large instruction text box, add receipt or photos button, additional contacts row and an inactive bottom bar.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -267,6 +309,8 @@
     {
       "id": "xax56ezf",
       "file": "20180426_024532000_iOS.png",
+      "title": "Photo source action sheet for move",
+      "description": "Action sheet to take a photo, choose from library or dismiss over the dimmed description form.",
       "tags": [
         "Account Setup",
         "Button",
@@ -278,6 +322,8 @@
     {
       "id": "fwjskpgn",
       "file": "20180426_024535000_iOS.png",
+      "title": "Camera access permission for item photos",
+      "description": "System camera permission alert explaining photos of items being moved, over the dimmed form.",
       "tags": [
         "Permission",
         "Button",
@@ -290,6 +336,8 @@
     {
       "id": "j65eh5xc",
       "file": "20180426_024549000_iOS.png",
+      "title": "Move details with photo thumbnail attached",
+      "description": "Form showing one removable photo thumbnail, Add More, contacts row and an active Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -303,6 +351,8 @@
     {
       "id": "jvnf2b7q",
       "file": "20180426_024556000_iOS.png",
+      "title": "Booking summary with Apple Pay and promo",
+      "description": "Confirmation screen with pickup address and window, van illustration, rate, payment row, promo field and Schedule Van.",
       "tags": [
         "Checkout",
         "Button",

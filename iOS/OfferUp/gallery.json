@@ -13,6 +13,8 @@
     {
       "id": "hzprz041",
       "file": "20180511_233210000_iOS.png",
+      "title": "Set location with empty zip field",
+      "description": "Blurred map behind a question, a Get my location button, an empty zip code field and Save location.",
       "tags": [
         "Set",
         "Account Setup",
@@ -24,6 +26,8 @@
     {
       "id": "bts65kky",
       "file": "20180511_233213000_iOS.png",
+      "title": "Turn on location services modal",
+      "description": "App dialog with pin icon asking to enable location, with Not Now and Enable, over the dimmed location screen.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -35,6 +39,8 @@
     {
       "id": "gh5awj78",
       "file": "20180511_233216000_iOS.png",
+      "title": "Location system alert over set location",
+      "description": "System permission dialog for location access above the dimmed search location screen.",
       "tags": [
         "Permission",
         "Dialog",
@@ -46,6 +52,8 @@
     {
       "id": "d2tsadfe",
       "file": "20180511_233222000_iOS.png",
+      "title": "Set location with zip and city resolved",
+      "description": "The location screen with a zip code entered and the matching city shown above Save location.",
       "tags": [
         "Search",
         "Text Field",
@@ -56,6 +64,8 @@
     {
       "id": "4cgsr9xm",
       "file": "20180511_233227000_iOS.png",
+      "title": "Marketplace photo grid with sell tooltip",
+      "description": "Search bar, Meet local and Ship to me tabs, a masonry grid of listing photos and an orange tooltip over the camera tab.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -70,6 +80,8 @@
     {
       "id": "c55mh2ea",
       "file": "20180511_233253000_iOS.png",
+      "title": "Welcome modal offering shop or sell",
+      "description": "Illustrated popup of houses and pins with a welcome message and two buttons, Shop and Sell, over the listing grid.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -83,6 +95,8 @@
     {
       "id": "8prgw57n",
       "file": "20180511_233339000_iOS.png",
+      "title": "Listing detail with full photo and price tag",
+      "description": "Large product photo with a green price tag, title, location, seller rating and pinned Ask and Make offer buttons.",
       "tags": [
         "Product Detail",
         "Hero Image",
@@ -96,6 +110,8 @@
     {
       "id": "mxj4wfr9",
       "file": "20180511_233345000_iOS.png",
+      "title": "Scrolled listing with approximate location map",
+      "description": "Collapsed header with price, seller rating, category, save, report and share buttons and a circle-area map.",
       "tags": [
         "Product Detail",
         "Button",

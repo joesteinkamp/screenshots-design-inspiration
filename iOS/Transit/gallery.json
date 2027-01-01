@@ -14,6 +14,8 @@
     {
       "id": "5xf6568q",
       "file": "20180616_174913000_iOS.png",
+      "title": "Location primer with line-drawn bus",
+      "description": "Green full-screen pre-prompt with a bus illustration, explanation and Maybe Later and Got it buttons.",
       "tags": [
         "Permission",
         "Button",
@@ -25,6 +27,8 @@
     {
       "id": "kp9t3qd8",
       "file": "20180616_174917000_iOS.png",
+      "title": "Location alert while searching for position",
+      "description": "iOS location alert over a dimmed green screen with a spinner and a message about finding the user's location.",
       "tags": [
         "Permission",
         "Button",
@@ -36,6 +40,8 @@
     {
       "id": "mmjwezrw",
       "file": "20180616_174920000_iOS.png",
+      "title": "Rail map with nearby departures list",
+      "description": "Map of rail lines and current position above color-coded route cards showing minutes to departure and a GO button.",
       "tags": [
         "Map",
         "Map Pin",

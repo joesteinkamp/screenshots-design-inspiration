@@ -13,6 +13,8 @@
     {
       "id": "bmwsgg9a",
       "file": "20180815_172620000_iOS.png",
+      "title": "Camera app welcome screen over landscape",
+      "description": "Dark screen with a black-and-white landscape photo, ring logo, welcome heading, short pitch and a white Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Loading Indicator",
@@ -25,6 +27,8 @@
     {
       "id": "nwnxfzds",
       "file": "20180815_172623000_iOS.png",
+      "title": "Gesture and control wheel tutorial",
+      "description": "Black onboarding screen with line icons explaining swiping down and a control wheel, above Read the Manual and Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -36,6 +40,8 @@
     {
       "id": "n2jqs9sw",
       "file": "20180815_172643000_iOS.png",
+      "title": "Permissions priming cards with Accept",
+      "description": "Stacked dark cards marked required or optional for camera, photos, location and microphone, with Accept and Privacy Policy.",
       "tags": [
         "Permission",
         "Text Field",
@@ -47,6 +53,8 @@
     {
       "id": "046ccpzr",
       "file": "20180815_172647000_iOS.png",
+      "title": "Camera access alert over permissions",
+      "description": "System camera permission dialog over the dimmed stack of permission cards.",
       "tags": [
         "Permission",
         "Dialog",
@@ -58,6 +66,8 @@
     {
       "id": "79ad0yzc",
       "file": "20180815_172651000_iOS.png",
+      "title": "Photos access alert, camera card granted",
+      "description": "Photo library permission dialog with the camera card already turned white to show it was granted.",
       "tags": [
         "Permission",
         "Dialog",
@@ -69,6 +79,8 @@
     {
       "id": "p249b7ht",
       "file": "20180815_172656000_iOS.png",
+      "title": "Permissions with two access cards granted",
+      "description": "Camera and photos cards filled white, location and microphone still dark, with Not Now and Accept.",
       "tags": [
         "Permission",
         "Text Field",
@@ -80,6 +92,8 @@
     {
       "id": "1qe6cx4b",
       "file": "20180815_172659000_iOS.png",
+      "title": "Location access alert over permissions",
+      "description": "System location dialog explaining geotagging, over the dimmed permission cards.",
       "tags": [
         "Permission",
         "Dialog",
@@ -91,6 +105,8 @@
     {
       "id": "765fvv9e",
       "file": "20180815_172713000_iOS.png",
+      "title": "Microphone access alert over permissions",
+      "description": "System microphone dialog for audio in live photos, with the button below now reading Start.",
       "tags": [
         "Permission",
         "Dialog",
@@ -102,6 +118,8 @@
     {
       "id": "2tf2pz36",
       "file": "20180815_172716000_iOS.png",
+      "title": "All permissions granted, ready to start",
+      "description": "All four permission cards filled white with a Start button at the bottom.",
       "tags": [
         "Permission",
         "Text Field",

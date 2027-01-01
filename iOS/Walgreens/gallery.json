@@ -14,6 +14,8 @@
     {
       "id": "ytpevrbw",
       "file": "20181115_213625000_iOS.png",
+      "title": "Store finder with location settings instructions",
+      "description": "Search field above a storefront illustration, numbered steps to enable location and a Go to Settings button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "8a1w4ws8",
       "file": "20190211_173409000_iOS.png",
+      "title": "Feature tour page on finding care",
+      "description": "Blue carousel page with a doctor illustration, health services text and button, Skip, dots and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -39,6 +43,8 @@
     {
       "id": "vstb7gg5",
       "file": "20190211_173413000_iOS.png",
+      "title": "Medication tour with blank phone illustration",
+      "description": "Carousel page on refills and reminders, its phone graphic still empty beside a pharmacy bag, with Go to Prescriptions.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -50,6 +56,8 @@
     {
       "id": "ygb7b1qb",
       "file": "20190211_173415000_iOS.png",
+      "title": "Medication tour with chat and pill bottle",
+      "description": "The refill tour page with the phone now showing a pharmacist chat and a prescription bottle.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -64,6 +72,8 @@
     {
       "id": "gaw06je7",
       "file": "20190211_173421000_iOS.png",
+      "title": "Feature tour page on coupons and weekly ad",
+      "description": "Carousel page with hands clipping a coupon on a phone and a Go to Weekly Ad and Coupons button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -76,6 +86,8 @@
     {
       "id": "vvbtbqrk",
       "file": "20190211_173424000_iOS.png",
+      "title": "Feature tour page on photo printing",
+      "description": "Last carousel page with framed photo illustrations, text on prints and cards, Go to Photo and Done.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -87,6 +99,8 @@
     {
       "id": "8qkwzwd2",
       "file": "20190211_173430000_iOS.png",
+      "title": "Use my location primer with storefront",
+      "description": "Illustrated store above an explanation, a Use My Location button and Maybe Later link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -98,6 +112,8 @@
     {
       "id": "9g4z8bb2",
       "file": "20190211_173435000_iOS.png",
+      "title": "Location permission alert with always option",
+      "description": "iOS location alert offering while using, always or don't allow, over the dimmed primer.",
       "tags": [
         "Permission",
         "Dialog",
@@ -110,6 +126,8 @@
     {
       "id": "ksmskb44",
       "file": "20190211_173439000_iOS.png",
+      "title": "Notification opt-in primer with sample alerts",
+      "description": "Phone illustration showing refill and weekly ad notifications, with Send Me Notifications and Maybe Later.",
       "tags": [
         "Notifications",
         "Button",
@@ -120,6 +138,8 @@
     {
       "id": "w3ksh2vy",
       "file": "20190211_173444000_iOS.png",
+      "title": "Camera permission alert over pharmacy home",
+      "description": "Camera access alert over a dimmed home with rewards, coupons and a coach mark tooltip.",
       "tags": [
         "Permission",
         "Dialog",
@@ -131,6 +151,8 @@
     {
       "id": "shjtjq0c",
       "file": "20190211_173449000_iOS.png",
+      "title": "Pharmacy home with rewards and coupon cards",
+      "description": "Store-named header over a rewards banner, coupon carousel with clip by scan and Clip buttons, then a prescriptions row.",
       "tags": [
         "Home",
         "Button",
@@ -144,6 +166,8 @@
     {
       "id": "rz8a0484",
       "file": "20190211_173510000_iOS.png",
+      "title": "Pharmacy home scrolled to service menu",
+      "description": "Icon list for prescriptions, health, shop, photo and weekly ad, with refill, rewards and store finder shortcuts.",
       "tags": [
         "Home",
         "Button",
@@ -157,6 +181,8 @@
     {
       "id": "dq8w6nw7",
       "file": "20190211_173518000_iOS.png",
+      "title": "Photo products hub with promo banner",
+      "description": "Photo section with a discount code strip and large image tiles for prints, photo cards and collage prints.",
       "tags": [
         "Product Detail",
         "Card",
@@ -170,6 +196,8 @@
     {
       "id": "rc3qb9sy",
       "file": "20190211_173534000_iOS.png",
+      "title": "Canvas and decor product cards",
+      "description": "Product listing with image carousels, starting prices, descriptions and Get Started buttons for canvas and floating frames.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -184,6 +212,8 @@
     {
       "id": "w29wp8py",
       "file": "20190211_173605000_iOS.png",
+      "title": "Poster size picker with prices",
+      "description": "Bottom list of four poster sizes and prices with Cancel, over the dimmed decor page.",
       "tags": [
         "Product Detail",
         "Button",
@@ -196,6 +226,8 @@
     {
       "id": "wcy921gm",
       "file": "20190211_173616000_iOS.png",
+      "title": "Photo source chooser for a print order",
+      "description": "Bottom sheet offering device, store account or Dropbox photos over the dimmed product page.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -209,6 +241,8 @@
     {
       "id": "zc0ajfn5",
       "file": "20190211_173623000_iOS.png",
+      "title": "Photo library permission alert",
+      "description": "iOS alert asking to access photos for creating products, over a blank dimmed All Photos picker.",
       "tags": [
         "Permission",
         "Dialog",
@@ -220,6 +254,8 @@
     {
       "id": "n6mc7g06",
       "file": "20190211_173629000_iOS.png",
+      "title": "Photo picker grid with low resolution warnings",
+      "description": "Three-column grid of today's images, each flagged low-resolution, under an All Photos dropdown.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -234,6 +270,8 @@
     {
       "id": "gjpkhq8r",
       "file": "20190211_174342000_iOS.png",
+      "title": "In-app feedback survey popup",
+      "description": "Modal with a logo and close icon offering to email or text a survey, over a dimmed product page.",
       "tags": [
         "Feedback",
         "Button",
@@ -247,6 +285,8 @@
     {
       "id": "8enx8y9n",
       "file": "20190211_230243000_iOS.png",
+      "title": "Company values poster titled passionate",
+      "description": "Not an app screen: a Shiftgig poster with a large headline, illustration of fans on a sofa and value statements.",
       "tags": [
         "Feature Info",
         "Avatar",
@@ -260,6 +300,8 @@
     {
       "id": "jp1k4fks",
       "file": "20190211_230244000_iOS.png",
+      "title": "Company values poster titled thoughtful",
+      "description": "Not an app screen: a Shiftgig poster with an illustration of someone reading on stacked books above bulleted behaviours.",
       "tags": [
         "Article Detail",
         "Illustration",
@@ -273,6 +315,8 @@
     {
       "id": "5zha4g59",
       "file": "20190211_230245000_iOS.png",
+      "title": "Company values poster titled innovative",
+      "description": "Not an app screen: a Shiftgig poster showing two people with sticky notes above a list of behaviours.",
       "tags": [
         "Feature Info",
         "Avatar",
@@ -286,6 +330,8 @@
     {
       "id": "58q5nere",
       "file": "20190211_231502000_iOS.png",
+      "title": "Crop step for a poster print",
+      "description": "Dark crop view with corner handles around the chosen image, rotate and orientation buttons and Next.",
       "tags": [
         "Product Detail",
         "Avatar",
@@ -300,6 +346,8 @@
     {
       "id": "pj1qcf7b",
       "file": "20190211_231506000_iOS.png",
+      "title": "Poster order details with quantity and size",
+      "description": "Order summary with promo code link, estimated total, poster preview, quantity stepper, size field and Next.",
       "tags": [
         "Order Detail",
         "Button",
@@ -311,6 +359,8 @@
     {
       "id": "6hesmxxn",
       "file": "20190211_231512000_iOS.png",
+      "title": "Pickup store selection loading",
+      "description": "Select Store screen with a city or ZIP search and a dimmed loading spinner.",
       "tags": [
         "Loading",
         "Search Bar",
@@ -322,6 +372,8 @@
     {
       "id": "khqmmf0g",
       "file": "20190211_231534000_iOS.png",
+      "title": "Empty contact information form for pickup",
+      "description": "Form with a save toggle, name, phone and email fields, text alert and marketing toggles and Next.",
       "tags": [
         "Account Setup",
         "Checkbox",
@@ -334,6 +386,8 @@
     {
       "id": "t7jf7y7p",
       "file": "20190211_231538000_iOS.png",
+      "title": "Contact form first name with keyboard",
+      "description": "The contact form with the first name field focused and the keyboard covering the lower fields.",
       "tags": [
         "Signup",
         "Text Field",
@@ -345,6 +399,8 @@
     {
       "id": "fmwcd7wb",
       "file": "20190211_231611000_iOS.png",
+      "title": "Order review with total and pickup store",
+      "description": "Review page with line item, estimated tax, total, pickup store with hours and contact summary.",
       "tags": [
         "Checkout",
         "Text Field",
@@ -355,6 +411,8 @@
     {
       "id": "a3gv64af",
       "file": "20190211_231626000_iOS.png",
+      "title": "Order review awaiting terms agreement",
+      "description": "Review scrolled to an off terms toggle, a photos sent check and a disabled Submit Order button.",
       "tags": [
         "Order Detail",
         "Text Field",
@@ -366,6 +424,8 @@
     {
       "id": "gb88kx44",
       "file": "20190211_231830000_iOS.png",
+      "title": "Order confirmation with pickup time",
+      "description": "Success screen with a green check, ready time, order summary, store, order number, contact details and Done.",
       "tags": [
         "Order Confirmation",
         "Button",
@@ -376,6 +436,8 @@
     {
       "id": "za36qvn5",
       "file": "20190211_232021000_iOS.png",
+      "title": "Order review with terms accepted",
+      "description": "Terms toggle switched on, photo upload progress at one of one and an enabled Submit Order button.",
       "tags": [
         "Order Confirmation",
         "Button",

@@ -14,6 +14,8 @@
     {
       "id": "8g1q774c",
       "file": "20171205_165017000_iOS.png",
+      "title": "Location priming with hand pointer, second capture",
+      "description": "Yellow explanation screen with a mock location permission box and a hand icon pointing at Always Allow.",
       "tags": [
         "Permission",
         "Button",
@@ -28,6 +30,8 @@
     {
       "id": "s0npvhqv",
       "file": "20171205_165025000_iOS.png",
+      "title": "Location permission dialog on dimmed yellow",
+      "description": "System location access dialog with three choices over the dimmed priming screen.",
       "tags": [
         "Permission",
         "Button",
@@ -42,6 +46,8 @@
     {
       "id": "tf1t1ntj",
       "file": "20171205_165033000_iOS.png",
+      "title": "Custom push notification explainer alert",
+      "description": "In-app popup about job notifications with OK over the skyline welcome screen.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -53,6 +59,8 @@
     {
       "id": "rv1zacmy",
       "file": "20171205_165037000_iOS.png",
+      "title": "System push permission over welcome screen",
+      "description": "Native Allow or Don't Allow notification dialog on the dimmed welcome screen.",
       "tags": [
         "Permission",
         "Button",
@@ -64,6 +72,8 @@
     {
       "id": "6tm6edgq",
       "file": "20171205_165045000_iOS.png",
+      "title": "Yellow skyline welcome and login screen",
+      "description": "Logo and welcome heading with a Find a Job button, Login link and post a job link at the bottom.",
       "tags": [
         "Guided Tour & Tutorial",
         "Logo",
@@ -75,6 +85,8 @@
     {
       "id": "ndvvahyw",
       "file": "20171205_171502000_iOS.png",
+      "title": "Business sign up form",
+      "description": "Stacked empty fields for name, email, password, phone, business name, zip and referrer with a Sign Up button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -86,6 +98,8 @@
     {
       "id": "zgnp4qrs",
       "file": "20171205_171515000_iOS.png",
+      "title": "Logged out navigation drawer",
+      "description": "Dark side menu with home, nearby jobs and profile, and Sign Up and Sign In pinned at the bottom.",
       "tags": [
         "Home",
         "Button",
@@ -100,6 +114,8 @@
     {
       "id": "w9xgjh4n",
       "file": "20171205_171531000_iOS.png",
+      "title": "Sign in form with masked password",
+      "description": "Email and password filled, Sign In button, forgot password and sign up links above the keyboard.",
       "tags": [
         "Signup",
         "Button",
@@ -112,6 +128,8 @@
     {
       "id": "xe2w2sg7",
       "file": "20171205_171537000_iOS.png",
+      "title": "Forgot password email entry",
+      "description": "Single email field and Reset Password button with the keyboard showing Go.",
       "tags": [
         "Signup",
         "Button",
@@ -123,6 +141,8 @@
     {
       "id": "7bb20gpq",
       "file": "20171205_171546000_iOS.png",
+      "title": "Business home news cards with tabs",
+      "description": "Card feed of case study, discount and how-to items above tabs for jobs, post job, notifications and profile.",
       "tags": [
         "Home",
         "Card",
@@ -137,6 +157,8 @@
     {
       "id": "kywf8trd",
       "file": "20171205_171605000_iOS.png",
+      "title": "Customer success story PDF in browser",
+      "description": "In-app browser showing a case study cover with eye shadow palettes, a yellow title block and the customer's name.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -149,6 +171,8 @@
     {
       "id": "p1ywfenv",
       "file": "20171205_171639000_iOS.png",
+      "title": "Team tutorial video on video site",
+      "description": "Video watch page for a how to create teams tutorial with actions, subscribe, an ad and up next list.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -163,6 +187,8 @@
     {
       "id": "r5t5t8zr",
       "file": "20171205_171648000_iOS.png",
+      "title": "Discount request web form in browser",
+      "description": "Hosted form with a yellow branded header asking for a company name, with one answer field and Submit.",
       "tags": [
         "Signup",
         "Text Field",
@@ -173,6 +199,8 @@
     {
       "id": "dtfyyqmw",
       "file": "20171205_171657000_iOS.png",
+      "title": "Jobs tab empty state",
+      "description": "Large briefcase outline and a no job message above a five-item tab bar.",
       "tags": [
         "Empty State",
         "Icon",
@@ -186,6 +214,8 @@
     {
       "id": "8pkjavwg",
       "file": "20171205_171727000_iOS.png",
+      "title": "Payment methods list with no cards",
+      "description": "Payment screen with empty method and default columns and a blue Add Credit Card button.",
       "tags": [
         "Payment Method",
         "Button",
@@ -196,6 +226,8 @@
     {
       "id": "2x67b9y1",
       "file": "20171205_171730000_iOS.png",
+      "title": "Add credit card billing form",
+      "description": "Card entry form with name, number, expiry, security code, billing address, default checkbox and Save Card.",
       "tags": [
         "Payment Method",
         "Text Field",
@@ -207,6 +239,8 @@
     {
       "id": "27b2s69p",
       "file": "20171205_171735000_iOS.png",
+      "title": "Notifications tab empty state",
+      "description": "Large lightning bolt outline with a no notifications message above the tabs.",
       "tags": [
         "Empty State",
         "Icon",
@@ -219,6 +253,8 @@
     {
       "id": "gaeecpeb",
       "file": "20171205_171740000_iOS.png",
+      "title": "Business profile with bridge cover photo",
+      "description": "Profile with a night bridge header, logo avatar, name and company, phone, payment method and Sign Out.",
       "tags": [
         "My Account & Profile",
         "Avatar",

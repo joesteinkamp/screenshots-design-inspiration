@@ -13,6 +13,8 @@
     {
       "id": "sv1k2d6z",
       "file": "20180511_233041000_iOS.png",
+      "title": "Notification alert on blank grey launch",
+      "description": "iOS notification permission prompt centred on an otherwise empty grey screen.",
       "tags": [
         "Permission",
         "Dialog",
@@ -24,6 +26,8 @@
     {
       "id": "4dcsy0r7",
       "file": "20180511_233045000_iOS.png",
+      "title": "First-time setup loading message",
+      "description": "White screen greeting the user, explaining a one-off setup and showing a spinner.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -35,6 +39,8 @@
     {
       "id": "x5kq6bfx",
       "file": "20180511_233114000_iOS.png",
+      "title": "Store cards with unloaded image placeholders",
+      "description": "Learning store with subject tabs and grey placeholder cards with the logo where photos have not loaded.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -48,6 +54,8 @@
     {
       "id": "x27vzz9q",
       "file": "20180511_233125000_iOS.png",
+      "title": "Free subject subscription tiles",
+      "description": "Subscriptions tab with stacked gradient cards per subject, each basic plan marked free.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -60,6 +68,8 @@
     {
       "id": "eabkgvtw",
       "file": "20180511_233142000_iOS.png",
+      "title": "Store of explorable landmarks with photos",
+      "description": "Subject tabs above large photo cards for landmarks and a space station, with three-tab bar.",
       "tags": [
         "Browse & Discover",
         "Card",

@@ -13,6 +13,8 @@
     {
       "id": "pt1q466y",
       "file": "20190106_052636000_iOS.png",
+      "title": "Investing welcome with feature cards",
+      "description": "Intro carousel of four illustrated cards for free, custom portfolios, fractional shares and automation, above Sign Up Now and Log In.",
       "tags": [
         "Feature Info",
         "Icon",
@@ -26,6 +28,8 @@
     {
       "id": "pd5tjvqc",
       "file": "20190106_052639000_iOS.png",
+      "title": "Login with two-factor code checkbox",
+      "description": "Email and password form with a two-factor authentication checkbox, forgot password link, disabled Log In and sign up link.",
       "tags": [
         "Login",
         "Button",
@@ -38,6 +42,8 @@
     {
       "id": "9pg478g4",
       "file": "20190106_052709000_iOS.png",
+      "title": "Save password prompt over updated terms",
+      "description": "System action sheet offering to save the password to the keychain over a dimmed terms and conditions update.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -50,6 +56,8 @@
     {
       "id": "qvs6x1vp",
       "file": "20190106_052711000_iOS.png",
+      "title": "Updated terms with list of agreement links",
+      "description": "Full-screen consent modal with explanation, a column of legal document links and Cancel and Confirm buttons.",
       "tags": [
         "Confirmation",
         "Button",
@@ -60,6 +68,8 @@
     {
       "id": "pqe486rf",
       "file": "20190106_052726000_iOS.png",
+      "title": "Three-step account setup overview",
+      "description": "Welcome screen with a Create, Open, Fund progress header and a vertical stepper for the three tasks above Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -70,6 +80,8 @@
     {
       "id": "z7rbxxz2",
       "file": "20190106_052734000_iOS.png",
+      "title": "Portfolio pie concept explainer",
+      "description": "Onboarding step with a colourful donut chart ringed by company and sector icons, explaining pies as portfolio building blocks.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -84,6 +96,8 @@
     {
       "id": "tgq3y363",
       "file": "20190106_052740000_iOS.png",
+      "title": "Pick first investments, none selected",
+      "description": "Search field with popular stock and fund cards carrying plus buttons, and a footer counter with a disabled Select 3 More button.",
       "tags": [
         "Signup",
         "Search Bar",
@@ -98,6 +112,8 @@
     {
       "id": "eket1a5k",
       "file": "20190106_052824000_iOS.png",
+      "title": "Selected investment picks list",
+      "description": "Picker showing a Your picks count and two checked securities as rows under the search field, with a Done button.",
       "tags": [
         "Product Detail",
         "Button",
@@ -112,6 +128,8 @@
     {
       "id": "9p53v921",
       "file": "20190106_052841000_iOS.png",
+      "title": "Stock search results while typing",
+      "description": "Typed query with matching text highlighted in result rows that have plus buttons, a Done button and the keyboard.",
       "tags": [
         "Account Setup",
         "Search Bar",
@@ -125,6 +143,8 @@
     {
       "id": "7m4b7ryr",
       "file": "20190106_052846000_iOS.png",
+      "title": "Stock search with one result selected",
+      "description": "The same search results with the first company now marked by a teal check, Done button and keyboard below.",
       "tags": [
         "Account Setup",
         "Search Bar",
@@ -138,6 +158,8 @@
     {
       "id": "rfgcyybg",
       "file": "20190106_053212000_iOS.png",
+      "title": "Pick first investments with nine selected",
+      "description": "Popular stocks and funds cards with plus buttons and a footer showing a selection count of nine beside an active Continue.",
       "tags": [
         "Signup",
         "Button",
@@ -150,6 +172,8 @@
     {
       "id": "bcktn27b",
       "file": "20190106_053539000_iOS.png",
+      "title": "Pie weights over 100 percent warning",
+      "description": "Donut chart and adjustable percentage rows with a dark banner saying the total exceeds 100 percent and Continue disabled.",
       "tags": [
         "Product Detail",
         "Progress Indicator",
@@ -163,6 +187,8 @@
     {
       "id": "p7r1x7qb",
       "file": "20190106_054151000_iOS.png",
+      "title": "Pie slice weights editor, one highlighted",
+      "description": "Donut chart above security rows with differing percentages and plus and minus steppers, one slice highlighted, and Continue.",
       "tags": [
         "Pricing",
         "Accordion",
@@ -177,6 +203,8 @@
     {
       "id": "fcsr6qn5",
       "file": "20190106_054157000_iOS.png",
+      "title": "Pie saved confirmation with badge",
+      "description": "Success step showing a large donut chart with a teal check ribbon and text on using pies to build a portfolio.",
       "tags": [
         "Guided Tour & Tutorial",
         "Badge",
@@ -188,6 +216,8 @@
     {
       "id": "zs2ax15k",
       "file": "20190106_054203000_iOS.png",
+      "title": "Support contact modal with illustration",
+      "description": "Closable help screen with a headset agent illustration, support email, phone and FAQ link, and an OK button.",
       "tags": [
         "Help & Support",
         "Icon",
@@ -200,6 +230,8 @@
     {
       "id": "mvtdntjz",
       "file": "20190106_054208000_iOS.png",
+      "title": "Account opening name entry",
+      "description": "Single-question form with first and last name fields, progress header, Continue button and the keyboard open.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -211,6 +243,8 @@
     {
       "id": "cbwjskq6",
       "file": "20190106_054218000_iOS.png",
+      "title": "Phone number entry with number pad",
+      "description": "Single-question step with one underlined phone field, Continue and a numeric keypad with Done.",
       "tags": [
         "Signup",
         "Text Field",
@@ -223,6 +257,8 @@
     {
       "id": "h0j5cr2f",
       "file": "20190106_054233000_iOS.png",
+      "title": "Home address form step",
+      "description": "Single-question step with street, apartment, city, state dropdown and postal code fields above a Continue button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -234,6 +270,8 @@
     {
       "id": "jb8dsdsr",
       "file": "20190106_054311000_iOS.png",
+      "title": "Date of birth dropdown step",
+      "description": "Single-question step with separate month, day and year dropdowns and a Continue button.",
       "tags": [
         "Signup",
         "Date Picker",
@@ -246,6 +284,8 @@
     {
       "id": "ynsyndhf",
       "file": "20190106_054326000_iOS.png",
+      "title": "Employment status choice list",
+      "description": "Question followed by four tappable rows with chevrons for employed, retired, student and unemployed.",
       "tags": [
         "Signup",
         "Button",
@@ -257,6 +297,8 @@
     {
       "id": "fgzg1fdm",
       "file": "20190106_054332000_iOS.png",
+      "title": "Employer and occupation entry",
+      "description": "Where do you work step with two underlined fields, Continue and the keyboard open.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -268,6 +310,8 @@
     {
       "id": "1a9a77qt",
       "file": "20190106_054356000_iOS.png",
+      "title": "Country of citizenship dropdown",
+      "description": "Single-question step with a country dropdown already filled and a Continue button pinned low.",
       "tags": [
         "Signup",
         "Dropdown Menu",
@@ -279,6 +323,8 @@
     {
       "id": "hpqg5bk1",
       "file": "20190106_054359000_iOS.png",
+      "title": "Annual income bracket list",
+      "description": "Question followed by eight tappable income ranges with chevrons, under the account progress header.",
       "tags": [
         "Signup",
         "Segmented Control",
@@ -290,6 +336,8 @@
     {
       "id": "p2dsc1mx",
       "file": "20190106_054404000_iOS.png",
+      "title": "Total net worth bracket list",
+      "description": "Question with seven tappable wealth ranges for total net worth, each with a chevron.",
       "tags": [
         "Signup",
         "Button",
@@ -301,6 +349,8 @@
     {
       "id": "qxf6btxr",
       "file": "20190106_054409000_iOS.png",
+      "title": "Liquid net worth bracket list",
+      "description": "Question with seven tappable ranges for liquid net worth, laid out as chevron rows.",
       "tags": [
         "Signup",
         "Button",
@@ -312,6 +362,8 @@
     {
       "id": "x246bqhb",
       "file": "20190106_054418000_iOS.png",
+      "title": "Investing experience level choices",
+      "description": "Suitability question with four chevron rows from none to extensive.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -323,6 +375,8 @@
     {
       "id": "wvrcbwa8",
       "file": "20190106_054422000_iOS.png",
+      "title": "Risk tolerance three-option question",
+      "description": "Suitability question with low, medium and high chevron rows and blank space below.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -334,6 +388,8 @@
     {
       "id": "s37rj99s",
       "file": "20190106_054425000_iOS.png",
+      "title": "Investment horizon choices",
+      "description": "Question with short, average and long time-frame rows, each stating the number of years.",
       "tags": [
         "Signup",
         "Button",
@@ -345,6 +401,8 @@
     {
       "id": "f2bqdsz5",
       "file": "20190106_054428000_iOS.png",
+      "title": "Liquidity importance question",
+      "description": "Question with three chevron rows ranking how important liquidity is.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -355,6 +413,8 @@
     {
       "id": "nw3vkyvw",
       "file": "20190106_054436000_iOS.png",
+      "title": "Social security number entry with reason",
+      "description": "Identity step explaining why the number is required and that no credit check occurs, with one field, Continue and number pad.",
       "tags": [
         "Signup",
         "Text Field",
@@ -367,6 +427,8 @@
     {
       "id": "0grsmqvn",
       "file": "20190106_054447000_iOS.png",
+      "title": "Regulatory disclosures checkbox question",
+      "description": "Do any of these apply step with four checkboxes, only the none of these apply box ticked, and a Continue button.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -379,6 +441,8 @@
     {
       "id": "xq98hs4t",
       "file": "20190106_054502000_iOS.jpg",
+      "title": "Review application details before submitting",
+      "description": "Summary of personal and financial profile sections with edit links, some values blacked out, and agreement links below.",
       "tags": [
         "Signup",
         "Text Field",
@@ -392,6 +456,8 @@
     {
       "id": "c3gm27jc",
       "file": "20190106_054656000_iOS.png",
+      "title": "Connect your bank method choice",
+      "description": "Funding step with two large buttons for online banking or account and routing numbers, and a do this later link.",
       "tags": [
         "Signup",
         "Button",
@@ -402,6 +468,8 @@
     {
       "id": "jetz47qg",
       "file": "20190106_054708000_iOS.png",
+      "title": "Empty portfolio with verify email banner",
+      "description": "Dark banner asking to verify the email address with a resend link, over a build your portfolio illustration and round plus button.",
       "tags": [
         "Signup",
         "Button",
@@ -413,6 +481,8 @@
     {
       "id": "e2s6bec9",
       "file": "20190106_054735000_iOS.png",
+      "title": "Empty portfolio with fund account banner",
+      "description": "Green banner with Fund my account and Remind me later links above the build your portfolio empty state and plus button.",
       "tags": [
         "Signup",
         "Button",
@@ -425,6 +495,8 @@
     {
       "id": "9knj15r4",
       "file": "20190106_054756000_iOS.png",
+      "title": "Side drawer navigation with account summary",
+      "description": "Open menu listing account switcher, portfolio and cash values, then icon rows from portfolio through logout.",
       "tags": [
         "Account Setup",
         "Button",
@@ -437,6 +509,8 @@
     {
       "id": "521ds911",
       "file": "20190106_055130000_iOS.png",
+      "title": "Funding screen with no bank linked",
+      "description": "My bank section with Add Bank button and alternative link, followed by rows for cash balance, activity and account transfer.",
       "tags": [
         "Account Setup",
         "Button",
@@ -447,6 +521,8 @@
     {
       "id": "bz13ndha",
       "file": "20190106_055134000_iOS.png",
+      "title": "Research tab with index sparklines and news",
+      "description": "Category tabs, three index tracker sparklines with percentage gains, and a stack of news article cards with publisher thumbnails.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -457,6 +533,8 @@
     {
       "id": "1hfn9cwe",
       "file": "20190106_055138000_iOS.png",
+      "title": "Pie list with one unused pie",
+      "description": "Saved pies screen with a section heading for unused ones, a single row with overflow menu and a plus in the header.",
       "tags": [
         "Home",
         "Avatar",
@@ -469,6 +547,8 @@
     {
       "id": "q587ghkb",
       "file": "20190106_055141000_iOS.png",
+      "title": "Pie details with stats and no description",
+      "description": "Details tab with icon and name in a dark hero, edit pencil, holdings, expense and yield rows, and an unused-pie note.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -479,6 +559,8 @@
     {
       "id": "7jnytd2v",
       "file": "20190106_055145000_iOS.png",
+      "title": "Landscape one-year performance line chart",
+      "description": "Rotated-device chart with time range tabs, a price line and a tooltip showing the change and date.",
       "tags": [
         "Progress",
         "Progress Indicator",
@@ -490,6 +572,8 @@
     {
       "id": "vfmy1mzp",
       "file": "20190106_055155000_iOS.png",
+      "title": "Edit pie target weights",
+      "description": "Targets tab with a donut chart, floating add button and rows of holdings with percentages and plus and minus steppers.",
       "tags": [
         "Dashboard",
         "Progress Indicator",
@@ -504,6 +588,8 @@
     {
       "id": "nveyjp7n",
       "file": "20190106_055200000_iOS.png",
+      "title": "Activity empty state with drink illustration",
+      "description": "Centred illustration of a drink with ice, straw and umbrella above a message that no deposits or trades have been logged yet.",
       "tags": [
         "Empty State",
         "Icon",
@@ -514,6 +600,8 @@
     {
       "id": "52yaqk2g",
       "file": "20190106_055203000_iOS.png",
+      "title": "Holdings empty state",
+      "description": "Illustration of a hand tapping a phone with a note that there are no holdings until money is deposited.",
       "tags": [
         "Empty State",
         "Avatar",
@@ -526,6 +614,8 @@
     {
       "id": "jp4xq55v",
       "file": "20190106_055208000_iOS.png",
+      "title": "Investing account settings menu",
+      "description": "Short list of icon rows for profile, security, payment, documents, accounts and leaving a review.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -538,6 +628,8 @@
     {
       "id": "7sfttgkv",
       "file": "20190106_055214000_iOS.png",
+      "title": "Help centre with article sections",
+      "description": "Dark header with search and Contact us above grouped walkthrough and demonstration article links with see all toggles.",
       "tags": [
         "Help & Support",
         "Search Bar",

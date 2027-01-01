@@ -14,6 +14,8 @@
     {
       "id": "94wbtdc7",
       "file": "20181218_031653000_iOS.png",
+      "title": "Link account to parental controls app",
+      "description": "Onboarding step with an age requirement in red, a hand holding a phone illustration and an orange Sign In/Create Account button.",
       "tags": [
         "Signup",
         "Banner",
@@ -27,6 +29,8 @@
     {
       "id": "v7nz928z",
       "file": "20181218_031656000_iOS.png",
+      "title": "System sign-in consent alert",
+      "description": "Permission dialog asking to use a website to sign in, over the dimmed account linking step.",
       "tags": [
         "Account Setup",
         "Button",
@@ -38,6 +42,8 @@
     {
       "id": "47ckxvcy",
       "file": "20181218_031658000_iOS.png",
+      "title": "In-app browser account selection to link",
+      "description": "Web sheet with red brand header, an avatar and username card, Select this person button and Cancel.",
       "tags": [
         "Account Setup",
         "Button",
@@ -50,6 +56,8 @@
     {
       "id": "xebvtp84",
       "file": "20181218_031700000_iOS.png",
+      "title": "Onboarding slide transition between steps",
+      "description": "Mid-swipe frame with the sign-in step leaving on the left and the console registration step sliding in.",
       "tags": [
         "Signup",
         "Button",
@@ -62,6 +70,8 @@
     {
       "id": "988z44vt",
       "file": "20181218_031704000_iOS.png",
+      "title": "Register game console instructions",
+      "description": "Step asking to have the console nearby, with hands holding a handheld illustration, a monitoring notice and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -73,6 +83,8 @@
     {
       "id": "z7nd007b",
       "file": "20181218_031812000_iOS.png",
+      "title": "Setup complete modal with pixel art",
+      "description": "Popup card with a retro platform game castle scene, Next link and page dots over a dimmed settings step.",
       "tags": [
         "Signup",
         "Text Field",
@@ -85,6 +97,8 @@
     {
       "id": "4zwdeqac",
       "file": "20181218_031815000_iOS.png",
+      "title": "Push notification priming modal",
+      "description": "Second card explaining monthly activity summaries, with an illustrated device prompt and orange Continue button.",
       "tags": [
         "Feature Info",
         "Dialog",
@@ -96,6 +110,8 @@
     {
       "id": "z6rpkdc7",
       "file": "20181218_031819000_iOS.png",
+      "title": "Notification permission alert on dashboard",
+      "description": "System notification dialog over the dimmed play activity screen with bottom tabs.",
       "tags": [
         "Permission",
         "Dialog",
@@ -107,6 +123,8 @@
     {
       "id": "mypggyng",
       "file": "20181218_031823000_iOS.png",
+      "title": "Play activity empty state with mascot",
+      "description": "Orange header with console name, a message that records are not in yet, a placeholder speech bubble and a game character.",
       "tags": [
         "Feature Info",
         "Avatar",

@@ -15,6 +15,8 @@
     {
       "id": "ea033jpx",
       "file": "IMG_0969.PNG",
+      "title": "Onboarding slide about the free encyclopedia",
+      "description": "First of four dark intro slides with a puzzle globe, headline, short text, learn more link, page dots, Skip and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -26,6 +28,8 @@
     {
       "id": "ys0q2xdd",
       "file": "IMG_0972.PNG",
+      "title": "Onboarding slide listing ways to explore",
+      "description": "Dark intro slide with a telescope illustration and short sections on the feed, places tab and on this day.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -37,6 +41,8 @@
     {
       "id": "sdwygnqs",
       "file": "IMG_0973.PNG",
+      "title": "Onboarding slide confirming search languages",
+      "description": "Dark intro slide with translation bubbles, the detected device language marked primary and a link to edit languages.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -48,6 +54,8 @@
     {
       "id": "x6kgj14z",
       "file": "IMG_0974.PNG",
+      "title": "Onboarding opt-in for usage reports",
+      "description": "Last dark intro slide with a phone illustration, privacy note, an off toggle for usage reports and a Get started button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -60,6 +68,8 @@
     {
       "id": "r304qjbr",
       "file": "IMG_0975.PNG",
+      "title": "Home feed with sync reading lists card",
+      "description": "First view of the dark explore feed with search bar, a dismissible login to sync card and the featured article heading.",
       "tags": [
         "Feature Info",
         "Banner",
@@ -72,6 +82,8 @@
     {
       "id": "mzbva64c",
       "file": "IMG_0976.PNG",
+      "title": "Explore feed with login promo, dark",
+      "description": "Dark explore tab while scrolling, showing search, Today heading, reading list sync card with illustration and bottom tabs.",
       "tags": [
         "Feature Info",
         "Banner",
@@ -84,6 +96,8 @@
     {
       "id": "sqejf8re",
       "file": "IMG_0977.PNG",
+      "title": "Featured article card in feed, dark",
+      "description": "Dark feed with a large photo card for the featured article, summary, save for later link and the start of top read.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -98,6 +112,8 @@
     {
       "id": "1pvw1611",
       "file": "IMG_0978.PNG",
+      "title": "Explore feed with login promo, light",
+      "description": "Light explore tab with search, Today heading, reading list sync card with log in button and Dismiss.",
       "tags": [
         "Home",
         "Button",
@@ -111,6 +127,8 @@
     {
       "id": "ew3f12pm",
       "file": "IMG_0979.PNG",
+      "title": "Featured article card in feed, light",
+      "description": "Light feed with a photo card for the featured article, summary text, save for later and the top read header.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -125,6 +143,8 @@
     {
       "id": "g92yrd3k",
       "file": "IMG_0980.PNG",
+      "title": "Top read ranking and daily picture, light",
+      "description": "Light feed with a numbered list of five popular articles with thumbnails, a link to all, and picture of the day.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -139,6 +159,8 @@
     {
       "id": "ja1em9kg",
       "file": "IMG_0981.PNG",
+      "title": "Top read ranking and daily picture, dark",
+      "description": "Dark feed with a numbered top five list with thumbnails above the picture of the day photo.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -152,6 +174,8 @@
     {
       "id": "r10rsqm6",
       "file": "IMG_0982.PNG",
+      "title": "Places and random article cards, dark",
+      "description": "Dark feed showing on this day events, a nearby place card asking to enable location and a random article card.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -166,6 +190,8 @@
     {
       "id": "t88391j2",
       "file": "IMG_0983.PNG",
+      "title": "Places and random article cards, light",
+      "description": "Light feed with an on this day link, place card with Enable location button and random article image.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -180,6 +206,8 @@
     {
       "id": "hvy0esxm",
       "file": "IMG_0984.PNG",
+      "title": "Full top read article list, light",
+      "description": "Sheet with a close button listing popular articles with short descriptions and thumbnails on white.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -192,6 +220,8 @@
     {
       "id": "b9ej9yzs",
       "file": "IMG_0985.PNG",
+      "title": "Full top read article list, dark",
+      "description": "Black sheet with a close button listing popular articles, each with description and thumbnail.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -205,6 +235,8 @@
     {
       "id": "3jjyg8mj",
       "file": "IMG_0986.PNG",
+      "title": "Article page with go back coach mark",
+      "description": "Dark film article with header image while a tooltip points at the logo button, explaining it returns to the starting tab.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -216,6 +248,8 @@
     {
       "id": "dp1t6y6s",
       "file": "IMG_0987.PNG",
+      "title": "Film article reading view, dark",
+      "description": "Article with header image, title, linked intro text, quick facts box and a bottom toolbar of reading tools.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -230,6 +264,8 @@
     {
       "id": "dttp9777",
       "file": "IMG_0988.PNG",
+      "title": "Film article reading view, light",
+      "description": "White article page with poster image, serif title, linked intro, collapsed quick facts and reading toolbar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -244,6 +280,8 @@
     {
       "id": "b1bbmj1s",
       "file": "IMG_0989.PNG",
+      "title": "Article table of contents drawer, light",
+      "description": "Side drawer listing article sections and subsections, current one marked with a dot, over a blurred page.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -254,6 +292,8 @@
     {
       "id": "jb507k2d",
       "file": "IMG_0990.PNG",
+      "title": "Article table of contents drawer, dark",
+      "description": "Black contents drawer with serif section links, indented subsections and a close button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -264,6 +304,8 @@
     {
       "id": "pa6gybna",
       "file": "IMG_0991.PNG",
+      "title": "Article plot section with edit pencil",
+      "description": "Dark article body scrolled to a section heading with an edit icon, paragraphs of linked text and the reading toolbar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -278,6 +320,8 @@
     {
       "id": "3mfqmavm",
       "file": "IMG_0992.PNG",
+      "title": "Editing intro about being bold",
+      "description": "First of four dark sheet slides with a pencil and pages illustration, editing advice, a promise note, Skip and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -289,6 +333,8 @@
     {
       "id": "8m8a4wa6",
       "file": "IMG_0993.PNG",
+      "title": "Editing intro about impartial tone",
+      "description": "Dark editing tutorial slide with a balance scale illustration and guidance on neutral writing.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -300,6 +346,8 @@
     {
       "id": "5rrevpq6",
       "file": "IMG_0994.PNG",
+      "title": "Editing intro about citing sources",
+      "description": "Dark editing tutorial slide with a book and page illustration explaining that content must be verifiable.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -312,6 +360,8 @@
     {
       "id": "k7sbzv61",
       "file": "IMG_0995.PNG",
+      "title": "Editing intro final step with Get started",
+      "description": "Last editing tutorial slide with a heart made of documents, a call to contribute and a blue Get started button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -323,6 +373,8 @@
     {
       "id": "zsfhj5ez",
       "file": "IMG_0996.PNG",
+      "title": "Source editor with formatting toolbar",
+      "description": "Dark wikitext editor with line numbers, highlighted markup, formatting toolbar and keyboard; Next is disabled.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -337,6 +389,8 @@
     {
       "id": "z64vc1ax",
       "file": "IMG_0997.PNG",
+      "title": "Editor display settings, highlighting on, dark",
+      "description": "Popover over the dark editor with text size and brightness sliders, four theme swatches and syntax highlighting enabled.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -350,6 +404,8 @@
     {
       "id": "m2jc9pb7",
       "file": "IMG_0998.PNG",
+      "title": "Editor display settings, highlighting off, dark",
+      "description": "Same dark editor popover with the syntax highlighting switch turned off and plain markup behind it.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -363,6 +419,8 @@
     {
       "id": "h91tvzxj",
       "file": "IMG_0999.PNG",
+      "title": "Dark source editor without syntax colours",
+      "description": "Full-page black wikitext editor with line numbers, uncoloured markup, no keyboard or popover.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -372,6 +430,8 @@
     {
       "id": "zc4ffxg6",
       "file": "IMG_1001.PNG",
+      "title": "Editor display settings, highlighting off, light",
+      "description": "White editor with the display popover open, white theme selected and syntax highlighting switched off.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -384,6 +444,8 @@
     {
       "id": "8q7xsfbx",
       "file": "IMG_1002.PNG",
+      "title": "Editor display settings, highlighting on, light",
+      "description": "White editor with the display popover open, white theme selected and highlighting switched on.",
       "tags": [
         "Note Detail",
         "Text Field",
@@ -397,6 +459,8 @@
     {
       "id": "11x506wn",
       "file": "IMG_1003.PNG",
+      "title": "Source editor in sepia theme",
+      "description": "Wikitext editor on a cream background with coloured markup, line numbers and top undo, redo and text size controls.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -407,6 +471,8 @@
     {
       "id": "kjrwef92",
       "file": "IMG_1004.PNG",
+      "title": "Source editor in grey theme",
+      "description": "Wikitext editor on a charcoal background with blue links, orange heading markers and line numbers.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -416,6 +482,8 @@
     {
       "id": "w6tyy0b4",
       "file": "IMG_1005.PNG",
+      "title": "Source editor in black theme",
+      "description": "Wikitext editor on pure black with coloured syntax highlighting, line numbers and editor header.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -425,6 +493,8 @@
     {
       "id": "hvt5n5c4",
       "file": "IMG_1006.PNG",
+      "title": "Light editor with cursor navigation toolbar",
+      "description": "White editor with cursor placed in text, a toolbar of list, indent and arrow buttons and the keyboard.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -436,6 +506,8 @@
     {
       "id": "scg8v3eq",
       "file": "IMG_1007.PNG",
+      "title": "Find and replace in source editor",
+      "description": "Light editor with a find and replace header, search and replacement fields with previous and next arrows above the keyboard.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -450,6 +522,8 @@
     {
       "id": "3nm9wm7z",
       "file": "IMG_1008.PNG",
+      "title": "Change article language list, light",
+      "description": "Sheet with a language search field and rows showing native name, English name and the translated article title.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -463,6 +537,8 @@
     {
       "id": "j30h1se5",
       "file": "IMG_1010.PNG",
+      "title": "Change article language list, dark",
+      "description": "Dark sheet with language search and a list of other language editions of the article.",
       "tags": [
         "Settings & Preferences",
         "Search Bar",
@@ -475,6 +551,8 @@
     {
       "id": "xdey338p",
       "file": "IMG_1011.PNG",
+      "title": "Find in article bar, empty",
+      "description": "Dark article with an empty search bar above the keyboard, navigation arrows dimmed and a close button.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -487,6 +565,8 @@
     {
       "id": "v3f6q84a",
       "file": "IMG_1012.PNG",
+      "title": "Find in page with keyboard open, dark",
+      "description": "Dark article with the search term highlighted in the title and text and a match counter in the find bar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -501,6 +581,8 @@
     {
       "id": "vpayqv0r",
       "file": "IMG_1013.PNG",
+      "title": "Find results across article text",
+      "description": "Dark article with several highlighted matches in title and body, keyboard hidden and the find bar showing the count.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -515,6 +597,8 @@
     {
       "id": "4aq6rt2m",
       "file": "IMG_1014.PNG",
+      "title": "Find in page with keyboard open, light",
+      "description": "White article with yellow highlighted matches, search term in the find bar and the keyboard showing.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -529,6 +613,8 @@
     {
       "id": "dee6ht2m",
       "file": "IMG_1015.PNG",
+      "title": "Find matches inside expanded quick facts",
+      "description": "White article with quick facts opened to an infobox, highlighted terms and the find bar at the bottom.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -543,6 +629,8 @@
     {
       "id": "3t2gde6h",
       "file": "IMG_1016.PNG",
+      "title": "Location access prompt over places map",
+      "description": "Dialog with a paper plane icon and Enable location button over the dimmed places tab.",
       "tags": [
         "Permission",
         "Button",
@@ -554,6 +642,8 @@
     {
       "id": "sjm7bs7j",
       "file": "IMG_1017.PNG",
+      "title": "Settings list with coloured icons",
+      "description": "Settings sheet with login and support rows, preference rows with current values, privacy links and a usage reports toggle.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -567,6 +657,8 @@
     {
       "id": "h797djdy",
       "file": "IMG_1018.PNG",
+      "title": "Reading theme preferences, light",
+      "description": "Theme list with Light checked, a logo preview, and switches to dim images and expand tables.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -579,6 +671,8 @@
     {
       "id": "wsgvjp09",
       "file": "IMG_1019.PNG",
+      "title": "Reading theme preferences, dark",
+      "description": "Black theme list with Default checked to match the system, logo preview and image and table switches.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -591,6 +685,8 @@
     {
       "id": "7reygxyw",
       "file": "IMG_1020.PNG",
+      "title": "Places map with article callout",
+      "description": "Dark map with numbered clusters and a selected state marker showing a card with Save, Share and Read.",
       "tags": [
         "Map",
         "Map Pin",
@@ -605,6 +701,8 @@
     {
       "id": "zrjzfrrv",
       "file": "IMG_1021.PNG",
+      "title": "Saved place with add to list prompt",
+      "description": "Dark map callout now marked Saved, with a bar asking to add the article to a reading list.",
       "tags": [
         "Map",
         "Map Pin",
@@ -619,6 +717,8 @@
     {
       "id": "gnqtab54",
       "file": "IMG_1022.PNG",
+      "title": "Empty reading lists when adding article",
+      "description": "Dark sheet with a list illustration, explanation of reading lists and a Create a new list button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -630,6 +730,8 @@
     {
       "id": "vjr46chj",
       "file": "IMG_1023.PNG",
+      "title": "New reading list form, empty",
+      "description": "Dark form with name and description fields showing placeholders, a greyed create button and the keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -641,6 +743,8 @@
     {
       "id": "vf4pbh6a",
       "file": "IMG_1024.PNG",
+      "title": "New reading list with name entered, dark",
+      "description": "Dark form with a list name typed, an enabled Create reading list button and keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -652,6 +756,8 @@
     {
       "id": "qxyrenzz",
       "file": "IMG_1025.PNG",
+      "title": "New reading list with name entered, light",
+      "description": "White form with the list name filled, optional description, create button and keyboard.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -663,6 +769,8 @@
     {
       "id": "xf3rrxsd",
       "file": "IMG_1026.PNG",
+      "title": "Article added to list banner, light",
+      "description": "Light places map with a saved callout and a bottom banner confirming the article went into a reading list.",
       "tags": [
         "Browse & Discover",
         "Map Pin",
@@ -677,6 +785,8 @@
     {
       "id": "7vx4kmrh",
       "file": "IMG_1027.PNG",
+      "title": "Article added to list banner, dark",
+      "description": "Dark places map with the saved callout and a confirmation banner with thumbnail and chevron.",
       "tags": [
         "Map",
         "Map Pin",
@@ -691,6 +801,8 @@
     {
       "id": "wy11k622",
       "file": "IMG_1028.PNG",
+      "title": "Reading list detail with one article, dark",
+      "description": "Black list view with close and Edit controls and a single article row with a flag thumbnail.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -703,6 +815,8 @@
     {
       "id": "0jkwt2fb",
       "file": "IMG_1029.PNG",
+      "title": "Reading list detail with one article, light",
+      "description": "White list view with one article row, description and large flag image under the list name.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -715,6 +829,8 @@
     {
       "id": "g0ne2897",
       "file": "IMG_1030.PNG",
+      "title": "Sync saved articles popup, light",
+      "description": "Modal with a sync illustration and log in button over the dimmed saved articles tab.",
       "tags": [
         "Login",
         "Dialog",
@@ -726,6 +842,8 @@
     {
       "id": "99ffxrvb",
       "file": "IMG_1031.PNG",
+      "title": "Sync saved articles popup, dark",
+      "description": "Dark modal asking to log in and sync reading lists, over the dimmed saved tab.",
       "tags": [
         "Login",
         "Button",
@@ -737,6 +855,8 @@
     {
       "id": "hgee038q",
       "file": "IMG_1032.PNG",
+      "title": "Saved articles tab with list tag, dark",
+      "description": "Black saved tab with All articles selected, search and Sort, and one article tagged with its list.",
       "tags": [
         "Bookmarks & Collections",
         "Card",
@@ -750,6 +870,8 @@
     {
       "id": "8908c1zq",
       "file": "IMG_1033.PNG",
+      "title": "Saved articles tab with list tag, light",
+      "description": "White saved tab with segmented tabs, search field, Sort link and one tagged article row.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -764,6 +886,8 @@
     {
       "id": "xzanr57c",
       "file": "IMG_1034.PNG",
+      "title": "Reading lists tab with one list, light",
+      "description": "Saved screen on reading lists with a Create a new list link and one list row with article count and image.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -776,6 +900,8 @@
     {
       "id": "3ppxrqvx",
       "file": "IMG_1035.PNG",
+      "title": "Reading lists tab with one list, dark",
+      "description": "Black reading lists tab with a create link and a single list card with thumbnail.",
       "tags": [
         "Bookmarks & Collections",
         "Card",
@@ -790,6 +916,8 @@
     {
       "id": "c3fk6j9n",
       "file": "IMG_1036.PNG",
+      "title": "Reading history with one entry, dark",
+      "description": "Black history tab with a Today group holding one article, and a Clear link.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -804,6 +932,8 @@
     {
       "id": "prrr9sw5",
       "file": "IMG_1037.PNG",
+      "title": "Reading history with one entry, light",
+      "description": "White history tab with one article under Today, thumbnail on the right and Clear in the corner.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -816,6 +946,8 @@
     {
       "id": "dqrk5tt0",
       "file": "IMG_1038.PNG",
+      "title": "Search tab with no recent searches",
+      "description": "Large Search heading and field above a recently searched section saying there are none yet.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -829,6 +961,8 @@
     {
       "id": "4eyyj0fc",
       "file": "IMG_1039.PNG",
+      "title": "Search suggestions with thumbnails, light",
+      "description": "Query in the search field above a list of matching articles with bolded term, descriptions and thumbnails.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -843,6 +977,8 @@
     {
       "id": "4bat2m40",
       "file": "IMG_1040.PNG",
+      "title": "State article page with flag header",
+      "description": "White article with a large flag image, title with audio icon, disambiguation note, linked text and toolbar with bookmark filled.",
       "tags": [
         "Article Detail",
         "Button",
@@ -857,6 +993,8 @@
     {
       "id": "2zg40g1k",
       "file": "IMG_1041.PNG",
+      "title": "Search suggestions with thumbnails, dark",
+      "description": "Black search results list for the typed place name, each row with description and small image.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -871,6 +1009,8 @@
     {
       "id": "b2xaqdk6",
       "file": "IMG_1042.PNG",
+      "title": "Search tab with recent term, dark",
+      "description": "Black search tab with an empty field and one recently searched term with a Clear link.",
       "tags": [
         "Search",
         "Search Bar",
@@ -883,6 +1023,8 @@
     {
       "id": "mapavjr7",
       "file": "IMG_1043.PNG",
+      "title": "Search tab with recent term, light",
+      "description": "White search tab with the field and a recently searched list of one term beside a Clear link.",
       "tags": [
         "Browse & Discover",
         "Search Bar",

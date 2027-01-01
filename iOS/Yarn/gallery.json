@@ -14,6 +14,8 @@
     {
       "id": "1hszpnng",
       "file": "20181210_034333000_iOS.png",
+      "title": "Notification permission over chat onboarding",
+      "description": "System notification dialog over a dimmed chat-style welcome message.",
       "tags": [
         "Permission",
         "Button",
@@ -25,6 +27,8 @@
     {
       "id": "sx49kc10",
       "file": "20181210_034339000_iOS.png",
+      "title": "Chat onboarding first welcome bubble",
+      "description": "Blank screen with a single grey message bubble from the app inviting a tap to continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -36,6 +40,8 @@
     {
       "id": "rgag08cm",
       "file": "20181210_034342000_iOS.png",
+      "title": "Chat onboarding second message about stories",
+      "description": "Two stacked app bubbles, the second pitching daily stories across genres.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -47,6 +53,8 @@
     {
       "id": "1fppcsfa",
       "file": "20181210_034346000_iOS.png",
+      "title": "Chat onboarding asking about interests",
+      "description": "Three app bubbles ending with a question about what interests the reader.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -58,6 +66,8 @@
     {
       "id": "c16vb0g8",
       "file": "20181210_034349000_iOS.png",
+      "title": "Genre picker inside chat onboarding",
+      "description": "Chat bubbles above a two by two grid of story genre tiles and a Surprise me button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -70,6 +80,8 @@
     {
       "id": "3nq99k4d",
       "file": "20181210_034354000_iOS.png",
+      "title": "Chosen genre shown as chat reply",
+      "description": "The horror tile appears as the user's message, followed by a bubble prompting to start the story.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -84,6 +96,8 @@
     {
       "id": "rcrsn7p2",
       "file": "20181210_034401000_iOS.png",
+      "title": "Text message story opening line",
+      "description": "Episode header with Restore, a single incoming bubble and a tap anywhere to continue hint.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -96,6 +110,8 @@
     {
       "id": "9p449qdv",
       "file": "20181210_034416000_iOS.png",
+      "title": "Story chat with both characters replying",
+      "description": "Fictional text conversation with grey incoming and blue outgoing bubbles and initial avatars.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -108,6 +124,8 @@
     {
       "id": "b0afj00r",
       "file": "20181210_034432000_iOS.png",
+      "title": "Story chat about the campsite",
+      "description": "Scrolled episode with alternating bubbles about other campers and losing signal.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -119,6 +137,8 @@
     {
       "id": "e6b4pftz",
       "file": "20181210_034445000_iOS.png",
+      "title": "Story chat about being out alone",
+      "description": "Further into the episode, a run of worried grey messages and blue reassurances.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -129,6 +149,8 @@
     {
       "id": "49z7rkfy",
       "file": "20181210_034458000_iOS.png",
+      "title": "Story chat with blurred photo reveal",
+      "description": "Conversation ending in a pixelated image labelled tap to view.",
       "tags": [
         "Chat Detail",
         "Text Field",

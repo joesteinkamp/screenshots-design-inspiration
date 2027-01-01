@@ -14,6 +14,8 @@
     {
       "id": "xs748a3b",
       "file": "Screenshot_20260730-194158.png",
+      "title": "Notification permission over news feed",
+      "description": "Android dialog asking to allow notifications over a dimmed news feed, with a tooltip pointing to the Listen tab.",
       "tags": [
         "Home",
         "Button",
@@ -28,6 +30,8 @@
     {
       "id": "9bkea0qk",
       "file": "Screenshot_20260730-194211.png",
+      "title": "News feed top stories with topic tabs",
+      "description": "For you feed with topic chips, a large lead story photo, compact story rows and a four-item bottom bar.",
       "tags": [
         "News Feed",
         "Button",
@@ -41,6 +45,8 @@
     {
       "id": "a7dkp5qw",
       "file": "Screenshot_20260730-194236.png",
+      "title": "In-app browser reading an electric car article",
+      "description": "News article in a built-in browser with a dark site layout, car photo, links, and a Full Coverage chip with share and save.",
       "tags": [
         "Article Detail",
         "Button",

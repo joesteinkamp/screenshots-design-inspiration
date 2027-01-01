@@ -414,6 +414,8 @@
     {
       "id": "cfzga017",
       "file": "IMG_8518.png",
+      "title": "Saved highlight shown in summary text",
+      "description": "Summary reader with a passage marked in pale cyan, title bar icons and floating play, audio and text controls.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -427,6 +429,8 @@
     {
       "id": "s8m95fwd",
       "file": "IMG_8519.png",
+      "title": "Insight added to repetition toast",
+      "description": "Insights list with one card icon ticked blue and a toast confirming it was added to spaced repetition.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -439,6 +443,8 @@
     {
       "id": "qkwgbh44",
       "file": "IMG_8520.png",
+      "title": "Discover home with free daily read",
+      "description": "Story-style book circles, a yellow countdown card for the free read, a Today for you shelf and a tab bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -453,6 +459,8 @@
     {
       "id": "0dbm3yam",
       "file": "IMG_8521.png",
+      "title": "Full-screen insight story card",
+      "description": "Mauve story slide with segment bars, a large takeaway quote, book title, share icons and a Summary link.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -466,6 +474,8 @@
     {
       "id": "hds21z2g",
       "file": "IMG_8522.png",
+      "title": "Book detail with locked listen and read",
+      "description": "Book cover, title and author, share, download and bookmark icons, split locked buttons and insight cards.",
       "tags": [
         "Product Detail",
         "Button",
@@ -480,6 +490,8 @@
     {
       "id": "0k189s05",
       "file": "IMG_8523.png",
+      "title": "Book detail insights and description",
+      "description": "Scrolled book page with swipeable insight cards, a category chip and long description under pinned buttons.",
       "tags": [
         "Article Detail",
         "Button",
@@ -493,6 +505,8 @@
     {
       "id": "t96jbxqr",
       "file": "IMG_8524.png",
+      "title": "Expanded insight card on book detail",
+      "description": "One olive insight card grown to full text with Show less, above the category and description.",
       "tags": [
         "Article Detail",
         "Button",
@@ -505,6 +519,8 @@
     {
       "id": "k285xgrf",
       "file": "IMG_8525.png",
+      "title": "Book detail with bookmark saved",
+      "description": "Book page with the bookmark icon filled blue, locked Listen and Read and insights below.",
       "tags": [
         "Product Detail",
         "Button",
@@ -519,6 +535,8 @@
     {
       "id": "zsmkea71",
       "file": "IMG_8526.png",
+      "title": "Discover categories and new releases",
+      "description": "Scrolled discover feed with locked book covers, two rows of icon category chips and a new releases shelf.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -533,6 +551,8 @@
     {
       "id": "e4kf4189",
       "file": "IMG_8527.png",
+      "title": "Discover collections banners",
+      "description": "Feed section with locked book covers and large illustrated collection cards side by side.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -547,6 +567,8 @@
     {
       "id": "ffzn5wt3",
       "file": "IMG_8528.png",
+      "title": "Collection grid of locked books",
+      "description": "Collection page showing a two-column grid of illustrated covers with lock icons and authors.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -561,6 +583,8 @@
     {
       "id": "h9kyecgf",
       "file": "IMG_8529.png",
+      "title": "Library books tab with continue and next",
+      "description": "Library with Books and Highlights tabs, a book in progress with download and menu icons, and one queued.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -575,6 +599,8 @@
     {
       "id": "apc9870p",
       "file": "IMG_8530.png",
+      "title": "Library highlights tab grouped by book",
+      "description": "Highlights tab with a single book row and its highlight count.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -589,6 +615,8 @@
     {
       "id": "md1t8cqx",
       "file": "IMG_8531.png",
+      "title": "Highlight quotes for one book",
+      "description": "Card with chapter label, quoted passage and overflow menu on an otherwise empty page.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -603,6 +631,8 @@
     {
       "id": "8196jwx6",
       "file": "IMG_8532.png",
+      "title": "Highlight actions bottom sheet",
+      "description": "Dimmed highlight page with a sheet showing the quote and Share and Delete.",
       "tags": [
         "Article Detail",
         "Button",
@@ -616,6 +646,8 @@
     {
       "id": "dz40qn97",
       "file": "IMG_8535.png",
+      "title": "Profile daily goal ring and streak",
+      "description": "Me tab with a progress ring of minutes against goal, Adjust Goal, weekday circles and streak text.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -629,6 +661,8 @@
     {
       "id": "13ctg2me",
       "file": "IMG_8536.png",
+      "title": "Profile locked reading stats and upgrade",
+      "description": "Scrolled Me tab with goal ring, a locked reading stats card and Unlock Full Access button.",
       "tags": [
         "Home",
         "Button",
@@ -642,6 +676,8 @@
     {
       "id": "r87e1s06",
       "file": "IMG_8537.png",
+      "title": "Spaced repetition flashcard review",
+      "description": "Full-screen insight card with delete and share, asking whether it is remembered, with No and Yes buttons.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -654,6 +690,8 @@
     {
       "id": "bg0fenwa",
       "file": "IMG_8538.png",
+      "title": "Leave review confirmation dialog",
+      "description": "Encouraging dialog over the flashcard saying progress is saved, with Leave and Continue.",
       "tags": [
         "Confirmation",
         "Button",
@@ -665,6 +703,8 @@
     {
       "id": "hwge4cvw",
       "file": "IMG_8539.png",
+      "title": "Look up to save words tip",
+      "description": "Dimmed repetition tab behind a tip card illustrating highlight and Look Up, with Got it.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -676,6 +716,8 @@
     {
       "id": "43d4phy4",
       "file": "IMG_8540.png",
+      "title": "Half-price yearly offer sheet",
+      "description": "Paywall with a large discount figure, leaping character illustration, yearly price, Continue and legal links.",
       "tags": [
         "Promotions & Rewards",
         "Illustration",
@@ -688,6 +730,8 @@
     {
       "id": "twjcyh5j",
       "file": "IMG_8541.png",
+      "title": "Forgetting curve explainer slide",
+      "description": "Carousel popup with a hand-drawn chart of memory fading over time.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -698,6 +742,8 @@
     {
       "id": "gvkdyg31",
       "file": "IMG_8542.png",
+      "title": "Spaced review memory curve slide",
+      "description": "Carousel popup with a sawtooth chart showing repeats keeping memory strong.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -709,6 +755,8 @@
     {
       "id": "ywb56y9g",
       "file": "IMG_8543.png",
+      "title": "Card level one explainer slide",
+      "description": "Popup showing a smiling card character dropping into the first of seven numbered slots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Card",
@@ -722,6 +770,8 @@
     {
       "id": "6tp7d96y",
       "file": "IMG_8544.png",
+      "title": "Level up on correct recall slide",
+      "description": "Popup with ticks and arrows hopping a card along seven levels.",
       "tags": [
         "Quiz",
         "Card",
@@ -736,6 +786,8 @@
     {
       "id": "zsrtfcev",
       "file": "IMG_8545.png",
+      "title": "Wrong answer resets level slide",
+      "description": "Popup with a surprised card and a red arrow sending it from level seven back to one.",
       "tags": [
         "Quiz",
         "Card",
@@ -749,6 +801,8 @@
     {
       "id": "ee4gy95p",
       "file": "IMG_8546.png",
+      "title": "Review interval schedule slide",
+      "description": "Last carousel popup with a curve labelled levels one to three and the days between reviews.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -761,6 +815,8 @@
     {
       "id": "gc868tyc",
       "file": "IMG_8547.png",
+      "title": "Daily goal minute picker sheet",
+      "description": "Bottom wheel picker with Done over the dimmed goal ring.",
       "tags": [
         "Goal & Task",
         "Slider",
@@ -773,6 +829,8 @@
     {
       "id": "jgn0n0jw",
       "file": "IMG_8548.png",
+      "title": "Info menu with legal and log out",
+      "description": "Plain list with privacy, terms and log out showing a relay email, and version number.",
       "tags": [
         "Account Setup",
         "Button",
@@ -783,6 +841,8 @@
     {
       "id": "tswjxfp5",
       "file": "RPReplay_Final1593054084.mp4",
+      "title": "Highlights tab while screen recording",
+      "description": "Video still of the library highlights list with one book row and a red recording time pill in the status bar.",
       "tags": [],
       "hash": "84d4a80e5f1ddf7b"
     }

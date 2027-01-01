@@ -14,6 +14,8 @@
     {
       "id": "fjvrdexw",
       "file": "20181022_033841000_iOS.png",
+      "title": "Saved articles list with five stories",
+      "description": "Read-later queue of rows with title, source and right thumbnail, audio and search icons above and four tabs below.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -28,6 +30,8 @@
     {
       "id": "v8rvph0k",
       "file": "20181022_033844000_iOS.png",
+      "title": "Library filter drawer with tags",
+      "description": "Bottom sheet listing saved views with a checkmark, content types and an editable tag list.",
       "tags": [
         "Browse & Discover",
         "Checkbox",
@@ -41,6 +45,8 @@
     {
       "id": "t96m11hj",
       "file": "20181022_033901000_iOS.png",
+      "title": "Activity list of friends to follow",
+      "description": "Notifications with avatar, linked friend name, date and a blue Follow button on each entry.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -54,6 +60,8 @@
     {
       "id": "7r6r9616",
       "file": "20181022_033904000_iOS.png",
+      "title": "User profile with shared article",
+      "description": "Profile header with avatar, bio link and follower counts, an Upgrade link and a shared article card with sketch image.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -67,6 +75,8 @@
     {
       "id": "1kvyqeq8",
       "file": "20181022_033908000_iOS.png",
+      "title": "Account and reading options list",
+      "description": "Closable settings with premium, profile and help rows, red Log Out, theme options and toggles.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -79,6 +89,8 @@
     {
       "id": "gh87sfdt",
       "file": "IMG_8230.png",
+      "title": "Reading list with premium card, dark",
+      "description": "Dark saved articles list interrupted by an upgrade card with a gem illustration and Upgrade button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -93,6 +105,8 @@
     {
       "id": "ryezbdnx",
       "file": "IMG_8231.png",
+      "title": "Article reader view, dark",
+      "description": "Centred title and byline over justified serif body text, with a bottom bar for back, archive, listen, share and more.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -107,6 +121,8 @@
     {
       "id": "bvnfx3ts",
       "file": "IMG_8232.png",
+      "title": "Article actions bottom sheet",
+      "description": "Dark mode drawer over the dimmed article listing display settings, web view, refresh, favourite, tags, highlights, delete and report.",
       "tags": [
         "Article Detail",
         "Button",
@@ -120,6 +136,8 @@
     {
       "id": "w1kb0pdx",
       "file": "IMG_8233.png",
+      "title": "Reader display settings sheet, dark",
+      "description": "Dark drawer with theme circles, brightness slider, text size, font picker and a link to unlock more options.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -132,6 +150,8 @@
     {
       "id": "psx8zjp2",
       "file": "IMG_8234.png",
+      "title": "Empty highlights screen for one article",
+      "description": "Dark mode sheet saying the article has no highlights, above placeholder rows with grey bars and black squares.",
       "tags": [
         "Error",
         "Text Field"
@@ -141,6 +161,8 @@
     {
       "id": "zjqtft60",
       "file": "IMG_8235.png",
+      "title": "Add tags screen with upgrade banner",
+      "description": "Tag input above a premium suggestion banner and an alphabetical tag list with the keyboard open, in dark mode.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -152,6 +174,8 @@
     {
       "id": "ddr2seqq",
       "file": "IMG_8236.png",
+      "title": "Premium membership paywall with two plans",
+      "description": "Closable paywall with a colourful border, feature checklist, Monthly and Annual buttons with a savings badge and fine print.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -166,6 +190,8 @@
     {
       "id": "8bjhghxg",
       "file": "IMG_8237.png",
+      "title": "List and content type drawer, dark",
+      "description": "Bottom sheet of lists with a checkmark on the current one, content types including trending, and a tags section.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -179,6 +205,8 @@
     {
       "id": "jn68gtq5",
       "file": "IMG_8238.png",
+      "title": "Archive highlights with quoted passage, dark",
+      "description": "Highlights screen with a My List and Archive switch, one article and a long highlighted excerpt with share and delete.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -193,6 +221,8 @@
     {
       "id": "6cccsy5p",
       "file": "IMG_8239.png",
+      "title": "Discover feed with unsaved article",
+      "description": "Dark recommendation feed with a large image card, excerpt and an unpressed Save button, download progress at top.",
       "tags": [
         "Article Detail",
         "Button",
@@ -207,6 +237,8 @@
     {
       "id": "v46af5h8",
       "file": "IMG_8240.png",
+      "title": "Discover feed with saved article, dark",
+      "description": "Large article card with image and excerpt now marked Saved in red, followed by a popular section.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -221,6 +253,8 @@
     {
       "id": "kpq59dqc",
       "file": "IMG_8241.png",
+      "title": "Follow notifications feed, dark",
+      "description": "Activity tab listing new followers and friends with avatars, dates and blue Follow buttons, with a download progress line.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -234,6 +268,8 @@
     {
       "id": "hg1smbkd",
       "file": "IMG_8242.png",
+      "title": "Profile with follower counts, dark",
+      "description": "Avatar header with bio link and counts, premium gem, share and settings icons, and a shared article with sketch.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -247,6 +283,8 @@
     {
       "id": "m61js666",
       "file": "IMG_8243.png",
+      "title": "Options sheet with account and theme, dark",
+      "description": "Closable sheet with premium, restore, profile and help rows, Log Out and theme toggles.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -259,6 +297,8 @@
     {
       "id": "sacpz6q7",
       "file": "IMG_8244.png",
+      "title": "Options sheet with account and theme, light",
+      "description": "White closable sheet with premium, restore, profile and help rows, red Log Out and theme toggles.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -270,6 +310,8 @@
     {
       "id": "dp8t8wg9",
       "file": "IMG_8245.png",
+      "title": "Profile with follower counts, light",
+      "description": "Avatar header with bio link and counts, premium gem, share and settings icons, and a shared article with sketch.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -283,6 +325,8 @@
     {
       "id": "5y264s5w",
       "file": "IMG_8246.png",
+      "title": "Follow notifications feed, light",
+      "description": "Activity tab listing new followers and friends with avatars, dates and blue Follow buttons, with a download progress line.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -296,6 +340,8 @@
     {
       "id": "ngwzsqv8",
       "file": "IMG_8247.png",
+      "title": "Discover feed with saved article, light",
+      "description": "White recommendation feed with a large image card and excerpt marked Saved, followed by a popular section.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -310,6 +356,8 @@
     {
       "id": "2b3d3qj8",
       "file": "IMG_8248.png",
+      "title": "Reading list with tags and premium card, light",
+      "description": "Saved articles with thumbnails and time tags, interrupted by an upgrade card with a gem illustration.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -324,6 +372,8 @@
     {
       "id": "x1qbryar",
       "file": "IMG_8249.png",
+      "title": "List and content type drawer, light",
+      "description": "White bottom sheet of lists with a checkmark, content types including trending, and a tags section.",
       "tags": [
         "Browse & Discover",
         "Accordion",
@@ -338,6 +388,8 @@
     {
       "id": "rr4c9gaf",
       "file": "IMG_8250.png",
+      "title": "My List highlights with quoted passage, light",
+      "description": "Highlights screen with a segmented switch, one tagged article and a tinted highlighted excerpt with share and delete.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -352,6 +404,8 @@
     {
       "id": "zmacg5ec",
       "file": "IMG_8251.png",
+      "title": "Article reader view, light",
+      "description": "Centred title and source above justified serif text with a linked name and a bottom action bar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -365,6 +419,8 @@
     {
       "id": "qwqygzpn",
       "file": "IMG_8252.png",
+      "title": "Reader display settings sheet, light",
+      "description": "White drawer with theme circles, brightness slider, text size, font picker and a link to unlock more options.",
       "tags": [
         "Article Detail",
         "Text Field",

@@ -13,6 +13,8 @@
     {
       "id": "b0w1arnz",
       "file": "20180622_130929000_iOS.png",
+      "title": "Social app welcome with Get Started",
+      "description": "White splash with a multicolour script logo, short tagline and a purple Get Started button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -24,6 +26,8 @@
     {
       "id": "dyk2vsd6",
       "file": "20180622_130933000_iOS.png",
+      "title": "Phone verification entry, empty",
+      "description": "Prompt to add a phone number with country code, consent fine print, disabled Agree button and number pad.",
       "tags": [
         "Verification",
         "Text Field",
@@ -35,6 +39,8 @@
     {
       "id": "2px429hc",
       "file": "20180622_130944000_iOS.png",
+      "title": "Phone verification with number entered",
+      "description": "Same step with a number typed and the purple Agree and Accept button enabled.",
       "tags": [
         "Signup",
         "Button",
@@ -46,6 +52,8 @@
     {
       "id": "24ydcfxe",
       "file": "20180622_130950000_iOS.png",
+      "title": "Code entry with message notification banner",
+      "description": "Verification code field with a text message banner dropped in at the top, resend link and disabled Next.",
       "tags": [
         "Verification",
         "Text Field",
@@ -56,6 +64,8 @@
     {
       "id": "c7wyrwns",
       "file": "20180622_131001000_iOS.png",
+      "title": "Date of birth step, empty",
+      "description": "Birthday cake illustration above an empty date field and a disabled Next button.",
       "tags": [
         "Signup",
         "Icon",
@@ -67,6 +77,8 @@
     {
       "id": "9p7764av",
       "file": "20180622_131010000_iOS.png",
+      "title": "Date of birth with wheel picker",
+      "description": "Date filled in under a cake illustration, Next enabled and a month, day, year wheel below.",
       "tags": [
         "Signup",
         "Text Field",
@@ -78,6 +90,8 @@
     {
       "id": "an1s9k05",
       "file": "20180622_131018000_iOS.png",
+      "title": "Location and contacts permission priming",
+      "description": "Two large pill buttons to enable location and contacts for finding classmates, with a Skip link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -89,6 +103,8 @@
     {
       "id": "tatdb920",
       "file": "20180622_131023000_iOS.png",
+      "title": "Location permission alert during setup",
+      "description": "System location dialog explaining school and classmate lookup, over the dimmed priming screen.",
       "tags": [
         "Permission",
         "Dialog",
@@ -100,6 +116,8 @@
     {
       "id": "w2v1c1hn",
       "file": "20180622_131028000_iOS.png",
+      "title": "Permissions step with location enabled",
+      "description": "Location pill faded with a blue check while the contacts pill still awaits a tap.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -112,6 +130,8 @@
     {
       "id": "qnw615jm",
       "file": "20180622_131031000_iOS.png",
+      "title": "Contacts access alert during setup",
+      "description": "System contacts dialog noting contacts are synced to servers, over the dimmed permissions step.",
       "tags": [
         "Permission",
         "Dialog",
@@ -123,6 +143,8 @@
     {
       "id": "tdn6tnjv",
       "file": "20180622_131034000_iOS.png",
+      "title": "Grade picker at middle and high school",
+      "description": "Sectioned list of school grades with nothing chosen and a disabled floating Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Segmented Control",
@@ -134,6 +156,8 @@
     {
       "id": "dbx3t6fz",
       "file": "20180622_131045000_iOS.png",
+      "title": "Grade picker with college year selected",
+      "description": "List scrolled to college years, one ticked in purple, with Next enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -145,6 +169,8 @@
     {
       "id": "tcw0z2kv",
       "file": "20180622_131050000_iOS.png",
+      "title": "School picker full list",
+      "description": "Search field above a long alphabetical list of colleges, disabled Next and a Not here link.",
       "tags": [
         "Signup",
         "Search Bar",
@@ -156,6 +182,8 @@
     {
       "id": "4qqg701x",
       "file": "20180622_131056000_iOS.png",
+      "title": "School search typing filtered result",
+      "description": "Partial query with a single matching university and the keyboard open.",
       "tags": [
         "Search",
         "Search Bar",
@@ -167,6 +195,8 @@
     {
       "id": "1faqxa92",
       "file": "20180622_131100000_iOS.png",
+      "title": "School selected with checkmark",
+      "description": "Filtered school bolded with a purple check, Next enabled and Not here below.",
       "tags": [
         "Account Setup",
         "Search Bar",
@@ -179,6 +209,8 @@
     {
       "id": "d51vv4n7",
       "file": "20180622_131105000_iOS.png",
+      "title": "Gender selection with face icons",
+      "description": "Three pill options with coloured faces, disabled Next and a Skip link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -191,6 +223,8 @@
     {
       "id": "cckzrver",
       "file": "20180622_131110000_iOS.png",
+      "title": "Gender option selected",
+      "description": "First pill faded with a check mark while the purple Next button is enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Radio Button",
@@ -203,6 +237,8 @@
     {
       "id": "cgnqsetm",
       "file": "20180622_131117000_iOS.png",
+      "title": "Name and username entry, empty",
+      "description": "Three underlined fields for first name, last name and username with keyboard and disabled Next.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -214,6 +250,8 @@
     {
       "id": "c3xxnbjy",
       "file": "20180622_131152000_iOS.png",
+      "title": "Name and username filled in",
+      "description": "All three name fields completed, Next enabled above the keyboard.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -225,6 +263,8 @@
     {
       "id": "r41ccbh4",
       "file": "20180622_131202000_iOS.png",
+      "title": "Add profile picture step",
+      "description": "Circular camera placeholder with Choose Photo and Take Photo outline buttons and Skip.",
       "tags": [
         "Account Setup",
         "Button",
@@ -236,6 +276,8 @@
     {
       "id": "tnne2b3e",
       "file": "20180622_131214000_iOS.png",
+      "title": "Intro slide about sending invites",
+      "description": "Dark purple slide one of three with a game controller illustration and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -247,6 +289,8 @@
     {
       "id": "e55kc77x",
       "file": "20180622_131220000_iOS.png",
+      "title": "Intro slide about anonymous nominations",
+      "description": "Second slide with a crowned person in confetti explaining anonymous compliments.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -258,6 +302,8 @@
     {
       "id": "dx1drmmc",
       "file": "20180622_131225000_iOS.png",
+      "title": "Intro slide about discovering activities",
+      "description": "Third slide with a tent and sparkles and a button to enter the app.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -269,6 +315,8 @@
     {
       "id": "shkq9rxt",
       "file": "20180622_131230000_iOS.png",
+      "title": "SMS invite consent screen",
+      "description": "Purple gradient with a hashtag heading, notice that non-members get texts and a white Accept button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -279,6 +327,8 @@
     {
       "id": "vwpph1r2",
       "file": "20180622_131241000_iOS.png",
+      "title": "Nomination poll about roller disco",
+      "description": "Pink gradient question with dancers, four contact name buttons, progress counter, Shuffle and Skip.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -292,6 +342,8 @@
     {
       "id": "avaj4wjx",
       "file": "20180622_131357000_iOS.png",
+      "title": "Nomination poll about beach music",
+      "description": "Green gradient card asking who brings music to the beach, with four name choices.",
       "tags": [
         "Feature Info",
         "Illustration",
@@ -303,6 +355,8 @@
     {
       "id": "pdyaj25g",
       "file": "20180622_131401000_iOS.png",
+      "title": "Nomination poll about being romantic",
+      "description": "Pink card with candles and hearts and four name answer pills.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -315,6 +369,8 @@
     {
       "id": "wwh52zxh",
       "file": "20180622_131407000_iOS.png",
+      "title": "Nomination poll about party playlist",
+      "description": "Blue card with a can and confetti asking who runs the playlist, four answers.",
       "tags": [
         "Quiz",
         "Button",
@@ -325,6 +381,8 @@
     {
       "id": "xbrq5k9b",
       "file": "20180622_131413000_iOS.png",
+      "title": "Nomination poll about beating boredom",
+      "description": "Teal card with an axe illustration and four contact choices.",
       "tags": [
         "Quiz",
         "Button",
@@ -336,6 +394,8 @@
     {
       "id": "81mxttvk",
       "file": "20180622_131420000_iOS.png",
+      "title": "Nomination poll about camping tent",
+      "description": "Navy card with a tent illustration, question about showing it off and four name pills.",
       "tags": [
         "Quiz",
         "Button",
@@ -347,6 +407,8 @@
     {
       "id": "wspgwm57",
       "file": "20180622_131428000_iOS.png",
+      "title": "Nomination poll about pizza lover",
+      "description": "Orange gradient card with a pizza box illustration and four name choices.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -359,6 +421,8 @@
     {
       "id": "0476z9ep",
       "file": "20180622_131432000_iOS.png",
+      "title": "Nomination poll about basketball dunking",
+      "description": "Green card with a basketball asking who dunks like a pro, four answers.",
       "tags": [
         "Quiz",
         "Button",
@@ -370,6 +434,8 @@
     {
       "id": "76ds0fwc",
       "file": "20180622_131436000_iOS.png",
+      "title": "Nomination poll about first dancer",
+      "description": "Dark blue card with a disco ball and four contact name pills.",
       "tags": [
         "Quiz",
         "Button",
@@ -380,6 +446,8 @@
     {
       "id": "6wc28xex",
       "file": "20180622_131440000_iOS.png",
+      "title": "Final nomination poll about trivia",
+      "description": "Purple card with a board game icon, last of ten, with four name choices.",
       "tags": [
         "Quiz",
         "Button",
@@ -391,6 +459,8 @@
     {
       "id": "xejjxn95",
       "file": "20180622_131531000_iOS.png",
+      "title": "Out of nominations alert on feed",
+      "description": "Alert saying there are no more for now, over the dimmed birthday home feed and a feed tip.",
       "tags": [
         "Error",
         "Dialog",
@@ -402,6 +472,8 @@
     {
       "id": "cv2h9p3s",
       "file": "20180622_131553000_iOS.png",
+      "title": "Birthday home feed with coach mark",
+      "description": "Greeting banner, weekend activity cards and a bottom panel explaining the feed with a Cool link.",
       "tags": [
         "Browse & Discover",
         "Banner",
@@ -414,6 +486,8 @@
     {
       "id": "te14vffj",
       "file": "20180622_131602000_iOS.png",
+      "title": "Enjoyment rating prompt popup",
+      "description": "Pink card asking if the user is enjoying the app with two answer buttons and Close.",
       "tags": [
         "Confirmation",
         "Button",
@@ -426,6 +500,8 @@
     {
       "id": "81bv5a06",
       "file": "20180622_131635000_iOS.png",
+      "title": "Friend suggestions and notification prompt",
+      "description": "Feed with friend add cards, a calendar heading, enable notifications card and the first suggested invite.",
       "tags": [
         "Home",
         "Avatar",
@@ -440,6 +516,8 @@
     {
       "id": "xhztgrj8",
       "file": "20180622_131643000_iOS.png",
+      "title": "Calendar of suggested invites",
+      "description": "Soon list of activity suggestions with round illustrations and Create an invite buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -453,6 +531,8 @@
     {
       "id": "f5dtkgp7",
       "file": "20180622_131648000_iOS.png",
+      "title": "Suggested movie and sports invites scrolled",
+      "description": "Further down the calendar, film and tournament suggestions each with a purple invite button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -466,6 +546,8 @@
     {
       "id": "443x7veb",
       "file": "20180622_131656000_iOS.png",
+      "title": "Invite suggested contacts by SMS",
+      "description": "Add friends screen with a search field, suggested and other contact sections with SMS notice cards, and a purple invite pill button on each row.",
       "tags": [
         "Invite & Refer Friends",
         "Avatar",
@@ -480,6 +562,8 @@
     {
       "id": "3fx15ws0",
       "file": "20180622_131704000_iOS.png",
+      "title": "Explore tab coach mark over activity cards",
+      "description": "Dimmed explore grid of illustrated activity cards with a bottom sheet explaining the tab helps find things to do together, and a Got it link.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -492,6 +576,8 @@
     {
       "id": "ehyevbby",
       "file": "20180622_131725000_iOS.png",
+      "title": "Explore activity ideas in category carousels",
+      "description": "Green gradient banner above horizontally scrolling rows of illustrated activity cards, such as gaming and food, with a bottom icon tab bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -506,6 +592,8 @@
     {
       "id": "n8mz4941",
       "file": "20180622_131740000_iOS.png",
+      "title": "Custom plan coach mark on purple screen",
+      "description": "Dimmed full-screen purple prompt asking what you want to do, with a bottom sheet encouraging your own idea and a Gotcha link.",
       "tags": [
         "Action Option",
         "Text Field",
@@ -517,6 +605,8 @@
     {
       "id": "pvym0xs1",
       "file": "20180622_131750000_iOS.png",
+      "title": "Empty activity prompt with keyboard open",
+      "description": "Full-screen purple composer with a large placeholder question, close button and the keyboard raised, Done key disabled.",
       "tags": [
         "Action Option",
         "Text Field",
@@ -528,6 +618,8 @@
     {
       "id": "7hav6dp6",
       "file": "20180622_131805000_iOS.png",
+      "title": "Typing an activity with when options",
+      "description": "Purple plan composer with the typed activity in large text, three outlined timing buttons for today, soon or a date, and the keyboard open.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -540,6 +632,8 @@
     {
       "id": "vr4nhehb",
       "file": "20180622_131817000_iOS.png",
+      "title": "Plan set to soon with invite toggle",
+      "description": "Purple plan composer with the Soon option selected, a switch letting friends invite friends, and an Invite Friends pill at the bottom right.",
       "tags": [
         "Event Detail",
         "Button",
@@ -551,6 +645,8 @@
     {
       "id": "sq1a8ys8",
       "file": "20180622_131825000_iOS.png",
+      "title": "Date picker sheet with past days disabled",
+      "description": "Calendar bottom sheet for June over the dimmed plan composer, earlier days greyed out and the Set Date button still disabled.",
       "tags": [
         "Calendar",
         "Button",
@@ -563,6 +659,8 @@
     {
       "id": "mw5dc4d4",
       "file": "20180622_131830000_iOS.png",
+      "title": "Date picker sheet with a day selected",
+      "description": "Calendar bottom sheet for July with one day circled in purple and an enabled Set Date button beside Close.",
       "tags": [
         "Calendar",
         "Button",
@@ -576,6 +674,8 @@
     {
       "id": "pztn40h3",
       "file": "20180622_131832000_iOS.png",
+      "title": "Dated plan with optional recurrence choices",
+      "description": "Purple composer showing the chosen date in the timing row, unselected daily, weekly and monthly tiles, an invite toggle and Invite Friends button.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -588,6 +688,8 @@
     {
       "id": "cw1z3cgg",
       "file": "20180622_131840000_iOS.png",
+      "title": "Plan composer with daily recurrence selected",
+      "description": "Purple composer with a chosen date and the Daily recurrence tile highlighted white, above the friends-invite switch and Invite Friends button.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -601,6 +703,8 @@
     {
       "id": "fw95x2dp",
       "file": "20180622_131854000_iOS.png",
+      "title": "Friend picker with unselected contact list",
+      "description": "Add friends screen with search, an SMS notice and a long contact list with avatars and empty radio buttons.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -615,6 +719,8 @@
     {
       "id": "gpb6d34f",
       "file": "20180622_131932000_iOS.png",
+      "title": "One friend selected with send invite bar",
+      "description": "Contact list with one radio button filled and a bottom bar showing the selected count and a Send Invite button.",
       "tags": [
         "Add & Create",
         "Checkbox",
@@ -629,6 +735,8 @@
     {
       "id": "rsjt1vqd",
       "file": "20180622_131938000_iOS.png",
+      "title": "Event chat with attachment action grid",
+      "description": "Event screen with chat and people tabs, date and recurrence chips, and an expanded panel of location, time, date, poll, friend and recurring actions above the message field.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -643,6 +751,8 @@
     {
       "id": "psj6w6y7",
       "file": "20180622_132013000_iOS.png",
+      "title": "Activity feed with award notifications",
+      "description": "Notifications tab with a large Activity heading and three rows with crown and logo icons for awards and a welcome message.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -657,6 +767,8 @@
     {
       "id": "3j6egxz3",
       "file": "20180622_132017000_iOS.png",
+      "title": "Profile with add interests tooltip",
+      "description": "User profile with avatar and a grid of circular interest tiles with heart icons, overlaid by a dark mascot tooltip prompting the user to pick interests.",
       "tags": [
         "Account Setup",
         "Button",
@@ -671,6 +783,8 @@
     {
       "id": "1qeybksg",
       "file": "20180622_132025000_iOS.png",
+      "title": "Profile with interests grid and stat tabs",
+      "description": "Profile showing avatar, school line, six circular interest tiles with hearts, an add button, and tabs for invites, friends and noms.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -685,6 +799,8 @@
     {
       "id": "r6y6b8dd",
       "file": "20180622_132029000_iOS.png",
+      "title": "Empty invites tab with mascot",
+      "description": "Profile invites tab empty state with a ghost mascot surrounded by activity icons, a short message and an Invite button.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -698,6 +814,8 @@
     {
       "id": "cm54j170",
       "file": "20180622_132038000_iOS.png",
+      "title": "Empty friends tab suggesting contacts",
+      "description": "Profile friends tab at zero with username search, suggested contacts with invite buttons and SMS notice cards.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -711,6 +829,8 @@
     {
       "id": "014qsfe3",
       "file": "20180622_132053000_iOS.png",
+      "title": "Profile noms tab with one award card",
+      "description": "Scrolled profile with interest tiles above the noms tab selected, showing a single crown award card with its upvote count.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -725,6 +845,8 @@
     {
       "id": "0wetxy7p",
       "file": "20180622_132101000_iOS.png",
+      "title": "Award celebration modal with confetti",
+      "description": "Modal card over a dimmed profile announcing a crown award with confetti, a Share pill and a full-width Done button.",
       "tags": [
         "Acknowledgement & Success",
         "Icon",
@@ -736,6 +858,8 @@
     {
       "id": "7s3dqh9e",
       "file": "20180622_132121000_iOS.png",
+      "title": "Full interest picker grid",
+      "description": "Three-column grid of circular illustrated interests with heart toggles under a heading, with a round close button floating at the bottom.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -748,6 +872,8 @@
     {
       "id": "re0kysky",
       "file": "20180622_132127000_iOS.png",
+      "title": "Account settings with editable profile",
+      "description": "Settings screen with avatar, name and username fields, a push notification switch, school and grade links, and an about list including crisis chat.",
       "tags": [
         "Settings & Preferences",
         "Button",

@@ -15,6 +15,8 @@
     {
       "id": "w8b3fsz0",
       "file": "2021-02-27_13-04-58_000.png",
+      "title": "Push notification soft ask bottom sheet",
+      "description": "Bottom sheet over a dimmed restaurant page explaining order updates and offers, with black Yes and grey No buttons.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "6gk1xqck",
       "file": "2021-02-27_13-05-03_000.png",
+      "title": "System notification alert over restaurant menu",
+      "description": "Dark iOS notification permission alert over a dimmed vegan restaurant page with menu items.",
       "tags": [
         "Permission",
         "Dialog",
@@ -37,6 +41,8 @@
     {
       "id": "0f6x5hxt",
       "file": "IMG_2687.PNG",
+      "title": "Delivery home with category icons and cards",
+      "description": "Delivery, pickup and dine-in pills, address selector, illustrated category row, large restaurant photo cards and tab bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -51,6 +57,8 @@
     {
       "id": "rmkp7003",
       "file": "IMG_2688.PNG",
+      "title": "Pickup map with rating pins and restaurant card",
+      "description": "Pickup mode showing a map full of rating markers and a bottom sheet with a sponsored restaurant photo.",
       "tags": [
         "Browse & Discover",
         "Map Pin",
@@ -65,6 +73,8 @@
     {
       "id": "s12x6qf4",
       "file": "IMG_2689.PNG",
+      "title": "Dine-in feed of restaurant photo cards",
+      "description": "Dine-in tab listing large photo cards with names, wait times, hearts and a savings badge.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -79,6 +89,8 @@
     {
       "id": "rhh63j4v",
       "file": "IMG_2690.PNG",
+      "title": "Order details sheet with saved addresses",
+      "description": "Sheet to schedule or change location, with address search, current location, recent addresses and saved places.",
       "tags": [
         "Order Confirmation",
         "Button",
@@ -92,6 +104,8 @@
     {
       "id": "gcjnssc6",
       "file": "IMG_2691.PNG",
+      "title": "Schedule order time wheel sheet",
+      "description": "Bottom sheet with day and time slot wheel and a black Schedule button over dimmed order details.",
       "tags": [
         "Order Detail",
         "Button",
@@ -104,6 +118,8 @@
     {
       "id": "y971y4e2",
       "file": "IMG_2692.PNG",
+      "title": "Convenience store results with filter chips",
+      "description": "Category page with illustrated header, pickup and dine-in chips, result count and store rows with deals and ratings.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -118,6 +134,8 @@
     {
       "id": "a9jnp7ry",
       "file": "IMG_2693.PNG",
+      "title": "Browse categories with top picks and shop tiles",
+      "description": "Search bar above cuisine cards, illustrated shop tiles and an all categories grid.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -132,6 +150,8 @@
     {
       "id": "hg5nf9v9",
       "file": "IMG_2694.PNG",
+      "title": "Search entry with recent searches and keyboard",
+      "description": "Focused search field listing recent queries and top categories above the keyboard.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -145,6 +165,8 @@
     {
       "id": "nhrc2kn3",
       "file": "IMG_2695.PNG",
+      "title": "Past orders list with reorder buttons",
+      "description": "Order history rows with thumbnail, item count, total, date and Reorder or Menu buttons.",
       "tags": [
         "Order Detail",
         "Card",
@@ -159,6 +181,8 @@
     {
       "id": "m288r3bv",
       "file": "IMG_2696.PNG",
+      "title": "Closed restaurant scheduling sheet",
+      "description": "Sheet saying when the store opens, with a time wheel, Select time and See store buttons over the dimmed page.",
       "tags": [
         "Order Confirmation",
         "Button",
@@ -169,6 +193,8 @@
     {
       "id": "9ngprbbz",
       "file": "IMG_2697.PNG",
+      "title": "Restaurant page in pickup mode with route map",
+      "description": "Map header showing walking route and distance, rating, delivery and pickup toggle, group order and smoothie menu.",
       "tags": [
         "Shop & Storefront",
         "Card",
@@ -183,6 +209,8 @@
     {
       "id": "fh69mhd7",
       "file": "IMG_2698.PNG",
+      "title": "Restaurant page in delivery mode with food header",
+      "description": "The same smoothie restaurant with a photo header, Delivery selected on the toggle and menu items with thumbnails.",
       "tags": [
         "Shop & Storefront",
         "Avatar",
@@ -197,6 +225,8 @@
     {
       "id": "pggqs2wp",
       "file": "IMG_2699.PNG",
+      "title": "Smoothie add-on customization checklist",
+      "description": "Item page with description, collapsible option groups, priced checkboxes with two ticked and a black Add to Cart bar.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -208,6 +238,8 @@
     {
       "id": "500z54gh",
       "file": "IMG_2700.PNG",
+      "title": "Account menu with rewards points",
+      "description": "Account tab with avatar, points progress, and icon rows for favorites, wallet, help and promotions.",
       "tags": [
         "Account Setup",
         "Button",

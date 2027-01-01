@@ -15,6 +15,8 @@
     {
       "id": "2bd8sa8r",
       "file": "20171205_165017000_iOS.png",
+      "title": "Location priming screen with pointing hand",
+      "description": "Yellow screen explaining why to share location, with a mock permission box and a hand icon pointing at Always Allow.",
       "tags": [
         "Permission",
         "Button",
@@ -27,6 +29,8 @@
     {
       "id": "b8mp30m0",
       "file": "20171205_165025000_iOS.png",
+      "title": "System location permission alert on yellow",
+      "description": "Dimmed yellow screen with the real system dialog offering while using, always or don't allow.",
       "tags": [
         "Permission",
         "Button",
@@ -38,6 +42,8 @@
     {
       "id": "pq95ery5",
       "file": "20171205_165033000_iOS.png",
+      "title": "Notification priming popup on welcome screen",
+      "description": "Custom alert explaining push notifications for available jobs with a single OK, over the dimmed welcome screen.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -49,6 +55,8 @@
     {
       "id": "4dkjysmz",
       "file": "20171205_165037000_iOS.png",
+      "title": "System notification permission on welcome screen",
+      "description": "System dialog asking to send notifications with Allow and Don't Allow, over the dimmed city welcome screen.",
       "tags": [
         "Permission",
         "Button",
@@ -60,6 +68,8 @@
     {
       "id": "ftbdqgq6",
       "file": "20171205_165045000_iOS.png",
+      "title": "Welcome screen with find a job button",
+      "description": "Yellow-tinted city skyline with logo, welcome heading, Find a Job button, Login link and a link to post jobs.",
       "tags": [
         "Home",
         "Logo",
@@ -71,6 +81,8 @@
     {
       "id": "d69h15y8",
       "file": "20171205_165053000_iOS.png",
+      "title": "Home with begin onboarding card",
+      "description": "Home screen with a menu icon and one card prompting the new worker to start onboarding, over a blurred bridge photo.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -82,6 +94,8 @@
     {
       "id": "ynnsk3ev",
       "file": "20171205_165104000_iOS.png",
+      "title": "Onboarding stepper intro with role choices",
+      "description": "Five-icon progress stepper at basic information, welcome text, Start Onboarding button and links for job posters or sign in.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -92,6 +106,8 @@
     {
       "id": "zxdaeg1j",
       "file": "20171205_165214000_iOS.png",
+      "title": "Contractor terms of use web page",
+      "description": "Black header with logo and menu icon above a long independent contractor agreement in plain text.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -101,6 +117,8 @@
     {
       "id": "jdnv3a68",
       "file": "20171205_165233000_iOS.png",
+      "title": "Terms of use page with close icon",
+      "description": "Same contractor agreement page where the header shows a close icon in place of the menu.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -110,6 +128,8 @@
     {
       "id": "1xxsmymn",
       "file": "20171205_165241000_iOS.png",
+      "title": "End of agreement with agree buttons",
+      "description": "Bottom of the contractor terms with final clauses and a black bar holding Cancel and I Agree.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -120,6 +140,8 @@
     {
       "id": "n0x407ac",
       "file": "20171205_165250000_iOS.png",
+      "title": "Blank sign up form with Facebook option",
+      "description": "Sign up screen with name, email and password fields, a Next button and a Connect using Facebook button below an or divider.",
       "tags": [
         "Signup",
         "Button",
@@ -132,6 +154,8 @@
     {
       "id": "chgnj56h",
       "file": "20171205_165323000_iOS.png",
+      "title": "Filled sign up form, first step",
+      "description": "Same first sign up step with name and email entered and both password fields masked.",
       "tags": [
         "Signup",
         "Button",
@@ -144,6 +168,8 @@
     {
       "id": "0zt86mmg",
       "file": "20171205_165329000_iOS.png",
+      "title": "Sign up second step with referral source",
+      "description": "Empty phone and zip code fields, a where did you hear about us selector and a Sign Up button.",
       "tags": [
         "Signup",
         "Button",
@@ -155,6 +181,8 @@
     {
       "id": "e1dytt02",
       "file": "20171205_165333000_iOS.png",
+      "title": "Sign up phone entry with dial pad",
+      "description": "Second sign up step with the cursor in the phone field and the number keypad open.",
       "tags": [
         "Signup",
         "Button",
@@ -167,6 +195,8 @@
     {
       "id": "zp5pkvfe",
       "file": "20171205_165347000_iOS.png",
+      "title": "Referral source wheel with code field",
+      "description": "Picker wheel set to referral code, revealing a field to type the code above a Select button.",
       "tags": [
         "Signup",
         "Button",
@@ -177,6 +207,8 @@
     {
       "id": "pfanxnmr",
       "file": "20171205_165400000_iOS.png",
+      "title": "Referral source wheel set to friend",
+      "description": "Picker wheel of places someone heard about the service at the top of the screen, set to Friend, with a Select button below.",
       "tags": [
         "Signup",
         "Button",
@@ -188,6 +220,8 @@
     {
       "id": "87debp5r",
       "file": "20171205_165416000_iOS.png",
+      "title": "All fields required sign up alert",
+      "description": "Alert over the dimmed second sign up step saying every field must be completed, with OK.",
       "tags": [
         "Signup",
         "Button",
@@ -199,6 +233,8 @@
     {
       "id": "5r8zzmxm",
       "file": "20171205_165632000_iOS.png",
+      "title": "Completed second sign up step",
+      "description": "Phone, zip code and referral source all filled, with the Sign Up button ready.",
       "tags": [
         "Signup",
         "Text Field",
@@ -210,6 +246,8 @@
     {
       "id": "n11r0rge",
       "file": "20171205_165639000_iOS.png",
+      "title": "Email already taken error alert",
+      "description": "Sorry dialog saying the email is in use, over the dimmed filled sign up form.",
       "tags": [
         "Signup",
         "Button",
@@ -222,6 +260,8 @@
     {
       "id": "k2es1v02",
       "file": "20171205_165703000_iOS.png",
+      "title": "Worker quiz introduction in onboarding",
+      "description": "Progress stepper on its second step with text about a quiz and buttons to take it or open the user guide.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -232,6 +272,8 @@
     {
       "id": "sxhza2y7",
       "file": "20171205_165719000_iOS.png",
+      "title": "Quiz intro screen, second capture",
+      "description": "Same quiz introduction with progress icons, explanation text, Take Quiz and Open App User Guide buttons.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -242,6 +284,8 @@
     {
       "id": "q5awgmzg",
       "file": "20171205_165817000_iOS.png",
+      "title": "User guide cover page viewer",
+      "description": "Embedded document with a black cover showing the logo and guide title, table of contents and menu controls.",
       "tags": [
         "Guided Tour & Tutorial",
         "Logo",
@@ -254,6 +298,8 @@
     {
       "id": "jn1psxam",
       "file": "20171205_165832000_iOS.png",
+      "title": "Guide side menu with help and print",
+      "description": "Right-hand drawer over the guide cover offering get help, print to PDF and edit.",
       "tags": [
         "Action Option",
         "Button",
@@ -265,6 +311,8 @@
     {
       "id": "8z38ng47",
       "file": "20171205_165906000_iOS.png",
+      "title": "Email sign in card on grey",
+      "description": "Sign in card inside the guide viewer with an email field, Sign In button and a trouble signing in link on a grey backdrop.",
       "tags": [
         "Login",
         "Button",
@@ -276,6 +324,8 @@
     {
       "id": "vxg6eca2",
       "file": "20171205_165916000_iOS.png",
+      "title": "Guide table of contents drawer",
+      "description": "Left drawer listing guide chapters and indented subsections over the cover page.",
       "tags": [
         "Guided Tour & Tutorial",
         "Accordion",
@@ -287,6 +337,8 @@
     {
       "id": "nta8yb80",
       "file": "20171205_165928000_iOS.png",
+      "title": "Contact community manager panel in guide",
+      "description": "Small panel titled Let's Talk with a support role and address, over the dimmed guide menu.",
       "tags": [
         "Feature Info",
         "Button",
@@ -298,6 +350,8 @@
     {
       "id": "x40dxyzk",
       "file": "20171205_170021000_iOS.png",
+      "title": "Guide PDF at cover page",
+      "description": "Paged document view with a page counter at one, black cover and the start of the contents page.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -309,6 +363,8 @@
     {
       "id": "ajmmc2sk",
       "file": "20171205_170025000_iOS.png",
+      "title": "Guide PDF table of contents page",
+      "description": "Document page listing chapters with page numbers, followed by the start of a welcome letter.",
       "tags": [
         "Browse & Discover",
         "Table of Contents",
@@ -319,6 +375,8 @@
     {
       "id": "vepwpv0q",
       "file": "20171205_170030000_iOS.png",
+      "title": "Guide PDF welcome letter page",
+      "description": "Welcome text with a signature and round logo image, with the getting started chapter beginning below.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -332,6 +390,8 @@
     {
       "id": "560he65e",
       "file": "20171205_170035000_iOS.png",
+      "title": "Guide page describing app menu",
+      "description": "Getting started page with a phone image of the side menu and a numbered explanation of each item.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -342,6 +402,8 @@
     {
       "id": "ykfzh80m",
       "file": "20171205_170039000_iOS.png",
+      "title": "Guide page on profile photo tips",
+      "description": "Document page with success tips, a video link and advice on choosing a profile picture.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -353,6 +415,8 @@
     {
       "id": "8m3576ax",
       "file": "20171205_170043000_iOS.png",
+      "title": "Guide page with example profile photo",
+      "description": "Phone mockup of a profile photo screen, numbered photo rules and a note on completing the profile.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -366,6 +430,8 @@
     {
       "id": "avs35j4m",
       "file": "20171205_170047000_iOS.png",
+      "title": "Guide page on sharing public profile",
+      "description": "Phone mockup of a profile with copy and share buttons, followed by the accepting jobs chapter.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -377,6 +443,8 @@
     {
       "id": "tt6gtp6w",
       "file": "20171205_170051000_iOS.png",
+      "title": "Guide page on accepting a first job",
+      "description": "Text page covering notifications, finding jobs, picking one up and the four job steps.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -387,6 +455,8 @@
     {
       "id": "1zh4jvcc",
       "file": "20171205_170055000_iOS.png",
+      "title": "Guide page on completing a job",
+      "description": "Text page explaining accept, start, complete and getting paid.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -397,6 +467,8 @@
     {
       "id": "64x1v666",
       "file": "20171205_170059000_iOS.png",
+      "title": "Mostly blank guide page before withdrawals",
+      "description": "An empty document page, with the withdrawals and no-shows chapter starting at the bottom.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -407,6 +479,8 @@
     {
       "id": "eyes4vkb",
       "file": "20171205_170103000_iOS.png",
+      "title": "Guide page on withdrawals and breaches",
+      "description": "Policy text about withdrawing from a job with bulleted breach penalties.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field"
@@ -416,6 +490,8 @@
     {
       "id": "9hy0qkhp",
       "file": "20171205_170106000_iOS.png",
+      "title": "Guide page with breach rules continued",
+      "description": "Bulleted breach definitions, a large blank area and the start of the rating system chapter.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -425,6 +501,8 @@
     {
       "id": "tawfgct5",
       "file": "20171205_170110000_iOS.png",
+      "title": "Guide page explaining rating system",
+      "description": "Text page with a five-point rating scale and how overall and category ratings are calculated.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -434,6 +512,8 @@
     {
       "id": "j63ps141",
       "file": "20171205_170114000_iOS.png",
+      "title": "Guide page before badges chapter",
+      "description": "End of the rating explanation on a mostly empty page, followed by the badges chapter heading.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -443,6 +523,8 @@
     {
       "id": "1j0m6z8b",
       "file": "20171205_170118000_iOS.png",
+      "title": "Guide page on badges and rewards",
+      "description": "Text page listing badge categories, bronze, silver and gold thresholds and their awards.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -452,6 +534,8 @@
     {
       "id": "h1f35ee2",
       "file": "20171205_170121000_iOS.png",
+      "title": "Guide page on referral bonuses",
+      "description": "Page describing refer a friend and refer a business rewards, with the support chapter below.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field"
@@ -461,6 +545,8 @@
     {
       "id": "3tr0qeb7",
       "file": "20171205_170125000_iOS.png",
+      "title": "Guide page on contacting support",
+      "description": "Support instructions with a knowledge base link, followed by a contact block.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -472,6 +558,8 @@
     {
       "id": "khmkffjs",
       "file": "20171205_170129000_iOS.png",
+      "title": "Last page of the user guide",
+      "description": "Final nearly blank document page with the counter at eighteen and the closing contact block.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -482,6 +570,8 @@
     {
       "id": "217rdnqh",
       "file": "20171205_170140000_iOS.png",
+      "title": "Quiz question one with no answer selected",
+      "description": "Multiple choice question about profile photos with four lettered options, guide link and Next button.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -493,6 +583,8 @@
     {
       "id": "f3q8a9c0",
       "file": "20171205_170209000_iOS.png",
+      "title": "Quiz question one with answer chosen",
+      "description": "The profile photo question with option B highlighted in yellow.",
       "tags": [
         "Quiz",
         "Button",
@@ -504,6 +596,8 @@
     {
       "id": "54pyzbqj",
       "file": "20171205_170229000_iOS.png",
+      "title": "Quiz question on keeping a high rating",
+      "description": "Second of eleven questions with four options, the last one selected, and Back and Stop controls.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -515,6 +609,8 @@
     {
       "id": "d1a93jd7",
       "file": "20171205_170242000_iOS.png",
+      "title": "Quiz question on receiving job requests",
+      "description": "Third question asking which setting to switch on, with the notifications option selected.",
       "tags": [
         "Quiz",
         "Button",
@@ -526,6 +622,8 @@
     {
       "id": "ntkstgnr",
       "file": "20171205_170301000_iOS.png",
+      "title": "Quiz question on withdrawal notice period",
+      "description": "Fourth question about how much notice to give, with the twelve hour answer highlighted.",
       "tags": [
         "Quiz",
         "Button",
@@ -537,6 +635,8 @@
     {
       "id": "a4tb5xte",
       "file": "20171205_170313000_iOS.png",
+      "title": "Quiz question on rating scale meaning",
+      "description": "Fifth question about what a middle score means, with option C selected.",
       "tags": [
         "Quiz",
         "Radio Button",
@@ -548,6 +648,8 @@
     {
       "id": "zm0axr47",
       "file": "20171205_170323000_iOS.png",
+      "title": "Quiz question on payment timing contact",
+      "description": "Sixth question asking who to contact about pay, with the support option selected.",
       "tags": [
         "Quiz",
         "Button",
@@ -559,6 +661,8 @@
     {
       "id": "dmf8t8e8",
       "file": "20171205_170341000_iOS.png",
+      "title": "Quiz breach points question, three chosen",
+      "description": "Seventh question about penalty points with the three points option highlighted.",
       "tags": [
         "Quiz",
         "Button",
@@ -570,6 +674,8 @@
     {
       "id": "sdzy4afr",
       "file": "20171205_170408000_iOS.png",
+      "title": "Quiz question on missing a job",
+      "description": "Eighth question about what happens after a no-show, with option A selected.",
       "tags": [
         "Quiz",
         "Radio Button",
@@ -581,6 +687,8 @@
     {
       "id": "db8a9jfk",
       "file": "20171205_170422000_iOS.png",
+      "title": "Quiz question on starting work",
+      "description": "Ninth question about arriving at a job, with the press Start option highlighted.",
       "tags": [
         "Quiz",
         "Button",
@@ -592,6 +700,8 @@
     {
       "id": "453mecez",
       "file": "20171205_170451000_iOS.png",
+      "title": "Quiz unavailable badge question, warehouse chosen",
+      "description": "Tenth question on which badge cannot be earned, with option A highlighted.",
       "tags": [
         "Quiz",
         "Button",
@@ -603,6 +713,8 @@
     {
       "id": "ase1ba64",
       "file": "20171205_170506000_iOS.png",
+      "title": "Final quiz question with Finish button",
+      "description": "Eleventh question about the top badge reward, last option selected and Finish replacing Next.",
       "tags": [
         "Quiz",
         "Radio Button",
@@ -614,6 +726,8 @@
     {
       "id": "12z336af",
       "file": "20171205_170514000_iOS.png",
+      "title": "Quiz result with partial score",
+      "description": "Results screen showing eight of eleven correct, each question listed with the answer and a check or cross.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -624,6 +738,8 @@
     {
       "id": "8r7jvaw1",
       "file": "20171205_170519000_iOS.png",
+      "title": "Failed quiz answers with Try Again",
+      "description": "Bottom of the results with red crosses on missed questions and a Try Again button.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -636,6 +752,8 @@
     {
       "id": "9sdh64vp",
       "file": "20171205_170811000_iOS.png",
+      "title": "Quiz retake on breach points question",
+      "description": "Seventh question again with the one point option now selected.",
       "tags": [
         "Quiz",
         "Button",
@@ -647,6 +765,8 @@
     {
       "id": "qhtfxn0w",
       "file": "20171205_170822000_iOS.png",
+      "title": "Quiz retake on unavailable badge question",
+      "description": "Tenth question again with the bartending option highlighted this time.",
       "tags": [
         "Quiz",
         "Button",
@@ -659,6 +779,8 @@
     {
       "id": "pf22kkd6",
       "file": "20171205_170830000_iOS.png",
+      "title": "Quiz result with perfect score",
+      "description": "Results list headed eleven out of eleven correct, every answer marked with a yellow check.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -669,6 +791,8 @@
     {
       "id": "ya384ag7",
       "file": "20171205_170834000_iOS.png",
+      "title": "Passed quiz answers with Continue",
+      "description": "End of the all-correct results list with a Continue button.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -679,6 +803,8 @@
     {
       "id": "j911cm9h",
       "file": "20171205_170849000_iOS.png",
+      "title": "Background check explanation step",
+      "description": "Onboarding stepper on the third stage with eligibility conditions, cost note and a Background Check button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -689,6 +815,8 @@
     {
       "id": "javv68eq",
       "file": "20171205_170859000_iOS.png",
+      "title": "Background check personal details form",
+      "description": "Form with name fields, no middle name checkbox, birthday and social security number, and Submit.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -700,6 +828,8 @@
     {
       "id": "jhxpjc7m",
       "file": "20171205_170910000_iOS.png",
+      "title": "Home feed with background check reminder",
+      "description": "Card feed topped by an onboarding reminder, followed by news cards with icons and View More buttons.",
       "tags": [
         "Home",
         "Card",
@@ -714,6 +844,8 @@
     {
       "id": "wd9tbam8",
       "file": "20171205_170917000_iOS.png",
+      "title": "Home news cards feed scrolled",
+      "description": "Scrolled list of news cards about insurance, policy, training and hiring bonus, each with View More.",
       "tags": [
         "Home",
         "Card",
@@ -728,6 +860,8 @@
     {
       "id": "cfj5d86p",
       "file": "20171205_170922000_iOS.png",
+      "title": "Worker navigation drawer open",
+      "description": "Dark side menu with home, jobs, profile, pay, promotions, notifications switch and support, beside the home feed.",
       "tags": [
         "Home",
         "Side Navigation",
@@ -742,6 +876,8 @@
     {
       "id": "6evvz7f5",
       "file": "20171205_171001000_iOS.png",
+      "title": "Nearby jobs map with no pins",
+      "description": "Full-screen city map with a list toggle, menu and locate button, showing no job markers.",
       "tags": [
         "Map",
         "Map Pin",
@@ -756,6 +892,8 @@
     {
       "id": "5780ydfz",
       "file": "20171205_171008000_iOS.png",
+      "title": "Empty nearby jobs list with sort tabs",
+      "description": "List view with segmented sorting by distance, start time or pay and nothing below.",
       "tags": [
         "Home",
         "Button",
@@ -767,6 +905,8 @@
     {
       "id": "a79ffbr9",
       "file": "20171205_171015000_iOS.png",
+      "title": "Worker profile with onboarding status",
+      "description": "Profile header with placeholder avatar, unverified phone, onboarding checklist, Continue and invite friends.",
       "tags": [
         "Account Setup",
         "Button",
@@ -778,6 +918,8 @@
     {
       "id": "zp9t9s83",
       "file": "20171205_171020000_iOS.png",
+      "title": "Profile lower sections with sign out",
+      "description": "Scrolled profile with invite, biography, languages, job history, test notification and Sign Out.",
       "tags": [
         "Account Setup",
         "Button",
@@ -789,6 +931,8 @@
     {
       "id": "2q95eegt",
       "file": "20171205_171034000_iOS.png",
+      "title": "Background check reminder alert on profile",
+      "description": "Yes or No dialog asking to do the background check now, over the dimmed profile.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dialog",
@@ -800,6 +944,8 @@
     {
       "id": "zat4fftk",
       "file": "20171205_171051000_iOS.png",
+      "title": "Pay tab with zero total",
+      "description": "Blank pay screen showing total pay to date of zero and a card icon in the header.",
       "tags": [
         "Cart & Bag",
         "Button",
@@ -812,6 +958,8 @@
     {
       "id": "70y1x1ej",
       "file": "20171205_171056000_iOS.png",
+      "title": "Pay info form for checking account",
+      "description": "Direct deposit form with legal name, SSN, address, a checking or debit toggle and routing and account fields.",
       "tags": [
         "Account Setup",
         "Button",
@@ -824,6 +972,8 @@
     {
       "id": "at4z6j97",
       "file": "20171205_171108000_iOS.png",
+      "title": "Confirm switch to debit card alert",
+      "description": "Dialog asking to change the pay method to debit card, over the dimmed pay form.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -836,6 +986,8 @@
     {
       "id": "9g15rj2s",
       "file": "20171205_171114000_iOS.png",
+      "title": "Pay info form for debit card",
+      "description": "Same form with Debit Card selected and card name, number, expiry and security code fields.",
       "tags": [
         "Account Setup",
         "Button",
@@ -847,6 +999,8 @@
     {
       "id": "3mh97s15",
       "file": "20171205_171120000_iOS.png",
+      "title": "Pay card explanation page",
+      "description": "Text page recommending a prepaid pay card as an alternative to a bank, with Learn More and Contact Support.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -857,6 +1011,8 @@
     {
       "id": "j4p96tdd",
       "file": "20171205_171126000_iOS.png",
+      "title": "Confirm switch to checking account alert",
+      "description": "Dialog asking to change the pay method to checking account, over the dimmed debit form.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -868,6 +1024,8 @@
     {
       "id": "hagkwwrd",
       "file": "20171205_171131000_iOS.png",
+      "title": "Routing and account number help",
+      "description": "Explanatory text above a sample check diagram labelling routing, account and check numbers.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field"
@@ -877,6 +1035,8 @@
     {
       "id": "x2js3qqt",
       "file": "20171205_171134000_iOS.png",
+      "title": "Bank number help screen, repeat capture",
+      "description": "Same check diagram help page explaining where routing and account numbers appear.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field"
@@ -886,6 +1046,8 @@
     {
       "id": "dhy2qs79",
       "file": "20171205_171152000_iOS.png",
+      "title": "Help center search and categories",
+      "description": "Support screen with a search field, Contact us link and a plain list of help categories.",
       "tags": [
         "Help & Support",
         "Search Bar",
@@ -898,6 +1060,8 @@
     {
       "id": "tp359p7m",
       "file": "20171205_171200000_iOS.png",
+      "title": "Promotions page with yellow hero",
+      "description": "Promotions web page with a piggy bank on sand banner, star badge and a holiday opportunities headline.",
       "tags": [
         "Promotions & Rewards",
         "Hero Image",
@@ -909,6 +1073,8 @@
     {
       "id": "35hn6xv7",
       "file": "20171205_171209000_iOS.png",
+      "title": "Partner wage list by region",
+      "description": "Checklist of employers, job types and hourly rates grouped by region, with a back to top button.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -919,6 +1085,8 @@
     {
       "id": "j9gs3077",
       "file": "20171205_171215000_iOS.png",
+      "title": "Partner wage list scrolled to east coast",
+      "description": "More employer and hourly rate checklist rows, split into available now and upcoming.",
       "tags": [
         "Browse & Discover",
         "Checkbox",
@@ -930,6 +1098,8 @@
     {
       "id": "pew7acea",
       "file": "20171205_171220000_iOS.png",
+      "title": "Promotions section introducing achievement badges",
+      "description": "End of the wage list followed by a star divider and text explaining badges.",
       "tags": [
         "Achievements & Awards",
         "Text Field",
@@ -942,6 +1112,8 @@
     {
       "id": "pn3ncec2",
       "file": "20171205_171226000_iOS.png",
+      "title": "Job category badge icons",
+      "description": "Stacked round badge illustrations for warehousing, delivery, administrative and another category.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -956,6 +1128,8 @@
     {
       "id": "2z4qcwe6",
       "file": "20171205_171229000_iOS.png",
+      "title": "Bronze, silver and gold badge tiers",
+      "description": "Three star rows giving job counts, rating thresholds and bonus rewards for each tier.",
       "tags": [
         "Promotions & Rewards",
         "Rating Control",
@@ -968,6 +1142,8 @@
     {
       "id": "p7r7qgmy",
       "file": "20171205_171233000_iOS.png",
+      "title": "Refer your friends promotion section",
+      "description": "Promo text on a referral bonus with green amounts and a checklist of points to share.",
       "tags": [
         "Promotions & Rewards",
         "Text Field",
@@ -979,6 +1155,8 @@
     {
       "id": "s5re2hzr",
       "file": "20171205_171237000_iOS.png",
+      "title": "Referral video tip and hiring bonus",
+      "description": "End of the referral section followed by the start of a get hired bonus section.",
       "tags": [
         "Promotions & Rewards",
         "Text Field",
@@ -990,6 +1168,8 @@
     {
       "id": "sxr2qdjq",
       "file": "20171205_171240000_iOS.png",
+      "title": "Hired bonus claim with button",
+      "description": "Text about a thank-you bonus for being hired, a yellow claim button and pale fine print.",
       "tags": [
         "Promotions & Rewards",
         "Button",
@@ -1000,6 +1180,8 @@
     {
       "id": "bcmxdj3d",
       "file": "20171205_171326000_iOS.png",
+      "title": "Contacts permission alert for inviting friends",
+      "description": "System dialog asking for contacts access over the dimmed Invite Friends screen.",
       "tags": [
         "Permission",
         "Dialog",
@@ -1011,6 +1193,8 @@
     {
       "id": "69fdrvqg",
       "file": "20171205_171333000_iOS.png",
+      "title": "Invite friends with no contacts",
+      "description": "Empty lined list reading No Contacts under an Invite Friends header with a zero selected count.",
       "tags": [
         "Invite & Refer Friends",
         "Text Field",
@@ -1021,6 +1205,8 @@
     {
       "id": "bv59aa1t",
       "file": "20171205_171339000_iOS.png",
+      "title": "Empty biography editor",
+      "description": "Single placeholder text field and an Update button on an otherwise blank screen.",
       "tags": [
         "Account Setup",
         "Button",
@@ -1031,6 +1217,8 @@
     {
       "id": "z4jc9j51",
       "file": "20171205_171347000_iOS.png",
+      "title": "Typing a profile biography",
+      "description": "Biography field with text entered, Update button and the keyboard with a Done bar.",
       "tags": [
         "Account Setup",
         "Button",
@@ -1043,6 +1231,8 @@
     {
       "id": "gjkqps5v",
       "file": "20171205_171356000_iOS.png",
+      "title": "Empty work information editor",
+      "description": "Fields for languages, previous jobs and employment interest, a full-time checkbox and Update.",
       "tags": [
         "Account Setup",
         "Button",
@@ -1054,6 +1244,8 @@
     {
       "id": "5n2jcrp5",
       "file": "20171205_171407000_iOS.png",
+      "title": "Work information with languages typed",
+      "description": "Edit form with languages filled and the keyboard open while other fields are empty.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -1066,6 +1258,8 @@
     {
       "id": "jvqztxh0",
       "file": "20171205_171423000_iOS.png",
+      "title": "Work information with previous job typed",
+      "description": "Languages and previous job filled, employment interest empty, keyboard showing.",
       "tags": [
         "Account Setup",
         "Checkbox",
@@ -1079,6 +1273,8 @@
     {
       "id": "qmqe9y32",
       "file": "20171205_171430000_iOS.png",
+      "title": "Filled work information, full time unchecked",
+      "description": "All three text fields completed with the full-time checkbox empty and the Update button.",
       "tags": [
         "Account Setup",
         "Checkbox",
@@ -1091,6 +1287,8 @@
     {
       "id": "dvykdk2y",
       "file": "20171205_171434000_iOS.png",
+      "title": "Filled work information, full time checked",
+      "description": "Completed form with the full-time job circle ticked above Update.",
       "tags": [
         "Account Setup",
         "Checkbox",
@@ -1102,6 +1300,8 @@
     {
       "id": "yj03kxd2",
       "file": "20171205_171448000_iOS.png",
+      "title": "Log out confirmation over profile",
+      "description": "Yes or No alert asking to confirm logging out, on the dimmed filled profile.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -1113,6 +1313,8 @@
     {
       "id": "9g7rpts8",
       "file": "392x696bb-1.jpg",
+      "title": "Promo slide about choosing jobs",
+      "description": "Yellow marketing slide with a phone showing a warehousing job's tasks, qualifications, pay ribbon and progress steps.",
       "tags": [
         "Home",
         "Text Field",
@@ -1123,6 +1325,8 @@
     {
       "id": "qr655jy3",
       "file": "392x696bb-2.jpg",
+      "title": "Promo slide about no interviews",
+      "description": "Yellow slide with a phone showing an are you sure start dialog over a job description.",
       "tags": [
         "Action Option",
         "Button",
@@ -1135,6 +1339,8 @@
     {
       "id": "jm3nhwmg",
       "file": "392x696bb-3.jpg",
+      "title": "Promo slide about fast payment",
+      "description": "Yellow slide with a phone pay screen listing a total and processed jobs with brand logos.",
       "tags": [
         "Order Detail",
         "Card",
@@ -1147,6 +1353,8 @@
     {
       "id": "98zhvfhn",
       "file": "392x696bb.jpg",
+      "title": "Promo slide about finding work nearby",
+      "description": "Yellow slide with a phone map crowded with job pins around a bay area.",
       "tags": [
         "Home",
         "Map Pin"
@@ -1156,6 +1364,8 @@
     {
       "id": "x7xjff3s",
       "file": "859504-c1541c9da8080d480393dd8cc1ab9b24e04ac281.jpg",
+      "title": "Single day job detail with pay badge",
+      "description": "Job page with bridge photo, retailer logo, date and hours, circular total pay badge and duties text.",
       "tags": [
         "Home",
         "Button",
@@ -1169,6 +1379,8 @@
     {
       "id": "855c6vsq",
       "file": "859505-0994699eca1daaf000908c58cefbb713de2a5d2b.jpg",
+      "title": "Multi-day job date list selection",
+      "description": "Job page with pay per day badge, a calendar or list switch, three selectable dates and Select All Dates.",
       "tags": [
         "Calendar",
         "Button",
@@ -1181,6 +1393,8 @@
     {
       "id": "ftd2bsyt",
       "file": "859506-e2a23e628e1de606c45c38678d53bef3805b4bac.jpg",
+      "title": "Multi-day job calendar date selection",
+      "description": "Month calendar with available days circled, a chosen day summary and Select buttons.",
       "tags": [
         "Calendar",
         "Button",
@@ -1195,6 +1409,8 @@
     {
       "id": "ywz1755k",
       "file": "859507-38ca15cfa921dcf0f4cabea73312f33eb1fe4a61.jpg",
+      "title": "Job location route map and accept",
+      "description": "Address, home-to-job route on a map, travel mode icons, arrival instructions and an Accept button.",
       "tags": [
         "Home",
         "Map Pin",
@@ -1209,6 +1425,8 @@
     {
       "id": "9gvjqgrq",
       "file": "screens.png",
+      "title": "Marketing mockup of web and phone apps",
+      "description": "Product image of a laptop showing a new job form beside two phones with job list and map.",
       "tags": [
         "Signup",
         "Button",
@@ -1223,6 +1441,8 @@
     {
       "id": "v962k125",
       "file": "unnamed-1.png",
+      "title": "Android nearby jobs map with pins",
+      "description": "Map with briefcase markers, a locate button and a yellow Nearby Jobs app bar.",
       "tags": [
         "Map",
         "Map Pin",
@@ -1234,6 +1454,8 @@
     {
       "id": "jgney3xp",
       "file": "unnamed-2.png",
+      "title": "Map pin selected showing job card",
+      "description": "Android nearby jobs map with a bottom card giving pay, location, category and date.",
       "tags": [
         "Map",
         "Map Pin",
@@ -1247,6 +1469,8 @@
     {
       "id": "qh8zphde",
       "file": "unnamed-3.png",
+      "title": "Android job details with description",
+      "description": "Header with category, employer, pay, city, date and hours over a long description and details list.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -1260,6 +1484,8 @@
     {
       "id": "wszat5ak",
       "file": "unnamed-4.png",
+      "title": "Android my jobs with status tabs",
+      "description": "Active, approved and withdrawn tabs above job rows with pay, location, category and briefcase tiles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -1273,6 +1499,8 @@
     {
       "id": "z78xc34e",
       "file": "unnamed.png",
+      "title": "Android side drawer with profile photo",
+      "description": "Navigation drawer with bridge header and avatar, jobs, profile, notifications switch, support and logout.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -1286,6 +1514,8 @@
     {
       "id": "acyfthr5",
       "file": "wonolo.png",
+      "title": "Strip of five small app screens",
+      "description": "Thumbnail composite of five phone screens showing map, job status popup, job list, job detail and chat; text is too small to read.",
       "tags": [
         "Home",
         "Browse & Discover",

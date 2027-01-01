@@ -14,6 +14,8 @@
     {
       "id": "zxsh4h0q",
       "file": "20180423_073931000_iOS.png",
+      "title": "Ride type list with prices over map",
+      "description": "Map with pickup time and dropoff markers above a list of ride classes with seats, fares and waits, one selected.",
       "tags": [
         "Browse & Discover",
         "Map Pin",
@@ -28,6 +30,8 @@
     {
       "id": "rsxre68p",
       "file": "20180526_193534000_iOS.png",
+      "title": "Contacting driver with swipe up tooltip",
+      "description": "Map with pickup label and pulsing radius, a purple tooltip, and a bottom card saying the driver is being contacted.",
       "tags": [
         "Map",
         "Map Pin",
@@ -42,6 +46,8 @@
     {
       "id": "bf015ba5",
       "file": "20180526_193632000_iOS.png",
+      "title": "Driver on the way card with plate",
+      "description": "Close-up route map over a card with arrival time, car model, driver photo, license plate and dropoff time.",
       "tags": [
         "Map",
         "Map Pin",
@@ -56,6 +62,8 @@
     {
       "id": "vk7fe9mw",
       "file": "20180527_202906000_iOS.png",
+      "title": "Where are you going over city map",
+      "description": "Map of Paris with current location and a bottom card with destination search and choose on map.",
       "tags": [
         "Map",
         "Map Pin",
@@ -68,6 +76,8 @@
     {
       "id": "tnebjrj6",
       "file": "20180527_202917000_iOS.png",
+      "title": "Set destination by dragging map pin",
+      "description": "Street map with a pink pin, resolved address field and a Set destination button.",
       "tags": [
         "Map",
         "Map Pin",
@@ -79,6 +89,8 @@
     {
       "id": "9zhyfgwn",
       "file": "20180605_180339000_iOS.png",
+      "title": "Airport pickup en route with walking note",
+      "description": "Terminal map with car route and pickup door label above a driver card with arrival time and instructions.",
       "tags": [
         "Map",
         "Map Pin",
@@ -93,6 +105,8 @@
     {
       "id": "kdv3cnf5",
       "file": "20180605_180345000_iOS.png",
+      "title": "Expanded ride details with trip and payment",
+      "description": "Scrolled ride sheet with pickup instructions, trip stops, add stop, fare, payment method and split cost.",
       "tags": [
         "Checkout",
         "Button",
@@ -103,6 +117,8 @@
     {
       "id": "yg0bwq2d",
       "file": "20180605_180407000_iOS.png",
+      "title": "Driver has arrived at terminal",
+      "description": "Map near the pickup door with a card announcing arrival, departure countdown, car and driver photo.",
       "tags": [
         "Home",
         "Avatar",
@@ -117,6 +133,8 @@
     {
       "id": "1hgctt9x",
       "file": "20180605_180411000_iOS.png",
+      "title": "Arrived driver details with ride actions",
+      "description": "Expanded card with car, plate, driver rating, contact, send ETA and cancel actions, then trip and fare.",
       "tags": [
         "Order Detail",
         "Avatar",
@@ -130,6 +148,8 @@
     {
       "id": "xdge6fxg",
       "file": "20190227_103342000_iOS.png",
+      "title": "Business profile promo with benefits",
+      "description": "Illustrated pitch with two bullet benefits on expensing and rewards and a Create profile button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -142,6 +162,8 @@
     {
       "id": "vs99wkae",
       "file": "20190227_103349000_iOS.png",
+      "title": "Business receipt email entry",
+      "description": "Setup step with a focused email field, faded round arrow button and email keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -153,6 +175,8 @@
     {
       "id": "qfsrmtp2",
       "file": "20190227_103403000_iOS.png",
+      "title": "Choose business ride payment method",
+      "description": "List of saved cards and PayPal with an add card action and a round next button.",
       "tags": [
         "Payment Method",
         "Button",
@@ -164,6 +188,8 @@
     {
       "id": "59hry55w",
       "file": "20190227_103413000_iOS.png",
+      "title": "Opt in to business ride rewards",
+      "description": "Illustration with offer of personal credit for business rides and Not now and Opt in buttons.",
       "tags": [
         "Feature Info",
         "Avatar",
@@ -176,6 +202,8 @@
     {
       "id": "hzmggd2d",
       "file": "20190227_103424000_iOS.png",
+      "title": "Expense system list, none selected",
+      "description": "Integration step listing expense services with logos and a faded next arrow.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -188,6 +216,8 @@
     {
       "id": "9wqbvkm0",
       "file": "20190227_103433000_iOS.png",
+      "title": "Expense system selected with checkmark",
+      "description": "Same expense list with one service ticked and the round next button enabled.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -200,6 +230,8 @@
     {
       "id": "cnz99re0",
       "file": "20190227_103525000_iOS.png",
+      "title": "Web page to finish business profile",
+      "description": "Mobile browser landing page with headline, short benefits text, Next button and Download the app.",
       "tags": [
         "Signup",
         "Button",
@@ -210,6 +242,8 @@
     {
       "id": "jqehath7",
       "file": "20190227_103535000_iOS.png",
+      "title": "Verify business email message",
+      "description": "Verification email in a mail app with illustration, headline, short explanation and a pink Verify button.",
       "tags": [
         "Emails & Messages",
         "Avatar",
@@ -224,6 +258,8 @@
     {
       "id": "b1ntp8me",
       "file": "20190227_110652000_iOS.png",
+      "title": "Add expense code and note",
+      "description": "After-ride form with expense code and note fields, Skip link and a round confirm button.",
       "tags": [
         "Signup",
         "Text Field",
@@ -234,6 +270,8 @@
     {
       "id": "agh8xh7m",
       "file": "IMG_8049.PNG",
+      "title": "Ride home with expanded wait time notice",
+      "description": "Dimmed map with an open service alert on longer waits above destination search and saved places.",
       "tags": [
         "Home",
         "Banner",
@@ -248,6 +286,8 @@
     {
       "id": "7sgv79sv",
       "file": "IMG_8050.PNG",
+      "title": "Ride home with collapsed wait notice",
+      "description": "City map with scooter and bike markers, a one-line wait alert, greeting, search, Home and Work shortcuts.",
       "tags": [
         "Map",
         "Map Pin",
@@ -262,6 +302,8 @@
     {
       "id": "y5qh0tcd",
       "file": "IMG_8051.PNG",
+      "title": "Destination search with place suggestions",
+      "description": "Start and destination fields with typed query, matching places, Set on map and keyboard.",
       "tags": [
         "Search",
         "Search Bar",
@@ -276,6 +318,8 @@
     {
       "id": "karyfx73",
       "file": "IMG_8052.PNG",
+      "title": "Ride app navigation drawer menu",
+      "description": "Side drawer with avatar placeholder, view profile, ride, membership, history, payment, promos, help and settings.",
       "tags": [
         "My Account & Profile",
         "Button",
@@ -289,6 +333,8 @@
     {
       "id": "kekwqp3j",
       "file": "IMG_8053.PNG",
+      "title": "Rider profile with stats and photo prompt",
+      "description": "Profile with add photo avatar, rides, rating and years counts, an upload photo card and account rows.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -300,6 +346,8 @@
     {
       "id": "d2k5jhf3",
       "file": "IMG_8054.PNG",
+      "title": "Bike share station with scan to unlock",
+      "description": "Map of station markers with a selected station sheet showing price, bikes, open docks and a Scan to unlock button.",
       "tags": [
         "Map",
         "Map Pin",
@@ -314,6 +362,8 @@
     {
       "id": "5yyzxvwv",
       "file": "IMG_8055.PNG",
+      "title": "Nearby public transit arrivals list",
+      "description": "Transit tab with line badges, directions and minutes to arrival under a map with rail lines.",
       "tags": [
         "Map",
         "Map Pin",

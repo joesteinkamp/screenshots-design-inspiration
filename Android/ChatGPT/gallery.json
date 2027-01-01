@@ -15,6 +15,8 @@
     {
       "id": "qns15rd8",
       "file": "Screenshot_20260730-180809.png",
+      "title": "Notification priming screen with allow dialog",
+      "description": "Full screen explaining task-done alerts, with an in-app card below offering black Allow and grey Don't allow buttons.",
       "tags": [
         "Action Option",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "f02f14mw",
       "file": "Screenshot_20260730-180812.png",
+      "title": "System notification permission prompt",
+      "description": "Android permission dialog asking to allow notifications, over the dimmed screen that explains task-done alerts.",
       "tags": [
         "Action Option",
         "Confirmation",
@@ -38,6 +42,8 @@
     {
       "id": "1dcdve7b",
       "file": "Screenshot_20260730-180815.png",
+      "title": "New chat with model selector tooltip",
+      "description": "Empty chat asking how it can help, with the keyboard open and a tooltip on the plus button about choosing models and intelligence.",
       "tags": [
         "Home",
         "Chat Detail",
@@ -50,6 +56,8 @@
     {
       "id": "sxb0jr0e",
       "file": "Screenshot_20260730-180819.png",
+      "title": "Announcement sheet for mobile coding agent",
+      "description": "Bottom sheet over a dimmed chat introducing Codex on mobile, with a gradient banner, app icon and Get started button.",
       "tags": [
         "Home",
         "Button",
@@ -61,6 +69,8 @@
     {
       "id": "w1nx5zgw",
       "file": "Screenshot_20260730-180831.png",
+      "title": "Remote setup disabled by admin",
+      "description": "Blocked state saying remote control is turned off by the workspace admin, with an icon, short text and a disabled Connect button.",
       "tags": [
         "Account Setup",
         "Action Option",
@@ -73,6 +83,8 @@
     {
       "id": "zve6cf8t",
       "file": "Screenshot_20260730-180842.png",
+      "title": "Chat attachment menu without keyboard",
+      "description": "Empty chat with a floating menu from the plus button listing camera, photos, files, plugins and intelligence; near-duplicate of another capture.",
       "tags": [
         "Home",
         "Button",
@@ -87,6 +99,8 @@
     {
       "id": "8k9btgwf",
       "file": "Screenshot_20260730-180854.png",
+      "title": "Navigation drawer with recent chats",
+      "description": "Side drawer with library, projects, remote, scheduled and plugins links, a recent conversation list and a blue Chat button.",
       "tags": [
         "Account Setup",
         "Guided Tour & Tutorial",
@@ -98,6 +112,8 @@
     {
       "id": "n37tjy41",
       "file": "Screenshot_20260730-180858.png",
+      "title": "File library upload once announcement",
+      "description": "Dimmed library with a bottom sheet showing file-type icons, explaining past uploads can be reused, and a Learn more button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -109,6 +125,8 @@
     {
       "id": "eg8fkjq1",
       "file": "Screenshot_20260730-180903.png",
+      "title": "Projects list with ownership filters",
+      "description": "Projects screen with all, created by you and shared tabs, one folder row, an add button and a bottom search field.",
       "tags": [
         "Home",
         "Account Setup",
@@ -120,6 +138,8 @@
     {
       "id": "5wdgc9vh",
       "file": "Screenshot_20260730-180909.png",
+      "title": "Empty tasks screen with suggested templates",
+      "description": "Tasks page with three dashed cards for a daily brief, email monitor and industry trends, and a create a task input at the bottom.",
       "tags": [
         "Home",
         "Button",
@@ -131,6 +151,8 @@
     {
       "id": "c7tycggm",
       "file": "Screenshot_20260730-180920.png",
+      "title": "Plugin directory with featured list",
+      "description": "Plugin marketplace with search, featured and productivity sections of icon rows, each with a locked-person icon.",
       "tags": [
         "Product Detail",
         "Button",
@@ -142,6 +164,8 @@
     {
       "id": "zdjs3016",
       "file": "Screenshot_20260730-180925.png",
+      "title": "Data analytics plugin page disabled by admin",
+      "description": "Plugin page with icon, sample prompts on a gradient panel, long description and a greyed Disabled by admin button overlapping the text.",
       "tags": [
         "Action Option",
         "Button",
@@ -152,6 +176,8 @@
     {
       "id": "pct64991",
       "file": "Screenshot_20260730-180939.png",
+      "title": "Added plugins list with browse button",
+      "description": "Installed plugins grouped in a rounded list of document, PDF, presentation and spreadsheet tools, with a Browse plugins row.",
       "tags": [
         "Account Setup",
         "Action Option",
@@ -168,6 +194,8 @@
     {
       "id": "8wysm52s",
       "file": "Screenshot_20260730-180956.png",
+      "title": "Assistant settings with account section",
+      "description": "Settings list with personalization, memory and plugins, then workspace, subscription, email, appearance and accent color rows.",
       "tags": [
         "Account Setup",
         "Settings & Preferences",
@@ -184,6 +212,8 @@
     {
       "id": "5hh5pnpt",
       "file": "Screenshot_20260730-180958.png",
+      "title": "Personalization tone and custom instructions",
+      "description": "Form with a base style and tone dropdown, add characteristics row and a custom instructions text box, each with helper text.",
       "tags": [
         "Account Setup",
         "Dark Mode",
@@ -196,6 +226,8 @@
     {
       "id": "rvd328jt",
       "file": "Screenshot_20260730-181001.png",
+      "title": "Memory settings with profile fields",
+      "description": "Memory screen with enable toggle, saved memories row and inputs for nickname, occupation and more about you.",
       "tags": [
         "Account Setup",
         "Button",
@@ -210,6 +242,8 @@
     {
       "id": "783hhn1y",
       "file": "Screenshot_20260730-181018.png",
+      "title": "Workspace switcher popover in settings",
+      "description": "Settings with a popover open from the workspace row, listing two organization workspaces with the current one checked.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -224,6 +258,8 @@
     {
       "id": "yrkre006",
       "file": "Screenshot_20260730-181022.png",
+      "title": "General settings with language and toggles",
+      "description": "Short settings page with language row, haptic feedback switch and automatic web search switch.",
       "tags": [
         "Account Setup",
         "Settings & Preferences",
@@ -236,6 +272,8 @@
     {
       "id": "w3s1e079",
       "file": "Screenshot_20260730-181025.png",
+      "title": "Notification categories all turned on",
+      "description": "Notification settings listing agents, marketing, projects, responses, tasks and other categories, each marked On.",
       "tags": [
         "Account Setup",
         "Action Option",
@@ -252,6 +290,8 @@
     {
       "id": "9b4r3cyp",
       "file": "Screenshot_20260730-181033.png",
+      "title": "Voice picker with model and language",
+      "description": "Voice settings with a blue orb preview, voice name and page dots, model and language dropdowns and a background conversation toggle.",
       "tags": [
         "Home",
         "Avatar",
@@ -265,6 +305,8 @@
     {
       "id": "akzkzm60",
       "file": "Screenshot_20260730-212619.png",
+      "title": "Empty chat home with input bar",
+      "description": "Chat start screen with a centred greeting question, menu and temporary chat buttons, and a bottom input with mic and voice.",
       "tags": [
         "Home",
         "Button",
@@ -276,6 +318,8 @@
     {
       "id": "ev4v93kf",
       "file": "Screenshot_20260730-212624.png",
+      "title": "Attachment menu above chat input",
+      "description": "Chat home with the plus menu open as a floating card of camera, photos, files, plugins and intelligence; a repeat capture of this menu.",
       "tags": [
         "Home",
         "Button",
@@ -287,6 +331,8 @@
     {
       "id": "60ydz7ta",
       "file": "Screenshot_20260730-212652.png",
+      "title": "Focused chat input showing reasoning level",
+      "description": "Empty chat with keyboard open and a two-row composer that shows the model version and Medium effort beside mic and voice.",
       "tags": [
         "Home",
         "Keyboard Key",
@@ -301,6 +347,8 @@
     {
       "id": "k88pmern",
       "file": "Screenshot_20260730-212657.png",
+      "title": "Reasoning effort menu with Medium checked",
+      "description": "Popover over the chat composer listing the current model and intelligence levels from Instant to Pro, above the keyboard.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -313,6 +361,8 @@
     {
       "id": "tkrsqtxd",
       "file": "Screenshot_20260730-212704.png",
+      "title": "Model version submenu in chat",
+      "description": "Expanded model list with the current version checked, stacked over the effort menu and keyboard.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -324,6 +374,8 @@
     {
       "id": "5dge47h4",
       "file": "Screenshot_20260730-212712.png",
+      "title": "At-mention tool menu in composer",
+      "description": "Typing @ opens a plugin menu above the input with create image, deep research, web search, create task and study.",
       "tags": [
         "Home",
         "Button",
@@ -335,6 +387,8 @@
     {
       "id": "p06ne0g6",
       "file": "Screenshot_20260730-212718.png",
+      "title": "Add files picker with recent uploads",
+      "description": "File picker sheet with an upload new file row and a selectable card for a recently uploaded document.",
       "tags": [
         "Action Option",
         "Button",
@@ -346,6 +400,8 @@
     {
       "id": "8as4dr1g",
       "file": "Screenshot_20260730-212736.png",
+      "title": "File library with a single document",
+      "description": "Library screen with all, images and files tabs, one document card and a search field at the bottom.",
       "tags": [
         "Account Setup",
         "Button",
@@ -357,6 +413,8 @@
     {
       "id": "xy2schwt",
       "file": "Screenshot_20260730-212741.png",
+      "title": "Projects list with one folder, repeat capture",
+      "description": "Same projects screen as the ownership filters capture: three tabs, a single earnings prep folder, add button and bottom search field.",
       "tags": [
         "Home",
         "Button",
@@ -368,6 +426,8 @@
     {
       "id": "g7myyy2z",
       "file": "Screenshot_20260730-212749.png",
+      "title": "Project page with chats and composer",
+      "description": "Earnings prep project with a Sources chip, two past chats with previews, a new chat input and the keyboard open.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -379,6 +439,8 @@
     {
       "id": "3k9dqbf1",
       "file": "Screenshot_20260730-212754.png",
+      "title": "Research answer in project chat",
+      "description": "Scrolled long AI reply with headings and bullets framing a stock outlook, response action icons and a reply input, under a floating project header.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -390,6 +452,8 @@
     {
       "id": "755v3xgn",
       "file": "Screenshot_20260730-212806.png",
+      "title": "Chat overflow menu over research answer",
+      "description": "Popover menu over a long reply with share, pin, remove from project, uploaded files, find, add to home, archive and a red delete.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -404,6 +468,8 @@
     {
       "id": "f553zayq",
       "file": "Screenshot_20260730-212815.png",
+      "title": "Empty project sources screen",
+      "description": "Empty state inviting source uploads to give the assistant more context, with an Add sources pill at the bottom right.",
       "tags": [
         "Home",
         "Button",
@@ -415,6 +481,8 @@
     {
       "id": "qyhh24kq",
       "file": "Screenshot_20260730-212818.png",
+      "title": "Add sources menu with upload options",
+      "description": "Empty project sources screen with a small menu open above the Add sources button offering upload file or add from library.",
       "tags": [
         "Home",
         "Button",
@@ -426,6 +494,8 @@
     {
       "id": "83rmmdtt",
       "file": "Screenshot_20260730-212834.png",
+      "title": "Task status filter menu",
+      "description": "Tasks screen with suggested templates and a popover filtering by active, paused or completed, with Active checked.",
       "tags": [
         "Home",
         "Button",
@@ -440,6 +510,8 @@
     {
       "id": "q7pcq1b8",
       "file": "Screenshot_20260730-212920.png",
+      "title": "Chat answer with citations and follow-ups",
+      "description": "Reply with bulleted uses, a troubleshooting section, inline source chips, clarifying questions and a Sources control above the input.",
       "tags": [
         "Account Setup",
         "Guided Tour & Tutorial",
@@ -456,6 +528,8 @@
     {
       "id": "8fxamx4q",
       "file": "Screenshot_20260730-212940.png",
+      "title": "Sources bottom sheet under an answer",
+      "description": "Draggable sheet listing the cited page and further links with titles and snippets, covering the lower half of a chat reply.",
       "tags": [
         "Account Setup",
         "Guided Tour & Tutorial",
@@ -468,6 +542,8 @@
     {
       "id": "87mc0j00",
       "file": "Screenshot_20260803-073642.png",
+      "title": "Wide two-pane chat with history sidebar",
+      "description": "Tablet-width layout with a persistent sidebar of navigation and recent chats beside an empty chat pane and input.",
       "tags": [
         "Home",
         "Button",
@@ -480,6 +556,8 @@
     {
       "id": "qn9xvbpa",
       "file": "Screenshot_20260803-073648.png",
+      "title": "Two-pane chat with compact keyboard docked",
+      "description": "Wide layout with sidebar and empty chat, the composer raised above a compact keyboard pushed to the right side.",
       "tags": [
         "Home",
         "Button",
@@ -492,6 +570,8 @@
     {
       "id": "he45g7j4",
       "file": "Screenshot_20260803-073657.png",
+      "title": "Wide empty chat without sidebar",
+      "description": "Large-screen chat home with the sidebar collapsed, a centred greeting question and a narrow centred input.",
       "tags": [
         "Home",
         "Button",
@@ -504,6 +584,8 @@
     {
       "id": "k20jqy2s",
       "file": "Screenshot_20260803-073703.png",
+      "title": "Wide chat plus menu with Intelligence checked",
+      "description": "Large-screen empty chat with the attachment menu open, the Intelligence item highlighted in blue with a checkmark.",
       "tags": [
         "Home",
         "Button",
@@ -516,6 +598,8 @@
     {
       "id": "shbv7x1m",
       "file": "Screenshot_20260803-073730.png",
+      "title": "Wide projects list with one folder",
+      "description": "Large-screen projects screen with ownership tabs, one folder row inset from the left and a full-width search bar.",
       "tags": [
         "Account Setup",
         "Guided Tour & Tutorial",
@@ -529,6 +613,8 @@
     {
       "id": "g5b39hgp",
       "file": "Screenshot_20260803-073748.png",
+      "title": "New empty project beside history sidebar",
+      "description": "Two-pane view of a newly made test project with only a Sources chip, new chat input and a compact keyboard docked at the right.",
       "tags": [
         "Home",
         "Button",
@@ -541,6 +627,8 @@
     {
       "id": "26tqrqx6",
       "file": "Screenshot_20260803-073803.png",
+      "title": "Wide projects list with two folders",
+      "description": "Large-screen projects screen showing a new test project with a braces icon above the earnings prep folder.",
       "tags": [
         "Home",
         "Button",
@@ -556,6 +644,8 @@
     {
       "id": "hrpen1fd",
       "file": "Screenshot_20260803-073829.png",
+      "title": "Wide plugin directory with email apps",
+      "description": "Large-screen plugin marketplace with a centred column of featured email, drive, code and messaging plugins, each with a locked-person icon.",
       "tags": [
         "Product Detail",
         "Button",
@@ -568,6 +658,8 @@
     {
       "id": "7nrg3vfc",
       "file": "Screenshot_20260803-073853.png",
+      "title": "Email plugin page disabled by admin",
+      "description": "Plugin detail with icon, sample prompt on a gradient panel, app and skills sections and a greyed Disabled by admin button.",
       "tags": [
         "Home",
         "Account Setup",
@@ -581,6 +673,8 @@
     {
       "id": "q8qp2g59",
       "file": "Screenshot_20260803-073947.png",
+      "title": "Wide settings with account details",
+      "description": "Large-screen settings with a centred column of personalization, memory and plugin rows, account information and appearance options.",
       "tags": [
         "Settings & Preferences",
         "Button",
