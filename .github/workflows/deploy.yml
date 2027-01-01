@@ -48,24 +48,48 @@ jobs:
           node scripts/validate-frontmatter.mjs --fix
           code=$?
           if [ "$code" -eq 1 ]; then
-            echo "::warning::validate-frontmatter found unfixable YAML errors. The safety-net plugin will fall back to minimal frontmatter so the build continues."
+            echo "::warning::validate-frontmatter found errors it cannot fix (see the log above). The build continues."
           fi
           exit 0
 
-      # [skip ci] so the fix commit does not re-trigger this workflow; the
-      # fixes publish with whatever push comes next. [skip-recency] keeps a
-      # YAML repair from re-dating an old gallery as "recently added".
-      - name: Commit bot updates (YAML fixes)
+      # Gives new screenshots their record and permanent id, carries ids over
+      # renames, and absorbs old-style tags. Exit code 1 means a product could
+      # not be read and was left alone: publish the rest. Anything else means
+      # nothing was written, which should fail the build.
+      - name: Sync gallery records
+        run: |
+          set +e
+          node scripts/sync-records.mjs
+          code=$?
+          if [ "$code" -eq 1 ]; then
+            echo "::warning::sync-records could not read every product (see the log above). Those were left untouched."
+            exit 0
+          fi
+          exit "$code"
+
+      # The ids must be committed, or they are not permanent. [skip ci] so the
+      # commit does not re-trigger this workflow; this run already builds the
+      # synced files. [skip-recency] keeps bookkeeping from re-dating an old
+      # gallery as "recently added".
+      - name: Commit bot updates (records and YAML fixes)
         if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "*/index.html" "*/tags.json"
+          # git add fails on a pathspec that matches nothing. Tracked files
+          # count as a match, so deleting the last tags.json is staged too.
+          for spec in "*/index.html" "*/gallery.json" "*/tags.json"; do
+            if [ -n "$(git ls-files --cached --others --exclude-standard -- "$spec")" ]; then
+              git add -A -- "$spec"
+            fi
+          done
           if git diff --cached --quiet; then
-            echo "No frontmatter fixes to commit."
+            echo "Records are already up to date."
             exit 0
           fi
-          git commit -m "chore(bot): auto-fix frontmatter [skip ci] [skip-recency]"
+          git commit -m "chore(bot): sync gallery records [skip ci] [skip-recency]"
+          # A push that landed since checkout would otherwise reject this one.
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
           git push
 
       - name: Setup Ruby

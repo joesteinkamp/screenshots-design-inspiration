@@ -4,10 +4,9 @@
  * auto-tag.mjs
  *
  * Tags individual screenshots using a vision model. Each image is analysed
- * on its own and gets its own set of tags, stored in a `tags.json` file
- * alongside the product's index.html. The union of all per-screenshot tags
- * is also written into the index.html frontmatter so the existing gallery,
- * search, and MCP server keep working.
+ * on its own and gets its own tags, title and description, stored in the
+ * product's gallery.json record. A write run syncs the records first (see
+ * scripts/sync-records.mjs), so only sync ever assigns ids.
  *
  * Two backends are supported:
  *   - `gemini`  Google Gemini Vision API (needs GEMINI_API_KEY)
@@ -39,8 +38,16 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import yaml from "js-yaml";
 import { loadPlatforms } from "./lib/platforms.mjs";
+import {
+  DESCRIPTION_MAX_CHARS,
+  TITLE_MAX_CHARS,
+  captionProblems,
+  listExampleFiles,
+  loadRecord,
+  saveRecord,
+} from "./lib/records.mjs";
+import { applySync, planSync } from "./lib/sync.mjs";
 
 // ---------------------------------------------------------------------------
 // Config
@@ -87,7 +94,6 @@ function parseArgs() {
   for (let i = 0; i < args.length; i++) {
     if (args[i] === "--all") flags.all = true;
     else if (args[i] === "--skip-valid-vocab") flags.skipValidVocab = true;
-    else if (args[i] === "--repair-frontmatter") flags.repairFrontmatter = true;
     else if (args[i] === "--count-untagged") flags.countUntagged = true;
     else if (args[i] === "--dry-run") flags.dryRun = true;
     else if (args[i] === "--product" && args[i + 1]) flags.product = args[++i];
@@ -111,12 +117,11 @@ function repoRoot() {
   return path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 }
 
+// Stills only: videos have records but are never sent to the model.
 function listImages(productDir) {
-  if (!fs.existsSync(productDir)) return [];
-  return fs
-    .readdirSync(productDir)
-    .filter((f) => IMAGE_EXTENSIONS.has(path.extname(f).toLowerCase()))
-    .sort();
+  return listExampleFiles(productDir).filter((f) =>
+    IMAGE_EXTENSIONS.has(path.extname(f).toLowerCase())
+  );
 }
 
 // Every gallery folder across every platform, or just the one named by
@@ -161,26 +166,31 @@ function selectImagesToTag(images, existingTagsMap, taxonomy, flags) {
   return images.filter((img) => !existingTagsMap[img] || existingTagsMap[img].length === 0);
 }
 
-function readTagsJson(productDir) {
-  const p = path.join(productDir, "tags.json");
-  if (!fs.existsSync(p)) return {};
-  try {
-    return JSON.parse(fs.readFileSync(p, "utf-8"));
-  } catch {
-    return {};
+// Tags on record, plus any an old-style tags.json still holds for sync to absorb.
+function readTagsMap(productDir) {
+  const tagsMap = {};
+  const legacy = path.join(productDir, "tags.json");
+  if (fs.existsSync(legacy)) {
+    try {
+      Object.assign(tagsMap, JSON.parse(fs.readFileSync(legacy, "utf-8")));
+    } catch {
+      // Sync reports the malformed file.
+    }
   }
+  for (const entry of loadRecord(productDir)?.record.screenshots ?? []) {
+    if (entry.tags?.length) tagsMap[entry.file] = entry.tags;
+  }
+  return tagsMap;
 }
 
-function writeTagsJson(productDir, tagsMap) {
-  const sorted = Object.keys(tagsMap).sort().reduce((acc, key) => {
-    acc[key] = tagsMap[key];
-    return acc;
-  }, {});
-  fs.writeFileSync(
-    path.join(productDir, "tags.json"),
-    JSON.stringify(sorted, null, 2) + "\n",
-    "utf-8"
-  );
+// A record that cannot be read is skipped, not treated as wholly untagged.
+function tryReadTagsMap(productDir) {
+  try {
+    return readTagsMap(productDir);
+  } catch (err) {
+    console.error(`    ✗ ${err.message}`);
+    return null;
+  }
 }
 
 function aggregateTags(tagsMap) {
@@ -191,106 +201,17 @@ function aggregateTags(tagsMap) {
   return [...all].sort();
 }
 
-// Canonical frontmatter key order. Any keys not in this list are appended in
-// their original order after these.
-const FRONTMATTER_KEY_ORDER = [
-  "layout",
-  "gallery-directory",
-  // Galleries that moved when Mobile was split into iOS/Android keep their old
-  // URL alive. Listed here so it stays above the long image_tags block instead
-  // of being appended after it as an unrecognized key.
-  "redirect_from",
-  "tags",
-  // Written by scripts/mark-tablet-screenshots.mjs and
-  // scripts/mark-foldable-screenshots.mjs; listed so the tagger's rewrite
-  // preserves their position rather than appending them after image_tags.
-  "tablet_images",
-  "foldable_images",
-  "image_tags",
-];
-
-function orderFrontmatterKeys(obj) {
-  const ordered = {};
-  for (const k of FRONTMATTER_KEY_ORDER) {
-    if (Object.prototype.hasOwnProperty.call(obj, k)) ordered[k] = obj[k];
+function saveResults(productDir, results) {
+  const { record } = loadRecord(productDir);
+  for (const entry of record.screenshots) {
+    const result = results.get(entry.file);
+    if (!result) continue;
+    entry.tags = result.tags;
+    // Never replace a caption: it may have been written or corrected by hand.
+    if (!entry.title && result.title) entry.title = result.title;
+    if (!entry.description && result.description) entry.description = result.description;
   }
-  for (const k of Object.keys(obj)) {
-    if (!Object.prototype.hasOwnProperty.call(ordered, k)) ordered[k] = obj[k];
-  }
-  return ordered;
-}
-
-function dumpFrontmatter(obj) {
-  return yaml.dump(obj, {
-    lineWidth: -1,
-    quotingType: '"',
-    forceQuotes: false,
-    noRefs: true,
-    sortKeys: false,
-  });
-}
-
-function buildImageTagsObject(tagsMap) {
-  const out = {};
-  for (const filename of Object.keys(tagsMap).sort()) {
-    const tags = tagsMap[filename];
-    if (!Array.isArray(tags) || tags.length === 0) continue;
-    out[filename] = tags;
-  }
-  return out;
-}
-
-function writeFrontmatterImageTags(indexPath, tagsMap, productName) {
-  const imageTags = buildImageTagsObject(tagsMap);
-
-  if (!fs.existsSync(indexPath)) {
-    const fm = orderFrontmatterKeys({
-      layout: "gallery",
-      "gallery-directory": productName,
-      tags: [],
-      image_tags: imageTags,
-    });
-    const content = `---\n${dumpFrontmatter(fm)}---\n`;
-    fs.writeFileSync(indexPath, content, "utf-8");
-    return;
-  }
-
-  const raw = fs.readFileSync(indexPath, "utf-8");
-  // Match proper Jekyll frontmatter: --- ... --- at the top of the file.
-  const fmMatch = raw.match(/^---\s*\n([\s\S]*?)\n---\s*(?:\r?\n|$)/);
-
-  let frontmatter = {};
-  let body = "";
-  if (fmMatch) {
-    try {
-      frontmatter = yaml.load(fmMatch[1]) || {};
-    } catch {
-      // Malformed frontmatter — fall through to synthesize safe defaults below.
-      // The validator/safety-net will log this separately.
-      frontmatter = {};
-    }
-    body = raw.slice(fmMatch[0].length);
-  } else {
-    // No valid frontmatter — synthesize one. This also recovers files where
-    // a previous buggy write prepended `image_tags:` BEFORE the opening ---.
-    body = raw.replace(/^image_tags:\n(?:  .*\n(?:    - .*\n)*)*/m, "").replace(/^\s+/, "");
-  }
-
-  if (typeof frontmatter !== "object" || Array.isArray(frontmatter) || frontmatter === null) {
-    frontmatter = {};
-  }
-
-  // Guarantee the minimum required fields, but preserve existing values.
-  if (!frontmatter.layout) frontmatter.layout = "gallery";
-  if (!frontmatter["gallery-directory"]) frontmatter["gallery-directory"] = productName;
-  if (!Array.isArray(frontmatter.tags)) frontmatter.tags = [];
-
-  // Replace image_tags wholesale — that's the whole point of this function.
-  frontmatter.image_tags = imageTags;
-
-  const ordered = orderFrontmatterKeys(frontmatter);
-  const newFrontmatter = `---\n${dumpFrontmatter(ordered)}---\n`;
-  fs.writeFileSync(indexPath, newFrontmatter + body, "utf-8");
+  saveRecord(productDir, record);
 }
 
 function readImageBase64(imagePath) {
@@ -467,6 +388,12 @@ Tags go into two buckets:
 2. "ui_elements" — the interface components visible on screen. Pick 3 to 6 of the most salient ones, each DIFFERENT. Skip trivial or barely-visible ones, and DO NOT repeat a tag.
    All picks MUST come from the UI ELEMENTS vocabulary below.
 
+Then caption it, describing only what is visible:
+
+3. "title" — 3 to 8 words, at most ${TITLE_MAX_CHARS} characters, sentence case. Name the screen and what is distinctive about it, without the product name.
+4. "description" — 1 or 2 sentences, at most ${DESCRIPTION_MAX_CHARS} characters: the layout, the pattern and any notable state.
+Never put personal names, email addresses or account details in either, and no praise words.
+
 ## Vocabulary
 
 ${vocab}
@@ -474,9 +401,19 @@ ${vocab}
 ## Output
 
 Return ONLY a JSON object with exactly the shape:
-{"screens": [...], "ui_elements": [...]}
+{"screens": [...], "ui_elements": [...], "title": "...", "description": "..."}
 
 No explanation, no markdown fences. Base every tag on what is actually in the screenshot — do not invent tags and do not add a tag just because it would commonly fit this kind of app.`;
+}
+
+// A caption that breaks the limits is left out; the tags are still good.
+function readCaptions(raw) {
+  const captions = {};
+  for (const field of ["title", "description"]) {
+    const value = typeof raw?.[field] === "string" ? raw[field].trim() : "";
+    if (captionProblems(field, value).length === 0) captions[field] = value;
+  }
+  return captions;
 }
 
 function parseTagsFromText(text, imageName, taxonomy) {
@@ -515,7 +452,7 @@ function parseTagsFromText(text, imageName, taxonomy) {
     if (dropped.length > 0) {
       console.error(`    ⚠ ${imageName}: dropped ${dropped.length} out-of-vocab tag(s): ${dropped.join(", ")}`);
     }
-    return kept.length > 0 ? kept : null;
+    return kept.length > 0 ? { tags: kept, ...readCaptions(raw) } : null;
   } catch {
     console.error(`    ✗ Failed to parse tags for ${imageName}: ${text}`);
   }
@@ -594,8 +531,12 @@ function buildTagJsonSchema(taxonomy) {
         minItems: 3,
         maxItems: 6,
       },
+      // After the tag arrays, so captioning cannot influence which tags are
+      // picked. Bounded, so a rambling answer cannot be cut off mid-JSON.
+      title: { type: "string", minLength: 1, maxLength: TITLE_MAX_CHARS },
+      description: { type: "string", minLength: 1, maxLength: DESCRIPTION_MAX_CHARS },
     },
-    required: ["screens", "ui_elements"],
+    required: ["screens", "ui_elements", "title", "description"],
     additionalProperties: false,
   };
 }
@@ -645,7 +586,7 @@ async function createLocalBackend(serverUrl, taxonomy) {
           },
         ],
         temperature: 0.1,
-        max_tokens: 512,
+        max_tokens: 768,
         cache_prompt: true,
         // llama.cpp server converts this to a GBNF grammar, forcing the model
         // to emit `{"screens": [...], "ui_elements": [...]}` with picks drawn
@@ -724,38 +665,15 @@ async function main() {
     `Loaded taxonomy: ${taxonomy.allowed.size} tags across ${taxonomy.byType.size} type(s).`
   );
 
-  if (flags.repairFrontmatter) {
-    let repaired = 0;
-    for (const platform of loadPlatforms(root)) {
-      const platformDir = path.join(root, platform);
-      if (!fs.existsSync(platformDir)) continue;
-      for (const entry of fs.readdirSync(platformDir, { withFileTypes: true })) {
-        if (!entry.isDirectory()) continue;
-        const productDir = path.join(platformDir, entry.name);
-        const indexPath = path.join(productDir, "index.html");
-        if (!fs.existsSync(indexPath)) continue;
-        const tagsMap = readTagsJson(productDir);
-        if (Object.keys(tagsMap).length === 0) continue;
-        writeFrontmatterImageTags(indexPath, tagsMap, entry.name);
-        repaired++;
-      }
-    }
-    console.log(`Repaired frontmatter in ${repaired} index.html files.`);
-    return;
-  }
-
   // Backlog report. Deliberately ahead of selectBackend() so CI can size up
   // the work without a model server running — starting one costs minutes.
   if (flags.countUntagged) {
     let images = 0;
     let productCount = 0;
     for (const product of collectProducts(root, flags)) {
-      const pending = selectImagesToTag(
-        listImages(product.dir),
-        readTagsJson(product.dir),
-        taxonomy,
-        flags
-      );
+      const tagsMap = tryReadTagsMap(product.dir);
+      if (!tagsMap) continue;
+      const pending = selectImagesToTag(listImages(product.dir), tagsMap, taxonomy, flags);
       if (pending.length === 0) continue;
       productCount++;
       images += pending.length;
@@ -777,6 +695,14 @@ async function main() {
     console.log(`Time budget: ${flags.maxMinutes} minute(s). Unfinished work resumes next run.`);
   }
 
+  // Records first, so new files have entries and renamed ones keep their ids.
+  if (!flags.dryRun) {
+    const plan = planSync(root, { product: flags.product });
+    applySync(plan);
+    for (const notice of plan.notices) console.log(`  ${notice}`);
+    for (const error of plan.errors) console.error(`  ✗ ${error.message} (left untouched)`);
+  }
+
   const products = collectProducts(root, flags);
 
   console.log(`Found ${products.length} product(s) to check.`);
@@ -796,7 +722,6 @@ async function main() {
       console.log(`\nReached limit of ${flags.limit} products. Run again to continue.`);
       break;
     }
-    const indexPath = path.join(product.dir, "index.html");
     const images = listImages(product.dir);
 
     if (images.length === 0) {
@@ -805,8 +730,23 @@ async function main() {
       continue;
     }
 
-    const existingTagsMap = readTagsJson(product.dir);
-    const toTag = selectImagesToTag(images, existingTagsMap, taxonomy, flags);
+    const existingTagsMap = tryReadTagsMap(product.dir);
+    if (!existingTagsMap) {
+      productsSkipped++;
+      continue;
+    }
+    let toTag = selectImagesToTag(images, existingTagsMap, taxonomy, flags);
+
+    // Only recorded files are sent to the model. There is nowhere to save the
+    // rest, which happens when sync had to leave a product alone.
+    if (!flags.dryRun && toTag.length > 0) {
+      const recorded = new Set(loadRecord(product.dir)?.record.screenshots.map((s) => s.file));
+      const unrecorded = toTag.filter((img) => !recorded.has(img)).length;
+      if (unrecorded) {
+        console.log(`⏭ ${product.platform}/${product.name} — ${unrecorded} image(s) have no record yet, skipped`);
+      }
+      toTag = toTag.filter((img) => recorded.has(img));
+    }
 
     if (toTag.length === 0) {
       productsSkipped++;
@@ -828,27 +768,27 @@ async function main() {
     const results = await asyncPool(concurrency, toTag, async (imgName) => {
       // Re-checked per screenshot: one gallery can hold dozens, which is far
       // longer than a budget should overrun.
-      if (outOfTime()) return { imgName, tags: null, deferred: true };
+      if (outOfTime()) return { imgName, result: null, deferred: true };
       const imgPath = path.join(product.dir, imgName);
-      const tags = await backend.tag(product.name, product.platform, imgPath);
-      if (tags) {
-        console.log(`    ✓ ${imgName} → ${tags.join(", ")}`);
+      const result = await backend.tag(product.name, product.platform, imgPath);
+      if (result) {
+        console.log(`    ✓ ${imgName} → ${result.tags.join(", ")}`);
       }
-      return { imgName, tags };
+      return { imgName, result };
     });
 
     const updatedTagsMap = { ...existingTagsMap };
-    let taggedHere = 0;
-    for (const { imgName, tags, deferred } of results) {
+    const tagged = new Map();
+    for (const { imgName, result, deferred } of results) {
       if (deferred) {
         budgetExhausted = true;
         screenshotsDeferred++;
         continue;
       }
-      if (tags) {
-        updatedTagsMap[imgName] = tags;
+      if (result) {
+        updatedTagsMap[imgName] = result.tags;
+        tagged.set(imgName, result);
         screenshotsTagged++;
-        taggedHere++;
       }
     }
 
@@ -859,10 +799,9 @@ async function main() {
     // are done and the next run only picks up the ones still missing.
     if (flags.dryRun) {
       console.log(`  (dry run — not written)`);
-    } else if (taggedHere > 0) {
-      writeTagsJson(product.dir, updatedTagsMap);
-      writeFrontmatterImageTags(indexPath, updatedTagsMap, product.name);
-      console.log(`  ✓ Written tags.json + image_tags in ${path.relative(root, indexPath)}`);
+    } else if (tagged.size > 0) {
+      saveResults(product.dir, tagged);
+      console.log(`  ✓ Written ${path.relative(root, path.join(product.dir, "gallery.json"))}`);
     }
 
     productsTagged++;

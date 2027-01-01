@@ -5,8 +5,9 @@
  *
  * Scans every `<Platform>/*\/index.html` for YAML frontmatter problems
  * (platforms come from `platforms:` in _config.yml), auto-fixing known-safe
- * ones. Used by:
- *   - CI (post auto-tag) to repair orphan list markers before Jekyll build
+ * ones, and checks every gallery.json record (nothing in a record is
+ * auto-fixed here; scripts/sync-records.mjs does that). Used by:
+ *   - CI (before sync) to repair orphan list markers before Jekyll build
  *   - PR validation workflow (dry-run) to post suggestions to contributors
  *   - Contributors locally: `node scripts/validate-frontmatter.mjs --dry-run`
  *
@@ -14,7 +15,7 @@
  *   node scripts/validate-frontmatter.mjs              # dry-run, human report
  *   node scripts/validate-frontmatter.mjs --fix        # apply fixes in place
  *   node scripts/validate-frontmatter.mjs --json       # machine report to stdout
- *   node scripts/validate-frontmatter.mjs --paths=Web/Superhuman/index.html
+ *   node scripts/validate-frontmatter.mjs --paths=Web/Superhuman/gallery.json
  *
  * Exit codes:
  *   0 — everything clean (or everything fixable; see below)
@@ -26,8 +27,8 @@ import fs from "node:fs";
 import path from "node:path";
 import yaml from "js-yaml";
 import { loadPlatforms } from "./lib/platforms.mjs";
-
-const TAXONOMY_CSV = "screenshot_tags.csv";
+import { checkRecords } from "./lib/validate-records.mjs";
+import { loadScreenshotTags } from "./lib/records.mjs";
 
 function parseArgs() {
   const args = process.argv.slice(2);
@@ -64,52 +65,6 @@ function listIndexFiles(root, explicitPaths) {
     }
   }
   return out;
-}
-
-// Minimal RFC-4180 CSV parser (duplicated from auto-tag.mjs to avoid circular
-// deps; keep in sync if taxonomy shape changes).
-function parseCsv(text) {
-  const rows = [];
-  const lines = text.split(/\r?\n/).filter((l) => l.length > 0);
-  for (const line of lines) {
-    const fields = [];
-    let i = 0;
-    while (i < line.length) {
-      if (line[i] === '"') {
-        let val = "";
-        i++;
-        while (i < line.length) {
-          if (line[i] === '"' && line[i + 1] === '"') { val += '"'; i += 2; }
-          else if (line[i] === '"') { i++; break; }
-          else { val += line[i++]; }
-        }
-        fields.push(val);
-        if (line[i] === ",") i++;
-      } else {
-        let end = line.indexOf(",", i);
-        if (end === -1) end = line.length;
-        fields.push(line.slice(i, end));
-        i = end + 1;
-      }
-    }
-    rows.push(fields);
-  }
-  return rows;
-}
-
-function loadTaxonomy(root) {
-  const csvPath = path.join(root, TAXONOMY_CSV);
-  if (!fs.existsSync(csvPath)) return null;
-  const rows = parseCsv(fs.readFileSync(csvPath, "utf-8"));
-  if (rows.length === 0) return null;
-  const header = rows[0].map((h) => h.trim().toLowerCase());
-  const iTag = header.indexOf("tag");
-  if (iTag < 0) return null;
-  const allowed = new Set();
-  for (const row of rows.slice(1)) {
-    if (row[iTag]) allowed.add(row[iTag].trim());
-  }
-  return { allowed };
 }
 
 // Split a file into [frontmatterText, bodyText, frontmatterStartLine, frontmatterEndLine].
@@ -371,11 +326,14 @@ function humanReport(results) {
 async function main() {
   const flags = parseArgs();
   const root = repoRoot();
-  const taxonomy = loadTaxonomy(root);
+  const allowed = loadScreenshotTags(root);
+  const taxonomy = allowed && { allowed };
 
   const files = listIndexFiles(root, flags.paths);
   const results = files.map((f) => validateFile(f, taxonomy));
 
+  // Records are checked after the frontmatter fixers have had their say, so a
+  // repairable index.html is not also reported against its record.
   let anyFixed = false;
   if (flags.fix) {
     for (const r of results) {
@@ -385,6 +343,8 @@ async function main() {
       }
     }
   }
+
+  results.push(...checkRecords(root, flags.paths));
 
   if (flags.json) {
     const payload = {

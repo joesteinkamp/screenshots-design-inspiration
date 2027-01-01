@@ -1,5 +1,9 @@
 {
   "scripts": {
+    "sync": "node scripts/sync-records.mjs",
+    "sync:check": "node scripts/sync-records.mjs --check",
+    "validate": "node scripts/validate-frontmatter.mjs",
+    "test": "node --test scripts/test/*.test.mjs",
     "crawl": "node scripts/crawl-candidates.mjs",
     "crawl:dry-run": "node scripts/crawl-candidates.mjs --dry-run",
     "auto-tag": "node scripts/auto-tag.mjs",

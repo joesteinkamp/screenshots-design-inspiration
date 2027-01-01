@@ -1,0 +1,4498 @@
+{
+  "2FA": {
+    "to": "tag",
+    "tag": "2FA"
+  },
+  "3D Illustrations": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "AI": {
+    "to": "tag",
+    "tag": "AI"
+  },
+  "AI Agent": {
+    "to": "tag",
+    "tag": "AI Agent"
+  },
+  "AI Assistant": {
+    "to": "tag",
+    "tag": "AI Assistant"
+  },
+  "AI Browser": {
+    "to": "tag",
+    "tag": "AI Browser"
+  },
+  "AI Input Bar": {
+    "to": "tag",
+    "tag": "AI Input Bar"
+  },
+  "AI Interface": {
+    "to": "tag",
+    "tag": "AI Interface"
+  },
+  "AI Research": {
+    "to": "tag",
+    "tag": "AI Research"
+  },
+  "AI Summary": {
+    "to": "tag",
+    "tag": "AI Summary"
+  },
+  "AI-Focused": {
+    "to": "tag",
+    "tag": "AI"
+  },
+  "AI-Integrated": {
+    "to": "tag",
+    "tag": "AI"
+  },
+  "AI-Research": {
+    "to": "tag",
+    "tag": "AI Research"
+  },
+  "AI-driven": {
+    "to": "tag",
+    "tag": "AI"
+  },
+  "AI-driven Search": {
+    "to": "tag",
+    "tag": "AI-driven Search"
+  },
+  "AI-first": {
+    "to": "tag",
+    "tag": "AI-first"
+  },
+  "AI-powered Transcription/Chat": {
+    "to": "tag",
+    "tag": "AI-powered Transcription/Chat"
+  },
+  "AI/Technical": {
+    "to": "style",
+    "tag": "Technical"
+  },
+  "AR Experience": {
+    "to": "tag",
+    "tag": "AR Experience"
+  },
+  "Academic": {
+    "to": "tag",
+    "tag": "Academic"
+  },
+  "Accent Colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Accessibility": {
+    "to": "tag",
+    "tag": "Accessibility"
+  },
+  "Accordion Menus": {
+    "to": "tag",
+    "tag": "Accordion Menus"
+  },
+  "Account Dashboard": {
+    "to": "tag",
+    "tag": "Account Dashboard"
+  },
+  "Account Settings": {
+    "to": "tag",
+    "tag": "Account Settings"
+  },
+  "Action-Oriented Buttons": {
+    "to": "tag",
+    "tag": "Call to Action"
+  },
+  "Activity Cards": {
+    "to": "tag",
+    "tag": "Activity Cards"
+  },
+  "Activity Stream": {
+    "to": "tag",
+    "tag": "Activity Stream"
+  },
+  "Admin": {
+    "to": "tag",
+    "tag": "Admin"
+  },
+  "Admin Dashboard": {
+    "to": "tag",
+    "tag": "Admin Dashboard"
+  },
+  "Admin Panel": {
+    "to": "tag",
+    "tag": "Admin Panel"
+  },
+  "Agent Builder": {
+    "to": "tag",
+    "tag": "Agent Builder"
+  },
+  "Agent Sessions": {
+    "to": "tag",
+    "tag": "Agent Sessions"
+  },
+  "Agent-centric": {
+    "to": "tag",
+    "tag": "Agent-centric"
+  },
+  "Agentic Browser": {
+    "to": "tag",
+    "tag": "Agentic Browser"
+  },
+  "Agile Workflow": {
+    "to": "tag",
+    "tag": "Agile Workflow"
+  },
+  "Amazon Sign-in": {
+    "to": "tag",
+    "tag": "Amazon Sign-in"
+  },
+  "Analytical": {
+    "to": "tag",
+    "tag": "Analytics"
+  },
+  "Analytics": {
+    "to": "tag",
+    "tag": "Analytics"
+  },
+  "Analytics Charts": {
+    "to": "tag",
+    "tag": "Charts"
+  },
+  "Analytics Dashboard": {
+    "to": "tag",
+    "tag": "Analytics Dashboard"
+  },
+  "Analytics-focused": {
+    "to": "tag",
+    "tag": "Analytics"
+  },
+  "App Builder": {
+    "to": "tag",
+    "tag": "App Builder"
+  },
+  "App Manager": {
+    "to": "tag",
+    "tag": "App Manager"
+  },
+  "App Store": {
+    "to": "tag",
+    "tag": "App Store"
+  },
+  "Apple Design Language": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "Apple Design System": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "Apple Sign-in": {
+    "to": "tag",
+    "tag": "Apple Sign-in"
+  },
+  "Apple-esque Aesthetic": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "Application Flow": {
+    "to": "tag",
+    "tag": "Application Flow"
+  },
+  "Article Cards": {
+    "to": "tag",
+    "tag": "Article Cards"
+  },
+  "Article view": {
+    "to": "tag",
+    "tag": "Article View"
+  },
+  "Artistic": {
+    "to": "tag",
+    "tag": "Artistic"
+  },
+  "Asset Management": {
+    "to": "tag",
+    "tag": "Asset Management"
+  },
+  "Audio player": {
+    "to": "tag",
+    "tag": "Audio Player"
+  },
+  "Auth Flow": {
+    "to": "tag",
+    "tag": "Auth Flow"
+  },
+  "Automation": {
+    "to": "tag",
+    "tag": "Workflow Automation"
+  },
+  "Automation Flows": {
+    "to": "tag",
+    "tag": "Workflow Automation"
+  },
+  "Automation workflow": {
+    "to": "tag",
+    "tag": "Workflow Automation"
+  },
+  "Avatar": {
+    "to": "tag",
+    "tag": "Avatar"
+  },
+  "B2B": {
+    "to": "tag",
+    "tag": "B2B"
+  },
+  "B2B Enterprise": {
+    "to": "tag",
+    "tag": "B2B"
+  },
+  "B2B Marketing": {
+    "to": "tag",
+    "tag": "B2B Marketing"
+  },
+  "B2B SaaS": {
+    "to": "tag",
+    "tag": "B2B SaaS"
+  },
+  "Banner Notification": {
+    "to": "tag",
+    "tag": "Banner Notification"
+  },
+  "Biometric Authentication": {
+    "to": "tag",
+    "tag": "Biometric Authentication"
+  },
+  "Block-based Interface": {
+    "to": "tag",
+    "tag": "Block-based Interface"
+  },
+  "Blue & White": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Blue Accents": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Blue Brand Palette": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Blue Gradient": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Blue Primary Colors": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Blue accent colors": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Blue and turquoise colors": {
+    "to": "style",
+    "tag": "Teal Accents"
+  },
+  "Blue gradient": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Blur Effect": {
+    "to": "style",
+    "tag": "Glassmorphism"
+  },
+  "Blurred Backgrounds": {
+    "to": "style",
+    "tag": "Glassmorphism"
+  },
+  "Boards": {
+    "to": "tag",
+    "tag": "Kanban"
+  },
+  "Bold Blue Accents": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Bold CTA buttons": {
+    "to": "tag",
+    "tag": "Call to Action"
+  },
+  "Bold Colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Bold Promotional Cards": {
+    "to": "tag",
+    "tag": "Bold Promotional Cards"
+  },
+  "Bold Red Accents": {
+    "to": "style",
+    "tag": "Red & Pink Accents"
+  },
+  "Bold Typography": {
+    "to": "style",
+    "tag": "Bold Typography"
+  },
+  "Bold typography": {
+    "to": "style",
+    "tag": "Bold Typography"
+  },
+  "Bookmarks": {
+    "to": "tag",
+    "tag": "Bookmarks"
+  },
+  "Bottom Navigation": {
+    "to": "tag",
+    "tag": "Tab Bar Navigation"
+  },
+  "Bottom Sheet": {
+    "to": "tag",
+    "tag": "Bottom Sheet"
+  },
+  "Bottom Tab Bar Navigation": {
+    "to": "tag",
+    "tag": "Tab Bar Navigation"
+  },
+  "Bottom Tab Navigation": {
+    "to": "tag",
+    "tag": "Tab Bar Navigation"
+  },
+  "Brand Accents": {
+    "to": "tag",
+    "tag": "Brand Accents"
+  },
+  "Brand Logos": {
+    "to": "tag",
+    "tag": "Brand Logos"
+  },
+  "Brand-centric": {
+    "to": "tag",
+    "tag": "Brand-centric"
+  },
+  "Brand-specific Teal/Blue colors": {
+    "to": "style",
+    "tag": "Teal Accents"
+  },
+  "Branded Colors": {
+    "to": "tag",
+    "tag": "Branded Colors"
+  },
+  "Branded Pattern Background": {
+    "to": "tag",
+    "tag": "Branded Pattern Background"
+  },
+  "Branding": {
+    "to": "tag",
+    "tag": "Branding"
+  },
+  "Bright & Clean": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Bright Accent Colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Bright Accents": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Bright Blue": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Bright Blue Accents": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Bright CTA": {
+    "to": "tag",
+    "tag": "Call to Action"
+  },
+  "Bright Cobalt Blue Accents": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Bright Colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Bright Green Accents": {
+    "to": "style",
+    "tag": "Green Accents"
+  },
+  "Bright Lime Green Accents": {
+    "to": "style",
+    "tag": "Green Accents"
+  },
+  "Bright Magenta Accents": {
+    "to": "style",
+    "tag": "Red & Pink Accents"
+  },
+  "Bright Neon Colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Bright Red Accents": {
+    "to": "style",
+    "tag": "Red & Pink Accents"
+  },
+  "Bright Teal Accents": {
+    "to": "style",
+    "tag": "Teal Accents"
+  },
+  "Bright/Colorful": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Browser": {
+    "to": "tag",
+    "tag": "Browser"
+  },
+  "Bubble Charts": {
+    "to": "tag",
+    "tag": "Bubble Charts"
+  },
+  "Budgeting": {
+    "to": "tag",
+    "tag": "Budgeting"
+  },
+  "Business Dashboard": {
+    "to": "tag",
+    "tag": "Business Dashboard"
+  },
+  "Business Formation": {
+    "to": "tag",
+    "tag": "Business Formation"
+  },
+  "Business Management": {
+    "to": "tag",
+    "tag": "Business Management"
+  },
+  "Business Onboarding": {
+    "to": "tag",
+    "tag": "Business Onboarding"
+  },
+  "Business SaaS": {
+    "to": "tag",
+    "tag": "Business SaaS"
+  },
+  "Business onboarding": {
+    "to": "tag",
+    "tag": "Business Onboarding"
+  },
+  "Business/Financial": {
+    "to": "tag",
+    "tag": "Finance"
+  },
+  "CMS": {
+    "to": "tag",
+    "tag": "CMS"
+  },
+  "CRM": {
+    "to": "tag",
+    "tag": "CRM"
+  },
+  "CRM Interface": {
+    "to": "tag",
+    "tag": "CRM"
+  },
+  "CRM/Knowledge Base": {
+    "to": "tag",
+    "tag": "CRM/Knowledge Base"
+  },
+  "CTA Buttons": {
+    "to": "tag",
+    "tag": "Call to Action"
+  },
+  "Calendar": {
+    "to": "tag",
+    "tag": "Calendar"
+  },
+  "Calendar View": {
+    "to": "tag",
+    "tag": "Calendar"
+  },
+  "Calendar-centric": {
+    "to": "tag",
+    "tag": "Calendar"
+  },
+  "Call to Action": {
+    "to": "tag",
+    "tag": "Call to Action"
+  },
+  "Call to Action Buttons": {
+    "to": "tag",
+    "tag": "Call to Action"
+  },
+  "Canvas": {
+    "to": "tag",
+    "tag": "Canvas"
+  },
+  "Canvas-based": {
+    "to": "tag",
+    "tag": "Canvas"
+  },
+  "Canvas-focused": {
+    "to": "tag",
+    "tag": "Canvas"
+  },
+  "Canvas/Node editor": {
+    "to": "tag",
+    "tag": "Node-based Canvas"
+  },
+  "Card Component": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card Design": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card Grid": {
+    "to": "tag",
+    "tag": "Card Grid"
+  },
+  "Card Layout": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card Layouts": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card Overlay": {
+    "to": "tag",
+    "tag": "Card Overlay"
+  },
+  "Card UI": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card elements": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card interface": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card layout": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card-Based Interface": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card-Based Layout": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card-Based UI": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card-Overlay": {
+    "to": "tag",
+    "tag": "Card Overlay"
+  },
+  "Card-based": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card-based Layout": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card-based UI": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card-based layout": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Card-like illustrations": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Cards": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Carousel": {
+    "to": "tag",
+    "tag": "Carousel"
+  },
+  "Categorization": {
+    "to": "tag",
+    "tag": "Categorization"
+  },
+  "Category Chips": {
+    "to": "tag",
+    "tag": "Filters"
+  },
+  "Category Filtering": {
+    "to": "tag",
+    "tag": "Filters"
+  },
+  "Center-aligned": {
+    "to": "tag",
+    "tag": "Centered Layout"
+  },
+  "Centered Content": {
+    "to": "tag",
+    "tag": "Centered Layout"
+  },
+  "Centered Layout": {
+    "to": "tag",
+    "tag": "Centered Layout"
+  },
+  "Character-driven": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Character/Avatar": {
+    "to": "tag",
+    "tag": "Character/Avatar"
+  },
+  "Chart-centric": {
+    "to": "tag",
+    "tag": "Chart-centric"
+  },
+  "Charts": {
+    "to": "tag",
+    "tag": "Charts"
+  },
+  "Charts & Graphs": {
+    "to": "tag",
+    "tag": "Charts"
+  },
+  "Charts/Data visualization": {
+    "to": "tag",
+    "tag": "Charts"
+  },
+  "Chat": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Chat Interface": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Chat interface": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Chat-based": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Chat-based Interface": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Chat-based UI": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Chat-centric": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Chat-focused UI": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Chatbot Interface": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Circular Illustrations": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Circular buttons": {
+    "to": "tag",
+    "tag": "Circular Buttons"
+  },
+  "Classic Minimalist": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Clean": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean Aesthetic": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean Black & White": {
+    "to": "style",
+    "tag": "Monochrome"
+  },
+  "Clean Design": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean Forms": {
+    "to": "tag",
+    "tag": "Clean Forms"
+  },
+  "Clean Interface": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean Layout": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean SaaS UI": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean Typography": {
+    "to": "style",
+    "tag": "Clean Typography"
+  },
+  "Clean UI": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean White Background": {
+    "to": "style",
+    "tag": "Light Mode"
+  },
+  "Clean White Space": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean White UI": {
+    "to": "style",
+    "tag": "Light Mode"
+  },
+  "Clean Whitespace": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean design": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean layout": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean sans-serif typography": {
+    "to": "style",
+    "tag": "Clean Typography"
+  },
+  "Clean typography": {
+    "to": "style",
+    "tag": "Clean Typography"
+  },
+  "Clean white-space": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Clean/Minimalist": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Clean/Modern": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Clean/Professional": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Code": {
+    "to": "tag",
+    "tag": "Code"
+  },
+  "Code Snippets": {
+    "to": "tag",
+    "tag": "Code Snippets"
+  },
+  "Collaboration": {
+    "to": "tag",
+    "tag": "Collaboration"
+  },
+  "Collaboration Hub": {
+    "to": "tag",
+    "tag": "Collaborative Workspace"
+  },
+  "Collaboration Settings": {
+    "to": "tag",
+    "tag": "Collaboration Settings"
+  },
+  "Collaboration Tool": {
+    "to": "tag",
+    "tag": "Collaboration"
+  },
+  "Collaboration Workspace": {
+    "to": "tag",
+    "tag": "Collaborative Workspace"
+  },
+  "Collaborative": {
+    "to": "tag",
+    "tag": "Collaboration"
+  },
+  "Collaborative Interface": {
+    "to": "tag",
+    "tag": "Collaboration"
+  },
+  "Collaborative UI": {
+    "to": "tag",
+    "tag": "Collaboration"
+  },
+  "Collaborative Workspace": {
+    "to": "tag",
+    "tag": "Collaborative Workspace"
+  },
+  "Collapsible Sections": {
+    "to": "tag",
+    "tag": "Collapsible Sections"
+  },
+  "Color-coded labels": {
+    "to": "tag",
+    "tag": "Color-coded Labels"
+  },
+  "Color-rich": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Colorful": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Colorful Accents": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Colorful Avatar Initials": {
+    "to": "tag",
+    "tag": "Colorful Avatar Initials"
+  },
+  "Colorful Charts": {
+    "to": "tag",
+    "tag": "Colorful Charts"
+  },
+  "Colorful iconography": {
+    "to": "style",
+    "tag": "Icon-rich"
+  },
+  "Comic reader": {
+    "to": "tag",
+    "tag": "Comic Reader"
+  },
+  "Command Palette": {
+    "to": "tag",
+    "tag": "Command Palette"
+  },
+  "Command bar": {
+    "to": "tag",
+    "tag": "Command Palette"
+  },
+  "Command line": {
+    "to": "tag",
+    "tag": "Command Line"
+  },
+  "Communication": {
+    "to": "category",
+    "tag": "Communication"
+  },
+  "Community": {
+    "to": "tag",
+    "tag": "Community"
+  },
+  "Complex": {
+    "to": "tag",
+    "tag": "Complex UI"
+  },
+  "Complex Charts": {
+    "to": "tag",
+    "tag": "Complex Charts"
+  },
+  "Complex Configuration": {
+    "to": "tag",
+    "tag": "Complex Configuration"
+  },
+  "Complex Controls": {
+    "to": "tag",
+    "tag": "Complex Controls"
+  },
+  "Complex Dashboard": {
+    "to": "tag",
+    "tag": "Complex Dashboard"
+  },
+  "Complex Data Visualization": {
+    "to": "tag",
+    "tag": "Complex Data Visualization"
+  },
+  "Complex Filtering": {
+    "to": "tag",
+    "tag": "Complex Filtering"
+  },
+  "Complex Navigation": {
+    "to": "tag",
+    "tag": "Complex Navigation"
+  },
+  "Complex Search": {
+    "to": "tag",
+    "tag": "Complex Search"
+  },
+  "Complex UI": {
+    "to": "tag",
+    "tag": "Complex UI"
+  },
+  "Complex functional interface": {
+    "to": "tag",
+    "tag": "Complex UI"
+  },
+  "Complex navigation": {
+    "to": "tag",
+    "tag": "Complex Navigation"
+  },
+  "Compliance": {
+    "to": "tag",
+    "tag": "Compliance"
+  },
+  "Compose FAB": {
+    "to": "tag",
+    "tag": "Compose Button"
+  },
+  "Comprehensive": {
+    "to": "tag",
+    "tag": "Comprehensive"
+  },
+  "Computational Intelligence": {
+    "to": "tag",
+    "tag": "Computational Intelligence"
+  },
+  "Concepts": {
+    "to": "tag",
+    "tag": "Concepts"
+  },
+  "Consumer-facing": {
+    "to": "tag",
+    "tag": "Consumer-focused"
+  },
+  "Consumer-focused": {
+    "to": "tag",
+    "tag": "Consumer-focused"
+  },
+  "Content": {
+    "to": "tag",
+    "tag": "Content"
+  },
+  "Content Aggregation": {
+    "to": "tag",
+    "tag": "Content Aggregation"
+  },
+  "Content Aggregator": {
+    "to": "tag",
+    "tag": "Content Aggregation"
+  },
+  "Content Cards": {
+    "to": "tag",
+    "tag": "Content Cards"
+  },
+  "Content Discovery": {
+    "to": "tag",
+    "tag": "Content Discovery"
+  },
+  "Content Library": {
+    "to": "tag",
+    "tag": "Content Library"
+  },
+  "Content-Focused": {
+    "to": "tag",
+    "tag": "Content-focused"
+  },
+  "Content-Heavy": {
+    "to": "tag",
+    "tag": "Content-heavy"
+  },
+  "Content-driven": {
+    "to": "tag",
+    "tag": "Content-focused"
+  },
+  "Content-focused": {
+    "to": "tag",
+    "tag": "Content-focused"
+  },
+  "Content-heavy": {
+    "to": "tag",
+    "tag": "Content-heavy"
+  },
+  "Content-heavy Feed": {
+    "to": "tag",
+    "tag": "Feed"
+  },
+  "Content-rich": {
+    "to": "tag",
+    "tag": "Content-heavy"
+  },
+  "Contextual Markers": {
+    "to": "tag",
+    "tag": "Map Pins"
+  },
+  "Conversation List": {
+    "to": "tag",
+    "tag": "Conversation List"
+  },
+  "Conversational AI": {
+    "to": "tag",
+    "tag": "Conversational AI"
+  },
+  "Conversational Empty State": {
+    "to": "tag",
+    "tag": "Conversational Empty State"
+  },
+  "Conversational UI": {
+    "to": "tag",
+    "tag": "Conversational UI"
+  },
+  "Conversational/Chat interface": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Corporate": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Country selector": {
+    "to": "tag",
+    "tag": "Country Selector"
+  },
+  "Creative AI Tool": {
+    "to": "tag",
+    "tag": "Creative AI Tool"
+  },
+  "Creative Tool": {
+    "to": "category",
+    "tag": "Design & Creative"
+  },
+  "Creative Typography": {
+    "to": "style",
+    "tag": "Bold Typography"
+  },
+  "Creative Workspace": {
+    "to": "tag",
+    "tag": "Creative Workspace"
+  },
+  "Customer Service": {
+    "to": "tag",
+    "tag": "Customer Support"
+  },
+  "Customer Support": {
+    "to": "tag",
+    "tag": "Customer Support"
+  },
+  "Customizable": {
+    "to": "tag",
+    "tag": "Customizable"
+  },
+  "Dark Mode": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Dark Mode Background": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Dark Mode Sidebar": {
+    "to": "tag",
+    "tag": "Dark Sidebar"
+  },
+  "Dark Mode UI": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Dark Mode overlays": {
+    "to": "tag",
+    "tag": "Dark Mode Overlays"
+  },
+  "Dark Sidebar": {
+    "to": "tag",
+    "tag": "Dark Sidebar"
+  },
+  "Dark Theme": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Dark Theme Shell": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Dark UI Base": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Dark mode": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Dark-mode": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Dashboard": {
+    "to": "tag",
+    "tag": "Dashboard"
+  },
+  "Dashboard Layout": {
+    "to": "tag",
+    "tag": "Dashboard"
+  },
+  "Dashboard focus": {
+    "to": "tag",
+    "tag": "Dashboard"
+  },
+  "Dashboard-heavy": {
+    "to": "tag",
+    "tag": "Dashboard"
+  },
+  "Dashboards": {
+    "to": "tag",
+    "tag": "Dashboard"
+  },
+  "Data": {
+    "to": "tag",
+    "tag": "Data"
+  },
+  "Data Grid": {
+    "to": "tag",
+    "tag": "Data Grid"
+  },
+  "Data Platform": {
+    "to": "tag",
+    "tag": "Data Platform"
+  },
+  "Data Tracking": {
+    "to": "tag",
+    "tag": "Data Tracking"
+  },
+  "Data Visualization": {
+    "to": "tag",
+    "tag": "Data Visualization"
+  },
+  "Data analysis": {
+    "to": "tag",
+    "tag": "Data Analysis"
+  },
+  "Data-Driven": {
+    "to": "tag",
+    "tag": "Data-driven"
+  },
+  "Data-Heavy": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Data-driven": {
+    "to": "tag",
+    "tag": "Data-driven"
+  },
+  "Data-entry": {
+    "to": "tag",
+    "tag": "Data-entry"
+  },
+  "Data-heavy": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Data-heavy Dashboard": {
+    "to": "tag",
+    "tag": "Data-heavy Dashboard"
+  },
+  "Data-rich": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Dense Information Design": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Design Tool": {
+    "to": "category",
+    "tag": "Design & Creative"
+  },
+  "Desktop App": {
+    "to": "tag",
+    "tag": "Desktop App"
+  },
+  "DevOps": {
+    "to": "tag",
+    "tag": "DevOps"
+  },
+  "Developer Experience": {
+    "to": "tag",
+    "tag": "Developer Experience"
+  },
+  "Developer Tool": {
+    "to": "tag",
+    "tag": "Developer Tool"
+  },
+  "Developer Tools": {
+    "to": "tag",
+    "tag": "Developer Tool"
+  },
+  "Developer tool": {
+    "to": "tag",
+    "tag": "Developer Tool"
+  },
+  "Developer-centric": {
+    "to": "tag",
+    "tag": "Developer-focused"
+  },
+  "Developer-focused": {
+    "to": "tag",
+    "tag": "Developer-focused"
+  },
+  "Diagramming": {
+    "to": "tag",
+    "tag": "Diagramming"
+  },
+  "Dictation": {
+    "to": "tag",
+    "tag": "Dictation"
+  },
+  "Discovery-driven": {
+    "to": "tag",
+    "tag": "Discovery-driven"
+  },
+  "Document Analysis": {
+    "to": "tag",
+    "tag": "Document Analysis"
+  },
+  "Document Collaboration": {
+    "to": "tag",
+    "tag": "Document Collaboration"
+  },
+  "Document Editor": {
+    "to": "tag",
+    "tag": "Document Editor"
+  },
+  "Document Layout": {
+    "to": "tag",
+    "tag": "Document Layout"
+  },
+  "Document Management": {
+    "to": "tag",
+    "tag": "Document Management"
+  },
+  "Document Processing": {
+    "to": "tag",
+    "tag": "Document Processing"
+  },
+  "Document Viewer": {
+    "to": "tag",
+    "tag": "Document Viewer"
+  },
+  "Document Workspace": {
+    "to": "tag",
+    "tag": "Document Workspace"
+  },
+  "Document editing": {
+    "to": "tag",
+    "tag": "Document Editor"
+  },
+  "Document management": {
+    "to": "tag",
+    "tag": "Document Management"
+  },
+  "Document-centric": {
+    "to": "tag",
+    "tag": "Document-centric"
+  },
+  "Documentation": {
+    "to": "tag",
+    "tag": "Documentation"
+  },
+  "Documentation-focused": {
+    "to": "tag",
+    "tag": "Documentation"
+  },
+  "Documentation-style": {
+    "to": "tag",
+    "tag": "Documentation"
+  },
+  "Drag and Drop": {
+    "to": "tag",
+    "tag": "Drag and Drop"
+  },
+  "Drag-and-drop feel": {
+    "to": "tag",
+    "tag": "Drag and Drop"
+  },
+  "Drawer Menu": {
+    "to": "tag",
+    "tag": "Drawer Menu"
+  },
+  "Dribbble Shots": {
+    "to": "tag",
+    "tag": "Dribbble Shots"
+  },
+  "E-commerce": {
+    "to": "category",
+    "tag": "Shopping & Services"
+  },
+  "E-commerce Marketing": {
+    "to": "tag",
+    "tag": "E-commerce Marketing"
+  },
+  "Editorial": {
+    "to": "style",
+    "tag": "Editorial"
+  },
+  "Editorial Grid": {
+    "to": "tag",
+    "tag": "Editorial Grid"
+  },
+  "Editorial layout": {
+    "to": "style",
+    "tag": "Editorial"
+  },
+  "Editorial style": {
+    "to": "style",
+    "tag": "Editorial"
+  },
+  "Education": {
+    "to": "tag",
+    "tag": "Educational"
+  },
+  "Educational": {
+    "to": "tag",
+    "tag": "Educational"
+  },
+  "Email": {
+    "to": "tag",
+    "tag": "Email"
+  },
+  "Email Client": {
+    "to": "tag",
+    "tag": "Email Client"
+  },
+  "Email Integration": {
+    "to": "tag",
+    "tag": "Email Integration"
+  },
+  "Email Interface": {
+    "to": "tag",
+    "tag": "Email Client"
+  },
+  "Email verification": {
+    "to": "tag",
+    "tag": "Email Verification"
+  },
+  "Email-client UI": {
+    "to": "tag",
+    "tag": "Email Client"
+  },
+  "Emoji Iconography": {
+    "to": "style",
+    "tag": "Icon-rich"
+  },
+  "Employee Management": {
+    "to": "tag",
+    "tag": "Employee Management"
+  },
+  "Employee Scheduling": {
+    "to": "tag",
+    "tag": "Employee Scheduling"
+  },
+  "Empty": {
+    "to": "tag",
+    "tag": "Empty"
+  },
+  "Empty State": {
+    "to": "tag",
+    "tag": "Empty State"
+  },
+  "Enterprise": {
+    "to": "tag",
+    "tag": "Enterprise"
+  },
+  "Enterprise Dashboards": {
+    "to": "tag",
+    "tag": "Enterprise Dashboards"
+  },
+  "Enterprise SaaS": {
+    "to": "tag",
+    "tag": "Enterprise SaaS"
+  },
+  "Enterprise Software": {
+    "to": "tag",
+    "tag": "Enterprise"
+  },
+  "Enterprise aesthetic": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Enterprise/Professional": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Entertainment": {
+    "to": "category",
+    "tag": "Entertainment"
+  },
+  "Expert Network": {
+    "to": "category",
+    "tag": "Expert Networks"
+  },
+  "FAB": {
+    "to": "tag",
+    "tag": "Floating Action Button"
+  },
+  "Facebook login": {
+    "to": "tag",
+    "tag": "Facebook Login"
+  },
+  "Fast": {
+    "to": "tag",
+    "tag": "Fast"
+  },
+  "Feed": {
+    "to": "tag",
+    "tag": "Feed"
+  },
+  "Feed Design": {
+    "to": "tag",
+    "tag": "Feed"
+  },
+  "Feed Layout": {
+    "to": "tag",
+    "tag": "Feed"
+  },
+  "Feed-based": {
+    "to": "tag",
+    "tag": "Feed"
+  },
+  "Feedback": {
+    "to": "tag",
+    "tag": "Feedback"
+  },
+  "Feedback modal": {
+    "to": "tag",
+    "tag": "Feedback Modal"
+  },
+  "File Management": {
+    "to": "tag",
+    "tag": "File Management"
+  },
+  "Filter": {
+    "to": "tag",
+    "tag": "Filters"
+  },
+  "Filter Chips": {
+    "to": "tag",
+    "tag": "Filters"
+  },
+  "Filters": {
+    "to": "tag",
+    "tag": "Filters"
+  },
+  "Finance": {
+    "to": "tag",
+    "tag": "Finance"
+  },
+  "Finance & Investing": {
+    "to": "category",
+    "tag": "Investing & Markets"
+  },
+  "Finance-Oriented": {
+    "to": "tag",
+    "tag": "Finance"
+  },
+  "Financial": {
+    "to": "tag",
+    "tag": "Finance"
+  },
+  "Financial Analysis": {
+    "to": "tag",
+    "tag": "Financial Analysis"
+  },
+  "Financial Charts": {
+    "to": "tag",
+    "tag": "Financial Charts"
+  },
+  "Financial Dashboard": {
+    "to": "tag",
+    "tag": "Financial Dashboard"
+  },
+  "Financial Market Intelligence": {
+    "to": "tag",
+    "tag": "Financial Market Intelligence"
+  },
+  "Financial Services": {
+    "to": "tag",
+    "tag": "Financial Services"
+  },
+  "Financial Tech": {
+    "to": "tag",
+    "tag": "Fintech"
+  },
+  "Financial Terminal": {
+    "to": "tag",
+    "tag": "Financial Terminal"
+  },
+  "Financial UI": {
+    "to": "tag",
+    "tag": "Financial UI"
+  },
+  "Financial dashboard": {
+    "to": "tag",
+    "tag": "Financial Dashboard"
+  },
+  "Financial data": {
+    "to": "tag",
+    "tag": "Financial Data"
+  },
+  "Financial focus": {
+    "to": "tag",
+    "tag": "Finance"
+  },
+  "Financial-tech": {
+    "to": "tag",
+    "tag": "Fintech"
+  },
+  "Financial/Data-driven": {
+    "to": "tag",
+    "tag": "Finance"
+  },
+  "Fintech": {
+    "to": "tag",
+    "tag": "Fintech"
+  },
+  "Flat Design": {
+    "to": "style",
+    "tag": "Flat Design"
+  },
+  "Flat Illustrations": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Flat UI": {
+    "to": "style",
+    "tag": "Flat Design"
+  },
+  "Flat design": {
+    "to": "style",
+    "tag": "Flat Design"
+  },
+  "Floating Action Button": {
+    "to": "tag",
+    "tag": "Floating Action Button"
+  },
+  "Floating Action Buttons": {
+    "to": "tag",
+    "tag": "Floating Action Button"
+  },
+  "Floating Actions": {
+    "to": "tag",
+    "tag": "Floating Action Button"
+  },
+  "Floating Buttons": {
+    "to": "tag",
+    "tag": "Floating Action Button"
+  },
+  "Focused": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Food Delivery": {
+    "to": "tag",
+    "tag": "Food Delivery"
+  },
+  "Food photography": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Food-centric imagery": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Food/Dining": {
+    "to": "category",
+    "tag": "Food & Dining"
+  },
+  "Form": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Form Builder": {
+    "to": "tag",
+    "tag": "Form Builder"
+  },
+  "Form Focused": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Form Input Fields": {
+    "to": "tag",
+    "tag": "Form Fields"
+  },
+  "Form UI": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Form fields": {
+    "to": "tag",
+    "tag": "Form Fields"
+  },
+  "Form-based": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Form-centric": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Form-focused": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Form-heavy": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Form-heavy Logic": {
+    "to": "tag",
+    "tag": "Form-heavy Logic"
+  },
+  "Form/Survey design": {
+    "to": "tag",
+    "tag": "Survey"
+  },
+  "Forms": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Forum": {
+    "to": "tag",
+    "tag": "Forum"
+  },
+  "Friendly Branding": {
+    "to": "style",
+    "tag": "Playful"
+  },
+  "Friendly UI": {
+    "to": "style",
+    "tag": "Playful"
+  },
+  "Full-bleed thumbnails": {
+    "to": "tag",
+    "tag": "Full-bleed Thumbnails"
+  },
+  "Full-screen Illustrations": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Full-screen Image-heavy": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Full-screen Imagery": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Full-screen Photography": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Full-screen Stories": {
+    "to": "tag",
+    "tag": "Full-screen Stories"
+  },
+  "Functional": {
+    "to": "tag",
+    "tag": "Functional"
+  },
+  "Functional Flow": {
+    "to": "tag",
+    "tag": "Workflow"
+  },
+  "Functional Utility Dashboard": {
+    "to": "tag",
+    "tag": "Functional Utility Dashboard"
+  },
+  "Futuristic/Sleek": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Gallery": {
+    "to": "tag",
+    "tag": "Grid Gallery"
+  },
+  "Game UI": {
+    "to": "tag",
+    "tag": "Game UI"
+  },
+  "Gamification": {
+    "to": "tag",
+    "tag": "Gamification"
+  },
+  "Gamified": {
+    "to": "tag",
+    "tag": "Gamification"
+  },
+  "Gamified UI": {
+    "to": "tag",
+    "tag": "Gamification"
+  },
+  "Gantt Chart": {
+    "to": "tag",
+    "tag": "Gantt Chart"
+  },
+  "Generative Media": {
+    "to": "tag",
+    "tag": "Generative Media"
+  },
+  "Generative UI": {
+    "to": "tag",
+    "tag": "Generative UI"
+  },
+  "Gesture-focused UI": {
+    "to": "tag",
+    "tag": "Gesture-focused UI"
+  },
+  "Ghost Buttons": {
+    "to": "tag",
+    "tag": "Ghost Buttons"
+  },
+  "Gig Economy": {
+    "to": "tag",
+    "tag": "Gig Economy"
+  },
+  "Glassmorphism": {
+    "to": "style",
+    "tag": "Glassmorphism"
+  },
+  "Gmail Context": {
+    "to": "tag",
+    "tag": "Gmail Context"
+  },
+  "Google Sign-in": {
+    "to": "tag",
+    "tag": "Google Sign-in"
+  },
+  "Gradient": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Gradient Avatars": {
+    "to": "tag",
+    "tag": "Gradient Avatars"
+  },
+  "Gradient Background": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Gradient Backgrounds": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Gradient Overlays": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Gradient illustrations": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Graph Database": {
+    "to": "tag",
+    "tag": "Graph Database"
+  },
+  "Graphs": {
+    "to": "tag",
+    "tag": "Charts"
+  },
+  "Green Accents": {
+    "to": "style",
+    "tag": "Green Accents"
+  },
+  "Green Brand Color": {
+    "to": "style",
+    "tag": "Green Accents"
+  },
+  "Green Brand Identity": {
+    "to": "style",
+    "tag": "Green Accents"
+  },
+  "Green Primary Color": {
+    "to": "style",
+    "tag": "Green Accents"
+  },
+  "Green color palette": {
+    "to": "style",
+    "tag": "Green Accents"
+  },
+  "Greeting header": {
+    "to": "tag",
+    "tag": "Greeting Header"
+  },
+  "Grid & List Views": {
+    "to": "tag",
+    "tag": "Grid & List Views"
+  },
+  "Grid Gallery": {
+    "to": "tag",
+    "tag": "Grid Gallery"
+  },
+  "Grid Interface": {
+    "to": "tag",
+    "tag": "Grid Layout"
+  },
+  "Grid Layout": {
+    "to": "tag",
+    "tag": "Grid Layout"
+  },
+  "Grid View": {
+    "to": "tag",
+    "tag": "Grid Layout"
+  },
+  "Grid layout": {
+    "to": "tag",
+    "tag": "Grid Layout"
+  },
+  "Grid-based": {
+    "to": "tag",
+    "tag": "Grid Layout"
+  },
+  "Grid-based charts": {
+    "to": "tag",
+    "tag": "Grid-based Charts"
+  },
+  "Grid-layout": {
+    "to": "tag",
+    "tag": "Grid Layout"
+  },
+  "Grouped List": {
+    "to": "tag",
+    "tag": "Grouped List"
+  },
+  "Guest access": {
+    "to": "tag",
+    "tag": "Guest Access"
+  },
+  "HR": {
+    "to": "tag",
+    "tag": "HR"
+  },
+  "HR/Payroll": {
+    "to": "tag",
+    "tag": "HR/Payroll"
+  },
+  "Heatmaps": {
+    "to": "tag",
+    "tag": "Heatmaps"
+  },
+  "Hero Illustration": {
+    "to": "tag",
+    "tag": "Hero Illustration"
+  },
+  "Hero Section": {
+    "to": "tag",
+    "tag": "Hero Section"
+  },
+  "Hierarchical Typography": {
+    "to": "style",
+    "tag": "Bold Typography"
+  },
+  "High Contrast": {
+    "to": "style",
+    "tag": "High Contrast"
+  },
+  "High Information Density": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "High contrast with glow effects": {
+    "to": "style",
+    "tag": "High Contrast"
+  },
+  "High-Contrast Buttons": {
+    "to": "tag",
+    "tag": "High-Contrast Buttons"
+  },
+  "High-contrast": {
+    "to": "style",
+    "tag": "High Contrast"
+  },
+  "High-density": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "High-density information": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "High-quality Photography": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Horizontal Scroll": {
+    "to": "tag",
+    "tag": "Horizontal Scroll"
+  },
+  "Hospitality": {
+    "to": "tag",
+    "tag": "Hospitality"
+  },
+  "Hybrid Mode": {
+    "to": "style",
+    "tag": "Mixed Light & Dark"
+  },
+  "Hybrid Theme": {
+    "to": "style",
+    "tag": "Mixed Light & Dark"
+  },
+  "Icon-centric": {
+    "to": "style",
+    "tag": "Icon-rich"
+  },
+  "Icon-heavy sidebar": {
+    "to": "tag",
+    "tag": "Icon-heavy Sidebar"
+  },
+  "Icon-rich": {
+    "to": "style",
+    "tag": "Icon-rich"
+  },
+  "Iconic": {
+    "to": "tag",
+    "tag": "Iconic"
+  },
+  "Iconography": {
+    "to": "style",
+    "tag": "Icon-rich"
+  },
+  "Icons": {
+    "to": "style",
+    "tag": "Icon-rich"
+  },
+  "Icons & Illustration": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustrated UI": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustration": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustration Based": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustration Header": {
+    "to": "tag",
+    "tag": "Illustration Header"
+  },
+  "Illustration-driven": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustration-focused": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustration-heavy": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustrations": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustrative": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustrative Elements": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Illustrative accents": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Image Carousel": {
+    "to": "tag",
+    "tag": "Carousel"
+  },
+  "Image Gallery": {
+    "to": "tag",
+    "tag": "Grid Gallery"
+  },
+  "Image-Centric": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Image-centric": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Image-heavy": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Immersive Full-screen Video": {
+    "to": "tag",
+    "tag": "Immersive Full-screen Video"
+  },
+  "Inbox List": {
+    "to": "tag",
+    "tag": "Inbox List"
+  },
+  "Inbox-style": {
+    "to": "tag",
+    "tag": "Inbox List"
+  },
+  "Info List": {
+    "to": "tag",
+    "tag": "Info List"
+  },
+  "Information Dense": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Information Density": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Information Heavy": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Information-dense": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Information-dense but Clean": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Information-driven": {
+    "to": "tag",
+    "tag": "Information-driven"
+  },
+  "Information-heavy": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Information-rich": {
+    "to": "style",
+    "tag": "Information-dense"
+  },
+  "Informational": {
+    "to": "tag",
+    "tag": "Informational"
+  },
+  "Informational Iconography": {
+    "to": "tag",
+    "tag": "Informational Iconography"
+  },
+  "Inline Row Actions": {
+    "to": "tag",
+    "tag": "Inline Row Actions"
+  },
+  "Input Forms": {
+    "to": "tag",
+    "tag": "Forms"
+  },
+  "Inspiration": {
+    "to": "tag",
+    "tag": "Inspiration"
+  },
+  "Insurance": {
+    "to": "tag",
+    "tag": "Insurance"
+  },
+  "Integrated": {
+    "to": "tag",
+    "tag": "Integrated"
+  },
+  "Integration-heavy": {
+    "to": "tag",
+    "tag": "Integration-heavy"
+  },
+  "Intelligence": {
+    "to": "tag",
+    "tag": "Intelligence"
+  },
+  "Interactive Learning": {
+    "to": "tag",
+    "tag": "Interactive Learning"
+  },
+  "Interactive Media Player": {
+    "to": "tag",
+    "tag": "Interactive Media Player"
+  },
+  "Investment": {
+    "to": "category",
+    "tag": "Investing & Markets"
+  },
+  "Investment Research": {
+    "to": "tag",
+    "tag": "Investment Research"
+  },
+  "Invite-only": {
+    "to": "tag",
+    "tag": "Invite-only"
+  },
+  "Job Board": {
+    "to": "tag",
+    "tag": "Job Board"
+  },
+  "Jobs": {
+    "to": "category",
+    "tag": "Jobs & Workforce"
+  },
+  "Kanban": {
+    "to": "tag",
+    "tag": "Kanban"
+  },
+  "Kanban Board": {
+    "to": "tag",
+    "tag": "Kanban"
+  },
+  "Kanban Boards": {
+    "to": "tag",
+    "tag": "Kanban"
+  },
+  "Keyboard Overlay": {
+    "to": "tag",
+    "tag": "Keyboard Overlay"
+  },
+  "Keyboard Shortcuts": {
+    "to": "tag",
+    "tag": "Keyboard Shortcuts"
+  },
+  "Keyboard-driven": {
+    "to": "tag",
+    "tag": "Keyboard Shortcuts"
+  },
+  "Knowledge Base": {
+    "to": "tag",
+    "tag": "Knowledge Base"
+  },
+  "Knowledge Sharing": {
+    "to": "tag",
+    "tag": "Knowledge Sharing"
+  },
+  "LLM": {
+    "to": "tag",
+    "tag": "LLM"
+  },
+  "Landing Page": {
+    "to": "tag",
+    "tag": "Landing Page"
+  },
+  "Landing Page Builder": {
+    "to": "tag",
+    "tag": "Landing Page Builder"
+  },
+  "Large Call-to-Actions": {
+    "to": "tag",
+    "tag": "Call to Action"
+  },
+  "Large Hero Images": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Large Typography": {
+    "to": "style",
+    "tag": "Bold Typography"
+  },
+  "Launcher": {
+    "to": "tag",
+    "tag": "Launcher"
+  },
+  "Lead Management": {
+    "to": "tag",
+    "tag": "Lead Management"
+  },
+  "Legacy": {
+    "to": "style",
+    "tag": "Retro"
+  },
+  "Legacy Desktop UI": {
+    "to": "style",
+    "tag": "Retro"
+  },
+  "Legacy UI influence": {
+    "to": "style",
+    "tag": "Retro"
+  },
+  "Legal": {
+    "to": "tag",
+    "tag": "Legal"
+  },
+  "Legal Tech": {
+    "to": "tag",
+    "tag": "Legal Tech"
+  },
+  "Library": {
+    "to": "tag",
+    "tag": "Library View"
+  },
+  "Library Grid": {
+    "to": "tag",
+    "tag": "Library View"
+  },
+  "Library view": {
+    "to": "tag",
+    "tag": "Library View"
+  },
+  "Light & Dark UI": {
+    "to": "style",
+    "tag": "Mixed Light & Dark"
+  },
+  "Light Mode": {
+    "to": "style",
+    "tag": "Light Mode"
+  },
+  "Light Mode UI": {
+    "to": "style",
+    "tag": "Light Mode"
+  },
+  "Light/Dark Contrast": {
+    "to": "style",
+    "tag": "Mixed Light & Dark"
+  },
+  "LinkedIn-integrated": {
+    "to": "tag",
+    "tag": "LinkedIn-integrated"
+  },
+  "List & Detail": {
+    "to": "tag",
+    "tag": "List & Detail"
+  },
+  "List Layout": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List View": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List View navigation": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List view": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List views": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List-based": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List-based Interface": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List-based Layout": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List-heavy": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List-heavy layout": {
+    "to": "tag",
+    "tag": "List View"
+  },
+  "List/Table Views": {
+    "to": "tag",
+    "tag": "Table View"
+  },
+  "Location permission": {
+    "to": "tag",
+    "tag": "Location Permission"
+  },
+  "Location-based": {
+    "to": "tag",
+    "tag": "Location-based"
+  },
+  "Lock screen notification": {
+    "to": "tag",
+    "tag": "Lock Screen Notification"
+  },
+  "Login/Signup": {
+    "to": "tag",
+    "tag": "Login/Signup"
+  },
+  "Magazine-style": {
+    "to": "style",
+    "tag": "Editorial"
+  },
+  "Management": {
+    "to": "tag",
+    "tag": "Management"
+  },
+  "Management Interface": {
+    "to": "tag",
+    "tag": "Management Interface"
+  },
+  "Map": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map Components": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map Integration": {
+    "to": "tag",
+    "tag": "Map Integration"
+  },
+  "Map Interface": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map UI": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map View": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map integration": {
+    "to": "tag",
+    "tag": "Map Integration"
+  },
+  "Map pin": {
+    "to": "tag",
+    "tag": "Map Pins"
+  },
+  "Map view": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map-Centric Search": {
+    "to": "tag",
+    "tag": "Map-Centric Search"
+  },
+  "Map-based background": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map-centric UI": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map-centric design": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Map-heavy": {
+    "to": "tag",
+    "tag": "Map View"
+  },
+  "Market Data": {
+    "to": "tag",
+    "tag": "Market Data"
+  },
+  "Market Summary Cards": {
+    "to": "tag",
+    "tag": "Market Summary Cards"
+  },
+  "Marketing": {
+    "to": "tag",
+    "tag": "Marketing"
+  },
+  "Marketing Landing Page": {
+    "to": "tag",
+    "tag": "Marketing Landing Page"
+  },
+  "Marketing Tool": {
+    "to": "tag",
+    "tag": "Marketing Tool"
+  },
+  "Marketing/Receipt Templates": {
+    "to": "tag",
+    "tag": "Marketing/Receipt Templates"
+  },
+  "Marketplace": {
+    "to": "tag",
+    "tag": "Marketplace"
+  },
+  "Maroon accents": {
+    "to": "style",
+    "tag": "Red & Pink Accents"
+  },
+  "Maroon color palette": {
+    "to": "style",
+    "tag": "Red & Pink Accents"
+  },
+  "Mascot": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Masonry": {
+    "to": "tag",
+    "tag": "Masonry Layout"
+  },
+  "Masonry Layout": {
+    "to": "tag",
+    "tag": "Masonry Layout"
+  },
+  "Material Design": {
+    "to": "style",
+    "tag": "Material Design"
+  },
+  "Material-style": {
+    "to": "style",
+    "tag": "Material Design"
+  },
+  "Media": {
+    "to": "tag",
+    "tag": "Media"
+  },
+  "Media Player": {
+    "to": "tag",
+    "tag": "Media Player"
+  },
+  "Media carousel": {
+    "to": "tag",
+    "tag": "Carousel"
+  },
+  "Media-centric": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Media-focused": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Media-heavy": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Meeting Management": {
+    "to": "tag",
+    "tag": "Meeting Management"
+  },
+  "Meeting Tools": {
+    "to": "tag",
+    "tag": "Meeting Tools"
+  },
+  "Membership": {
+    "to": "tag",
+    "tag": "Membership"
+  },
+  "Menu Drawer": {
+    "to": "tag",
+    "tag": "Drawer Menu"
+  },
+  "Messaging": {
+    "to": "tag",
+    "tag": "Messaging"
+  },
+  "Messaging interface": {
+    "to": "tag",
+    "tag": "Messaging"
+  },
+  "Messaging-heavy": {
+    "to": "tag",
+    "tag": "Messaging"
+  },
+  "Messaging/Chat UI": {
+    "to": "tag",
+    "tag": "Chat Interface"
+  },
+  "Microblogging": {
+    "to": "tag",
+    "tag": "Microblogging"
+  },
+  "Mini Player": {
+    "to": "tag",
+    "tag": "Mini Player"
+  },
+  "Minimalism": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist Design": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist Forms": {
+    "to": "tag",
+    "tag": "Minimalist Forms"
+  },
+  "Minimalist Header": {
+    "to": "tag",
+    "tag": "Minimalist Header"
+  },
+  "Minimalist Input Forms": {
+    "to": "tag",
+    "tag": "Minimalist Forms"
+  },
+  "Minimalist Interface": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist Layout": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist Navigation": {
+    "to": "tag",
+    "tag": "Minimalist Navigation"
+  },
+  "Minimalist Overlays": {
+    "to": "tag",
+    "tag": "Minimalist Overlays"
+  },
+  "Minimalist Sidebar": {
+    "to": "tag",
+    "tag": "Minimalist Sidebar"
+  },
+  "Minimalist Typography": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist UI": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist layout": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist list": {
+    "to": "tag",
+    "tag": "Minimalist List"
+  },
+  "Minimalist navigation": {
+    "to": "tag",
+    "tag": "Minimalist Navigation"
+  },
+  "Minimalist palette": {
+    "to": "style",
+    "tag": "Muted Palette"
+  },
+  "Minimalist/Modern": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Minimalist/Sleek": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Miscellaneous": {
+    "to": "tag",
+    "tag": "Miscellaneous"
+  },
+  "Mixed Mode": {
+    "to": "style",
+    "tag": "Mixed Light & Dark"
+  },
+  "Mixed content": {
+    "to": "tag",
+    "tag": "Mixed Content"
+  },
+  "Mobile": {
+    "to": "tag",
+    "tag": "Mobile UI"
+  },
+  "Mobile App": {
+    "to": "tag",
+    "tag": "Mobile App"
+  },
+  "Mobile Design": {
+    "to": "tag",
+    "tag": "Mobile UI"
+  },
+  "Mobile Login": {
+    "to": "tag",
+    "tag": "Mobile Login"
+  },
+  "Mobile Mockups": {
+    "to": "tag",
+    "tag": "Mobile Mockups"
+  },
+  "Mobile Optimization": {
+    "to": "tag",
+    "tag": "Mobile Optimization"
+  },
+  "Mobile Screens": {
+    "to": "tag",
+    "tag": "Mobile UI"
+  },
+  "Mobile UI": {
+    "to": "tag",
+    "tag": "Mobile UI"
+  },
+  "Mobile UI Patterns": {
+    "to": "tag",
+    "tag": "Mobile UI Patterns"
+  },
+  "Mobile-First": {
+    "to": "tag",
+    "tag": "Mobile-first"
+  },
+  "Mobile-first": {
+    "to": "tag",
+    "tag": "Mobile-first"
+  },
+  "Mobile-responsive": {
+    "to": "tag",
+    "tag": "Responsive Design"
+  },
+  "Modal": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  },
+  "Modal Dialogs": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  },
+  "Modal Onboarding": {
+    "to": "tag",
+    "tag": "Modal Onboarding"
+  },
+  "Modal Overlay": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  },
+  "Modal Popups": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  },
+  "Modal Sheets": {
+    "to": "tag",
+    "tag": "Modal Sheets"
+  },
+  "Modal windows": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  },
+  "Modal-driven": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  },
+  "Modal-heavy": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  },
+  "Modal/Alert overlays": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  },
+  "Model Playground": {
+    "to": "tag",
+    "tag": "Model Playground"
+  },
+  "Modern": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Modern Card UI": {
+    "to": "tag",
+    "tag": "Card Layout"
+  },
+  "Modern Interface": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Modern Layout": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Modern SaaS": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Modern Typography": {
+    "to": "style",
+    "tag": "Clean Typography"
+  },
+  "Modern UI": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Modular": {
+    "to": "tag",
+    "tag": "Modular"
+  },
+  "Monochrome Palette": {
+    "to": "style",
+    "tag": "Monochrome"
+  },
+  "Multi-column": {
+    "to": "tag",
+    "tag": "Multi-column Layout"
+  },
+  "Multi-column Layout": {
+    "to": "tag",
+    "tag": "Multi-column Layout"
+  },
+  "Multi-column Results": {
+    "to": "tag",
+    "tag": "Multi-column Results"
+  },
+  "Multi-column layout": {
+    "to": "tag",
+    "tag": "Multi-column Layout"
+  },
+  "Multi-pane": {
+    "to": "tag",
+    "tag": "Multi-pane Layout"
+  },
+  "Multi-pane Layout": {
+    "to": "tag",
+    "tag": "Multi-pane Layout"
+  },
+  "Multi-panel": {
+    "to": "tag",
+    "tag": "Multi-pane Layout"
+  },
+  "Multi-step Forms": {
+    "to": "tag",
+    "tag": "Multi-step Forms"
+  },
+  "Multi-step Onboarding": {
+    "to": "tag",
+    "tag": "Multi-step Onboarding"
+  },
+  "Multi-step forms": {
+    "to": "tag",
+    "tag": "Multi-step Forms"
+  },
+  "Multi-step signups": {
+    "to": "tag",
+    "tag": "Multi-step Forms"
+  },
+  "Multimedia": {
+    "to": "tag",
+    "tag": "Multimedia"
+  },
+  "Multimedia/Video Integration": {
+    "to": "tag",
+    "tag": "Multimedia/Video Integration"
+  },
+  "Music": {
+    "to": "tag",
+    "tag": "Music"
+  },
+  "Muted Accents": {
+    "to": "style",
+    "tag": "Muted Palette"
+  },
+  "Native iOS Permissions": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Navigation Bar": {
+    "to": "tag",
+    "tag": "Navigation Bar"
+  },
+  "Navy Palette": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Neon Color Palette": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Neon Green": {
+    "to": "style",
+    "tag": "Green Accents"
+  },
+  "Neon/Bright Accent Colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Nested Page Tree": {
+    "to": "tag",
+    "tag": "Nested Page Tree"
+  },
+  "News": {
+    "to": "tag",
+    "tag": "News"
+  },
+  "News & Reading": {
+    "to": "category",
+    "tag": "News & Reading"
+  },
+  "News Feed": {
+    "to": "tag",
+    "tag": "News Feed"
+  },
+  "News Feed layout": {
+    "to": "tag",
+    "tag": "News Feed"
+  },
+  "News feed": {
+    "to": "tag",
+    "tag": "News Feed"
+  },
+  "News-style Typography": {
+    "to": "style",
+    "tag": "Serif Typography"
+  },
+  "News/Media layout": {
+    "to": "tag",
+    "tag": "News Feed"
+  },
+  "Newsletter": {
+    "to": "tag",
+    "tag": "Newsletter"
+  },
+  "Newspaper-style": {
+    "to": "style",
+    "tag": "Editorial"
+  },
+  "No-code": {
+    "to": "tag",
+    "tag": "No-code"
+  },
+  "No-code Builder": {
+    "to": "tag",
+    "tag": "No-code"
+  },
+  "Node-based Canvas": {
+    "to": "tag",
+    "tag": "Node-based Canvas"
+  },
+  "Node-based UI": {
+    "to": "tag",
+    "tag": "Node-based Canvas"
+  },
+  "Note taking": {
+    "to": "tag",
+    "tag": "Note-taking"
+  },
+  "Note-taking": {
+    "to": "tag",
+    "tag": "Note-taking"
+  },
+  "Note-taking/Document Interface": {
+    "to": "tag",
+    "tag": "Note-taking/Document Interface"
+  },
+  "Notes & Productivity": {
+    "to": "category",
+    "tag": "Notes & Documents"
+  },
+  "Notification Badges": {
+    "to": "tag",
+    "tag": "Notification Badges"
+  },
+  "Notification list": {
+    "to": "tag",
+    "tag": "Notification List"
+  },
+  "Notification modal": {
+    "to": "tag",
+    "tag": "Notification Modal"
+  },
+  "Notification permission": {
+    "to": "tag",
+    "tag": "Notification Permission"
+  },
+  "Onboarding": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "Onboarding Carousel": {
+    "to": "tag",
+    "tag": "Onboarding Carousel"
+  },
+  "Onboarding Flow": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "Onboarding Focused": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "Onboarding Screen": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "Onboarding Screens": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "Onboarding Tour": {
+    "to": "tag",
+    "tag": "Onboarding Tutorial"
+  },
+  "Onboarding Walkthrough": {
+    "to": "tag",
+    "tag": "Onboarding Tutorial"
+  },
+  "Onboarding Wizard": {
+    "to": "tag",
+    "tag": "Onboarding Wizard"
+  },
+  "Onboarding flow": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "Onboarding focus": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "Onboarding illustrations": {
+    "to": "tag",
+    "tag": "Onboarding Illustrations"
+  },
+  "Onboarding/Informational": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "Onboarding/Tutorial": {
+    "to": "tag",
+    "tag": "Onboarding Tutorial"
+  },
+  "Operational": {
+    "to": "tag",
+    "tag": "Operational"
+  },
+  "Opinionated": {
+    "to": "tag",
+    "tag": "Opinionated"
+  },
+  "Orange Accents": {
+    "to": "style",
+    "tag": "Warm Palette"
+  },
+  "Order placement": {
+    "to": "tag",
+    "tag": "Order Placement"
+  },
+  "Organization setup": {
+    "to": "tag",
+    "tag": "Organization Setup"
+  },
+  "Outdoor Aesthetic": {
+    "to": "tag",
+    "tag": "Outdoor Aesthetic"
+  },
+  "Outline-based": {
+    "to": "tag",
+    "tag": "Outline-based"
+  },
+  "PIN Entry": {
+    "to": "tag",
+    "tag": "PIN Entry"
+  },
+  "POS": {
+    "to": "tag",
+    "tag": "POS"
+  },
+  "Paged Onboarding": {
+    "to": "tag",
+    "tag": "Onboarding Carousel"
+  },
+  "Pagination Dots": {
+    "to": "tag",
+    "tag": "Progress Dots"
+  },
+  "Pastel & Bright accent colors": {
+    "to": "style",
+    "tag": "Pastel Palette"
+  },
+  "Pastel Accents": {
+    "to": "style",
+    "tag": "Pastel Palette"
+  },
+  "Pastel Color Palette": {
+    "to": "style",
+    "tag": "Pastel Palette"
+  },
+  "Pastel Colors": {
+    "to": "style",
+    "tag": "Pastel Palette"
+  },
+  "Performance Monitoring": {
+    "to": "tag",
+    "tag": "Performance Monitoring"
+  },
+  "Permission Dialog": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Permission Dialogs": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Permission Modals": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Permission dialog": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Permission modal": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Permissions": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Permissions Dialog": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Permissions Dialogs": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "Personalization": {
+    "to": "tag",
+    "tag": "Personalization"
+  },
+  "Personalization-focused": {
+    "to": "tag",
+    "tag": "Personalization"
+  },
+  "Personalized recommendations": {
+    "to": "tag",
+    "tag": "Personalized Recommendations"
+  },
+  "Phone authentication": {
+    "to": "tag",
+    "tag": "Phone Authentication"
+  },
+  "Photo Grid": {
+    "to": "tag",
+    "tag": "Grid Gallery"
+  },
+  "Pill Buttons": {
+    "to": "tag",
+    "tag": "Pill Buttons"
+  },
+  "Pill Navigation": {
+    "to": "tag",
+    "tag": "Pill Navigation"
+  },
+  "Pin Clustering": {
+    "to": "tag",
+    "tag": "Pin Clustering"
+  },
+  "Pink Accent": {
+    "to": "style",
+    "tag": "Red & Pink Accents"
+  },
+  "Pipeline Analytics": {
+    "to": "tag",
+    "tag": "Pipeline Analytics"
+  },
+  "Playful": {
+    "to": "style",
+    "tag": "Playful"
+  },
+  "Playful 3D Imagery": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Playful Illustration": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Playlist": {
+    "to": "tag",
+    "tag": "Playlist"
+  },
+  "Plugins & Integrations": {
+    "to": "tag",
+    "tag": "Plugins & Integrations"
+  },
+  "Primary Action Button": {
+    "to": "tag",
+    "tag": "Call to Action"
+  },
+  "Process Steppers": {
+    "to": "tag",
+    "tag": "Step-by-step Flow"
+  },
+  "Process-oriented": {
+    "to": "tag",
+    "tag": "Workflow"
+  },
+  "Product Grid": {
+    "to": "tag",
+    "tag": "Product Grid"
+  },
+  "Product Management": {
+    "to": "tag",
+    "tag": "Product Management"
+  },
+  "Product-centric": {
+    "to": "tag",
+    "tag": "Product-focused"
+  },
+  "Product-focused": {
+    "to": "tag",
+    "tag": "Product-focused"
+  },
+  "Productivity": {
+    "to": "tag",
+    "tag": "Productivity"
+  },
+  "Productivity Tool": {
+    "to": "tag",
+    "tag": "Productivity"
+  },
+  "Professional": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Professional Aesthetic": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Professional SaaS": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Professional UI": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Professional photography": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Professional/Corporate": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Professional/Enterprise UI": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Professional/Systematic Layout": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Profile": {
+    "to": "tag",
+    "tag": "Profile"
+  },
+  "Profile management": {
+    "to": "tag",
+    "tag": "Profile Management"
+  },
+  "Profile setup": {
+    "to": "tag",
+    "tag": "Profile Setup"
+  },
+  "Profile view": {
+    "to": "tag",
+    "tag": "Profile"
+  },
+  "Progress Bar": {
+    "to": "tag",
+    "tag": "Progress Indicator"
+  },
+  "Progress Dots": {
+    "to": "tag",
+    "tag": "Progress Dots"
+  },
+  "Progress Indicator": {
+    "to": "tag",
+    "tag": "Progress Indicator"
+  },
+  "Progress Indicators": {
+    "to": "tag",
+    "tag": "Progress Indicator"
+  },
+  "Progress bar": {
+    "to": "tag",
+    "tag": "Progress Indicator"
+  },
+  "Progress tracking": {
+    "to": "tag",
+    "tag": "Progress Tracking"
+  },
+  "Progressive disclosure": {
+    "to": "tag",
+    "tag": "Progressive Disclosure"
+  },
+  "Project Management": {
+    "to": "tag",
+    "tag": "Project Management"
+  },
+  "Project Management UI": {
+    "to": "tag",
+    "tag": "Project Management"
+  },
+  "Promotional Banner": {
+    "to": "tag",
+    "tag": "Promotional Banner"
+  },
+  "Prompt Chaining": {
+    "to": "tag",
+    "tag": "Prompt Chaining"
+  },
+  "Prompt-based": {
+    "to": "tag",
+    "tag": "Prompt-based"
+  },
+  "Prompt-to-App": {
+    "to": "tag",
+    "tag": "Prompt-to-App"
+  },
+  "Property Cards": {
+    "to": "tag",
+    "tag": "Property Cards"
+  },
+  "Publisher Attribution": {
+    "to": "tag",
+    "tag": "Publisher Attribution"
+  },
+  "Publishing": {
+    "to": "tag",
+    "tag": "Publishing"
+  },
+  "Publishing Interface": {
+    "to": "tag",
+    "tag": "Publishing"
+  },
+  "Purple Accents": {
+    "to": "style",
+    "tag": "Purple Accents"
+  },
+  "Purple Branding": {
+    "to": "style",
+    "tag": "Purple Accents"
+  },
+  "Purple Gradient": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Purple Theme": {
+    "to": "style",
+    "tag": "Purple Accents"
+  },
+  "Purple-accents": {
+    "to": "style",
+    "tag": "Purple Accents"
+  },
+  "Purple/Violet Accents": {
+    "to": "style",
+    "tag": "Purple Accents"
+  },
+  "Push notification request": {
+    "to": "tag",
+    "tag": "Notification Permission"
+  },
+  "Q&A": {
+    "to": "tag",
+    "tag": "Q&A"
+  },
+  "Questionnaire layout": {
+    "to": "tag",
+    "tag": "Survey"
+  },
+  "Rating system": {
+    "to": "tag",
+    "tag": "Rating System"
+  },
+  "Readability": {
+    "to": "tag",
+    "tag": "Readability"
+  },
+  "Reader UI": {
+    "to": "tag",
+    "tag": "Reader View"
+  },
+  "Reader View": {
+    "to": "tag",
+    "tag": "Reader View"
+  },
+  "Reading assistant": {
+    "to": "tag",
+    "tag": "Reading Assistant"
+  },
+  "Real-time AI Logs": {
+    "to": "tag",
+    "tag": "Real-time AI Logs"
+  },
+  "Recruiting dashboard": {
+    "to": "tag",
+    "tag": "Recruiting Dashboard"
+  },
+  "Recruiting/Jobs": {
+    "to": "category",
+    "tag": "Jobs & Workforce"
+  },
+  "Red color palette": {
+    "to": "style",
+    "tag": "Red & Pink Accents"
+  },
+  "Reference": {
+    "to": "tag",
+    "tag": "Reference"
+  },
+  "Report": {
+    "to": "tag",
+    "tag": "Reports"
+  },
+  "Report Generation": {
+    "to": "tag",
+    "tag": "Report Generation"
+  },
+  "Reporting": {
+    "to": "tag",
+    "tag": "Reports"
+  },
+  "Reports": {
+    "to": "tag",
+    "tag": "Reports"
+  },
+  "Research": {
+    "to": "tag",
+    "tag": "Research"
+  },
+  "Research Repository": {
+    "to": "tag",
+    "tag": "Research Repository"
+  },
+  "Research Service": {
+    "to": "tag",
+    "tag": "Research Service"
+  },
+  "Research Tool": {
+    "to": "tag",
+    "tag": "Research Tool"
+  },
+  "Research-focused": {
+    "to": "tag",
+    "tag": "Research-focused"
+  },
+  "Reservations": {
+    "to": "tag",
+    "tag": "Reservations"
+  },
+  "Responsive Design": {
+    "to": "tag",
+    "tag": "Responsive Design"
+  },
+  "Responsive Gallery": {
+    "to": "tag",
+    "tag": "Grid Gallery"
+  },
+  "Responsive Grid": {
+    "to": "tag",
+    "tag": "Responsive Grid"
+  },
+  "Restaurant": {
+    "to": "tag",
+    "tag": "Restaurant"
+  },
+  "Restaurant Management": {
+    "to": "tag",
+    "tag": "Restaurant Management"
+  },
+  "Restaurant listing": {
+    "to": "tag",
+    "tag": "Restaurant Listing"
+  },
+  "Retail & Shopping": {
+    "to": "category",
+    "tag": "Shopping & Services"
+  },
+  "Retro": {
+    "to": "style",
+    "tag": "Retro"
+  },
+  "Reviews": {
+    "to": "tag",
+    "tag": "Reviews"
+  },
+  "Ribbon Menus": {
+    "to": "tag",
+    "tag": "Ribbon Menus"
+  },
+  "Rounded Buttons": {
+    "to": "tag",
+    "tag": "Rounded Buttons"
+  },
+  "Rounded Corners": {
+    "to": "style",
+    "tag": "Rounded"
+  },
+  "SF Symbols": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "SaaS": {
+    "to": "tag",
+    "tag": "SaaS"
+  },
+  "SaaS Branding": {
+    "to": "tag",
+    "tag": "SaaS Branding"
+  },
+  "SaaS Dashboard": {
+    "to": "tag",
+    "tag": "SaaS Dashboard"
+  },
+  "SaaS Interface": {
+    "to": "tag",
+    "tag": "SaaS"
+  },
+  "SaaS Productivity": {
+    "to": "tag",
+    "tag": "Productivity"
+  },
+  "SaaS Tool": {
+    "to": "tag",
+    "tag": "SaaS"
+  },
+  "SaaS dashboard": {
+    "to": "tag",
+    "tag": "SaaS Dashboard"
+  },
+  "SaaS interface": {
+    "to": "tag",
+    "tag": "SaaS"
+  },
+  "Sans-serif typography": {
+    "to": "style",
+    "tag": "Clean Typography"
+  },
+  "Schedule Grid": {
+    "to": "tag",
+    "tag": "Schedule Grid"
+  },
+  "Scheduling": {
+    "to": "tag",
+    "tag": "Scheduling"
+  },
+  "Scheduling Widget": {
+    "to": "tag",
+    "tag": "Scheduling Widget"
+  },
+  "Scheduling/Calendar": {
+    "to": "tag",
+    "tag": "Scheduling"
+  },
+  "Scientific/Academic Aesthetic": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Search": {
+    "to": "tag",
+    "tag": "Search"
+  },
+  "Search Bar": {
+    "to": "tag",
+    "tag": "Search Bar"
+  },
+  "Search Bar Integration": {
+    "to": "tag",
+    "tag": "Search Bar"
+  },
+  "Search Engine": {
+    "to": "tag",
+    "tag": "Search Engine"
+  },
+  "Search Interface": {
+    "to": "tag",
+    "tag": "Search Interface"
+  },
+  "Search and filter": {
+    "to": "tag",
+    "tag": "Search and Filter"
+  },
+  "Search bar": {
+    "to": "tag",
+    "tag": "Search Bar"
+  },
+  "Search-Centric": {
+    "to": "tag",
+    "tag": "Search"
+  },
+  "Search-centric": {
+    "to": "tag",
+    "tag": "Search"
+  },
+  "Search-driven": {
+    "to": "tag",
+    "tag": "Search"
+  },
+  "Search-driven UI": {
+    "to": "tag",
+    "tag": "Search"
+  },
+  "Search-focused": {
+    "to": "tag",
+    "tag": "Search"
+  },
+  "Secure login": {
+    "to": "tag",
+    "tag": "Secure Login"
+  },
+  "Segmented Control": {
+    "to": "tag",
+    "tag": "Segmented Control"
+  },
+  "Segmented Controls": {
+    "to": "tag",
+    "tag": "Segmented Control"
+  },
+  "Segmented control": {
+    "to": "tag",
+    "tag": "Segmented Control"
+  },
+  "Serif Display Type": {
+    "to": "style",
+    "tag": "Serif Typography"
+  },
+  "Serif Headings": {
+    "to": "style",
+    "tag": "Serif Typography"
+  },
+  "Serif Typography": {
+    "to": "style",
+    "tag": "Serif Typography"
+  },
+  "Serif fonts": {
+    "to": "style",
+    "tag": "Serif Typography"
+  },
+  "Serif typography": {
+    "to": "style",
+    "tag": "Serif Typography"
+  },
+  "Service Management": {
+    "to": "tag",
+    "tag": "Service Management"
+  },
+  "Settings": {
+    "to": "tag",
+    "tag": "Settings"
+  },
+  "Settings Carousel": {
+    "to": "tag",
+    "tag": "Settings Carousel"
+  },
+  "Setup wizard": {
+    "to": "tag",
+    "tag": "Onboarding Wizard"
+  },
+  "Shift management": {
+    "to": "tag",
+    "tag": "Shift Management"
+  },
+  "Shift scheduling": {
+    "to": "tag",
+    "tag": "Employee Scheduling"
+  },
+  "Side Navigation": {
+    "to": "tag",
+    "tag": "Sidebar Navigation"
+  },
+  "Sidebar": {
+    "to": "tag",
+    "tag": "Sidebar Navigation"
+  },
+  "Sidebar Navigation": {
+    "to": "tag",
+    "tag": "Sidebar Navigation"
+  },
+  "Sidebar Plugin": {
+    "to": "tag",
+    "tag": "Sidebar Plugin"
+  },
+  "Sidebar navigation": {
+    "to": "tag",
+    "tag": "Sidebar Navigation"
+  },
+  "Sidebar-driven": {
+    "to": "tag",
+    "tag": "Sidebar Navigation"
+  },
+  "Sidebar-navigation": {
+    "to": "tag",
+    "tag": "Sidebar Navigation"
+  },
+  "Sign in": {
+    "to": "tag",
+    "tag": "Sign In"
+  },
+  "Sign-up Flow": {
+    "to": "tag",
+    "tag": "Sign-up Flow"
+  },
+  "Simple": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Simple Forms": {
+    "to": "tag",
+    "tag": "Simple Forms"
+  },
+  "Simple Navigation": {
+    "to": "tag",
+    "tag": "Simple Navigation"
+  },
+  "Simple Typography": {
+    "to": "style",
+    "tag": "Clean Typography"
+  },
+  "Simple Workspace": {
+    "to": "tag",
+    "tag": "Workspace"
+  },
+  "Simulation": {
+    "to": "tag",
+    "tag": "Simulation"
+  },
+  "Single Focus": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Skeletal UI": {
+    "to": "tag",
+    "tag": "Skeletal UI"
+  },
+  "Sketching": {
+    "to": "tag",
+    "tag": "Sketching"
+  },
+  "Sleek": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Sleek/Modern": {
+    "to": "style",
+    "tag": "Modern"
+  },
+  "Smart Home & Networking": {
+    "to": "category",
+    "tag": "Utilities & System"
+  },
+  "Smart Summary Card": {
+    "to": "tag",
+    "tag": "Smart Summary Card"
+  },
+  "Social": {
+    "to": "tag",
+    "tag": "Social Media"
+  },
+  "Social & Community": {
+    "to": "category",
+    "tag": "Social & Community"
+  },
+  "Social Feed": {
+    "to": "tag",
+    "tag": "Social Feed"
+  },
+  "Social Integration": {
+    "to": "tag",
+    "tag": "Social Integration"
+  },
+  "Social Login": {
+    "to": "tag",
+    "tag": "Social Login"
+  },
+  "Social Media": {
+    "to": "tag",
+    "tag": "Social Media"
+  },
+  "Social Network": {
+    "to": "category",
+    "tag": "Social & Community"
+  },
+  "Social Networking": {
+    "to": "category",
+    "tag": "Social & Community"
+  },
+  "Social Proof": {
+    "to": "tag",
+    "tag": "Social Proof"
+  },
+  "Social login cards": {
+    "to": "tag",
+    "tag": "Social Login"
+  },
+  "Social networking": {
+    "to": "category",
+    "tag": "Social & Community"
+  },
+  "Solid Color Backgrounds": {
+    "to": "style",
+    "tag": "Flat Design"
+  },
+  "Solid Color Blocks": {
+    "to": "style",
+    "tag": "Flat Design"
+  },
+  "Source Citations": {
+    "to": "tag",
+    "tag": "Source Citations"
+  },
+  "Source Control": {
+    "to": "tag",
+    "tag": "Source Control"
+  },
+  "Sparkline Charts": {
+    "to": "tag",
+    "tag": "Sparkline Charts"
+  },
+  "Speech-to-text": {
+    "to": "tag",
+    "tag": "Speech-to-text"
+  },
+  "Spending tracker": {
+    "to": "tag",
+    "tag": "Spending Tracker"
+  },
+  "Splash screen": {
+    "to": "tag",
+    "tag": "Splash Screen"
+  },
+  "Split-pane Layout": {
+    "to": "tag",
+    "tag": "Split-pane Layout"
+  },
+  "Sporty Aesthetic": {
+    "to": "tag",
+    "tag": "Sporty Aesthetic"
+  },
+  "Spreadsheet-inspired": {
+    "to": "tag",
+    "tag": "Spreadsheet Interface"
+  },
+  "Spreadsheet-like": {
+    "to": "tag",
+    "tag": "Spreadsheet Interface"
+  },
+  "Spreadsheet-tables": {
+    "to": "tag",
+    "tag": "Spreadsheet Interface"
+  },
+  "Staffing": {
+    "to": "category",
+    "tag": "Jobs & Workforce"
+  },
+  "Star Ratings": {
+    "to": "tag",
+    "tag": "Rating System"
+  },
+  "Start Page": {
+    "to": "tag",
+    "tag": "Start Page"
+  },
+  "Stat Cards": {
+    "to": "tag",
+    "tag": "Stat Cards"
+  },
+  "Statistics": {
+    "to": "tag",
+    "tag": "Statistics"
+  },
+  "Status Badges": {
+    "to": "tag",
+    "tag": "Status Badges"
+  },
+  "Status-first Dashboard": {
+    "to": "tag",
+    "tag": "Status-first Dashboard"
+  },
+  "Step-based Navigation": {
+    "to": "tag",
+    "tag": "Step-by-step Flow"
+  },
+  "Step-by-Step": {
+    "to": "tag",
+    "tag": "Step-by-step Flow"
+  },
+  "Step-by-step": {
+    "to": "tag",
+    "tag": "Step-by-step Flow"
+  },
+  "Step-by-step Onboarding": {
+    "to": "tag",
+    "tag": "Multi-step Onboarding"
+  },
+  "Step-by-step Processes": {
+    "to": "tag",
+    "tag": "Step-by-step Flow"
+  },
+  "Stepper": {
+    "to": "tag",
+    "tag": "Step-by-step Flow"
+  },
+  "Stepper Flow": {
+    "to": "tag",
+    "tag": "Step-by-step Flow"
+  },
+  "Sticky Header": {
+    "to": "tag",
+    "tag": "Sticky Header"
+  },
+  "Storytelling": {
+    "to": "tag",
+    "tag": "Storytelling"
+  },
+  "Subscription Modal": {
+    "to": "tag",
+    "tag": "Subscription Paywall"
+  },
+  "Subscription overlay": {
+    "to": "tag",
+    "tag": "Subscription Paywall"
+  },
+  "Subscription paywall": {
+    "to": "tag",
+    "tag": "Subscription Paywall"
+  },
+  "Subscription-focused CTAs": {
+    "to": "tag",
+    "tag": "Subscription-focused CTAs"
+  },
+  "Summarization": {
+    "to": "tag",
+    "tag": "AI Summary"
+  },
+  "Support": {
+    "to": "tag",
+    "tag": "Customer Support"
+  },
+  "Support Dashboard": {
+    "to": "tag",
+    "tag": "Support Dashboard"
+  },
+  "Survey": {
+    "to": "tag",
+    "tag": "Survey"
+  },
+  "Survey/Feedback UI": {
+    "to": "tag",
+    "tag": "Survey"
+  },
+  "System UI": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "Systematic Navigation": {
+    "to": "tag",
+    "tag": "Systematic Navigation"
+  },
+  "Tab Bar": {
+    "to": "tag",
+    "tag": "Tab Bar Navigation"
+  },
+  "Tab Bar Navigation": {
+    "to": "tag",
+    "tag": "Tab Bar Navigation"
+  },
+  "Tab Bar navigation": {
+    "to": "tag",
+    "tag": "Tab Bar Navigation"
+  },
+  "Tab Navigation": {
+    "to": "tag",
+    "tag": "Tabbed Navigation"
+  },
+  "Tab bar": {
+    "to": "tag",
+    "tag": "Tab Bar Navigation"
+  },
+  "Tabbed Navigation": {
+    "to": "tag",
+    "tag": "Tabbed Navigation"
+  },
+  "Table Management": {
+    "to": "tag",
+    "tag": "Table Management"
+  },
+  "Table-based": {
+    "to": "tag",
+    "tag": "Table View"
+  },
+  "Table-centric": {
+    "to": "tag",
+    "tag": "Table View"
+  },
+  "Table-driven": {
+    "to": "tag",
+    "tag": "Table View"
+  },
+  "Tables": {
+    "to": "tag",
+    "tag": "Table View"
+  },
+  "Tabular/Spreadsheet-like": {
+    "to": "tag",
+    "tag": "Spreadsheet Interface"
+  },
+  "Task Lists": {
+    "to": "tag",
+    "tag": "Task List"
+  },
+  "Task Management": {
+    "to": "tag",
+    "tag": "Task Management"
+  },
+  "Task Status List": {
+    "to": "tag",
+    "tag": "Task List"
+  },
+  "Task management": {
+    "to": "tag",
+    "tag": "Task Management"
+  },
+  "Task-oriented": {
+    "to": "tag",
+    "tag": "Task-oriented"
+  },
+  "Teal Accents": {
+    "to": "style",
+    "tag": "Teal Accents"
+  },
+  "Teal color palette": {
+    "to": "style",
+    "tag": "Teal Accents"
+  },
+  "Teal/Blue Accents": {
+    "to": "style",
+    "tag": "Teal Accents"
+  },
+  "Teal/Mint Palette": {
+    "to": "style",
+    "tag": "Teal Accents"
+  },
+  "Team chat": {
+    "to": "tag",
+    "tag": "Team Chat"
+  },
+  "Tech-focused": {
+    "to": "style",
+    "tag": "Technical"
+  },
+  "Technical": {
+    "to": "style",
+    "tag": "Technical"
+  },
+  "Terminal": {
+    "to": "tag",
+    "tag": "Terminal"
+  },
+  "Terminal/Code-editor Aesthetic": {
+    "to": "style",
+    "tag": "Technical"
+  },
+  "Text Overlays": {
+    "to": "tag",
+    "tag": "Text Overlays"
+  },
+  "Text-Heavy": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Text-centric": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Text-focused": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Text-heavy": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Thread-based": {
+    "to": "tag",
+    "tag": "Thread-based"
+  },
+  "Three-column Layout": {
+    "to": "tag",
+    "tag": "Three-column Layout"
+  },
+  "Three-pane Layout": {
+    "to": "tag",
+    "tag": "Three-pane Layout"
+  },
+  "Thumbnail Metadata": {
+    "to": "tag",
+    "tag": "Thumbnail Metadata"
+  },
+  "Ticketing": {
+    "to": "tag",
+    "tag": "Ticketing"
+  },
+  "Ticketing System": {
+    "to": "tag",
+    "tag": "Ticketing"
+  },
+  "Timeline": {
+    "to": "tag",
+    "tag": "Timeline"
+  },
+  "Timeline View": {
+    "to": "tag",
+    "tag": "Timeline"
+  },
+  "Timeline Visualization": {
+    "to": "tag",
+    "tag": "Timeline"
+  },
+  "Timeline view": {
+    "to": "tag",
+    "tag": "Timeline"
+  },
+  "Timesheet": {
+    "to": "tag",
+    "tag": "Timesheet"
+  },
+  "To-Do List": {
+    "to": "tag",
+    "tag": "Task List"
+  },
+  "Toggle Settings": {
+    "to": "tag",
+    "tag": "Toggle Settings"
+  },
+  "Toggle Switches": {
+    "to": "tag",
+    "tag": "Toggle Switches"
+  },
+  "Tool": {
+    "to": "tag",
+    "tag": "Tool"
+  },
+  "Tool-based UI": {
+    "to": "tag",
+    "tag": "Tool-heavy"
+  },
+  "Tool-heavy": {
+    "to": "tag",
+    "tag": "Tool-heavy"
+  },
+  "Tool-heavy Interface": {
+    "to": "tag",
+    "tag": "Tool-heavy"
+  },
+  "Tool-heavy panels": {
+    "to": "tag",
+    "tag": "Tool-heavy"
+  },
+  "Toolbars": {
+    "to": "tag",
+    "tag": "Toolbars"
+  },
+  "Tooltip Coachmark": {
+    "to": "tag",
+    "tag": "Tooltip Coachmark"
+  },
+  "Tooltip-driven": {
+    "to": "tag",
+    "tag": "Tooltip-driven"
+  },
+  "Top Navigation": {
+    "to": "tag",
+    "tag": "Top Navigation"
+  },
+  "Traditional": {
+    "to": "style",
+    "tag": "Editorial"
+  },
+  "Transaction list": {
+    "to": "tag",
+    "tag": "Transaction List"
+  },
+  "Transactional": {
+    "to": "tag",
+    "tag": "Transactional"
+  },
+  "Transactional Email": {
+    "to": "tag",
+    "tag": "Transactional Email"
+  },
+  "Transcription Dashboard": {
+    "to": "tag",
+    "tag": "Transcription Dashboard"
+  },
+  "Transportation": {
+    "to": "tag",
+    "tag": "Transportation"
+  },
+  "Travel": {
+    "to": "tag",
+    "tag": "Travel"
+  },
+  "Trending feed": {
+    "to": "tag",
+    "tag": "Trending Feed"
+  },
+  "Trust-Signals": {
+    "to": "tag",
+    "tag": "Trust-Signals"
+  },
+  "Tutorial Screens": {
+    "to": "tag",
+    "tag": "Onboarding Tutorial"
+  },
+  "Twitter integration": {
+    "to": "tag",
+    "tag": "Twitter Integration"
+  },
+  "Typography": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Typography Focused": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Typography focused": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Typography-Driven": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Typography-Focused": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Typography-driven": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Typography-focused": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "Typography-heavy": {
+    "to": "style",
+    "tag": "Text-led"
+  },
+  "UI Building": {
+    "to": "tag",
+    "tag": "UI Building"
+  },
+  "UX Design": {
+    "to": "tag",
+    "tag": "UX Design"
+  },
+  "Ultra-dark Mode": {
+    "to": "style",
+    "tag": "Dark Mode"
+  },
+  "Ultra-minimalist": {
+    "to": "style",
+    "tag": "Minimalist"
+  },
+  "Unified Workspace": {
+    "to": "tag",
+    "tag": "Unified Workspace"
+  },
+  "User Onboarding": {
+    "to": "tag",
+    "tag": "Onboarding"
+  },
+  "User Testing": {
+    "to": "tag",
+    "tag": "User Testing"
+  },
+  "Utilitarian": {
+    "to": "style",
+    "tag": "Professional"
+  },
+  "Utility": {
+    "to": "tag",
+    "tag": "Utility"
+  },
+  "Utility app": {
+    "to": "tag",
+    "tag": "Utility"
+  },
+  "Utility-based": {
+    "to": "tag",
+    "tag": "Utility"
+  },
+  "Utility-focused": {
+    "to": "tag",
+    "tag": "Utility"
+  },
+  "Vector Illustrations": {
+    "to": "style",
+    "tag": "Illustrated"
+  },
+  "Verification UI": {
+    "to": "tag",
+    "tag": "Verification UI"
+  },
+  "Vertical Feed": {
+    "to": "tag",
+    "tag": "Feed"
+  },
+  "Vertical navigation": {
+    "to": "tag",
+    "tag": "Vertical Navigation"
+  },
+  "Vibrant Accents": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Vibrant Blue": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Vibrant Blue Accents": {
+    "to": "style",
+    "tag": "Blue Accents"
+  },
+  "Vibrant Colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Vibrant Cover Art": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Vibrant Gradient Backgrounds": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Vibrant Gradients": {
+    "to": "style",
+    "tag": "Gradients"
+  },
+  "Vibrant Purple/Blue Primary Colors": {
+    "to": "style",
+    "tag": "Purple Accents"
+  },
+  "Vibrant colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Vibrant teal accents": {
+    "to": "style",
+    "tag": "Teal Accents"
+  },
+  "Video": {
+    "to": "tag",
+    "tag": "Video"
+  },
+  "Video Analysis": {
+    "to": "tag",
+    "tag": "Video Analysis"
+  },
+  "Video Filters": {
+    "to": "tag",
+    "tag": "Video Filters"
+  },
+  "Video Integration": {
+    "to": "tag",
+    "tag": "Video Integration"
+  },
+  "Video Interface": {
+    "to": "tag",
+    "tag": "Video Interface"
+  },
+  "Video Production UI": {
+    "to": "tag",
+    "tag": "Video Production UI"
+  },
+  "Video-centric": {
+    "to": "tag",
+    "tag": "Video"
+  },
+  "Visual Editor": {
+    "to": "tag",
+    "tag": "Visual Editor"
+  },
+  "Visual Workflow Builder": {
+    "to": "tag",
+    "tag": "Workflow Builder"
+  },
+  "Visual-Intensive": {
+    "to": "style",
+    "tag": "Image-heavy"
+  },
+  "Visualization": {
+    "to": "tag",
+    "tag": "Data Visualization"
+  },
+  "Vivid Icon Colors": {
+    "to": "style",
+    "tag": "Colorful"
+  },
+  "Voice Input": {
+    "to": "tag",
+    "tag": "Voice Input"
+  },
+  "Warm Blush Surfaces": {
+    "to": "style",
+    "tag": "Warm Palette"
+  },
+  "Warm Colors": {
+    "to": "style",
+    "tag": "Warm Palette"
+  },
+  "Warm Neutral Palette": {
+    "to": "style",
+    "tag": "Warm Palette"
+  },
+  "Weather Icons": {
+    "to": "tag",
+    "tag": "Weather Icons"
+  },
+  "Weather forecasting": {
+    "to": "tag",
+    "tag": "Weather Forecasting"
+  },
+  "Web-to-Mobile": {
+    "to": "tag",
+    "tag": "Web-to-Mobile"
+  },
+  "Welcome Screen": {
+    "to": "tag",
+    "tag": "Welcome Screen"
+  },
+  "What's New Modal": {
+    "to": "tag",
+    "tag": "What's New Modal"
+  },
+  "Wheel Picker": {
+    "to": "tag",
+    "tag": "Wheel Picker"
+  },
+  "White Background": {
+    "to": "style",
+    "tag": "Light Mode"
+  },
+  "White Space": {
+    "to": "style",
+    "tag": "Clean"
+  },
+  "Whiteboard": {
+    "to": "tag",
+    "tag": "Whiteboard"
+  },
+  "Widgets": {
+    "to": "tag",
+    "tag": "Widgets"
+  },
+  "Wireframing": {
+    "to": "tag",
+    "tag": "Wireframing"
+  },
+  "Work/Task Management": {
+    "to": "tag",
+    "tag": "Task Management"
+  },
+  "Workflow": {
+    "to": "tag",
+    "tag": "Workflow"
+  },
+  "Workflow Automation": {
+    "to": "tag",
+    "tag": "Workflow Automation"
+  },
+  "Workflow Builder": {
+    "to": "tag",
+    "tag": "Workflow Builder"
+  },
+  "Workflow Management": {
+    "to": "tag",
+    "tag": "Workflow Management"
+  },
+  "Workflow builder": {
+    "to": "tag",
+    "tag": "Workflow Builder"
+  },
+  "Workflow-focused": {
+    "to": "tag",
+    "tag": "Workflow"
+  },
+  "Workflow-oriented": {
+    "to": "tag",
+    "tag": "Workflow"
+  },
+  "Workplace communication": {
+    "to": "tag",
+    "tag": "Workplace Communication"
+  },
+  "Workspace": {
+    "to": "tag",
+    "tag": "Workspace"
+  },
+  "Workspace UI": {
+    "to": "tag",
+    "tag": "Workspace"
+  },
+  "Workspace-based": {
+    "to": "tag",
+    "tag": "Workspace"
+  },
+  "Workstation": {
+    "to": "tag",
+    "tag": "Workstation"
+  },
+  "Writing": {
+    "to": "tag",
+    "tag": "Writing"
+  },
+  "Yellow Branding": {
+    "to": "style",
+    "tag": "Warm Palette"
+  },
+  "iOS Design": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "iOS Design Language": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "iOS Design System": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "iOS Integration": {
+    "to": "tag",
+    "tag": "iOS Integration"
+  },
+  "iOS Permissions": {
+    "to": "tag",
+    "tag": "Permission Dialog"
+  },
+  "iOS Standard UI": {
+    "to": "style",
+    "tag": "Apple Native"
+  },
+  "iOS-style native dialogs": {
+    "to": "tag",
+    "tag": "Modal Dialog"
+  }
+}

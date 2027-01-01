@@ -43,7 +43,7 @@ function formatSuggestionBody(applied) {
 
 function formatSummary(report) {
   const lines = [SUMMARY_SENTINEL];
-  lines.push("### Frontmatter validator report");
+  lines.push("### Gallery validator report");
   lines.push("");
   const s = report.summary;
   lines.push(
@@ -53,7 +53,7 @@ function formatSummary(report) {
 
   if (s.errors > 0) {
     lines.push("#### ❌ Unfixable errors");
-    lines.push("These need a human. The rest of the site will still build (the safety-net plugin falls back to minimal frontmatter), but the product will render with empty tags until fixed.");
+    lines.push("These need a human. The sync step leaves an unreadable product untouched, so its new screenshots get no record until this is fixed.");
     lines.push("");
     for (const r of report.results) {
       for (const e of r.errors) {
@@ -65,7 +65,7 @@ function formatSummary(report) {
 
   if (s.warnings > 0) {
     lines.push("#### ⚠️ Warnings");
-    lines.push("These won't block the PR. Taxonomy warnings typically mean a tag is misspelled or a new tag needs adding to `screenshot_tags.csv`.");
+    lines.push("These won't block the PR. Taxonomy warnings typically mean a tag is misspelled or a new tag needs adding to `screenshot_tags.csv`. Unrecorded files are added automatically after merge.");
     lines.push("");
     for (const r of report.results) {
       for (const w of r.warnings) {
