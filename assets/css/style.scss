@@ -337,11 +337,23 @@ section {
     position: relative;
     grid-column: span 4;
 
-    &:hover .shot-info,
-    &:focus-within .shot-info {
+    /* Keyboard focus only: closing the lightbox with a mouse or a finger puts
+       focus back here, and that shouldn't leave the caption over the shot. */
+    &:has(:focus-visible) .shot-info {
         opacity: 1;
         transform: translateY(0);
         pointer-events: auto;
+    }
+
+    /* Only where hovering is real. A tap also triggers :hover, which made the
+       still-invisible link clickable under the finger, so the tap followed it
+       instead of opening the lightbox (which is where touch reads the caption). */
+    @media (hover: hover) {
+        &:hover .shot-info {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
     }
 }
 
@@ -608,7 +620,8 @@ section {
     justify-content: center;
 }
 
-.gg-element:hover .gg-overlay {
+.gg-element:hover .gg-overlay,
+.gg-element:has(:focus-visible) .gg-overlay {
     opacity: 1;
     transform: translateY(0);
 }
