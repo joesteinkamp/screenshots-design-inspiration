@@ -1,7 +1,7 @@
 # Plan: one record per example
 
-Planned by Claude Opus 5.6, executed by Claude Sonnet 5.6. Branch `ai/records`, worktree
-`/Users/jj/.josephs-stuff/projects/screenshots-design-inspiration-records` (**W** below).
+Planned by Claude Opus 5.6, executed by Claude Sonnet 5.6. Branch `ai/records`, in its
+own worktree (**W** below).
 
 ## The ask
 
