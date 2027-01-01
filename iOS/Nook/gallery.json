@@ -1,0 +1,487 @@
+{
+  "name": "Nook",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Text-led"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "hh1be1jf",
+      "file": "IMG_6890.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "00ac429e4d02facd"
+    },
+    {
+      "id": "9mbwhpcz",
+      "file": "IMG_6891.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Hero Image",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f44ff2d788d151fa"
+    },
+    {
+      "id": "4jeth8jr",
+      "file": "IMG_6892.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ba18c8db1ae2432e"
+    },
+    {
+      "id": "exkvtysn",
+      "file": "IMG_6893.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Hero Image",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4923ae4e3a614eb2"
+    },
+    {
+      "id": "jp2wdcya",
+      "file": "IMG_6894.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5a12c1af21c49ff3"
+    },
+    {
+      "id": "pdvc0phb",
+      "file": "IMG_6895.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "58ce776e6c97605e"
+    },
+    {
+      "id": "p5pbt4qv",
+      "file": "IMG_6896.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "12c94e6c04228835"
+    },
+    {
+      "id": "h4eehcbe",
+      "file": "IMG_6897.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "58610534e5ceb68f"
+    },
+    {
+      "id": "90ny7bxw",
+      "file": "IMG_6898.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "db716f98df57283a"
+    },
+    {
+      "id": "gtekfm9d",
+      "file": "IMG_6899.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0984c4f45b1d2bca"
+    },
+    {
+      "id": "nzkfkp8b",
+      "file": "IMG_6900.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Button"
+      ],
+      "hash": "2fa72418b9844979"
+    },
+    {
+      "id": "nap275bf",
+      "file": "IMG_6901.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Coach Marks",
+        "Tab"
+      ],
+      "hash": "036afc83f519a634"
+    },
+    {
+      "id": "3z4awvb2",
+      "file": "IMG_6902.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4b5379caa925af93"
+    },
+    {
+      "id": "b0n9st09",
+      "file": "IMG_6903.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "76d2d1bd1a987d87"
+    },
+    {
+      "id": "08dkjce6",
+      "file": "IMG_6904.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5e7a3abd667ab64a"
+    },
+    {
+      "id": "v1aptcrr",
+      "file": "IMG_6905.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "23b5ea116ec3e3e8"
+    },
+    {
+      "id": "cajsxfye",
+      "file": "IMG_6906.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Icon",
+        "Illustration",
+        "Banner"
+      ],
+      "hash": "808e2f77109c284e"
+    },
+    {
+      "id": "a5zbzezx",
+      "file": "IMG_6907.png",
+      "tags": [
+        "Browse & Discover",
+        "Icon",
+        "Text Field",
+        "Illustration",
+        "Button"
+      ],
+      "hash": "350a2589ecdf9f48"
+    },
+    {
+      "id": "nna65fry",
+      "file": "IMG_6908.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "8a4308829fe7a1a5"
+    },
+    {
+      "id": "de6skrh7",
+      "file": "IMG_6909.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "fb41adf5ec950418"
+    },
+    {
+      "id": "tg1etmtm",
+      "file": "IMG_6910.png",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "72feabb0b0da7f5e"
+    },
+    {
+      "id": "e8tnyt97",
+      "file": "IMG_6911.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Slider",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "f6a3e89144a4a5a7"
+    },
+    {
+      "id": "k7n66f1s",
+      "file": "IMG_6912.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Slider",
+        "Text Field",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "a15865a92cdfd140"
+    },
+    {
+      "id": "5q6k0jbs",
+      "file": "IMG_6913.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "dae13d69af69ec0b"
+    },
+    {
+      "id": "34nf2nmh",
+      "file": "IMG_6914.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Slider"
+      ],
+      "hash": "3b721a9304085303"
+    },
+    {
+      "id": "xz65v7xh",
+      "file": "IMG_6915.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "8babe6777ca87b49"
+    },
+    {
+      "id": "yyt8wj6f",
+      "file": "IMG_6916.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "61016bb062de3a79"
+    },
+    {
+      "id": "37jmr3na",
+      "file": "IMG_6917.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Loading Indicator",
+        "Divider"
+      ],
+      "hash": "b2cd941d5e0e162d"
+    },
+    {
+      "id": "rnv5bzdf",
+      "file": "IMG_6918.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e1b8033af93b52eb"
+    },
+    {
+      "id": "n4r7cjj6",
+      "file": "IMG_6919.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "2a6f6e88e634759c"
+    },
+    {
+      "id": "4qh1h2e9",
+      "file": "IMG_6920.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "688bc79c17b0d836"
+    },
+    {
+      "id": "smaaf779",
+      "file": "IMG_6921.png",
+      "tags": [
+        "Notifications",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "a4bfce2f0d531a9e"
+    },
+    {
+      "id": "20phv652",
+      "file": "IMG_6922.png",
+      "tags": [
+        "Notifications",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "14d959c46687f4ba"
+    },
+    {
+      "id": "yrbqwh5q",
+      "file": "IMG_6923.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "80a290c3b57f3781"
+    },
+    {
+      "id": "tsvx46wy",
+      "file": "IMG_6924.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "0896b4c106c22faf"
+    },
+    {
+      "id": "xsrqpd9r",
+      "file": "IMG_6925.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e85b4784ad9b2d72"
+    },
+    {
+      "id": "9e7r85qf",
+      "file": "IMG_6926.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "bd9d87873e36c8eb"
+    },
+    {
+      "id": "rp1cfvwp",
+      "file": "IMG_6927.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "71d299e1a84fcd99"
+    },
+    {
+      "id": "v0m4r1f3",
+      "file": "IMG_6928.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "047c3f4aaa07af69"
+    }
+  ]
+}

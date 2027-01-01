@@ -1,0 +1,328 @@
+{
+  "name": "Filto",
+  "category": "Design & Creative",
+  "styles": [
+    "Dark Mode",
+    "Image-heavy",
+    "Bold Typography"
+  ],
+  "tags": [
+    "Call to Action",
+    "Video Filters"
+  ],
+  "screenshots": [
+    {
+      "id": "wdzx3sqp",
+      "file": "20191027_030234000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2bd4af3ee6444017"
+    },
+    {
+      "id": "0m4wte94",
+      "file": "20191027_030241000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5787c401066fbfd1"
+    },
+    {
+      "id": "5fbhadhd",
+      "file": "20191027_030248000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Hero Image",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1180b2be95c43977"
+    },
+    {
+      "id": "scnbsy2g",
+      "file": "20191027_030251000_iOS.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3b333f685e2cf5b5"
+    },
+    {
+      "id": "2sr2mtvf",
+      "file": "20191027_030255000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "a5abb7408c46dedd"
+    },
+    {
+      "id": "2kp04nym",
+      "file": "20191027_030258000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "037d25b0d2952f2c"
+    },
+    {
+      "id": "z2z56xqm",
+      "file": "20191027_030305000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Switch",
+        "Link"
+      ],
+      "hash": "df80c922486f44ce"
+    },
+    {
+      "id": "wc546etg",
+      "file": "20191027_030310000_iOS.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "550ddaa35d087f40"
+    },
+    {
+      "id": "vhsyvk0q",
+      "file": "20191027_030317000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "d108121242bf0c8a"
+    },
+    {
+      "id": "436w44dw",
+      "file": "20191027_030321000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Gallery",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0e492a5c356fab91"
+    },
+    {
+      "id": "zm27a4bq",
+      "file": "20191027_030327000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Photo",
+        "Slider",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "0de2327ab855e137"
+    },
+    {
+      "id": "4kxh8rtj",
+      "file": "20191027_030340000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Button",
+        "Slider",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "0c141c6ac6807d1b"
+    },
+    {
+      "id": "6cg3nsrm",
+      "file": "20191027_030347000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Slider",
+        "Progress Indicator",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Animation & Video"
+      ],
+      "hash": "640bb5a3ad3d359b"
+    },
+    {
+      "id": "8v6zd7km",
+      "file": "20191027_030442000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Button",
+        "Slider",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Progress Indicator"
+      ],
+      "hash": "aa3bdc5b50751f20"
+    },
+    {
+      "id": "qvg4wm13",
+      "file": "20191027_030503000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Photo",
+        "Slider",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "57277d00e3381245"
+    },
+    {
+      "id": "6mjcr4kx",
+      "file": "20191027_030510000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Slider",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "f9173dcde2695fb6"
+    },
+    {
+      "id": "rq80x7jh",
+      "file": "20191027_030519000_iOS.png",
+      "tags": [
+        "Video Player",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "4e8f83fb22b2be56"
+    },
+    {
+      "id": "v6r87pjy",
+      "file": "20191027_030536000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "f7d96263b654871f"
+    },
+    {
+      "id": "5tan720r",
+      "file": "20191027_030544000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Photo",
+        "Slider",
+        "Button",
+        "Tile",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "c3bf449007a40edf"
+    },
+    {
+      "id": "918gcqm6",
+      "file": "20191027_030551000_iOS.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Loading Indicator",
+        "Text Field"
+      ],
+      "hash": "1cf3e6271b3f691c"
+    },
+    {
+      "id": "3vs14sf1",
+      "file": "20191027_030617000_iOS.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "2d6a5ede1e80432f"
+    },
+    {
+      "id": "dzjc2jvm",
+      "file": "20191027_030619000_iOS.png",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "7189790cde55c5c6"
+    },
+    {
+      "id": "wa5e9q0e",
+      "file": "20191027_030623000_iOS.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Rating Control"
+      ],
+      "hash": "73d82eb92b907c2f"
+    },
+    {
+      "id": "0cqz8v9g",
+      "file": "20191027_030636000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Gallery",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "70fcc8e803fd7657"
+    },
+    {
+      "id": "j2brw2cd",
+      "file": "20191027_030648000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Carousel",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "b6628cda21108d7e"
+    }
+  ]
+}

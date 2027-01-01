@@ -1,0 +1,155 @@
+{
+  "name": "Pluto AI",
+  "category": "Investing & Markets",
+  "styles": [
+    "Dark Mode",
+    "Modern"
+  ],
+  "tags": [
+    "Card Layout",
+    "Onboarding Wizard",
+    "AI",
+    "Finance"
+  ],
+  "screenshots": [
+    {
+      "id": "01sxdfna",
+      "file": "Screenshot 2024-03-27 at 3.35.11 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "02bb5a37492aba76"
+    },
+    {
+      "id": "tgm6y4fa",
+      "file": "Screenshot 2024-03-27 at 3.35.25 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "c0cc5f85a0059934"
+    },
+    {
+      "id": "86e9e86b",
+      "file": "Screenshot 2024-03-27 at 3.35.50 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Combobox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "4b02d63081cdf141"
+    },
+    {
+      "id": "60jwnm79",
+      "file": "Screenshot 2024-03-27 at 3.35.58 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Search Bar",
+        "Tile",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "62f1f1dda58d78c2"
+    },
+    {
+      "id": "pvza7dds",
+      "file": "Screenshot 2024-03-27 at 3.36.11 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "2e616cc5728f0bcf"
+    },
+    {
+      "id": "7148v9sw",
+      "file": "Screenshot 2024-03-27 at 3.36.16 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "8f2ab51ff772b3cb"
+    },
+    {
+      "id": "7st318f3",
+      "file": "Screenshot 2024-03-27 at 3.36.23 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "9510e6ed87ea2588"
+    },
+    {
+      "id": "51h8zsrf",
+      "file": "Screenshot 2024-03-27 at 3.37.16 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c7459a5fa930b7f8"
+    },
+    {
+      "id": "awp6ajzj",
+      "file": "Screenshot 2024-03-27 at 3.50.39 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Card"
+      ],
+      "hash": "cf48bd920a442fb7"
+    },
+    {
+      "id": "zwfd1exy",
+      "file": "Screenshot 2024-03-27 at 3.50.56 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Dropdown Menu",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "4ffb0c4526e4ea21"
+    },
+    {
+      "id": "2vj8wd1s",
+      "file": "Screenshot 2024-03-27 at 3.56.02 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5e972a99f3a3b2e4"
+    }
+  ]
+}

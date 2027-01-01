@@ -1,0 +1,125 @@
+{
+  "name": "Switchboard",
+  "category": "Social & Community",
+  "styles": [
+    "Clean",
+    "Modern"
+  ],
+  "tags": [
+    "Dashboard",
+    "Collaboration",
+    "Data Visualization",
+    "Activity Stream"
+  ],
+  "screenshots": [
+    {
+      "id": "nmhtvwg0",
+      "file": "activity-directory.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f54ccb4b5f9844fe"
+    },
+    {
+      "id": "kten5g35",
+      "file": "content_dashboard.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e450f3a52aafa023"
+    },
+    {
+      "id": "kp48mak6",
+      "file": "export.png",
+      "tags": [
+        "Dashboard",
+        "Checkbox",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a23752217c430387"
+    },
+    {
+      "id": "5hzzntq8",
+      "file": "member-overview.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Table",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "8ad5e54ec10be7f5"
+    },
+    {
+      "id": "6q200phb",
+      "file": "profile.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "a91a7cb197b4a46c"
+    },
+    {
+      "id": "qj9vf59t",
+      "file": "screenshot-template.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "de44adcee323ebd8"
+    },
+    {
+      "id": "ag45xxmq",
+      "file": "switchboardask.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "8503d3a7194b2b3a"
+    },
+    {
+      "id": "86xvgpyd",
+      "file": "user_dashboard.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Map Pin",
+        "Progress Indicator",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e9d9add0ab120d62"
+    }
+  ]
+}

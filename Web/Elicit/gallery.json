@@ -1,0 +1,81 @@
+{
+  "name": "Elicit",
+  "category": "Research & Search",
+  "styles": [
+    "Information-dense",
+    "Clean Typography"
+  ],
+  "tags": [
+    "AI Research",
+    "Search Interface",
+    "Dashboard"
+  ],
+  "screenshots": [
+    {
+      "id": "htan9t6d",
+      "file": "Screenshot 2024-03-27 at 4.39.11 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d90eabb194039cff"
+    },
+    {
+      "id": "33c686f3",
+      "file": "Screenshot 2024-03-27 at 4.39.56 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "dd80c36103143ff3"
+    },
+    {
+      "id": "qanya2bs",
+      "file": "Screenshot 2024-03-27 at 4.40.46 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Search Bar"
+      ],
+      "hash": "bf88ccd3e835e6f0"
+    },
+    {
+      "id": "yr721wzf",
+      "file": "Screenshot 2024-03-27 at 4.41.08 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "1d209660cece8d1f"
+    },
+    {
+      "id": "znqs9tab",
+      "file": "Screenshot 2024-03-27 at 4.41.34 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "3335f721c5dc71d0"
+    }
+  ]
+}

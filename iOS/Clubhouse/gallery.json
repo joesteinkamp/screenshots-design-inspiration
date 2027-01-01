@@ -1,0 +1,404 @@
+{
+  "name": "Clubhouse",
+  "category": "Social & Community",
+  "styles": [
+    "Minimalist",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Onboarding",
+    "Phone Authentication",
+    "Twitter Integration",
+    "Profile Setup",
+    "Invite-only"
+  ],
+  "screenshots": [
+    {
+      "id": "2e9p267e",
+      "file": "2021-03-10_13-00-51_000.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "a3c5fd39fc42c58d"
+    },
+    {
+      "id": "wkwdcx4t",
+      "file": "2021-03-10_13-00-54_000.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Page Control"
+      ],
+      "hash": "ad6b693daa71930e"
+    },
+    {
+      "id": "5cdrvbje",
+      "file": "2021-03-10_13-01-01_000.png",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "7f345148c2842ba3"
+    },
+    {
+      "id": "xmbpk2fv",
+      "file": "2021-03-10_13-01-08_000.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "65d8828925cdc99d"
+    },
+    {
+      "id": "4gqa8wfa",
+      "file": "2021-03-10_13-01-13_000.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "e335a7fda5cdee81"
+    },
+    {
+      "id": "zfhqkf3q",
+      "file": "2021-03-10_13-01-22_000.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "d41308cc71607480"
+    },
+    {
+      "id": "2e961tes",
+      "file": "2021-03-10_13-01-29_000.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4e5bdd88c6785bb2"
+    },
+    {
+      "id": "8g341v5t",
+      "file": "2021-03-10_13-01-35_000.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b708af177a75f66d"
+    },
+    {
+      "id": "06kh5k6r",
+      "file": "2021-03-10_13-01-47_000.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0437a8bd4c484367"
+    },
+    {
+      "id": "y6cc4yqr",
+      "file": "2021-03-10_13-01-53_000.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "6b74a272dc0562e8"
+    },
+    {
+      "id": "wk5kwg1n",
+      "file": "2021-03-10_13-03-36_000.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "b1f664775ef4675e"
+    },
+    {
+      "id": "4cp29gdx",
+      "file": "2021-03-10_13-03-52_000.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "d3d9bc44aa4c9402"
+    },
+    {
+      "id": "t0gzgcz9",
+      "file": "2021-03-10_13-04-08_000.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "368ecdc1712567e8"
+    },
+    {
+      "id": "91khw9w7",
+      "file": "2021-03-10_13-04-11_000.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "98d9b40fee8a55a4"
+    },
+    {
+      "id": "vv05dq13",
+      "file": "2021-03-10_13-04-14_000.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "a3aff8472cf91250"
+    },
+    {
+      "id": "981dvzjc",
+      "file": "2021-03-10_13-04-38_000.png",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "928f3109da932575"
+    },
+    {
+      "id": "n2p7y0m6",
+      "file": "2021-03-10_13-04-48_000.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ffe3098cf3f9ca72"
+    },
+    {
+      "id": "tekp8e8m",
+      "file": "2021-03-10_13-04-56_000.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a63695730132d3b7"
+    },
+    {
+      "id": "g90zdy00",
+      "file": "2021-03-10_13-05-07_000.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "bd4ae87cc3cdf42f"
+    },
+    {
+      "id": "qz1cgrns",
+      "file": "2021-03-10_13-05-31_000.png",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "591bccd9fc694790"
+    },
+    {
+      "id": "7expgm0z",
+      "file": "2021-03-10_13-06-37_000.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8c268ad4afadcb9b"
+    },
+    {
+      "id": "gpcy6c0p",
+      "file": "2021-03-10_13-06-40_000.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b5d822a87447bd60"
+    },
+    {
+      "id": "rcwfhtq7",
+      "file": "2021-03-10_13-06-45_000.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "24466b7c47546247"
+    },
+    {
+      "id": "vmtzka4c",
+      "file": "2021-03-10_13-06-48_000.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "e89135ca99230bba"
+    },
+    {
+      "id": "4jdctq1h",
+      "file": "2021-03-10_13-42-47_000.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "58efb14892f8addd"
+    },
+    {
+      "id": "2zga1yxt",
+      "file": "2021-03-10_13-42-57_000.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "805b6eaca692038f"
+    },
+    {
+      "id": "3jm6xb4g",
+      "file": "2021-03-10_13-43-13_000.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "87da5fd191681f3f"
+    },
+    {
+      "id": "v9a435jt",
+      "file": "2021-03-10_14-03-33_000.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "7a29fdb4d0cc65e8"
+    },
+    {
+      "id": "esww9wsn",
+      "file": "2021-03-10_14-03-40_000.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "ed0ad11765697349"
+    },
+    {
+      "id": "9fwp1p9d",
+      "file": "2021-03-10_14-03-42_000.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Slider",
+        "Dropdown Menu"
+      ],
+      "hash": "0799099c0e1a3643"
+    },
+    {
+      "id": "p6tw00cq",
+      "file": "2021-03-10_14-03-46_000.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "b8ec39d78d0c6327"
+    },
+    {
+      "id": "tv2g01k3",
+      "file": "2021-03-10_14-03-54_000.png",
+      "tags": [
+        "Settings & Preferences",
+        "Segmented Control",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "69b13d4e2f7da504"
+    }
+  ]
+}

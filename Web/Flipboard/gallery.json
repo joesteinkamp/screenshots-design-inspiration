@@ -1,0 +1,309 @@
+{
+  "name": "Flipboard",
+  "category": "News & Reading",
+  "styles": [
+    "Editorial",
+    "Image-heavy",
+    "Clean",
+    "Modern"
+  ],
+  "tags": [
+    "Grid Layout",
+    "Content Aggregation"
+  ],
+  "screenshots": [
+    {
+      "id": "c7e9nv71",
+      "file": "Screen Shot 2021-05-05 at 10.16.23 AM.png",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Tab"
+      ],
+      "hash": "8900c5bf2d8999b5"
+    },
+    {
+      "id": "52rrkj05",
+      "file": "Screen Shot 2021-05-05 at 10.16.41 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "1cf7cdb696f05c5e"
+    },
+    {
+      "id": "c98crrjw",
+      "file": "Screen Shot 2021-05-05 at 10.17.00 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "7f53b9b814a5ed1f"
+    },
+    {
+      "id": "eqf56at0",
+      "file": "Screen Shot 2021-05-05 at 10.17.04 AM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "c155405ecaf5206a"
+    },
+    {
+      "id": "n6nbqvj6",
+      "file": "Screen Shot 2021-05-05 at 10.17.09 AM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "3fae9ca6ee2f92ae"
+    },
+    {
+      "id": "4xfnf0g4",
+      "file": "Screen Shot 2021-05-05 at 10.18.35 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "69e01a0f0efeb87b"
+    },
+    {
+      "id": "em2mwnxc",
+      "file": "Screen Shot 2021-05-05 at 10.18.39 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Grid List"
+      ],
+      "hash": "a205ea6acb1ade10"
+    },
+    {
+      "id": "qqerzdqy",
+      "file": "Screen Shot 2021-05-05 at 10.18.47 AM.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "16f7c47a43e00afe"
+    },
+    {
+      "id": "v8b6jyea",
+      "file": "Screen Shot 2021-05-05 at 10.19.04 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "27dba45362ba7a42"
+    },
+    {
+      "id": "60ft344c",
+      "file": "Screen Shot 2021-05-05 at 10.19.22 AM.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "e2aaefb434d1afbd"
+    },
+    {
+      "id": "wr93hg0p",
+      "file": "Screen Shot 2021-05-05 at 10.19.29 AM.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "7039fabc4834dfda"
+    },
+    {
+      "id": "92axvapw",
+      "file": "Screen Shot 2021-05-05 at 10.19.38 AM.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Hero Image"
+      ],
+      "hash": "b386ee3e48329e5f"
+    },
+    {
+      "id": "g99myzk6",
+      "file": "Screen Shot 2021-05-05 at 10.19.56 AM.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "91d46223969ebf19"
+    },
+    {
+      "id": "gqd0faey",
+      "file": "Screen Shot 2021-05-05 at 10.20.01 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Dialog"
+      ],
+      "hash": "aca0160c20975f89"
+    },
+    {
+      "id": "52c8r88w",
+      "file": "Screen Shot 2021-05-05 at 10.20.14 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "79be3f13b05c6e00"
+    },
+    {
+      "id": "bsbs12nm",
+      "file": "Screen Shot 2021-05-05 at 10.20.26 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "1f305e108c784d30"
+    },
+    {
+      "id": "t3crjvr1",
+      "file": "Screen Shot 2021-05-05 at 10.20.31 AM.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "812b55361ac8e767"
+    },
+    {
+      "id": "gw1015e9",
+      "file": "Screen Shot 2021-05-05 at 10.20.41 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "782bb1c791092bda"
+    },
+    {
+      "id": "cwcqxkzq",
+      "file": "Screen Shot 2021-05-05 at 10.21.20 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "643f2aa960aeceda"
+    },
+    {
+      "id": "t7davpmg",
+      "file": "Screen Shot 2021-05-05 at 10.21.22 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link",
+        "Tab"
+      ],
+      "hash": "ab6bffff6a48178d"
+    },
+    {
+      "id": "j460dy3m",
+      "file": "Screen Shot 2021-05-05 at 10.21.37 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "a5ddf7e7dd0f913a"
+    },
+    {
+      "id": "5g42zkr3",
+      "file": "Screen Shot 2021-05-05 at 10.21.53 AM.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "aa11a5402957366e"
+    }
+  ]
+}

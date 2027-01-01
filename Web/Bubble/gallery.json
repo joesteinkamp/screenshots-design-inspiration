@@ -1,0 +1,374 @@
+{
+  "name": "Bubble",
+  "category": "Development & No-code",
+  "styles": [
+    "Light Mode",
+    "Professional"
+  ],
+  "tags": [
+    "AI-first",
+    "No-code",
+    "Prompt-to-App",
+    "Visual Editor",
+    "Onboarding",
+    "Forms",
+    "Tool-heavy"
+  ],
+  "screenshots": [
+    {
+      "id": "0kpy9tdw",
+      "file": "Screenshot 2026-08-26 at 8.19.40 AM.png",
+      "tags": [
+        "Home",
+        "Add & Create",
+        "Top Navigation Bar",
+        "Navigation Menu",
+        "Text Field",
+        "Button",
+        "Chip",
+        "Segmented Control",
+        "Hero Image",
+        "Logo",
+        "Link",
+        "Thumbnail"
+      ],
+      "hash": "e436775ae55a8577"
+    },
+    {
+      "id": "prwpxtbh",
+      "file": "Screenshot 2026-08-26 at 8.19.57 AM.png",
+      "tags": [
+        "Signup",
+        "Login",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Link",
+        "Logo",
+        "Icon"
+      ],
+      "hash": "423871747e5ce2e6"
+    },
+    {
+      "id": "m9f9pnqh",
+      "file": "Screenshot 2026-08-26 at 8.20.32 AM.png",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Loading",
+        "Text Field",
+        "Side Navigation",
+        "Loading Indicator",
+        "Icon"
+      ],
+      "hash": "030e657d0f4320cf"
+    },
+    {
+      "id": "jgpbwzy7",
+      "file": "Screenshot 2026-08-26 at 8.20.40 AM.png",
+      "tags": [
+        "Action Option",
+        "Chat Detail",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "256256ec474858a2"
+    },
+    {
+      "id": "jtf9b89m",
+      "file": "Screenshot 2026-08-26 at 8.20.58 AM.png",
+      "tags": [
+        "Action Option",
+        "Select",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "b9375dea1c4bdb4c"
+    },
+    {
+      "id": "7z9b7hv9",
+      "file": "Screenshot 2026-08-26 at 8.21.08 AM.png",
+      "tags": [
+        "Action Option",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "0b4bc2268a8e431b"
+    },
+    {
+      "id": "cgyhf1rz",
+      "file": "Screenshot 2026-08-26 at 8.21.19 AM.png",
+      "tags": [
+        "Action Option",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "0e58f61c475db9fa"
+    },
+    {
+      "id": "rr3gb31h",
+      "file": "Screenshot 2026-08-26 at 8.21.55 AM.png",
+      "tags": [
+        "Action Option",
+        "Progress Indicator",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "5529af036bd94ed3"
+    },
+    {
+      "id": "qytz8e84",
+      "file": "Screenshot 2026-08-26 at 8.22.06 AM.png",
+      "tags": [
+        "Action Option",
+        "Progress Indicator",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "900d63613ba9cdd9"
+    },
+    {
+      "id": "0rnc06z9",
+      "file": "Screenshot 2026-08-26 at 8.23.13 AM.png",
+      "tags": [
+        "Goal & Task",
+        "Chat Detail",
+        "Side Navigation",
+        "Stacked List",
+        "Card",
+        "Tab",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "b56a50b235fc81d9"
+    },
+    {
+      "id": "56c4a8c2",
+      "file": "Screenshot 2026-08-26 at 8.23.25 AM.png",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Button",
+        "Card",
+        "Stacked List",
+        "Side Navigation",
+        "Tab"
+      ],
+      "hash": "9ab1d8f4221fd7b5"
+    },
+    {
+      "id": "6ppvcby0",
+      "file": "Screenshot 2026-08-26 at 8.23.46 AM.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Pricing",
+        "Dialog",
+        "Card",
+        "Button",
+        "Link",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "4532515c4b2caa75"
+    },
+    {
+      "id": "r8025pmn",
+      "file": "Screenshot 2026-08-26 at 8.24.06 AM.png",
+      "tags": [
+        "Feedback",
+        "Dialog",
+        "Chip",
+        "Button",
+        "Link",
+        "Progress Indicator"
+      ],
+      "hash": "4ffdb23ecb011b34"
+    },
+    {
+      "id": "90r1mw91",
+      "file": "Screenshot 2026-08-26 at 8.25.13 AM.png",
+      "tags": [
+        "Loading",
+        "Progress",
+        "Skeleton",
+        "Loading Indicator",
+        "Progress Indicator",
+        "Accordion",
+        "Card",
+        "Status Dot",
+        "Side Navigation"
+      ],
+      "hash": "f225eaa829f232c7"
+    },
+    {
+      "id": "vek5h4ew",
+      "file": "Screenshot 2026-08-26 at 8.41.37 AM.png",
+      "tags": [
+        "Dashboard",
+        "Chat Bot",
+        "Side Navigation",
+        "Top Navigation Bar",
+        "Card",
+        "Select",
+        "Button",
+        "Avatar",
+        "Toolbar",
+        "Banner",
+        "Dark Mode"
+      ],
+      "hash": "e29a64e2888b053f"
+    },
+    {
+      "id": "8ntbngwe",
+      "file": "Screenshot 2026-08-26 at 8.42.32 AM.png",
+      "tags": [
+        "Empty State",
+        "Internal Tool",
+        "Tree",
+        "Side Navigation",
+        "Toolbar",
+        "Button",
+        "Illustration",
+        "Icon"
+      ],
+      "hash": "7ee464118a402c87"
+    },
+    {
+      "id": "fzv50v99",
+      "file": "Screenshot 2026-08-26 at 8.42.41 AM.png",
+      "tags": [
+        "Empty State",
+        "Internal Tool",
+        "Tree",
+        "Side Navigation",
+        "Toolbar",
+        "Button",
+        "Illustration",
+        "Icon"
+      ],
+      "hash": "8629481b22f6ef12"
+    },
+    {
+      "id": "sneafpv7",
+      "file": "Screenshot 2026-08-26 at 8.42.48 AM.png",
+      "tags": [
+        "Internal Tool",
+        "Settings & Preferences",
+        "Table",
+        "Stacked List",
+        "Tab",
+        "Text Field",
+        "Select",
+        "Checkbox",
+        "Search Bar",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "8a3c6e23cb6f990c"
+    },
+    {
+      "id": "72dbms0j",
+      "file": "Screenshot 2026-08-26 at 8.42.53 AM.png",
+      "tags": [
+        "Internal Tool",
+        "Settings & Preferences",
+        "Empty State",
+        "Text Field",
+        "Select",
+        "Checkbox",
+        "Button",
+        "Tab",
+        "Illustration",
+        "Side Navigation"
+      ],
+      "hash": "0a79a11bf2fbfc82"
+    },
+    {
+      "id": "z41cz1x6",
+      "file": "Screenshot 2026-08-26 at 8.42.59 AM.png",
+      "tags": [
+        "Internal Tool",
+        "Settings & Preferences",
+        "Tree",
+        "Accordion",
+        "Select",
+        "Stepper",
+        "Text Field",
+        "Color Picker",
+        "Toolbar",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "5c61823918cf1d7f"
+    },
+    {
+      "id": "0p1ttbf1",
+      "file": "Screenshot 2026-08-26 at 8.43.04 AM.png",
+      "tags": [
+        "Internal Tool",
+        "Settings & Preferences",
+        "Stacked List",
+        "Button",
+        "Link",
+        "Logo",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "9071e320c6cb8683"
+    },
+    {
+      "id": "sr989vx4",
+      "file": "Screenshot 2026-08-26 at 8.43.08 AM.png",
+      "tags": [
+        "Billing",
+        "Subscription & Paywall",
+        "Pricing",
+        "Card",
+        "Button",
+        "Link",
+        "Illustration",
+        "Progress Indicator",
+        "Banner",
+        "Side Navigation"
+      ],
+      "hash": "fa38a61702dc8c62"
+    },
+    {
+      "id": "e7en9gn9",
+      "file": "Screenshot 2026-08-26 at 8.43.12 AM.png",
+      "tags": [
+        "Charts",
+        "Dashboard",
+        "Internal Tool",
+        "Tab",
+        "Select",
+        "Card",
+        "Button",
+        "Link",
+        "Segmented Control",
+        "Icon",
+        "Side Navigation"
+      ],
+      "hash": "6beea3772f1e05a4"
+    }
+  ]
+}

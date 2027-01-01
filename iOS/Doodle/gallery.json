@@ -1,0 +1,660 @@
+{
+  "name": "Doodle",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Blue Accents"
+  ],
+  "tags": [
+    "Social Login",
+    "Empty State",
+    "Floating Action Button",
+    "Skeletal UI"
+  ],
+  "screenshots": [
+    {
+      "id": "x8zrm2wr",
+      "file": "20190609_035334000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "b486210185d0699f"
+    },
+    {
+      "id": "njg62wnh",
+      "file": "20190609_035338000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "6597de9b4ad4c2a4"
+    },
+    {
+      "id": "4k660xy4",
+      "file": "20190609_035349000_iOS.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Loading Indicator"
+      ],
+      "hash": "68f3d75c30dce034"
+    },
+    {
+      "id": "mxke0jpn",
+      "file": "20190609_035354000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "9f82dce660599fd5"
+    },
+    {
+      "id": "8t1kbvet",
+      "file": "20190609_035416000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "9bd431752c7cd354"
+    },
+    {
+      "id": "n56htatz",
+      "file": "20190609_035432000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "9ed4fb54e3e040fe"
+    },
+    {
+      "id": "bv4qx5c0",
+      "file": "20190609_035437000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4e246361d4e5ad19"
+    },
+    {
+      "id": "jgarkjzj",
+      "file": "20190609_035449000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Avatar"
+      ],
+      "hash": "b57f393e83bda3fc"
+    },
+    {
+      "id": "vrk8cfhm",
+      "file": "20190609_035522000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Divider"
+      ],
+      "hash": "f8eddeca55c9321f"
+    },
+    {
+      "id": "n2xfyg0g",
+      "file": "20190609_035529000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "96e1b4a06f54e4f0"
+    },
+    {
+      "id": "fmqxt224",
+      "file": "20190609_035539000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Segmented Control",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "0c297c9b809c83c6"
+    },
+    {
+      "id": "s0b2rm3m",
+      "file": "20190609_035550000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Segmented Control",
+        "Tile",
+        "Text Field"
+      ],
+      "hash": "1336bfec554b66a5"
+    },
+    {
+      "id": "fwd4dkza",
+      "file": "20190609_035608000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "9c096d4a8980fb8b"
+    },
+    {
+      "id": "fhaz0wr0",
+      "file": "20190609_035619000_iOS.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "b38f4dbbf86f99d0"
+    },
+    {
+      "id": "0s69t29d",
+      "file": "20190609_035631000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "722ee9a65a33aea2"
+    },
+    {
+      "id": "5e1epwnh",
+      "file": "20190609_035640000_iOS.png",
+      "tags": [
+        "Confirmation",
+        "Toast",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b58529cf7eefbd4c"
+    },
+    {
+      "id": "9f53r9vs",
+      "file": "20190609_035644000_iOS.png",
+      "tags": [
+        "Invite Teammates",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "11eb3f141402f481"
+    },
+    {
+      "id": "rafk6r2z",
+      "file": "20190609_035652000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Link"
+      ],
+      "hash": "678ab086f258fd8f"
+    },
+    {
+      "id": "d4kbdp0y",
+      "file": "20190609_035703000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "6813fd2550d5177e"
+    },
+    {
+      "id": "dcd5c0wg",
+      "file": "20190609_035733000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "d0455d313d549adb"
+    },
+    {
+      "id": "axwx5aad",
+      "file": "20190609_035736000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "aeca93ee775d3dc9"
+    },
+    {
+      "id": "kdk8y113",
+      "file": "20190609_035747000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Segmented Control"
+      ],
+      "hash": "44457b4ba31ee3c1"
+    },
+    {
+      "id": "gasrdcqf",
+      "file": "20190609_035751000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "8bbcd6e328e6fee0"
+    },
+    {
+      "id": "qy82hajn",
+      "file": "20190609_035804000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "c45c202441df1485"
+    },
+    {
+      "id": "tq9fkgwy",
+      "file": "20190609_035824000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "28ab119f8e312895"
+    },
+    {
+      "id": "p8xm65p3",
+      "file": "20190609_035837000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "7287b0a03a58880f"
+    },
+    {
+      "id": "wn59e2qc",
+      "file": "20190609_035848000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Top Navigation Bar"
+      ],
+      "hash": "39d1a95788d4c2cd"
+    },
+    {
+      "id": "e7dfr4em",
+      "file": "20190609_035905000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "10d12c22eeb25119"
+    },
+    {
+      "id": "xnsdbnt7",
+      "file": "20190609_035909000_iOS.png",
+      "tags": [
+        "Edit",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "9f67fd2becbb50bf"
+    },
+    {
+      "id": "kv2hek5w",
+      "file": "20190609_035916000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "bd6e65f53f42cd9c"
+    },
+    {
+      "id": "qaqgch3a",
+      "file": "20190609_035922000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Segmented Control",
+        "Toast"
+      ],
+      "hash": "44472c8a7c742dfb"
+    },
+    {
+      "id": "kb5bg58m",
+      "file": "20190609_035933000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Segmented Control",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "f405491174b1f098"
+    },
+    {
+      "id": "089tx4vr",
+      "file": "20190609_035940000_iOS.png",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "839b66a122d70164"
+    },
+    {
+      "id": "g13zyv3c",
+      "file": "20190609_035945000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "a69e9d32c7c8ee59"
+    },
+    {
+      "id": "3ay06e3f",
+      "file": "20190609_035950000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Link",
+        "Card",
+        "Avatar"
+      ],
+      "hash": "79b86498a24d236a"
+    },
+    {
+      "id": "2kcx4m2p",
+      "file": "20190609_040013000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d46f18627a81aaa2"
+    },
+    {
+      "id": "tk1zcekk",
+      "file": "20190609_040020000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "bca03d4fe8e52f98"
+    },
+    {
+      "id": "es8ep5wk",
+      "file": "20190609_040026000_iOS.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "362ed4e0124a1dc0"
+    },
+    {
+      "id": "ma2e8y4e",
+      "file": "20190609_040032000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "a2f430b9cda13c5a"
+    },
+    {
+      "id": "frv0dhe2",
+      "file": "20190609_040036000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field"
+      ],
+      "hash": "be846adf7c14e479"
+    },
+    {
+      "id": "2pczg8ma",
+      "file": "20190609_040039000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7cf1800f8f71a4d4"
+    },
+    {
+      "id": "s6k2s3e8",
+      "file": "20190609_040050000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Divider",
+        "Tile"
+      ],
+      "hash": "43317cee42997587"
+    },
+    {
+      "id": "g365yqh2",
+      "file": "20190609_040124000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "2290ef8e0a912958"
+    },
+    {
+      "id": "6eefkqc3",
+      "file": "20190609_040127000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "00f874301b2de0e2"
+    },
+    {
+      "id": "4z8t9e7p",
+      "file": "20190609_040132000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7665c474238db7e7"
+    },
+    {
+      "id": "edhvh5n2",
+      "file": "20190609_040135000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "00fd39306fffad91"
+    },
+    {
+      "id": "zqcsz3j0",
+      "file": "20190609_040143000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "7dfe93a789313521"
+    },
+    {
+      "id": "hax0dbqn",
+      "file": "20190609_040146000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "8c27a39344f91d6a"
+    },
+    {
+      "id": "frq2f842",
+      "file": "20190609_040151000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "601ccfc89027ce55"
+    },
+    {
+      "id": "4688cnz1",
+      "file": "20190609_040200000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "4249bcb84983dcf3"
+    },
+    {
+      "id": "t1qxh8wg",
+      "file": "20190609_040207000_iOS.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "f00c60748e81f054"
+    },
+    {
+      "id": "9qtvd41g",
+      "file": "20190609_040212000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "bbc08736670dcb8b"
+    }
+  ]
+}

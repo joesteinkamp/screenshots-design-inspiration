@@ -1,0 +1,221 @@
+{
+  "name": "Gitlab",
+  "category": "Development & No-code",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "DevOps",
+    "Dashboard",
+    "Sidebar Navigation",
+    "Multi-column Layout",
+    "Management Interface"
+  ],
+  "screenshots": [
+    {
+      "id": "ed22av0m",
+      "file": "screenshot-gitlab.com-2020.04.03-13_10_15.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "8cad1a3ffdd17736"
+    },
+    {
+      "id": "0rd2yfpm",
+      "file": "screenshot-gitlab.com-2020.04.03-13_10_45.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "6412fa8e8760761b"
+    },
+    {
+      "id": "jjbwze79",
+      "file": "screenshot-gitlab.com-2020.04.03-13_11_33.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "de9fc31967ac56d9"
+    },
+    {
+      "id": "erzhh0r6",
+      "file": "screenshot-gitlab.com-2020.04.03-13_11_53.png",
+      "tags": [
+        "Feature Info",
+        "Illustration",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "1db1347050d8029a"
+    },
+    {
+      "id": "a8qrmzzf",
+      "file": "screenshot-gitlab.com-2020.04.03-13_14_07.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table",
+        "Icon"
+      ],
+      "hash": "400eb6d5c47079b8"
+    },
+    {
+      "id": "wc1wa3rm",
+      "file": "screenshot-gitlab.com-2020.04.03-13_14_21.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d4bd431824d1f084"
+    },
+    {
+      "id": "zmbcmqx3",
+      "file": "screenshot-gitlab.com-2020.04.03-13_14_32.png",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "192b5cccc28efa05"
+    },
+    {
+      "id": "4zrvkg3k",
+      "file": "screenshot-gitlab.com-2020.04.03-13_14_42.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "02ab9f1d1d274e95"
+    },
+    {
+      "id": "rb8zdadx",
+      "file": "screenshot-gitlab.com-2020.04.03-13_14_51.png",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "3d27fc3d084cc683"
+    },
+    {
+      "id": "b8v52zzh",
+      "file": "screenshot-gitlab.com-2020.04.03-13_15_13.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "ef30946bb6074e4d"
+    },
+    {
+      "id": "q8vdfrn7",
+      "file": "screenshot-gitlab.com-2020.04.03-13_16_36.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "d225a07c41a21981"
+    },
+    {
+      "id": "6xf1mrs2",
+      "file": "screenshot-gitlab.com-2020.04.03-13_17_17.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "e668b4454a6f5f1c"
+    },
+    {
+      "id": "2ydrqn3g",
+      "file": "screenshot-gitlab.com-2020.04.03-13_17_33.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "53c5807936935cc8"
+    },
+    {
+      "id": "1x9ag9qr",
+      "file": "screenshot-gitlab.com-2020.04.03-13_17_41.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "d5a6a6a4d28e37f2"
+    },
+    {
+      "id": "8pdg2nxn",
+      "file": "screenshot-gitlab.com-2020.04.03-13_17_49.png",
+      "tags": [
+        "Search",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "be2b01f28b66dae0"
+    }
+  ]
+}

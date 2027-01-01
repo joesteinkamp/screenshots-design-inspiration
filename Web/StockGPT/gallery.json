@@ -1,0 +1,41 @@
+{
+  "name": "StockGPT",
+  "category": "Investing & Markets",
+  "styles": [
+    "Minimalist",
+    "Modern"
+  ],
+  "tags": [
+    "Finance",
+    "AI",
+    "Search",
+    "Chat Interface"
+  ],
+  "screenshots": [
+    {
+      "id": "3chkzyjf",
+      "file": "Screenshot 2024-03-27 at 2.50.12 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "4f94ed685b0ef4dd"
+    },
+    {
+      "id": "kv708fbs",
+      "file": "Screenshot 2024-03-27 at 2.50.38 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "102cb3cf4587af0c"
+    }
+  ]
+}

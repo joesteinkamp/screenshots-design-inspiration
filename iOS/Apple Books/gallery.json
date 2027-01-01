@@ -1,0 +1,399 @@
+{
+  "name": "Apple Books",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Glassmorphism",
+    "Apple Native"
+  ],
+  "tags": [
+    "Sticky Header",
+    "Filters",
+    "Grid Layout",
+    "Onboarding Carousel",
+    "Progress Dots",
+    "Card Layout",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "rdzhk7yj",
+      "file": "20180721_025658000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "63fcffb263564a1e"
+    },
+    {
+      "id": "113y9aj0",
+      "file": "20180721_025702000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "f9592c6c88e9dbdc"
+    },
+    {
+      "id": "qvydxfea",
+      "file": "20180721_025704000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "668df64345a73dae"
+    },
+    {
+      "id": "fcmttwtc",
+      "file": "20180721_025708000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6dfba19b94ab4700"
+    },
+    {
+      "id": "v32wvtgg",
+      "file": "20180721_025713000_iOS.png",
+      "tags": [
+        "Notifications",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "14a927dbbb859ca4"
+    },
+    {
+      "id": "s39qagcv",
+      "file": "20180721_025720000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "a3c9d9f2fab76140"
+    },
+    {
+      "id": "87skek2w",
+      "file": "20180721_025728000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "11c0336b35e5ac08"
+    },
+    {
+      "id": "mesdg2en",
+      "file": "20180721_025733000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "0f65b70e636a7b20"
+    },
+    {
+      "id": "7tsa5ggq",
+      "file": "20180721_025741000_iOS.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "4581104265a29d3d"
+    },
+    {
+      "id": "vmzmjt25",
+      "file": "20180721_025749000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1d7f2020d2584787"
+    },
+    {
+      "id": "jmyg8wt2",
+      "file": "20180825_134406000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "15e42a77e14f8356"
+    },
+    {
+      "id": "jkxmxgzt",
+      "file": "20180905_035538000_iOS.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "8132d3989287a326"
+    },
+    {
+      "id": "wmtyjr4d",
+      "file": "IMG_0182.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "3b246ff199e8de87"
+    },
+    {
+      "id": "1ewhbsfq",
+      "file": "IMG_0183.png",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Card",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "87f1c5201dc2c0d1"
+    },
+    {
+      "id": "gmgpxb5b",
+      "file": "IMG_0184.png",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "d5fc55178e3c4b41"
+    },
+    {
+      "id": "0r56dcdg",
+      "file": "IMG_0185.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "e98bd9a64ecae94a"
+    },
+    {
+      "id": "c8g4dk1s",
+      "file": "IMG_0186.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "form_factor": "tablet",
+      "hash": "c46e59dd27050c86"
+    },
+    {
+      "id": "jrhfehf4",
+      "file": "IMG_0187.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "598a6430693ab8f5"
+    },
+    {
+      "id": "zzwq6my2",
+      "file": "IMG_0188.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Rating Control",
+        "Button",
+        "Divider",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "63b65b429df5c514"
+    },
+    {
+      "id": "esm40ac6",
+      "file": "IMG_0189.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "a3cd8493efbb6d32"
+    },
+    {
+      "id": "k92tqkdk",
+      "file": "IMG_0190.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Hero Image"
+      ],
+      "form_factor": "tablet",
+      "hash": "9dfeb91d5fe2b7df"
+    },
+    {
+      "id": "9710c3ba",
+      "file": "IMG_0191.jpg",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "1d2907b0c99d1de7"
+    },
+    {
+      "id": "am87y11z",
+      "file": "IMG_0192.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control"
+      ],
+      "form_factor": "tablet",
+      "hash": "05973a33a11673aa"
+    },
+    {
+      "id": "d1we9y3r",
+      "file": "IMG_0193.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "137a5c8bd7fb805a"
+    },
+    {
+      "id": "zvag8nyr",
+      "file": "IMG_0194.png",
+      "tags": [
+        "Bookmarks & Collections",
+        "Text Field",
+        "Button",
+        "Loading Indicator"
+      ],
+      "form_factor": "tablet",
+      "hash": "68585615e3d0aba4"
+    },
+    {
+      "id": "vm6hfc5r",
+      "file": "IMG_0195.png",
+      "tags": [
+        "Bookmarks & Collections",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "f3fed80d0cf4329f"
+    },
+    {
+      "id": "k0z9h9ba",
+      "file": "IMG_0196.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "0307b0f920d4b17b"
+    },
+    {
+      "id": "4dwd5be5",
+      "file": "IMG_0197.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Slider",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "7a1bc1d9b270080a"
+    },
+    {
+      "id": "rk8gk61m",
+      "file": "IMG_0198.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "6dec1ab4d1a24ae0"
+    }
+  ]
+}

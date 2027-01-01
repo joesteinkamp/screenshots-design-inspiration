@@ -1,0 +1,352 @@
+{
+  "name": "Lemonade",
+  "category": "Personal Finance",
+  "styles": [
+    "Minimalist",
+    "Clean",
+    "Pastel Palette"
+  ],
+  "tags": [
+    "Fintech",
+    "Insurance",
+    "Conversational UI",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "xsdhzd0k",
+      "file": "screenshot-www.lemonade.com-2020.01 (1).png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "2dc36076b755a344"
+    },
+    {
+      "id": "4j9extwn",
+      "file": "screenshot-www.lemonade.com-2020.01 (1-1).png",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2ddfc69fe1e4177c"
+    },
+    {
+      "id": "za0cj8wr",
+      "file": "screenshot-www.lemonade.com-2020.01 (10).png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b26eb4d336a96511"
+    },
+    {
+      "id": "atm22b7x",
+      "file": "screenshot-www.lemonade.com-2020.01 (11).png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1c5f09ea6f61c71e"
+    },
+    {
+      "id": "sv4hs9y4",
+      "file": "screenshot-www.lemonade.com-2020.01 (12).png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0c54c82b1b64af06"
+    },
+    {
+      "id": "jba4djx4",
+      "file": "screenshot-www.lemonade.com-2020.01 (13).png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "763b4dc9ac92c4ab"
+    },
+    {
+      "id": "76hq3m2g",
+      "file": "screenshot-www.lemonade.com-2020.01 (14).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "57016c864d64677d"
+    },
+    {
+      "id": "0wsg6k0b",
+      "file": "screenshot-www.lemonade.com-2020.01 (15).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6554868d8942d5bd"
+    },
+    {
+      "id": "5rfgzfk4",
+      "file": "screenshot-www.lemonade.com-2020.01 (16).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "fddb9306dba3e72e"
+    },
+    {
+      "id": "abszyxmh",
+      "file": "screenshot-www.lemonade.com-2020.01 (17).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fbf0c82de9d9daeb"
+    },
+    {
+      "id": "jjvv5tbn",
+      "file": "screenshot-www.lemonade.com-2020.01 (18).png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6e35eba31b709580"
+    },
+    {
+      "id": "kam7j2a6",
+      "file": "screenshot-www.lemonade.com-2020.01 (19).png",
+      "tags": [
+        "Action Option",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "15c54ccf0efad834"
+    },
+    {
+      "id": "fngtz59e",
+      "file": "screenshot-www.lemonade.com-2020.01 (2).png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "69fc4f6fb161440d"
+    },
+    {
+      "id": "s18yar4y",
+      "file": "screenshot-www.lemonade.com-2020.01 (20).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "53e2caaec645ea65"
+    },
+    {
+      "id": "yn8eg1xr",
+      "file": "screenshot-www.lemonade.com-2020.01 (21).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "bdf63f52bacce8de"
+    },
+    {
+      "id": "141ttvna",
+      "file": "screenshot-www.lemonade.com-2020.01 (22).png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "cf280dba7255b353"
+    },
+    {
+      "id": "68x1gv2d",
+      "file": "screenshot-www.lemonade.com-2020.01 (23).png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "cdeeb95251ac8898"
+    },
+    {
+      "id": "wdt5eyxs",
+      "file": "screenshot-www.lemonade.com-2020.01 (24).png",
+      "tags": [
+        "Loading",
+        "Progress Indicator",
+        "Text Field",
+        "Rating Control"
+      ],
+      "hash": "5cf900edf323063b"
+    },
+    {
+      "id": "spqya4rd",
+      "file": "screenshot-www.lemonade.com-2020.01 (25).png",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "ceafc833cafb6adc"
+    },
+    {
+      "id": "ywactjfw",
+      "file": "screenshot-www.lemonade.com-2020.01 (26).png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "3d7aa193ea922f24"
+    },
+    {
+      "id": "v0nh3yht",
+      "file": "screenshot-www.lemonade.com-2020.01 (27).png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "fbb159746ea1417d"
+    },
+    {
+      "id": "ake7vb4y",
+      "file": "screenshot-www.lemonade.com-2020.01 (2b).png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "6bbfa0b9240acbee"
+    },
+    {
+      "id": "8b8r91d9",
+      "file": "screenshot-www.lemonade.com-2020.01 (3).png",
+      "tags": [
+        "Signup",
+        "Map Pin",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3c05ca8ad4a076d2"
+    },
+    {
+      "id": "3ef14fj4",
+      "file": "screenshot-www.lemonade.com-2020.01 (4).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "34b3001c0be1a2d8"
+    },
+    {
+      "id": "tkrnh9z7",
+      "file": "screenshot-www.lemonade.com-2020.01 (5).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Radio Button",
+        "Text Field"
+      ],
+      "hash": "aa4ec29da3f9862c"
+    },
+    {
+      "id": "w1m81qc4",
+      "file": "screenshot-www.lemonade.com-2020.01 (6).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c46acfa6d8a9cfbd"
+    },
+    {
+      "id": "z64w12np",
+      "file": "screenshot-www.lemonade.com-2020.01 (7).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8b53590f24b31c17"
+    },
+    {
+      "id": "3eaz84gd",
+      "file": "screenshot-www.lemonade.com-2020.01 (8).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "d7695203cfc0da6a"
+    },
+    {
+      "id": "vh2t27vz",
+      "file": "screenshot-www.lemonade.com-2020.01 (9).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "230cd7e2465b107e"
+    }
+  ]
+}

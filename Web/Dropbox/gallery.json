@@ -1,0 +1,340 @@
+{
+  "name": "Dropbox",
+  "category": "Notes & Documents",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "File Management",
+    "Sidebar Navigation",
+    "Modal Onboarding",
+    "Grid & List Views"
+  ],
+  "screenshots": [
+    {
+      "id": "se0rybxt",
+      "file": "Screen Shot 2021-01-27 at 9.52.10 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Search Bar",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "5d4dda2d56cfa55c"
+    },
+    {
+      "id": "hj6pacmm",
+      "file": "Screen Shot 2021-01-27 at 9.53.08 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "5a3420a2429a0f24"
+    },
+    {
+      "id": "7wc8hpf9",
+      "file": "Screen Shot 2021-01-27 at 9.53.11 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Toast"
+      ],
+      "hash": "f78d726b0aec00cb"
+    },
+    {
+      "id": "9fa9cvmk",
+      "file": "Screen Shot 2021-01-27 at 9.53.30 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Tab"
+      ],
+      "hash": "ce239982144d2b78"
+    },
+    {
+      "id": "0j0sr065",
+      "file": "Screen Shot 2021-01-27 at 9.53.58 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "8e264157e30a196c"
+    },
+    {
+      "id": "9wynz05g",
+      "file": "Screen Shot 2021-01-27 at 9.54.01 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8843c42f25e7a651"
+    },
+    {
+      "id": "y6rce5vc",
+      "file": "Screen Shot 2021-01-27 at 9.54.08 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "9aa4cb2c16de32a0"
+    },
+    {
+      "id": "rrcea39g",
+      "file": "Screen Shot 2021-01-27 at 9.54.23 PM.png",
+      "tags": [
+        "Dashboard",
+        "Banner",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "587d64a8e8d98a8e"
+    },
+    {
+      "id": "f6yzhsvj",
+      "file": "Screen Shot 2021-01-27 at 9.54.44 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Toast"
+      ],
+      "hash": "35fe7125a09df8dc"
+    },
+    {
+      "id": "yzs7xt28",
+      "file": "Screen Shot 2021-01-27 at 9.54.52 PM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "459eb69c68cff535"
+    },
+    {
+      "id": "3nfheb11",
+      "file": "Screen Shot 2021-01-27 at 9.54.59 PM.png",
+      "tags": [
+        "Emails & Messages",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "69ff3b13b75324a9"
+    },
+    {
+      "id": "3nws32kz",
+      "file": "Screen Shot 2021-01-27 at 9.55.03 PM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "7dd9fa350b6ef2f9"
+    },
+    {
+      "id": "616t7xye",
+      "file": "Screen Shot 2021-01-27 at 9.55.56 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Page Control",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "52db01d36810d2f7"
+    },
+    {
+      "id": "eqnfmkwg",
+      "file": "Screen Shot 2021-01-27 at 9.56.11 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "a2a8e9b4cfe9fa9d"
+    },
+    {
+      "id": "hjq21kcs",
+      "file": "Screen Shot 2021-01-27 at 9.56.14 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "5570ea0d360724e3"
+    },
+    {
+      "id": "1jfhsgew",
+      "file": "Screen Shot 2021-01-27 at 9.56.20 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Button",
+        "Link",
+        "Avatar"
+      ],
+      "hash": "ab1a9730b7c05bdf"
+    },
+    {
+      "id": "2yx9qhsw",
+      "file": "Screen Shot 2021-01-27 at 9.56.26 PM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Slider",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "76f53da7558c8c0f"
+    },
+    {
+      "id": "nk8ntzg2",
+      "file": "Screen Shot 2021-01-27 at 9.56.39 PM.png",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "d927c4a42d4f2498"
+    },
+    {
+      "id": "bqg9v1tv",
+      "file": "Screen Shot 2021-01-27 at 9.56.44 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "a9fb844f6c4f828e"
+    },
+    {
+      "id": "h2n6qhgb",
+      "file": "Screen Shot 2021-01-27 at 9.56.56 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "ab039b920eacce2e"
+    },
+    {
+      "id": "jsspnfj0",
+      "file": "Screen Shot 2021-01-27 at 9.57.00 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "87bbe8eb699acf50"
+    },
+    {
+      "id": "znvg24n0",
+      "file": "Screen Shot 2021-01-27 at 9.57.11 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Page Control",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d505f32f51f0cbcf"
+    },
+    {
+      "id": "w9mgqe5r",
+      "file": "Screen Shot 2021-01-27 at 9.58.42 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "File Upload",
+        "Search Bar",
+        "Table",
+        "Toast"
+      ],
+      "hash": "544cdee29400e0a2"
+    },
+    {
+      "id": "9vebd4cb",
+      "file": "Screen Shot 2021-01-27 at 9.58.45 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "333e61374934add3"
+    }
+  ]
+}

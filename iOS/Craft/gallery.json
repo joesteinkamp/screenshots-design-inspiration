@@ -1,0 +1,535 @@
+{
+  "name": "Craft",
+  "category": "Notes & Documents",
+  "styles": [
+    "Dark Mode",
+    "Text-led",
+    "Minimalist"
+  ],
+  "tags": [
+    "Onboarding",
+    "Email Verification",
+    "Apple Sign-in",
+    "Document Editor",
+    "Note-taking"
+  ],
+  "screenshots": [
+    {
+      "id": "ffs4n1py",
+      "file": "IMG_1764.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "52f4fa3d65ba793d"
+    },
+    {
+      "id": "5w82gb4b",
+      "file": "IMG_1765.PNG",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Link",
+        "Keyboard Key"
+      ],
+      "hash": "f8498cf5290846b9"
+    },
+    {
+      "id": "qg7yvz2f",
+      "file": "IMG_1766.PNG",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Toast"
+      ],
+      "hash": "e03f8f487f169a2d"
+    },
+    {
+      "id": "3t7t89kd",
+      "file": "IMG_1767.PNG",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "745a306975c65635"
+    },
+    {
+      "id": "gxpzs1ej",
+      "file": "IMG_1768.PNG",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "7f6dc411d4873cc2"
+    },
+    {
+      "id": "ag7sg41w",
+      "file": "IMG_1769.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a78e0a9bfec4d95c"
+    },
+    {
+      "id": "1aefsap6",
+      "file": "IMG_1770.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "38209864f8ed6889"
+    },
+    {
+      "id": "qwcrbkfg",
+      "file": "IMG_1771.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "19f3097945d85dfa"
+    },
+    {
+      "id": "rmdfxbza",
+      "file": "IMG_1772.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "572f90d0cf5c73b6"
+    },
+    {
+      "id": "t16qpt77",
+      "file": "IMG_1773.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ad2d4743b9ac1b2d"
+    },
+    {
+      "id": "4yz8504z",
+      "file": "IMG_1774.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "56adf0061c16f81d"
+    },
+    {
+      "id": "7hcptxb8",
+      "file": "IMG_1775.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Color Picker",
+        "Icon"
+      ],
+      "hash": "17a2d0e9d85b5ea8"
+    },
+    {
+      "id": "wfpzwara",
+      "file": "IMG_1776.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Color Picker"
+      ],
+      "hash": "5425e42fe109fbda"
+    },
+    {
+      "id": "ka5nsk0w",
+      "file": "IMG_1777.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8fb911e78cd26ea6"
+    },
+    {
+      "id": "1wg0jnsh",
+      "file": "IMG_1778.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "68e1289315851d81"
+    },
+    {
+      "id": "z2qc56cr",
+      "file": "IMG_1779.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "02cb0bfcfbb911ab"
+    },
+    {
+      "id": "e2m13wt3",
+      "file": "IMG_1780.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "7e99a8d41bf1e1cf"
+    },
+    {
+      "id": "sg85a34f",
+      "file": "IMG_1781.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Link",
+        "Card",
+        "Icon"
+      ],
+      "hash": "c5f6d09de23ebb33"
+    },
+    {
+      "id": "snjb6vrx",
+      "file": "IMG_1782.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "e2c6bdb22aabfdfb"
+    },
+    {
+      "id": "kb3mw21h",
+      "file": "IMG_1783.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "8aab81d949e0e246"
+    },
+    {
+      "id": "q81jdfpb",
+      "file": "IMG_1784.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "5343e0383abbe91b"
+    },
+    {
+      "id": "ytp1xgjt",
+      "file": "IMG_1785.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "2cfb6060994fd9f5"
+    },
+    {
+      "id": "v1keh97j",
+      "file": "IMG_1786.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Search Bar",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "68091df3967ed094"
+    },
+    {
+      "id": "x4qd6ga4",
+      "file": "IMG_1787.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Tile"
+      ],
+      "hash": "5eda671e8df5fe36"
+    },
+    {
+      "id": "ww63tmfn",
+      "file": "IMG_1788.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Toast"
+      ],
+      "hash": "818e8deb0575b4a9"
+    },
+    {
+      "id": "sqv0f3a8",
+      "file": "IMG_1789.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "c3e67f75cc13a842"
+    },
+    {
+      "id": "85e70581",
+      "file": "IMG_1790.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "baf6976aa85b2717"
+    },
+    {
+      "id": "0qt2v6p4",
+      "file": "IMG_1791.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Keyboard Key"
+      ],
+      "hash": "95e60a1786b0cd44"
+    },
+    {
+      "id": "jx7qpbgs",
+      "file": "IMG_1792.PNG",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button",
+        "Link",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "7e9c24ef1091ae62"
+    },
+    {
+      "id": "jwvft62z",
+      "file": "IMG_1793.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Floating Action Button",
+        "Icon"
+      ],
+      "hash": "863f1532e69be12a"
+    },
+    {
+      "id": "jddvgyxb",
+      "file": "IMG_1794.PNG",
+      "tags": [
+        "Edit",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Top Navigation Bar"
+      ],
+      "hash": "6f7104b4ebfa623b"
+    },
+    {
+      "id": "ch66h1wq",
+      "file": "IMG_1795.PNG",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "6a063a250dffe054"
+    },
+    {
+      "id": "bmrmb29r",
+      "file": "IMG_1796.PNG",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "de9495e2d5a7c7ee"
+    },
+    {
+      "id": "jg5p69nz",
+      "file": "IMG_1797.PNG",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "60bf574ef114365d"
+    },
+    {
+      "id": "cnmfq1cy",
+      "file": "IMG_1798.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "ce0374489404d65a"
+    },
+    {
+      "id": "7bqqj6tq",
+      "file": "IMG_1799.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "9fcdd9c7d01b6ef8"
+    },
+    {
+      "id": "n6jctczc",
+      "file": "IMG_1800.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "4687d2aa49573d9c"
+    },
+    {
+      "id": "gpq866sy",
+      "file": "IMG_1801.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "859d360abe8c4e2b"
+    },
+    {
+      "id": "m18jhkb4",
+      "file": "IMG_1802.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Accordion"
+      ],
+      "hash": "55cd8348ea49c799"
+    },
+    {
+      "id": "atwjs14v",
+      "file": "IMG_1803.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Icon",
+        "Button"
+      ],
+      "hash": "6adad3b96f436d1d"
+    },
+    {
+      "id": "8s70xqgz",
+      "file": "IMG_1804.PNG",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "8c40ea9fff7e61ce"
+    },
+    {
+      "id": "cjev0r80",
+      "file": "IMG_1805.PNG",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7706f384a724913d"
+    },
+    {
+      "id": "schc018f",
+      "file": "IMG_1806.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field"
+      ],
+      "hash": "192055844f3aa464"
+    },
+    {
+      "id": "y38vcp9r",
+      "file": "IMG_1807.PNG",
+      "tags": [
+        "Note Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "7e994d51cf56f72c"
+    }
+  ]
+}

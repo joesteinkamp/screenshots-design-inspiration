@@ -1,0 +1,57 @@
+{
+  "name": "Sentieo",
+  "category": "Investing & Markets",
+  "styles": [
+    "Light Mode",
+    "Information-dense"
+  ],
+  "tags": [
+    "Analytics",
+    "Table View",
+    "Charts",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "sv7av01b",
+      "file": "pasted image 0 (1).png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "1b2dc2e651d3f442"
+    },
+    {
+      "id": "52zegzjm",
+      "file": "pasted image 0 (2).png",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "2977138b4f08c0ce"
+    },
+    {
+      "id": "t4es4svf",
+      "file": "pasted image 0.png",
+      "tags": [
+        "Browse & Discover",
+        "Tab",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Button"
+      ],
+      "hash": "8d9f0295866369b9"
+    }
+  ]
+}

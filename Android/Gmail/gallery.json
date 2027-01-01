@@ -1,0 +1,211 @@
+{
+  "name": "Gmail",
+  "category": "Communication",
+  "styles": [
+    "Material Design",
+    "Warm Palette"
+  ],
+  "tags": [
+    "Email Client",
+    "Inbox List",
+    "Smart Summary Card",
+    "Compose Button"
+  ],
+  "screenshots": [
+    {
+      "id": "zjqe32cn",
+      "file": "Screenshot_20260730-174117.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4fb1f6c981378120"
+    },
+    {
+      "id": "nrxsvbx0",
+      "file": "Screenshot_20260730-174125.png",
+      "tags": [
+        "Emails & Messages",
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Keyboard Key"
+      ],
+      "hash": "f6312e3462a3f25f"
+    },
+    {
+      "id": "tkhpcde2",
+      "file": "Screenshot_20260730-174129.png",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Keyboard Key",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "88cdcd1903308fdb"
+    },
+    {
+      "id": "1c0vj1g5",
+      "file": "Screenshot_20260730-174136.png",
+      "tags": [
+        "Invite & Refer Friends",
+        "Action Option",
+        "Button"
+      ],
+      "hash": "df6722776f4971b0"
+    },
+    {
+      "id": "7ge8z2zn",
+      "file": "Screenshot_20260730-194601.png",
+      "tags": [
+        "Emails & Messages",
+        "Home",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "974d6e6be87e424c"
+    },
+    {
+      "id": "f3d6wqsv",
+      "file": "Screenshot_20260730-194608.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "73a9dac90d85b848"
+    },
+    {
+      "id": "8b3s3vcy",
+      "file": "Screenshot_20260730-194613.png",
+      "tags": [
+        "Emails & Messages",
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b496e3d3374c91e4"
+    },
+    {
+      "id": "2be0961w",
+      "file": "Screenshot_20260730-194630.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "e5e09cc6cd9408be"
+    },
+    {
+      "id": "nmhqtn7q",
+      "file": "Screenshot_20260730-194637.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "82cdd0bbc3bdc528"
+    },
+    {
+      "id": "e7bjr0vv",
+      "file": "Screenshot_20260803-071722.png",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "foldable",
+      "hash": "dacad6d3500de65f"
+    },
+    {
+      "id": "vsh2ta7v",
+      "file": "Screenshot_20260803-071747.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Thumbnail",
+        "Text Field",
+        "Card",
+        "Tab"
+      ],
+      "form_factor": "foldable",
+      "hash": "bb6777b072ff965f"
+    },
+    {
+      "id": "j3ey8yd5",
+      "file": "Screenshot_20260803-071802.png",
+      "tags": [
+        "Emails & Messages",
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Keyboard Key",
+        "Tab",
+        "Page Control"
+      ],
+      "form_factor": "foldable",
+      "hash": "d982aee4563e81db"
+    },
+    {
+      "id": "qnr9v5bj",
+      "file": "Screenshot_20260803-071818.png",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Tab",
+        "Page Control",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "13d5ee4a2d79ba8a"
+    },
+    {
+      "id": "8y8nhned",
+      "file": "Screenshot_20260803-071916.png",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Tile",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "0de5813aa04abe58"
+    },
+    {
+      "id": "9xjqnvq9",
+      "file": "Screenshot_20260803-071936.png",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Card",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "be0ccaaea3f64264"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Hologo",
+  "category": "Learning & Education",
+  "styles": [
+    "Minimalist",
+    "Gradients",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "sv1k2d6z",
+      "file": "20180511_233041000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ec2f138d54e6c0d2"
+    },
+    {
+      "id": "4dcsy0r7",
+      "file": "20180511_233045000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Loading Indicator",
+        "Avatar"
+      ],
+      "hash": "907c403e4f532fc3"
+    },
+    {
+      "id": "x5kq6bfx",
+      "file": "20180511_233114000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "8201813ade8937fc"
+    },
+    {
+      "id": "x27vzz9q",
+      "file": "20180511_233125000_iOS.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Card",
+        "Segmented Control"
+      ],
+      "hash": "09910475e952d3d3"
+    },
+    {
+      "id": "eabkgvtw",
+      "file": "20180511_233142000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "20011605d78b1485"
+    }
+  ]
+}

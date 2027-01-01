@@ -1,0 +1,280 @@
+{
+  "name": "Clarity Money",
+  "category": "Personal Finance",
+  "styles": [
+    "Illustrated",
+    "Teal Accents"
+  ],
+  "tags": [
+    "Onboarding",
+    "Financial Dashboard",
+    "Spending Tracker",
+    "Transaction List",
+    "Budgeting",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "7wj5xfk1",
+      "file": "20180318_220935000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b438b3ace5368d72"
+    },
+    {
+      "id": "2743td1s",
+      "file": "20180318_220937000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2a345616c0fd426f"
+    },
+    {
+      "id": "qv47khht",
+      "file": "20180318_220939000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "049b19ff6ea34818"
+    },
+    {
+      "id": "59a4yhvh",
+      "file": "20180318_221009000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "082e9f68bf2cf29d"
+    },
+    {
+      "id": "4fj6bfwf",
+      "file": "20180318_221015000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "ad9a59e90f1e8b8c"
+    },
+    {
+      "id": "p05g6815",
+      "file": "20180318_221020000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "87943e5096d3df0a"
+    },
+    {
+      "id": "ds7kqpx6",
+      "file": "20180318_221027000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "5ee419dd98bbbdd0"
+    },
+    {
+      "id": "qn7jxtxm",
+      "file": "20180318_221033000_iOS.png",
+      "tags": [
+        "Billing",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "0b140b3f4cd5e484"
+    },
+    {
+      "id": "mn9zkpvs",
+      "file": "20180318_221037000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "f860e51c8de0bd82"
+    },
+    {
+      "id": "ey2kgxwx",
+      "file": "20180318_221047000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "58a4413aef735ae4"
+    },
+    {
+      "id": "5403kd1b",
+      "file": "20180318_221100000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "88c16752ce7c6ed7"
+    },
+    {
+      "id": "dbjene3j",
+      "file": "20180318_221120000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "c52b437bd698b1ac"
+    },
+    {
+      "id": "fbt8g3d4",
+      "file": "20180318_221124000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "defb9e32ef065cfb"
+    },
+    {
+      "id": "3x10q9t0",
+      "file": "20180318_221134000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "98ee38f0f476994c"
+    },
+    {
+      "id": "st0k2j64",
+      "file": "20180318_221143000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "aa2edf38e8424809"
+    },
+    {
+      "id": "gxw0hjpn",
+      "file": "20180318_221146000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "1ef96c8a3a8062e4"
+    },
+    {
+      "id": "3srr6zqx",
+      "file": "20180318_221147000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "681ef46dda03aad6"
+    },
+    {
+      "id": "8gxa4b3m",
+      "file": "20180318_221150000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f28ac975957ae214"
+    },
+    {
+      "id": "gjq2b90j",
+      "file": "20180318_221234000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Tile",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "fe3dbefd652d8c08"
+    },
+    {
+      "id": "h6yed78s",
+      "file": "20180318_221237000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "d342370fb3e49e3a"
+    },
+    {
+      "id": "dcgt5b71",
+      "file": "20180318_221251000_iOS.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "697c4bfd43e41507"
+    },
+    {
+      "id": "y55xj2q9",
+      "file": "20180318_221607000_iOS.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3826032be0a0a98a"
+    }
+  ]
+}

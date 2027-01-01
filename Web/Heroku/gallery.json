@@ -1,0 +1,87 @@
+{
+  "name": "Heroku",
+  "category": "Development & No-code",
+  "styles": [
+    "Clean",
+    "Minimalist",
+    "Purple Accents"
+  ],
+  "tags": [
+    "Dashboard",
+    "Developer-focused",
+    "Modal Dialog"
+  ],
+  "screenshots": [
+    {
+      "id": "w0wrgrc1",
+      "file": "Screen Shot 2021-09-23 at 9.19.13 AM.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Switch",
+        "Link"
+      ],
+      "hash": "821fc5b6c0f9eb92"
+    },
+    {
+      "id": "mqvt3h14",
+      "file": "Screen Shot 2021-09-23 at 9.19.19 AM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner"
+      ],
+      "hash": "73a3009144d8ef32"
+    },
+    {
+      "id": "5w124692",
+      "file": "Screen Shot 2021-09-23 at 9.19.28 AM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "e96a65d578fa4547"
+    },
+    {
+      "id": "7x7h3q5a",
+      "file": "Screen Shot 2021-09-23 at 9.19.38 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "14d9adc138ec7d23"
+    },
+    {
+      "id": "hyegdexm",
+      "file": "Screen Shot 2021-09-23 at 9.19.47 AM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "838cfb071b8bec92"
+    },
+    {
+      "id": "w6srj65p",
+      "file": "screencapture-dashboard-heroku-apps-sg-jira-comments-settings-2019-05-02-11_31_04.png",
+      "tags": [
+        "Delete",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1fee336abfa28091"
+    }
+  ]
+}

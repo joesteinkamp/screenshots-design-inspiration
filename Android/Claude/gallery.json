@@ -1,0 +1,356 @@
+{
+  "name": "Claude",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Warm Palette",
+    "Serif Typography"
+  ],
+  "tags": [
+    "AI Assistant",
+    "Conversation List",
+    "Settings Carousel",
+    "Floating Action Button"
+  ],
+  "screenshots": [
+    {
+      "id": "twbwqfb8",
+      "file": "Screenshot_20260730-174334.png",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9c6f1668adcf5e2f"
+    },
+    {
+      "id": "qtfd1ef7",
+      "file": "Screenshot_20260730-174405.png",
+      "tags": [
+        "Home",
+        "Account Setup",
+        "Guided Tour & Tutorial",
+        "Button",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "967a57175bb79af6"
+    },
+    {
+      "id": "j9kk0rs1",
+      "file": "Screenshot_20260730-174419.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Drawer"
+      ],
+      "hash": "edd8b90872bd6754"
+    },
+    {
+      "id": "2mj05jsx",
+      "file": "Screenshot_20260730-180455.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Progress Indicator",
+        "Button",
+        "Text Field",
+        "Status Dot"
+      ],
+      "hash": "01a4ac01c7e4da44"
+    },
+    {
+      "id": "7swbeby9",
+      "file": "Screenshot_20260730-180503.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "9bd77fe5af86778c"
+    },
+    {
+      "id": "jcnmewzz",
+      "file": "Screenshot_20260730-180521.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "80d1c573da148b61"
+    },
+    {
+      "id": "q2yhh6g1",
+      "file": "Screenshot_20260730-180546.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Tab",
+        "Page Control",
+        "Drawer"
+      ],
+      "hash": "d27e5674fa6a5806"
+    },
+    {
+      "id": "e4h3tspk",
+      "file": "Screenshot_20260730-180603.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c9983ae5f6eb25e3"
+    },
+    {
+      "id": "4jsre4n8",
+      "file": "Screenshot_20260730-180621.png",
+      "tags": [
+        "Home",
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "c68156e2be5d5633"
+    },
+    {
+      "id": "ex40e072",
+      "file": "Screenshot_20260730-180657.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Switch",
+        "Text Field",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "d855fd504443b91b"
+    },
+    {
+      "id": "rcvkw5j9",
+      "file": "Screenshot_20260730-180705.png",
+      "tags": [
+        "Account Setup",
+        "My Account & Profile",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Rating Control",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "f792a5d7d862f67b"
+    },
+    {
+      "id": "ankvwx2b",
+      "file": "Screenshot_20260730-180725.png",
+      "tags": [
+        "Account Setup",
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "664fc0b217f82eb6"
+    },
+    {
+      "id": "8cvcdw4h",
+      "file": "Screenshot_20260730-180735.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Page Control",
+        "Drawer"
+      ],
+      "hash": "2315c432fdc374ac"
+    },
+    {
+      "id": "8yj7mmed",
+      "file": "Screenshot_20260730-180741.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field",
+        "Tab",
+        "Drawer",
+        "Dialog"
+      ],
+      "hash": "420c9599e42a7e8e"
+    },
+    {
+      "id": "27jszv6b",
+      "file": "Screenshot_20260730-180754.png",
+      "tags": [
+        "Account Setup",
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Slider",
+        "Switch",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "eee629ce46d6040f"
+    },
+    {
+      "id": "ty930sv6",
+      "file": "Screenshot_20260803-071027.png",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "foldable",
+      "hash": "214f868b5ae73d89"
+    },
+    {
+      "id": "2ycfnw29",
+      "file": "Screenshot_20260803-071056.png",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Drawer",
+        "Tab"
+      ],
+      "form_factor": "foldable",
+      "hash": "dac03b87d389fd74"
+    },
+    {
+      "id": "59cm987e",
+      "file": "Screenshot_20260803-071104.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Search Bar",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "63177b31a0c829b2"
+    },
+    {
+      "id": "ya0aqc1k",
+      "file": "Screenshot_20260803-071131.png",
+      "tags": [
+        "Home",
+        "Action Option",
+        "Button",
+        "Select",
+        "Dialog"
+      ],
+      "form_factor": "foldable",
+      "hash": "52a1db52b49a6a8d"
+    },
+    {
+      "id": "x4jm58jr",
+      "file": "Screenshot_20260803-071140.png",
+      "tags": [
+        "Home",
+        "Button",
+        "File Upload"
+      ],
+      "form_factor": "foldable",
+      "hash": "713c33c4750cb73a"
+    },
+    {
+      "id": "ashse25p",
+      "file": "Screenshot_20260803-071148.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "form_factor": "foldable",
+      "hash": "7438f9e269e2ed14"
+    },
+    {
+      "id": "rgpq5px5",
+      "file": "Screenshot_20260803-071201.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "form_factor": "foldable",
+      "hash": "48f71e3626003c6d"
+    },
+    {
+      "id": "yzv4vs9w",
+      "file": "Screenshot_20260803-071210.png",
+      "tags": [
+        "Home",
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Tab",
+        "Progress Indicator",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "8a41213a3d0606eb"
+    },
+    {
+      "id": "vbp6dmcj",
+      "file": "Screenshot_20260803-071223.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "form_factor": "foldable",
+      "hash": "62465df877f20915"
+    },
+    {
+      "id": "kbv3qdmt",
+      "file": "Screenshot_20260803-071235.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Toolbar"
+      ],
+      "form_factor": "foldable",
+      "hash": "2b37ac7023828ca5"
+    },
+    {
+      "id": "nazbbx7e",
+      "file": "Screenshot_20260803-071256.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Status Dot"
+      ],
+      "form_factor": "foldable",
+      "hash": "1da6597bbdec979d"
+    }
+  ]
+}

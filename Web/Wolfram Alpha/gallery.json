@@ -1,0 +1,57 @@
+{
+  "name": "Wolfram Alpha",
+  "category": "Research & Search",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Computational Intelligence",
+    "Search",
+    "Data",
+    "Educational"
+  ],
+  "screenshots": [
+    {
+      "id": "nkk381tb",
+      "file": "screenshot-www.wolframalpha.com-2020.04.01-13_46_10.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Icon"
+      ],
+      "hash": "fef48265b885e61c"
+    },
+    {
+      "id": "4c857857",
+      "file": "screenshot-www.wolframalpha.com-2020.04.01-13_46_40.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "599f7e2dd563aa8f"
+    },
+    {
+      "id": "w31jtjd4",
+      "file": "screenshot-www.wolframalpha.com-2020.04.01-13_47_01.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon",
+        "Map Pin"
+      ],
+      "hash": "ae5d00b3b2b63437"
+    }
+  ]
+}

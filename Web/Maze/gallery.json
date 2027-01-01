@@ -1,0 +1,543 @@
+{
+  "name": "Maze",
+  "category": "Research & Search",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Product-focused",
+    "Dashboard",
+    "SaaS",
+    "Analytics",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "vaw74m7h",
+      "file": "Screen Shot 2020-04-20 at 9.46.03 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Table",
+        "Dropdown Menu"
+      ],
+      "hash": "0f2788c777d4de93"
+    },
+    {
+      "id": "3m7k8ydv",
+      "file": "Screen Shot 2020-04-20 at 9.46.10 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Table",
+        "Toast"
+      ],
+      "hash": "d190e04b11f31a3c"
+    },
+    {
+      "id": "36rhjd6d",
+      "file": "Screen Shot 2020-04-21 at 3.13.23 PM.png",
+      "tags": [
+        "Feature Info",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "e9238e241b9b1235"
+    },
+    {
+      "id": "3q54k32k",
+      "file": "Screen Shot 2020-04-21 at 3.13.52 PM.png",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "4c958573dd53a928"
+    },
+    {
+      "id": "h4y7eejp",
+      "file": "screenshot-maze.design-2020.04.20-21_43_21.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Toast",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "8f493239fc894f4b"
+    },
+    {
+      "id": "983n1vbm",
+      "file": "screenshot-maze.design-2020.04.20-21_44_15.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Banner",
+        "Toast"
+      ],
+      "hash": "703ba22ba2ef8384"
+    },
+    {
+      "id": "1byd0nj4",
+      "file": "screenshot-maze.design-2020.04.20-21_44_25.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Card"
+      ],
+      "hash": "d309f8d069b5db19"
+    },
+    {
+      "id": "g3kn84kt",
+      "file": "screenshot-maze.design-2020.04.20-21_46_23.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "034675330f1c99fa"
+    },
+    {
+      "id": "ke08ekps",
+      "file": "screenshot-maze.design-2020.04.20-21_46_40.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "6bb9044856a07f60"
+    },
+    {
+      "id": "bt7z62bg",
+      "file": "screenshot-maze.design-2020.04.20-21_46_48.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4a4f18c43e39e567"
+    },
+    {
+      "id": "b2myef3q",
+      "file": "screenshot-maze.design-2020.04.20-21_47_16.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "26b3c54ed9d48b9e"
+    },
+    {
+      "id": "qqddkp69",
+      "file": "screenshot-maze.design-2020.04.20-21_53_28.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "47a845355fbbda43"
+    },
+    {
+      "id": "hkvaqavc",
+      "file": "screenshot-maze.design-2020.04.20-21_53_38.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Logo"
+      ],
+      "hash": "61aa72fea6abaa63"
+    },
+    {
+      "id": "9ny62486",
+      "file": "screenshot-maze.design-2020.04.20-21_54_00.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "2db18b6b4224d69b"
+    },
+    {
+      "id": "296pajan",
+      "file": "screenshot-maze.design-2020.04.20-21_55_14.png",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "31f4f60a129da793"
+    },
+    {
+      "id": "jry1e5rx",
+      "file": "screenshot-maze.design-2020.04.20-21_56_41.png",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Rating Control",
+        "Checkbox"
+      ],
+      "hash": "6d38cbdaa57cd796"
+    },
+    {
+      "id": "2313y64k",
+      "file": "screenshot-maze.design-2020.04.20-21_57_32.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Dialog"
+      ],
+      "hash": "f0e87e430925e1bc"
+    },
+    {
+      "id": "nv3am2b7",
+      "file": "screenshot-maze.design-2020.04.21-14_52_29.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "8d857ac5b2e3294c"
+    },
+    {
+      "id": "7y31gydp",
+      "file": "screenshot-maze.design-2020.04.21-14_52_42.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "f5263437a3c35ddb"
+    },
+    {
+      "id": "jdykmqv5",
+      "file": "screenshot-maze.design-2020.04.21-14_52_51.png",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast",
+        "Link"
+      ],
+      "hash": "ff618d539e0fe8ee"
+    },
+    {
+      "id": "9zggcyyv",
+      "file": "screenshot-maze.design-2020.04.21-14_57_47.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "8b5f903dbdb30b8b"
+    },
+    {
+      "id": "rw4bedac",
+      "file": "screenshot-maze.design-2020.04.21-15_00_31.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "8b5f903dbdb30b8b"
+    },
+    {
+      "id": "5qb0sk90",
+      "file": "screenshot-maze.design-2020.04.21-15_00_38.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "28b0e529097db154"
+    },
+    {
+      "id": "ybdfn1s9",
+      "file": "screenshot-maze.design-2020.04.21-15_02_59.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "489236b68ddbed47"
+    },
+    {
+      "id": "g74zfdfc",
+      "file": "screenshot-maze.design-2020.04.21-15_03_30.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "2345c3be7189c86a"
+    },
+    {
+      "id": "7c5r37p8",
+      "file": "screenshot-maze.design-2020.04.21-15_03_46.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "b78e7d86f5042534"
+    },
+    {
+      "id": "941cqf49",
+      "file": "screenshot-maze.design-2020.04.21-15_04_05.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Slider",
+        "Toast"
+      ],
+      "hash": "eb0d8cb574024f47"
+    },
+    {
+      "id": "2e689p9j",
+      "file": "screenshot-maze.design-2020.04.21-15_04_15.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Toast"
+      ],
+      "hash": "150d9b5455b4d71e"
+    },
+    {
+      "id": "psdg155x",
+      "file": "screenshot-maze.design-2020.04.21-15_11_43.png",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "d6f7967154371453"
+    },
+    {
+      "id": "g6987ggg",
+      "file": "screenshot-maze.design-2020.04.21-15_12_32.png",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "d6f7967154371453"
+    },
+    {
+      "id": "8954fhpf",
+      "file": "screenshot-maze.design-2020.04.21-15_15_42.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "d36f2e35228a231e"
+    },
+    {
+      "id": "n53natpk",
+      "file": "screenshot-t.maze.design-2020.04.21-14_54_15.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e5527ceba2bac60b"
+    },
+    {
+      "id": "61arntsn",
+      "file": "screenshot-t.maze.design-2020.04.21-14_54_25.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5d3a19b0d5adea87"
+    },
+    {
+      "id": "p1r1wrcj",
+      "file": "screenshot-t.maze.design-2020.04.21-14_55_33.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5d3a19b0d5adea87"
+    },
+    {
+      "id": "enryd5ha",
+      "file": "screenshot-t.maze.design-2020.04.21-14_55_48.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "b7c1cd1d0a5bd01c"
+    },
+    {
+      "id": "f1tswxcw",
+      "file": "screenshot-t.maze.design-2020.04.21-14_56_00.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Page Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3ce5c80aaddc7676"
+    },
+    {
+      "id": "vrr4535q",
+      "file": "screenshot-t.maze.design-2020.04.21-14_56_08.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "b4c430c1a3d76d29"
+    },
+    {
+      "id": "3ydm183z",
+      "file": "screenshot-t.maze.design-2020.04.21-15_47_57.png",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "c05aad048bbb40f8"
+    },
+    {
+      "id": "73f9sj3p",
+      "file": "screenshot-t.maze.design-2020.04.21-15_48_08.png",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "265928bb09ed8faa"
+    },
+    {
+      "id": "hh83hpg5",
+      "file": "screenshot-t.maze.design-2020.04.21-15_48_37.png",
+      "tags": [
+        "Feedback",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "4c518421973685a8"
+    },
+    {
+      "id": "6be88m18",
+      "file": "screenshot-t.maze.design-2020.04.21-15_49_23.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "4b246b0e42112489"
+    }
+  ]
+}

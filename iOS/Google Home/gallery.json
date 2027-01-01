@@ -1,0 +1,109 @@
+{
+  "name": "Google Home",
+  "category": "Utilities & System",
+  "styles": [
+    "Dark Mode",
+    "Material Design",
+    "Illustrated"
+  ],
+  "tags": [
+    "Onboarding",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "4drxyj1z",
+      "file": "20190822_022913000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "1b430fbff9c8b3b1"
+    },
+    {
+      "id": "npgm48q0",
+      "file": "20190822_022916000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "1e6b859712c48296"
+    },
+    {
+      "id": "2v1qk3wc",
+      "file": "20190822_022919000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Tab"
+      ],
+      "hash": "ee482b0e367d5fe7"
+    },
+    {
+      "id": "c6thgmnb",
+      "file": "20190822_022921000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "59a40c36a9347e0b"
+    },
+    {
+      "id": "fjgg9z7n",
+      "file": "20190822_022924000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "1da895dd45dc797a"
+    },
+    {
+      "id": "3x18q146",
+      "file": "20190822_022927000_iOS.png",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1636adde5b797cc4"
+    },
+    {
+      "id": "y80ms0vy",
+      "file": "20190822_022938000_iOS.png",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Loading Indicator"
+      ],
+      "hash": "e0efbc31a81b5616"
+    },
+    {
+      "id": "m0xgsd7z",
+      "file": "20190822_022942000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "9e4e67e49e2c513b"
+    }
+  ]
+}

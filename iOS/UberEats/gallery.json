@@ -1,0 +1,221 @@
+{
+  "name": "UberEats",
+  "category": "Food & Dining",
+  "styles": [
+    "Image-heavy",
+    "Colorful"
+  ],
+  "tags": [
+    "Card Layout",
+    "Feed",
+    "Search Bar",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "w8b3fsz0",
+      "file": "2021-02-27_13-04-58_000.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "ab7bd0d10e81b8be"
+    },
+    {
+      "id": "6gk1xqck",
+      "file": "2021-02-27_13-05-03_000.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ad24429ad7b5c333"
+    },
+    {
+      "id": "0f6x5hxt",
+      "file": "IMG_2687.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "d4efbaacd0d0299c"
+    },
+    {
+      "id": "rmkp7003",
+      "file": "IMG_2688.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Map Pin",
+        "Card",
+        "Rating Control",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "8e6170678edacd71"
+    },
+    {
+      "id": "s12x6qf4",
+      "file": "IMG_2689.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "1b7951674ae9dd0f"
+    },
+    {
+      "id": "rhh63j4v",
+      "file": "IMG_2690.PNG",
+      "tags": [
+        "Order Confirmation",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "7bbfe9c881c5d8df"
+    },
+    {
+      "id": "gcjnssc6",
+      "file": "IMG_2691.PNG",
+      "tags": [
+        "Order Detail",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Time Picker"
+      ],
+      "hash": "7afa9443a5ae783f"
+    },
+    {
+      "id": "y971y4e2",
+      "file": "IMG_2692.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d0678b3ba9aef07f"
+    },
+    {
+      "id": "a9jnp7ry",
+      "file": "IMG_2693.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Badge",
+        "Card"
+      ],
+      "hash": "757ec852b1686a3a"
+    },
+    {
+      "id": "hg5nf9v9",
+      "file": "IMG_2694.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Tab"
+      ],
+      "hash": "4a0dd7f418c49e6e"
+    },
+    {
+      "id": "nhrc2kn3",
+      "file": "IMG_2695.PNG",
+      "tags": [
+        "Order Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "96caab4de997c7f3"
+    },
+    {
+      "id": "m288r3bv",
+      "file": "IMG_2696.PNG",
+      "tags": [
+        "Order Confirmation",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a622ef746c1049d4"
+    },
+    {
+      "id": "9ngprbbz",
+      "file": "IMG_2697.PNG",
+      "tags": [
+        "Shop & Storefront",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "1d4ee57b3cc98f11"
+    },
+    {
+      "id": "fh69mhd7",
+      "file": "IMG_2698.PNG",
+      "tags": [
+        "Shop & Storefront",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "caec0fbd92dade41"
+    },
+    {
+      "id": "pggqs2wp",
+      "file": "IMG_2699.PNG",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "5021c50e8acc29c7"
+    },
+    {
+      "id": "500z54gh",
+      "file": "IMG_2700.PNG",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "f29bfe69bb971acc"
+    }
+  ]
+}

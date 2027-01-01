@@ -1,0 +1,362 @@
+{
+  "name": "Luminance",
+  "category": "Business Operations",
+  "styles": [
+    "Information-dense",
+    "Professional"
+  ],
+  "tags": [
+    "Legal Tech",
+    "Analytics",
+    "Enterprise Dashboards"
+  ],
+  "screenshots": [
+    {
+      "id": "8z36wthf",
+      "file": "Rectangle-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Table"
+      ],
+      "hash": "b7aedde0f49db25d"
+    },
+    {
+      "id": "5kce7jdp",
+      "file": "Rectangle-2.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Checkbox",
+        "Table"
+      ],
+      "hash": "6b1197037487ec39"
+    },
+    {
+      "id": "mjytppgg",
+      "file": "Rectangle-3.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "d74201b55e1bcb24"
+    },
+    {
+      "id": "yyj8w24e",
+      "file": "Rectangle-4.png",
+      "tags": [
+        "Dashboard",
+        "Map Pin",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "97a5a8edd51b246b"
+    },
+    {
+      "id": "yhrcgjz6",
+      "file": "Rectangle-5.png",
+      "tags": [
+        "Browse & Discover",
+        "Badge",
+        "Card",
+        "Divider",
+        "Text Field"
+      ],
+      "hash": "4387e6ef0ee7dd38"
+    },
+    {
+      "id": "r4jkzh2q",
+      "file": "Rectangle-6.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "fe81d60038cde792"
+    },
+    {
+      "id": "kn119p4n",
+      "file": "Rectangle-7.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Accordion",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "20ca9932472e2cbc"
+    },
+    {
+      "id": "tvabkny4",
+      "file": "Rectangle-8.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Divider"
+      ],
+      "hash": "f317350222c7a35f"
+    },
+    {
+      "id": "hbf923xa",
+      "file": "Rectangle.png",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Badge",
+        "Table",
+        "Card",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "c7b2a322eba2f7fa"
+    },
+    {
+      "id": "shk09vy8",
+      "file": "ai-driven-negotiation.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "d2d3d41c6e252264"
+    },
+    {
+      "id": "24sb4h3g",
+      "file": "automated-compliance.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Table",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "df706179cbf7f03a"
+    },
+    {
+      "id": "kvmxnyks",
+      "file": "autopilot.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Search Bar",
+        "Checkbox"
+      ],
+      "hash": "1e94651452d522a7"
+    },
+    {
+      "id": "xt85tyh6",
+      "file": "bespoke-concepts.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "10156a70d770b790"
+    },
+    {
+      "id": "b941bpgk",
+      "file": "business-wide-automation.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "b117b1ee2db1c6e6"
+    },
+    {
+      "id": "512csqvf",
+      "file": "conceptual-understanding.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Grid List",
+        "Progress Indicator"
+      ],
+      "hash": "fdd8660562b8fb4b"
+    },
+    {
+      "id": "gdzy1e9z",
+      "file": "corporate.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "3792b13bbbd8fcfe"
+    },
+    {
+      "id": "ntetdpy5",
+      "file": "diligence.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Map Pin",
+        "Badge"
+      ],
+      "hash": "2272eeea6a2268d0"
+    },
+    {
+      "id": "qcnvrc2k",
+      "file": "discovery.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "97b932a7a7d68a3b"
+    },
+    {
+      "id": "rnczvq0a",
+      "file": "early-case-assessment.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "a8db344456d097f8"
+    },
+    {
+      "id": "fh661hv7",
+      "file": "legal-grade-chatbot.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Banner",
+        "Toast"
+      ],
+      "hash": "a7e8efb1a2d8a1fd"
+    },
+    {
+      "id": "vw3fve6e",
+      "file": "ms-word-Integrated.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Table",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "5d3aa52f6c3a7bd9"
+    },
+    {
+      "id": "ddfk2h8b",
+      "file": "pii-detection.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Segmented Control",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "562721bafd0748c3"
+    },
+    {
+      "id": "6gnkk50h",
+      "file": "repository.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "45dc4e2429319b44"
+    },
+    {
+      "id": "1x1dkdrs",
+      "file": "technology-assisted-review.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "b170d90cb044f8ec"
+    },
+    {
+      "id": "y1e2sjkz",
+      "file": "workflow-editor.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "ec0a3c50a5ec7679"
+    },
+    {
+      "id": "dyh2mcnf",
+      "file": "workflow-tool.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Tile"
+      ],
+      "hash": "e818e8899f25c3d8"
+    }
+  ]
+}

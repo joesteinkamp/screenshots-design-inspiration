@@ -1,0 +1,41 @@
+{
+  "name": "Tik Tok",
+  "category": "Entertainment",
+  "styles": [],
+  "tags": [
+    "Immersive Full-screen Video",
+    "Dark Mode Overlays",
+    "Icon-heavy Sidebar",
+    "Vertical Navigation",
+    "Social Login"
+  ],
+  "screenshots": [
+    {
+      "id": "j3kx7d22",
+      "file": "20190201_043250000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "7abb68bc71686e7b"
+    },
+    {
+      "id": "xvxfqv5b",
+      "file": "20190204_040727000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "5a0a3ae178557943"
+    }
+  ]
+}

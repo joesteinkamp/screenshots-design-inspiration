@@ -1,0 +1,88 @@
+{
+  "name": "McKinsey",
+  "category": "News & Reading",
+  "styles": [
+    "Professional",
+    "Minimalist",
+    "Modern"
+  ],
+  "tags": [
+    "Research-focused",
+    "Forms",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "8fsjavm4",
+      "file": "Screen Shot 2021-08-11 at 1.32.33 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "ca7222d8682d5ade"
+    },
+    {
+      "id": "qgcca2ex",
+      "file": "Screen Shot 2021-08-11 at 10.00.44 AM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast"
+      ],
+      "hash": "9dafa56416156b5d"
+    },
+    {
+      "id": "j3e2z5qa",
+      "file": "Screen Shot 2021-08-11 at 10.01.03 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "9f6caf8829d9d263"
+    },
+    {
+      "id": "mr8s34km",
+      "file": "Screen Shot 2021-08-11 at 10.01.07 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "93eb5790e0924b1b"
+    },
+    {
+      "id": "ps00pjxf",
+      "file": "Screen Shot 2021-08-11 at 10.01.19 AM.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "1a9984f57ffab3cb"
+    },
+    {
+      "id": "wh5wnj56",
+      "file": "Screen Shot 2021-08-11 at 10.01.24 AM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "309091d76488985d"
+    }
+  ]
+}

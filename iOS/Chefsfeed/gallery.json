@@ -1,0 +1,385 @@
+{
+  "name": "Chefsfeed",
+  "category": "Food & Dining",
+  "styles": [
+    "Bold Typography",
+    "Illustrated"
+  ],
+  "tags": [
+    "Onboarding",
+    "Permission Dialog",
+    "Location-based",
+    "Trending Feed",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "jkfdpx51",
+      "file": "20180613_122812000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a4bb7b245f4fe26b"
+    },
+    {
+      "id": "yh06de7q",
+      "file": "20180613_122816000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5aeb86e10a5eef45"
+    },
+    {
+      "id": "cnx3046k",
+      "file": "20180613_122822000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "441642c8c77d6c3d"
+    },
+    {
+      "id": "kgj6sr0p",
+      "file": "20180613_122836000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "52ae8102a99abc38"
+    },
+    {
+      "id": "6e1jygee",
+      "file": "20180613_122841000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2050ddfc6ccf745e"
+    },
+    {
+      "id": "911c6tcf",
+      "file": "20180613_122844000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5581769a369d111a"
+    },
+    {
+      "id": "h7q54bpe",
+      "file": "20180613_122854000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "20e8980d43530bdc"
+    },
+    {
+      "id": "5bssmwqc",
+      "file": "20180613_123637000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Tab"
+      ],
+      "hash": "5153b202881419b3"
+    },
+    {
+      "id": "yy0yveef",
+      "file": "20180613_123645000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "863c51363351cc6f"
+    },
+    {
+      "id": "mmacse5h",
+      "file": "20180613_123654000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "17b9664ea476db36"
+    },
+    {
+      "id": "mcp6g299",
+      "file": "20180613_123700000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "64b41d9dc2a0b99f"
+    },
+    {
+      "id": "g40wpewg",
+      "file": "20180613_125156000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Top Navigation Bar",
+        "Tab",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "7ee47b0240066d1e"
+    },
+    {
+      "id": "pptea7a3",
+      "file": "20180613_125208000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Search Bar",
+        "Top Navigation Bar",
+        "Button",
+        "Icon"
+      ],
+      "hash": "49e632d084b598dc"
+    },
+    {
+      "id": "sea5mq3m",
+      "file": "20180613_125214000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "076d70c710cf008a"
+    },
+    {
+      "id": "f5pay5tv",
+      "file": "20180613_125224000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "8f278ab9a336527c"
+    },
+    {
+      "id": "1t4099cv",
+      "file": "20180613_125230000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "0d3c1f88651f868a"
+    },
+    {
+      "id": "bq9v5e2a",
+      "file": "20180613_125238000_iOS.png",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "db0343cf93a43dfe"
+    },
+    {
+      "id": "7rewt4nz",
+      "file": "20180613_125246000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Avatar",
+        "Photo"
+      ],
+      "hash": "ac504a6318a40903"
+    },
+    {
+      "id": "z6m9dhme",
+      "file": "20180613_125255000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "1c4153ec7bff0c87"
+    },
+    {
+      "id": "8me1r0xq",
+      "file": "20180613_125300000_iOS.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "7e94078a3c717c1f"
+    },
+    {
+      "id": "0wtfy243",
+      "file": "20180613_125312000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "204b41227194a275"
+    },
+    {
+      "id": "t5xbz90m",
+      "file": "20180613_125318000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "493e2333b9ab86bf"
+    },
+    {
+      "id": "fw9atd29",
+      "file": "20180613_125327000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card"
+      ],
+      "hash": "1453f9544bd69ee2"
+    },
+    {
+      "id": "bzfcz1fg",
+      "file": "20180613_125332000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "26fc217df24a9c79"
+    },
+    {
+      "id": "gd3640fm",
+      "file": "20180613_125341000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "31ec1f1e230cc757"
+    },
+    {
+      "id": "chh4t1q9",
+      "file": "20180613_125345000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "f8aeab6915151c8b"
+    },
+    {
+      "id": "m13kayn7",
+      "file": "20180613_125351000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b4eb5eb2e47f9668"
+    },
+    {
+      "id": "349anhfr",
+      "file": "20180613_125354000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b56f28ca460cfa9c"
+    },
+    {
+      "id": "zxryc84v",
+      "file": "20180613_125359000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "d78d932ff55bbba6"
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "name": "Airbnb",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Minimalist",
+    "Light Mode",
+    "Image-heavy",
+    "Modern"
+  ],
+  "tags": [
+    "Feedback",
+    "Survey",
+    "Consumer-focused"
+  ],
+  "screenshots": [
+    {
+      "id": "fygfj9hj",
+      "file": "Screen Shot 2020-05-25 at 10.05.56 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "be616cb416fbca8e"
+    },
+    {
+      "id": "9b945v88",
+      "file": "Screen Shot 2020-05-25 at 10.06.01 PM.png",
+      "tags": [
+        "Product Detail",
+        "Rating Control",
+        "Text Field",
+        "Avatar",
+        "Card",
+        "Divider"
+      ],
+      "hash": "404b1b3f45dda670"
+    },
+    {
+      "id": "dadcvvhv",
+      "file": "Screen Shot 2020-05-25 at 10.06.06 PM.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4b68f98edc1fce31"
+    },
+    {
+      "id": "hgvzesy3",
+      "file": "Screen Shot 2020-05-25 at 10.06.11 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Rating Control",
+        "Button"
+      ],
+      "hash": "4925b3d5ad6c3c1f"
+    },
+    {
+      "id": "17mektcc",
+      "file": "Screen Shot 2020-05-25 at 10.07.23 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5b72170508b4de74"
+    },
+    {
+      "id": "xh2rq0ra",
+      "file": "Screen Shot 2020-05-25 at 10.07.28 PM.png",
+      "tags": [
+        "Checkout",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Date Picker",
+        "Card",
+        "Table"
+      ],
+      "hash": "fe718b16b96d14b0"
+    },
+    {
+      "id": "3e4spyr7",
+      "file": "Screen Shot 2020-05-25 at 10.07.32 PM.png",
+      "tags": [
+        "Product Detail",
+        "Rating Control",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Card",
+        "Divider"
+      ],
+      "hash": "eeda8ad2bb9f868b"
+    },
+    {
+      "id": "anx0ktgh",
+      "file": "Screen Shot 2020-05-25 at 10.07.39 PM.png",
+      "tags": [
+        "Product Detail",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b1d0cdb248b0d9f4"
+    },
+    {
+      "id": "rr9wjw4a",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_18.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7f0bf93de138c33d"
+    },
+    {
+      "id": "t3y7dx5w",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_25.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "41f776d3f18228f4"
+    },
+    {
+      "id": "f8prcm28",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_41.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0ff54e781561c549"
+    },
+    {
+      "id": "2j58t5p0",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_50.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ed8e9704737a291a"
+    },
+    {
+      "id": "07dms60y",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_52_56.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "95ec1c0ddff38224"
+    },
+    {
+      "id": "ptjngyj9",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_02.png",
+      "tags": [
+        "Feedback",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c4111292ef737620"
+    },
+    {
+      "id": "kgc37vx6",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_08.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "7ee2558737212c69"
+    },
+    {
+      "id": "c9ym2vfy",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_23.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "0360365b72a25d13"
+    },
+    {
+      "id": "akf7t0nr",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_35.png",
+      "tags": [
+        "Feedback",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a8e882b96e38984c"
+    },
+    {
+      "id": "z1bkd72k",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_53_55.png",
+      "tags": [
+        "Feature Info",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cc6ebea9fbee1152"
+    },
+    {
+      "id": "y4vsfpek",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_54_15.png",
+      "tags": [
+        "Feedback",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "e0fe9464bc822b59"
+    },
+    {
+      "id": "h0ea22qj",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_54_42.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "e4fad362aeaae25a"
+    },
+    {
+      "id": "gp20t5c0",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_55_03.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "08c0f5ffdf87bb73"
+    },
+    {
+      "id": "q3vagczj",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-12_55_28.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Accordion",
+        "Link"
+      ],
+      "hash": "784697090b72d2cc"
+    },
+    {
+      "id": "481aat58",
+      "file": "screencapture-airbnb-reviews-524864701-walle-fallback-2019-09-09-13_02_06.png",
+      "tags": [
+        "Feedback",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f5ad9a4cac1b797f"
+    },
+    {
+      "id": "6rnew7d7",
+      "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_11_49.png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "d358745ed5092b55"
+    },
+    {
+      "id": "8axvsgrn",
+      "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_12_20.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Accordion"
+      ],
+      "hash": "8da89a13de2eda3d"
+    },
+    {
+      "id": "xztqttjp",
+      "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_12_33.png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "e0b70882607adc52"
+    },
+    {
+      "id": "vyy29jgk",
+      "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_12_44.png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "4bdc44ea03c1c7f7"
+    },
+    {
+      "id": "g5fkr4zt",
+      "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_12_55.png",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "5ed252ec407f5c1a"
+    },
+    {
+      "id": "jh221780",
+      "file": "screencapture-airbnb-reviews-526436825-dynamic-questions-2019-09-09-13_13_02.png",
+      "tags": [
+        "Invite Teammates",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "e8e3a4b54737aba3"
+    },
+    {
+      "id": "s02n7sq7",
+      "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_02_54.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7fa6675bcc74e800"
+    },
+    {
+      "id": "52t77tsm",
+      "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_03_20.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8e92eb04cf853cf9"
+    },
+    {
+      "id": "ssk2d3q2",
+      "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_04_10.png",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c5614c461166448d"
+    },
+    {
+      "id": "xgd6zgbv",
+      "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_04_25.png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "e8113db4bd2809be"
+    },
+    {
+      "id": "7wv6r9ca",
+      "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_05_16.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "001aa3c653cd24f7"
+    },
+    {
+      "id": "t4hawwzv",
+      "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_05_36.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Link",
+        "Icon"
+      ],
+      "hash": "c71d5937cb096f4f"
+    },
+    {
+      "id": "1a9taxma",
+      "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_07_09.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Link",
+        "Banner"
+      ],
+      "hash": "6799a731d53ac707"
+    },
+    {
+      "id": "qjvmw8fq",
+      "file": "screencapture-airbnb-reviews-526436825-walle-fallback-2019-09-09-13_11_20.png",
+      "tags": [
+        "Confirmation",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c4752af9a5066701"
+    }
+  ]
+}

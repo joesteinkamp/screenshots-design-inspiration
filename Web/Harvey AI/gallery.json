@@ -1,0 +1,377 @@
+{
+  "name": "Harvey AI",
+  "category": "Business Operations",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Workflow Builder",
+    "B2B SaaS",
+    "Dashboard",
+    "Tool-heavy",
+    "Legal Tech"
+  ],
+  "screenshots": [
+    {
+      "id": "mtpcsh2y",
+      "file": "Screenshot 2025-09-12 at 9.00.24 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon"
+      ],
+      "hash": "949bc1d16ba2ff17"
+    },
+    {
+      "id": "1b4zcvg4",
+      "file": "Screenshot 2025-09-12 at 9.00.37 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Side Navigation",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "f3d53a05ecb35988"
+    },
+    {
+      "id": "ae0p89ay",
+      "file": "Screenshot 2025-09-12 at 9.00.52 AM.png",
+      "tags": [
+        "Edit",
+        "Settings & Preferences",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "a465274d36d3b717"
+    },
+    {
+      "id": "b1zpg0zg",
+      "file": "Screenshot 2025-09-12 at 9.01.04 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1eff189dc46df837"
+    },
+    {
+      "id": "g92ffg4a",
+      "file": "Screenshot 2025-09-12 at 9.01.21 AM.png",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "14fdaa5b2e7a3057"
+    },
+    {
+      "id": "4rbqn7gr",
+      "file": "Screenshot 2025-09-12 at 9.01.31 AM.png",
+      "tags": [
+        "Action Option",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "72eda7fc2a2c7409"
+    },
+    {
+      "id": "vp18xgm3",
+      "file": "Screenshot 2025-09-12 at 9.01.39 AM.png",
+      "tags": [
+        "Dark Mode",
+        "Sidebar Navigation",
+        "AI-Focused",
+        "Minimalist",
+        "Professional"
+      ],
+      "hash": "300ddcef73643269"
+    },
+    {
+      "id": "e2sppvxc",
+      "file": "Screenshot 2025-09-12 at 9.01.55 AM.png",
+      "tags": [
+        "Edit",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "0b4432caa13b15dd"
+    },
+    {
+      "id": "3pv0r907",
+      "file": "Screenshot 2025-09-12 at 9.02.04 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "401533fc10a6b1b9"
+    },
+    {
+      "id": "beej2nw1",
+      "file": "Screenshot 2025-09-12 at 9.02.16 AM.png",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "0d9c44d4a03ab47f"
+    },
+    {
+      "id": "c1kxr01m",
+      "file": "Screenshot 2025-09-12 at 9.02.35 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "dafaa99fd9ea79a6"
+    },
+    {
+      "id": "qrgp76f3",
+      "file": "Screenshot 2025-09-12 at 9.02.45 AM.png",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "3531e05d3daec119"
+    },
+    {
+      "id": "cayvnzbd",
+      "file": "Screenshot 2025-09-12 at 9.03.06 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "a5b9b6e657294e1b"
+    },
+    {
+      "id": "0trzr1d0",
+      "file": "Screenshot 2025-09-12 at 9.03.15 AM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "0ae6423c9c526367"
+    },
+    {
+      "id": "13kvrp3g",
+      "file": "Screenshot 2025-09-12 at 9.03.25 AM.png",
+      "tags": [
+        "Home",
+        "File Upload",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "4fa11a649f1674ed"
+    },
+    {
+      "id": "6kav8ekz",
+      "file": "Screenshot 2025-09-12 at 9.03.35 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Icon"
+      ],
+      "hash": "146020bfba9b9dc4"
+    },
+    {
+      "id": "28610ds1",
+      "file": "Screenshot 2025-09-12 at 9.04.11 AM.png",
+      "tags": [
+        "Other Content",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "03f5dab12ce76dda"
+    },
+    {
+      "id": "66gcmdck",
+      "file": "Screenshot 2025-09-12 at 9.04.25 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "528e002fc12c9ee8"
+    },
+    {
+      "id": "2dbgjdzz",
+      "file": "Screenshot 2025-09-12 at 9.04.44 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "4f11134e93b8b3e6"
+    },
+    {
+      "id": "yt5pmktp",
+      "file": "Screenshot 2025-09-12 at 9.04.53 AM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "e78b8e8ab0f78361"
+    },
+    {
+      "id": "66wy4jmy",
+      "file": "Screenshot 2025-09-12 at 9.05.12 AM.png",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "File Upload",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "621a283a7644b86a"
+    },
+    {
+      "id": "84rn4wes",
+      "file": "Screenshot 2025-09-12 at 9.05.23 AM.png",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "7e24fa78b43b22f3"
+    },
+    {
+      "id": "t4en2zqh",
+      "file": "Screenshot 2025-09-12 at 9.05.32 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "637f1c4a85d03c27"
+    },
+    {
+      "id": "5awr7tx0",
+      "file": "Screenshot 2025-09-12 at 9.05.42 AM.png",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "a71e329e929afee7"
+    },
+    {
+      "id": "sr4pnx4k",
+      "file": "Screenshot 2025-09-12 at 9.05.51 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Table"
+      ],
+      "hash": "d8485e6b82186c7b"
+    },
+    {
+      "id": "rm3d4j4v",
+      "file": "Screenshot 2025-09-12 at 9.06.11 AM.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "89b911351dfc3b38"
+    },
+    {
+      "id": "q8c92551",
+      "file": "Screenshot 2025-09-12 at 9.06.15 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Toast"
+      ],
+      "hash": "20024fa5cee06413"
+    },
+    {
+      "id": "pmqktvcz",
+      "file": "Screenshot 2025-09-12 at 9.06.27 AM.png",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "4626aaf245a23f38"
+    },
+    {
+      "id": "dqtmnbrd",
+      "file": "Screenshot 2025-09-12 at 9.06.40 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "99bcea01f04e4243"
+    }
+  ]
+}

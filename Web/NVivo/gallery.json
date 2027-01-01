@@ -1,0 +1,318 @@
+{
+  "name": "NVivo",
+  "category": "Research & Search",
+  "styles": [
+    "Retro",
+    "Information-dense"
+  ],
+  "tags": [
+    "Tabbed Navigation",
+    "Ribbon Menus",
+    "Multi-pane Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "p0j3p9g3",
+      "file": "Ask-questions-of-your-data-PRO_370px-x-300px_1.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "548ef29e95ee3291"
+    },
+    {
+      "id": "kftemyzp",
+      "file": "Easy-to-learn-and-use-ALTERNATIVE-PRO_370px-x-300px.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Table",
+        "Icon"
+      ],
+      "hash": "8850c969c6c523c4"
+    },
+    {
+      "id": "f945766b",
+      "file": "Enhance-your-mixed-methods-analysis-PRO_370px-x-300px.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3e9da2fcf2179c9a"
+    },
+    {
+      "id": "fb958v64",
+      "file": "Keep-everything-in-one-place-and-Store-Organize-PRO_370px-x-300px_1.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Checkbox",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a6d08271a8dfe5fc"
+    },
+    {
+      "id": "ysb4kczs",
+      "file": "Screen Shot 2019-10-08 at 10.00.32 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "0bf18cff1af45cd1"
+    },
+    {
+      "id": "fvzwrr93",
+      "file": "Screen Shot 2019-10-08 at 10.01.05 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Note Detail",
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "7c13bfb0a1a9f36e"
+    },
+    {
+      "id": "d8h05427",
+      "file": "Screen Shot 2019-10-08 at 10.01.47 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Icon"
+      ],
+      "hash": "587f8e49a8eafce1"
+    },
+    {
+      "id": "8fbnems9",
+      "file": "Screen Shot 2019-10-08 at 10.02.38 AM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Tree",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8adf9ecb448557df"
+    },
+    {
+      "id": "40748mq9",
+      "file": "Screen Shot 2019-10-08 at 10.03.38 AM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "2235811e34941a5f"
+    },
+    {
+      "id": "s1r4xbd5",
+      "file": "Screen Shot 2019-10-08 at 10.03.59 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bcbfde58bac62530"
+    },
+    {
+      "id": "b4a2kwg9",
+      "file": "Screen Shot 2019-10-08 at 10.04.11 AM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "01c47bfa6fe72418"
+    },
+    {
+      "id": "716525jt",
+      "file": "Screen Shot 2019-10-08 at 10.04.51 AM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "7fb0e6b06f83ac78"
+    },
+    {
+      "id": "3f9zpw2j",
+      "file": "Screen Shot 2019-10-08 at 10.05.25 AM.png",
+      "tags": [
+        "Home",
+        "Note Detail",
+        "Accordion",
+        "Text Field",
+        "Card",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3706234378f813ef"
+    },
+    {
+      "id": "ky39pjs3",
+      "file": "Screen Shot 2019-10-08 at 10.06.01 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Tree",
+        "Card",
+        "Segmented Control",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ea7f144cece43408"
+    },
+    {
+      "id": "w4yv5rtq",
+      "file": "Screen Shot 2019-10-08 at 10.07.54 AM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "8a7db3ea2a68115a"
+    },
+    {
+      "id": "5nvr7mxg",
+      "file": "Screen Shot 2019-10-08 at 9.59.48 AM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "a5f542541c7c1a2f"
+    },
+    {
+      "id": "rker9nwk",
+      "file": "VIsualize-your-research-PRO_370px-x-300px_1.png",
+      "tags": [
+        "Misc",
+        "Text Field"
+      ],
+      "hash": "c46e56118029e9ed"
+    },
+    {
+      "id": "anqmgmkp",
+      "file": "mac-cn-keyconcept-classifynodes.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "de193524b98b35a9"
+    },
+    {
+      "id": "myzppv6x",
+      "file": "mac-cn-keyconcept-classifysources.png",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Icon"
+      ],
+      "hash": "0862f5eb79afde59"
+    },
+    {
+      "id": "z7n7qfdv",
+      "file": "mac-cn-keyconcept-coding.png",
+      "tags": [
+        "Note Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "ea239293abc94585"
+    },
+    {
+      "id": "wawpnr40",
+      "file": "mac-cn-keyconcepts-nodes.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "eb8c55a34ef9f90a"
+    },
+    {
+      "id": "d78acasq",
+      "file": "mac-cn-queries-case (1).png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "a4fb8874c0a46082"
+    },
+    {
+      "id": "mtf91ddn",
+      "file": "mac-cn-queries-case (2).png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "a4fb8874c0a46082"
+    },
+    {
+      "id": "3kyanrq2",
+      "file": "mac-cn-queries-case.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "a4fb8874c0a46082"
+    }
+  ]
+}

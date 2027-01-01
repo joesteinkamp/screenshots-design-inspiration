@@ -1,0 +1,767 @@
+{
+  "name": "Deputy",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Blue Accents",
+    "Illustrated",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Onboarding Tutorial",
+    "Progress Dots",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "ppx8pfkj",
+      "file": "20180220_004649000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6974520a2eb836b1"
+    },
+    {
+      "id": "e3wxnrmp",
+      "file": "20180220_004700000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "4816add4be3e3c31"
+    },
+    {
+      "id": "2cg1fhtg",
+      "file": "20180220_004742000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "364daee4e5e5875c"
+    },
+    {
+      "id": "wha0ye51",
+      "file": "20180220_012430000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d9a6b103b5e17834"
+    },
+    {
+      "id": "4hwvzzpj",
+      "file": "20180220_012438000_iOS.png",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7dc0ab4f7def9f73"
+    },
+    {
+      "id": "7vwqce0y",
+      "file": "20180220_012442000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "4dd166d8f483d9dd"
+    },
+    {
+      "id": "mknnfk7p",
+      "file": "20180220_012445000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Checkbox",
+        "Text Field",
+        "Segmented Control",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b7e925c47fc40104"
+    },
+    {
+      "id": "j0g4cefk",
+      "file": "20180220_012450000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "76dc10d2fc577d68"
+    },
+    {
+      "id": "c6a82jmf",
+      "file": "20180220_012453000_iOS.png",
+      "tags": [
+        "Post Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tab"
+      ],
+      "hash": "b05ab983c66a3602"
+    },
+    {
+      "id": "5taa9sb4",
+      "file": "20180220_012456000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "92d93a9cdf8930c1"
+    },
+    {
+      "id": "dt7k2w14",
+      "file": "20180220_012501000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "98c59bd620bba7d1"
+    },
+    {
+      "id": "s3wkxryn",
+      "file": "20180220_012509000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Banner",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "90d4b0a8fcca5a89"
+    },
+    {
+      "id": "j4desk8n",
+      "file": "20180220_012518000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "2a85c8c016c1dacd"
+    },
+    {
+      "id": "5k0vz2pr",
+      "file": "20180220_012522000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "5c688c11c1814bd3"
+    },
+    {
+      "id": "sevqrgah",
+      "file": "20180220_012528000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "cd95164a6601d735"
+    },
+    {
+      "id": "e6c278m7",
+      "file": "20180220_012531000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "95f108f5fe2413f3"
+    },
+    {
+      "id": "fn586ctz",
+      "file": "20180220_012534000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "37ced34a870c7c43"
+    },
+    {
+      "id": "px69b0e0",
+      "file": "20180220_012548000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Date Picker",
+        "Toast"
+      ],
+      "hash": "3b3522b59293e2f8"
+    },
+    {
+      "id": "3y6ctk71",
+      "file": "20180220_012558000_iOS.png",
+      "tags": [
+        "Empty State",
+        "Search Bar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b119bafbcb076f6e"
+    },
+    {
+      "id": "djny32pr",
+      "file": "20180220_012603000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0c5ad2f06c5a7ce4"
+    },
+    {
+      "id": "ves33rmc",
+      "file": "20180220_012606000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "8e665ca0913f9bcc"
+    },
+    {
+      "id": "jtyjr52j",
+      "file": "690x0w-1.jpg",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Card"
+      ],
+      "hash": "602a65f8bed88fe4"
+    },
+    {
+      "id": "tdcafc9z",
+      "file": "690x0w-2.jpg",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "7e014730a4a0de3c"
+    },
+    {
+      "id": "nhw3tmn5",
+      "file": "690x0w-3.jpg",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "536a5f09193a1b7c"
+    },
+    {
+      "id": "gxcdkwvc",
+      "file": "690x0w-4.jpg",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "e80346e4dfdaf4fd"
+    },
+    {
+      "id": "dk1pjadn",
+      "file": "690x0w-5.jpg",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a6b1ebd5bc6b66d3"
+    },
+    {
+      "id": "1skys3sb",
+      "file": "690x0w-6.jpg",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Divider",
+        "Card",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "edd814e7b9bf82ee"
+    },
+    {
+      "id": "7d1734r6",
+      "file": "690x0w-7.jpg",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "adefde2ccfa83dc9"
+    },
+    {
+      "id": "048ggq00",
+      "file": "690x0w-8.jpg",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Color Picker"
+      ],
+      "form_factor": "tablet",
+      "hash": "4daaa0b34e16e379"
+    },
+    {
+      "id": "tfjss79d",
+      "file": "690x0w-9.jpg",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Date Picker",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "9669153c067595c9"
+    },
+    {
+      "id": "jngt2xxd",
+      "file": "690x0w.jpg",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "2390c8e2755e63c4"
+    },
+    {
+      "id": "2kjfq9z2",
+      "file": "690x0w.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "862ad90f4f46b3ce"
+    },
+    {
+      "id": "w2g46nf5",
+      "file": "942x0w-1.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "8563936501437792"
+    },
+    {
+      "id": "jth12z8q",
+      "file": "942x0w-2.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table"
+      ],
+      "form_factor": "tablet",
+      "hash": "99ad6b92e988a6bf"
+    },
+    {
+      "id": "sxjpapgj",
+      "file": "942x0w-3.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Table",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "7622d338d78c2aa3"
+    },
+    {
+      "id": "zbhtwt0r",
+      "file": "942x0w-4.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Table",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "ddccdd1049a9fc8d"
+    },
+    {
+      "id": "63f27bgf",
+      "file": "942x0w.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "a4073bbc1d6ec2f1"
+    },
+    {
+      "id": "cpx2n5hs",
+      "file": "Screen Shot 2018-02-19 at 6.48.56 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Link",
+        "Button"
+      ],
+      "hash": "b3c870709be3798d"
+    },
+    {
+      "id": "kpp1bwgn",
+      "file": "Screen Shot 2018-02-19 at 6.49.38 PM.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "156ba1c50385b7b7"
+    },
+    {
+      "id": "bav52td2",
+      "file": "Screen Shot 2018-02-19 at 6.49.46 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Dialog"
+      ],
+      "hash": "4c868a80c33dde14"
+    },
+    {
+      "id": "6pvrtjfm",
+      "file": "Screen Shot 2018-02-19 at 6.50.06 PM.png",
+      "tags": [
+        "Emails & Messages",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7598bdd480350254"
+    },
+    {
+      "id": "m5c1x8ek",
+      "file": "employee-scheduling@2x.jpg",
+      "tags": [
+        "Calendar",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Date Picker",
+        "Button",
+        "Divider"
+      ],
+      "hash": "352a8755e669790b"
+    },
+    {
+      "id": "ermd4jmp",
+      "file": "everythin-in-ipad.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Photo",
+        "Hero Image"
+      ],
+      "hash": "6464feeb8e016ffa"
+    },
+    {
+      "id": "gdgrejn1",
+      "file": "feature-ipad-task-perspective@2x.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "03e74417d23024bc"
+    },
+    {
+      "id": "jwgck8x7",
+      "file": "features-clock-on.png",
+      "tags": [
+        "My Account & Profile",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Divider"
+      ],
+      "hash": "5429e478cc716453"
+    },
+    {
+      "id": "2thmdnvh",
+      "file": "features-communication-bg.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "591a6e5bd1784df7"
+    },
+    {
+      "id": "vgk822fq",
+      "file": "features-phone-schedule-perspective@2x.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Date Picker",
+        "Button",
+        "Divider"
+      ],
+      "hash": "0a5bfb4bf4257666"
+    },
+    {
+      "id": "rhdw1gnc",
+      "file": "swap-shift@2x.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Divider",
+        "Toast",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "3360b75d9caf31a4"
+    },
+    {
+      "id": "s6fsxfmp",
+      "file": "tasking-performance@2x.jpg",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Segmented Control",
+        "Avatar"
+      ],
+      "hash": "d9f5f77d860ece51"
+    },
+    {
+      "id": "3pbc4fz6",
+      "file": "timeclock-timesheets@2x.jpg",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Divider",
+        "Table"
+      ],
+      "hash": "3ec462e2a8d59282"
+    },
+    {
+      "id": "8598wkcr",
+      "file": "unnamed-1.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "0612136bcf78badb"
+    },
+    {
+      "id": "7j1qynre",
+      "file": "unnamed-2.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "387cb0d8ee3fee37"
+    },
+    {
+      "id": "r1zjdm58",
+      "file": "unnamed-3.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "f0c3af3f5f1726fd"
+    },
+    {
+      "id": "1eeeedb3",
+      "file": "unnamed-4.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "dcd2075f35ef55f1"
+    },
+    {
+      "id": "k28j5c0t",
+      "file": "unnamed-5.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "a600f13d7d822f7c"
+    },
+    {
+      "id": "jhjbenat",
+      "file": "unnamed-6.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Segmented Control",
+        "Table"
+      ],
+      "form_factor": "tablet",
+      "hash": "8ec580814acfb651"
+    },
+    {
+      "id": "ha7kqhrh",
+      "file": "unnamed.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Badge"
+      ],
+      "hash": "7715f0ec891da7d9"
+    },
+    {
+      "id": "z6mssbcv",
+      "file": "workplace-communication@2x.jpg",
+      "tags": [
+        "News Feed",
+        "Avatar"
+      ],
+      "hash": "44b44c46d9372f2e"
+    }
+  ]
+}

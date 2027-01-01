@@ -1,0 +1,231 @@
+{
+  "name": "Yahoo Finance",
+  "category": "Investing & Markets",
+  "styles": [
+    "Purple Accents",
+    "Light Mode"
+  ],
+  "tags": [
+    "Onboarding",
+    "Permission Dialog",
+    "List View",
+    "Step-by-step Flow"
+  ],
+  "screenshots": [
+    {
+      "id": "zczqqcvq",
+      "file": "20190112_230701000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "97f6977704699c86"
+    },
+    {
+      "id": "f3tmffty",
+      "file": "20190112_230706000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "3ae6a3cc512ec18b"
+    },
+    {
+      "id": "534gc8dj",
+      "file": "20190112_230711000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "777a6054ed544362"
+    },
+    {
+      "id": "fd4n5zwk",
+      "file": "20190112_230719000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "cc4b4152975e2c7b"
+    },
+    {
+      "id": "r7e8s66x",
+      "file": "20190112_230722000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "98fcbe2f449c6c8b"
+    },
+    {
+      "id": "h1hrtz2w",
+      "file": "20190112_230730000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast"
+      ],
+      "hash": "55b77b8862414abe"
+    },
+    {
+      "id": "0v2x9xb9",
+      "file": "20190112_230736000_iOS.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "9eb9ed06098e2d2d"
+    },
+    {
+      "id": "w0695jpn",
+      "file": "20190112_230749000_iOS.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Link",
+        "Toast"
+      ],
+      "hash": "ff0a9245442f0357"
+    },
+    {
+      "id": "ya69jfgg",
+      "file": "20190112_230832000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "9ea9ed39ed0ad17f"
+    },
+    {
+      "id": "2wrf3tnr",
+      "file": "20190112_230850000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "c5895427c63570b5"
+    },
+    {
+      "id": "bpn246xd",
+      "file": "20190112_230908000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "89860111b145d34c"
+    },
+    {
+      "id": "b108kp2d",
+      "file": "20190112_230940000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "79dc6583740c009a"
+    },
+    {
+      "id": "jphmfwyf",
+      "file": "20190112_231007000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "32319713a02ab804"
+    },
+    {
+      "id": "605vjs50",
+      "file": "20190112_231020000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "1c75bef57a8ca2e1"
+    },
+    {
+      "id": "v3nh6nsc",
+      "file": "20190112_231037000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "cf7d697a8d6eaa5a"
+    },
+    {
+      "id": "6dcr60gf",
+      "file": "20190112_231157000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "56db4a869d591c7d"
+    },
+    {
+      "id": "0fe29b9j",
+      "file": "20190112_231230000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Table",
+        "Button"
+      ],
+      "hash": "20567ed3e07dc53f"
+    }
+  ]
+}

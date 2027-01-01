@@ -1,0 +1,55 @@
+{
+  "name": "AI Invest",
+  "category": "Investing & Markets",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Clean Typography"
+  ],
+  "tags": [
+    "AI",
+    "Chat Interface",
+    "Finance"
+  ],
+  "screenshots": [
+    {
+      "id": "g6dzc1cw",
+      "file": "Screenshot 2024-03-27 at 4.25.59 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Pagination",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "4b34f188f4abd960"
+    },
+    {
+      "id": "96n2656b",
+      "file": "Screenshot 2024-03-27 at 4.26.58 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "c30661e2924c33b5"
+    },
+    {
+      "id": "k2w4qqwc",
+      "file": "Screenshot 2024-03-27 at 4.28.22 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Pagination",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ada45fd76fe9e840"
+    }
+  ]
+}

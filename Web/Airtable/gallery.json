@@ -1,0 +1,671 @@
+{
+  "name": "Airtable",
+  "category": "Work & Project Management",
+  "styles": [
+    "Information-dense",
+    "Colorful"
+  ],
+  "tags": [
+    "Spreadsheet Interface",
+    "Productivity",
+    "Collaboration",
+    "Complex Controls"
+  ],
+  "screenshots": [
+    {
+      "id": "vhr1yqv1",
+      "file": "Screen Shot 2019-11-04 at 9.21.46 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "2fcb7e7fcd605be6"
+    },
+    {
+      "id": "s5me04nr",
+      "file": "Screen Shot 2019-11-04 at 9.22.11 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "5f6e5f94c2442339"
+    },
+    {
+      "id": "v1wwg0ja",
+      "file": "Screen Shot 2019-11-04 at 9.22.23 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "4f96b6829b4c65fc"
+    },
+    {
+      "id": "c7e7enkh",
+      "file": "Screen Shot 2019-11-04 at 9.22.33 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "2ca174a1284358c6"
+    },
+    {
+      "id": "sch97na5",
+      "file": "Screen Shot 2019-11-04 at 9.22.51 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Divider"
+      ],
+      "hash": "ba01eda42e08a5d4"
+    },
+    {
+      "id": "g62brtx3",
+      "file": "Screen Shot 2019-11-04 at 9.23.18 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "dd410ab623cecffa"
+    },
+    {
+      "id": "3wbhvc36",
+      "file": "Screen Shot 2019-11-04 at 9.23.43 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Accordion",
+        "Button",
+        "Badge",
+        "Search Bar",
+        "Dropdown Menu"
+      ],
+      "hash": "949055bb67cc8afa"
+    },
+    {
+      "id": "5xrm0pav",
+      "file": "Screen Shot 2019-11-04 at 9.23.55 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "6ecf52ab70fe0da7"
+    },
+    {
+      "id": "3ses1kwj",
+      "file": "Screen Shot 2019-11-04 at 9.24.05 AM.png",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon"
+      ],
+      "hash": "17facf99c77de1d6"
+    },
+    {
+      "id": "p1z4t1ba",
+      "file": "Screen Shot 2019-11-04 at 9.24.21 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "6bea0d5bdb6405c8"
+    },
+    {
+      "id": "zj5d92jn",
+      "file": "Screen Shot 2019-11-04 at 9.24.31 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Grid List",
+        "Badge"
+      ],
+      "hash": "2b22c56df0b6c1ad"
+    },
+    {
+      "id": "xgnmja9d",
+      "file": "Screen Shot 2019-11-04 at 9.24.38 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "c0b87dd76c5e7dd4"
+    },
+    {
+      "id": "cp2tpt48",
+      "file": "Screen Shot 2019-11-04 at 9.24.54 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Tile"
+      ],
+      "hash": "63a2caecd52cb954"
+    },
+    {
+      "id": "q4ag7nz1",
+      "file": "Screen Shot 2019-11-04 at 9.25.04 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Table",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "ee9229a54ea59ec2"
+    },
+    {
+      "id": "0fe0vrtj",
+      "file": "Screen Shot 2019-11-04 at 9.25.18 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Table",
+        "Tile"
+      ],
+      "hash": "7e0153232d9f693c"
+    },
+    {
+      "id": "yc5hk8na",
+      "file": "Screen Shot 2019-11-04 at 9.27.16 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Accordion",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "8d904fae428d0444"
+    },
+    {
+      "id": "qb4w4f1m",
+      "file": "Screen Shot 2019-11-04 at 9.27.42 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Search Bar"
+      ],
+      "hash": "37b1821adbfc6c42"
+    },
+    {
+      "id": "dcfkgwf2",
+      "file": "Screen Shot 2019-11-04 at 9.28.46 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "e7b6dc500be14a6a"
+    },
+    {
+      "id": "xvgv8rk6",
+      "file": "Screen Shot 2020-09-03 at 10.41.35 AM.png",
+      "tags": [
+        "Feedback",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Dialog"
+      ],
+      "hash": "3d65b33b3f557b11"
+    },
+    {
+      "id": "w0cy9q3x",
+      "file": "Screen Shot 2020-12-07 at 8.27.45 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Card"
+      ],
+      "hash": "3895bac33b801585"
+    },
+    {
+      "id": "28zzqt8j",
+      "file": "Screen Shot 2021-12-19 at 8.45.34 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Divider"
+      ],
+      "hash": "58f5ae3eba4012ec"
+    },
+    {
+      "id": "cst1qsj1",
+      "file": "Screenshot 2026-08-26 at 8.31.01 AM.png",
+      "tags": [
+        "Home",
+        "Empty State",
+        "Side Navigation",
+        "Card",
+        "Banner",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Illustration",
+        "Icon"
+      ],
+      "hash": "8832a363a96a3aed"
+    },
+    {
+      "id": "34m59wpv",
+      "file": "Screenshot 2026-08-26 at 8.43.56 AM.png",
+      "tags": [
+        "Add & Create",
+        "Feature Info",
+        "Popover",
+        "Full-Screen Overlay",
+        "Text Field",
+        "Card",
+        "Thumbnail",
+        "Button"
+      ],
+      "hash": "421eda735720a1a0"
+    },
+    {
+      "id": "973393fs",
+      "file": "Screenshot 2026-08-26 at 8.44.03 AM.png",
+      "tags": [
+        "Add & Create",
+        "Full-Screen Overlay",
+        "Text Field",
+        "Card",
+        "Thumbnail",
+        "Button"
+      ],
+      "hash": "661f5511186087f1"
+    },
+    {
+      "id": "kbeys5xd",
+      "file": "Screenshot 2026-08-26 at 8.46.20 AM.png",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Loading",
+        "Popover",
+        "Feature Info",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "41ec386bedda61da"
+    },
+    {
+      "id": "zxtv426c",
+      "file": "Screenshot 2026-08-26 at 8.46.35 AM.png",
+      "tags": [
+        "Chat Bot",
+        "Loading",
+        "Table",
+        "Dialog",
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Side Navigation",
+        "Toolbar",
+        "Tab",
+        "Button"
+      ],
+      "hash": "41b7ed851a880c1a"
+    },
+    {
+      "id": "9sxe1krc",
+      "file": "Screenshot 2026-08-26 at 8.46.49 AM.png",
+      "tags": [
+        "Internal Tool",
+        "Empty State",
+        "Illustration",
+        "Table",
+        "Side Navigation",
+        "Toolbar",
+        "Tab",
+        "Button",
+        "Chat Bot"
+      ],
+      "hash": "e7840ad26d989117"
+    },
+    {
+      "id": "5w9r7k84",
+      "file": "Screenshot 2026-08-26 at 8.47.31 AM.png",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Goal & Task",
+        "Feedback",
+        "Card",
+        "Table",
+        "Tab",
+        "Toolbar",
+        "Illustration",
+        "Button"
+      ],
+      "hash": "fb889a10494ed03c"
+    },
+    {
+      "id": "apyw1bdx",
+      "file": "Screenshot 2026-08-26 at 8.48.34 AM.png",
+      "tags": [
+        "Table",
+        "Invite Teammates",
+        "Popover",
+        "Card",
+        "Avatar",
+        "Photo",
+        "Link",
+        "Tab",
+        "Toolbar",
+        "Button"
+      ],
+      "hash": "d876f20a9d7f3932"
+    },
+    {
+      "id": "gdfsf6ka",
+      "file": "Screenshot 2026-08-26 at 8.48.47 AM.png",
+      "tags": [
+        "Table",
+        "Goal & Task",
+        "Chat Detail",
+        "Feedback",
+        "Link",
+        "Tab",
+        "Toolbar",
+        "Side Navigation",
+        "Button"
+      ],
+      "hash": "3df283008f769e2e"
+    },
+    {
+      "id": "sj2w8yke",
+      "file": "Screenshot 2026-08-26 at 8.49.07 AM.png",
+      "tags": [
+        "Internal Tool",
+        "Canvas",
+        "Feature Info",
+        "Dialog",
+        "Card",
+        "Illustration",
+        "Switch",
+        "Badge",
+        "Tab",
+        "Button"
+      ],
+      "hash": "92cd1a30041da0c1"
+    },
+    {
+      "id": "gp3kzc43",
+      "file": "Screenshot 2026-08-26 at 8.49.13 AM.png",
+      "tags": [
+        "Internal Tool",
+        "Canvas",
+        "Card",
+        "Switch",
+        "Stacked List",
+        "Search Bar",
+        "Toolbar",
+        "Tab",
+        "Button"
+      ],
+      "hash": "4924e6cab6c9ca9f"
+    },
+    {
+      "id": "j5mwshp2",
+      "file": "Screenshot 2026-08-26 at 8.49.18 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Side Navigation",
+        "Breadcrumbs",
+        "Select",
+        "Toolbar",
+        "Tab",
+        "Button"
+      ],
+      "hash": "53ae9e61351e898c"
+    },
+    {
+      "id": "gmnsgnr6",
+      "file": "Screenshot 2026-08-26 at 8.49.27 AM.png",
+      "tags": [
+        "Charts",
+        "Dashboard",
+        "Card",
+        "Tile",
+        "Side Navigation",
+        "Breadcrumbs",
+        "Select",
+        "Toolbar",
+        "Button"
+      ],
+      "hash": "07de29a7eff94c4e"
+    },
+    {
+      "id": "9nxq08z9",
+      "file": "Screenshot 2026-08-26 at 8.49.32 AM.png",
+      "tags": [
+        "Table",
+        "Filter & Sort",
+        "Tab",
+        "Chip",
+        "Badge",
+        "Side Navigation",
+        "Breadcrumbs",
+        "Toolbar",
+        "Button"
+      ],
+      "hash": "0e915e52be4d2841"
+    },
+    {
+      "id": "d2mgx6w8",
+      "file": "Screenshot 2026-08-26 at 8.49.39 AM.png",
+      "tags": [
+        "Table",
+        "Filter & Sort",
+        "Accordion",
+        "Side Navigation",
+        "Breadcrumbs",
+        "Select",
+        "Toolbar",
+        "Button"
+      ],
+      "hash": "58590b1954a78675"
+    },
+    {
+      "id": "rvkg0g2j",
+      "file": "Screenshot 2026-08-26 at 8.49.47 AM.png",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Date Picker",
+        "Select",
+        "Hero Image",
+        "Divider",
+        "Tab",
+        "Button"
+      ],
+      "hash": "8930d92ea26074b5"
+    },
+    {
+      "id": "njz1729h",
+      "file": "Screenshot 2026-08-26 at 8.50.22 AM.png",
+      "tags": [
+        "Table",
+        "Dashboard",
+        "Toolbar",
+        "Tab",
+        "Side Navigation",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "fb281bf2807a8854"
+    },
+    {
+      "id": "y1egr1e5",
+      "file": "Screenshot 2026-08-26 at 8.50.28 AM.png",
+      "tags": [
+        "Table",
+        "Tooltip",
+        "Toolbar",
+        "Tab",
+        "Side Navigation",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "148d9ecce35949f2"
+    },
+    {
+      "id": "0ts052w2",
+      "file": "screencapture-airtable-tblTpoCRrjKmIMDYW-viwgWHyauOshLdZqq-recCR0ekqBs6SBfUx-2019-11-04-09_18_27.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ceecece78cb75625"
+    },
+    {
+      "id": "pcwe7bvb",
+      "file": "screenshot-1.png",
+      "tags": [
+        "Kanban Board",
+        "Table",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "307415e536b1021c"
+    },
+    {
+      "id": "yzbrfhrd",
+      "file": "screenshot-2.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Dropdown Menu"
+      ],
+      "hash": "60d1b54d3d189e83"
+    },
+    {
+      "id": "g95nwv15",
+      "file": "screenshot-3.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Search Bar"
+      ],
+      "hash": "ce1c21fd21dfb989"
+    },
+    {
+      "id": "aa6xjget",
+      "file": "screenshot-4.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Table",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "45b307619b668810"
+    },
+    {
+      "id": "kts4588h",
+      "file": "screenshot-5.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Combobox",
+        "Date Picker"
+      ],
+      "hash": "e8980372597a2b95"
+    }
+  ]
+}

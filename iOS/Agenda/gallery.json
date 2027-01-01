@@ -1,0 +1,806 @@
+{
+  "name": "Agenda",
+  "category": "Notes & Documents",
+  "styles": [
+    "Dark Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Masonry Layout",
+    "Sticky Header",
+    "Filters",
+    "Responsive Grid",
+    "Card Layout",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "abgb5ttw",
+      "file": "20180613_122227000_iOS.png",
+      "tags": [
+        "Event Detail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "43e6bf087f850b4e"
+    },
+    {
+      "id": "r5xcwdpm",
+      "file": "20180613_122239000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c5ed50c08887da42"
+    },
+    {
+      "id": "2fqbwj25",
+      "file": "20180613_122301000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "3e7243e3ae0160e1"
+    },
+    {
+      "id": "rrnm62b9",
+      "file": "20180613_122308000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "1291527c28d020d6"
+    },
+    {
+      "id": "7hx9391m",
+      "file": "20180613_122320000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "05302c0641bb69ef"
+    },
+    {
+      "id": "qtj58cg0",
+      "file": "20180613_122330000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "422d0fb758d17816"
+    },
+    {
+      "id": "2anaytrd",
+      "file": "20180613_122335000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "05222bba0d296ba4"
+    },
+    {
+      "id": "ws4wtq15",
+      "file": "20180613_122341000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "2622b0353c8f16f0"
+    },
+    {
+      "id": "fspbphfb",
+      "file": "20180613_122350000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "597dedbcaec47a79"
+    },
+    {
+      "id": "aq5s6qx5",
+      "file": "20180613_122358000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c89baea438ebd1bd"
+    },
+    {
+      "id": "q7twfksz",
+      "file": "20180613_122408000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "641688e82f13f833"
+    },
+    {
+      "id": "bfk2p937",
+      "file": "20180613_122420000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Icon",
+        "Illustration",
+        "Button"
+      ],
+      "hash": "07b2a910f7996f41"
+    },
+    {
+      "id": "zvqq7cah",
+      "file": "20180613_122436000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Divider"
+      ],
+      "hash": "5efba8b6858f046e"
+    },
+    {
+      "id": "h50f5a9t",
+      "file": "20180613_122500000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Accordion",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Divider"
+      ],
+      "hash": "aadfe82f39567585"
+    },
+    {
+      "id": "x1qhgd13",
+      "file": "20180613_122537000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "14fce048c3a4cdff"
+    },
+    {
+      "id": "age3rc7p",
+      "file": "20180613_122602000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Date Picker"
+      ],
+      "hash": "8f11afff8bd24c59"
+    },
+    {
+      "id": "tqy5zabp",
+      "file": "20180613_122605000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a728319c52e0dadb"
+    },
+    {
+      "id": "kcw1a345",
+      "file": "20180613_122611000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "159956375412a8bb"
+    },
+    {
+      "id": "yrhnf7yp",
+      "file": "20180613_122616000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Accordion",
+        "Card",
+        "Divider"
+      ],
+      "hash": "b812eb2d37452f1d"
+    },
+    {
+      "id": "nkz7g6zw",
+      "file": "20180613_122622000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "51da0a27b082da29"
+    },
+    {
+      "id": "20yx3aeg",
+      "file": "20180613_122640000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "813de80a41e5a299"
+    },
+    {
+      "id": "xp7w81yv",
+      "file": "20180613_122701000_iOS.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Icon",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "82e4d2a4efd57d0f"
+    },
+    {
+      "id": "shv86hmz",
+      "file": "20180613_122741000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ca9a113fbfa46f13"
+    },
+    {
+      "id": "b5ekmmv6",
+      "file": "IMG_0127.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Checkbox"
+      ],
+      "form_factor": "tablet",
+      "hash": "176032e037a6a651"
+    },
+    {
+      "id": "hsddz942",
+      "file": "IMG_0128.png",
+      "tags": [
+        "Feature Info",
+        "Illustration",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "4fae6617af839f95"
+    },
+    {
+      "id": "crha0s03",
+      "file": "IMG_0129.png",
+      "tags": [
+        "Feature Info",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "da1aad8b0aeb8c2d"
+    },
+    {
+      "id": "0pz8s1a9",
+      "file": "IMG_0130.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "0adccca0d4686c02"
+    },
+    {
+      "id": "gevc4tv8",
+      "file": "IMG_0131.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "6878c5a898ff277e"
+    },
+    {
+      "id": "ez5m8bwj",
+      "file": "IMG_0132.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "9920a1517077386a"
+    },
+    {
+      "id": "9t05es2s",
+      "file": "IMG_0133.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "0142728edc59d7d1"
+    },
+    {
+      "id": "ws3gq93m",
+      "file": "IMG_0134.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "form_factor": "tablet",
+      "hash": "9ea0599c3a527549"
+    },
+    {
+      "id": "0863yjbd",
+      "file": "IMG_0135.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "form_factor": "tablet",
+      "hash": "08801883c6c35b02"
+    },
+    {
+      "id": "758aw182",
+      "file": "IMG_0136.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "form_factor": "tablet",
+      "hash": "b4bff80e739e9102"
+    },
+    {
+      "id": "npx4b6hq",
+      "file": "IMG_0137.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Keyboard Key",
+        "Card",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "70242c4a18cc9423"
+    },
+    {
+      "id": "xkv59tg5",
+      "file": "IMG_0138.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "ae1ef2b5915b64a1"
+    },
+    {
+      "id": "qw6vsw64",
+      "file": "IMG_0139.png",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Search Bar",
+        "Avatar"
+      ],
+      "form_factor": "tablet",
+      "hash": "13994d2b7de0de4c"
+    },
+    {
+      "id": "e95qx8wk",
+      "file": "IMG_0140.png",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Search Bar",
+        "Floating Action Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "4e71fcb0bcbb36cb"
+    },
+    {
+      "id": "9fa64avw",
+      "file": "IMG_0141.png",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "fcf54eb0d693728b"
+    },
+    {
+      "id": "aqk14bp7",
+      "file": "IMG_0142.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "94f2ac42a5bdc542"
+    },
+    {
+      "id": "r3fe1b72",
+      "file": "IMG_0143.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Banner"
+      ],
+      "form_factor": "tablet",
+      "hash": "ea9d90aa031aa91d"
+    },
+    {
+      "id": "rs8r1pdv",
+      "file": "IMG_0144.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "ab462b1a08c08fa8"
+    },
+    {
+      "id": "1yjjejdm",
+      "file": "IMG_0145.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "0862737a8fa099cb"
+    },
+    {
+      "id": "38z8mdg2",
+      "file": "IMG_0146.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "e1b9fde4b1c28f26"
+    },
+    {
+      "id": "4egvnbqp",
+      "file": "IMG_0147.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "2e6e80d6ac96ca38"
+    },
+    {
+      "id": "kadfygbp",
+      "file": "IMG_0148.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Toast"
+      ],
+      "form_factor": "tablet",
+      "hash": "cabe8eb10cf85f23"
+    },
+    {
+      "id": "yn7mc1yr",
+      "file": "IMG_0149.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Keyboard Key",
+        "Avatar",
+        "Icon",
+        "Illustration"
+      ],
+      "form_factor": "tablet",
+      "hash": "c67fc4fde91093ae"
+    },
+    {
+      "id": "4w6yyptj",
+      "file": "IMG_0150.png",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Dropdown Menu",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "54238b74145bcc5b"
+    },
+    {
+      "id": "1qt0a2p0",
+      "file": "IMG_0151.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "a50c898a345798d8"
+    },
+    {
+      "id": "1h8ac8n0",
+      "file": "IMG_0152.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Search Bar",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "897505fee521b641"
+    },
+    {
+      "id": "xtqj9ff8",
+      "file": "IMG_0153.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "form_factor": "tablet",
+      "hash": "57e9412a137036ec"
+    },
+    {
+      "id": "6dgqk33x",
+      "file": "IMG_0154.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "105c0447eeec79e1"
+    },
+    {
+      "id": "709nzwk5",
+      "file": "IMG_0155.png",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Color Picker",
+        "Button",
+        "Keyboard Key",
+        "Dialog"
+      ],
+      "form_factor": "tablet",
+      "hash": "d0f03c8447135612"
+    },
+    {
+      "id": "782pr61k",
+      "file": "IMG_0156.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "d45575161fcbdf6a"
+    },
+    {
+      "id": "9gz7f8pz",
+      "file": "IMG_0157.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "9d77354f5b4b3839"
+    },
+    {
+      "id": "a0704cw9",
+      "file": "IMG_0158.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "3add74a09ca3c8f2"
+    },
+    {
+      "id": "5x693t48",
+      "file": "IMG_0159.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "565800051cfb4d28"
+    },
+    {
+      "id": "mws04jfg",
+      "file": "IMG_0160.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Slider",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "0d01d3f42088d3e9"
+    },
+    {
+      "id": "dnv5bqj4",
+      "file": "IMG_0161.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "form_factor": "tablet",
+      "hash": "a18d59e4f4e4c14a"
+    },
+    {
+      "id": "pavahjjz",
+      "file": "IMG_0162.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "form_factor": "tablet",
+      "hash": "e97d7ca41e421309"
+    },
+    {
+      "id": "nt4akjrv",
+      "file": "IMG_0163.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "38af5d7b1dff079d"
+    }
+  ]
+}

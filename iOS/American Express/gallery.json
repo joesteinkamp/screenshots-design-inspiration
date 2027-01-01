@@ -1,0 +1,248 @@
+{
+  "name": "American Express",
+  "category": "Personal Finance",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Masonry Layout",
+    "Card Layout",
+    "Biometric Authentication",
+    "Onboarding",
+    "Permission Dialog",
+    "Account Dashboard",
+    "Branded Pattern Background",
+    "Mobile Login",
+    "Grouped List",
+    "Call to Action"
+  ],
+  "screenshots": [
+    {
+      "id": "4yb16cgm",
+      "file": "IMG_1590.PNG",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c974c901f7e8c9eb"
+    },
+    {
+      "id": "0m1s7mm7",
+      "file": "IMG_1591.PNG",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "a875b6368e705b0a"
+    },
+    {
+      "id": "8b09amyr",
+      "file": "IMG_1592.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "532f31d1834c1f94"
+    },
+    {
+      "id": "38pyx1sn",
+      "file": "IMG_1593.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "180eb16db3df15c0"
+    },
+    {
+      "id": "cq7dsmn9",
+      "file": "IMG_1594.PNG",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e071e0e7135acf8c"
+    },
+    {
+      "id": "3wdwkg7v",
+      "file": "IMG_1595.PNG",
+      "tags": [
+        "Account Setup",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "96e4380a6818bd4f"
+    },
+    {
+      "id": "ghs9j2xg",
+      "file": "IMG_1596.PNG",
+      "tags": [
+        "Account Setup",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8af1213afb93c811"
+    },
+    {
+      "id": "9xn0843c",
+      "file": "IMG_1597.PNG",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "eb37a2527b1d259a"
+    },
+    {
+      "id": "6pcw9asw",
+      "file": "IMG_1598.PNG",
+      "tags": [
+        "Account Setup",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "1e2069bdf4489fb2"
+    },
+    {
+      "id": "vszjdc87",
+      "file": "IMG_1599.PNG",
+      "tags": [
+        "Account Setup",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "b95801e6f06fb392"
+    },
+    {
+      "id": "q3sx1jee",
+      "file": "IMG_1600.PNG",
+      "tags": [
+        "Acknowledgement & Success",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "41ba772f1bc21d64"
+    },
+    {
+      "id": "v0sr2tw1",
+      "file": "IMG_1601.PNG",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "7becae080c83e3d5"
+    },
+    {
+      "id": "kkvsy41s",
+      "file": "IMG_1602.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "a24505d941d3c34b"
+    },
+    {
+      "id": "0pqzrzh6",
+      "file": "IMG_1603.PNG",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "04f98711782e4e1f"
+    },
+    {
+      "id": "mzz5vcax",
+      "file": "IMG_1604.PNG",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d77aac73c4d6fa32"
+    },
+    {
+      "id": "0zjfgy1x",
+      "file": "IMG_1605.PNG",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "d990a3f9da8e935f"
+    },
+    {
+      "id": "d5m46034",
+      "file": "IMG_1606.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "f38376ce9874efe6"
+    },
+    {
+      "id": "jswqmqy0",
+      "file": "IMG_1607.PNG",
+      "tags": [
+        "Payment Method",
+        "Card",
+        "Button",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "2d9e31694e9e508d"
+    },
+    {
+      "id": "0cw077z6",
+      "file": "IMG_1608.PNG",
+      "tags": [
+        "Payment Method",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "db8be932bf427f44"
+    },
+    {
+      "id": "c1xtn0s7",
+      "file": "IMG_1609.PNG",
+      "tags": [
+        "Help & Support",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "b63f3b68b5332519"
+    }
+  ]
+}

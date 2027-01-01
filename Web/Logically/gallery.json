@@ -1,0 +1,314 @@
+{
+  "name": "Logically",
+  "category": "Research & Search",
+  "styles": [
+    "Minimalist",
+    "Clean",
+    "Information-dense"
+  ],
+  "tags": [
+    "Collaborative Workspace",
+    "Documentation",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "ahg6geya",
+      "file": "Screenshot 2025-06-06 at 12.34.33 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "f1cdca138c55c784"
+    },
+    {
+      "id": "znqcj8r7",
+      "file": "Screenshot 2025-06-06 at 12.34.37 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9b1a2269543184d4"
+    },
+    {
+      "id": "8y4pz01s",
+      "file": "Screenshot 2025-06-06 at 12.34.51 PM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "26285c4990beb612"
+    },
+    {
+      "id": "jrr2bgf5",
+      "file": "Screenshot 2025-06-06 at 12.35.03 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "248e4753182d0fdd"
+    },
+    {
+      "id": "w4k84gdz",
+      "file": "Screenshot 2025-06-06 at 12.35.21 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "460e354514590eae"
+    },
+    {
+      "id": "xm9grr3z",
+      "file": "Screenshot 2025-06-06 at 12.36.02 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "b2e834382906ad77"
+    },
+    {
+      "id": "avesvy8w",
+      "file": "Screenshot 2025-06-06 at 12.36.09 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5ed989de43d3b6f8"
+    },
+    {
+      "id": "zx7nhvve",
+      "file": "Screenshot 2025-06-06 at 12.36.19 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "112888164b89c17e"
+    },
+    {
+      "id": "nhh10hr9",
+      "file": "Screenshot 2025-06-06 at 12.36.54 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "6e9357ba5d3148cd"
+    },
+    {
+      "id": "gyq2d963",
+      "file": "Screenshot 2025-06-06 at 12.37.02 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "a11c3ac864355302"
+    },
+    {
+      "id": "n0ezy2v8",
+      "file": "Screenshot 2025-06-06 at 12.37.12 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "96b9e0db0713cae7"
+    },
+    {
+      "id": "nk0q7wce",
+      "file": "Screenshot 2025-06-06 at 12.37.20 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "63e471dd6a35b0d5"
+    },
+    {
+      "id": "rn8f5jxh",
+      "file": "Screenshot 2025-06-06 at 12.37.29 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "eda78515b747a830"
+    },
+    {
+      "id": "w50zzds3",
+      "file": "Screenshot 2025-06-06 at 12.37.34 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "9a3dc4a07df9b557"
+    },
+    {
+      "id": "w9t0gw4x",
+      "file": "Screenshot 2025-06-06 at 12.37.57 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "1f19898b8cde2358"
+    },
+    {
+      "id": "g1kcz3n6",
+      "file": "Screenshot 2025-06-06 at 12.38.05 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Card",
+        "Table"
+      ],
+      "hash": "ddba4677f3207a6c"
+    },
+    {
+      "id": "r0tt8de7",
+      "file": "Screenshot 2025-06-06 at 12.41.09 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Divider",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "6a2cb7213de6a504"
+    },
+    {
+      "id": "tbpc2j96",
+      "file": "Screenshot 2025-06-06 at 12.41.10 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "3ef14c7d85f7b28b"
+    },
+    {
+      "id": "9wdfq7hc",
+      "file": "Screenshot 2025-06-06 at 12.41.29 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Table"
+      ],
+      "hash": "b5c5daed871559e9"
+    },
+    {
+      "id": "kh1b98v5",
+      "file": "Screenshot 2025-06-06 at 12.42.44 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "ffba8f621ab2c7d4"
+    },
+    {
+      "id": "e20731vc",
+      "file": "Screenshot 2025-06-06 at 12.42.53 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "961c01e282ed257b"
+    },
+    {
+      "id": "c11fn8vj",
+      "file": "Screenshot 2025-06-06 at 12.43.10 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Link",
+        "Search Bar"
+      ],
+      "hash": "2dcd3301ce49471d"
+    }
+  ]
+}

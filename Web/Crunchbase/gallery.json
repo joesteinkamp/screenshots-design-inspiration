@@ -1,0 +1,816 @@
+{
+  "name": "Crunchbase",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Light Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "Finance",
+    "Analytics"
+  ],
+  "screenshots": [
+    {
+      "id": "rr1e6qsg",
+      "file": "Screen Shot 2021-05-05 at 2.12.59 PM.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "b7d4e26301decbec"
+    },
+    {
+      "id": "yrx8rc17",
+      "file": "Screen Shot 2021-05-05 at 2.13.04 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "f55e6de7ba982e01"
+    },
+    {
+      "id": "ck57pw0x",
+      "file": "Screen Shot 2021-05-05 at 2.13.10 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a808336c5317029c"
+    },
+    {
+      "id": "ar0f8b1f",
+      "file": "Screen Shot 2021-05-05 at 2.13.14 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "7ab23fdca73bfad4"
+    },
+    {
+      "id": "qay04apa",
+      "file": "Screen Shot 2021-05-05 at 2.13.22 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d562f97b2ed0285c"
+    },
+    {
+      "id": "vjtmpwj5",
+      "file": "Screen Shot 2021-05-05 at 2.13.39 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ec55013c53f3f3b8"
+    },
+    {
+      "id": "wx7t79rw",
+      "file": "Screen Shot 2021-05-05 at 2.13.43 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "2ecdaf6272c1edf1"
+    },
+    {
+      "id": "7cej1j3q",
+      "file": "Screen Shot 2021-05-05 at 2.13.53 PM.png",
+      "tags": [
+        "Home",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "69a0a3f77ef67430"
+    },
+    {
+      "id": "54j6ws40",
+      "file": "Screen Shot 2021-05-05 at 2.13.58 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "0455d046e43bc4eb"
+    },
+    {
+      "id": "c8jpqct9",
+      "file": "Screen Shot 2021-05-05 at 2.14.10 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "daa2341cc0953ca4"
+    },
+    {
+      "id": "mjk2vwhq",
+      "file": "Screen Shot 2021-05-05 at 2.14.12 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "e727264964af183d"
+    },
+    {
+      "id": "r8db5pfz",
+      "file": "Screen Shot 2021-05-05 at 2.14.16 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "b1f7125c8bd5afe8"
+    },
+    {
+      "id": "215cqczb",
+      "file": "Screen Shot 2021-05-05 at 2.14.19 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8cceb559e6bfea2b"
+    },
+    {
+      "id": "jsmrzbbk",
+      "file": "Screen Shot 2021-05-05 at 2.14.22 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "7ab2cd4b1b657d99"
+    },
+    {
+      "id": "d5hmkydg",
+      "file": "Screen Shot 2021-05-05 at 2.14.25 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "f7c8179f35b4756a"
+    },
+    {
+      "id": "m0n9qht9",
+      "file": "Screen Shot 2021-05-05 at 2.14.28 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "107c03462ee5e392"
+    },
+    {
+      "id": "mg28ggyf",
+      "file": "Screen Shot 2021-05-05 at 2.14.32 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "bbfebb195b60f085"
+    },
+    {
+      "id": "drs79wcv",
+      "file": "Screen Shot 2021-05-05 at 2.14.47 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "10f86a9cf00821fb"
+    },
+    {
+      "id": "tjthh9tf",
+      "file": "Screen Shot 2021-05-05 at 2.14.49 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Hero Image",
+        "Banner",
+        "Card"
+      ],
+      "hash": "079dd53af4249345"
+    },
+    {
+      "id": "fxharcb7",
+      "file": "Screen Shot 2021-05-05 at 2.14.51 PM.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "8fe0dc4b6dc5ca98"
+    },
+    {
+      "id": "f8z0r9a4",
+      "file": "Screen Shot 2021-05-05 at 2.14.59 PM.png",
+      "tags": [
+        "Pricing",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "242fd5c1646bc36f"
+    },
+    {
+      "id": "xpryhvsf",
+      "file": "Screen Shot 2021-05-05 at 2.15.06 PM.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "7a6b462da0fac0ec"
+    },
+    {
+      "id": "kdz424rm",
+      "file": "Screen Shot 2021-05-05 at 2.15.15 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "7a1ee5a01c6259f2"
+    },
+    {
+      "id": "2q9ntkz3",
+      "file": "Screen Shot 2021-05-05 at 2.15.48 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Accordion"
+      ],
+      "hash": "e5972d88f2633621"
+    },
+    {
+      "id": "pkckznj6",
+      "file": "Screen Shot 2021-05-05 at 2.15.59 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "3321bddd0a0d7e26"
+    },
+    {
+      "id": "4k8dz36a",
+      "file": "Screen Shot 2021-05-05 at 2.16.08 PM.png",
+      "tags": [
+        "Signup",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "2a83f671d1709c24"
+    },
+    {
+      "id": "5y0s0cry",
+      "file": "Screen Shot 2021-05-05 at 2.16.15 PM.png",
+      "tags": [
+        "Signup",
+        "Segmented Control",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Dropdown Menu"
+      ],
+      "hash": "51369498a61090b4"
+    },
+    {
+      "id": "jah8n3ag",
+      "file": "Screen Shot 2021-05-05 at 2.16.19 PM.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "86ef7b9decd338bd"
+    },
+    {
+      "id": "cd4kxzbr",
+      "file": "Screen Shot 2021-05-05 at 2.16.28 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Search Bar",
+        "Button",
+        "Icon"
+      ],
+      "hash": "ec75460be530832f"
+    },
+    {
+      "id": "cxks2kdq",
+      "file": "Screen Shot 2021-05-05 at 2.16.42 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "0923d120fffe51b6"
+    },
+    {
+      "id": "wzzna820",
+      "file": "Screen Shot 2021-05-05 at 2.17.04 PM.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Search Bar",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "baf8b0ef11f37f47"
+    },
+    {
+      "id": "c295d86g",
+      "file": "Screen Shot 2021-05-05 at 2.17.07 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Button",
+        "Tab"
+      ],
+      "hash": "eaf1ea20de2af1a8"
+    },
+    {
+      "id": "ne3n3r1d",
+      "file": "Screen Shot 2021-05-05 at 2.17.16 PM.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "ac8c2e11e61f01d0"
+    },
+    {
+      "id": "r0ps9j45",
+      "file": "Screen Shot 2021-05-05 at 2.17.20 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "8e34cb2be82ef356"
+    },
+    {
+      "id": "qfk18kxe",
+      "file": "Screen Shot 2021-05-05 at 2.17.29 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "77d88ba2e3aa5c3f"
+    },
+    {
+      "id": "ajxscb3a",
+      "file": "Screen Shot 2021-05-05 at 2.17.47 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Badge"
+      ],
+      "hash": "1dedf07cbaca9d05"
+    },
+    {
+      "id": "6f7q19f8",
+      "file": "Screen Shot 2021-05-05 at 2.18.06 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "c337f3b1c932a3d9"
+    },
+    {
+      "id": "mv7f79bd",
+      "file": "Screen Shot 2021-05-05 at 2.18.16 PM.png",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "abd02b754574323e"
+    },
+    {
+      "id": "t78fq52s",
+      "file": "Screen Shot 2021-05-05 at 2.18.27 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a83b5f312c08f3c1"
+    },
+    {
+      "id": "44vevbw7",
+      "file": "Screen Shot 2021-05-05 at 2.18.32 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "1c83da1e3000c314"
+    },
+    {
+      "id": "ze7v11d7",
+      "file": "Screen Shot 2021-05-05 at 2.18.56 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "2e9e5696ad66c5c3"
+    },
+    {
+      "id": "fxsgdhdr",
+      "file": "Screen Shot 2021-05-05 at 2.19.05 PM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "998232c097c7db4b"
+    },
+    {
+      "id": "n4dm43tc",
+      "file": "Screen Shot 2021-05-05 at 2.19.13 PM.png",
+      "tags": [
+        "Home",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d34bc8838cd0cfc0"
+    },
+    {
+      "id": "r3tptyxh",
+      "file": "Screen Shot 2021-05-05 at 2.19.24 PM.png",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "0554c43a620af07f"
+    },
+    {
+      "id": "7hegxwxs",
+      "file": "Screen Shot 2021-05-05 at 2.26.26 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "408fa5d6732f81e2"
+    },
+    {
+      "id": "5p0s35sx",
+      "file": "Screen Shot 2021-05-05 at 2.26.30 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b3adb0495c557ac9"
+    },
+    {
+      "id": "wj8eg9x0",
+      "file": "Screen Shot 2021-05-05 at 2.26.32 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "1adc3242448d6c81"
+    },
+    {
+      "id": "21yy9e2p",
+      "file": "Screen Shot 2021-05-05 at 2.26.38 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ab512a609cdcf982"
+    },
+    {
+      "id": "zxasjyn3",
+      "file": "Screen Shot 2021-05-05 at 2.26.42 PM.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "f8ea941ec28bf1e8"
+    },
+    {
+      "id": "4bkpnh94",
+      "file": "Screen Shot 2021-05-05 at 2.26.53 PM.png",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Badge"
+      ],
+      "hash": "8eb829807967a56f"
+    },
+    {
+      "id": "sm1g5qn6",
+      "file": "Screen Shot 2021-05-05 at 2.26.58 PM.png",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "569e162efc5d61c2"
+    },
+    {
+      "id": "261ynvr2",
+      "file": "Screen Shot 2021-05-05 at 2.27.04 PM.png",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "30fc7dae89a16d38"
+    },
+    {
+      "id": "yexcvh27",
+      "file": "Screen Shot 2021-05-05 at 2.27.08 PM.png",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon"
+      ],
+      "hash": "ec22af8c8d74e57d"
+    },
+    {
+      "id": "8gnd2hcn",
+      "file": "Screen Shot 2021-05-05 at 2.27.12 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b169401f53b5935b"
+    },
+    {
+      "id": "mjw40s9s",
+      "file": "Screen Shot 2021-05-05 at 2.27.17 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "a0ea2b9ceb66d5c3"
+    },
+    {
+      "id": "vvvgrj70",
+      "file": "Screen Shot 2021-05-05 at 2.27.22 PM.png",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "7218574f921b20d7"
+    },
+    {
+      "id": "p2t9x1ea",
+      "file": "Screen Shot 2021-05-05 at 2.27.25 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar",
+        "Divider"
+      ],
+      "hash": "f4ffeccf329cbe73"
+    },
+    {
+      "id": "e89kpgsd",
+      "file": "Screen Shot 2021-05-05 at 2.27.29 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "e404a60b01f20805"
+    },
+    {
+      "id": "jw3t4ee8",
+      "file": "Screen Shot 2021-05-05 at 2.27.33 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Table"
+      ],
+      "hash": "2189220565f4eace"
+    }
+  ]
+}

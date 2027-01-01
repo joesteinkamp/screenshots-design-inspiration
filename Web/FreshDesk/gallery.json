@@ -1,0 +1,383 @@
+{
+  "name": "FreshDesk",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Support Dashboard",
+    "Ticketing",
+    "Sidebar Navigation",
+    "Analytics",
+    "Charts"
+  ],
+  "screenshots": [
+    {
+      "id": "dcm6vfhc",
+      "file": "cjick58j501o0imfzgv7yktmo-website-support-2x.full.png",
+      "tags": [
+        "Feedback",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "cf9f18635270b4b0"
+    },
+    {
+      "id": "42ptez61",
+      "file": "cjiu71kz1000dz6fzhxsqv04p-sla-management.full.png",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu",
+        "Slider",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "6f510024fb458526"
+    },
+    {
+      "id": "9xx4bt7s",
+      "file": "cjiu71m7q001bz6fz4wb9pxws-ticket-list.full.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Table",
+        "Segmented Control"
+      ],
+      "hash": "7f56f1abc0161471"
+    },
+    {
+      "id": "qxx9tc24",
+      "file": "cjojuanc4005asgg0tby651ye-collaborations-made-stronger-2x-88fe9a6e.full.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "874667bb227ce59e"
+    },
+    {
+      "id": "tsgfadsm",
+      "file": "cjojup2t9002pugfzylwzskn1-answers-made-available-faster-2x-28ee3cb8.full.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "638e8b13597e849d"
+    },
+    {
+      "id": "8gmhvbb8",
+      "file": "cjojux6fu0049tnfz0otiywnq-insights-made-more-accessible-2x-b65acc39.full.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Badge",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "bb71e0d3d4732e22"
+    },
+    {
+      "id": "rc2t8k4s",
+      "file": "cjqmb041a007mrmg06h4sh3l2-conversations-made-easier.full.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "8fb744a2eaafe707"
+    },
+    {
+      "id": "921m86xw",
+      "file": "cjqnq367r00yaecg0dcha200t-view-insights-at-a-glance-new-2x-ec9b5a83.full.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "18ed59037fdade51"
+    },
+    {
+      "id": "r6vme1q1",
+      "file": "cjselv63r000glvg0dv8o3z7e-ticket-list.full.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Toolbar"
+      ],
+      "hash": "c414210c13d1cdca"
+    },
+    {
+      "id": "vw6scq1g",
+      "file": "cjselxyyw003ulvg0onyiktqs-phone-support.full.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "92860515eb0f9c1c"
+    },
+    {
+      "id": "gr1jcssn",
+      "file": "cjsem2ln4003e39g027bwyly3-chat-support.full.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Dropdown Menu"
+      ],
+      "hash": "88f42b6e79033c07"
+    },
+    {
+      "id": "afnwvk79",
+      "file": "cjvnnm56b00qy69g0d25utdil-collaboration-webpage-2.full.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "d5930cdcbb3ee52c"
+    },
+    {
+      "id": "6xtjtdt9",
+      "file": "cjvp3hj4o00cqk3g03pg338s7-collaboration-webpage-1.full.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Divider",
+        "Tab"
+      ],
+      "hash": "f6185da352a1ebcf"
+    },
+    {
+      "id": "eankek6j",
+      "file": "cjvp3iegd00ehk3g01t9v2s99-collaboration-shared-ownership.full.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "2cd72b525cb6b079"
+    },
+    {
+      "id": "8rm1asbh",
+      "file": "cjvp3j6kf00e4jfg01oq3gu2k-collaboration-webpage-parent-child.full.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "e8f878fa4e651e91"
+    },
+    {
+      "id": "8vs8ks1c",
+      "file": "cjvp3ju0600g6jfg0hcxw7whf-collaboration-webpage-tracker.full.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "04e60a9c679f6666"
+    },
+    {
+      "id": "78c6n5wd",
+      "file": "cjx071men00kfbog0pavh833z-email-support.full.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "5f72122b9b1aad62"
+    },
+    {
+      "id": "kmszh8zg",
+      "file": "cjx7grlxm01r47og0mzjwe6pt-screenshot-2019-06-22-at-5-19-57-pm.full.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Badge",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "cc6a8ff47beef4de"
+    },
+    {
+      "id": "qx81rq2h",
+      "file": "cjx8u54lx028x8hg0jhn1dup8-custom-reports.full.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "ae08984be6f7242c"
+    },
+    {
+      "id": "ds03qphg",
+      "file": "cjxczh6q501rhagg0d396txkr-spot-problems-and-react-quickly-2x.full.png",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "303d186d06efa655"
+    },
+    {
+      "id": "dpzq0rff",
+      "file": "cjxebl4db00o77wg0kiakjmr2-screenshot-2019-06-26-at-3-35-50-pm.full.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Tab"
+      ],
+      "hash": "8cf15fc6d50c6998"
+    },
+    {
+      "id": "4c14249g",
+      "file": "cjxebs1lq00r07wg09pmbgz5x-automatic-ticket-1.full.png",
+      "tags": [
+        "Settings & Preferences",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c9f49e3367dc7164"
+    },
+    {
+      "id": "x2b9x77x",
+      "file": "cjxebztpw00tu7wg04bfeaykx-priorit.full.png",
+      "tags": [
+        "Filter & Sort",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Tile",
+        "Search Bar"
+      ],
+      "hash": "14208199155eea6a"
+    },
+    {
+      "id": "9pb355hc",
+      "file": "cjxec1pzs00uy8fg0ax0gysn0-requester-notification.full.png",
+      "tags": [
+        "Settings & Preferences",
+        "Tab",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c7a38ec75a5c47d1"
+    },
+    {
+      "id": "61gh85kn",
+      "file": "cjxec2wbw00vf8kg0kqzfjesv-action.full.png",
+      "tags": [
+        "Settings & Preferences",
+        "Radio Button",
+        "Dropdown Menu",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5da9c1a47f30acfe"
+    },
+    {
+      "id": "ttn0chje",
+      "file": "cjxekrw4z01hc7wg09cu3k70j-share-context-with-field-teams-with-appointments-2x.full.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Date Picker",
+        "Time Picker"
+      ],
+      "hash": "bdf0e02da0301a5a"
+    },
+    {
+      "id": "4fra4bea",
+      "file": "cjxvuq4po049y3jg0ktpi6ps5-fsm-screenshot-2x.full.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "6c48c58d6e8569ca"
+    },
+    {
+      "id": "bsydzfze",
+      "file": "cjypnhnyy00jwslfzf4ndj0jj-automations.full.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Tab"
+      ],
+      "hash": "8cf15fc6d50c6998"
+    }
+  ]
+}

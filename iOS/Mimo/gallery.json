@@ -1,0 +1,860 @@
+{
+  "name": "Mimo",
+  "category": "Learning & Education",
+  "styles": [
+    "Colorful",
+    "Illustrated"
+  ],
+  "tags": [
+    "Gamification",
+    "Onboarding",
+    "Progress Indicator"
+  ],
+  "screenshots": [
+    {
+      "id": "rvavmngs",
+      "file": "20191027_012416000_iOS.png",
+      "tags": [
+        "Home",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "faa63d77d0882b05"
+    },
+    {
+      "id": "4hfgc8qb",
+      "file": "20191027_012418000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "eb86c15d7499379c"
+    },
+    {
+      "id": "a7rjr073",
+      "file": "20191027_012420000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3b9f81cc35c6c152"
+    },
+    {
+      "id": "beazmyx5",
+      "file": "20191027_012423000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3a857de42bc87e4f"
+    },
+    {
+      "id": "h0pcrfzk",
+      "file": "20191027_012428000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "6be4acdb085852c4"
+    },
+    {
+      "id": "f9nh4msj",
+      "file": "20191027_012443000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "33102d57f1b3701c"
+    },
+    {
+      "id": "k1zta6dv",
+      "file": "20191027_012454000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "40f06af14d621208"
+    },
+    {
+      "id": "mvy5z818",
+      "file": "20191027_012502000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "8996bf17767405b4"
+    },
+    {
+      "id": "nv7tjrfp",
+      "file": "20191027_012506000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "465706338ea3dbf2"
+    },
+    {
+      "id": "zvna60cm",
+      "file": "20191027_012508000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "1558ba59c570fe53"
+    },
+    {
+      "id": "a1p5p4cr",
+      "file": "20191027_012512000_iOS.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "29cf6f5ad39f6603"
+    },
+    {
+      "id": "ncqqvh4m",
+      "file": "20191027_012522000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "65ee8c781cd1f5c1"
+    },
+    {
+      "id": "qb93f4x9",
+      "file": "20191027_012524000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "36ce4fd54528f99e"
+    },
+    {
+      "id": "xwb42dq9",
+      "file": "20191027_012526000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "91a6015c5723ab6b"
+    },
+    {
+      "id": "rjv2vsjs",
+      "file": "20191027_012535000_iOS.png",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Link"
+      ],
+      "hash": "2accc78f4ec11145"
+    },
+    {
+      "id": "sjkgfeyq",
+      "file": "20191027_012541000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "5e3be4389a3ce24b"
+    },
+    {
+      "id": "ap5jthfz",
+      "file": "20191027_012549000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "29ccf2e29a5f6015"
+    },
+    {
+      "id": "sahyasdq",
+      "file": "20191027_012557000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a2018cd8be40e455"
+    },
+    {
+      "id": "x8yt84c5",
+      "file": "20191027_012602000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e19faefedb48fa2a"
+    },
+    {
+      "id": "y72nvfb4",
+      "file": "20191027_012614000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "8fe72927bf23b4b3"
+    },
+    {
+      "id": "82jhpwh0",
+      "file": "20191027_012618000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Tab"
+      ],
+      "hash": "f720cb999cf3f723"
+    },
+    {
+      "id": "wyn418bx",
+      "file": "20191027_012621000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "38aa242cd061c66f"
+    },
+    {
+      "id": "bvt7p00e",
+      "file": "20191027_012626000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "b0a669ddb007c643"
+    },
+    {
+      "id": "kncg8jhd",
+      "file": "20191027_012629000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "c2bfb91a852ad343"
+    },
+    {
+      "id": "qwrvcjtg",
+      "file": "20191027_012632000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "3a35ff6f900e8623"
+    },
+    {
+      "id": "dbtgfp0f",
+      "file": "20191027_012635000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "fc6de40f4b6a9401"
+    },
+    {
+      "id": "fzzfqwp3",
+      "file": "20191027_012639000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "8cfc01fa9c61a66f"
+    },
+    {
+      "id": "0n6n23zp",
+      "file": "20191027_012643000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "a6f63e26e88f7c23"
+    },
+    {
+      "id": "jpxa18x9",
+      "file": "20191027_012650000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "5ed84640155d5de0"
+    },
+    {
+      "id": "asmwa1rq",
+      "file": "20191027_012657000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "51b7628c2bd97537"
+    },
+    {
+      "id": "ft9vhv5g",
+      "file": "20191027_012702000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "f8ea25b3b2adc0ae"
+    },
+    {
+      "id": "4s82f0bn",
+      "file": "20191027_012706000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Divider"
+      ],
+      "hash": "ca8b1ba89cc37ba2"
+    },
+    {
+      "id": "bkm2vrac",
+      "file": "20191027_012719000_iOS.png",
+      "tags": [
+        "Charts",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "f75909a816f436a7"
+    },
+    {
+      "id": "5ae22wzq",
+      "file": "20191027_012726000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "5be9269fd0a16d7d"
+    },
+    {
+      "id": "y75prtv9",
+      "file": "20191027_012730000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "c67a0ad266e9eb18"
+    },
+    {
+      "id": "6eje4dyd",
+      "file": "20191027_012734000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Tab"
+      ],
+      "hash": "80e7796deec3c5a2"
+    },
+    {
+      "id": "nrc75msj",
+      "file": "20191027_012751000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3fe00034482fe94c"
+    },
+    {
+      "id": "w3sy3a5g",
+      "file": "20191027_012755000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cdafa921c422b636"
+    },
+    {
+      "id": "g24ma9zn",
+      "file": "20191027_012801000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5ee17910711016e8"
+    },
+    {
+      "id": "sg4tr7gp",
+      "file": "20191027_012810000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "77ef4654ef69e2ad"
+    },
+    {
+      "id": "71aa9xh5",
+      "file": "20191027_012813000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "688fec3639da4a15"
+    },
+    {
+      "id": "spbqcxz0",
+      "file": "20191027_012817000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e4f22e54b8d21dc0"
+    },
+    {
+      "id": "qj85cmxx",
+      "file": "20191027_012822000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e32a472300489bbc"
+    },
+    {
+      "id": "aggky36n",
+      "file": "20191027_012831000_iOS.png",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8b5529c9083b7e0c"
+    },
+    {
+      "id": "rwynn876",
+      "file": "20191027_012833000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7e21f8e141bd1aa9"
+    },
+    {
+      "id": "5d942fqy",
+      "file": "20191027_012839000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "4f5c11e18ab58a49"
+    },
+    {
+      "id": "7qa0sdev",
+      "file": "20191027_012843000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "24ea07114a9466f9"
+    },
+    {
+      "id": "cmggfcg1",
+      "file": "20191027_012846000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "8843168c3843b339"
+    },
+    {
+      "id": "50ymftzh",
+      "file": "20191027_012850000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5ae4eecfd23d1ce1"
+    },
+    {
+      "id": "zky6mg16",
+      "file": "20191027_012903000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5aebc4ba5c79ef95"
+    },
+    {
+      "id": "jc6jeknx",
+      "file": "20191027_012916000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d8e2932caa60eae9"
+    },
+    {
+      "id": "hzydsedb",
+      "file": "20191027_012935000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "9ac08cb91f870529"
+    },
+    {
+      "id": "kdr4x1e9",
+      "file": "20191027_012942000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "c61c8cc4f22d2693"
+    },
+    {
+      "id": "gyvje3er",
+      "file": "20191027_012949000_iOS.png",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "a9c4437fcd70d19b"
+    },
+    {
+      "id": "jr93gvp8",
+      "file": "20191027_013002000_iOS.png",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0790bec6d6375e57"
+    },
+    {
+      "id": "6nk5fmwt",
+      "file": "20191027_013004000_iOS.png",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Segmented Control"
+      ],
+      "hash": "94967474892185ab"
+    },
+    {
+      "id": "vh01vvsk",
+      "file": "20191027_013016000_iOS.png",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "65c5706956c67aba"
+    },
+    {
+      "id": "r1fmc5ea",
+      "file": "20191027_013030000_iOS.png",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "6dd95acdacf32530"
+    },
+    {
+      "id": "20z2txek",
+      "file": "20191027_013041000_iOS.png",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "8e4ea241fdfe23e1"
+    },
+    {
+      "id": "aa2f2qtt",
+      "file": "20191027_013057000_iOS.png",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "fe4414beaa5bd292"
+    },
+    {
+      "id": "7kp5yna4",
+      "file": "20191027_013111000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "4635e2486366f937"
+    },
+    {
+      "id": "snvga874",
+      "file": "20191027_013120000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "3d1b3d10dbc34afd"
+    },
+    {
+      "id": "240z4wtm",
+      "file": "20191027_013125000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "f10549a4cbf98066"
+    },
+    {
+      "id": "7v43c23a",
+      "file": "20191027_013133000_iOS.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5ac4de2c04f7e354"
+    },
+    {
+      "id": "xy55pry5",
+      "file": "20191027_013138000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "1c5f9f671eaae0b5"
+    },
+    {
+      "id": "8nx3eskj",
+      "file": "20191027_013145000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "49970dda57492fc7"
+    },
+    {
+      "id": "1x3dwxtq",
+      "file": "20191027_013226000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "96459f329daee007"
+    },
+    {
+      "id": "wpq1z12p",
+      "file": "20191027_021954000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2e4ad2b4eded9584"
+    },
+    {
+      "id": "p14wh093",
+      "file": "20191027_022001000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "2a47b0feebcbfb0c"
+    },
+    {
+      "id": "qy0b34a4",
+      "file": "20191027_022005000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "bebe80921199f049"
+    },
+    {
+      "id": "3vb86t6q",
+      "file": "20191027_022009000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e9c86bfe2c92440e"
+    },
+    {
+      "id": "m5ptepep",
+      "file": "20191027_022011000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8746568bd88f4181"
+    }
+  ]
+}

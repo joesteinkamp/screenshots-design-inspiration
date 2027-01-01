@@ -1,0 +1,1850 @@
+{
+  "name": "AlphaSense",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Professional"
+  ],
+  "tags": [
+    "Split-pane Layout",
+    "Document-centric",
+    "Financial Market Intelligence",
+    "Complex Filtering"
+  ],
+  "screenshots": [
+    {
+      "id": "ysj13157",
+      "file": "Screen Shot 2019-10-02 at 10.28.56 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "b52ddd5e71751bac"
+    },
+    {
+      "id": "3pwb31p5",
+      "file": "Screen Shot 2019-10-02 at 10.29.03 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "7f6ae70006873da7"
+    },
+    {
+      "id": "thpdw1sq",
+      "file": "Screen Shot 2019-10-02 at 10.29.15 PM.png",
+      "tags": [
+        "Dashboard",
+        "Search",
+        "Accordion",
+        "Search Bar",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "b15eac86834b98fe"
+    },
+    {
+      "id": "mbyc4vnt",
+      "file": "Screen Shot 2019-10-02 at 10.29.22 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "f849ba5cb942b9fd"
+    },
+    {
+      "id": "rbsavcth",
+      "file": "Screen Shot 2019-10-02 at 10.29.48 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "News Feed",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "40ac542e96178daa"
+    },
+    {
+      "id": "fh1wrpft",
+      "file": "Screen Shot 2019-10-02 at 10.29.59 PM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "89f024aad1b2eff2"
+    },
+    {
+      "id": "n9554s61",
+      "file": "Screen Shot 2019-10-02 at 10.30.16 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "File Upload"
+      ],
+      "hash": "6539846ced93c2f8"
+    },
+    {
+      "id": "jks03nt8",
+      "file": "Screen Shot 2019-10-02 at 10.30.23 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Search Bar",
+        "Icon"
+      ],
+      "hash": "fad1ae5c5451ff77"
+    },
+    {
+      "id": "dq8x0z97",
+      "file": "Screen Shot 2019-10-02 at 10.30.57 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Card",
+        "Divider"
+      ],
+      "hash": "01edbad483a2147f"
+    },
+    {
+      "id": "j4mntwq8",
+      "file": "Screen Shot 2019-10-02 at 10.32.37 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "09588e797eb2d76c"
+    },
+    {
+      "id": "44dkxj2w",
+      "file": "Screen Shot 2019-10-02 at 10.32.55 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Table",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "95a25215388c28ae"
+    },
+    {
+      "id": "jh0k4hr9",
+      "file": "Screen Shot 2019-10-02 at 10.33.02 PM.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Search Bar",
+        "Badge"
+      ],
+      "hash": "c6085227f27bfb71"
+    },
+    {
+      "id": "024cn75y",
+      "file": "Screen Shot 2019-10-02 at 10.33.21 PM.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Radio Button",
+        "Dropdown Menu"
+      ],
+      "hash": "787d9d097de3f747"
+    },
+    {
+      "id": "q1sxynbt",
+      "file": "Screen Shot 2019-10-02 at 10.33.31 PM.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Select",
+        "Time Picker"
+      ],
+      "hash": "1a15e57c3ff9b332"
+    },
+    {
+      "id": "dgt4e9xf",
+      "file": "Screen Shot 2019-10-02 at 10.34.20 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "f1f565fe6cce5533"
+    },
+    {
+      "id": "63dp50wg",
+      "file": "Screen Shot 2019-10-02 at 10.34.55 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "bec961455d41cc4b"
+    },
+    {
+      "id": "74t3pckd",
+      "file": "Screen Shot 2019-10-02 at 10.36.16 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "0a71421cebd32a3e"
+    },
+    {
+      "id": "ehys34by",
+      "file": "Screen Shot 2019-10-02 at 10.37.50 PM.png",
+      "tags": [
+        "Home",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "756858535d675900"
+    },
+    {
+      "id": "mhpt0nk5",
+      "file": "Screen Shot 2019-10-02 at 10.38.07 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Search Bar"
+      ],
+      "hash": "3835ad83bd9d5e32"
+    },
+    {
+      "id": "fk2ybd1j",
+      "file": "Screen Shot 2019-10-02 at 10.39.13 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "a759104d0b7bed51"
+    },
+    {
+      "id": "ajdb6g0z",
+      "file": "Screen Shot 2019-10-02 at 10.39.21 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "f86d25c7cdf6913f"
+    },
+    {
+      "id": "m5tmgc2w",
+      "file": "Screen Shot 2019-10-02 at 10.39.41 PM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Dropdown Menu",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "98ac40096f46eeff"
+    },
+    {
+      "id": "bxwbkx74",
+      "file": "Screen Shot 2019-10-02 at 10.40.32 PM.png",
+      "tags": [
+        "Help & Support",
+        "Text Field"
+      ],
+      "hash": "530a4e23e52f538b"
+    },
+    {
+      "id": "p8v0dvhj",
+      "file": "Screen Shot 2019-10-02 at 10.40.41 PM.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "3a3601fec7289526"
+    },
+    {
+      "id": "0aeaypqc",
+      "file": "Screen Shot 2019-10-02 at 4.18.05 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Badge"
+      ],
+      "hash": "578af9c6f39c8d63"
+    },
+    {
+      "id": "2b35nvce",
+      "file": "Screen Shot 2019-10-02 at 4.18.52 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "f1ad76247959299f"
+    },
+    {
+      "id": "dj0gkvtr",
+      "file": "Screen Shot 2019-10-02 at 8.00.11 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "e978e0dda66fd02b"
+    },
+    {
+      "id": "4s5ta9ey",
+      "file": "Screen Shot 2019-10-02 at 8.00.33 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "397f77f1e7220d54"
+    },
+    {
+      "id": "p42p17z3",
+      "file": "Screen Shot 2019-10-02 at 8.00.59 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Dashboard",
+        "Home",
+        "Accordion",
+        "Card",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "1d70c27a0c534d39"
+    },
+    {
+      "id": "kve1xbxj",
+      "file": "Screen Shot 2019-10-02 at 8.01.30 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "75530d9db1a77f68"
+    },
+    {
+      "id": "61mxbvh3",
+      "file": "Screen Shot 2019-10-02 at 8.01.53 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Combobox",
+        "Date Picker"
+      ],
+      "hash": "debcc1cdcc8a04a8"
+    },
+    {
+      "id": "314x9mxw",
+      "file": "Screen Shot 2019-10-02 at 8.03.11 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "hash": "364d8f81dcc6d884"
+    },
+    {
+      "id": "r87p8h5y",
+      "file": "Screen Shot 2019-10-02 at 8.03.49 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Table",
+        "Icon"
+      ],
+      "hash": "8ee9c04c65190164"
+    },
+    {
+      "id": "21vtkftz",
+      "file": "Screen Shot 2019-10-02 at 8.04.17 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Search Bar",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "092efc16eae8757e"
+    },
+    {
+      "id": "vch8mrxt",
+      "file": "Screen Shot 2019-10-02 at 8.05.45 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "db765eca3e425faf"
+    },
+    {
+      "id": "hfzh4n5d",
+      "file": "Screen Shot 2019-10-02 at 8.06.02 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "d6a6303bac6ab4ea"
+    },
+    {
+      "id": "3kfbn9cp",
+      "file": "Screen Shot 2019-10-02 at 8.07.22 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Tile",
+        "Button"
+      ],
+      "hash": "1dfe25e466b25f8d"
+    },
+    {
+      "id": "9tk1tz4p",
+      "file": "Screen Shot 2019-10-02 at 8.07.31 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Search",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "hash": "c48972cb576ae31c"
+    },
+    {
+      "id": "38e62nz6",
+      "file": "Screen Shot 2019-10-02 at 8.07.41 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "hash": "8369c00acfef1d25"
+    },
+    {
+      "id": "pze48nfs",
+      "file": "Screen Shot 2019-10-02 at 8.07.53 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "e2df25e90c896126"
+    },
+    {
+      "id": "p3wt2ndc",
+      "file": "Screen Shot 2019-10-02 at 8.11.16 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Tile"
+      ],
+      "hash": "2130c49962a63af4"
+    },
+    {
+      "id": "q6xfz2j6",
+      "file": "Screen Shot 2019-10-02 at 8.13.36 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "News Feed",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "03556da7e63035e4"
+    },
+    {
+      "id": "2a6tawm7",
+      "file": "Screen Shot 2019-10-02 at 8.13.50 PM.png",
+      "tags": [
+        "News Feed",
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Table",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "576f08f6dd5cf545"
+    },
+    {
+      "id": "164wf7vh",
+      "file": "Screen Shot 2019-10-02 at 8.15.35 PM.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e32c3bc8e9256cd7"
+    },
+    {
+      "id": "83hph8b3",
+      "file": "Screen Shot 2019-10-02 at 8.18.39 PM.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Table",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "e6ff5102184b70ad"
+    },
+    {
+      "id": "8m6nyzdh",
+      "file": "Screen Shot 2019-10-02 at 8.18.46 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "1edb8df07432636d"
+    },
+    {
+      "id": "bmk89gk1",
+      "file": "Screen Shot 2019-10-02 at 8.19.18 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Dialog",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "44629f6e386c3769"
+    },
+    {
+      "id": "khr76cy8",
+      "file": "Screen Shot 2022-03-10 at 1.17-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d6909f6464f77438"
+    },
+    {
+      "id": "xhwbkdzc",
+      "file": "Screen Shot 2022-03-10 at 1.17-2.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "de50284cd2775fa8"
+    },
+    {
+      "id": "t7fwxctj",
+      "file": "Screen Shot 2022-03-10 at 1.17.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3425d48a2122c6cf"
+    },
+    {
+      "id": "jwkznfe7",
+      "file": "Screen Shot 2022-03-10 at 1.18.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Dropdown Menu",
+        "Date Picker",
+        "Text Field",
+        "Card",
+        "Banner"
+      ],
+      "hash": "76507a582474aa32"
+    },
+    {
+      "id": "r7gtss6b",
+      "file": "Screen Shot 2022-03-10 at 1.19.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "f02515b103dde896"
+    },
+    {
+      "id": "7z7y8183",
+      "file": "Screen Shot 2022-03-10 at 1.21.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "54ea81100becd996"
+    },
+    {
+      "id": "c7yd5n9d",
+      "file": "Screen Shot 2022-03-10 at 1.22.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "f1be19f9dc550e61"
+    },
+    {
+      "id": "nffhk6q6",
+      "file": "Screen Shot 2022-03-10 at 1.23-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Table",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Table of Contents"
+      ],
+      "hash": "353a3aa05543436d"
+    },
+    {
+      "id": "pnc0tbk4",
+      "file": "Screen Shot 2022-03-10 at 1.23-2.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Link",
+        "Icon"
+      ],
+      "hash": "1fca970d30db8a4e"
+    },
+    {
+      "id": "y4qy5w8f",
+      "file": "Screen Shot 2022-03-10 at 1.23-3.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Pagination"
+      ],
+      "hash": "1fca970d30db8a4e"
+    },
+    {
+      "id": "3yx9j4jr",
+      "file": "Screen Shot 2022-03-10 at 1.23.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "ec9ef165d463b3fc"
+    },
+    {
+      "id": "gv3g572s",
+      "file": "Screen Shot 2022-03-10 at 1.25.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "961b36a20af8acc6"
+    },
+    {
+      "id": "42ymwxs2",
+      "file": "Screen Shot 2022-03-10 at 1.26.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "c3a5edc3d9a30bed"
+    },
+    {
+      "id": "bdj7jd0h",
+      "file": "Screen Shot 2022-03-10 at 1.27.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "02d733c3598810c0"
+    },
+    {
+      "id": "4q6435sm",
+      "file": "Screen Shot 2022-03-10 at 1.29.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Home",
+        "Accordion",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "31c5755332f88e53"
+    },
+    {
+      "id": "dtdknmwr",
+      "file": "Screen Shot 2022-03-10 at 1.30-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Video Player",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Search Bar"
+      ],
+      "hash": "c1f82b0af009e8ca"
+    },
+    {
+      "id": "dcmzczbr",
+      "file": "Screen Shot 2022-03-10 at 1.30.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Video Player",
+        "Accordion",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "22d4bb915b72618e"
+    },
+    {
+      "id": "fhr990v6",
+      "file": "Screen Shot 2022-03-10 at 1.31-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "News Feed",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge"
+      ],
+      "hash": "60a1cb22e943adf7"
+    },
+    {
+      "id": "hv2rv4p1",
+      "file": "Screen Shot 2022-03-10 at 1.31-2.png",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "9259edb0a973ef76"
+    },
+    {
+      "id": "dgtgvrxv",
+      "file": "Screen Shot 2022-03-10 at 1.31.png",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge"
+      ],
+      "hash": "0a57a08cf054aa01"
+    },
+    {
+      "id": "dzh1knwf",
+      "file": "Screen Shot 2022-03-10 at 1.32-1.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "a4a53ccf2b0f9fa7"
+    },
+    {
+      "id": "yzrp97gp",
+      "file": "Screen Shot 2022-03-10 at 1.32.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "8e3023a57e994604"
+    },
+    {
+      "id": "d16ftmyt",
+      "file": "Screen Shot 2022-03-10 at 11.34.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "54132c23085e3cfb"
+    },
+    {
+      "id": "1865qggj",
+      "file": "Screen Shot 2022-03-10 at 11.37-1.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Table of Contents",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0e45ab610ba1bdaf"
+    },
+    {
+      "id": "63gqfsn7",
+      "file": "Screen Shot 2022-03-10 at 11.37.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0b4b009d6628637d"
+    },
+    {
+      "id": "37nhvnjj",
+      "file": "Screen Shot 2022-03-10 at 11.38.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Table",
+        "Accordion",
+        "Search Bar",
+        "Avatar"
+      ],
+      "hash": "0995e0110cbbd56f"
+    },
+    {
+      "id": "1gv3fnhs",
+      "file": "Screen Shot 2022-03-10 at 11.45.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "4912dacc34523ea5"
+    },
+    {
+      "id": "ey2j1yhe",
+      "file": "Screen Shot 2022-03-10 at 11.46-1.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "22525baae31f05d2"
+    },
+    {
+      "id": "h2s9mdx5",
+      "file": "Screen Shot 2022-03-10 at 11.46.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "369482ff5903a240"
+    },
+    {
+      "id": "th0r344r",
+      "file": "Screen Shot 2022-03-10 at 11.47.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "6e387a5f03608500"
+    },
+    {
+      "id": "d3bf89v2",
+      "file": "Screen Shot 2022-03-10 at 11.48-1.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "effa1680831bf7cd"
+    },
+    {
+      "id": "p9600wrs",
+      "file": "Screen Shot 2022-03-10 at 11.48.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "540fde523588c925"
+    },
+    {
+      "id": "670vne4c",
+      "file": "Screen Shot 2022-03-10 at 11.50.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "26587e2ee005d7cb"
+    },
+    {
+      "id": "bpa3ep19",
+      "file": "Screen Shot 2022-03-10 at 11.51.png",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "725b166d0abdf776"
+    },
+    {
+      "id": "ejw0pwm2",
+      "file": "Screen Shot 2022-03-10 at 11.53.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "748530e1ba7599b1"
+    },
+    {
+      "id": "2eg9b45k",
+      "file": "Screen Shot 2022-03-10 at 11.54.png",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "ca09d4d90c3c4086"
+    },
+    {
+      "id": "w8khc1h8",
+      "file": "Screen Shot 2022-03-10 at 11.55-1.png",
+      "tags": [
+        "Dashboard",
+        "Search",
+        "Add & Create",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "3940d3862f254f65"
+    },
+    {
+      "id": "yy562eyj",
+      "file": "Screen Shot 2022-03-10 at 11.55.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Search Bar",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "f17fdea36b3e8e70"
+    },
+    {
+      "id": "35w233y8",
+      "file": "Screen Shot 2022-03-10 at 11.57-1.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dialog",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "f0553c4c58c7aa8e"
+    },
+    {
+      "id": "j9t6y5mc",
+      "file": "Screen Shot 2022-03-10 at 11.57.png",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "87640c94cb1ffa13"
+    },
+    {
+      "id": "s8bv5h32",
+      "file": "screencapture-research-alpha-sense-2019-10-02-16_15_11.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "350572f9c37d77a6"
+    },
+    {
+      "id": "wf4bf5yy",
+      "file": "screencapture-research-alpha-sense-2019-10-02-16_30_03.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "7ed926c56467b6d7"
+    },
+    {
+      "id": "kzek664n",
+      "file": "screencapture-research-alpha-sense-2019-10-02-19_59_10.png",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "8747332859eec42a"
+    },
+    {
+      "id": "rgs9ys30",
+      "file": "screencapture-research-alpha-sense-2019-10-02-22_31_10.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "a29aef96822ee418"
+    },
+    {
+      "id": "tsfbm0by",
+      "file": "screencapture-research-alpha-sense-login-userid-2019-10-02-16_14_20.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "7a2bcf94c6029a78"
+    },
+    {
+      "id": "23c3ekc3",
+      "file": "z_extras_1 (1).png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "e75aa25e55f0ff9c"
+    },
+    {
+      "id": "44a708s5",
+      "file": "z_extras_1.png",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "4f9d8b1936580b5c"
+    },
+    {
+      "id": "56vfxh7c",
+      "file": "z_extras_2.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "fb5e7878a65d8ae6"
+    },
+    {
+      "id": "ckznwycv",
+      "file": "z_extras_3 (1).png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Slider",
+        "Tab"
+      ],
+      "hash": "44e1900f775cb789"
+    },
+    {
+      "id": "fk8nmb4s",
+      "file": "z_extras_3.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Grid List"
+      ],
+      "hash": "eb0392bcefb55d93"
+    },
+    {
+      "id": "69we1nbf",
+      "file": "z_extras_471x0w.jpg",
+      "tags": [
+        "Browse & Discover",
+        "Text Field"
+      ],
+      "hash": "19777cc049b5386e"
+    },
+    {
+      "id": "q54zyg83",
+      "file": "z_extras_690x0w (1).jpg",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "d66e411f5d816cc1"
+    },
+    {
+      "id": "nsmfvezp",
+      "file": "z_extras_690x0w (2).jpg",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "9b2aa46354258fcd"
+    },
+    {
+      "id": "sym5sab2",
+      "file": "z_extras_690x0w (3).jpg",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bbf5a8262546f48c"
+    },
+    {
+      "id": "31awq0q4",
+      "file": "z_extras_690x0w.jpg",
+      "tags": [
+        "Browse & Discover",
+        "Text Field"
+      ],
+      "hash": "bca6ffa5dd010981"
+    },
+    {
+      "id": "dmzrtep1",
+      "file": "z_extras_939x0w (1).jpg",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "df2c8abb3796f24c"
+    },
+    {
+      "id": "6cetcnbz",
+      "file": "z_extras_939x0w (2).jpg",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Accordion",
+        "Divider"
+      ],
+      "hash": "d4e7c1df4a866560"
+    },
+    {
+      "id": "wcxdxr53",
+      "file": "z_extras_939x0w (3).jpg",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "ccade968b38587c1"
+    },
+    {
+      "id": "pmaj5tnx",
+      "file": "z_extras_939x0w (4).jpg",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "4a2e26e907b62db6"
+    },
+    {
+      "id": "b3x0gdet",
+      "file": "z_extras_939x0w.jpg",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "c6e7831b39a8de6a"
+    },
+    {
+      "id": "0hk28244",
+      "file": "z_extras_AS-RSS-how-to-4x.gif",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "6a6014fba074566b"
+    },
+    {
+      "id": "h13zjfqm",
+      "file": "z_extras_AS-Sentiment-LP-v2.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Badge",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "b743d7e4a81439f8"
+    },
+    {
+      "id": "gdv2bdrg",
+      "file": "z_extras_Alpha-sense-Mactro-Trends-image-2.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "00700b998a77dcc3"
+    },
+    {
+      "id": "a1zhzxtv",
+      "file": "z_extras_Brexit-Sentiment-Analysis-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Dashboard",
+        "Progress",
+        "Table",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0db466269b9ac73c"
+    },
+    {
+      "id": "0wz5ptck",
+      "file": "z_extras_Jan-Sentiment-Blog-New-4.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "5f7e62c30fafe6ee"
+    },
+    {
+      "id": "zb4010px",
+      "file": "z_extras_NB-Step-02-1.png",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "fef5cc0256a90b8b"
+    },
+    {
+      "id": "dd4a3k6e",
+      "file": "z_extras_NB-Step-03.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "54d5090a39666df8"
+    },
+    {
+      "id": "p8twgg5c",
+      "file": "z_extras_Notebook-blog-cover.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Card",
+        "Table"
+      ],
+      "hash": "5698bb9fd89a440e"
+    },
+    {
+      "id": "3h0b7bk3",
+      "file": "z_extras_RSS-Blog-Cover.png",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "9ab393d33d3450f2"
+    },
+    {
+      "id": "bfb83wm0",
+      "file": "z_extras_Sentiment-Analysis-Healthcare-Macro.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Badge"
+      ],
+      "hash": "1efb6e81682fdd8c"
+    },
+    {
+      "id": "tfd7qxyz",
+      "file": "z_extras_Sentiment-Jan-Sell-Side-2-1.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Divider",
+        "Table"
+      ],
+      "hash": "1061ef9ac4b6c7a4"
+    },
+    {
+      "id": "zsjt4evm",
+      "file": "z_extras_Sentiment-Sell-Side-1-1.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "7d8b6e1bbdbdb860"
+    },
+    {
+      "id": "aq28krwp",
+      "file": "z_extras_background@2x.jpg",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "214768df273226bf"
+    },
+    {
+      "id": "6a9rqp38",
+      "file": "z_extras_blackline1.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "b3d65a795131ca10"
+    },
+    {
+      "id": "gvffsw7k",
+      "file": "z_extras_blackline2.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "86f51982d33d33c0"
+    },
+    {
+      "id": "q60js9rz",
+      "file": "z_extras_candied fruit.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Radio Button",
+        "Dialog"
+      ],
+      "hash": "497cb5eecc505e76"
+    },
+    {
+      "id": "cdg1xj3c",
+      "file": "z_extras_corporates.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "2edb6ad64099199e"
+    },
+    {
+      "id": "kfshf399",
+      "file": "z_extras_financials.png",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Progress Indicator",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "24ee97a1a28c3914"
+    },
+    {
+      "id": "fvmmzfjc",
+      "file": "z_extras_hero (1).png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "4ea08c9fe25928cd"
+    },
+    {
+      "id": "5kmvwkw9",
+      "file": "z_extras_hero.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Progress Indicator",
+        "Card"
+      ],
+      "hash": "57609734639ee2de"
+    },
+    {
+      "id": "5ybz9r2r",
+      "file": "z_extras_screen@2x (1).png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "1fbd79bcd910ea5c"
+    },
+    {
+      "id": "6cstwcfv",
+      "file": "z_extras_screen@2x.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "930d6fbcde1e7fa4"
+    },
+    {
+      "id": "dgymscg4",
+      "file": "z_extras_sentiment-Jan-sell-side-3.png",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Progress Indicator",
+        "Badge",
+        "Card"
+      ],
+      "hash": "d96a04a8c56ec28f"
+    },
+    {
+      "id": "dxdrpssm",
+      "file": "z_extras_sentiment-features.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "b7976173264f2edc"
+    },
+    {
+      "id": "2cf93sg3",
+      "file": "z_extras_sentiment-jan-sell-side-4.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "609c50988c6b4a15"
+    },
+    {
+      "id": "x7yz7rj9",
+      "file": "z_extras_sentiment-stock-price-hooker-furniture-1.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "738007735a3e8660"
+    },
+    {
+      "id": "013ba7ff",
+      "file": "z_extras_sentiment-stock-price-progress-software.png",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Card"
+      ],
+      "hash": "7f45c00f8a69d0d1"
+    },
+    {
+      "id": "3vf75qqv",
+      "file": "z_extras_sentiment-stock-price-roku.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "88e5236d1cc7f719"
+    },
+    {
+      "id": "42cjbtyz",
+      "file": "z_extras_sentiment-stock-price-victrex.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "db5fc25c4247997e"
+    }
+  ]
+}

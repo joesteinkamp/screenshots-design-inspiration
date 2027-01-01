@@ -1,0 +1,175 @@
+{
+  "name": "FreshBooks",
+  "category": "Business Operations",
+  "styles": [
+    "Illustrated",
+    "Playful"
+  ],
+  "tags": [
+    "Onboarding",
+    "Multi-step Forms",
+    "SaaS"
+  ],
+  "screenshots": [
+    {
+      "id": "016cj5wz",
+      "file": "5c098a6aa4a5b072ac11fff5_Freshbook - Step 1-p-1080.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "9c1e70f1d82ecde7"
+    },
+    {
+      "id": "r5f0v4aw",
+      "file": "5c098a6e66d9b6cc5748fa44_Freshbook - Step 2-p-1080.png",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ef31ab3956240fce"
+    },
+    {
+      "id": "2p91hvzx",
+      "file": "5c098a72c4d6de0ed4fd7ad2_Freshbook - Step 3-p-1080.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8d591a42213cf254"
+    },
+    {
+      "id": "wx6qhyzz",
+      "file": "5c098a74ec4e8abe6b3f4452_Freshbook - Step 4-p-1080.png",
+      "tags": [
+        "Account Setup",
+        "Banner",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Avatar",
+        "Illustration"
+      ],
+      "hash": "ebf0f20541eb4d1e"
+    },
+    {
+      "id": "1m9wm6hj",
+      "file": "5c098a77a4a5b05d8211fff8_Freshbook - Step 5-p-1080.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "521df3bb2c1affa4"
+    },
+    {
+      "id": "31345pwy",
+      "file": "5c098a7b72fcb43fd9a013b0_Freshbook - Step 6-p-1080.png",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "5d655573161566a8"
+    },
+    {
+      "id": "shc37ama",
+      "file": "5c098a7d3e3721a735aa208d_Freshbook - Step 7.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Dropdown Menu",
+        "Radio Button",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "15dd71f0217de97e"
+    },
+    {
+      "id": "98ymr1nd",
+      "file": "5c098a80d457987747b6eaae_Freshbook - Step 8.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Checkbox",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "1c59d0ebfd610b9e"
+    },
+    {
+      "id": "nqhpc7tw",
+      "file": "5c098a85c083d9f576f8fa89_Freshbook - Step 9.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "46f6cea5d70d3b6b"
+    },
+    {
+      "id": "t4ap3q1n",
+      "file": "5c098a8ed45798b37ab6eab1_Freshbook - Step 10.png",
+      "tags": [
+        "Dashboard",
+        "Banner",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "0c575ed8883add6b"
+    },
+    {
+      "id": "2zthqfn4",
+      "file": "5c098ab81835a8509c5d4229_Freshbook - Step 11.png",
+      "tags": [
+        "Pricing",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button"
+      ],
+      "hash": "9c1ea6d4251f6562"
+    },
+    {
+      "id": "kyk25gek",
+      "file": "5c098abaa4a5b06789120013_Freshbook - Step 12.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "507dd86cd47df0ac"
+    },
+    {
+      "id": "m6y5fh70",
+      "file": "5c098abd66d9b6faef48fa6f_Freshbook - Step 13.png",
+      "tags": [
+        "Checkout",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c336a98a5b71f2e0"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "name": "Ghost",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Text-led",
+    "Minimalist",
+    "Modern"
+  ],
+  "tags": [
+    "Dashboard",
+    "Publishing"
+  ],
+  "screenshots": [
+    {
+      "id": "0avcmd72",
+      "file": "23845da0-9e43-4ef3-818f-c97886d88ae5.jpeg",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "a2f6a76e6cfa7b14"
+    },
+    {
+      "id": "sq48j59n",
+      "file": "30969026-ac12-4606-ae89-7b7aeb122bba.jpeg",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control",
+        "Text Field"
+      ],
+      "hash": "1e8de7ad31a2d724"
+    },
+    {
+      "id": "320eftkr",
+      "file": "4ac17491-889d-4bea-928f-9c82ac7e89e1.jpeg",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "a1bb1e9aac9d035e"
+    },
+    {
+      "id": "nnzgzdfp",
+      "file": "7faf1fd4-c6e8-4471-bafb-c550c4f7d011.jpeg",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Carousel",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "5024bb0c73d63a2b"
+    },
+    {
+      "id": "0aytqyvc",
+      "file": "Tiers-Screenshot@2x-3.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Radio Button"
+      ],
+      "hash": "1ee8c6edf94d4922"
+    },
+    {
+      "id": "a1bmevar",
+      "file": "b45b8ad3-e56d-4843-a2d4-4c8863e24ae2.jpeg",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "76247455d9331bcc"
+    },
+    {
+      "id": "e22gnd3p",
+      "file": "b4c25c5a-4694-4cc2-819e-8fac6ddbf056.jpeg",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon"
+      ],
+      "hash": "34bf671655c37480"
+    },
+    {
+      "id": "7g3fhb19",
+      "file": "bea58519-6fdc-4c55-ba97-9db50a88db92.jpeg",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Table"
+      ],
+      "hash": "d10762b9950b0ec6"
+    },
+    {
+      "id": "3zp91asy",
+      "file": "email-design-new.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Switch",
+        "Tile"
+      ],
+      "hash": "a10411dd26ac97de"
+    },
+    {
+      "id": "3pcv4xfz",
+      "file": "email-without-publishing.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Segmented Control"
+      ],
+      "hash": "d0c216d1d812d4e8"
+    },
+    {
+      "id": "40be2dxa",
+      "file": "filtering-members.png",
+      "tags": [
+        "Filter & Sort",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "27016d9f8bac8802"
+    },
+    {
+      "id": "96ykcca3",
+      "file": "home-screenshot_hub16a8f8cd368011dde6bde1c63bdcb1f_730392_2400x0_resize_box_2.png",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Carousel",
+        "Divider",
+        "Grid List"
+      ],
+      "hash": "de5bf87b8863ab82"
+    },
+    {
+      "id": "batnyr0d",
+      "file": "post-list-3000.png",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "4e6542a7b51053b4"
+    },
+    {
+      "id": "v7sm8ev9",
+      "file": "private-communities.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "0521b8bd450cf649"
+    },
+    {
+      "id": "kemx3bqh",
+      "file": "segmented-email.png",
+      "tags": [
+        "Publish",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "29fe74e836ea4981"
+    }
+  ]
+}

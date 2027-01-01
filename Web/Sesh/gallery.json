@@ -1,0 +1,353 @@
+{
+  "name": "Sesh",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Minimalist",
+    "Clean"
+  ],
+  "tags": [
+    "Meeting Tools",
+    "Collaboration",
+    "Video Interface",
+    "Productivity"
+  ],
+  "screenshots": [
+    {
+      "id": "5rtkwd10",
+      "file": "Screen Shot 2021-08-08 at 2.53.28 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Dialog",
+        "Coach Marks"
+      ],
+      "hash": "fcf0f8f0b600b3b5"
+    },
+    {
+      "id": "1bcem3p8",
+      "file": "Screen Shot 2021-08-08 at 2.54.06 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ce985da415fa745a"
+    },
+    {
+      "id": "ehnh9w9p",
+      "file": "Screen Shot 2021-08-08 at 2.54.31 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "7503b9a2ee559bc4"
+    },
+    {
+      "id": "eqbcfe82",
+      "file": "Screen Shot 2021-08-08 at 2.54.49 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Accordion",
+        "Card",
+        "Divider"
+      ],
+      "hash": "2bff9f5aa5589261"
+    },
+    {
+      "id": "njjnp5sj",
+      "file": "Screen Shot 2021-08-08 at 2.55.15 PM.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "ff8300027b288293"
+    },
+    {
+      "id": "dgxtqnsq",
+      "file": "Screen Shot 2021-08-08 at 2.55.34 PM.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "8fa995ff7e17f36c"
+    },
+    {
+      "id": "yvn8b9h6",
+      "file": "Screen Shot 2021-08-08 at 2.56.21 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "983da560fa718018"
+    },
+    {
+      "id": "6rk64e1f",
+      "file": "Screen Shot 2021-08-08 at 2.56.29 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Text Field"
+      ],
+      "hash": "6d5627e91b30d46c"
+    },
+    {
+      "id": "r69wmewv",
+      "file": "Screen Shot 2021-08-08 at 2.56.33 PM.png",
+      "tags": [
+        "Edit",
+        "Button",
+        "Text Field",
+        "Radio Button"
+      ],
+      "hash": "14a9b279e238bbea"
+    },
+    {
+      "id": "1waqe3dg",
+      "file": "Screen Shot 2021-08-08 at 2.56.47 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "6424cdd1484c39a9"
+    },
+    {
+      "id": "4w3tqt08",
+      "file": "Screen Shot 2021-08-08 at 2.56.53 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bf9a19cd8f8d1ba9"
+    },
+    {
+      "id": "bq2yg89k",
+      "file": "Screen Shot 2021-08-08 at 2.57.15 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "94889e321495dc6a"
+    },
+    {
+      "id": "rxn0dm4f",
+      "file": "Screen Shot 2021-08-08 at 2.57.23 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3e1377f71b8fe13d"
+    },
+    {
+      "id": "eeat8j46",
+      "file": "Screen Shot 2021-08-08 at 2.57.37 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "332933d67704b4a3"
+    },
+    {
+      "id": "nrv3pxz1",
+      "file": "Screen Shot 2021-08-08 at 2.57.47 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Card",
+        "Banner"
+      ],
+      "hash": "4bcadd973905d392"
+    },
+    {
+      "id": "v4v6kt2v",
+      "file": "Screen Shot 2021-08-08 at 2.57.58 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "769e8e9d0dece878"
+    },
+    {
+      "id": "32b00e96",
+      "file": "Screen Shot 2021-08-08 at 2.58.01 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "750b7e7f7543aeda"
+    },
+    {
+      "id": "f4qwh8fd",
+      "file": "Screen Shot 2021-08-08 at 2.58.05 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "1a5595aa5a95ff07"
+    },
+    {
+      "id": "rprdqavw",
+      "file": "Screen Shot 2021-08-08 at 2.58.07 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "3387d60b14fce971"
+    },
+    {
+      "id": "1qxeksrj",
+      "file": "Screen Shot 2021-08-08 at 2.58.09 PM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Divider"
+      ],
+      "hash": "2e84ab82a2c1d4b5"
+    },
+    {
+      "id": "z9zfy085",
+      "file": "Screen Shot 2021-08-08 at 2.58.12 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Tile",
+        "Progress Indicator"
+      ],
+      "hash": "fa81cc1c4e90c5b4"
+    },
+    {
+      "id": "ctxefkzr",
+      "file": "Screen Shot 2021-08-08 at 2.58.26 PM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Radio Button"
+      ],
+      "hash": "5e51b359cfec2177"
+    },
+    {
+      "id": "ey6bv6f9",
+      "file": "Screen Shot 2021-08-08 at 2.58.39 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tab",
+        "Badge",
+        "Card"
+      ],
+      "hash": "db1a12b90a04fbb9"
+    },
+    {
+      "id": "mz9jk60s",
+      "file": "Screen Shot 2021-08-08 at 2.58.56 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "f5cf111b5691d42a"
+    },
+    {
+      "id": "ardfwm4c",
+      "file": "Screen Shot 2021-08-08 at 2.59.09 PM.png",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button",
+        "Radio Button"
+      ],
+      "hash": "cdf77246ac8e1b82"
+    }
+  ]
+}

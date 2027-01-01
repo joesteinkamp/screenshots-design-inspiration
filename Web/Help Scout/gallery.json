@@ -1,0 +1,94 @@
+{
+  "name": "Help Scout",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Clean",
+    "Minimalist"
+  ],
+  "tags": [
+    "Customer Support",
+    "Dashboard",
+    "Data Visualization",
+    "Inbox List"
+  ],
+  "screenshots": [
+    {
+      "id": "ggptggn9",
+      "file": "feature-automation.png",
+      "tags": [
+        "Filter & Sort",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button"
+      ],
+      "hash": "aa75fb68fc128f9e"
+    },
+    {
+      "id": "20nbjpp1",
+      "file": "feature-custom.png",
+      "tags": [
+        "Help & Support",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2558f8b46206f534"
+    },
+    {
+      "id": "18bkyx3y",
+      "file": "feature-rating.png",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Card"
+      ],
+      "hash": "d5f79be598f1515b"
+    },
+    {
+      "id": "z11ejfw3",
+      "file": "hs-reports.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "00d5091b8af02253"
+    },
+    {
+      "id": "2b6yjrbq",
+      "file": "inbox-ui.webp",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ebce9c72dfaa8e88"
+    },
+    {
+      "id": "77kc81kr",
+      "file": "mailbox-preview.webp",
+      "tags": [
+        "Emails & Messages",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "02580c3711a7c9db"
+    }
+  ]
+}

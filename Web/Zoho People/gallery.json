@@ -1,0 +1,1238 @@
+{
+  "name": "Zoho People",
+  "category": "Business Operations",
+  "styles": [
+    "Retro"
+  ],
+  "tags": [
+    "HR",
+    "Employee Management",
+    "Dashboard",
+    "Admin",
+    "Enterprise"
+  ],
+  "screenshots": [
+    {
+      "id": "9c0reh8d",
+      "file": "Screen Shot 2018-06-19 at 8.51.08 AM.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "5dc5ee18d1450b6e"
+    },
+    {
+      "id": "8h9pf49h",
+      "file": "Screen Shot 2018-06-19 at 8.51.19 AM.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "0641caecfebeb428"
+    },
+    {
+      "id": "4s657er3",
+      "file": "Screen Shot 2018-06-19 at 8.51.48 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "0e528251abff4b36"
+    },
+    {
+      "id": "jefcd1pc",
+      "file": "Screen Shot 2018-06-19 at 8.52.19 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "7309c258d24e5474"
+    },
+    {
+      "id": "w00rmz1x",
+      "file": "Screen Shot 2018-06-19 at 8.52.46 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "1b59e2dc1d74995b"
+    },
+    {
+      "id": "ef5mf2m3",
+      "file": "Screen Shot 2018-06-19 at 8.53.25 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "5a58087a16189fe1"
+    },
+    {
+      "id": "nk6ttk3w",
+      "file": "Screen Shot 2018-06-19 at 8.53.42 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Avatar"
+      ],
+      "hash": "57a16dcff3f94523"
+    },
+    {
+      "id": "b0s9qcnc",
+      "file": "Screen Shot 2018-06-19 at 8.53.51 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "93aa828876129495"
+    },
+    {
+      "id": "5w88k5v4",
+      "file": "Screen Shot 2018-06-19 at 8.54.02 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "0f3c12b520bfd698"
+    },
+    {
+      "id": "432xqb86",
+      "file": "Screen Shot 2018-06-19 at 8.54.16 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9d545d251c670596"
+    },
+    {
+      "id": "5vtjena4",
+      "file": "Screen Shot 2018-06-19 at 8.54.26 AM.png",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "1d932f6912314e9b"
+    },
+    {
+      "id": "tjv1qgjb",
+      "file": "Screen Shot 2018-06-19 at 8.54.36 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Side Navigation"
+      ],
+      "hash": "bb027cf776bfb7ad"
+    },
+    {
+      "id": "j4rhk10r",
+      "file": "Screen Shot 2018-06-19 at 8.54.43 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Badge"
+      ],
+      "hash": "f2c3ae264a6b6327"
+    },
+    {
+      "id": "nmqebce3",
+      "file": "Screen Shot 2018-06-19 at 8.54.51 AM.png",
+      "tags": [
+        "Dashboard",
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Side Navigation",
+        "Table"
+      ],
+      "hash": "901e5dca6bb5f815"
+    },
+    {
+      "id": "9tftwtff",
+      "file": "Screen Shot 2018-06-19 at 8.55.04 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "f952f0001da1e50b"
+    },
+    {
+      "id": "6cr5n2ss",
+      "file": "Screen Shot 2018-06-19 at 8.56.00 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "15e15db0de454a33"
+    },
+    {
+      "id": "xk93ttbz",
+      "file": "Screen Shot 2018-06-19 at 8.56.19 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Checkbox",
+        "Tab"
+      ],
+      "hash": "58c44561f8e21e2f"
+    },
+    {
+      "id": "8ttpd7c9",
+      "file": "Screen Shot 2018-06-19 at 8.56.54 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Date Picker"
+      ],
+      "hash": "33c190628629508a"
+    },
+    {
+      "id": "kkqe6jg2",
+      "file": "Screen Shot 2018-06-19 at 8.57.22 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Text Field",
+        "Date Picker",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "537f489426195de8"
+    },
+    {
+      "id": "p6vajzez",
+      "file": "Screen Shot 2018-06-19 at 8.57.34 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "8c8459ad8d75476f"
+    },
+    {
+      "id": "9pbtmy16",
+      "file": "Screen Shot 2018-06-19 at 8.57.50 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Search Bar",
+        "Tile"
+      ],
+      "hash": "e4f6e9c2ea0c2811"
+    },
+    {
+      "id": "518c9396",
+      "file": "Screen Shot 2018-06-19 at 8.57.57 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Page Control",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "36ea6012da1d234d"
+    },
+    {
+      "id": "3esj04dr",
+      "file": "Screen Shot 2018-06-19 at 8.58.10 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Page Control"
+      ],
+      "hash": "99dfcd845a35c4d7"
+    },
+    {
+      "id": "1z57aj9g",
+      "file": "Screen Shot 2018-06-19 at 8.58.25 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Search Bar",
+        "Side Navigation",
+        "Accordion"
+      ],
+      "hash": "ca2bf17ca9a40eaa"
+    },
+    {
+      "id": "4v0kyefy",
+      "file": "Screen Shot 2018-06-19 at 8.58.37 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "8be76a043225443b"
+    },
+    {
+      "id": "r7nc9b0h",
+      "file": "Screen Shot 2018-06-19 at 8.59.24 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tab",
+        "Search Bar",
+        "Side Navigation"
+      ],
+      "hash": "32126dab0a290808"
+    },
+    {
+      "id": "c7vk3s04",
+      "file": "Screen Shot 2018-06-19 at 9.00.07 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tab",
+        "Search Bar",
+        "Side Navigation"
+      ],
+      "hash": "bd387d5dd0611221"
+    },
+    {
+      "id": "k6e8qna8",
+      "file": "Screen Shot 2018-06-19 at 9.00.21 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Search Bar",
+        "Side Navigation",
+        "Text Field"
+      ],
+      "hash": "ce4eef0057890108"
+    },
+    {
+      "id": "e6p1mjpg",
+      "file": "Screen Shot 2018-06-19 at 9.01.00 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "986d196339c625e2"
+    },
+    {
+      "id": "w7enmyvf",
+      "file": "Screen Shot 2018-06-19 at 9.03.30 AM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "21247f6485e3ce17"
+    },
+    {
+      "id": "ws41x800",
+      "file": "Screen Shot 2018-06-19 at 9.03.50 AM.png",
+      "tags": [
+        "Invite Teammates",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Search Bar",
+        "Accordion",
+        "Side Navigation"
+      ],
+      "hash": "2e4d0e0e02eb634d"
+    },
+    {
+      "id": "4pv19ekm",
+      "file": "Screen Shot 2018-06-19 at 9.08.19 AM.png",
+      "tags": [
+        "Invite Teammates",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "84e517802d0aa9d1"
+    },
+    {
+      "id": "w3zh2bcw",
+      "file": "Screen Shot 2018-06-19 at 9.08.44 AM.png",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "127b2e219d332b6f"
+    },
+    {
+      "id": "mjp5jtqy",
+      "file": "Screen Shot 2018-06-19 at 9.11.06 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "b44dd2fe8c6e8d00"
+    },
+    {
+      "id": "4e4k98ej",
+      "file": "Screen Shot 2018-06-19 at 9.11.14 AM.png",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Side Navigation"
+      ],
+      "hash": "7f9f08fbab53537f"
+    },
+    {
+      "id": "b8sa8zjr",
+      "file": "Screen Shot 2018-06-19 at 9.11.24 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "66195559afe87537"
+    },
+    {
+      "id": "f0cn59xs",
+      "file": "Screen Shot 2018-06-19 at 9.11.33 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "f55a45101761053b"
+    },
+    {
+      "id": "6q92g988",
+      "file": "Screen Shot 2018-06-19 at 9.11.52 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "3f0051add946dd6a"
+    },
+    {
+      "id": "hygdwxef",
+      "file": "Screen Shot 2018-06-19 at 9.11.59 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Tab",
+        "Side Navigation",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b4b80f9e7503dbe6"
+    },
+    {
+      "id": "rybaw14q",
+      "file": "Screen Shot 2018-06-19 at 9.12.18 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "24a1d75ee74575bd"
+    },
+    {
+      "id": "naw7x43g",
+      "file": "Screen Shot 2018-06-19 at 9.12.34 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Side Navigation",
+        "Banner"
+      ],
+      "hash": "41dfb0266adb9da2"
+    },
+    {
+      "id": "tmd4yw37",
+      "file": "Screen Shot 2018-06-19 at 9.12.40 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "2af2e62021018e70"
+    },
+    {
+      "id": "jr09xhag",
+      "file": "Screen Shot 2018-06-19 at 9.12.50 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "18314e2f0ec5ffa8"
+    },
+    {
+      "id": "4qcr1reh",
+      "file": "Screen Shot 2018-06-19 at 9.12.54 AM.png",
+      "tags": [
+        "Dashboard",
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Radio Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Tab"
+      ],
+      "hash": "3369742317865498"
+    },
+    {
+      "id": "0phdqten",
+      "file": "Screen Shot 2018-06-19 at 9.25.02 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "d72f559ac3575fbf"
+    },
+    {
+      "id": "9c91cgzg",
+      "file": "Screen Shot 2018-06-19 at 9.25.09 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "dc16b479b6ae4e97"
+    },
+    {
+      "id": "yffg8914",
+      "file": "Screen Shot 2018-06-19 at 9.25.25 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "c696346cd8cf582a"
+    },
+    {
+      "id": "m4n0vcd5",
+      "file": "Screen Shot 2018-06-19 at 9.25.35 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Banner"
+      ],
+      "hash": "eebee8f5e21a8e66"
+    },
+    {
+      "id": "88x05n5t",
+      "file": "Screen Shot 2018-06-19 at 9.25.43 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner",
+        "Card"
+      ],
+      "hash": "3f98ede3966f36ee"
+    },
+    {
+      "id": "djzfdyb6",
+      "file": "Screen Shot 2018-06-19 at 9.25.55 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "a09c2f1ae98251a5"
+    },
+    {
+      "id": "qv3pqv9n",
+      "file": "Screen Shot 2018-06-19 at 9.26.05 AM.png",
+      "tags": [
+        "Account Setup",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "c89a4970ad48737a"
+    },
+    {
+      "id": "29ge942x",
+      "file": "Screen Shot 2018-06-19 at 9.26.18 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "d6cbbed2b13719c5"
+    },
+    {
+      "id": "t13r41h9",
+      "file": "Screen Shot 2018-06-19 at 9.26.32 AM.png",
+      "tags": [
+        "Add & Create",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Toolbar"
+      ],
+      "hash": "a0b34fbedd16c053"
+    },
+    {
+      "id": "pkd6pxzt",
+      "file": "Screen Shot 2018-06-19 at 9.26.41 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "e20ccfa4105a2eff"
+    },
+    {
+      "id": "emtkez4g",
+      "file": "Screen Shot 2018-06-19 at 9.26.52 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "591006200e4998bd"
+    },
+    {
+      "id": "561w79wr",
+      "file": "Screen Shot 2018-06-19 at 9.27.00 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Toolbar"
+      ],
+      "hash": "f4a0e8d2c43003be"
+    },
+    {
+      "id": "bkgzbgb5",
+      "file": "Screen Shot 2018-06-19 at 9.27.08 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "9e02955b6e58413c"
+    },
+    {
+      "id": "123sxke5",
+      "file": "Screen Shot 2018-06-19 at 9.27.13 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tab",
+        "Side Navigation",
+        "Banner"
+      ],
+      "hash": "68a5411ff18475b1"
+    },
+    {
+      "id": "t994m4ab",
+      "file": "Screen Shot 2018-06-19 at 9.27.20 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "1f6cba7e5b179382"
+    },
+    {
+      "id": "cx310nrj",
+      "file": "Screen Shot 2018-06-19 at 9.27.26 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Radio Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "6ecd4973720c3bdf"
+    },
+    {
+      "id": "kdabek2e",
+      "file": "Screen Shot 2018-06-19 at 9.28.06 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Checkbox"
+      ],
+      "hash": "16a5b5e7afd0d5bb"
+    },
+    {
+      "id": "4fe3p4ye",
+      "file": "Screen Shot 2018-06-19 at 9.28.20 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Checkbox",
+        "Radio Button"
+      ],
+      "hash": "74d3201cd9a8d3bf"
+    },
+    {
+      "id": "6xqre1ff",
+      "file": "Screen Shot 2018-06-19 at 9.28.46 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Radio Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "c73c08e9dc6f62c9"
+    },
+    {
+      "id": "4kybdrah",
+      "file": "Screen Shot 2018-06-19 at 9.29.03 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "5833b1300a0eee93"
+    },
+    {
+      "id": "m8ntg6ge",
+      "file": "Screen Shot 2018-06-19 at 9.29.11 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "4334188c597ed39c"
+    },
+    {
+      "id": "2agzgskb",
+      "file": "Screen Shot 2018-06-19 at 9.29.21 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "c85dc79f2873a3ef"
+    },
+    {
+      "id": "qcwjhjym",
+      "file": "Screen Shot 2018-06-19 at 9.29.28 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Radio Button"
+      ],
+      "hash": "297ccbb124fa0444"
+    },
+    {
+      "id": "bjvy9bwp",
+      "file": "Screen Shot 2018-06-19 at 9.29.37 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Banner"
+      ],
+      "hash": "169e815a544c4bde"
+    },
+    {
+      "id": "pk5c1mra",
+      "file": "Screen Shot 2018-06-19 at 9.30.04 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "197ec3702a678a8e"
+    },
+    {
+      "id": "8ewcc5rh",
+      "file": "Screen Shot 2018-06-19 at 9.30.14 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "7b90f3a3502bdfd5"
+    },
+    {
+      "id": "30fsxnhp",
+      "file": "Screen Shot 2018-06-19 at 9.30.24 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Page Control",
+        "Search Bar"
+      ],
+      "hash": "5369d93398b05ab1"
+    },
+    {
+      "id": "h6w5h1xt",
+      "file": "Screen Shot 2018-06-19 at 9.30.30 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4d368b202e36b9fe"
+    },
+    {
+      "id": "77gq8wcv",
+      "file": "Screen Shot 2018-06-19 at 9.30.38 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "930bef827bcd29f5"
+    },
+    {
+      "id": "02a0eakn",
+      "file": "Screen Shot 2018-06-19 at 9.30.44 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Side Navigation",
+        "Banner"
+      ],
+      "hash": "3c805d2b47058ec2"
+    },
+    {
+      "id": "j66655v1",
+      "file": "Screen Shot 2018-06-19 at 9.30.51 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "e681998136fc7a98"
+    },
+    {
+      "id": "4xr4wvpk",
+      "file": "Screen Shot 2018-06-19 at 9.30.58 AM.png",
+      "tags": [
+        "Internal Tool",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "54dc7c112eb7ebd9"
+    },
+    {
+      "id": "fkta7fpv",
+      "file": "Screen Shot 2018-06-19 at 9.31.06 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "hash": "109e9daf4bc25fc8"
+    },
+    {
+      "id": "wt8najgd",
+      "file": "Screen Shot 2018-06-19 at 9.31.12 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "598c80b0f4aa8ff5"
+    },
+    {
+      "id": "d2p1spph",
+      "file": "Screen Shot 2018-06-19 at 9.31.18 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "2046ec16bb5bbe79"
+    },
+    {
+      "id": "qyt4a4xv",
+      "file": "Screen Shot 2018-06-19 at 9.31.23 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "45578e78b9567006"
+    },
+    {
+      "id": "86x2vhrq",
+      "file": "Screen Shot 2018-06-19 at 9.31.30 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "be70c59071cb0813"
+    },
+    {
+      "id": "rb6r53s6",
+      "file": "Screen Shot 2018-06-19 at 9.31.59 AM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "38e4354908c19c61"
+    },
+    {
+      "id": "mqemp3rp",
+      "file": "Screen Shot 2018-06-19 at 9.32.10 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "29c0d4507f69548a"
+    },
+    {
+      "id": "an5dmmdy",
+      "file": "Screen Shot 2018-06-19 at 9.32.20 AM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Loading Indicator"
+      ],
+      "hash": "4fbba9b6228ccadd"
+    },
+    {
+      "id": "d4rcarhx",
+      "file": "Screen Shot 2018-06-19 at 9.32.27 AM.png",
+      "tags": [
+        "Timer & Clock",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Date Picker",
+        "Slider"
+      ],
+      "hash": "71ba789c47c23ee2"
+    },
+    {
+      "id": "1hs6pzab",
+      "file": "Screen Shot 2018-06-19 at 9.33.08 AM.png",
+      "tags": [
+        "Timer & Clock",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "79101a65f7f9d5bd"
+    },
+    {
+      "id": "gntz7p56",
+      "file": "Screen Shot 2018-06-19 at 9.33.21 AM.png",
+      "tags": [
+        "Timer & Clock",
+        "Button",
+        "Text Field",
+        "Table",
+        "Tab",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "e1f614a4c90cadd6"
+    },
+    {
+      "id": "ds4vjt3p",
+      "file": "Screen Shot 2018-06-19 at 9.34.02 AM.png",
+      "tags": [
+        "Calendar",
+        "Tab",
+        "Date Picker",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table"
+      ],
+      "hash": "266212a00688b708"
+    },
+    {
+      "id": "x19ppeyb",
+      "file": "Screen Shot 2018-06-19 at 9.34.14 AM.png",
+      "tags": [
+        "Calendar",
+        "Tab",
+        "Date Picker",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table"
+      ],
+      "hash": "2ab35cd0e9d7124d"
+    },
+    {
+      "id": "rczkrnqp",
+      "file": "Screen Shot 2018-06-19 at 9.35.53 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "1b8b181ea81760fe"
+    }
+  ]
+}

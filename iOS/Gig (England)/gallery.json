@@ -1,0 +1,154 @@
+{
+  "name": "Gig (England)",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Card Layout",
+    "Grid Layout",
+    "Mobile UI"
+  ],
+  "screenshots": [
+    {
+      "id": "y96rdkmk",
+      "file": "Client App.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Card",
+        "Banner"
+      ],
+      "hash": "9aacc3296af7b928"
+    },
+    {
+      "id": "vt01ppef",
+      "file": "Screen Shot 2018-02-08 at 1.22.27 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Badge",
+        "Tab"
+      ],
+      "form_factor": "tablet",
+      "hash": "28f30b2058eb14b8"
+    },
+    {
+      "id": "ddg20hzh",
+      "file": "Screen Shot 2018-02-08 at 1.22.56 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "4bbe516946bda88d"
+    },
+    {
+      "id": "9gqz1eas",
+      "file": "Screen Shot 2018-02-08 at 1.23.06 PM.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "form_factor": "tablet",
+      "hash": "9efafe84ab47e1d2"
+    },
+    {
+      "id": "empc52dv",
+      "file": "Screen Shot 2018-02-08 at 1.23.27 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Map Pin"
+      ],
+      "hash": "8269303eca7eb90a"
+    },
+    {
+      "id": "y7ryy3rz",
+      "file": "Screen Shot 2018-02-08 at 1.27.29 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "14b3ee8cd0bc3a27"
+    },
+    {
+      "id": "8j7gdspm",
+      "file": "Screen Shot 2018-02-08 at 1.27.36 PM.png",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "form_factor": "tablet",
+      "hash": "20bee08d5883ecf2"
+    },
+    {
+      "id": "bqgce99m",
+      "file": "Screen Shot 2018-02-08 at 1.27.49 PM.png",
+      "tags": [
+        "Order Confirmation",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "form_factor": "tablet",
+      "hash": "65a525fb954b22cc"
+    },
+    {
+      "id": "2wseq6ag",
+      "file": "Screen Shot 2018-02-08 at 1.28.08 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Hero Image"
+      ],
+      "hash": "4f9d0dd47270a142"
+    },
+    {
+      "id": "ap0fmnz3",
+      "file": "Worker App.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Toast"
+      ],
+      "hash": "000fe1a57900370d"
+    }
+  ]
+}

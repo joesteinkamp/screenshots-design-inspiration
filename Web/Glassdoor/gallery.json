@@ -1,0 +1,439 @@
+{
+  "name": "Glassdoor",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Search",
+    "Social Proof",
+    "Reviews",
+    "Modal Dialog",
+    "Job Board"
+  ],
+  "screenshots": [
+    {
+      "id": "ehebbg31",
+      "file": "Screen Shot 2020-04-03 at 1.20.20 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1cf12d62c5d6bfe0"
+    },
+    {
+      "id": "2pqq85gz",
+      "file": "Screen Shot 2021-05-05 at 2.32.32 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Banner"
+      ],
+      "hash": "4544f60dda02e9c9"
+    },
+    {
+      "id": "792nc9jm",
+      "file": "Screen Shot 2021-05-05 at 2.32.38 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "9790a7bb92a1f1f0"
+    },
+    {
+      "id": "sqgs41as",
+      "file": "Screen Shot 2021-05-05 at 2.32.49 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner"
+      ],
+      "hash": "5610b9b11a2a3c22"
+    },
+    {
+      "id": "en55v4m8",
+      "file": "Screen Shot 2021-05-05 at 2.32.56 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Banner"
+      ],
+      "hash": "59fd8601ea89e7d6"
+    },
+    {
+      "id": "kzj648t1",
+      "file": "Screen Shot 2021-05-05 at 2.32.58 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d32f0492dec0e853"
+    },
+    {
+      "id": "g4y6y3m9",
+      "file": "Screen Shot 2021-05-05 at 2.33.02 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "4fc6851e45d015a6"
+    },
+    {
+      "id": "57bzpp75",
+      "file": "Screen Shot 2021-05-05 at 2.33.10 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Toast"
+      ],
+      "hash": "4c98a50024685b2b"
+    },
+    {
+      "id": "r55yn7g9",
+      "file": "Screen Shot 2021-05-05 at 2.34.39 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e9965fd421bbc7b3"
+    },
+    {
+      "id": "bz00hxf9",
+      "file": "Screen Shot 2021-05-05 at 2.34.51 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "058e842b926d3c88"
+    },
+    {
+      "id": "cm6nesh5",
+      "file": "Screen Shot 2021-05-05 at 2.34.59 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "1f764b918618329b"
+    },
+    {
+      "id": "v4wasfm3",
+      "file": "Screen Shot 2021-05-05 at 2.35.04 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Rating Control",
+        "Text Field"
+      ],
+      "hash": "39c2bb03eab5d8b8"
+    },
+    {
+      "id": "hen0sxe1",
+      "file": "Screen Shot 2021-05-05 at 2.35.13 PM.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bf93e49df93d8d8c"
+    },
+    {
+      "id": "72jrbc3c",
+      "file": "Screen Shot 2021-05-05 at 2.35.32 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "2107b966e06604f4"
+    },
+    {
+      "id": "8kjfqmtg",
+      "file": "Screen Shot 2021-05-05 at 2.35.36 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "2be0acd57c30257d"
+    },
+    {
+      "id": "5e6xpgpc",
+      "file": "Screen Shot 2021-05-05 at 2.35.44 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Link"
+      ],
+      "hash": "af0c7dffc360b32b"
+    },
+    {
+      "id": "fzn3t4e3",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_19_39.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "407690f167367d76"
+    },
+    {
+      "id": "jyk9x1m3",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_20_41.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "88aba1bc2de81d8d"
+    },
+    {
+      "id": "c93z089s",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_20_49.png",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Grid List"
+      ],
+      "hash": "a6dc54e1092de9b8"
+    },
+    {
+      "id": "60c838gf",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_21_27.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Rating Control",
+        "Table",
+        "Icon"
+      ],
+      "hash": "c40413ac75368196"
+    },
+    {
+      "id": "asesbrcf",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_22_00.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "46a4ec496db106e4"
+    },
+    {
+      "id": "xk3xemb0",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_22_41.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "46d5af4ac1dd55c5"
+    },
+    {
+      "id": "bwzw5q1w",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_23_01.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9c8761fae09ec3d6"
+    },
+    {
+      "id": "xcc2k0xx",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_23_40.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "55b7d2a3f1c239b8"
+    },
+    {
+      "id": "kwvcaakj",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_24_47.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "deda951e8bb49e2b"
+    },
+    {
+      "id": "wjggt8w2",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_25_17.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "36889124aa6c741f"
+    },
+    {
+      "id": "a9yjp10m",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_25_57.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Table"
+      ],
+      "hash": "0e4faf83eabc2849"
+    },
+    {
+      "id": "exbx470y",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_26_25.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "622db833f3963fad"
+    },
+    {
+      "id": "2p3e92wq",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_28_01.png",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "a98d5dc2a501d538"
+    },
+    {
+      "id": "zhkaa5d7",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_28_21.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Hero Image"
+      ],
+      "hash": "845bc64b90d346b2"
+    },
+    {
+      "id": "28mpdjm4",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_28_30.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Rating Control",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "e33dfb222b8f3c60"
+    }
+  ]
+}

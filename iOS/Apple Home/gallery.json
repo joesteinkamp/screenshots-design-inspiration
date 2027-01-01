@@ -1,0 +1,66 @@
+{
+  "name": "Apple Home",
+  "category": "Utilities & System",
+  "styles": [
+    "Dark Mode",
+    "Bold Typography",
+    "Icon-rich",
+    "Apple Native",
+    "High Contrast"
+  ],
+  "tags": [
+    "Sticky Header",
+    "Grid Layout",
+    "Onboarding",
+    "Notification Badges",
+    "Card Layout",
+    "Responsive Design"
+  ],
+  "screenshots": [
+    {
+      "id": "xrfjqxsc",
+      "file": "20190705_025855000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2d0dcac6e4b40593"
+    },
+    {
+      "id": "6b2n5esz",
+      "file": "20190705_025858000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7b52a0b6d7659250"
+    },
+    {
+      "id": "qj669kex",
+      "file": "20190705_025910000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "88b900b8a2e0c099"
+    },
+    {
+      "id": "7dq89saw",
+      "file": "20190705_025926000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "5b2f79a1984a50bc"
+    }
+  ]
+}

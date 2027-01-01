@@ -1,0 +1,635 @@
+{
+  "name": "Lazy Bones",
+  "category": "Health & Fitness",
+  "styles": [
+    "Dark Mode",
+    "Colorful",
+    "Illustrated"
+  ],
+  "tags": [
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "tef9h1hm",
+      "file": "20191027_033304000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "3d97d99f677b552c"
+    },
+    {
+      "id": "ttcdnddv",
+      "file": "20191027_033306000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "8f877688e7abba3a"
+    },
+    {
+      "id": "t0m74h0k",
+      "file": "20191027_033310000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Progress Indicator"
+      ],
+      "hash": "f3f05b6110fea149"
+    },
+    {
+      "id": "dxc6gq85",
+      "file": "20191027_033313000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2c38d19e02e20c54"
+    },
+    {
+      "id": "9k24pw7f",
+      "file": "20191027_033318000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "8aaefab8e659aa91"
+    },
+    {
+      "id": "90gm0kgw",
+      "file": "20191027_033322000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4e7094e78d7694b0"
+    },
+    {
+      "id": "5hh5azrf",
+      "file": "20191027_033326000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "c32024891642b172"
+    },
+    {
+      "id": "nt0vncc4",
+      "file": "20191027_033331000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "f640eb51d49348bc"
+    },
+    {
+      "id": "jn3d84dd",
+      "file": "20191027_033338000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "eb5468b458f55924"
+    },
+    {
+      "id": "h376rehk",
+      "file": "20191027_033344000_iOS.png",
+      "tags": [
+        "Progress",
+        "Rating Control",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Avatar",
+        "Button"
+      ],
+      "hash": "c37b8dc7a5072857"
+    },
+    {
+      "id": "h4p5pxkc",
+      "file": "20191027_033349000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Icon",
+        "Progress Indicator",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "fbb568cd6de95348"
+    },
+    {
+      "id": "phbw5ddy",
+      "file": "20191027_033352000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "8e3ba36967371f9f"
+    },
+    {
+      "id": "dm860e2t",
+      "file": "20191027_033355000_iOS.png",
+      "tags": [
+        "Edit",
+        "Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "d3d067fb1722c12a"
+    },
+    {
+      "id": "h7wbtsyj",
+      "file": "20191027_033359000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "60c2065bcaf3cd24"
+    },
+    {
+      "id": "ba8qebzg",
+      "file": "20191027_033405000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Switch",
+        "Checkbox"
+      ],
+      "hash": "0793ee3a8c36eaac"
+    },
+    {
+      "id": "5wwh77tz",
+      "file": "20191027_033408000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "9d1dcc5f61d6d2fa"
+    },
+    {
+      "id": "02cz1jzk",
+      "file": "20191027_033411000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "f90e2d4b92b0d634"
+    },
+    {
+      "id": "wt49keeq",
+      "file": "20191027_033427000_iOS.png",
+      "tags": [
+        "Progress",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "35845ddbbc833c02"
+    },
+    {
+      "id": "1x7y280z",
+      "file": "20191027_033432000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "abb1670aa7bf42a2"
+    },
+    {
+      "id": "jjr69943",
+      "file": "20191027_033435000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "15ed650df46568e7"
+    },
+    {
+      "id": "0tncrtsp",
+      "file": "20191027_033438000_iOS.png",
+      "tags": [
+        "Achievements & Awards",
+        "Badge",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "435fcad3bbf143b6"
+    },
+    {
+      "id": "9yetqxj2",
+      "file": "20191027_033443000_iOS.png",
+      "tags": [
+        "Achievements & Awards",
+        "Tile",
+        "Progress Indicator",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "eca5091db89c7a80"
+    },
+    {
+      "id": "qdq62w4z",
+      "file": "20191027_033447000_iOS.png",
+      "tags": [
+        "Achievements & Awards",
+        "Badge",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "d26a379a7c42425f"
+    },
+    {
+      "id": "rp2mvk3a",
+      "file": "20191027_033450000_iOS.png",
+      "tags": [
+        "Achievements & Awards",
+        "Tile",
+        "Progress Indicator",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "dfb0f5332d941a6d"
+    },
+    {
+      "id": "pkhcf6qk",
+      "file": "20191027_033453000_iOS.png",
+      "tags": [
+        "Achievements & Awards",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "539d5931a0d4132b"
+    },
+    {
+      "id": "p8qvvhf9",
+      "file": "20191027_033504000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "fbaa6827bf973b28"
+    },
+    {
+      "id": "qsks3q0b",
+      "file": "20191027_033528000_iOS.png",
+      "tags": [
+        "Promotions & Rewards",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8d1e4892a17b6763"
+    },
+    {
+      "id": "bv7q2qz0",
+      "file": "20191027_033533000_iOS.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Rating Control",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "d9ad4c16fd636bbf"
+    },
+    {
+      "id": "mdnbswy9",
+      "file": "20191027_033550000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1042081e78aa533a"
+    },
+    {
+      "id": "a2yyhmjg",
+      "file": "20191027_033552000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Time Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "f971619b0cc7e4d8"
+    },
+    {
+      "id": "0hp6xt4y",
+      "file": "20191027_033559000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "642ba8ce983bd1a1"
+    },
+    {
+      "id": "tx4fgz2g",
+      "file": "20191027_033603000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Slider",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "010e282fc28e21ec"
+    },
+    {
+      "id": "t81zyr9q",
+      "file": "20191027_033608000_iOS.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "7d3a9375bb52430d"
+    },
+    {
+      "id": "k7mz3e68",
+      "file": "20191027_033620000_iOS.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "08cb5bf1fa2596fd"
+    },
+    {
+      "id": "25h9f4yf",
+      "file": "20191027_033623000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "e4fc3fda7297a742"
+    },
+    {
+      "id": "fb1vyn60",
+      "file": "20191027_033637000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "2970ddb4418a1932"
+    },
+    {
+      "id": "6v7th6xv",
+      "file": "20191027_033654000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "811ecd5619ba92a7"
+    },
+    {
+      "id": "bheav7t0",
+      "file": "20191027_033700000_iOS.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Rating Control",
+        "Slider"
+      ],
+      "hash": "5949cc2d57d9b88c"
+    },
+    {
+      "id": "cdh76gd8",
+      "file": "20191027_033705000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "cd9be3648e581a0b"
+    },
+    {
+      "id": "07fk7a69",
+      "file": "20191027_033708000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "1c132b7c5e18c420"
+    },
+    {
+      "id": "2f8jqerb",
+      "file": "20191027_033713000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "415ff502046c3cb0"
+    },
+    {
+      "id": "aah2ks28",
+      "file": "20191027_033717000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Divider"
+      ],
+      "hash": "f516cbc726d55c62"
+    },
+    {
+      "id": "51efsrqy",
+      "file": "20191027_033724000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Divider"
+      ],
+      "hash": "3bfaf8b313e7ade6"
+    },
+    {
+      "id": "c86ghwcg",
+      "file": "20191027_033731000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "df437c887f33ad2a"
+    },
+    {
+      "id": "998k8ek4",
+      "file": "20191027_033737000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Tile",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "88b343460b8471e1"
+    },
+    {
+      "id": "qe8v11p6",
+      "file": "20191027_033745000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "8c37fca3097333f7"
+    },
+    {
+      "id": "dgbfkg4s",
+      "file": "20191027_033757000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "717eec986b13e565"
+    },
+    {
+      "id": "49qspmg4",
+      "file": "20191027_033800000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "5f9f187d478a4efb"
+    },
+    {
+      "id": "fz6vz3cz",
+      "file": "20191027_033808000_iOS.png",
+      "tags": [
+        "Achievements & Awards",
+        "Card",
+        "Progress Indicator",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "cda063fdc8526e48"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "name": "Hoops AI",
+  "category": "Investing & Markets",
+  "styles": [
+    "Dark Mode",
+    "Information-dense"
+  ],
+  "tags": [
+    "Dashboard",
+    "Analytics",
+    "Fintech",
+    "Chart-centric"
+  ],
+  "screenshots": [
+    {
+      "id": "11bnbmx6",
+      "file": "Screenshot 2024-03-27 at 3.57.21 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "a4be7f6b66f75b3c"
+    },
+    {
+      "id": "jhpf0qm7",
+      "file": "Screenshot 2024-03-27 at 3.57.36 PM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "5a0fdc5765f923a1"
+    },
+    {
+      "id": "knsaab0f",
+      "file": "Screenshot 2024-03-27 at 3.57.41 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "580720c87a91e4d4"
+    },
+    {
+      "id": "ew4z5y61",
+      "file": "Screenshot 2024-03-27 at 3.57.58 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "45779fb3911c30c7"
+    },
+    {
+      "id": "mk45fpnw",
+      "file": "Screenshot 2024-03-27 at 3.58.04 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "bfe7ada259f3f250"
+    },
+    {
+      "id": "rt3k8h49",
+      "file": "Screenshot 2024-03-27 at 3.58.15 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "f2329e045ed1b642"
+    },
+    {
+      "id": "egsn6w9a",
+      "file": "Screenshot 2024-03-27 at 3.58.39 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "cea1084b0a398d6f"
+    },
+    {
+      "id": "qg16q6gr",
+      "file": "Screenshot 2024-03-27 at 3.58.46 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "dce011dcfa543094"
+    },
+    {
+      "id": "me7edegf",
+      "file": "Screenshot 2024-03-27 at 3.59.02 PM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "0ea819b9692c5b95"
+    },
+    {
+      "id": "tdzhtqf8",
+      "file": "Screenshot 2024-03-27 at 3.59.08 PM.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Table",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "7cab11665d8fd7e0"
+    },
+    {
+      "id": "d08bc11c",
+      "file": "Screenshot 2024-03-27 at 3.59.11 PM.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Table",
+        "Icon"
+      ],
+      "hash": "c14681b14ac69e49"
+    },
+    {
+      "id": "5n2cma9n",
+      "file": "Screenshot 2024-03-27 at 3.59.15 PM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Table",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "906ca4cca1ed593d"
+    },
+    {
+      "id": "xcskeest",
+      "file": "Screenshot 2024-03-27 at 3.59.18 PM.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "5ab56ac287ac44b6"
+    },
+    {
+      "id": "73vndkrg",
+      "file": "Screenshot 2024-03-27 at 3.59.23 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "0e82a9e90f0fda89"
+    },
+    {
+      "id": "5p4tfx3b",
+      "file": "Screenshot 2024-03-27 at 3.59.27 PM.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "d939696843183019"
+    },
+    {
+      "id": "ad3apj62",
+      "file": "Screenshot 2024-03-27 at 3.59.50 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "94f173814310f560"
+    },
+    {
+      "id": "a7xhn7yr",
+      "file": "Screenshot 2024-03-27 at 4.00.22 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "fd916aac07fd5f42"
+    },
+    {
+      "id": "4a82a9w1",
+      "file": "Screenshot 2024-03-27 at 4.00.46 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "e3283e03076111fa"
+    },
+    {
+      "id": "dtfqhczy",
+      "file": "Screenshot 2024-03-27 at 4.01.10 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "b648bfb4424fe484"
+    },
+    {
+      "id": "pxwvp9pc",
+      "file": "Screenshot 2024-03-27 at 4.01.22 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "4373a2aea54dbe46"
+    }
+  ]
+}

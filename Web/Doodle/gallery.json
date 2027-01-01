@@ -1,0 +1,105 @@
+{
+  "name": "Doodle",
+  "category": "Calendar & Scheduling",
+  "styles": [],
+  "tags": [
+    "Scheduling",
+    "Onboarding Wizard",
+    "Calendar",
+    "Forms",
+    "Collaboration"
+  ],
+  "screenshots": [
+    {
+      "id": "t21cnx41",
+      "file": "screencapture-doodle-create-2019-08-22-21_23_21.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "a18aee42dbaf18a9"
+    },
+    {
+      "id": "fk6tzmdq",
+      "file": "screencapture-doodle-create-options-2019-08-22-21_18_26.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Time Picker",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Grid List"
+      ],
+      "hash": "1434a0a868d08a9d"
+    },
+    {
+      "id": "ek1bm9h2",
+      "file": "screencapture-doodle-create-options-2019-08-22-21_18_58.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tile",
+        "Text Field",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "d4bccb27cade176d"
+    },
+    {
+      "id": "7vaq3kpz",
+      "file": "screencapture-doodle-create-settings-2019-08-22-21_20_53.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Checkbox",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "907ad4818b59906f"
+    },
+    {
+      "id": "nvse40gv",
+      "file": "screencapture-doodle-poll-2s32txmvuuk7ray9-2019-08-22-21_21_31.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Table",
+        "Accordion",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "e1ec43469b3439c1"
+    },
+    {
+      "id": "tgnvb3bv",
+      "file": "screencapture-doodle-poll-2s32txmvuuk7ray9-2019-08-22-21_21_55.png",
+      "tags": [
+        "Invite & Refer Friends",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Table",
+        "Date Picker",
+        "Link"
+      ],
+      "hash": "930aa816b86cad0a"
+    },
+    {
+      "id": "np85jp03",
+      "file": "screencapture-doodle-poll-2s32txmvuuk7ray9-confirmation-2019-08-22-21_22_45.png",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3e13b177cc844540"
+    }
+  ]
+}

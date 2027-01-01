@@ -1,0 +1,49 @@
+{
+  "name": "Gemini",
+  "category": "AI Chat & Agents",
+  "styles": [],
+  "tags": [
+    "AI Assistant",
+    "Chat Interface",
+    "Conversational AI",
+    "Productivity",
+    "LLM"
+  ],
+  "screenshots": [
+    {
+      "id": "xn3nsrwn",
+      "file": "gemini-chat-2026-09-15.mp4",
+      "tags": [],
+      "hash": "6aab6f93f6788a5c"
+    },
+    {
+      "id": "r99p5xk3",
+      "file": "gemini-home-2026-09-15.png",
+      "tags": [
+        "Home",
+        "Dark Mode",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Select",
+        "Avatar"
+      ],
+      "hash": "ea579ce6fd726b2c"
+    },
+    {
+      "id": "84ywx7s3",
+      "file": "gemini-upload-and-tools-menu-2026-09-15.png",
+      "tags": [
+        "Action Option",
+        "Dark Mode",
+        "Dropdown Menu",
+        "File Upload",
+        "Text Field",
+        "Side Navigation",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b8241c1e497a1916"
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "name": "Walgreens",
+  "category": "Shopping & Services",
+  "styles": [
+    "Illustrated",
+    "Teal Accents"
+  ],
+  "tags": [
+    "Onboarding Carousel",
+    "Card Layout",
+    "Map Integration"
+  ],
+  "screenshots": [
+    {
+      "id": "ytpevrbw",
+      "file": "20181115_213625000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "448485bf33aeff24"
+    },
+    {
+      "id": "8a1w4ws8",
+      "file": "20190211_173409000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "75fdc39bd16f1f46"
+    },
+    {
+      "id": "vstb7gg5",
+      "file": "20190211_173413000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1bced59e2714ef58"
+    },
+    {
+      "id": "ygb7b1qb",
+      "file": "20190211_173415000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Icon",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "6ab6bcd87ae7f23d"
+    },
+    {
+      "id": "gaw06je7",
+      "file": "20190211_173421000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "3fe1eabae0a0cb9d"
+    },
+    {
+      "id": "vvbtbqrk",
+      "file": "20190211_173424000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "36d35c0c5ea5c89a"
+    },
+    {
+      "id": "8qkwzwd2",
+      "file": "20190211_173430000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5cc070816f71a5e3"
+    },
+    {
+      "id": "9g4z8bb2",
+      "file": "20190211_173435000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "849d4922332d2b66"
+    },
+    {
+      "id": "ksmskb44",
+      "file": "20190211_173439000_iOS.png",
+      "tags": [
+        "Notifications",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d960910e3bce6f9f"
+    },
+    {
+      "id": "w3ksh2vy",
+      "file": "20190211_173444000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9a6911591d65b679"
+    },
+    {
+      "id": "shjtjq0c",
+      "file": "20190211_173449000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "4fc35930ec340da6"
+    },
+    {
+      "id": "rz8a0484",
+      "file": "20190211_173510000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "4f141d769e092b8f"
+    },
+    {
+      "id": "dq8w6nw7",
+      "file": "20190211_173518000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "8f0bddd5243f620b"
+    },
+    {
+      "id": "rc3qb9sy",
+      "file": "20190211_173534000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Hero Image",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0f83e6a54dc44e39"
+    },
+    {
+      "id": "w29wp8py",
+      "file": "20190211_173605000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Divider"
+      ],
+      "hash": "f922db1f05f8e3fc"
+    },
+    {
+      "id": "wcy921gm",
+      "file": "20190211_173616000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "0569ca826cafbb44"
+    },
+    {
+      "id": "zc0ajfn5",
+      "file": "20190211_173623000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b28ed28d32c746b3"
+    },
+    {
+      "id": "n6mc7g06",
+      "file": "20190211_173629000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "28161f69e0b586e6"
+    },
+    {
+      "id": "gjpkhq8r",
+      "file": "20190211_174342000_iOS.png",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Toast"
+      ],
+      "hash": "b042996cb4082f99"
+    },
+    {
+      "id": "8enx8y9n",
+      "file": "20190211_230243000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "914e0e87a4d7128a"
+    },
+    {
+      "id": "jp1k4fks",
+      "file": "20190211_230244000_iOS.png",
+      "tags": [
+        "Article Detail",
+        "Illustration",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "d91d509e9d822809"
+    },
+    {
+      "id": "5zha4g59",
+      "file": "20190211_230245000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "70320cc1f604059e"
+    },
+    {
+      "id": "58q5nere",
+      "file": "20190211_231502000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "35afaeefc817e5b1"
+    },
+    {
+      "id": "pj1qcf7b",
+      "file": "20190211_231506000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "0f014cc1b2e39258"
+    },
+    {
+      "id": "6hesmxxn",
+      "file": "20190211_231512000_iOS.png",
+      "tags": [
+        "Loading",
+        "Search Bar",
+        "Loading Indicator",
+        "Text Field"
+      ],
+      "hash": "30a162f0b5da0088"
+    },
+    {
+      "id": "khqmmf0g",
+      "file": "20190211_231534000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Button"
+      ],
+      "hash": "1997e4a5223452c4"
+    },
+    {
+      "id": "t7jf7y7p",
+      "file": "20190211_231538000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Keyboard Key"
+      ],
+      "hash": "39e967a0b56e3ed9"
+    },
+    {
+      "id": "fmwcd7wb",
+      "file": "20190211_231611000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7dca9500e0fe3e10"
+    },
+    {
+      "id": "a3gv64af",
+      "file": "20190211_231626000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "c5cd03f7ce083ed2"
+    },
+    {
+      "id": "gb88kx44",
+      "file": "20190211_231830000_iOS.png",
+      "tags": [
+        "Order Confirmation",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "eed1e00c3169797c"
+    },
+    {
+      "id": "za36qvn5",
+      "file": "20190211_232021000_iOS.png",
+      "tags": [
+        "Order Confirmation",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "f1c5b31bde8eda57"
+    }
+  ]
+}

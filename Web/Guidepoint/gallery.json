@@ -1,0 +1,44 @@
+{
+  "name": "Guidepoint",
+  "category": "Expert Networks",
+  "styles": [
+    "Professional"
+  ],
+  "tags": [
+    "Dashboard",
+    "Data Visualization",
+    "B2B",
+    "Complex Charts",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "nym5h8tm",
+      "file": "Insight-Header-Screenshots-Only.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "75840aa2c2c482eb"
+    },
+    {
+      "id": "b7hnggkw",
+      "file": "Qsight-Header-3.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "181e608b21f84dba"
+    }
+  ]
+}

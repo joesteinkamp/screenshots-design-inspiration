@@ -1,0 +1,454 @@
+{
+  "name": "Hunter",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Minimalist",
+    "Professional",
+    "Clean"
+  ],
+  "tags": [
+    "SaaS Dashboard",
+    "Search",
+    "Data-driven"
+  ],
+  "screenshots": [
+    {
+      "id": "9tra205h",
+      "file": "Screen Shot 2020-03-31 at 5.45.23 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "fb687eef8a58071b"
+    },
+    {
+      "id": "2s8sfzyr",
+      "file": "Screen Shot 2020-03-31 at 6.10.13 PM.png",
+      "tags": [
+        "Product Detail",
+        "Search Bar",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3317b0ef49c6957d"
+    },
+    {
+      "id": "vs508pxj",
+      "file": "Screen Shot 2020-03-31 at 8.26.09 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "1e71fbbf698071c1"
+    },
+    {
+      "id": "18p5e53a",
+      "file": "Screen Shot 2020-03-31 at 8.35.58 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "7ab0614d1aaaf2e8"
+    },
+    {
+      "id": "tbx056ra",
+      "file": "Screen Shot 2020-03-31 at 8.36.25 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "257f91581ba8ec80"
+    },
+    {
+      "id": "v5g5xb8w",
+      "file": "screenshot-hunter.io-2020.03.31-18_10_45.png",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "799cb64e58acbe85"
+    },
+    {
+      "id": "s4phmhs2",
+      "file": "screenshot-hunter.io-2020.03.31-18_13_50.png",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "e0d3cbb95f495828"
+    },
+    {
+      "id": "yfb7vzdd",
+      "file": "screenshot-hunter.io-2020.03.31-18_14_17.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "6c9fc7269e713046"
+    },
+    {
+      "id": "11p0bdng",
+      "file": "screenshot-hunter.io-2020.03.31-18_14_43.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "c3bd75c8221b535f"
+    },
+    {
+      "id": "vsg4q6jz",
+      "file": "screenshot-hunter.io-2020.03.31-20_24_56.png",
+      "tags": [
+        "Search",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "a89e1dbf8d9e0554"
+    },
+    {
+      "id": "wnfctnss",
+      "file": "screenshot-hunter.io-2020.03.31-20_25_43.png",
+      "tags": [
+        "Search",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Toast",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8fc96d8d9ef00807"
+    },
+    {
+      "id": "pa1xhxbr",
+      "file": "screenshot-hunter.io-2020.03.31-20_25_54.png",
+      "tags": [
+        "Search",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bade95007d99124b"
+    },
+    {
+      "id": "rxx1gpbs",
+      "file": "screenshot-hunter.io-2020.03.31-20_26_45.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "9ffe3b6f30e97d85"
+    },
+    {
+      "id": "3b8tegpx",
+      "file": "screenshot-hunter.io-2020.03.31-20_27_44.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "faeef9cde3f4ce9b"
+    },
+    {
+      "id": "8jvb7sxy",
+      "file": "screenshot-hunter.io-2020.03.31-20_27_55.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "72b1b0715ee7bfa9"
+    },
+    {
+      "id": "fp8prm12",
+      "file": "screenshot-hunter.io-2020.03.31-20_28_10.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Toast"
+      ],
+      "hash": "f23b7396f5e00940"
+    },
+    {
+      "id": "zhdgktp2",
+      "file": "screenshot-hunter.io-2020.03.31-20_28_26.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "d15501e0f500f7cb"
+    },
+    {
+      "id": "09e1370e",
+      "file": "screenshot-hunter.io-2020.03.31-20_28_36.png",
+      "tags": [
+        "Feature Info",
+        "Toast",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c93ad03b7d09544e"
+    },
+    {
+      "id": "x4bh0010",
+      "file": "screenshot-hunter.io-2020.03.31-20_28_45.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Dropdown Menu",
+        "Avatar"
+      ],
+      "hash": "9f088016d3886ab9"
+    },
+    {
+      "id": "mwt4g39c",
+      "file": "screenshot-hunter.io-2020.03.31-20_30_02.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b4176dccd2585ad9"
+    },
+    {
+      "id": "5kjqm1xe",
+      "file": "screenshot-hunter.io-2020.03.31-20_30_14.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0e97678579dc88a8"
+    },
+    {
+      "id": "b117am3s",
+      "file": "screenshot-hunter.io-2020.03.31-20_30_28.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d0ca7948a9607990"
+    },
+    {
+      "id": "mbbesbse",
+      "file": "screenshot-hunter.io-2020.03.31-20_30_42.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "442419c77326af15"
+    },
+    {
+      "id": "npzqn55h",
+      "file": "screenshot-hunter.io-2020.03.31-20_31_00.png",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "4c61399c18206ada"
+    },
+    {
+      "id": "cg01t784",
+      "file": "screenshot-hunter.io-2020.03.31-20_31_26.png",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "1cd4cf43b217a153"
+    },
+    {
+      "id": "8r8856h9",
+      "file": "screenshot-hunter.io-2020.03.31-20_32_03.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "c371730d351dcb05"
+    },
+    {
+      "id": "448nhs6c",
+      "file": "screenshot-hunter.io-2020.03.31-20_32_15.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "cc8f3e27460cf638"
+    },
+    {
+      "id": "wjkvet77",
+      "file": "screenshot-hunter.io-2020.03.31-20_32_25.png",
+      "tags": [
+        "Search",
+        "Text Field",
+        "Button",
+        "Radio Button",
+        "Banner"
+      ],
+      "hash": "933fc366ae4f689f"
+    },
+    {
+      "id": "68ycbn3v",
+      "file": "screenshot-hunter.io-2020.03.31-20_33_43.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Card",
+        "Divider"
+      ],
+      "hash": "8a98af752855daa5"
+    },
+    {
+      "id": "eee2fdan",
+      "file": "screenshot-hunter.io-2020.03.31-20_34_07.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "58551e11f07fc732"
+    },
+    {
+      "id": "7f22ehr7",
+      "file": "screenshot-hunter.io-2020.03.31-20_34_17.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "2d9799799deb655b"
+    },
+    {
+      "id": "r7rgmf62",
+      "file": "screenshot-hunter.io-2020.03.31-20_34_28.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "74dd72061140433d"
+    },
+    {
+      "id": "40w7zwte",
+      "file": "screenshot-hunter.io-2020.03.31-20_34_37.png",
+      "tags": [
+        "Billing",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a3ee853f0a5b3fda"
+    },
+    {
+      "id": "ac1m1y0q",
+      "file": "screenshot-hunter.io-2020.03.31-20_34_46.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6f16b688344f0657"
+    },
+    {
+      "id": "we9dnenb",
+      "file": "screenshot-hunter.io-2020.03.31-20_34_54.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "7da20984d403f34f"
+    }
+  ]
+}

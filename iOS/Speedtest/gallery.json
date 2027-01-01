@@ -1,0 +1,39 @@
+{
+  "name": "Speedtest",
+  "category": "Utilities & System",
+  "styles": [
+    "Dark Mode",
+    "Modern",
+    "Colorful"
+  ],
+  "tags": [
+    "Data-driven",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "gqc0ygwh",
+      "file": "20190913_020436000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f33842edf58497e8"
+    },
+    {
+      "id": "3182t5zb",
+      "file": "20190913_021128000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "3aa7d23e03f3a4f9"
+    }
+  ]
+}

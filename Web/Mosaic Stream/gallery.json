@@ -1,0 +1,43 @@
+{
+  "name": "Mosaic Stream",
+  "category": "Expert Networks",
+  "styles": [
+    "Text-led",
+    "Professional"
+  ],
+  "tags": [
+    "Feed",
+    "Information-driven",
+    "Simple Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "cmqs3p1r",
+      "file": "Screen Shot 2021-05-10 at 2.15.07 PM.png",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Link"
+      ],
+      "hash": "c4217f97a2de0c3b"
+    },
+    {
+      "id": "2s9yc0wr",
+      "file": "Screen Shot 2021-05-10 at 2.15.09 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion",
+        "Card",
+        "Banner"
+      ],
+      "hash": "856ef7f4655e30d7"
+    }
+  ]
+}

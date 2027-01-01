@@ -1,0 +1,985 @@
+{
+  "name": "BamSEC",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Professional",
+    "Light Mode"
+  ],
+  "tags": [
+    "Document-centric",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "38k2ce60",
+      "file": "Screen Shot 2019-10-05 at 2.00.24 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Hero Image"
+      ],
+      "hash": "2818988925b14016"
+    },
+    {
+      "id": "x0gav0m5",
+      "file": "Screen Shot 2019-10-05 at 2.00.53 PM.png",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f05ca822e3f34a63"
+    },
+    {
+      "id": "01kdykb3",
+      "file": "Screen Shot 2019-10-05 at 2.04.02 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Link",
+        "Card",
+        "Table"
+      ],
+      "hash": "20a33e06ffc03ec3"
+    },
+    {
+      "id": "55t10367",
+      "file": "Screen Shot 2019-10-07 at 10.52.56 AM.png",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Link",
+        "Table"
+      ],
+      "hash": "0db02c2e0d4791c4"
+    },
+    {
+      "id": "qmr7y1dn",
+      "file": "Screen Shot 2019-10-07 at 10.53.10 AM.png",
+      "tags": [
+        "Home",
+        "Table of Contents",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2fced05c5ed7d8cc"
+    },
+    {
+      "id": "ywhexr50",
+      "file": "Screen Shot 2019-10-07 at 10.53.24 AM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "446237bed808459e"
+    },
+    {
+      "id": "3epzps1s",
+      "file": "Screen Shot 2019-10-07 at 11.00.09 AM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "986a246d384b662c"
+    },
+    {
+      "id": "46jbpddp",
+      "file": "Screen Shot 2019-10-07 at 11.01.05 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "bab93a622d94bea6"
+    },
+    {
+      "id": "75cdb73m",
+      "file": "Screen Shot 2019-10-07 at 11.05.06 AM.png",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "5ce6e43e80509219"
+    },
+    {
+      "id": "qb5md5hn",
+      "file": "Screen Shot 2019-10-07 at 11.05.14 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Table",
+        "Link"
+      ],
+      "hash": "6142f1f86a07076a"
+    },
+    {
+      "id": "ghy4aczx",
+      "file": "Screen Shot 2019-10-07 at 11.05.20 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "d82b530fedf7c529"
+    },
+    {
+      "id": "bkpnt0xp",
+      "file": "Screen Shot 2019-10-07 at 11.05.56 AM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion",
+        "Link"
+      ],
+      "hash": "776f20924fd9b110"
+    },
+    {
+      "id": "wrdxmfs0",
+      "file": "Screen Shot 2019-10-07 at 11.06.25 AM.png",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "85600d4f66b98876"
+    },
+    {
+      "id": "tj5fhapp",
+      "file": "screencapture-bamsec-2019-10-07-10_42_58.png",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "45b31ba7c0e96cbb"
+    },
+    {
+      "id": "2b0cxt6b",
+      "file": "screencapture-bamsec-2019-10-07-10_43_59.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "757e81421c55dfe0"
+    },
+    {
+      "id": "kkftrge4",
+      "file": "screencapture-bamsec-2019-10-07-11_07_20.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "52907ca220b72a05"
+    },
+    {
+      "id": "dmnfd6pf",
+      "file": "screencapture-bamsec-2019-10-07-11_08_21.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "4373c6969a9eeee4"
+    },
+    {
+      "id": "xf4aqmdf",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-05-14_00_31.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "1ec04ed645cff653"
+    },
+    {
+      "id": "tea38njp",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-05-14_07_08.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "d76333ed26a6bc16"
+    },
+    {
+      "id": "7hhesr61",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-07-10_45_13.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "1ea510796bcdfe94"
+    },
+    {
+      "id": "ar6n8pre",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-07-10_45_25.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "fc491845a7c82b8f"
+    },
+    {
+      "id": "qme7egkt",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-07-10_45_51.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "a1919f12aba57f05"
+    },
+    {
+      "id": "256q7h3x",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-2019-10-07-10_47_02.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "8f6ec33d0ff02be1"
+    },
+    {
+      "id": "s4wwkgky",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-articles-of-incorporation-2019-10-05-14_02_25.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Table",
+        "Search Bar"
+      ],
+      "hash": "bc6b39597f73d59b"
+    },
+    {
+      "id": "x2jwq625",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-articles-of-incorporation-2019-10-07-10_51_24.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "18f95a92a73baa6d"
+    },
+    {
+      "id": "8gbhh070",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-business-overview-2019-10-07-10_50_44.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "ba9c5be0398bf5cf"
+    },
+    {
+      "id": "cc5nvnq5",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-chronological-2019-10-05-14_01_01.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "e323b9fde185fc27"
+    },
+    {
+      "id": "7af9fncc",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-chronological-2019-10-07-10_47_12.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Search Bar"
+      ],
+      "hash": "cfdaefc389faf5df"
+    },
+    {
+      "id": "sqm66q57",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-credit-agreements-2019-10-05-14_02_36.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "88898571ca965a31"
+    },
+    {
+      "id": "szwf48th",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-credit-agreements-2019-10-07-10_51_35.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "b48c2697e7dd7ee1"
+    },
+    {
+      "id": "g5vzzk5k",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-highlights-2019-10-07-10_51_16.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Tab",
+        "Text Field"
+      ],
+      "hash": "abf7d3ae5e816d35"
+    },
+    {
+      "id": "5q31d22y",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-highlights-2019-10-07-11_01_57.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "233ceca794281eac"
+    },
+    {
+      "id": "nwrfnzyw",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-highlights-2019-10-07-11_03_23.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "dd79a88b6f945018"
+    },
+    {
+      "id": "6d012x6y",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-indentures-2019-10-05-14_02_45.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "82738529a60cffed"
+    },
+    {
+      "id": "skarzcb3",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-indentures-2019-10-07-10_51_41.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "70887e03069c1496"
+    },
+    {
+      "id": "xf41b00e",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-insider-transactions-2019-10-07-10_48_00.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "8044c02ede95c78d"
+    },
+    {
+      "id": "c4whn244",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-insider-transactions-2019-10-07-10_48_09.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "26a130522ab4b270"
+    },
+    {
+      "id": "mr63vnjr",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-insider-transactions-2019-10-07-10_48_40.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "8a327e932e135f98"
+    },
+    {
+      "id": "j04m6253",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-material-contracts-2019-10-05-14_02_54.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "3979a7c5e89aee1f"
+    },
+    {
+      "id": "mjgpnbd8",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-material-contracts-2019-10-07-10_51_48.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Table",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "98e99170a7577e3a"
+    },
+    {
+      "id": "g2x5wp67",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-ownership-2019-10-05-14_01_11.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "ed02a2c698903792"
+    },
+    {
+      "id": "k3q1jkdd",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-ownership-2019-10-07-10_47_21.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "287d747b99d8e804"
+    },
+    {
+      "id": "xvhdffj5",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-plans-of-reorg-2019-10-05-14_03_04.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Link",
+        "Search Bar"
+      ],
+      "hash": "9d94f45695e35a18"
+    },
+    {
+      "id": "3yb0a3t6",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-plans-of-reorg-2019-10-07-10_51_57.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "7937e764916c37be"
+    },
+    {
+      "id": "6ky4cntr",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-transcripts-2019-10-05-14_01_31.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "547313fe06a55dd2"
+    },
+    {
+      "id": "8q132agg",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-transcripts-2019-10-07-10_48_56.png",
+      "tags": [
+        "Help & Support",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "061e0c34c6c10ac2"
+    },
+    {
+      "id": "2jhrrxsc",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-underwriting-agreements-2019-10-05-14_03_12.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "e44433ef992dff74"
+    },
+    {
+      "id": "asf7wn7p",
+      "file": "screencapture-bamsec-companies-1561550-datadog-inc-underwriting-agreements-2019-10-07-10_52_03.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "a7c3440c9f0ca0a4"
+    },
+    {
+      "id": "8wh8frk2",
+      "file": "screencapture-bamsec-companies-320193-apple-inc-business-overview-2019-10-07-11_06_42.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "fb21017c24f2353e"
+    },
+    {
+      "id": "qqd05n5h",
+      "file": "screencapture-bamsec-companies-320193-apple-inc-business-overview-2019-10-07-11_06_57.png",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Link",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "9baacc22730adea1"
+    },
+    {
+      "id": "dqa3fnv1",
+      "file": "screencapture-bamsec-companies-320193-apple-inc-transcripts-2019-10-07-11_06_08.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Checkbox",
+        "Accordion"
+      ],
+      "hash": "0b1c6a090730be3f"
+    },
+    {
+      "id": "b5sjydwk",
+      "file": "screencapture-bamsec-filing-110465919051351-2019-10-07-10_47_38.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "1291367f0622659e"
+    },
+    {
+      "id": "e91cmc1k",
+      "file": "screencapture-bamsec-filing-119312519240411-13-2019-10-07-10_46_30.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "0df22fe93ca086bd"
+    },
+    {
+      "id": "0h6gfqdg",
+      "file": "screencapture-bamsec-filing-119312519252216-2-2019-10-05-14_05_02.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "a0c2d6927c611074"
+    },
+    {
+      "id": "95dtcdp4",
+      "file": "screencapture-bamsec-filing-119312519252216-2019-10-05-14_03_42.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "31b7331c51000e9d"
+    },
+    {
+      "id": "w74wkma6",
+      "file": "screencapture-bamsec-filing-119312519252216-6-2019-10-05-14_05_28.png",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Logo",
+        "Photo",
+        "Hero Image"
+      ],
+      "hash": "9729edb196bc42e9"
+    },
+    {
+      "id": "dsrjveff",
+      "file": "screencapture-bamsec-forgot-password-2019-10-07-09_18_26.png",
+      "tags": [
+        "Forgot Password",
+        "Text Field",
+        "Button",
+        "Link",
+        "Banner"
+      ],
+      "hash": "5687656aa045f1f3"
+    },
+    {
+      "id": "6kv9e3sh",
+      "file": "screencapture-bamsec-fulltext-search-1561550-2019-10-07-10_46_02.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table",
+        "Icon"
+      ],
+      "hash": "176b5804e203fde3"
+    },
+    {
+      "id": "w9s2bd3r",
+      "file": "screencapture-bamsec-fulltext-search-1561550-2019-10-07-10_46_20.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table",
+        "Search Bar"
+      ],
+      "hash": "f5619c35a17b34e1"
+    },
+    {
+      "id": "jz9asy47",
+      "file": "screencapture-bamsec-login-2019-10-07-09_18_08.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "ce57b61abe8ea141"
+    },
+    {
+      "id": "0p6nqkbp",
+      "file": "screencapture-bamsec-register-2019-10-07-09_18_33.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Radio Button"
+      ],
+      "hash": "86a7f7aa1752ce01"
+    },
+    {
+      "id": "xmwrkgk6",
+      "file": "screencapture-bamsec-settings-account-2019-10-07-09_18_59.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Breadcrumbs",
+        "Link"
+      ],
+      "hash": "30fec4be7c24876f"
+    },
+    {
+      "id": "7ybp1a6x",
+      "file": "screencapture-bamsec-settings-billing-2019-10-07-09_19_21.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2798eec699e2e907"
+    },
+    {
+      "id": "h2wt4f37",
+      "file": "screencapture-bamsec-settings-billing-2019-10-07-12_45_49.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "bdec5d8eacd29430"
+    },
+    {
+      "id": "7qy4z8mq",
+      "file": "screencapture-bamsec-settings-feed-2019-10-07-09_19_33.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "985ea21f6b73ba40"
+    },
+    {
+      "id": "pb8w43pb",
+      "file": "screencapture-bamsec-settings-feed-2019-10-07-11_08_27.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "0238cc9def2dab74"
+    },
+    {
+      "id": "jbs7qxjp",
+      "file": "screencapture-bamsec-settings-notifications-2019-10-07-09_19_28.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "c01ed09ed5fae9d9"
+    },
+    {
+      "id": "xt4t70eg",
+      "file": "screencapture-bamsec-settings-notifications-2019-10-07-11_08_35.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Table",
+        "Divider"
+      ],
+      "hash": "7ea18c0a115ce4cb"
+    },
+    {
+      "id": "n7xekbbx",
+      "file": "screencapture-bamsec-settings-security-2019-10-07-09_19_08.png",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "20c073f95ece9b09"
+    },
+    {
+      "id": "f9dvdwck",
+      "file": "screencapture-help-bamsec-docs-documents-feed-2019-10-07-10_44_47.png",
+      "tags": [
+        "Home",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "43236c062640f900"
+    },
+    {
+      "id": "xcyw9974",
+      "file": "screencapture-help-bamsec-docs-set-up-email-alerts-2019-10-07-10_44_33.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Table",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "ece7337817f08405"
+    },
+    {
+      "id": "06xrp2rd",
+      "file": "screencapture-help-bamsec-docs-watched-list-2019-10-07-10_44_19.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Table",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "dfd51a225bc474fb"
+    },
+    {
+      "id": "btb6r52k",
+      "file": "screencapture-mail-google-mail-u-0-2019-10-07-10_43_47.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "14e9801255fd4a05"
+    },
+    {
+      "id": "t3c30gnr",
+      "file": "screencapture-mail-google-mail-u-0-2019-10-07-12_45_24.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4b76d282c8847266"
+    }
+  ]
+}

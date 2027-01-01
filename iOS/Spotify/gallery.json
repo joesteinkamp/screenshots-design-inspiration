@@ -1,0 +1,30 @@
+{
+  "name": "Spotify",
+  "category": "Entertainment",
+  "styles": [
+    "Dark Mode",
+    "Colorful"
+  ],
+  "tags": [
+    "Grid Layout",
+    "Card Layout",
+    "Search Interface",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "myjdxvkb",
+      "file": "20181110_001155000_iOS.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Badge"
+      ],
+      "hash": "adad82681ee193ce"
+    }
+  ]
+}

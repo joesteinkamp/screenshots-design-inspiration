@@ -1,0 +1,74 @@
+{
+  "name": "Apple Health",
+  "category": "Health & Fitness",
+  "styles": [
+    "Rounded",
+    "Minimalist",
+    "Text-led",
+    "Apple Native"
+  ],
+  "tags": [
+    "Card Grid",
+    "Onboarding",
+    "Modal Dialog",
+    "Informational Iconography",
+    "Mobile-first",
+    "Call to Action"
+  ],
+  "screenshots": [
+    {
+      "id": "rswwk1e9",
+      "file": "20181207_024819000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b2fc9d4dc7d27ff4"
+    },
+    {
+      "id": "0x4pnjzq",
+      "file": "20181207_024825000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e00e7b496aa5f373"
+    },
+    {
+      "id": "ee56kf5a",
+      "file": "20181207_024839000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Hero Image"
+      ],
+      "hash": "3fb132f7a5297fe7"
+    },
+    {
+      "id": "zd9fkw8d",
+      "file": "20181207_024939000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "be1db149433c7e53"
+    },
+    {
+      "id": "v2vpzxjh",
+      "file": "20181207_025104000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "27bd0845bad265c4"
+    }
+  ]
+}

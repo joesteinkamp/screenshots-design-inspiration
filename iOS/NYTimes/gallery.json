@@ -1,0 +1,226 @@
+{
+  "name": "NYTimes",
+  "category": "News & Reading",
+  "styles": [
+    "Minimalist",
+    "Serif Typography",
+    "Monochrome",
+    "High Contrast"
+  ],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "n6kg6s0a",
+      "file": "IMG_0855.PNG",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b2921481254f2bf9"
+    },
+    {
+      "id": "acxvwanr",
+      "file": "IMG_0856.PNG",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "6b95a9cc3375032c"
+    },
+    {
+      "id": "7xwb34t9",
+      "file": "IMG_0857.PNG",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "c4f105725a511021"
+    },
+    {
+      "id": "wnh9x815",
+      "file": "IMG_0858.PNG",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "54c3b745c4829a15"
+    },
+    {
+      "id": "6sah5dzp",
+      "file": "IMG_0859.PNG",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "deef765a7d9babaa"
+    },
+    {
+      "id": "yeqfkxfg",
+      "file": "IMG_0860.PNG",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c467f0797e861baf"
+    },
+    {
+      "id": "4hjv3a8c",
+      "file": "IMG_0861.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Hero Image"
+      ],
+      "hash": "44b76040c7a85d7f"
+    },
+    {
+      "id": "qz8earx9",
+      "file": "IMG_0862.PNG",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Hero Image",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "6796ad1d46a1b1b5"
+    },
+    {
+      "id": "ak5nbeqz",
+      "file": "IMG_0863.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "18a4443ec604a574"
+    },
+    {
+      "id": "np70ajxc",
+      "file": "IMG_0864.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "9599af6ec831e152"
+    },
+    {
+      "id": "v6xq0pc6",
+      "file": "IMG_0865.PNG",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Checkbox"
+      ],
+      "hash": "f355f02a4569b8ef"
+    },
+    {
+      "id": "5rgr3bx1",
+      "file": "IMG_0866.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Photo",
+        "Icon"
+      ],
+      "hash": "3b54af4b87da8a62"
+    },
+    {
+      "id": "gafnysj0",
+      "file": "IMG_0867.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Map Pin"
+      ],
+      "hash": "675418a954c14992"
+    },
+    {
+      "id": "k3xy8xd4",
+      "file": "IMG_0868.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5fdb443a3aa7a2c8"
+    },
+    {
+      "id": "24n4dq10",
+      "file": "IMG_0869.PNG",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "a0797ce7695f4110"
+    },
+    {
+      "id": "ew37kmq6",
+      "file": "IMG_0870.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "778e5829d124a12c"
+    },
+    {
+      "id": "9wpx2b2q",
+      "file": "IMG_0871.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4fbc7169941717fa"
+    },
+    {
+      "id": "epqqxyf4",
+      "file": "IMG_0872.PNG",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "723dca70f7bf9560"
+    }
+  ]
+}

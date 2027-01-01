@@ -1,0 +1,68 @@
+{
+  "name": "Flux Schedule",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Dark Mode",
+    "Blue Accents",
+    "Minimalist"
+  ],
+  "tags": [
+    "Card Layout",
+    "Onboarding",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "t2rdgrpp",
+      "file": "20180814_174858000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ad3acf06d8605b0e"
+    },
+    {
+      "id": "n91e11cc",
+      "file": "20180814_174900000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "bc70674e4240a3c2"
+    },
+    {
+      "id": "ravmxa88",
+      "file": "20180814_174904000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Slider"
+      ],
+      "hash": "3ed7c057d95149f1"
+    },
+    {
+      "id": "h724prwp",
+      "file": "20180814_175045000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "66ba7ce9d23d3347"
+    },
+    {
+      "id": "ac0he93s",
+      "file": "20180814_175048000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "26c911026c1ad5c0"
+    }
+  ]
+}

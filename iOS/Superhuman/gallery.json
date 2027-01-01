@@ -1,0 +1,53 @@
+{
+  "name": "Superhuman",
+  "category": "Communication",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "High Contrast"
+  ],
+  "tags": [
+    "Card Layout",
+    "Email Client"
+  ],
+  "screenshots": [
+    {
+      "id": "6hsw6es9",
+      "file": "ios-superhuman-message.gif",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Skeleton",
+        "Progress Indicator"
+      ],
+      "hash": "4b75c7418eea6893"
+    },
+    {
+      "id": "0rd62ghk",
+      "file": "ios-superhuman-remind.png",
+      "tags": [
+        "Browse & Discover",
+        "Home",
+        "Action Option",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "6e755d4125afc8de"
+    },
+    {
+      "id": "tq3tdgvz",
+      "file": "ios-superhuman-shortcuts.gif",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Skeleton",
+        "Progress Indicator"
+      ],
+      "hash": "c181f3ac109c8fc3"
+    }
+  ]
+}

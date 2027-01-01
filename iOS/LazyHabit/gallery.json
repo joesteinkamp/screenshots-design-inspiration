@@ -1,0 +1,342 @@
+{
+  "name": "LazyHabit",
+  "category": "Health & Fitness",
+  "styles": [
+    "Dark Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Card Layout",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "qyw39yqh",
+      "file": "20191027_031856000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6e39012c39462018"
+    },
+    {
+      "id": "zhkcwv29",
+      "file": "20191027_031858000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "f5846706b39d453f"
+    },
+    {
+      "id": "06xvw6qq",
+      "file": "20191027_032105000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a9cd9cd8be65ba72"
+    },
+    {
+      "id": "7esp1jmw",
+      "file": "20191027_032119000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "528c03b41355399b"
+    },
+    {
+      "id": "9d10w649",
+      "file": "20191027_032124000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "8a88c12a0cb5d41b"
+    },
+    {
+      "id": "dbayjd7j",
+      "file": "20191027_032133000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "cdc1ba7b2a18cf40"
+    },
+    {
+      "id": "9zbb54xm",
+      "file": "20191027_032242000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d325317bd51a2bad"
+    },
+    {
+      "id": "ss7hmk2f",
+      "file": "20191027_032250000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3148be6cbd59ea42"
+    },
+    {
+      "id": "bv6cc5xr",
+      "file": "20191027_032254000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "91a1aa8f6cd630d6"
+    },
+    {
+      "id": "zc4hdaqa",
+      "file": "20191027_032257000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7f70e0caff4dc5d6"
+    },
+    {
+      "id": "2gzvk9bt",
+      "file": "20191027_032303000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field"
+      ],
+      "hash": "9dd2787c4e2a1296"
+    },
+    {
+      "id": "90qpckyh",
+      "file": "20191027_032308000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "3f8ffcb1e299dac9"
+    },
+    {
+      "id": "5dbrx76j",
+      "file": "20191027_032311000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0ad5754b04f434f3"
+    },
+    {
+      "id": "nwcj4d0c",
+      "file": "20191027_032315000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Top Navigation Bar"
+      ],
+      "hash": "1088ddfe0b68ba00"
+    },
+    {
+      "id": "dvhzhv8s",
+      "file": "20191027_032319000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7ba44d828d65747d"
+    },
+    {
+      "id": "020pmg44",
+      "file": "20191027_032338000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "0de56d45fbfd7f6a"
+    },
+    {
+      "id": "14a728an",
+      "file": "20191027_032343000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4f9247f365480ff0"
+    },
+    {
+      "id": "pfabfgpe",
+      "file": "20191027_032352000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bbdf966745708db2"
+    },
+    {
+      "id": "q74dxebp",
+      "file": "20191027_032356000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2df9283f143ea43c"
+    },
+    {
+      "id": "e2d8fp9v",
+      "file": "20191027_032359000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "27910e6924e1c08d"
+    },
+    {
+      "id": "zm0jb0dg",
+      "file": "20191027_032402000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "c90ad3c71a4e7e43"
+    },
+    {
+      "id": "pttz9gjf",
+      "file": "20191027_032405000_iOS.png",
+      "tags": [
+        "Timer & Clock",
+        "Time Picker",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "cddbe7f32624add4"
+    },
+    {
+      "id": "38vjyygq",
+      "file": "20191027_032413000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "95b3236e793ef358"
+    },
+    {
+      "id": "2rjvwn0x",
+      "file": "20191027_032420000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "a982a87b7b77b859"
+    },
+    {
+      "id": "0yagycv3",
+      "file": "20191027_032424000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "ba71eada96132084"
+    },
+    {
+      "id": "bg1sb5fb",
+      "file": "20191027_032430000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "a66f96c1a615b2c4"
+    },
+    {
+      "id": "xpgk8pqw",
+      "file": "20191027_032441000_iOS.png",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "202eb1adce0418d7"
+    },
+    {
+      "id": "02ym803r",
+      "file": "20191027_032445000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "b192a28ee7f514ea"
+    },
+    {
+      "id": "5gbftney",
+      "file": "20191027_032458000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "188da8c311a52110"
+    },
+    {
+      "id": "qaqrw4mj",
+      "file": "20191027_032521000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "62d08c2a6ca179d1"
+    }
+  ]
+}

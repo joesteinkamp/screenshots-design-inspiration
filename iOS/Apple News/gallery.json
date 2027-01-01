@@ -1,0 +1,743 @@
+{
+  "name": "Apple News",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Text-led",
+    "Icon-rich"
+  ],
+  "tags": [
+    "Masonry Layout",
+    "Card Layout",
+    "Tab Bar Navigation",
+    "Feed",
+    "Filters",
+    "Thumbnail Metadata",
+    "Modal Sheets",
+    "Grid Gallery",
+    "Mobile UI Patterns"
+  ],
+  "screenshots": [
+    {
+      "id": "bz4kb10k",
+      "file": "IMG_0199.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "6825ec075764245a"
+    },
+    {
+      "id": "zaczzmmv",
+      "file": "IMG_0200.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "c3186e9f327c743f"
+    },
+    {
+      "id": "xmns98p0",
+      "file": "IMG_0201.png",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "4e4e86d7411737f7"
+    },
+    {
+      "id": "51ptw5pp",
+      "file": "IMG_0202.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "72a05c31bd2f4c8d"
+    },
+    {
+      "id": "end791sz",
+      "file": "IMG_0203.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "bc8470f0034a66ca"
+    },
+    {
+      "id": "9jvp1kgg",
+      "file": "IMG_0204.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Dropdown Menu"
+      ],
+      "form_factor": "tablet",
+      "hash": "93c5fc775ff0bf3e"
+    },
+    {
+      "id": "75rtkbej",
+      "file": "IMG_0205.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Segmented Control"
+      ],
+      "form_factor": "tablet",
+      "hash": "353183383795b3d7"
+    },
+    {
+      "id": "9jcsb2cz",
+      "file": "IMG_0206.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "b6e5d4e4e8e6268d"
+    },
+    {
+      "id": "ee5a2rrn",
+      "file": "IMG_0207.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "82bae6cbca64a827"
+    },
+    {
+      "id": "ey01t1zs",
+      "file": "IMG_0208.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "c98d05a12d534732"
+    },
+    {
+      "id": "xge5pcns",
+      "file": "IMG_0209.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "d91b2e41f9534625"
+    },
+    {
+      "id": "cfzpw44v",
+      "file": "IMG_0210.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Segmented Control",
+        "Divider",
+        "Table"
+      ],
+      "form_factor": "tablet",
+      "hash": "5582bc76e4636e48"
+    },
+    {
+      "id": "wwkcn07j",
+      "file": "IMG_0211.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "c9266a02322b77ba"
+    },
+    {
+      "id": "qge1h60p",
+      "file": "IMG_0212.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "53e30592e64b3870"
+    },
+    {
+      "id": "g2qnq58v",
+      "file": "IMG_0213.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "2919d4d4cd2ed789"
+    },
+    {
+      "id": "7r1n84k4",
+      "file": "IMG_0214.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "06f01f33f0151acb"
+    },
+    {
+      "id": "yab6q3sf",
+      "file": "IMG_0215.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "aced584c0385afee"
+    },
+    {
+      "id": "zwxba5me",
+      "file": "IMG_0216.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "fe61045beca5fedb"
+    },
+    {
+      "id": "0gyffktw",
+      "file": "IMG_0217.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "form_factor": "tablet",
+      "hash": "ff2bf0454924d57a"
+    },
+    {
+      "id": "2sqpjewh",
+      "file": "IMG_0218.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "34862a2655ce0847"
+    },
+    {
+      "id": "c703xmnx",
+      "file": "IMG_0219.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Hero Image",
+        "Divider",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "ab0ec9cbb85bdce1"
+    },
+    {
+      "id": "0fj0d8zt",
+      "file": "IMG_0220.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Divider",
+        "Tab"
+      ],
+      "form_factor": "tablet",
+      "hash": "38deb9690704a57d"
+    },
+    {
+      "id": "kvb2dzh2",
+      "file": "IMG_0221.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "form_factor": "tablet",
+      "hash": "72797748cf54c5d5"
+    },
+    {
+      "id": "3ryyzrf2",
+      "file": "IMG_8253.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "b7473ee53a57e847"
+    },
+    {
+      "id": "qknp74qy",
+      "file": "IMG_8254.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Button"
+      ],
+      "hash": "bba57b5e6d1aa0f4"
+    },
+    {
+      "id": "b79t6gzt",
+      "file": "IMG_8255.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "0236954e41fe3a64"
+    },
+    {
+      "id": "1vnev9h5",
+      "file": "IMG_8256.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "0b5e3179a5b0b2e9"
+    },
+    {
+      "id": "9dnhcrq1",
+      "file": "IMG_8257.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "0361b651060857eb"
+    },
+    {
+      "id": "dcyebb0q",
+      "file": "IMG_8258.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "33bc3831e3c47b98"
+    },
+    {
+      "id": "e6eqxfd2",
+      "file": "IMG_8259.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0dad7b1f84131f1b"
+    },
+    {
+      "id": "rdmx5apq",
+      "file": "IMG_8260.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2dfb8ca76a7e56b5"
+    },
+    {
+      "id": "mxyb552s",
+      "file": "IMG_8261.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "73a6c8f2a0d7006b"
+    },
+    {
+      "id": "bbdbw4x2",
+      "file": "IMG_8262.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8e46a407572b7098"
+    },
+    {
+      "id": "n1xt2393",
+      "file": "IMG_8263.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5dc3bc926b34a32f"
+    },
+    {
+      "id": "zxpj9xa8",
+      "file": "IMG_8264.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "91bdc364922de785"
+    },
+    {
+      "id": "21qja5e8",
+      "file": "IMG_8265.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9a881aae738015f8"
+    },
+    {
+      "id": "ks3x5mvm",
+      "file": "IMG_8266.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "2215a43f6e0e4508"
+    },
+    {
+      "id": "tafs9kzx",
+      "file": "IMG_8267.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "bd9e753db3d038cb"
+    },
+    {
+      "id": "5r4wrtxv",
+      "file": "IMG_8268.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3447e3feb9d2f8f4"
+    },
+    {
+      "id": "b7t2rq38",
+      "file": "IMG_8269.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "868226de064c8716"
+    },
+    {
+      "id": "b71y6n2a",
+      "file": "IMG_8270.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "14d18ac921c62484"
+    },
+    {
+      "id": "kbwcxvv9",
+      "file": "IMG_8271.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "5a8ac6d20cf7965e"
+    },
+    {
+      "id": "1ymrsxp2",
+      "file": "IMG_8272.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "bfc461f5e117aef8"
+    },
+    {
+      "id": "vq7qgt8k",
+      "file": "IMG_8273.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e29b1b3a8ab5239d"
+    },
+    {
+      "id": "mwpyy5pp",
+      "file": "IMG_8274.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "075f1e6f9d54f169"
+    },
+    {
+      "id": "9jckabz1",
+      "file": "IMG_8275.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "8238f9a91bbfaf29"
+    },
+    {
+      "id": "5dhz5npd",
+      "file": "IMG_8276.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5229dbe88288fc42"
+    },
+    {
+      "id": "a7cykq6p",
+      "file": "IMG_8277.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "c929e034f384924c"
+    },
+    {
+      "id": "m13zr7pq",
+      "file": "IMG_8278.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "ba3d66c7413d731d"
+    },
+    {
+      "id": "f7pksnw4",
+      "file": "IMG_8279.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Divider"
+      ],
+      "hash": "acfbb0fcc82fc43a"
+    },
+    {
+      "id": "r8zdahfy",
+      "file": "IMG_8280.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "e3ab262ff117a35c"
+    },
+    {
+      "id": "18wch19q",
+      "file": "IMG_8335.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Thumbnail"
+      ],
+      "hash": "d46db44faa1b82a5"
+    },
+    {
+      "id": "kw35enm1",
+      "file": "IMG_8337.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Photo"
+      ],
+      "hash": "c5706c8a878e8506"
+    }
+  ]
+}

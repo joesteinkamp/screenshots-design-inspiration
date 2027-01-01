@@ -1,0 +1,60 @@
+{
+  "name": "BitLife",
+  "category": "Entertainment",
+  "styles": [
+    "Icon-rich"
+  ],
+  "tags": [
+    "Game UI",
+    "Progress Indicator",
+    "Tab Bar Navigation",
+    "Dashboard",
+    "Statistics",
+    "Profile",
+    "Simulation"
+  ],
+  "screenshots": [
+    {
+      "id": "geawh548",
+      "file": "20181125_043015000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "87db2a80b01d47e4"
+    },
+    {
+      "id": "mgmsa54k",
+      "file": "20181129_051835000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "707defe4beedf3d4"
+    },
+    {
+      "id": "q6bvzthm",
+      "file": "20181129_052036000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "c3943597da694d02"
+    }
+  ]
+}

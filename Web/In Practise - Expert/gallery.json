@@ -1,0 +1,51 @@
+{
+  "name": "In Practise - Expert",
+  "category": "Expert Networks",
+  "styles": [
+    "Minimalist",
+    "Professional"
+  ],
+  "tags": [
+    "Landing Page",
+    "Application Flow",
+    "Simple Forms",
+    "Trust-Signals"
+  ],
+  "screenshots": [
+    {
+      "id": "en9x1m0y",
+      "file": "Screen Shot 2021-12-16 at 7.03.48 PM.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "7c41aec4d120ed62"
+    },
+    {
+      "id": "6z3cz16p",
+      "file": "Screen Shot 2021-12-16 at 7.04.58 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "2aa464aada2982d0"
+    },
+    {
+      "id": "892svbgw",
+      "file": "Screen Shot 2021-12-16 at 7.06.31 PM.png",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "ea2080e18d9a2137"
+    }
+  ]
+}

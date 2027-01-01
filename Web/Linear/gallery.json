@@ -1,0 +1,342 @@
+{
+  "name": "Linear",
+  "category": "Work & Project Management",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Clean Typography",
+    "High Contrast"
+  ],
+  "tags": [
+    "SaaS Dashboard",
+    "Tool-heavy"
+  ],
+  "screenshots": [
+    {
+      "id": "8ap3rzfc",
+      "file": "Screen Shot 2021-08-04 at 8.01.26 PM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "ac3f57057f31a273"
+    },
+    {
+      "id": "9z7ptqz3",
+      "file": "Screen Shot 2021-08-04 at 8.01.41 PM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "36e112a2e853c6e3"
+    },
+    {
+      "id": "c3p2kdgf",
+      "file": "Screen Shot 2021-08-04 at 8.02.48 PM.png",
+      "tags": [
+        "Filter & Sort",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "13b3f8b53a6fb483"
+    },
+    {
+      "id": "j16kvjze",
+      "file": "Screen Shot 2021-08-04 at 8.02.57 PM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Tile"
+      ],
+      "hash": "a8b2b2e6e3ca5df6"
+    },
+    {
+      "id": "mr1tmkcb",
+      "file": "Screen Shot 2021-08-04 at 8.03.21 PM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "d3ef370f2fe6d4a6"
+    },
+    {
+      "id": "2dy5myhp",
+      "file": "Screen Shot 2021-08-04 at 8.03.48 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Banner",
+        "Button",
+        "Card",
+        "Dialog",
+        "Icon"
+      ],
+      "hash": "264bf54abc5842cb"
+    },
+    {
+      "id": "ksm2zy5n",
+      "file": "Screen Shot 2021-08-04 at 8.04.01 PM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "b9fb2eb12d3a7a77"
+    },
+    {
+      "id": "1e06zgxg",
+      "file": "Screen Shot 2021-08-04 at 8.04.21 PM.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "7b437713537d44a6"
+    },
+    {
+      "id": "2xcjy0hx",
+      "file": "Screen Shot 2021-08-04 at 8.04.56 PM.png",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Segmented Control"
+      ],
+      "hash": "5bd3b34c5fd2eb9e"
+    },
+    {
+      "id": "8y017k16",
+      "file": "Screen Shot 2021-08-04 at 8.05.21 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Side Navigation",
+        "Card",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "9d0644eed126c523"
+    },
+    {
+      "id": "jjws59zv",
+      "file": "linear.app_jtdesign_welcome (1).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Card",
+        "Divider"
+      ],
+      "hash": "7e28bb0b9e4668ee"
+    },
+    {
+      "id": "jkd1q70n",
+      "file": "linear.app_jtdesign_welcome (2).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "a32063d121492d3e"
+    },
+    {
+      "id": "axj2bmgh",
+      "file": "linear.app_jtdesign_welcome (3).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "fe2d791c5ad1972a"
+    },
+    {
+      "id": "4d5w1hr2",
+      "file": "linear.app_jtdesign_welcome (4).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "386613404b59cbb6"
+    },
+    {
+      "id": "66sfzfm1",
+      "file": "linear.app_jtdesign_welcome (5).png",
+      "tags": [
+        "Invite Teammates",
+        "Text Field",
+        "Button",
+        "Coach Marks",
+        "Loading Indicator"
+      ],
+      "hash": "120d35da6010eedc"
+    },
+    {
+      "id": "x4xpdd8r",
+      "file": "linear.app_jtdesign_welcome(Desktop) (1).png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "72d02470fdf0a4c4"
+    },
+    {
+      "id": "tx8wyxvk",
+      "file": "linear.app_jtdesign_welcome(Desktop) (2).png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dialog",
+        "Divider"
+      ],
+      "hash": "eb4e3bbd31634ab9"
+    },
+    {
+      "id": "3jxfg71v",
+      "file": "linear.app_jtdesign_welcome(Desktop) (3).png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "42288b9278bf6f7d"
+    },
+    {
+      "id": "w0tng760",
+      "file": "linear.app_jtdesign_welcome(Desktop) (4).png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Badge"
+      ],
+      "hash": "b50a91d7e17c9398"
+    },
+    {
+      "id": "n4jm9yw7",
+      "file": "linear.app_jtdesign_welcome(Desktop) (5).png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "30f7795476300271"
+    },
+    {
+      "id": "axxzgvb1",
+      "file": "linear.app_jtdesign_welcome(Desktop) (6).png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Badge"
+      ],
+      "hash": "78f12f557b0ecd25"
+    },
+    {
+      "id": "7n6r9m7z",
+      "file": "linear.app_jtdesign_welcome(Desktop) (7).png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "2cb45d8c3427ce7a"
+    },
+    {
+      "id": "6gt4jdmb",
+      "file": "linear.app_jtdesign_welcome(Desktop) (8).png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Tile"
+      ],
+      "hash": "32164ea415c2ee70"
+    },
+    {
+      "id": "7bccz64g",
+      "file": "linear.app_jtdesign_welcome(Desktop).png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "76b7c2c06c0ed486"
+    },
+    {
+      "id": "0x71mwfb",
+      "file": "linear.app_jtdesign_welcome.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "319433b71608e168"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Seeking Alpha",
+  "category": "Investing & Markets",
+  "styles": [
+    "Light Mode",
+    "Information-dense"
+  ],
+  "tags": [
+    "List View",
+    "Tab Bar Navigation",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "93d9s2nn",
+      "file": "IMG_8391.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "ee4b98790f3ed110"
+    },
+    {
+      "id": "jkh6ssqg",
+      "file": "IMG_8392.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a4cdb58cc48fca59"
+    },
+    {
+      "id": "qssjrp54",
+      "file": "IMG_8393.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "746707aeb6899fe5"
+    },
+    {
+      "id": "qy0xtzg3",
+      "file": "IMG_8394.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "94ac7b6850e87ab1"
+    },
+    {
+      "id": "tvpnf9ty",
+      "file": "IMG_8395.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "fe9bf09a6341d628"
+    },
+    {
+      "id": "y07r5xmm",
+      "file": "IMG_8396.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "b8bd9495de380119"
+    },
+    {
+      "id": "37zhnxdq",
+      "file": "IMG_8397.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "d15bfc93f7b7133f"
+    },
+    {
+      "id": "fkz5sh50",
+      "file": "IMG_8398.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Top Navigation Bar"
+      ],
+      "hash": "51a9ad4a862ae172"
+    },
+    {
+      "id": "fn62220y",
+      "file": "IMG_8399.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "24f310f66a57a4c0"
+    },
+    {
+      "id": "0sft7v5d",
+      "file": "IMG_8400.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "5089ba36dc1c4914"
+    }
+  ]
+}

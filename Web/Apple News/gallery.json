@@ -1,0 +1,90 @@
+{
+  "name": "Apple News",
+  "category": "News & Reading",
+  "styles": [
+    "Editorial",
+    "Text-led"
+  ],
+  "tags": [
+    "Grid Layout",
+    "Minimalist Navigation",
+    "Content-heavy"
+  ],
+  "screenshots": [
+    {
+      "id": "5bf3ttvy",
+      "file": "Screen Shot 2021-04-28 at 3.42.24 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7ab57324f9d4d01b"
+    },
+    {
+      "id": "nyvjfatd",
+      "file": "Screen Shot 2021-04-28 at 3.42.47 PM.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2f4d11df6a5f53ac"
+    },
+    {
+      "id": "ehp7apgc",
+      "file": "Screen Shot 2021-04-28 at 3.42.51 PM.png",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f8a008ae981830d0"
+    },
+    {
+      "id": "917a21qp",
+      "file": "Screen Shot 2021-04-28 at 3.43.11 PM.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "0fb099234b758783"
+    },
+    {
+      "id": "eqx1psgc",
+      "file": "Screen Shot 2021-04-28 at 3.43.20 PM.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "821911d7e845eba9"
+    },
+    {
+      "id": "2hr00039",
+      "file": "Screen Shot 2021-04-28 at 3.44.15 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image",
+        "Search Bar"
+      ],
+      "hash": "5d275f64073edc7f"
+    }
+  ]
+}

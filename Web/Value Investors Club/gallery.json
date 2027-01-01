@@ -1,0 +1,334 @@
+{
+  "name": "Value Investors Club",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Retro"
+  ],
+  "tags": [
+    "Finance",
+    "Forum",
+    "Community"
+  ],
+  "screenshots": [
+    {
+      "id": "rydh5a94",
+      "file": "Screen Shot 2019-10-08 at 11.03.24 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Avatar"
+      ],
+      "hash": "70dd9f2e67995f68"
+    },
+    {
+      "id": "jp8c540k",
+      "file": "Screen Shot 2019-10-08 at 11.03.49 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Search Bar",
+        "Badge"
+      ],
+      "hash": "9bfb458782d552ec"
+    },
+    {
+      "id": "pa89qmss",
+      "file": "Screen Shot 2019-10-08 at 11.04.01 AM.png",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "73f1ba4736ba4c94"
+    },
+    {
+      "id": "t83sshnn",
+      "file": "Screen Shot 2019-10-08 at 11.23.07 AM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "659a7bb8d72a3d4d"
+    },
+    {
+      "id": "xcn8dse4",
+      "file": "Screen Shot 2019-10-08 at 11.24.17 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Search Bar"
+      ],
+      "hash": "92af964819e9df8f"
+    },
+    {
+      "id": "2abhb0k1",
+      "file": "screencapture-valueinvestorsclub-idea-APPLE-INC-0998778979-2019-10-08-11_23_13.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "4d365fdcd7d54e21"
+    },
+    {
+      "id": "wd64sp0g",
+      "file": "screencapture-valueinvestorsclub-idea-SAGA-COMMUNICATIONS-CL-A-2363353097-2019-10-08-10_42_15.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table",
+        "Button",
+        "Link",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "cac503abb75e8e7b"
+    },
+    {
+      "id": "ar4xwyzr",
+      "file": "screencapture-valueinvestorsclub-idea-SAGA-COMMUNICATIONS-CL-A-2363353097-2019-10-08-10_42_40.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Link",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "be8d48ff9722b779"
+    },
+    {
+      "id": "bn2scfhq",
+      "file": "screencapture-valueinvestorsclub-idea-UPLAND-SOFTWARE-INC-0371366189-messages-151764-2019-10-08-10_43_28.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "b49c2b581ae4c327"
+    },
+    {
+      "id": "eg5pm0qr",
+      "file": "screencapture-valueinvestorsclub-idea-UPLAND-SOFTWARE-INC-0371366189-messages-151764-2019-10-08-10_43_46.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "4b20c6a7e45a617c"
+    },
+    {
+      "id": "4mgq2yv1",
+      "file": "screencapture-valueinvestorsclub-ideas-2019-10-08-10_40_40.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Table",
+        "Banner"
+      ],
+      "hash": "8a776804e0e30cd0"
+    },
+    {
+      "id": "8esgvwpx",
+      "file": "screencapture-valueinvestorsclub-ideas-2019-10-08-10_41_03.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "74f5aa015394db99"
+    },
+    {
+      "id": "rk2d40xd",
+      "file": "screencapture-valueinvestorsclub-ideas-2019-10-08-10_41_37.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "8510c50e7450ab02"
+    },
+    {
+      "id": "zgfz1srz",
+      "file": "screencapture-valueinvestorsclub-login-2019-10-08-10_40_27.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "95f5090fefbb18e7"
+    },
+    {
+      "id": "vd2dg4zg",
+      "file": "screencapture-valueinvestorsclub-member-jsteinka-110494-2019-10-08-11_05_06.png",
+      "tags": [
+        "Home",
+        "Top Navigation Bar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "63a78e37579ac61f"
+    },
+    {
+      "id": "3gtk31sy",
+      "file": "screencapture-valueinvestorsclub-member-jsteinka-110494-2019-10-08-11_05_24.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "69e06b0096742918"
+    },
+    {
+      "id": "7fccz3ex",
+      "file": "screencapture-valueinvestorsclub-member-jsteinka-110494-2019-10-08-11_05_30.png",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "aa533722f24ce408"
+    },
+    {
+      "id": "sak27c6y",
+      "file": "screencapture-valueinvestorsclub-message-Hong-Kong-listed-Chinese-stocks-141450-2019-10-08-10_44_51.png",
+      "tags": [
+        "Article Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "a8b6143c9eb4a666"
+    },
+    {
+      "id": "a12hn6e2",
+      "file": "screencapture-valueinvestorsclub-messages-2019-10-08-11_04_07.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge"
+      ],
+      "hash": "df94fcbc4f48b443"
+    },
+    {
+      "id": "8w639jv4",
+      "file": "screencapture-valueinvestorsclub-signup-2019-10-08-10_39_20.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "6f696b560d3e6801"
+    },
+    {
+      "id": "n00077k4",
+      "file": "screencapture-valueinvestorsclub-signup-2019-10-08-10_39_59.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "6fc0ef4a79a24424"
+    },
+    {
+      "id": "qtegnenw",
+      "file": "screencapture-valueinvestorsclub-tags-2019-10-08-11_04_25.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "57a30b999193530a"
+    },
+    {
+      "id": "6drgw486",
+      "file": "screencapture-valueinvestorsclub-tags-2486-Ft-Knox-baby-2019-10-08-10_42_49.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "03befdd39d0e007e"
+    },
+    {
+      "id": "y7za5f6f",
+      "file": "screencapture-valueinvestorsclub-topics-2019-10-08-10_44_17.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "3fd5e576277e70db"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "name": "Brown Paper Tickets",
+  "category": "Entertainment",
+  "styles": [],
+  "tags": [
+    "Permission Dialog",
+    "Search Bar",
+    "Tab Bar Navigation",
+    "Filters",
+    "Card Layout",
+    "Ticketing",
+    "Travel",
+    "Rating System"
+  ],
+  "screenshots": [
+    {
+      "id": "htrwmjv0",
+      "file": "20180721_030929000_iOS.png",
+      "tags": [
+        "Permission",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "be0fe3d59698522c"
+    },
+    {
+      "id": "ek8hz5kb",
+      "file": "20180721_030937000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "52dd6ac330028370"
+    },
+    {
+      "id": "gbjbkzd0",
+      "file": "20180721_030945000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "540cd39e08d9ee1c"
+    },
+    {
+      "id": "73jnxaza",
+      "file": "20180721_030951000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "69b9aa717b47085a"
+    },
+    {
+      "id": "r6vr7v6q",
+      "file": "20180721_031015000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f64648e3e1c627d4"
+    },
+    {
+      "id": "m79txj8v",
+      "file": "20180721_031040000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "fb764c34352722fc"
+    },
+    {
+      "id": "hx0fv2xc",
+      "file": "20180721_031044000_iOS.png",
+      "tags": [
+        "Filter & Sort",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4854677f9ab5eace"
+    },
+    {
+      "id": "1g59rz4z",
+      "file": "20180721_031048000_iOS.png",
+      "tags": [
+        "Filter & Sort",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "57c4811d3d18fa45"
+    },
+    {
+      "id": "bzy87fjq",
+      "file": "20180721_031135000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "489083051f23c3e6"
+    },
+    {
+      "id": "yvjpm9nz",
+      "file": "20180721_031158000_iOS.png",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "ecddaa912df1eda4"
+    },
+    {
+      "id": "wgdnp2z8",
+      "file": "20180721_031202000_iOS.png",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "4fa7037f5b2fb904"
+    },
+    {
+      "id": "49q0txdj",
+      "file": "20180721_031218000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Illustration",
+        "Hero Image"
+      ],
+      "hash": "eabcae3c9facff24"
+    },
+    {
+      "id": "6d9df8bk",
+      "file": "20180721_031223000_iOS.png",
+      "tags": [
+        "Search",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "3afe8656182efcaa"
+    },
+    {
+      "id": "mtcry345",
+      "file": "20180721_031231000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "640acf0a48da744c"
+    },
+    {
+      "id": "47afk8z3",
+      "file": "20180721_031240000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "e21721c0429b62b7"
+    },
+    {
+      "id": "dajg17hy",
+      "file": "20180721_031245000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Keyboard Key"
+      ],
+      "hash": "49bdbb9f71e79d31"
+    },
+    {
+      "id": "ebabe6rp",
+      "file": "20180721_031255000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "6cc22c5a15e3d925"
+    },
+    {
+      "id": "fms03g9f",
+      "file": "20180721_031339000_iOS.png",
+      "tags": [
+        "Event Detail",
+        "Map Pin",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "15810cef2854efc0"
+    },
+    {
+      "id": "qx2nqyrc",
+      "file": "20180721_031350000_iOS.png",
+      "tags": [
+        "Event Detail",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "a612b74576a8b3b7"
+    },
+    {
+      "id": "kkp3km97",
+      "file": "20180721_031409000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Search Bar",
+        "Icon"
+      ],
+      "hash": "5eecb00c9866ed71"
+    },
+    {
+      "id": "n0bs36d8",
+      "file": "20180721_031416000_iOS.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card"
+      ],
+      "hash": "33f2a5462f08bce8"
+    },
+    {
+      "id": "w1geyv4z",
+      "file": "20180721_031557000_iOS.png",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fe4930b027c93131"
+    },
+    {
+      "id": "285m9tty",
+      "file": "20180721_031606000_iOS.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tile"
+      ],
+      "hash": "ec5e9a5d1bcc6895"
+    }
+  ]
+}

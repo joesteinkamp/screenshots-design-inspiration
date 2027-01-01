@@ -1,0 +1,223 @@
+{
+  "name": "Pipefy",
+  "category": "Business Operations",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Workflow Management",
+    "Kanban",
+    "Dashboard",
+    "Forms",
+    "Collaboration"
+  ],
+  "screenshots": [
+    {
+      "id": "am6am2bg",
+      "file": "admin-control.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "681c205fdf619fb6"
+    },
+    {
+      "id": "1ezd7xe0",
+      "file": "conditional-logic-1.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "9e0132a157067dbd"
+    },
+    {
+      "id": "aw1exxnm",
+      "file": "cta-footer.jpg",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "d7f8317132a03d97"
+    },
+    {
+      "id": "kj3ymzmd",
+      "file": "database-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Date Picker"
+      ],
+      "hash": "eeb1288183512632"
+    },
+    {
+      "id": "9178hx9h",
+      "file": "email-inbox.png",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "c9c62d2dd277fa2a"
+    },
+    {
+      "id": "w5deyysq",
+      "file": "feature-header-mobile-app.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3bb4b5dfdc23cfd6"
+    },
+    {
+      "id": "eprfcgn3",
+      "file": "features-admin-control.png",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "db7c285f2c9182c4"
+    },
+    {
+      "id": "rdva1q17",
+      "file": "features-automations-image1.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "048a1a8b14719753"
+    },
+    {
+      "id": "fs287rrq",
+      "file": "features-automations-image3.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "629b00c3b919d803"
+    },
+    {
+      "id": "sc34w314",
+      "file": "features-automations-imagehero-3.jpg",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "d4f90aeb8a353d38"
+    },
+    {
+      "id": "az7frtsg",
+      "file": "features-connections-image2.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "2ed697ed05bc04d8"
+    },
+    {
+      "id": "7sfdy254",
+      "file": "features-connections-imagehero.jpg",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5f2bb4b938dddd4c"
+    },
+    {
+      "id": "knb50sxs",
+      "file": "features-database.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "917486bdae7ed69f"
+    },
+    {
+      "id": "70dm5s77",
+      "file": "features-emailtemplates-imagehero.jpg",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Icon"
+      ],
+      "hash": "21e2978b590fde0a"
+    },
+    {
+      "id": "drf9xbzt",
+      "file": "features-header-image-mobile-app-2.png",
+      "tags": [
+        "Goal & Task",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Progress Indicator"
+      ],
+      "hash": "6aaecd0ef144d9b4"
+    },
+    {
+      "id": "t9tw2nhb",
+      "file": "field-conditionals.png",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "951f0bf138f056c3"
+    }
+  ]
+}

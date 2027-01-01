@@ -1,0 +1,37 @@
+{
+  "name": "TestFlight",
+  "category": "Development & No-code",
+  "styles": [
+    "Apple Native",
+    "Minimalist",
+    "Blue Accents"
+  ],
+  "tags": [
+    "Utility",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "73hmqpp5",
+      "file": "20180308_230931000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "636ada23a027050c"
+    },
+    {
+      "id": "5a6np7b0",
+      "file": "20180308_230934000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "872211d8d343330b"
+    }
+  ]
+}

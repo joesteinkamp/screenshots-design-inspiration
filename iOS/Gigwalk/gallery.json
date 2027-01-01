@@ -1,0 +1,446 @@
+{
+  "name": "Gigwalk",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Blue Accents"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "ghw2fdk0",
+      "file": "1200x500GW_header.jpg",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "f4ec2a8f19e682d4"
+    },
+    {
+      "id": "aedsehf1",
+      "file": "20180211_210407000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b6bb1b32c5b9d434"
+    },
+    {
+      "id": "csv6e4t9",
+      "file": "20180211_210409000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "977cd62d3b58a17a"
+    },
+    {
+      "id": "3j51bfec",
+      "file": "20180211_210413000_iOS.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f3f24c370cce99c8"
+    },
+    {
+      "id": "xm1xqfay",
+      "file": "20180211_210420000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "e3f65fbe2dac1260"
+    },
+    {
+      "id": "rmp0by0f",
+      "file": "20180211_210426000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "094c80e22232d425"
+    },
+    {
+      "id": "qt321h1r",
+      "file": "20180211_211235000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "d6201cadefbe135d"
+    },
+    {
+      "id": "v7vse4pb",
+      "file": "20180211_211301000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Button"
+      ],
+      "hash": "884cfbfb9bcfb13a"
+    },
+    {
+      "id": "j78qjx8b",
+      "file": "20180211_211316000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "e19425478ce79de4"
+    },
+    {
+      "id": "5rwyrswa",
+      "file": "20180211_211328000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b1eeac3948dda436"
+    },
+    {
+      "id": "yyqf40jm",
+      "file": "20180211_211357000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Map Pin",
+        "Badge",
+        "Button"
+      ],
+      "hash": "56361710272f6888"
+    },
+    {
+      "id": "6fseb1gb",
+      "file": "20180211_211410000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Map Pin",
+        "Banner"
+      ],
+      "hash": "f5925bd46bdf7e75"
+    },
+    {
+      "id": "a2xhjbh1",
+      "file": "20180211_211419000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "84e42b7358c5a109"
+    },
+    {
+      "id": "7a5q458m",
+      "file": "20180211_211425000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Badge"
+      ],
+      "hash": "41d9c3d31d4015f4"
+    },
+    {
+      "id": "gp55x32m",
+      "file": "20180211_211430000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "971f1ff7522bffa7"
+    },
+    {
+      "id": "v612zz15",
+      "file": "20180211_211433000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "bf74891cd305ea24"
+    },
+    {
+      "id": "64emxkvw",
+      "file": "20180211_211446000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "2748f0813f351390"
+    },
+    {
+      "id": "cnke6sbf",
+      "file": "20180211_211451000_iOS.png",
+      "tags": [
+        "Home",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6ad888ac0dbe9ef7"
+    },
+    {
+      "id": "hzm6jbdq",
+      "file": "20180211_211457000_iOS.png",
+      "tags": [
+        "Notifications",
+        "Top Navigation Bar",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "3c630c61955337a2"
+    },
+    {
+      "id": "04ysfj60",
+      "file": "20180211_211508000_iOS.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Grid List",
+        "Progress Indicator"
+      ],
+      "hash": "6370c249729e7314"
+    },
+    {
+      "id": "ez85aa5e",
+      "file": "20180211_211512000_iOS.png",
+      "tags": [
+        "My Account & Profile",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "039902c296913398"
+    },
+    {
+      "id": "b0pv0bq0",
+      "file": "20180211_211533000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "481632967a3b544f"
+    },
+    {
+      "id": "6fvfkg1z",
+      "file": "20180211_211544000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "003e1d42bd51c867"
+    },
+    {
+      "id": "wf7k3nf2",
+      "file": "690x0w-1.jpg",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "ae03bd9c18e168e3"
+    },
+    {
+      "id": "pm8nfg83",
+      "file": "690x0w-2.jpg",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Map Pin",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "aa166e0bf9f46f21"
+    },
+    {
+      "id": "vnkye504",
+      "file": "690x0w-3.jpg",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6f23b1ab51a2d2a4"
+    },
+    {
+      "id": "rp0zja8b",
+      "file": "690x0w-4.jpg",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Map Pin",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "a67b6720eb09359c"
+    },
+    {
+      "id": "3wzj88bb",
+      "file": "690x0w.jpg",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Progress Indicator",
+        "Tile",
+        "Table"
+      ],
+      "hash": "d36f3a9ad783107b"
+    },
+    {
+      "id": "f3xdszhc",
+      "file": "two_phones_overlay.png",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tile",
+        "Accordion",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "362f2a19d3539145"
+    },
+    {
+      "id": "bwa3r8ca",
+      "file": "unnamed-1.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Photo"
+      ],
+      "hash": "00e90cd43482e529"
+    },
+    {
+      "id": "adpm96se",
+      "file": "unnamed-2.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Progress Indicator"
+      ],
+      "hash": "ae4d659d413b28ba"
+    },
+    {
+      "id": "ge91214h",
+      "file": "unnamed-3.png",
+      "tags": [
+        "Product Detail",
+        "Map Pin",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "76c814e21d7e3cff"
+    },
+    {
+      "id": "130v811x",
+      "file": "unnamed-4.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "9a4ddac310ee7e9c"
+    },
+    {
+      "id": "10xkmmt6",
+      "file": "unnamed-5.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Icon"
+      ],
+      "hash": "1cfd74705715e86a"
+    },
+    {
+      "id": "k02cexj9",
+      "file": "unnamed.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c92c20ada8d7ee43"
+    },
+    {
+      "id": "ad3335sq",
+      "file": "updated-screenshots.png",
+      "tags": [
+        "Calendar",
+        "Map",
+        "Accordion",
+        "Button",
+        "Card",
+        "Date Picker",
+        "Divider",
+        "Map Pin"
+      ],
+      "form_factor": "tablet",
+      "hash": "a4862aed8554ce38"
+    }
+  ]
+}

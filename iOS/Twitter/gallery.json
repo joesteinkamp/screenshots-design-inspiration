@@ -1,0 +1,50 @@
+{
+  "name": "Twitter",
+  "category": "Social & Community",
+  "styles": [
+    "Dark Mode",
+    "Light Mode",
+    "Blue Accents"
+  ],
+  "tags": [
+    "Tabbed Navigation",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "1ny470wx",
+      "file": "20180506_142324000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "1bf57b91f52fafd9"
+    },
+    {
+      "id": "8rrab6jz",
+      "file": "20181120_145529000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "6032cbe155ba01d7"
+    },
+    {
+      "id": "q3w5tyva",
+      "file": "20190616_133441000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "aa6ce5b1c47f366e"
+    }
+  ]
+}

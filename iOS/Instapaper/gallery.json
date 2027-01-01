@@ -1,0 +1,322 @@
+{
+  "name": "Instapaper",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Text-led"
+  ],
+  "tags": [
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "1pjcpeme",
+      "file": "IMG_8349.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "56acc58ebe914551"
+    },
+    {
+      "id": "tyey67zs",
+      "file": "IMG_8350.png",
+      "tags": [
+        "Home",
+        "Icon",
+        "Text Field",
+        "Loading Indicator",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "e11d2140f2900de1"
+    },
+    {
+      "id": "20ac61ny",
+      "file": "IMG_8351.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e603379a3411c19b"
+    },
+    {
+      "id": "x42npsh2",
+      "file": "IMG_8352.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "684d18a2d988f0de"
+    },
+    {
+      "id": "k2q2jraz",
+      "file": "IMG_8353.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "27cbc28c5d90a983"
+    },
+    {
+      "id": "1w6ba1ft",
+      "file": "IMG_8354.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "37f4bf90702632ed"
+    },
+    {
+      "id": "bda1szqc",
+      "file": "IMG_8355.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Icon"
+      ],
+      "hash": "7f4d685cc83fae2a"
+    },
+    {
+      "id": "t0hkbwf4",
+      "file": "IMG_8356.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "62fb7ccc47ea879f"
+    },
+    {
+      "id": "6q2xe1zd",
+      "file": "IMG_8357.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "052b5849c9aa78f3"
+    },
+    {
+      "id": "dh04y10y",
+      "file": "IMG_8358.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Icon"
+      ],
+      "hash": "94d81c1eff1f0caf"
+    },
+    {
+      "id": "b7t2jw9x",
+      "file": "IMG_8359.png",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "ca3c5424f3ef0560"
+    },
+    {
+      "id": "ssrwd66s",
+      "file": "IMG_8360.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "d300eb6f42cf3344"
+    },
+    {
+      "id": "eqddq0a8",
+      "file": "IMG_8361.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7feb9cd663928d7d"
+    },
+    {
+      "id": "7tv5b6z7",
+      "file": "IMG_8362.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "0d3df7973dc9e10c"
+    },
+    {
+      "id": "xxn8dgmj",
+      "file": "IMG_8363.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "3fd17bae3fb3727e"
+    },
+    {
+      "id": "028nqb08",
+      "file": "IMG_8364.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "912adf457361969c"
+    },
+    {
+      "id": "kyhv5b96",
+      "file": "IMG_8365.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "83ca70df39b9808d"
+    },
+    {
+      "id": "whh1fs4t",
+      "file": "IMG_8366.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "152e36cbd4873190"
+    },
+    {
+      "id": "8jmphjrg",
+      "file": "IMG_8371.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "d6ff4bb9f8c3aa5a"
+    },
+    {
+      "id": "smta0yy2",
+      "file": "IMG_8372.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "56686c2652457d8f"
+    },
+    {
+      "id": "n1jeyr5n",
+      "file": "IMG_8373.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "71b7b12c25d70795"
+    },
+    {
+      "id": "7mcnncx7",
+      "file": "IMG_8374.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "b84e5d585bad5d09"
+    },
+    {
+      "id": "1h25zb0c",
+      "file": "IMG_8375.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "6fc76e3ef780e50a"
+    },
+    {
+      "id": "rgxqjx58",
+      "file": "IMG_8376.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "ac2422842bc1119c"
+    },
+    {
+      "id": "zrn1pqab",
+      "file": "IMG_8377.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b7253d576fa463d8"
+    },
+    {
+      "id": "0wc7xhfe",
+      "file": "IMG_8378.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "3206eef9122c511c"
+    }
+  ]
+}

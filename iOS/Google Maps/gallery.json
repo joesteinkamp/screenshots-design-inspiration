@@ -1,0 +1,125 @@
+{
+  "name": "Google Maps",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Dark Mode",
+    "Material Design"
+  ],
+  "tags": [
+    "Map View",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "4k8kb0ra",
+      "file": "20180515_210551000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "0cbf991008a74416"
+    },
+    {
+      "id": "hdv6era2",
+      "file": "20180529_173036000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4aa951fe9c35cbea"
+    },
+    {
+      "id": "gmh3gj4c",
+      "file": "20180717_141101000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Search Bar",
+        "Top Navigation Bar",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "8213c3d84b4b4395"
+    },
+    {
+      "id": "21r7k68k",
+      "file": "20181215_165709000_iOS.png",
+      "tags": [
+        "Home",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "afd744874c68f181"
+    },
+    {
+      "id": "zvj3pe21",
+      "file": "20181215_165713000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "5c74ea2fc50e1390"
+    },
+    {
+      "id": "hsjm902g",
+      "file": "20181215_165716000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Checkbox"
+      ],
+      "hash": "8ca2b27255d89d55"
+    },
+    {
+      "id": "ctkt9278",
+      "file": "20181215_165731000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "a5f8a7c0641544e2"
+    },
+    {
+      "id": "cj9r4jx8",
+      "file": "20181215_165740000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "944ef832b55d70e6"
+    },
+    {
+      "id": "jhy98ygv",
+      "file": "20181215_165807000_iOS.png",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ac8d04eabf6778b4"
+    }
+  ]
+}

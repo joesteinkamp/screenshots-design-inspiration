@@ -1,0 +1,65 @@
+{
+  "name": "Messages",
+  "category": "Communication",
+  "styles": [
+    "Material Design",
+    "Warm Palette"
+  ],
+  "tags": [
+    "Messaging",
+    "Conversation List",
+    "Colorful Avatar Initials",
+    "Floating Action Button"
+  ],
+  "screenshots": [
+    {
+      "id": "bzj5e294",
+      "file": "Screenshot_20260730-174203.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Card",
+        "Tab",
+        "Rating Control",
+        "Page Control"
+      ],
+      "hash": "f5dc2a2641a77556"
+    },
+    {
+      "id": "ed02b6ct",
+      "file": "Screenshot_20260730-174223.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8f240308698bbe3f"
+    },
+    {
+      "id": "y2z7201j",
+      "file": "Screenshot_20260730-174234.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Link",
+        "Checkbox"
+      ],
+      "hash": "18a1eb56b8fa7d17"
+    },
+    {
+      "id": "bz22g17z",
+      "file": "Screenshot_20260730-174250.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Link",
+        "Text Field"
+      ],
+      "hash": "163642f447cb75aa"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "name": "Slack",
+  "category": "Communication",
+  "styles": [
+    "Illustrated",
+    "Colorful",
+    "Light Mode"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "qaqk2g6f",
+      "file": "20181212_043126000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "aff58f7f826002d9"
+    },
+    {
+      "id": "8vnpas83",
+      "file": "20181212_043130000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "03827bc7527c6954"
+    },
+    {
+      "id": "afnx8jc2",
+      "file": "20181212_043132000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Card",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "938bb9fc01fdd85a"
+    },
+    {
+      "id": "xdgztmqj",
+      "file": "20181212_043135000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Coach Marks"
+      ],
+      "hash": "4e7d7b0037f60228"
+    },
+    {
+      "id": "vcv5t7fd",
+      "file": "20181212_043138000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "abd273eaa28acc1d"
+    },
+    {
+      "id": "sr25setk",
+      "file": "20181212_043143000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "c0d6446af248eece"
+    },
+    {
+      "id": "y840yexw",
+      "file": "20181212_043158000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "76abcc8f098db3c7"
+    },
+    {
+      "id": "hra1yspb",
+      "file": "20181212_043210000_iOS.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "51b2bde8d850d76a"
+    },
+    {
+      "id": "zvjarqs3",
+      "file": "20181212_043218000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3efbd5f355a10a92"
+    }
+  ]
+}

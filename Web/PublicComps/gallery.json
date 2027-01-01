@@ -1,0 +1,319 @@
+{
+  "name": "PublicComps",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Light Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "Finance",
+    "Spreadsheet Interface"
+  ],
+  "screenshots": [
+    {
+      "id": "9x331787",
+      "file": "Screen Shot 2022-11-15 at 9.03.32 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "639efb6aa3646ca9"
+    },
+    {
+      "id": "kq0gweg6",
+      "file": "Screen Shot 2022-11-15 at 9.03.50 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "dbe4aacbc4739e3f"
+    },
+    {
+      "id": "r6d2stra",
+      "file": "Screen Shot 2022-11-15 at 9.03.57 AM.png",
+      "tags": [
+        "Add & Create",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "26096b2bb054734d"
+    },
+    {
+      "id": "m88sj9sb",
+      "file": "Screen Shot 2022-11-15 at 9.04.05 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "8ee44d4188c90b9d"
+    },
+    {
+      "id": "d9x6snnv",
+      "file": "Screen Shot 2022-11-15 at 9.04.27 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Side Navigation"
+      ],
+      "hash": "0dea2f41ec7bc98c"
+    },
+    {
+      "id": "wseqbnch",
+      "file": "Screen Shot 2022-11-15 at 9.04.34 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "4e49578c8e4241ba"
+    },
+    {
+      "id": "zkf66dj7",
+      "file": "Screen Shot 2022-11-15 at 9.04.43 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "432c0071ff6b0adf"
+    },
+    {
+      "id": "p4vh6z72",
+      "file": "Screen Shot 2022-11-15 at 9.04.54 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "33e1ce61fa30d347"
+    },
+    {
+      "id": "pkm1vr7j",
+      "file": "Screen Shot 2022-11-15 at 9.05.02 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "74e8c16f7a7e82f3"
+    },
+    {
+      "id": "thgdzhk4",
+      "file": "Screen Shot 2022-11-15 at 9.05.55 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "hash": "6316130e1c0cb2cb"
+    },
+    {
+      "id": "1qh8nrxv",
+      "file": "Screen Shot 2022-11-15 at 9.06.00 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Grid List",
+        "Progress Indicator",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "3142989c34ed4148"
+    },
+    {
+      "id": "4qffy379",
+      "file": "Screen Shot 2022-11-15 at 9.06.07 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "hash": "bfa76a552917d6c7"
+    },
+    {
+      "id": "p930xvgn",
+      "file": "Screen Shot 2022-11-15 at 9.06.15 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "29d293e55a0c7deb"
+    },
+    {
+      "id": "sm33fgcs",
+      "file": "Screen Shot 2022-11-15 at 9.06.32 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Dropdown Menu",
+        "Search Bar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "33d68453db62541d"
+    },
+    {
+      "id": "0krt900p",
+      "file": "Screen Shot 2022-11-15 at 9.06.43 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "6b96745304a54def"
+    },
+    {
+      "id": "t9yeqw9v",
+      "file": "Screen Shot 2022-11-15 at 9.06.56 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Table"
+      ],
+      "hash": "93581261dc42713b"
+    },
+    {
+      "id": "b9wtv1n3",
+      "file": "Screen Shot 2022-11-15 at 9.07.08 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Badge",
+        "Button",
+        "Icon"
+      ],
+      "hash": "cfbf1e2382004a4b"
+    },
+    {
+      "id": "dban234t",
+      "file": "Screen Shot 2022-11-15 at 9.07.18 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "46dbbcd1596c9298"
+    },
+    {
+      "id": "vxdne0rn",
+      "file": "Screen Shot 2022-11-15 at 9.08.14 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Grid List",
+        "Progress Indicator",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "69a5f33747160a0b"
+    },
+    {
+      "id": "7xz0y5vk",
+      "file": "Screen Shot 2022-11-15 at 9.09.00 AM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "302d2dac3265febf"
+    },
+    {
+      "id": "4b0bdkna",
+      "file": "Screen Shot 2022-11-15 at 9.10.12 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "391fbb8aaadb6ea0"
+    },
+    {
+      "id": "khqn9cks",
+      "file": "Screen Shot 2022-11-15 at 9.10.18 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "fc7a0fd631dd4764"
+    }
+  ]
+}

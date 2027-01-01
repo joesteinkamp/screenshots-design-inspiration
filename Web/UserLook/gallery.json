@@ -1,0 +1,92 @@
+{
+  "name": "UserLook",
+  "category": "Research & Search",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "User Testing",
+    "Feedback",
+    "Dashboard",
+    "Video Analysis",
+    "SaaS"
+  ],
+  "screenshots": [
+    {
+      "id": "af4waeqp",
+      "file": "Screen Shot 2020-04-21 at 2.45.01 PM.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "70fee3c03e4cb21c"
+    },
+    {
+      "id": "jqxkdp9a",
+      "file": "Screen Shot 2020-04-21 at 2.45.22 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "345424eabccbca4f"
+    },
+    {
+      "id": "wkn9vbvt",
+      "file": "Screen Shot 2020-04-21 at 2.45.37 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "a6fc8154b7009836"
+    },
+    {
+      "id": "24wgcvzr",
+      "file": "Screen Shot 2020-04-21 at 2.46.08 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "0b05d2c4c5dc12bb"
+    },
+    {
+      "id": "5gez2w9s",
+      "file": "Screen Shot 2020-04-21 at 2.46.18 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Toast"
+      ],
+      "hash": "c5c2128dad047ec0"
+    },
+    {
+      "id": "q1nsbt69",
+      "file": "screenshot-userlook.co-2020.04.21-14_42_20.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6f0598ae06e03ff7"
+    },
+    {
+      "id": "bx1y15ja",
+      "file": "screenshot-userlook.co-2020.04.21-14_43_01.png",
+      "tags": [
+        "Loading",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a3d5074c9ece7578"
+    }
+  ]
+}

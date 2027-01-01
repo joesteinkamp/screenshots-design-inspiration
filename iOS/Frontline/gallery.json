@@ -1,0 +1,29 @@
+{
+  "name": "Frontline",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode",
+    "Purple Accents",
+    "Text-led",
+    "Minimalist"
+  ],
+  "tags": [
+    "Modal Dialog",
+    "PIN Entry"
+  ],
+  "screenshots": [
+    {
+      "id": "k9tca062",
+      "file": "20190403_213425000_iOS.png",
+      "tags": [
+        "Verification",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "777607fed61c9c00"
+    }
+  ]
+}

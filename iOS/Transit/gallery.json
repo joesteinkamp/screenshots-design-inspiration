@@ -1,0 +1,51 @@
+{
+  "name": "Transit",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Dark Mode",
+    "Colorful"
+  ],
+  "tags": [
+    "Map View",
+    "List View",
+    "Mobile UI"
+  ],
+  "screenshots": [
+    {
+      "id": "5xf6568q",
+      "file": "20180616_174913000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "376d338da010d179"
+    },
+    {
+      "id": "kp9t3qd8",
+      "file": "20180616_174917000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "162baf27cf8cc79c"
+    },
+    {
+      "id": "mmjwezrw",
+      "file": "20180616_174920000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "65d31e19755f34a5"
+    }
+  ]
+}

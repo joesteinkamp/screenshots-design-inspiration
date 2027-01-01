@@ -1,0 +1,449 @@
+{
+  "name": "Amazon Kindle",
+  "category": "News & Reading",
+  "styles": [],
+  "tags": [
+    "Masonry Layout",
+    "Card Layout",
+    "Mobile UI",
+    "Auth Flow",
+    "2FA",
+    "Onboarding",
+    "Search Bar",
+    "Horizontal Scroll",
+    "Content Discovery",
+    "Hero Illustration"
+  ],
+  "screenshots": [
+    {
+      "id": "nayydmbh",
+      "file": "IMG_8148.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "360dd81be16c657d"
+    },
+    {
+      "id": "c3f9sndt",
+      "file": "IMG_8149.png",
+      "tags": [
+        "Verification",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "9969e30963cb8c0c"
+    },
+    {
+      "id": "0x7hgg09",
+      "file": "IMG_8150.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "244b2c85fd31ca88"
+    },
+    {
+      "id": "8gs5kexx",
+      "file": "IMG_8151.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "13ea0280b5de5cf5"
+    },
+    {
+      "id": "86n79jyg",
+      "file": "IMG_8152.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "a657fcb3c3a8f045"
+    },
+    {
+      "id": "pnxqty33",
+      "file": "IMG_8153.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "09ff71608543b043"
+    },
+    {
+      "id": "rjerf50b",
+      "file": "IMG_8154.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "0c5016e79f8d4c03"
+    },
+    {
+      "id": "15brd286",
+      "file": "IMG_8155.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3a60d1e2dcb63201"
+    },
+    {
+      "id": "gqjk3wvw",
+      "file": "IMG_8156.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "be6dc66dd86a328e"
+    },
+    {
+      "id": "g018y0n2",
+      "file": "IMG_8157.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Tab"
+      ],
+      "hash": "df46af9ff1421510"
+    },
+    {
+      "id": "fkbz5fv9",
+      "file": "IMG_8158.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "35349da0b16b951f"
+    },
+    {
+      "id": "1techrv7",
+      "file": "IMG_8159.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "7af444da4bb3550a"
+    },
+    {
+      "id": "bh6rsjrh",
+      "file": "IMG_8160.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b621194b4da6161a"
+    },
+    {
+      "id": "dssc0djh",
+      "file": "IMG_8161.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6fbda0bf2076061b"
+    },
+    {
+      "id": "jp3ckkve",
+      "file": "IMG_8162.png",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "916194557e9f2132"
+    },
+    {
+      "id": "6w3q0kf3",
+      "file": "IMG_8163.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control"
+      ],
+      "hash": "85af0228d9fd883e"
+    },
+    {
+      "id": "awp7jd4k",
+      "file": "IMG_8164.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Keyboard Key",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fd3b8e26335a814c"
+    },
+    {
+      "id": "08jdcy4t",
+      "file": "IMG_8165.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "df92571674029fa0"
+    },
+    {
+      "id": "ccqvqy1e",
+      "file": "IMG_8166.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "c2814db2bdb59ed8"
+    },
+    {
+      "id": "t1mrc20d",
+      "file": "IMG_8167.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "2f15737de9f8fb23"
+    },
+    {
+      "id": "j1fvnkrs",
+      "file": "IMG_8168.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "6623539e843a05c8"
+    },
+    {
+      "id": "e1zp4fyd",
+      "file": "IMG_8169.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "f35fe5cfb518a070"
+    },
+    {
+      "id": "4b3z8nah",
+      "file": "IMG_8170.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "4052179eafded0c8"
+    },
+    {
+      "id": "cw0yay1q",
+      "file": "IMG_8171.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "739cc6ffed2cc838"
+    },
+    {
+      "id": "scdv43hh",
+      "file": "IMG_8172.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "25a0412467b987b7"
+    },
+    {
+      "id": "t8pwz497",
+      "file": "IMG_8173.png",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "d70548f00eb97245"
+    },
+    {
+      "id": "mpxjn2yq",
+      "file": "IMG_8174.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "e87d7c254bfea181"
+    },
+    {
+      "id": "mg7kpq9y",
+      "file": "IMG_8175.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "38808cfc04c7fc30"
+    },
+    {
+      "id": "9exn141w",
+      "file": "IMG_8176.png",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "42b7b6e237664a91"
+    },
+    {
+      "id": "5jw6a0m8",
+      "file": "IMG_8177.png",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "49f40c8d685bb167"
+    },
+    {
+      "id": "b7smmyan",
+      "file": "IMG_8178.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "74a90f2959f81a89"
+    },
+    {
+      "id": "wqswttkt",
+      "file": "IMG_8179.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "3484bd14ceb8cd00"
+    },
+    {
+      "id": "wzj9m7fc",
+      "file": "IMG_8180.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "d7137a40c2b7529c"
+    },
+    {
+      "id": "vbcz1b56",
+      "file": "IMG_8181.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "b104180be1939b81"
+    },
+    {
+      "id": "4x0sjjam",
+      "file": "IMG_8182.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "c5938b0e397f9d71"
+    },
+    {
+      "id": "099c2dwe",
+      "file": "IMG_8183.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control"
+      ],
+      "hash": "afd3caf77647acb8"
+    }
+  ]
+}

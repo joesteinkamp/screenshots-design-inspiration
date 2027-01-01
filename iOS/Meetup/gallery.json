@@ -1,0 +1,169 @@
+{
+  "name": "Meetup",
+  "category": "Social & Community",
+  "styles": [
+    "Light Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Card Layout",
+    "Social Login"
+  ],
+  "screenshots": [
+    {
+      "id": "8ddj8yty",
+      "file": "20180721_031620000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "416dbf2a900811ab"
+    },
+    {
+      "id": "jg6etahe",
+      "file": "20180721_031623000_iOS.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Checkbox"
+      ],
+      "hash": "7d669d8290a39178"
+    },
+    {
+      "id": "jr4xd02t",
+      "file": "20180721_031717000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "245744f69d6da0ae"
+    },
+    {
+      "id": "pbt20ecj",
+      "file": "20180721_031738000_iOS.png",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "ae9029d30bcdecbd"
+    },
+    {
+      "id": "2qwj72yt",
+      "file": "20180721_031742000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "3071a2afe0fac0b1"
+    },
+    {
+      "id": "dd52y2fx",
+      "file": "20180721_031750000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9e83b0916ee51054"
+    },
+    {
+      "id": "0mbzc83q",
+      "file": "20180721_031825000_iOS.png",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "7ab838f9c3c313ea"
+    },
+    {
+      "id": "7pyavg7a",
+      "file": "20180721_031835000_iOS.png",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Map Pin",
+        "Divider"
+      ],
+      "hash": "7f91e6d261b82f15"
+    },
+    {
+      "id": "3gg3tg3w",
+      "file": "20180721_031838000_iOS.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "dc6de2c801c365a3"
+    },
+    {
+      "id": "9dsmj7x2",
+      "file": "20180721_031945000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "21dfe826841eaba1"
+    },
+    {
+      "id": "6r508vq8",
+      "file": "20180721_031950000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile",
+        "Search Bar",
+        "Banner"
+      ],
+      "hash": "7661496caee19766"
+    },
+    {
+      "id": "48rvbwav",
+      "file": "20180721_031954000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "8717681e9de93b0f"
+    }
+  ]
+}

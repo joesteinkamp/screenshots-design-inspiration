@@ -1,0 +1,1302 @@
+{
+  "name": "Pitchbook",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Modern"
+  ],
+  "tags": [
+    "Financial Services",
+    "Table View",
+    "Complex Charts",
+    "Enterprise"
+  ],
+  "screenshots": [
+    {
+      "id": "aya7w753",
+      "file": "screenshot-pitchbook-01.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8ffcaea1aeb411ee"
+    },
+    {
+      "id": "f80zm2jv",
+      "file": "screenshot-pitchbook-02.png",
+      "tags": [
+        "Empty State",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "721e53bc2b047b08"
+    },
+    {
+      "id": "k56jat37",
+      "file": "screenshot-pitchbook-03.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "a5036ccffa6b6c72"
+    },
+    {
+      "id": "1n9r25n3",
+      "file": "screenshot-pitchbook-04.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "117fcd8d6dedd230"
+    },
+    {
+      "id": "aesydbcs",
+      "file": "screenshot-pitchbook-05.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "8a10f685e21b3da8"
+    },
+    {
+      "id": "038dp7vc",
+      "file": "screenshot-pitchbook-06.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "52d7e80c97a08c96"
+    },
+    {
+      "id": "evw0tyhs",
+      "file": "screenshot-pitchbook-07.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "7d4468622d048a24"
+    },
+    {
+      "id": "ybgjjbgd",
+      "file": "screenshot-pitchbook-08.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "12670dfe744a4ea0"
+    },
+    {
+      "id": "bhsv3xzs",
+      "file": "screenshot-pitchbook-09.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "9dce60074a3ff437"
+    },
+    {
+      "id": "2dysat0y",
+      "file": "screenshot-pitchbook-10.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "6fade3184b253d45"
+    },
+    {
+      "id": "c1k67h6y",
+      "file": "screenshot-pitchbook-11.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "6be9f8b9c4ddd466"
+    },
+    {
+      "id": "facr0z4h",
+      "file": "screenshot-pitchbook-12.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Grid List"
+      ],
+      "hash": "20d2c011f2059bd5"
+    },
+    {
+      "id": "3d5vgx60",
+      "file": "screenshot-pitchbook-13.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "0120275ecedde6b0"
+    },
+    {
+      "id": "rg3st6pq",
+      "file": "screenshot-pitchbook-14.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "5699529d16c81f19"
+    },
+    {
+      "id": "5ebevmkm",
+      "file": "screenshot-pitchbook-15.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "d8c97d91babba742"
+    },
+    {
+      "id": "r140kz33",
+      "file": "screenshot-pitchbook-16.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "ca45c02c85370a5a"
+    },
+    {
+      "id": "a7hwzf4j",
+      "file": "screenshot-pitchbook-17.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Progress Indicator",
+        "Badge"
+      ],
+      "hash": "62e36744a8f47629"
+    },
+    {
+      "id": "2xt31nt6",
+      "file": "screenshot-pitchbook-18.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "f88874aa8b842234"
+    },
+    {
+      "id": "gzpmgxs5",
+      "file": "screenshot-pitchbook-19.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "e17a0a86e07b7795"
+    },
+    {
+      "id": "9e4qaecb",
+      "file": "screenshot-pitchbook-20.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "8bc313d8f08846ad"
+    },
+    {
+      "id": "xfmpdher",
+      "file": "screenshot-pitchbook-21.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "ede76490d7e05efd"
+    },
+    {
+      "id": "x4sewnyx",
+      "file": "screenshot-pitchbook-22.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "25f6fb9f81d12d4b"
+    },
+    {
+      "id": "wzm2aapa",
+      "file": "screenshot-pitchbook-23.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "84a157d35a6dd9a9"
+    },
+    {
+      "id": "e6rqe8bn",
+      "file": "screenshot-pitchbook-24.png",
+      "tags": [
+        "Error",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4e0a2f4c791598ff"
+    },
+    {
+      "id": "a5nfxnd8",
+      "file": "screenshot-pitchbook-25.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner",
+        "Table"
+      ],
+      "hash": "15aff6700c35f9e4"
+    },
+    {
+      "id": "28vzjdt9",
+      "file": "screenshot-pitchbook-26.png",
+      "tags": [
+        "Error",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "271e1a160b6c5e05"
+    },
+    {
+      "id": "0c4wq32b",
+      "file": "screenshot-pitchbook-27.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "2bbe5c7223507e87"
+    },
+    {
+      "id": "vb8x6zkx",
+      "file": "screenshot-pitchbook-28.png",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e5134b4adc61c0b1"
+    },
+    {
+      "id": "rbw01a4k",
+      "file": "screenshot-pitchbook-29.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0dfdbfc675fb610f"
+    },
+    {
+      "id": "33c02ksg",
+      "file": "screenshot-pitchbook-30.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c776d70df8ceb495"
+    },
+    {
+      "id": "17nd8gh6",
+      "file": "screenshot-pitchbook-31.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "71a4e2934084427a"
+    },
+    {
+      "id": "b2v7srv0",
+      "file": "screenshot-pitchbook-32.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "0be4e505fcd95536"
+    },
+    {
+      "id": "7ajg22gg",
+      "file": "screenshot-pitchbook-33.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Pagination",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "74c593030ab44a20"
+    },
+    {
+      "id": "94v0wbss",
+      "file": "screenshot-pitchbook-34.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Pagination",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b1fabbca79b20384"
+    },
+    {
+      "id": "3sbjdzd5",
+      "file": "screenshot-pitchbook-35.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "d9db4228bac59354"
+    },
+    {
+      "id": "vxb003d0",
+      "file": "screenshot-pitchbook-36.png",
+      "tags": [
+        "Feature Info",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c292168ec5685581"
+    },
+    {
+      "id": "sj115haa",
+      "file": "screenshot-pitchbook-37.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Side Navigation"
+      ],
+      "hash": "6e9e28f0e413b925"
+    },
+    {
+      "id": "0rye3srx",
+      "file": "screenshot-pitchbook-38.png",
+      "tags": [
+        "Search",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "0e834ca890e77006"
+    },
+    {
+      "id": "vpq220sx",
+      "file": "screenshot-pitchbook-39.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "6e19d361c89bc8d9"
+    },
+    {
+      "id": "zzcaa5rw",
+      "file": "screenshot-pitchbook-40.png",
+      "tags": [
+        "Search",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "148ef8c45160f83a"
+    },
+    {
+      "id": "wpshrn4f",
+      "file": "screenshot-pitchbook-41.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "6da54c1b5c806cc6"
+    },
+    {
+      "id": "p6p9gr2y",
+      "file": "screenshot-pitchbook-42.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "bc70628c83beeb8b"
+    },
+    {
+      "id": "j3411qah",
+      "file": "screenshot-pitchbook-43.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "c27813efb3934ddb"
+    },
+    {
+      "id": "p550ej7q",
+      "file": "screenshot-pitchbook-44.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "a8bf2617cee316c1"
+    },
+    {
+      "id": "xyegs60h",
+      "file": "screenshot-pitchbook-45.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Dropdown Menu"
+      ],
+      "hash": "f33f422de914ba8e"
+    },
+    {
+      "id": "y5nnjt8m",
+      "file": "screenshot-pitchbook-46.png",
+      "tags": [
+        "Search",
+        "Accordion",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "833ee687e7d56650"
+    },
+    {
+      "id": "mr8n42q1",
+      "file": "screenshot-pitchbook-47.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "2a7da7a5aeabce47"
+    },
+    {
+      "id": "csgcqx6s",
+      "file": "screenshot-pitchbook-48.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Search Bar",
+        "Dropdown Menu"
+      ],
+      "hash": "5f3399e24bcaa016"
+    },
+    {
+      "id": "r3axftw0",
+      "file": "screenshot-pitchbook-49.png",
+      "tags": [
+        "Filter & Sort",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "da065900de26cc13"
+    },
+    {
+      "id": "dxyr5c1a",
+      "file": "screenshot-pitchbook-50.png",
+      "tags": [
+        "Filter & Sort",
+        "Accordion",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "b56e110fea7cb304"
+    },
+    {
+      "id": "ta2xmsry",
+      "file": "screenshot-pitchbook-51.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "4acb226cf8b8e658"
+    },
+    {
+      "id": "vdsdkmr7",
+      "file": "screenshot-pitchbook-52.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "2ce4673ef4bc8f59"
+    },
+    {
+      "id": "yhb317v3",
+      "file": "screenshot-pitchbook-53.png",
+      "tags": [
+        "Share",
+        "Dialog",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "25948da788bab039"
+    },
+    {
+      "id": "hqht8pq7",
+      "file": "screenshot-pitchbook-54.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "4cf4630d8adad4e6"
+    },
+    {
+      "id": "z4485daw",
+      "file": "screenshot-pitchbook-55.png",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Table",
+        "Toast"
+      ],
+      "hash": "317676a9399d07f9"
+    },
+    {
+      "id": "m2zznky2",
+      "file": "screenshot-pitchbook-56.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "2c4ad6b0140e6fa6"
+    },
+    {
+      "id": "w05naves",
+      "file": "screenshot-pitchbook-57.png",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Table",
+        "Card"
+      ],
+      "hash": "d4057ca416af7908"
+    },
+    {
+      "id": "38qj5py3",
+      "file": "screenshot-pitchbook-58.png",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "78728c543518356f"
+    },
+    {
+      "id": "3fk6kd9v",
+      "file": "screenshot-pitchbook-59.png",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "f2e2c564a5455a64"
+    },
+    {
+      "id": "wwdr3374",
+      "file": "screenshot-pitchbook-60.png",
+      "tags": [
+        "Other Content",
+        "Table",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "0e15dd45e2bffea6"
+    },
+    {
+      "id": "s9x9kzf1",
+      "file": "screenshot-pitchbook-61.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Dropdown Menu",
+        "Dialog"
+      ],
+      "hash": "a0b1a532f1a6d988"
+    },
+    {
+      "id": "ysbqck6g",
+      "file": "screenshot-pitchbook-62.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "00c4d4cd359cc08b"
+    },
+    {
+      "id": "8bt8f105",
+      "file": "screenshot-pitchbook-63.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog",
+        "Progress Indicator"
+      ],
+      "hash": "9071c58206c77149"
+    },
+    {
+      "id": "821t3c5q",
+      "file": "screenshot-pitchbook-64.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "057e165ea3171dac"
+    },
+    {
+      "id": "jzx2wfws",
+      "file": "screenshot-pitchbook-65.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "92df424e24a9ced2"
+    },
+    {
+      "id": "rd1we1v8",
+      "file": "screenshot-pitchbook-66.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "92d1ef340ffff36f"
+    },
+    {
+      "id": "08vhpvay",
+      "file": "screenshot-pitchbook-67.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9931b539bef3af04"
+    },
+    {
+      "id": "ba0qytgw",
+      "file": "screenshot-pitchbook-68.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "23d4fbb2677afd5f"
+    },
+    {
+      "id": "hs96wbh0",
+      "file": "screenshot-pitchbook-69.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "b8bd75967b2198ef"
+    },
+    {
+      "id": "9h2czevn",
+      "file": "screenshot-pitchbook-70.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "dc294a105bbcfc77"
+    },
+    {
+      "id": "kgdea96e",
+      "file": "screenshot-pitchbook-71.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "12de167cb08975f0"
+    },
+    {
+      "id": "yv7hdnnv",
+      "file": "screenshot-pitchbook-72.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "6b9695926b8ea0b9"
+    },
+    {
+      "id": "whj9xe1w",
+      "file": "screenshot-pitchbook-73.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "174a0d74413cc910"
+    },
+    {
+      "id": "mbcrc2cg",
+      "file": "screenshot-pitchbook-74.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "0be81cbbe2fbdbe1"
+    },
+    {
+      "id": "k1x1tpab",
+      "file": "screenshot-pitchbook-75.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "8c8c9c71486f2fa9"
+    },
+    {
+      "id": "y35jh29v",
+      "file": "screenshot-pitchbook-76.png",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "fd4b4f48fb0af399"
+    },
+    {
+      "id": "7fw4fyh2",
+      "file": "screenshot-pitchbook-77.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "dba863596bb4983a"
+    },
+    {
+      "id": "a7cdbpex",
+      "file": "screenshot-pitchbook-78.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "3d5276680a97e238"
+    },
+    {
+      "id": "ynrdkn11",
+      "file": "screenshot-pitchbook-79.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "3a3a970882a7b8ec"
+    },
+    {
+      "id": "2f44z2qe",
+      "file": "screenshot-pitchbook-80.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "51601ebb8bfcdc45"
+    },
+    {
+      "id": "563dtd18",
+      "file": "screenshot-pitchbook-81.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "d82cf876c3c5bd35"
+    },
+    {
+      "id": "9a2jzrzb",
+      "file": "screenshot-pitchbook-82.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Dropdown Menu",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "2e1808206e91d3cb"
+    },
+    {
+      "id": "db5qwtmt",
+      "file": "screenshot-pitchbook-83.png",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Table",
+        "Dropdown Menu"
+      ],
+      "hash": "908b1807adc6c4a5"
+    },
+    {
+      "id": "d3wq5nkc",
+      "file": "screenshot-pitchbook-84.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "593d6b40e8fe6ada"
+    },
+    {
+      "id": "8cp9sw7f",
+      "file": "screenshot-pitchbook-85.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "40b97bc9728eff66"
+    },
+    {
+      "id": "wr1xjq6v",
+      "file": "screenshot-pitchbook-86.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Pagination",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "2f5cba638da6fc08"
+    },
+    {
+      "id": "ax8akm6d",
+      "file": "screenshot-pitchbook-87.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Search Bar",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "28bee242a1927e4a"
+    },
+    {
+      "id": "hmv1xhd5",
+      "file": "screenshot-pitchbook-88.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Search Bar"
+      ],
+      "hash": "9be0750b414c226e"
+    },
+    {
+      "id": "kb8yq1kg",
+      "file": "screenshot-pitchbook-89.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Checkbox",
+        "Date Picker"
+      ],
+      "hash": "125144db7db1e6b9"
+    },
+    {
+      "id": "g60arfc3",
+      "file": "screenshot-pitchbook-90.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Search Bar"
+      ],
+      "hash": "caab3f3b32b25ca9"
+    },
+    {
+      "id": "cs5mbnr5",
+      "file": "screenshot-pitchbook-91.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "bf22b31b661e97a8"
+    },
+    {
+      "id": "fty5p622",
+      "file": "screenshot-pitchbook-92.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Pagination",
+        "Segmented Control"
+      ],
+      "hash": "ba2c22766d446abb"
+    },
+    {
+      "id": "mbc658mq",
+      "file": "screenshot-pitchbook-93.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "68c2138b2309be3f"
+    },
+    {
+      "id": "3swy4rtv",
+      "file": "screenshot-pitchbook-94.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "46cd2c31c1686ef3"
+    },
+    {
+      "id": "s95xbdk1",
+      "file": "screenshot-pitchbook-95.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0f491efab6baf8c7"
+    }
+  ]
+}

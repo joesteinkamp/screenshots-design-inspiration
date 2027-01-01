@@ -1,0 +1,65 @@
+{
+  "name": "New York Times",
+  "category": "News & Reading",
+  "styles": [
+    "Editorial",
+    "Text-led",
+    "Information-dense"
+  ],
+  "tags": [
+    "Editorial Grid"
+  ],
+  "screenshots": [
+    {
+      "id": "97h0z40w",
+      "file": "screenshot-www.nytimes.com-2020.04.07-13_53_13.png",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "f57817653e4f72c1"
+    },
+    {
+      "id": "5xa7qyj5",
+      "file": "screenshot-www.nytimes.com-2020.04.07-13_53_41.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "c54f9e20bc69855c"
+    },
+    {
+      "id": "1ae8bcqm",
+      "file": "screenshot-www.nytimes.com-2020.04.07-13_53_54.png",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "4aa403092b6f6335"
+    },
+    {
+      "id": "khc1mwrh",
+      "file": "screenshot-www.nytimes.com-2020.04.07-13_54_17.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "2d4963543e7c547e"
+    }
+  ]
+}

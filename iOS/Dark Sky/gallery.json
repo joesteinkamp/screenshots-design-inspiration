@@ -1,0 +1,81 @@
+{
+  "name": "Dark Sky",
+  "category": "Utilities & System",
+  "styles": [
+    "Dark Mode",
+    "Information-dense"
+  ],
+  "tags": [
+    "Data Visualization",
+    "Map View",
+    "Tab Bar Navigation",
+    "Weather Icons",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "tsnf1hr5",
+      "file": "IMG_4232.PNG.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "e8f32d5007cf9eb5"
+    },
+    {
+      "id": "1dg12w4q",
+      "file": "IMG_4233.PNG.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "bbb3661890d8b1ef"
+    },
+    {
+      "id": "3tejdv6c",
+      "file": "IMG_4234.PNG.png",
+      "tags": [
+        "Home",
+        "Map Pin",
+        "Text Field",
+        "Slider",
+        "Button"
+      ],
+      "hash": "b9dea106cb7ed2ba"
+    },
+    {
+      "id": "hjr6g78q",
+      "file": "IMG_4235.PNG.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Divider",
+        "Top Navigation Bar",
+        "Tab",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9d939f1c6f1c6cf3"
+    },
+    {
+      "id": "n49745tq",
+      "file": "IMG_4236.PNG.png",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "f6786515ef188a6f"
+    }
+  ]
+}

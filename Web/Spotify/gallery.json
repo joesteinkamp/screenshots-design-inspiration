@@ -1,0 +1,297 @@
+{
+  "name": "Spotify",
+  "category": "Entertainment",
+  "styles": [
+    "Dark Mode",
+    "Gradients"
+  ],
+  "tags": [
+    "Music",
+    "Media Player",
+    "Desktop App",
+    "Playlist"
+  ],
+  "screenshots": [
+    {
+      "id": "x0b32yj0",
+      "file": "Screen Shot 2021-03-10 at 9.36.49 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e5af456bd397a996"
+    },
+    {
+      "id": "xv8cqrf4",
+      "file": "Screen Shot 2021-03-10 at 9.37.17 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c97f33f01f16d347"
+    },
+    {
+      "id": "0s8e5n7e",
+      "file": "Screen Shot 2021-03-10 at 9.37.22 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "34e077f29278524e"
+    },
+    {
+      "id": "5xcs5rr1",
+      "file": "Screen Shot 2021-03-10 at 9.37.28 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f7af5db259a01ec4"
+    },
+    {
+      "id": "679t9ynm",
+      "file": "Screen Shot 2021-03-10 at 9.37.35 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "05956eea0eb30266"
+    },
+    {
+      "id": "q3qy6fgt",
+      "file": "Screen Shot 2021-03-10 at 9.38.04 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Card",
+        "Tile",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0409522b893306e2"
+    },
+    {
+      "id": "2mgg91pr",
+      "file": "Screen Shot 2021-03-10 at 9.38.11 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "49a7d9bef95b520f"
+    },
+    {
+      "id": "jexjzzsv",
+      "file": "Screen Shot 2021-03-10 at 9.38.31 PM.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "f91d289657bebb20"
+    },
+    {
+      "id": "dxbkt12s",
+      "file": "Screen Shot 2021-03-10 at 9.38.39 PM.png",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card",
+        "Slider"
+      ],
+      "hash": "c4918f0313597fac"
+    },
+    {
+      "id": "0wtz9yp0",
+      "file": "Screen Shot 2021-03-10 at 9.38.54 PM.png",
+      "tags": [
+        "Song & Podcast Detail",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9663cb4bc3f81199"
+    },
+    {
+      "id": "y4gg7a8m",
+      "file": "Screen Shot 2021-03-10 at 9.39.01 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Grid List",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "cc29059f5001ca92"
+    },
+    {
+      "id": "f4c58z86",
+      "file": "Screen Shot 2021-03-10 at 9.39.45 PM.png",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "0f3fa1aaa5848b75"
+    },
+    {
+      "id": "vq4rv13y",
+      "file": "Screen Shot 2021-03-10 at 9.40.52 PM.png",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "2f5df394c167fb0f"
+    },
+    {
+      "id": "fyp8zw7r",
+      "file": "Screen Shot 2021-03-10 at 9.41.15 PM.png",
+      "tags": [
+        "Song & Podcast Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "469fbe15495055de"
+    },
+    {
+      "id": "c44s3d29",
+      "file": "Screen Shot 2021-03-10 at 9.41.36 PM.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e80024ffd37b2c3d"
+    },
+    {
+      "id": "zt0qn4dt",
+      "file": "Screen Shot 2021-03-10 at 9.41.44 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "1e102237e2bd7a57"
+    },
+    {
+      "id": "s6ns1wss",
+      "file": "Screen Shot 2021-03-10 at 9.41.59 PM.png",
+      "tags": [
+        "Home",
+        "Playlists",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "63e2db7ddc5658bb"
+    },
+    {
+      "id": "47cd38k7",
+      "file": "Screen Shot 2021-03-10 at 9.42.04 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Badge",
+        "Button",
+        "Search Bar",
+        "Avatar"
+      ],
+      "hash": "15e4f3b8086bb332"
+    },
+    {
+      "id": "m7vd6xzv",
+      "file": "Screen Shot 2021-03-10 at 9.42.08 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "93d5e29e4f3eff8d"
+    },
+    {
+      "id": "s18ta3h6",
+      "file": "Screen Shot 2021-03-10 at 9.42.10 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "29f1a74057c14d90"
+    }
+  ]
+}

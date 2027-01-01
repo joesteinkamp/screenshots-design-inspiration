@@ -1,0 +1,118 @@
+{
+  "name": "Pipedrive",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Information-dense",
+    "Clean"
+  ],
+  "tags": [
+    "Dashboard",
+    "CRM",
+    "Kanban",
+    "Enterprise"
+  ],
+  "screenshots": [
+    {
+      "id": "2kvxj4h3",
+      "file": "Screen Shot 2019-08-08 at 10.30.53 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "9c7823dd3f2bb47c"
+    },
+    {
+      "id": "277wzd4a",
+      "file": "Screen Shot 2019-08-08 at 10.31.07 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "8445eafff9ca8709"
+    },
+    {
+      "id": "c95k43vf",
+      "file": "Screen Shot 2019-08-08 at 10.31.27 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "acb1d4e77143ab7e"
+    },
+    {
+      "id": "zk961jad",
+      "file": "Screen Shot 2019-08-08 at 10.31.33 PM.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7fab6eadd7682dee"
+    },
+    {
+      "id": "c1axnn9c",
+      "file": "Screen Shot 2019-08-08 at 10.31.40 PM.png",
+      "tags": [
+        "Emails & Messages",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c76dc1d855dc5d2e"
+    },
+    {
+      "id": "yss17ja9",
+      "file": "Screen Shot 2019-08-08 at 10.31.46 PM.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Editable Text",
+        "File Upload"
+      ],
+      "hash": "a3fa30f6d4e1cfc9"
+    },
+    {
+      "id": "drzwtasm",
+      "file": "Screen Shot 2019-08-08 at 10.32.10 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "73a08fddc2153687"
+    },
+    {
+      "id": "ay2p4zjc",
+      "file": "Screen Shot 2019-08-08 at 10.32.16 PM.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "97fe440d634e679a"
+    }
+  ]
+}

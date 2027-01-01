@@ -1,0 +1,561 @@
+{
+  "name": "HubSpot",
+  "category": "Marketing & CRM",
+  "styles": [],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "tc3qn8pj",
+      "file": "5c097e796e75a00cc6464d16_Hubspot - Step 1-p-1080.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "241faf84b4cabc60"
+    },
+    {
+      "id": "dxdbd4j6",
+      "file": "5c097e7c368c3382b59e3a3a_Hubspot - Step 2-p-1080.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Progress Indicator"
+      ],
+      "hash": "c4de055125571a59"
+    },
+    {
+      "id": "wax6zcsc",
+      "file": "5c097e7e179c1c04120fe5a2_Hubspot - Step 3-p-1080.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7713fed59dd3551a"
+    },
+    {
+      "id": "92qez0xx",
+      "file": "5c097e81e4eab1b5f3aa2ffa_Hubspot - Step 4-p-1080.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "eaf56a7a7542dcfe"
+    },
+    {
+      "id": "e56e7g9e",
+      "file": "5c097e8419c6a5a4a8bc2c68_Hubspot - Step 5-p-1080.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "2b39042afde2fbb6"
+    },
+    {
+      "id": "qk2g65ns",
+      "file": "5c097e886e75a0c60a464d1a_Hubspot - Step 6-p-1080.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "c5cd401d8e90706d"
+    },
+    {
+      "id": "a0we41jk",
+      "file": "5c097e8c19c6a55c9dbc2c6b_Hubspot - Step 7.png",
+      "tags": [
+        "Pricing",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button",
+        "Table",
+        "Accordion"
+      ],
+      "hash": "fb6bd7364c56ef65"
+    },
+    {
+      "id": "y8pf3hdy",
+      "file": "5c097e902862ddeff645d174_Hubspot - Step 8.png",
+      "tags": [
+        "Pricing",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Table",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "53fa32c22b9bf87e"
+    },
+    {
+      "id": "6xbaxr14",
+      "file": "screencapture-app-hubspot-pages-2124186-manage-site-domain-all-listing-all-2019-04-25-11_45_52.png",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "e5b562c81e973b9d"
+    },
+    {
+      "id": "4af1a7mk",
+      "file": "screencapture-app-hubspot-pages-2124186-manage-site-domain-all-listing-all-2019-04-25-11_46_12.png",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7774bc546b932d09"
+    },
+    {
+      "id": "mn373vpa",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_49_40.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Card",
+        "Progress Indicator",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "97a379f0642f82fa"
+    },
+    {
+      "id": "89wnzjfy",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_49_57.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5a01752ce48ff261"
+    },
+    {
+      "id": "pgr52xwh",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_50_06.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "2185961c2c90ddd7"
+    },
+    {
+      "id": "z02346vp",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_50_22.png",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Card",
+        "Progress Indicator",
+        "Icon",
+        "Button"
+      ],
+      "hash": "d441f340f19e8354"
+    },
+    {
+      "id": "ghp2t8c3",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_50_33.png",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Card",
+        "Tile",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "f25e17bff57067e6"
+    },
+    {
+      "id": "5eh947b6",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_50_55.png",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fd38f3c0b2777a79"
+    },
+    {
+      "id": "xk87gyfs",
+      "file": "screenshot-app.hubspot.com-2020.04.03-11_50_08.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "776b4a09c65305a1"
+    },
+    {
+      "id": "hsefcktc",
+      "file": "screenshot-app.hubspot.com-2020.04.03-11_50_42.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Divider",
+        "Card"
+      ],
+      "hash": "99c8e469da093913"
+    },
+    {
+      "id": "tpmsxfna",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_03_35.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "63e355b42a27f102"
+    },
+    {
+      "id": "9910r778",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_06_04.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "ade3f48760273922"
+    },
+    {
+      "id": "vrjmq495",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_07_06.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "2cddcaaab3346a78"
+    },
+    {
+      "id": "ak0n7a02",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_08_17.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Badge"
+      ],
+      "hash": "25262f8eefa950c7"
+    },
+    {
+      "id": "t73v1ber",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_08_43.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "8254a1af026305ef"
+    },
+    {
+      "id": "1ehxh64d",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_15_01.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "9a7a16d0924d7cea"
+    },
+    {
+      "id": "srxa244k",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_19_14.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "370461ddd38dcb6a"
+    },
+    {
+      "id": "agk6kae9",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_22_34.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "6ead88b0a164bac9"
+    },
+    {
+      "id": "f34q6zx6",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_24_24.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9a380e056a72c18b"
+    },
+    {
+      "id": "ek69n190",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_44_31.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "cd4dcf1f669cb993"
+    },
+    {
+      "id": "ky3dbkt5",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_44_49.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "39f6fdfcc589a4ab"
+    },
+    {
+      "id": "jvvvh8k4",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_45_14.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "885a6ec42a66a099"
+    },
+    {
+      "id": "3r3d08mh",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_45_29.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Date Picker",
+        "Slider",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Checkbox"
+      ],
+      "hash": "b0e57863fb12f4e0"
+    },
+    {
+      "id": "8s9rj1ce",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_45_40.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "6a61cd251bc9aef4"
+    },
+    {
+      "id": "sp1e6qk9",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_46_15.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Slider"
+      ],
+      "hash": "fca029b8df07bb51"
+    },
+    {
+      "id": "6k5brgv5",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_46_27.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "fe34bb4b252ad423"
+    },
+    {
+      "id": "tvz211cz",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_46_40.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "fb5abf3d84626bf1"
+    },
+    {
+      "id": "jby16j36",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_47_07.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "cfb7486ac2c9935e"
+    },
+    {
+      "id": "m4j95pje",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_49_45.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Date Picker",
+        "Text Field"
+      ],
+      "hash": "0f4bec231c97e8ca"
+    },
+    {
+      "id": "tt56vsqh",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_49_54.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Page Control",
+        "Text Field"
+      ],
+      "hash": "2e13c9ab8b901e08"
+    },
+    {
+      "id": "gfwp1mch",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_50_04.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Banner",
+        "Progress Indicator"
+      ],
+      "hash": "cb81ad7674bbf84b"
+    },
+    {
+      "id": "p7862n7n",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_50_25.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Progress Indicator",
+        "Toast"
+      ],
+      "hash": "b6702ade647cf518"
+    },
+    {
+      "id": "gbmq256r",
+      "file": "screenshot-meetings.hubspot.com-2020.04.11-21_51_03.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Dropdown Menu",
+        "Slider",
+        "Text Field"
+      ],
+      "hash": "a9c3cd86fed07e42"
+    },
+    {
+      "id": "dapq0ag6",
+      "file": "screenshot-meetings.hubspot.com-2020.04.11-21_51_22.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "031bfed2f91b62eb"
+    },
+    {
+      "id": "py2e523r",
+      "file": "screenshot-meetings.hubspot.com-2020.04.11-21_51_35.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "629794215c8da772"
+    }
+  ]
+}

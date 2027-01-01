@@ -1,0 +1,294 @@
+{
+  "name": "FinViz",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Retro"
+  ],
+  "tags": [
+    "Table View",
+    "Finance",
+    "Charts",
+    "Heatmaps"
+  ],
+  "screenshots": [
+    {
+      "id": "hevher13",
+      "file": "Screenshot 2024-04-10 at 11.01.29 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "273e3fdc4060fb56"
+    },
+    {
+      "id": "stnt2ag1",
+      "file": "Screenshot 2024-04-10 at 11.01.55 AM.png",
+      "tags": [
+        "Search",
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "8d01879c54f95d65"
+    },
+    {
+      "id": "nqvbr143",
+      "file": "Screenshot 2024-04-10 at 11.02.03 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "e11bae3d69c5eb89"
+    },
+    {
+      "id": "kbgn9h35",
+      "file": "Screenshot 2024-04-10 at 11.02.27 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "4f8722b78c2bb872"
+    },
+    {
+      "id": "y9wyqr7d",
+      "file": "Screenshot 2024-04-10 at 11.02.49 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "19f148c9c8cecd94"
+    },
+    {
+      "id": "wqfv3wkc",
+      "file": "Screenshot 2024-04-10 at 11.03.42 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "1efa97f3ced442ae"
+    },
+    {
+      "id": "wres0g47",
+      "file": "Screenshot 2024-04-10 at 11.04.02 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "1455f4ba905065ee"
+    },
+    {
+      "id": "697hf2aw",
+      "file": "Screenshot 2024-04-10 at 11.04.18 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "42dd236f5fdb34ca"
+    },
+    {
+      "id": "yskck9ec",
+      "file": "Screenshot 2024-04-10 at 11.04.28 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "b04cf1a8725aad20"
+    },
+    {
+      "id": "xrqat5we",
+      "file": "Screenshot 2024-04-10 at 11.04.42 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "868d459f8b3e4b45"
+    },
+    {
+      "id": "k5tbz170",
+      "file": "Screenshot 2024-04-10 at 11.04.50 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "81d7c1eaf799f477"
+    },
+    {
+      "id": "a6jbe1wz",
+      "file": "Screenshot 2024-04-10 at 11.04.58 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "d561f973018f2ed2"
+    },
+    {
+      "id": "8jde1mzk",
+      "file": "Screenshot 2024-04-10 at 11.05.07 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "2cbcead1e8de2fe8"
+    },
+    {
+      "id": "b102beaf",
+      "file": "Screenshot 2024-04-10 at 11.05.19 AM.png",
+      "tags": [
+        "Charts",
+        "Accordion",
+        "Card",
+        "Grid List",
+        "Progress Indicator",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "fc324036e34befec"
+    },
+    {
+      "id": "22rnmpq9",
+      "file": "Screenshot 2024-04-10 at 11.05.28 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "f1248876064284d8"
+    },
+    {
+      "id": "fzajzzgv",
+      "file": "Screenshot 2024-04-10 at 11.05.37 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d042d27ee0a0048a"
+    },
+    {
+      "id": "azx6h56g",
+      "file": "Screenshot 2024-04-10 at 11.05.46 AM.png",
+      "tags": [
+        "Charts",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "dc9da29565dea5d7"
+    },
+    {
+      "id": "v3dz12t1",
+      "file": "Screenshot 2024-04-10 at 11.06.01 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "aa4ccfbb7f6b88dc"
+    },
+    {
+      "id": "ndhstrx6",
+      "file": "Screenshot 2024-04-10 at 11.06.12 AM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "9819bddd90509996"
+    },
+    {
+      "id": "jhgfy2c0",
+      "file": "Screenshot 2024-04-10 at 11.06.24 AM.png",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile",
+        "Table"
+      ],
+      "hash": "f4df6f3c14bf9e1d"
+    }
+  ]
+}

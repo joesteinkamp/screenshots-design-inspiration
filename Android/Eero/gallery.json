@@ -1,0 +1,121 @@
+{
+  "name": "Eero",
+  "category": "Utilities & System",
+  "styles": [
+    "Blue Accents"
+  ],
+  "tags": [
+    "Status-first Dashboard",
+    "Stat Cards",
+    "Collapsible Sections",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "38j6xgp5",
+      "file": "Screenshot_20260730-193615.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "0eec42258632d171"
+    },
+    {
+      "id": "ayyydk13",
+      "file": "Screenshot_20260730-193645.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Chip",
+        "Divider",
+        "Page Control"
+      ],
+      "hash": "a604fdd396b85468"
+    },
+    {
+      "id": "y4ybesyv",
+      "file": "Screenshot_20260730-193656.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Status Dot"
+      ],
+      "hash": "a0fdc4927849ff22"
+    },
+    {
+      "id": "mbzkxj3t",
+      "file": "Screenshot_20260730-193703.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Progress Indicator",
+        "Table",
+        "Table of Contents",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "ea1ab6d4f7e90f5d"
+    },
+    {
+      "id": "bgeqh0es",
+      "file": "Screenshot_20260730-193705.png",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Slider",
+        "Progress Indicator",
+        "Card",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "5d87bdb7abe03c68"
+    },
+    {
+      "id": "7kqwjkh3",
+      "file": "Screenshot_20260730-193718.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Page Control",
+        "Drawer",
+        "Top Navigation Bar"
+      ],
+      "hash": "8d1de7fe7c6979da"
+    },
+    {
+      "id": "sb15ybpv",
+      "file": "Screenshot_20260730-193725.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Drawer",
+        "Dialog"
+      ],
+      "hash": "c26a8463d2b7519a"
+    },
+    {
+      "id": "cd0t4wbm",
+      "file": "Screenshot_20260803-072352.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Drawer",
+        "Progress Indicator"
+      ],
+      "form_factor": "foldable",
+      "hash": "971732d3d2b538e4"
+    }
+  ]
+}

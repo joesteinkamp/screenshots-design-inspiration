@@ -1,0 +1,346 @@
+{
+  "name": "Gemini",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Material Design",
+    "Gradients"
+  ],
+  "tags": [
+    "AI Assistant",
+    "Conversational Empty State",
+    "Toggle Settings",
+    "Voice Input"
+  ],
+  "screenshots": [
+    {
+      "id": "ngsvvysk",
+      "file": "Screenshot_20260730-194739.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "16865d558bbaa608"
+    },
+    {
+      "id": "7a35p1qe",
+      "file": "Screenshot_20260730-194751.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "41a0cb8f9854254b"
+    },
+    {
+      "id": "4ve6w4jf",
+      "file": "Screenshot_20260730-194811.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "27c9ccb4be2330ca"
+    },
+    {
+      "id": "2x3nad9f",
+      "file": "Screenshot_20260730-194815.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Avatar",
+        "Checkbox"
+      ],
+      "hash": "59a63e1fb1a3b46e"
+    },
+    {
+      "id": "g2h984sk",
+      "file": "Screenshot_20260730-194821.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "7614b44665a29d7e"
+    },
+    {
+      "id": "3ar9bf5g",
+      "file": "Screenshot_20260730-194922.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "b061312bbd47d185"
+    },
+    {
+      "id": "h2g5k6et",
+      "file": "Screenshot_20260730-194945.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Page Control",
+        "Drawer",
+        "Progress Indicator"
+      ],
+      "hash": "60713d54b3ca65e0"
+    },
+    {
+      "id": "pm4ztkjr",
+      "file": "Screenshot_20260730-195001.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3eadd3ec188c4706"
+    },
+    {
+      "id": "36px3ftt",
+      "file": "Screenshot_20260730-195008.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "bd02e71a90c25251"
+    },
+    {
+      "id": "xj2nvmyk",
+      "file": "Screenshot_20260730-195017.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7e09e4282fc74b60"
+    },
+    {
+      "id": "tnj6akfv",
+      "file": "Screenshot_20260730-195030.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "c9b1e973dc5cf2db"
+    },
+    {
+      "id": "26nkeysv",
+      "file": "Screenshot_20260730-195039.png",
+      "tags": [
+        "Loading",
+        "Progress Indicator",
+        "Skeleton",
+        "Button"
+      ],
+      "hash": "03cd32c97ef4b5f2"
+    },
+    {
+      "id": "qq8gttq0",
+      "file": "Screenshot_20260730-195201.png",
+      "tags": [
+        "Loading",
+        "Button",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "afb72085c2dccdc7"
+    },
+    {
+      "id": "z8x8j592",
+      "file": "Screenshot_20260730-195215.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "77b3cc637af7c864"
+    },
+    {
+      "id": "jd63jdf4",
+      "file": "Screenshot_20260730-195220.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "113f43cf5a273536"
+    },
+    {
+      "id": "9bqeng00",
+      "file": "Screenshot_20260730-195226.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "788e45322dcd04cb"
+    },
+    {
+      "id": "76r0c68f",
+      "file": "Screenshot_20260730-195237.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4424377f8136c99d"
+    },
+    {
+      "id": "qgmpvm0s",
+      "file": "Screenshot_20260730-195247.png",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4a1dfcf1782dc4e1"
+    },
+    {
+      "id": "a9bk97c7",
+      "file": "Screenshot_20260730-195303.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Tile",
+        "Card",
+        "Grid List",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "6a4d2aea2b50fd2b"
+    },
+    {
+      "id": "hg4db43m",
+      "file": "Screenshot_20260730-195314.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "0c823b54c3c8ed11"
+    },
+    {
+      "id": "xes0fe27",
+      "file": "Screenshot_20260730-195331.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ec09bd613531b438"
+    },
+    {
+      "id": "w00sezze",
+      "file": "Screenshot_20260730-195347.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Keyboard Key"
+      ],
+      "hash": "a6b6d2d2e892dfbc"
+    },
+    {
+      "id": "6nyk3s2r",
+      "file": "Screenshot_20260730-195400.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "cb1ec5854ec1fa1c"
+    },
+    {
+      "id": "vesnqqdh",
+      "file": "Screenshot_20260730-195415.png",
+      "tags": [
+        "Home",
+        "Button",
+        "File Upload",
+        "Drawer"
+      ],
+      "hash": "06095d47ab305702"
+    },
+    {
+      "id": "bsjs6svy",
+      "file": "Screenshot_20260730-195437.png",
+      "tags": [
+        "Home",
+        "Button",
+        "File Upload",
+        "Page Control",
+        "Progress Indicator",
+        "Drawer",
+        "Tab"
+      ],
+      "hash": "c6814787eda50ea1"
+    },
+    {
+      "id": "qgn0yr2a",
+      "file": "Screenshot_20260730-195459.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4a717484b7b9e3e0"
+    },
+    {
+      "id": "dtvxesks",
+      "file": "Screenshot_20260730-195620.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Drawer",
+        "Icon",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "06200362163cbda7"
+    },
+    {
+      "id": "cmyw7epd",
+      "file": "Screenshot_20260730-195625.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "e9190b2d130e759e"
+    },
+    {
+      "id": "yqxxvspz",
+      "file": "Screenshot_20260730-195629.png",
+      "tags": [
+        "Account Setup",
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Switch",
+        "Page Control",
+        "Drawer",
+        "Tab"
+      ],
+      "hash": "e9fbf9246910dcb2"
+    }
+  ]
+}

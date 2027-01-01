@@ -1,0 +1,304 @@
+{
+  "name": "Tastemade",
+  "category": "Food & Dining",
+  "styles": [
+    "Image-heavy",
+    "Colorful",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Full-bleed Thumbnails"
+  ],
+  "screenshots": [
+    {
+      "id": "hsr5chb2",
+      "file": "20180911_123308000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "3ac8c83dbfb88852"
+    },
+    {
+      "id": "dq03wrvk",
+      "file": "20180911_123315000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "05a52a12b2f72639"
+    },
+    {
+      "id": "hvhq3sgx",
+      "file": "20180911_123324000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Card",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "33dcedd6a7ba2307"
+    },
+    {
+      "id": "mcxqqjxm",
+      "file": "20180911_123334000_iOS.png",
+      "tags": [
+        "Video Player",
+        "Button",
+        "Text Field",
+        "Card",
+        "Toast"
+      ],
+      "hash": "3e740764450f1bd3"
+    },
+    {
+      "id": "1jbd5kpp",
+      "file": "20180911_123348000_iOS.png",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Tile"
+      ],
+      "hash": "92edc824cf126d92"
+    },
+    {
+      "id": "kzp21g05",
+      "file": "20180911_123358000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b7b1f001a5b6571a"
+    },
+    {
+      "id": "xzyptk10",
+      "file": "20180911_123420000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Avatar",
+        "Badge",
+        "Button"
+      ],
+      "hash": "fc90a0efa270ddc9"
+    },
+    {
+      "id": "6m0m8rdq",
+      "file": "20180911_123430000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "89d0690d8d90a14a"
+    },
+    {
+      "id": "rbgz2mh3",
+      "file": "20180911_123437000_iOS.png",
+      "tags": [
+        "Shop & Storefront",
+        "Card",
+        "Text Field",
+        "Button",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "28206bad82599cb9"
+    },
+    {
+      "id": "fe5n42f2",
+      "file": "20180911_123440000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "c53abdd0e66e1eca"
+    },
+    {
+      "id": "cwvqcrcw",
+      "file": "20180911_123447000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "cc50ee5a9942f184"
+    },
+    {
+      "id": "yxc9c2jp",
+      "file": "20180911_123453000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "eba9b4419e86357b"
+    },
+    {
+      "id": "rpah5fzc",
+      "file": "20180911_123559000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "cc1ecfec87a6eb4c"
+    },
+    {
+      "id": "vfqenz0j",
+      "file": "20180911_123603000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "f2fe61260e03b376"
+    },
+    {
+      "id": "a3321t94",
+      "file": "20180911_123608000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6debcf576622b204"
+    },
+    {
+      "id": "e7vb161n",
+      "file": "20180911_123623000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "779c7967be40693c"
+    },
+    {
+      "id": "w1ec7kfz",
+      "file": "20180911_123629000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Icon"
+      ],
+      "hash": "0062971fe339a2aa"
+    },
+    {
+      "id": "987g68bn",
+      "file": "20180911_123636000_iOS.png",
+      "tags": [
+        "Recipe Detail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "9678c479b6880823"
+    },
+    {
+      "id": "nrefdc7a",
+      "file": "20180911_123643000_iOS.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "978a9f82e6ee414e"
+    },
+    {
+      "id": "83dtrkxe",
+      "file": "20180911_123726000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "265b677f7dfc3fcc"
+    },
+    {
+      "id": "xqxyqxwh",
+      "file": "20180911_123742000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "e9f47975d171ad21"
+    },
+    {
+      "id": "vn97k8rn",
+      "file": "20180911_123751000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "d436a556463dcffd"
+    },
+    {
+      "id": "nq7q8kt3",
+      "file": "20180911_123754000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "5b74c4d0d890c100"
+    }
+  ]
+}

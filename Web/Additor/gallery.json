@@ -1,0 +1,367 @@
+{
+  "name": "Additor",
+  "category": "Notes & Documents",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Collaborative Workspace",
+    "Multi-pane Layout",
+    "Minimalist Sidebar",
+    "Interactive Media Player"
+  ],
+  "screenshots": [
+    {
+      "id": "60v3ypsx",
+      "file": "Screen Shot 2019-11-03 at 8.49.18 PM.png",
+      "tags": [
+        "Video Player",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Hero Image",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7f60534af332f23f"
+    },
+    {
+      "id": "e9mz6e4f",
+      "file": "Screen Shot 2019-11-03 at 8.49.31 PM.png",
+      "tags": [
+        "Video Player",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "a8fd686048ab0760"
+    },
+    {
+      "id": "4bpcer0e",
+      "file": "Screen Shot 2019-11-03 at 8.49.52 PM.png",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Button",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "565cd6484772454f"
+    },
+    {
+      "id": "6yg345ds",
+      "file": "Screen Shot 2019-11-03 at 8.50.04 PM.png",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Button",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "abd06325a1b5725f"
+    },
+    {
+      "id": "9cvqxyab",
+      "file": "Screen Shot 2019-11-03 at 8.50.15 PM.png",
+      "tags": [
+        "Video Player",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Button",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "6c87a71bb697e697"
+    },
+    {
+      "id": "35nva510",
+      "file": "Screen Shot 2019-11-03 at 8.50.35 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "33c83727ac1abe41"
+    },
+    {
+      "id": "dpsv4h01",
+      "file": "Screen Shot 2019-11-03 at 8.50.54 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Avatar"
+      ],
+      "hash": "d1a976082693d837"
+    },
+    {
+      "id": "avyvmew3",
+      "file": "Screen Shot 2019-11-03 at 8.51.29 PM.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7fafac4c75e48582"
+    },
+    {
+      "id": "2g85cwgc",
+      "file": "Screen Shot 2019-11-03 at 8.51.53 PM.png",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3f629a4cb96f10a7"
+    },
+    {
+      "id": "0888kq8r",
+      "file": "Screen Shot 2019-11-03 at 8.52.04 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "889bac7eeda3285d"
+    },
+    {
+      "id": "1033spgf",
+      "file": "Screen Shot 2019-11-03 at 8.52.15 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3595a6668071a891"
+    },
+    {
+      "id": "48ywhaqg",
+      "file": "Screen Shot 2019-11-03 at 8.52.59 PM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e4eb894b053f340d"
+    },
+    {
+      "id": "hxgyyw1w",
+      "file": "Screen Shot 2019-11-03 at 8.53.31 PM.png",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "290efea7c56bf528"
+    },
+    {
+      "id": "9cyt6pq1",
+      "file": "Screen Shot 2019-11-03 at 8.56.35 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Tab",
+        "Side Navigation",
+        "Badge"
+      ],
+      "hash": "87b3bf081b903920"
+    },
+    {
+      "id": "q25ynede",
+      "file": "Screen Shot 2019-11-03 at 8.57.37 PM.png",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "75f2db1b89e89530"
+    },
+    {
+      "id": "k028p6ej",
+      "file": "Screen Shot 2019-11-03 at 8.59.08 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e443ea0bcf54c9c8"
+    },
+    {
+      "id": "mgwahdgk",
+      "file": "Screen Shot 2019-11-03 at 8.59.21 PM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Link",
+        "Divider"
+      ],
+      "hash": "c54a957839d38bec"
+    },
+    {
+      "id": "0ngnks8w",
+      "file": "Screen Shot 2019-11-03 at 8.59.43 PM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "c91a1e6c2b486298"
+    },
+    {
+      "id": "x8dn3dnh",
+      "file": "Screen Shot 2019-11-03 at 9.00.41 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "7856d95092bdd0c2"
+    },
+    {
+      "id": "f6vxc4yq",
+      "file": "screencapture-app-additor-io-check-in-start-with-workspaces-2019-11-03-20_46_29.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "a35ffed82d1d4a33"
+    },
+    {
+      "id": "145ew0ej",
+      "file": "screencapture-jsteinka-additor-io-2019-11-03-20_46_43.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "2724aaf04d685347"
+    },
+    {
+      "id": "mfn8y2yv",
+      "file": "screencapture-jsteinka-additor-io-channel-QKjD7IQE-2019-11-03-20_47_39.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Side Navigation",
+        "Avatar",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ab9834d5e1ba7154"
+    },
+    {
+      "id": "gxpgw79f",
+      "file": "screencapture-jsteinka-additor-io-channel-QKjD7IQE-2019-11-03-20_48_26.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "8e243f7def76d1cd"
+    },
+    {
+      "id": "g1mfe0t8",
+      "file": "screencapture-jsteinka-additor-io-page-77yR5h0ya0Q-2019-11-03-20_47_48.png",
+      "tags": [
+        "Kanban Board",
+        "Tab",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cd456cf99a7991fa"
+    },
+    {
+      "id": "nja8d7rb",
+      "file": "screencapture-jsteinka-additor-io-page-77yR5h0ya0Q-2019-11-03-20_48_07.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "0d98f7ee37a0fd10"
+    },
+    {
+      "id": "z30jhk3p",
+      "file": "screencapture-jsteinka-additor-io-page-NSV9jQQ2-2019-11-03-20_48_38.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Table"
+      ],
+      "hash": "7daffefd919b815a"
+    }
+  ]
+}

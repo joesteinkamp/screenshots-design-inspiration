@@ -1,0 +1,631 @@
+{
+  "name": "Condens",
+  "category": "Research & Search",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Collaboration",
+    "Minimalist Sidebar",
+    "Note-taking/Document Interface",
+    "Multimedia/Video Integration"
+  ],
+  "screenshots": [
+    {
+      "id": "jv0w2f6j",
+      "file": "2c1652e-1080.png",
+      "tags": [
+        "Song & Podcast Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "676bb59d91a2d971"
+    },
+    {
+      "id": "w5fqpxc5",
+      "file": "2ec4c80-1080.png",
+      "tags": [
+        "Publish",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Switch"
+      ],
+      "hash": "6d2db008494c0823"
+    },
+    {
+      "id": "gkeqv0yd",
+      "file": "accessible_research.mp4",
+      "tags": [],
+      "hash": "06b3e8dd18a6df77"
+    },
+    {
+      "id": "73x5cm7d",
+      "file": "apply-template.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3227c5c17d82e1c3"
+    },
+    {
+      "id": "f3f3wamn",
+      "file": "bulk-editing-tags.mp4",
+      "tags": [],
+      "hash": "218e9efd2496ba35"
+    },
+    {
+      "id": "9qfv31yc",
+      "file": "clustering.mp4",
+      "tags": [],
+      "hash": "42bf4d90d5175e04"
+    },
+    {
+      "id": "bj1tqfm5",
+      "file": "collab-note-taking.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "a8b923812398b73f"
+    },
+    {
+      "id": "b3yccwn5",
+      "file": "creating-highlight-reel.mp4",
+      "tags": [],
+      "hash": "272844da3eac3e93"
+    },
+    {
+      "id": "efttd73g",
+      "file": "delete_session.mp4",
+      "tags": [],
+      "hash": "c8c7972deb08c1b7"
+    },
+    {
+      "id": "9pmz6987",
+      "file": "download-as-csv-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "d862b42cbf572164"
+    },
+    {
+      "id": "6emha95e",
+      "file": "download-conclusion-as-pdf.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e951e6d7c37765a2"
+    },
+    {
+      "id": "aj0p2547",
+      "file": "download-files.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Checkbox"
+      ],
+      "hash": "95f038f7aed558a2"
+    },
+    {
+      "id": "t8a6q5h7",
+      "file": "download-highlight-reel.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "db46925fe3d70971"
+    },
+    {
+      "id": "0d47vmtg",
+      "file": "drag-a-group-of-highlights.mp4",
+      "tags": [],
+      "hash": "cfd47133fef92632"
+    },
+    {
+      "id": "krm43q53",
+      "file": "drag-and-drop.mp4",
+      "tags": [],
+      "hash": "da73b5ad5980f3a4"
+    },
+    {
+      "id": "sk6wxtgw",
+      "file": "drag-cluster-to-presentation.mp4",
+      "tags": [],
+      "hash": "f5db167a7c7e6697"
+    },
+    {
+      "id": "ekp9fk0n",
+      "file": "edit_media_highlight.mp4",
+      "tags": [],
+      "hash": "ea12032713c3b6f8"
+    },
+    {
+      "id": "w31drxzg",
+      "file": "export.mp4",
+      "tags": [],
+      "hash": "f59c0bf8f27ad5ba"
+    },
+    {
+      "id": "zan9tswy",
+      "file": "filtering-global-tag-highlights-with-project-information.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Segmented Control",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "c1814eb1dc3488e1"
+    },
+    {
+      "id": "a4mhasvh",
+      "file": "formatting_text.mp4",
+      "tags": [],
+      "hash": "7f789d675654d8bc"
+    },
+    {
+      "id": "bsqhrsy5",
+      "file": "global-segmentation.mp4",
+      "tags": [],
+      "hash": "b54605a6b424bd0e"
+    },
+    {
+      "id": "86hz2tgx",
+      "file": "image-19.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "946edef33093317a"
+    },
+    {
+      "id": "48hxnqx0",
+      "file": "image-20.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Tile",
+        "Text Field"
+      ],
+      "hash": "41b6534699c063f5"
+    },
+    {
+      "id": "7hqqvx7g",
+      "file": "image-22.png",
+      "tags": [
+        "Publish",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "ae18052aedf7c577"
+    },
+    {
+      "id": "z9hcrw1f",
+      "file": "invite-collaborators-1.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "117c69a978d51344"
+    },
+    {
+      "id": "xpdppjq0",
+      "file": "invite_researchers.mp4",
+      "tags": [],
+      "hash": "e459d850cd8802e1"
+    },
+    {
+      "id": "t8gac0df",
+      "file": "media-highlights-1.mp4",
+      "tags": [],
+      "hash": "e9daa6cf0db2181f"
+    },
+    {
+      "id": "10dp2bf5",
+      "file": "merging-tags.mp4",
+      "tags": [],
+      "hash": "21c24c9d05ba9ef0"
+    },
+    {
+      "id": "e16zhgje",
+      "file": "multi-workspaces.png",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Table"
+      ],
+      "hash": "5a658a667800a0e4"
+    },
+    {
+      "id": "xgdm37pk",
+      "file": "multiple-conclusions.mp4",
+      "tags": [],
+      "hash": "7a550bf3066f9094"
+    },
+    {
+      "id": "169n5a6g",
+      "file": "new-helparticle-multipleworkspaces.mp4",
+      "tags": [],
+      "hash": "0247438221e8b612"
+    },
+    {
+      "id": "2kmszys0",
+      "file": "new-participant.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "08b9aa94311b9643"
+    },
+    {
+      "id": "8x39sxm6",
+      "file": "participant-database.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Search Bar"
+      ],
+      "hash": "2f030545b3c93f90"
+    },
+    {
+      "id": "2mm9wz6e",
+      "file": "participant-field.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "81091b6a691e1ad9"
+    },
+    {
+      "id": "ph6x47d8",
+      "file": "participant-information-field.mp4",
+      "tags": [],
+      "hash": "f5e46ac73d681586"
+    },
+    {
+      "id": "evat79pc",
+      "file": "pasting-text.mp4",
+      "tags": [],
+      "hash": "42c33b453d0f608c"
+    },
+    {
+      "id": "6mr6mpw0",
+      "file": "play-back-from-word.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "ba0db68a0bd104bb"
+    },
+    {
+      "id": "d1cjbkqw",
+      "file": "project-export.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "9d94400e37c0cc03"
+    },
+    {
+      "id": "20rmm9py",
+      "file": "project-information.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "20342c95ddcd683c"
+    },
+    {
+      "id": "9wg60zge",
+      "file": "replace-all.mp4",
+      "tags": [],
+      "hash": "84d14b3e49b2152a"
+    },
+    {
+      "id": "2ag2k0tq",
+      "file": "search-on-files.mp4",
+      "tags": [],
+      "hash": "9b7fe256ce25c061"
+    },
+    {
+      "id": "qm96n967",
+      "file": "session-fields.png",
+      "tags": [
+        "Add & Create",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "023060da5e38b221"
+    },
+    {
+      "id": "qdwa2x7a",
+      "file": "session-overview.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "9dea15079e09ac75"
+    },
+    {
+      "id": "yrafchwf",
+      "file": "session-template.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "b067e989add84f88"
+    },
+    {
+      "id": "hbddv7e5",
+      "file": "share_media.mp4",
+      "tags": [],
+      "hash": "0312a5d07f220a46"
+    },
+    {
+      "id": "r2wf4nzj",
+      "file": "shared-conclusion.mp4",
+      "tags": [],
+      "hash": "9dfd409efb97b1a9"
+    },
+    {
+      "id": "a4ec0a1j",
+      "file": "sharing-findings-link.mp4",
+      "tags": [],
+      "hash": "999a872b410396cf"
+    },
+    {
+      "id": "9pzqr4gb",
+      "file": "shortcut_tooltip.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tooltip",
+        "Tab",
+        "Segmented Control"
+      ],
+      "hash": "4de4b9f8ae7cc2c9"
+    },
+    {
+      "id": "e4jp6p0h",
+      "file": "stakeholder-repository.mp4",
+      "tags": [],
+      "hash": "efed79908347bd40"
+    },
+    {
+      "id": "9hnh1jke",
+      "file": "stakeholder_repo_search.mp4",
+      "tags": [],
+      "hash": "2e1e316b5045b2f5"
+    },
+    {
+      "id": "jj67174c",
+      "file": "start-a-project-1.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "c240878c9d741ea7"
+    },
+    {
+      "id": "3ab471hn",
+      "file": "starting-a-transcription.mp4",
+      "tags": [],
+      "hash": "03ecb9c1651ccfe4"
+    },
+    {
+      "id": "fjq0w5nz",
+      "file": "switchingworkspaces.png",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "93628d769100fb8f"
+    },
+    {
+      "id": "znzde8y7",
+      "file": "synthesis.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "c992307f762c3e69"
+    },
+    {
+      "id": "0farjdk0",
+      "file": "tagging-dialogue-auto-pop-up.mp4",
+      "tags": [],
+      "hash": "76031801432f827d"
+    },
+    {
+      "id": "0sp2tyjn",
+      "file": "tagging-images.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "667ada8923924436"
+    },
+    {
+      "id": "2bjb2j0d",
+      "file": "tagging-in-condens.mp4",
+      "tags": [],
+      "hash": "dcfcb3f6fc89acd5"
+    },
+    {
+      "id": "z7jkebxv",
+      "file": "tags-on-text.mp4",
+      "tags": [],
+      "hash": "3104edd9a2fa1b5a"
+    },
+    {
+      "id": "bk0thyy3",
+      "file": "transcription_collaboration.mp4",
+      "tags": [],
+      "hash": "0871254509358cf8"
+    },
+    {
+      "id": "7yf43wks",
+      "file": "transcription_hero_video_desktop.mp4",
+      "tags": [],
+      "hash": "da177a845d8e3e63"
+    },
+    {
+      "id": "bdybn38f",
+      "file": "transcription_share.mp4",
+      "tags": [],
+      "hash": "46804155ddb1dff2"
+    },
+    {
+      "id": "fm68qq29",
+      "file": "turning-project-tag-to-global-tag.mp4",
+      "tags": [],
+      "hash": "ec6c33ec8319d135"
+    },
+    {
+      "id": "v7hndgmg",
+      "file": "upload-recording-1.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "File Upload",
+        "Card",
+        "Divider"
+      ],
+      "hash": "225287cf40a41c70"
+    },
+    {
+      "id": "5bhzjy61",
+      "file": "uploading-files.mp4",
+      "tags": [],
+      "hash": "1b359313fb5e28fd"
+    },
+    {
+      "id": "0zcjswfr",
+      "file": "website_hero_video_desktop.mp4",
+      "tags": [],
+      "hash": "f1b6be53522a1930"
+    },
+    {
+      "id": "f08jwske",
+      "file": "working-with-global-tags.mp4",
+      "tags": [],
+      "hash": "16857230312c38d5"
+    },
+    {
+      "id": "hpn8wast",
+      "file": "working-with-the-transcript.mp4",
+      "tags": [],
+      "hash": "2409ef6509dd3735"
+    },
+    {
+      "id": "s7xtnek7",
+      "file": "zoom-integration_helparticle.mp4",
+      "tags": [],
+      "hash": "646c231e3a9127ba"
+    }
+  ]
+}

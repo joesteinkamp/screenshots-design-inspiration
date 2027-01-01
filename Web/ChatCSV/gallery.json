@@ -1,0 +1,75 @@
+{
+  "name": "ChatCSV",
+  "category": "Analytics & Data",
+  "styles": [
+    "Minimalist",
+    "Clean"
+  ],
+  "tags": [
+    "Chat Interface",
+    "Utility",
+    "Spreadsheet Interface",
+    "Data Analysis"
+  ],
+  "screenshots": [
+    {
+      "id": "k30vct4c",
+      "file": "Screenshot 2024-03-27 at 3.17.20 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "c534c38885bff40f"
+    },
+    {
+      "id": "2p5zwv16",
+      "file": "Screenshot 2024-03-27 at 3.17.40 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Link"
+      ],
+      "hash": "3b9d0112b0bdf32e"
+    },
+    {
+      "id": "0wbxzrt1",
+      "file": "Screenshot 2024-03-27 at 3.26.27 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "e3def43f53055f11"
+    },
+    {
+      "id": "55dx6pzm",
+      "file": "Screenshot 2024-03-27 at 3.26.44 PM.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4f9fd59d8e1512d4"
+    },
+    {
+      "id": "cdn8z4vx",
+      "file": "Screenshot 2024-03-27 at 3.32.20 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "fe9a813259f7c2fb"
+    }
+  ]
+}

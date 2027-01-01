@@ -1,0 +1,653 @@
+{
+  "name": "FactSet",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Professional"
+  ],
+  "tags": [
+    "Analytics",
+    "Complex Data Visualization",
+    "Financial Dashboard",
+    "Charts"
+  ],
+  "screenshots": [
+    {
+      "id": "jwh7mca2",
+      "file": "Investment_Research_L2_Page-Company_Market_Analysis-715x375 1.12.54 PM.jpeg",
+      "tags": [
+        "Charts",
+        "Progress Indicator",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "e32e52210debb4e9"
+    },
+    {
+      "id": "hgaxryv5",
+      "file": "Investment_Research_L2_Page-Company_Market_Analysis-715x375.jpeg",
+      "tags": [
+        "Charts",
+        "Progress Indicator",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "b54a45e51669df2e"
+    },
+    {
+      "id": "h7memdsq",
+      "file": "Investment_Research_Solutions_IRN 1.12.54 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "3f42b1b534e3ca73"
+    },
+    {
+      "id": "a1jm5hkc",
+      "file": "Investment_Research_Solutions_IRN.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "e3561405737a0330"
+    },
+    {
+      "id": "mz4sgsq1",
+      "file": "Investment_Research_Today___s_Top_News.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Badge",
+        "Accordion"
+      ],
+      "hash": "b6be4c571c708b13"
+    },
+    {
+      "id": "53jg8w2d",
+      "file": "Performance-and-Attribution.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "acd8358180546fdf"
+    },
+    {
+      "id": "4mpzjhra",
+      "file": "Portfolio-Performance.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "5b2b063be575d8ee"
+    },
+    {
+      "id": "jbnwthvj",
+      "file": "Portfolio-Reporting.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5b8ed911b43feaf9"
+    },
+    {
+      "id": "whem43vm",
+      "file": "Portfolio_and_Risk_Analytics.jpeg",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Tile",
+        "Text Field"
+      ],
+      "hash": "05df2d90dfb9cd87"
+    },
+    {
+      "id": "t5t36647",
+      "file": "Returns-Analysis.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Accordion",
+        "Tab",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "795bb7f3fa830bf2"
+    },
+    {
+      "id": "d75aem7c",
+      "file": "Risk.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3d9a862ebfe51314"
+    },
+    {
+      "id": "tpynbc78",
+      "file": "Screen Shot 2020-04-24 at 9.41.43 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "8e3b661563c6afae"
+    },
+    {
+      "id": "8xzmmma5",
+      "file": "Screen Shot 2020-04-24 at 9.42.02 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "48014762541bde62"
+    },
+    {
+      "id": "93tw4t8h",
+      "file": "Screen Shot 2020-04-24 at 9.42.39 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Tab"
+      ],
+      "hash": "673165824bbf82b6"
+    },
+    {
+      "id": "q1spbz2r",
+      "file": "Screen Shot 2020-04-24 at 9.42.54 PM.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "689416359c2ccca6"
+    },
+    {
+      "id": "8re6n9fx",
+      "file": "Screen Shot 2020-04-24 at 9.43.18 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Table",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "bb5a08bd889f379a"
+    },
+    {
+      "id": "h8s6dz3w",
+      "file": "Screen Shot 2020-04-24 at 9.43.44 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "935b4e1e40fbbbd1"
+    },
+    {
+      "id": "q5n7rxzv",
+      "file": "Screen Shot 2020-04-24 at 9.44.42 PM.png",
+      "tags": [
+        "Canvas",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "1693f751fd2e8847"
+    },
+    {
+      "id": "y3wn5rfr",
+      "file": "Screen Shot 2020-04-24 at 9.45.11 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "09847da46e2ede5c"
+    },
+    {
+      "id": "vq1knz5r",
+      "file": "Screen Shot 2020-04-24 at 9.45.23 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "dcffa82bb239472b"
+    },
+    {
+      "id": "jmscqx7s",
+      "file": "Screen Shot 2020-04-24 at 9.45.38 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "cda0eb97f4cbca0a"
+    },
+    {
+      "id": "gstnwp5m",
+      "file": "Screen Shot 2020-04-24 at 9.45.49 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "3171434f34e1c697"
+    },
+    {
+      "id": "rt9abads",
+      "file": "Screen Shot 2020-04-24 at 9.46.00 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "a84796cee9ef6bad"
+    },
+    {
+      "id": "04ch7sbb",
+      "file": "Screen Shot 2022-11-13 at 1.21.51 PM.png",
+      "tags": [
+        "Dashboard",
+        "Banner",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "87444c2afd3c71fa"
+    },
+    {
+      "id": "4b735cmw",
+      "file": "Screen Shot 2022-11-13 at 1.21.56 PM.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Progress Indicator"
+      ],
+      "hash": "dd2324a87db57531"
+    },
+    {
+      "id": "1068xbe7",
+      "file": "Screen Shot 2022-11-13 at 1.22.17 PM.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Icon",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "dbea55ae21f969e3"
+    },
+    {
+      "id": "zffb0xmt",
+      "file": "Screen Shot 2022-11-13 at 1.22.35 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon"
+      ],
+      "hash": "8a93f3cd5ab9ef40"
+    },
+    {
+      "id": "ncygv737",
+      "file": "Screen Shot 2022-11-13 at 1.23.00 PM.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Table",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "d895704df174e084"
+    },
+    {
+      "id": "bw69ka48",
+      "file": "Screen Shot 2022-11-13 at 1.23.46 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "ea736dd2fb4138dd"
+    },
+    {
+      "id": "9k2gesbg",
+      "file": "Screen Shot 2022-11-13 at 1.23.59 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "b7848dd5be2eb71e"
+    },
+    {
+      "id": "hmdaxcr4",
+      "file": "Screen Shot 2022-11-13 at 12.47.03 PM 1.12.54 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "1fcf866d3685b9a0"
+    },
+    {
+      "id": "vfk5q7q5",
+      "file": "Screen Shot 2022-11-13 at 12.47.03 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "9d1f45cfad4c7ada"
+    },
+    {
+      "id": "at6344j3",
+      "file": "Screen Shot 2022-11-13 at 12.47.41 PM 1.12.54 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5dd90439fe8f4d72"
+    },
+    {
+      "id": "p3ap9atb",
+      "file": "Screen Shot 2022-11-13 at 12.47.41 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7d58b7ee9ef067d4"
+    },
+    {
+      "id": "gge8wyde",
+      "file": "Screen Shot 2022-11-13 at 12.49.22 PM 1.12.54 PM.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "66e9a042fe2cdae0"
+    },
+    {
+      "id": "q7v1qscf",
+      "file": "Screen Shot 2022-11-13 at 12.49.22 PM.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Table",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "2eb288f981dda806"
+    },
+    {
+      "id": "tpjp3ejz",
+      "file": "Screen Shot 2022-11-13 at 12.49.57 PM 1.12.54 PM.png",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "3273b7ea1e893a88"
+    },
+    {
+      "id": "vmgf2xhx",
+      "file": "Screen Shot 2022-11-13 at 12.49.57 PM.png",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Button",
+        "Card",
+        "Table",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "881595dafbf2a3f4"
+    },
+    {
+      "id": "5m97hetf",
+      "file": "Screen Shot 2022-11-13 at 12.50.14 PM 1.12.54 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "830bb44297066532"
+    },
+    {
+      "id": "q5bj6ffq",
+      "file": "Screen Shot 2022-11-13 at 12.50.14 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "2e827774877b0ac4"
+    },
+    {
+      "id": "rmn38sf2",
+      "file": "Screen Shot 2022-11-13 at 12.50.56 PM 1.12.54 PM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "1e41198df4daf2d5"
+    },
+    {
+      "id": "0t8d6sy1",
+      "file": "Screen Shot 2022-11-13 at 12.50.56 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "6f3105db7ad2d996"
+    },
+    {
+      "id": "0kfa27mk",
+      "file": "Screen Shot 2022-11-13 at 12.51.36 PM 1.12.54 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "90e062f49f0762fb"
+    },
+    {
+      "id": "b69a5601",
+      "file": "Screen Shot 2022-11-13 at 12.51.36 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "501898ef2d9037fb"
+    },
+    {
+      "id": "hjdc00xz",
+      "file": "new_ui.jpeg",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "cf5c64ff0e2e34de"
+    },
+    {
+      "id": "b93ekztx",
+      "file": "research management centralized repository for your globe-spanning research.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "81a7fa7adf9cfcb2"
+    },
+    {
+      "id": "x6z89vwc",
+      "file": "research management implementation that leaves your productivity uninterrupted.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "47ef2efbcbbd438c"
+    },
+    {
+      "id": "btbcv4m4",
+      "file": "research management the power to demonstrate compliance.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0097218f891b302e"
+    }
+  ]
+}

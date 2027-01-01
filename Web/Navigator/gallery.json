@@ -1,0 +1,325 @@
+{
+  "name": "Navigator",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Minimalist",
+    "Light Mode"
+  ],
+  "tags": [
+    "Productivity",
+    "Calendar",
+    "Workspace",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "8wpexnhg",
+      "file": "Screen Shot 2020-07-07 at 4.23.23 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "428993fbe21704b2"
+    },
+    {
+      "id": "zvtmncvd",
+      "file": "Screen Shot 2020-07-07 at 4.23.27 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "9164cf6bab810a15"
+    },
+    {
+      "id": "e7xcnyfv",
+      "file": "Screen Shot 2020-07-07 at 4.23.45 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b26e96e88f554a23"
+    },
+    {
+      "id": "hwaeznzm",
+      "file": "Screen Shot 2020-07-07 at 4.24.08 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "26056bde411f3199"
+    },
+    {
+      "id": "ckex0fkm",
+      "file": "Screen Shot 2020-07-07 at 4.24.18 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "e6be6a6bb14e5667"
+    },
+    {
+      "id": "0carjq60",
+      "file": "Screen Shot 2020-07-07 at 4.24.53 PM.png",
+      "tags": [
+        "Calendar",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile",
+        "Divider",
+        "Card"
+      ],
+      "hash": "6201553689865cb4"
+    },
+    {
+      "id": "f42n4rr8",
+      "file": "Screen Shot 2020-07-07 at 4.25.00 PM.png",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Table"
+      ],
+      "hash": "ce9852b6c7f163f6"
+    },
+    {
+      "id": "7w9dwrb9",
+      "file": "Screen Shot 2020-07-07 at 4.25.14 PM.png",
+      "tags": [
+        "Calendar",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a1a570082b1a740c"
+    },
+    {
+      "id": "hp9g5r8y",
+      "file": "Screen Shot 2020-07-07 at 4.25.22 PM.png",
+      "tags": [
+        "Calendar",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "2590cb045304ace9"
+    },
+    {
+      "id": "a8rjaxqd",
+      "file": "Screen Shot 2020-07-07 at 4.25.31 PM.png",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "a11988a3f24b6c35"
+    },
+    {
+      "id": "z6950p99",
+      "file": "Screen Shot 2020-07-07 at 4.25.46 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Toast",
+        "Tab",
+        "Accordion"
+      ],
+      "hash": "48b744d871d9ca3a"
+    },
+    {
+      "id": "rmkrx7ca",
+      "file": "Screen Shot 2020-07-07 at 4.25.54 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "4fd42391ab4fd003"
+    },
+    {
+      "id": "dknh5a1d",
+      "file": "Screen Shot 2020-07-07 at 4.26.05 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Divider",
+        "Tab"
+      ],
+      "hash": "a04de4863365dc8b"
+    },
+    {
+      "id": "46jb59vt",
+      "file": "Screen Shot 2020-07-07 at 4.26.36 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Card"
+      ],
+      "hash": "e6b4ba1222711a0a"
+    },
+    {
+      "id": "pccegxb2",
+      "file": "Screen Shot 2020-07-07 at 4.26.48 PM.png",
+      "tags": [
+        "Calendar",
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "cd1cecd289840c73"
+    },
+    {
+      "id": "gzadqz20",
+      "file": "Screen Shot 2020-07-07 at 4.26.51 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "0c9a4464003299d0"
+    },
+    {
+      "id": "5d3xtcdv",
+      "file": "Screen Shot 2020-07-07 at 4.27.05 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0bf406cd67a942bc"
+    },
+    {
+      "id": "vt0syckw",
+      "file": "Screen Shot 2020-07-07 at 4.27.27 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "41c6f080b768e431"
+    },
+    {
+      "id": "eygf0m1t",
+      "file": "Screen Shot 2020-07-07 at 4.27.32 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "9bcad4f15e245f87"
+    },
+    {
+      "id": "je0t4fp2",
+      "file": "Screen Shot 2020-07-07 at 4.27.35 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "8183e6c137137258"
+    },
+    {
+      "id": "ek5ag2gz",
+      "file": "Screen Shot 2020-07-07 at 4.29.45 PM.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "3a742db7fe5b2df1"
+    },
+    {
+      "id": "qzz6gw1f",
+      "file": "Screen Shot 2020-07-07 at 4.30.08 PM.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "cb6cbc500bf9be18"
+    },
+    {
+      "id": "rvnvcr3j",
+      "file": "Screen Shot 2020-07-07 at 4.30.13 PM.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "1551d62c7fa2b264"
+    },
+    {
+      "id": "tpp3k6c3",
+      "file": "Screen Shot 2020-07-07 at 4.31.32 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "565185d4aaca2707"
+    }
+  ]
+}

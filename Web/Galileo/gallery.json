@@ -1,0 +1,59 @@
+{
+  "name": "Galileo",
+  "category": "Design & Creative",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "AI Interface",
+    "Conversational UI",
+    "Prompt-based",
+    "Dashboard",
+    "Reports"
+  ],
+  "screenshots": [
+    {
+      "id": "v3zryraa",
+      "file": "Screenshot 2025-03-13 at 9.41.44 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "38e5ccdc74c50bf1"
+    },
+    {
+      "id": "nfjhdb5q",
+      "file": "Screenshot 2025-03-13 at 9.41.46 PM.png",
+      "tags": [
+        "Home",
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "03df092c105187e1"
+    },
+    {
+      "id": "v3yjdhys",
+      "file": "Screenshot 2025-03-13 at 9.41.55 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Tile",
+        "Avatar"
+      ],
+      "hash": "93caedf2d02bf6e2"
+    }
+  ]
+}

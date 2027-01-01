@@ -1,0 +1,80 @@
+{
+  "name": "Sip",
+  "category": "News & Reading",
+  "styles": [
+    "Minimalist",
+    "Light Mode",
+    "Illustrated",
+    "Blue Accents",
+    "High Contrast"
+  ],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "wh2crhnh",
+      "file": "20180804_044824000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9dfbef4f482b4607"
+    },
+    {
+      "id": "vbx9wgcg",
+      "file": "20180804_044826000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "de78e00815bea686"
+    },
+    {
+      "id": "q0vhy2sk",
+      "file": "20180804_044829000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1ff33e5505a1ba93"
+    },
+    {
+      "id": "fxm847yk",
+      "file": "20180804_044833000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e4439f3ce1f47592"
+    },
+    {
+      "id": "52grw7yw",
+      "file": "20180804_044838000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8d68267d27141e3d"
+    },
+    {
+      "id": "41r3gh4s",
+      "file": "20180804_044843000_iOS.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "574981a388d324fe"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Apple Maps",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Dark Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Map View",
+    "Bottom Sheet",
+    "Floating Action Button",
+    "Card Layout",
+    "Map Pins",
+    "Masonry Layout",
+    "Mobile Optimization"
+  ],
+  "screenshots": [
+    {
+      "id": "gx04fdsf",
+      "file": "20180417_233228000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "1a3ef144b28c1f85"
+    }
+  ]
+}

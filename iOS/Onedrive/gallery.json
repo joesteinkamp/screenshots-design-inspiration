@@ -1,0 +1,56 @@
+{
+  "name": "Onedrive",
+  "category": "Notes & Documents",
+  "styles": [
+    "Modern",
+    "Blue Accents",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Card Layout",
+    "Grid Gallery"
+  ],
+  "screenshots": [
+    {
+      "id": "xs32pd8r",
+      "file": "20180818_180312000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "fc2c88c6b1c8f82c"
+    },
+    {
+      "id": "3nqef0nt",
+      "file": "20180818_180314000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "c75e39a43c357726"
+    },
+    {
+      "id": "687jdbzj",
+      "file": "20180818_180315000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "abffb71f7f922b81"
+    }
+  ]
+}

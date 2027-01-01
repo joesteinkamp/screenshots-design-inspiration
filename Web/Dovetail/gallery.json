@@ -1,0 +1,401 @@
+{
+  "name": "Dovetail",
+  "category": "Research & Search",
+  "styles": [],
+  "tags": [
+    "Research Repository",
+    "Categorization",
+    "Sidebar Navigation",
+    "Document Editor",
+    "Workspace"
+  ],
+  "screenshots": [
+    {
+      "id": "gj5ykwdk",
+      "file": "Screen Shot 2021-09-20 at 9.40.00 AM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "c3a1b49766a7e817"
+    },
+    {
+      "id": "yvges4bd",
+      "file": "Screen Shot 2021-09-20 at 9.40.10 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "525d69b8803c4984"
+    },
+    {
+      "id": "bsm58r4h",
+      "file": "Screen Shot 2021-09-20 at 9.40.23 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Icon",
+        "Badge",
+        "Table"
+      ],
+      "hash": "ec9aacc1f9818920"
+    },
+    {
+      "id": "p886e4ac",
+      "file": "Screen Shot 2021-09-20 at 9.40.31 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "bf2dfc2a066b27df"
+    },
+    {
+      "id": "ppb600xq",
+      "file": "Screen Shot 2021-09-20 at 9.40.39 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Table",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "d1c98264a7904b7a"
+    },
+    {
+      "id": "07msktxg",
+      "file": "Screen Shot 2021-09-20 at 9.40.48 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Divider",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "20f8948fe1e29b1d"
+    },
+    {
+      "id": "1p4fexs8",
+      "file": "Screen Shot 2021-09-20 at 9.40.58 AM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Card"
+      ],
+      "hash": "83428a62ff78fcb2"
+    },
+    {
+      "id": "m6r85v1k",
+      "file": "Screen Shot 2021-09-20 at 9.41.06 AM.png",
+      "tags": [
+        "Map",
+        "Accordion",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button",
+        "Tile"
+      ],
+      "hash": "ffc4928dc5b14314"
+    },
+    {
+      "id": "ve22gx5f",
+      "file": "Screen Shot 2021-09-20 at 9.41.15 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Grid List"
+      ],
+      "hash": "1cfcf55fc9f8ab29"
+    },
+    {
+      "id": "742yq965",
+      "file": "Screen Shot 2021-09-20 at 9.41.24 AM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Banner",
+        "Card",
+        "Divider"
+      ],
+      "hash": "819af6fd65459b24"
+    },
+    {
+      "id": "q7k0ptqk",
+      "file": "Screen Shot 2021-09-20 at 9.41.32 AM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker"
+      ],
+      "hash": "f249918ca4513ce6"
+    },
+    {
+      "id": "42wb9902",
+      "file": "Screen Shot 2021-09-20 at 9.41.42 AM.png",
+      "tags": [
+        "Video Player",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker"
+      ],
+      "hash": "3094d4ac9623eb47"
+    },
+    {
+      "id": "1k99f3gb",
+      "file": "Screen Shot 2021-09-20 at 9.41.54 AM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Editable Text"
+      ],
+      "hash": "0df052f75540aaab"
+    },
+    {
+      "id": "6kcpfzkm",
+      "file": "Screen Shot 2021-09-20 at 9.42.12 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "92fc28e13b98a608"
+    },
+    {
+      "id": "50tc3zk2",
+      "file": "Screen Shot 2021-09-20 at 9.42.22 AM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "f011bab96b627762"
+    },
+    {
+      "id": "wgafjvgy",
+      "file": "Screen Shot 2021-09-20 at 9.42.29 AM.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f1f6c54c86056180"
+    },
+    {
+      "id": "qd3vqfty",
+      "file": "Screen Shot 2021-09-20 at 9.42.37 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Tile",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ba20246f042a2935"
+    },
+    {
+      "id": "xp8bwy9h",
+      "file": "Screen Shot 2021-09-20 at 9.42.46 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "e475a38dd50df4ae"
+    },
+    {
+      "id": "96cr0jv5",
+      "file": "Screen Shot 2021-09-20 at 9.42.55 AM.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Color Picker"
+      ],
+      "hash": "9ad0585bc87445c5"
+    },
+    {
+      "id": "0x1ew1en",
+      "file": "Screen Shot 2021-09-20 at 9.43.07 AM.png",
+      "tags": [
+        "Home",
+        "Avatar"
+      ],
+      "hash": "6915120ccd1c0f3e"
+    },
+    {
+      "id": "qmzq3qnh",
+      "file": "Screen Shot 2021-09-20 at 9.43.16 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Accordion",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "09988e3f436b0ff3"
+    },
+    {
+      "id": "hvnpmgvh",
+      "file": "Screen Shot 2021-09-20 at 9.43.26 AM.png",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "481f39acd5259be5"
+    },
+    {
+      "id": "4dgpwybe",
+      "file": "Screen Shot 2021-09-20 at 9.43.34 AM.png",
+      "tags": [
+        "Dashboard",
+        "Radio Button",
+        "Segmented Control",
+        "Table",
+        "Tile"
+      ],
+      "hash": "f1c12fca6926de63"
+    },
+    {
+      "id": "y0260rac",
+      "file": "Screen Shot 2021-09-20 at 9.43.50 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "5ee0304c9d20fbda"
+    },
+    {
+      "id": "y9hr1vz5",
+      "file": "Screen Shot 2021-09-20 at 9.43.58 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b36fd5bf46d8d3d5"
+    },
+    {
+      "id": "nw5gzb52",
+      "file": "Screen Shot 2021-09-20 at 9.44.19 AM.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "dca4670399ec5a1b"
+    },
+    {
+      "id": "gtssfd87",
+      "file": "analysis-hero.mp4",
+      "tags": [],
+      "hash": "63f6e04a9df60ea2"
+    },
+    {
+      "id": "f5xhepxn",
+      "file": "charts.mp4",
+      "tags": [],
+      "hash": "a2b5d3061640b633"
+    },
+    {
+      "id": "c689n5ps",
+      "file": "highlight-table.mp4",
+      "tags": [],
+      "hash": "301fcd62bfc44d17"
+    },
+    {
+      "id": "8tggzk0c",
+      "file": "people.mp4",
+      "tags": [],
+      "hash": "591d0b16c30e2ebf"
+    },
+    {
+      "id": "36q9ee1j",
+      "file": "story-add-search.mp4",
+      "tags": [],
+      "hash": "d14973c285f47b4d"
+    },
+    {
+      "id": "n1pwqgme",
+      "file": "story-comment-like.mp4",
+      "tags": [],
+      "hash": "9ebbe08bd5227678"
+    }
+  ]
+}

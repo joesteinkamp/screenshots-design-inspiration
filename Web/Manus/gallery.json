@@ -1,0 +1,73 @@
+{
+  "name": "Manus",
+  "category": "AI Chat & Agents",
+  "styles": [],
+  "tags": [
+    "AI Agent",
+    "Conversational AI",
+    "App Builder",
+    "Productivity",
+    "LLM"
+  ],
+  "screenshots": [
+    {
+      "id": "assz237w",
+      "file": "manus-dashboard-analytics-preview-2026-09-15.png",
+      "tags": [
+        "Dashboard",
+        "Charts",
+        "Chat Bot",
+        "Chat Detail",
+        "Toolbar",
+        "Tooltip",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f3bb1015b40dcce7"
+    },
+    {
+      "id": "qgayvv7n",
+      "file": "manus-dashboard-build-2026-09-15.mp4",
+      "tags": [],
+      "hash": "cf6ebc4b668e5525"
+    },
+    {
+      "id": "6nschh59",
+      "file": "manus-task-completed-2026-09-15.png",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Acknowledgement & Success",
+        "Card",
+        "Thumbnail",
+        "Rating Control",
+        "Banner",
+        "Publish",
+        "Permission",
+        "Select",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "816a1255fe332671"
+    },
+    {
+      "id": "fx0wa71q",
+      "file": "manus-task-plan-and-todo-2026-09-15.png",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Goal & Task",
+        "Progress Indicator",
+        "Popover",
+        "Side Navigation",
+        "Card",
+        "Banner",
+        "Loading Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a8a8a2be98b0e970"
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "name": "Snag.work",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode",
+    "Light Mode",
+    "Blue Accents",
+    "Information-dense"
+  ],
+  "tags": [
+    "Web-to-Mobile"
+  ],
+  "screenshots": [
+    {
+      "id": "2jqwcsjj",
+      "file": "20180627_172049000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "46b7260826501a0f"
+    },
+    {
+      "id": "bkxbevxk",
+      "file": "20180627_172055000_iOS.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "41d2f09400a1e207"
+    },
+    {
+      "id": "zwwftwbc",
+      "file": "20180627_172103000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "bdeb5e19416361c9"
+    },
+    {
+      "id": "e5rhky60",
+      "file": "20180627_172117000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3d3f9b84422577e2"
+    },
+    {
+      "id": "dhcm8nw3",
+      "file": "20180627_172131000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "c0fc8023efa36ef8"
+    },
+    {
+      "id": "g40bbbjf",
+      "file": "20180627_172139000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "4dd21d2d1396a4d6"
+    },
+    {
+      "id": "f8zpbc92",
+      "file": "20180627_172340000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Radio Button",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "802e777c3560258f"
+    },
+    {
+      "id": "44r6rehh",
+      "file": "20180627_172354000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Date Picker",
+        "Checkbox"
+      ],
+      "hash": "76308dd5fbaa1bf4"
+    },
+    {
+      "id": "7qk9k02r",
+      "file": "20180627_172518000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Accordion"
+      ],
+      "hash": "1a9a6aec7be5f8f8"
+    },
+    {
+      "id": "vafyvvzt",
+      "file": "20180627_172926000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Date Picker",
+        "Button"
+      ],
+      "hash": "6a7bdfbc47200c12"
+    },
+    {
+      "id": "xhzje106",
+      "file": "20180627_172938000_iOS.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "805edbdf65d0566b"
+    },
+    {
+      "id": "ptbznqsx",
+      "file": "20180627_173012000_iOS.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "6e51461a7951841e"
+    },
+    {
+      "id": "jberpvz4",
+      "file": "20180627_173023000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "7f22437763e87bb5"
+    },
+    {
+      "id": "8jv0m9ap",
+      "file": "20180627_173028000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Date Picker",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "1e10042faeb7bf5e"
+    },
+    {
+      "id": "hxa2439f",
+      "file": "20180627_173615000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Date Picker",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "591396214c543207"
+    },
+    {
+      "id": "63kb15c5",
+      "file": "20180627_173627000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Text Field"
+      ],
+      "hash": "9b0adb5ff216bc44"
+    },
+    {
+      "id": "x9sa3b4s",
+      "file": "20180627_173640000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Radio Button",
+        "Slider",
+        "Dropdown Menu"
+      ],
+      "hash": "0e875773524442db"
+    },
+    {
+      "id": "0gyc71c2",
+      "file": "20180627_173854000_iOS.png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "d1db1749e0dcf24b"
+    },
+    {
+      "id": "3h5jm2y7",
+      "file": "20180627_173906000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "e52f1a320634c9a9"
+    },
+    {
+      "id": "j93knpb7",
+      "file": "20180627_173939000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "151cec2ee587b68c"
+    },
+    {
+      "id": "t0ycdqyd",
+      "file": "20180627_173943000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Date Picker",
+        "Radio Button",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "9266c886933d9477"
+    },
+    {
+      "id": "0mwvz7g3",
+      "file": "20180627_202954000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Keyboard Key"
+      ],
+      "hash": "d4950888f0dd58b4"
+    },
+    {
+      "id": "1qzy7wnb",
+      "file": "20180627_203058000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "73b77579868409f8"
+    },
+    {
+      "id": "gsejmwrd",
+      "file": "20180627_203106000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "cc3973a5b03257da"
+    },
+    {
+      "id": "hjm4t4pc",
+      "file": "20180627_203110000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "83bc58f6c72b2d8f"
+    },
+    {
+      "id": "1cz3dhkp",
+      "file": "20180627_203114000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "5b0a3cd23eb30891"
+    },
+    {
+      "id": "20dnddfr",
+      "file": "20180627_203118000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "42d9449dab100973"
+    },
+    {
+      "id": "r8yq0qvs",
+      "file": "20180627_203205000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "28e72ab460fae4c0"
+    },
+    {
+      "id": "2bcx9938",
+      "file": "20180627_203215000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Date Picker",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "e3fab58ca170a500"
+    },
+    {
+      "id": "v9f2359j",
+      "file": "20180627_203231000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button",
+        "Search Bar",
+        "Avatar"
+      ],
+      "hash": "54789de205d6d8ac"
+    },
+    {
+      "id": "459kddw3",
+      "file": "20180627_203233000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "8b48ea8e60cd4708"
+    },
+    {
+      "id": "1v0626tt",
+      "file": "20180627_203241000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "3d2bd4bae8814c1e"
+    },
+    {
+      "id": "677erf23",
+      "file": "20180627_203253000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Dropdown Menu",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "3c9b0a3d8aee0652"
+    },
+    {
+      "id": "9hhdt4gt",
+      "file": "20180627_203259000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "ba8ad88b4c29cc6b"
+    },
+    {
+      "id": "9a70cdr9",
+      "file": "20180627_203302000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "dcb53398b6a376da"
+    },
+    {
+      "id": "9js1t2rd",
+      "file": "20180627_203315000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "06ba926a00c084bf"
+    },
+    {
+      "id": "6enr16b0",
+      "file": "20180627_203326000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "72559efa91532855"
+    },
+    {
+      "id": "xe7qvv0m",
+      "file": "20180627_203402000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8f3f7a5352100ed0"
+    },
+    {
+      "id": "gx3t8xwh",
+      "file": "20180627_203434000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion"
+      ],
+      "hash": "aa8f7e4936c2033d"
+    },
+    {
+      "id": "mbqg4wjn",
+      "file": "20180627_203438000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "26f9b983a576c95f"
+    },
+    {
+      "id": "20xde7k5",
+      "file": "20180627_203443000_iOS.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "f0218d0bea74ed98"
+    },
+    {
+      "id": "w8xg4c1w",
+      "file": "20180627_203449000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "85386cad897d00be"
+    },
+    {
+      "id": "zb7wdv2p",
+      "file": "20180627_203457000_iOS.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "6db051b1a28718a2"
+    },
+    {
+      "id": "8skz5k7r",
+      "file": "20180627_203504000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "1546c492f3325e78"
+    }
+  ]
+}

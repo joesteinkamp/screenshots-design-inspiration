@@ -1,0 +1,442 @@
+{
+  "name": "Bipsync",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Professional"
+  ],
+  "tags": [
+    "Multi-pane Layout",
+    "Integrated",
+    "Analytics"
+  ],
+  "screenshots": [
+    {
+      "id": "jyynw6hn",
+      "file": "Bipsync_ClientAdmin.jpg",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "d7a31b22c7dd52a0"
+    },
+    {
+      "id": "5vhzd4xx",
+      "file": "Bipsync_Design_Process.jpg",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "f5408e5ee6f52922"
+    },
+    {
+      "id": "gsvfjd7z",
+      "file": "Compliance-01-01.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Progress Indicator"
+      ],
+      "hash": "9b52d2029d59bb17"
+    },
+    {
+      "id": "335yv779",
+      "file": "Compliance-02-01.png",
+      "tags": [
+        "Comments",
+        "Avatar",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "dfeb146cede28804"
+    },
+    {
+      "id": "k0vyf6p6",
+      "file": "Compliance-Hero-02.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Grid List",
+        "Progress Indicator",
+        "Table",
+        "Table of Contents"
+      ],
+      "hash": "c44199291f806898"
+    },
+    {
+      "id": "zfb683k2",
+      "file": "ComplianceReport_Hero-02-01.png",
+      "tags": [
+        "Dashboard",
+        "Date Picker",
+        "Search Bar",
+        "Button",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "407dc73fababee0e"
+    },
+    {
+      "id": "xjgj308j",
+      "file": "Deployment-and-Support-image-01-SOURCE.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "6d71b990641f7258"
+    },
+    {
+      "id": "vjpsebn7",
+      "file": "Deployment-and-Support-image-02.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Select",
+        "Dialog"
+      ],
+      "hash": "f15e916197cea1e5"
+    },
+    {
+      "id": "t464s19t",
+      "file": "Homepage-hero-Image-SOURCE.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Color Picker",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "1d0334c1f24de797"
+    },
+    {
+      "id": "15bhspjw",
+      "file": "Homepage-image-04.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "3a92329162f247b6"
+    },
+    {
+      "id": "wa5r5ahx",
+      "file": "Homepage-image-05.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge"
+      ],
+      "hash": "ca7de9d52905c865"
+    },
+    {
+      "id": "e24trtk4",
+      "file": "How-we-help-image-01-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "9d3a79782f82b891"
+    },
+    {
+      "id": "h7kd5tby",
+      "file": "How-we-help-image-02-SOURCE.png",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Grid List",
+        "Table"
+      ],
+      "hash": "7758d612e054af3d"
+    },
+    {
+      "id": "kaqdhr10",
+      "file": "How-we-help-image-03-SOURCE.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3a0da12eb7c384f3"
+    },
+    {
+      "id": "k5kn83m4",
+      "file": "How-we-help-image-04-SOURCE.png",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "4ad804be65aafcda"
+    },
+    {
+      "id": "4yq3ejw9",
+      "file": "In-device_vn6.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "40b1465d2e478058"
+    },
+    {
+      "id": "n3x73bpe",
+      "file": "Mobility-hero-image-03.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "c25611ab4a176bb0"
+    },
+    {
+      "id": "jr01sqak",
+      "file": "Mobility-iphone-04.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "35a081ec7c146f07"
+    },
+    {
+      "id": "mmrwa9y9",
+      "file": "Pipeline_Hero_Image-01.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Text Field",
+        "Date Picker",
+        "Divider",
+        "Card",
+        "Icon"
+      ],
+      "hash": "359fce827483ab7b"
+    },
+    {
+      "id": "bjnwbz0j",
+      "file": "Product-Hero-Image-09-01.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Table",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "e7ce18e9ae1675af"
+    },
+    {
+      "id": "zqpyb2w1",
+      "file": "RMS-Compliance-Report.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "bfcca5e624a5eeb1"
+    },
+    {
+      "id": "xqr0bttz",
+      "file": "Screen-Shot-2017-08-02-at-13.44.51.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "0fa6bddc65e45c74"
+    },
+    {
+      "id": "yg8whvjv",
+      "file": "Screen-Shot-2018-11-01-at-15.16.02-768x696.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "6f250be915ef9d83"
+    },
+    {
+      "id": "qcf91x9n",
+      "file": "Screen-Shot-2018-11-01-at-16.10.12.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Link",
+        "Segmented Control"
+      ],
+      "hash": "aa3bcfbf03abe14f"
+    },
+    {
+      "id": "tv08zemt",
+      "file": "Simulator-Screen-Shot-iPad-Air-2018-11-01-at-14.50.06-768x576.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "54ee2e87a7b61ff2"
+    },
+    {
+      "id": "fgrwasvr",
+      "file": "Task1.gif",
+      "tags": [
+        "Home",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "13674c644203c27b"
+    },
+    {
+      "id": "5qdmefhg",
+      "file": "Workflow_Allocator-e1528138108172.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9ec45f4242a91df5"
+    },
+    {
+      "id": "knc7hmr6",
+      "file": "Workflow_Hero_Image-6-01.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Table"
+      ],
+      "hash": "e9986afa4738cc46"
+    },
+    {
+      "id": "4w72rjq9",
+      "file": "chart-component.png",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Table",
+        "Badge"
+      ],
+      "hash": "97b178e782a48172"
+    },
+    {
+      "id": "w9c5zvz9",
+      "file": "outlook_plugin.jpg",
+      "tags": [
+        "Upload & Download",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "53e1b3f6f3331232"
+    },
+    {
+      "id": "xfp93vtf",
+      "file": "rms-automation-rule-example-2.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "a0dc6ecbf4beb186"
+    },
+    {
+      "id": "t5jsh79r",
+      "file": "rms-dashboard-widget-no-axes.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "fd46775727ac1e00"
+    },
+    {
+      "id": "gkhz8jy5",
+      "file": "webapp_screenshot-2.jpg",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e9fc52c07904d592"
+    }
+  ]
+}

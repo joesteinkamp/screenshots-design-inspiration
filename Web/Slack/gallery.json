@@ -1,0 +1,297 @@
+{
+  "name": "Slack",
+  "category": "Communication",
+  "styles": [
+    "Dark Mode",
+    "Modern"
+  ],
+  "tags": [
+    "Messaging",
+    "Sidebar Navigation",
+    "Collaboration"
+  ],
+  "screenshots": [
+    {
+      "id": "qt4dxq8r",
+      "file": "Screen Shot 2021-01-05 at 2.09.05 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "43e896c48728af27"
+    },
+    {
+      "id": "kzy3nk0q",
+      "file": "Screen Shot 2021-01-05 at 2.09.10 PM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Badge",
+        "Card"
+      ],
+      "hash": "c3206c6e27616e29"
+    },
+    {
+      "id": "mdj20ed3",
+      "file": "Screen Shot 2021-01-05 at 2.09.16 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "04963d83d4040bd4"
+    },
+    {
+      "id": "36b4dztx",
+      "file": "Screen Shot 2021-01-05 at 2.09.29 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "5b0626f40b36dd3d"
+    },
+    {
+      "id": "aaq1krfz",
+      "file": "Screen Shot 2021-01-05 at 2.09.33 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "cc2fba35c32804d9"
+    },
+    {
+      "id": "wmvbx4k9",
+      "file": "Screen Shot 2021-01-05 at 2.09.39 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5e7e19da9cecd8d2"
+    },
+    {
+      "id": "391myw3h",
+      "file": "Screen Shot 2021-01-05 at 2.09.44 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "8229d8846ea35121"
+    },
+    {
+      "id": "cxz6bxqt",
+      "file": "Screen Shot 2021-01-05 at 2.09.59 PM.png",
+      "tags": [
+        "Invite Teammates",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6ba7b0225c579f70"
+    },
+    {
+      "id": "agnncr39",
+      "file": "Screen Shot 2021-01-05 at 2.10.03 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5a6f2b64105ceed9"
+    },
+    {
+      "id": "a3xx78cf",
+      "file": "Screen Shot 2021-01-05 at 2.10.13 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Card",
+        "Search Bar",
+        "Side Navigation",
+        "Text Field"
+      ],
+      "hash": "81f22816cc263009"
+    },
+    {
+      "id": "fh29z3ve",
+      "file": "Screen Shot 2021-01-05 at 2.10.24 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "ffb6ab44faf472dc"
+    },
+    {
+      "id": "skz6b0jg",
+      "file": "Screen Shot 2021-01-05 at 2.10.26 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "d06c89c19e309c04"
+    },
+    {
+      "id": "f680sm67",
+      "file": "Screen Shot 2021-01-05 at 2.10.30 PM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "769505e57fc87d8b"
+    },
+    {
+      "id": "yhr2jzkt",
+      "file": "Screen Shot 2021-01-05 at 2.10.41 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "214a5f946cdf64e3"
+    },
+    {
+      "id": "jb34h6zg",
+      "file": "Screen Shot 2021-01-05 at 2.10.55 PM.png",
+      "tags": [
+        "Invite Teammates",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "e18bd60b0bfa03ce"
+    },
+    {
+      "id": "zmfhtn84",
+      "file": "Screen Shot 2021-01-05 at 2.11.04 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "5f22e0fa6e8cf1ed"
+    },
+    {
+      "id": "pnp6qb0z",
+      "file": "Screen Shot 2021-01-05 at 2.11.15 PM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Badge",
+        "Card"
+      ],
+      "hash": "57022ec02a0fc21d"
+    },
+    {
+      "id": "zw031e3y",
+      "file": "Screen Shot 2021-01-05 at 2.11.25 PM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Card",
+        "Divider"
+      ],
+      "hash": "c9603c4e8d8e5b2b"
+    },
+    {
+      "id": "fmn4ashg",
+      "file": "Screen Shot 2021-01-05 at 2.11.32 PM.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "73af8d64a9af3039"
+    },
+    {
+      "id": "gr0kykz7",
+      "file": "Screen Shot 2021-01-05 at 2.11.38 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "47032951058259fd"
+    },
+    {
+      "id": "v237swdq",
+      "file": "Screen Shot 2021-01-05 at 2.11.52 PM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Card",
+        "Divider"
+      ],
+      "hash": "73f90b226b684bfb"
+    }
+  ]
+}

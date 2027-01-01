@@ -1,0 +1,85 @@
+{
+  "name": "Bloomberg.com",
+  "category": "News & Reading",
+  "styles": [
+    "Information-dense",
+    "Clean Typography",
+    "Editorial"
+  ],
+  "tags": [
+    "News Feed",
+    "Multi-column Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "yb2x5xz1",
+      "file": "Screen Shot 2020-04-07 at 1.21.41 PM.png",
+      "tags": [
+        "News Feed",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "85a7b00d4d07fdc3"
+    },
+    {
+      "id": "ztm8qdw0",
+      "file": "Screen Shot 2020-04-07 at 1.21.49 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9cf49b8341674de2"
+    },
+    {
+      "id": "rg2wy4a4",
+      "file": "screenshot-www.bloomberg.com-2020.04.07-13_18_36.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Card",
+        "Carousel",
+        "Icon",
+        "Logo"
+      ],
+      "hash": "fc08d21bc2c8e0a4"
+    },
+    {
+      "id": "2ds7e052",
+      "file": "screenshot-www.bloomberg.com-2020.04.07-13_21_10.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "0d981451eb99722e"
+    },
+    {
+      "id": "7tq42erw",
+      "file": "screenshot-www.bloomberg.com-2020.04.07-13_51_50.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "7cafa452ea7a941f"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Mesosphere",
+  "category": "Development & No-code",
+  "styles": [
+    "Information-dense",
+    "Dark Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "Enterprise",
+    "Sidebar Navigation",
+    "Service Management"
+  ],
+  "screenshots": [
+    {
+      "id": "3ma83zfw",
+      "file": "1-12.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "da0f043fc8437b1b"
+    },
+    {
+      "id": "2khzjb31",
+      "file": "LOGIN-EE-Modal_View-1_12.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e0b7e0b138f5e434"
+    },
+    {
+      "id": "1r9xy5zh",
+      "file": "meso.png",
+      "tags": [
+        "Dashboard",
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "8ec8ff1e84f679bc"
+    },
+    {
+      "id": "d81qj2zt",
+      "file": "service-group3.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "33df8e59a428dc17"
+    }
+  ]
+}

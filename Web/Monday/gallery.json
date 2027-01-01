@@ -1,0 +1,610 @@
+{
+  "name": "Monday",
+  "category": "Work & Project Management",
+  "styles": [
+    "Modern",
+    "Information-dense"
+  ],
+  "tags": [
+    "Dashboard",
+    "Collaboration",
+    "SaaS",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "8nnf3a9n",
+      "file": "Screen Shot 2021-03-11 at 12.28.27 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "d088e2b8fecd7b48"
+    },
+    {
+      "id": "w5r56c16",
+      "file": "Screen Shot 2021-03-11 at 12.28.38 PM.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Avatar",
+        "Illustration"
+      ],
+      "hash": "24c9e56c0d482a91"
+    },
+    {
+      "id": "jw8psf4f",
+      "file": "Screen Shot 2021-03-11 at 12.28.41 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "21f45bd0cba8eb89"
+    },
+    {
+      "id": "m4kp9rf0",
+      "file": "Screen Shot 2021-03-11 at 12.28.50 PM.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "953251cfb71db83a"
+    },
+    {
+      "id": "7rs9qgyw",
+      "file": "Screen Shot 2021-03-11 at 12.28.56 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Search Bar",
+        "Checkbox"
+      ],
+      "hash": "bceb4f5d1d503c4e"
+    },
+    {
+      "id": "q7c93ghd",
+      "file": "Screen Shot 2021-03-11 at 12.29.13 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "725ae6e3ab0734c0"
+    },
+    {
+      "id": "e3jf6yg5",
+      "file": "Screen Shot 2021-03-11 at 12.29.25 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "d160f823f058948c"
+    },
+    {
+      "id": "1bkhepwj",
+      "file": "Screen Shot 2021-03-11 at 12.29.30 PM.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "eee21b1da2313c3b"
+    },
+    {
+      "id": "y1k365g6",
+      "file": "Screen Shot 2021-03-11 at 12.29.33 PM.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fcfff41e3ffda5e3"
+    },
+    {
+      "id": "9fkdahdb",
+      "file": "Screen Shot 2021-03-11 at 12.29.36 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "51cde805f2a7f679"
+    },
+    {
+      "id": "t9d4qbem",
+      "file": "Screen Shot 2021-03-11 at 12.29.55 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "b8abb95367a67503"
+    },
+    {
+      "id": "an8t672c",
+      "file": "Screen Shot 2021-03-11 at 12.30.01 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "7eeda6a1dda66adb"
+    },
+    {
+      "id": "t32tja99",
+      "file": "Screen Shot 2021-03-11 at 12.30.06 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "d040c0b1de7ddebe"
+    },
+    {
+      "id": "25y1csmc",
+      "file": "Screen Shot 2021-03-11 at 12.30.44 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Toast",
+        "Avatar",
+        "Illustration"
+      ],
+      "hash": "6e8eef096a0fe0a4"
+    },
+    {
+      "id": "yq7fed43",
+      "file": "Screen Shot 2021-03-11 at 12.30.50 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "e563981f9ce0b953"
+    },
+    {
+      "id": "zcwbgepr",
+      "file": "Screen Shot 2021-03-11 at 12.31.37 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Segmented Control",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "432ef27bcda43b18"
+    },
+    {
+      "id": "n0mcnyfb",
+      "file": "Screen Shot 2021-03-11 at 12.31.44 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "694cfe6bbd3c74a3"
+    },
+    {
+      "id": "ja938anp",
+      "file": "Screen Shot 2021-03-11 at 12.31.49 PM.png",
+      "tags": [
+        "Loading",
+        "Progress Indicator",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "396463143865a957"
+    },
+    {
+      "id": "zh5t8rt5",
+      "file": "Screen Shot 2021-03-11 at 12.32.03 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "68f5dba342ccc2f0"
+    },
+    {
+      "id": "c4yy99x6",
+      "file": "Screen Shot 2021-03-11 at 12.32.07 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Toast"
+      ],
+      "hash": "9fecbdcb752cd49d"
+    },
+    {
+      "id": "zvp089eb",
+      "file": "Screen Shot 2021-03-11 at 12.32.11 PM.png",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "4e7596cd10f4c159"
+    },
+    {
+      "id": "qzqsnm57",
+      "file": "Screen Shot 2021-03-11 at 12.32.14 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "7fea360c396bcd9b"
+    },
+    {
+      "id": "thq22xqd",
+      "file": "Screen Shot 2021-03-11 at 12.32.40 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Divider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "39c4fa734360687f"
+    },
+    {
+      "id": "3wqfmp6g",
+      "file": "Screen Shot 2021-03-11 at 12.32.43 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "6052528cf92e3521"
+    },
+    {
+      "id": "cacnc9ew",
+      "file": "Screen Shot 2021-03-11 at 12.32.50 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Card"
+      ],
+      "hash": "59185737de0a4fd4"
+    },
+    {
+      "id": "yn9hw20n",
+      "file": "Screen Shot 2021-03-11 at 12.32.56 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3c31f39ad089ea64"
+    },
+    {
+      "id": "jkqzdxw5",
+      "file": "Screen Shot 2021-03-11 at 12.33.07 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "546eaa733e3f7ca2"
+    },
+    {
+      "id": "6devrerr",
+      "file": "Screen Shot 2021-03-11 at 12.33.11 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "53203027e5ca6063"
+    },
+    {
+      "id": "f62s7gdr",
+      "file": "Screen Shot 2021-03-11 at 12.33.20 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Toast",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "44a396de09ba19d3"
+    },
+    {
+      "id": "6df3mz8a",
+      "file": "Screen Shot 2021-03-11 at 12.33.31 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Button",
+        "Divider",
+        "Text Field"
+      ],
+      "hash": "eb33a114587e944d"
+    },
+    {
+      "id": "yhm91z4y",
+      "file": "Screen Shot 2021-03-11 at 12.33.34 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Button",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "d19e21ca38575330"
+    },
+    {
+      "id": "jnc06p53",
+      "file": "Screen Shot 2021-03-11 at 12.34.02 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Status Dot",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5f43a19481a5bca9"
+    },
+    {
+      "id": "mcs98m84",
+      "file": "Screen Shot 2021-03-11 at 12.34.09 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Toast"
+      ],
+      "hash": "61b4ad3fed5b6785"
+    },
+    {
+      "id": "5m7qp3by",
+      "file": "Screen Shot 2021-03-11 at 12.34.16 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Card",
+        "Segmented Control"
+      ],
+      "hash": "cf5430356c5f4bbb"
+    },
+    {
+      "id": "g8g49v2c",
+      "file": "Screen Shot 2021-03-11 at 12.34.35 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "551b9d2b45351256"
+    },
+    {
+      "id": "1kmc7hgm",
+      "file": "Screen Shot 2021-03-11 at 12.34.48 PM.png",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "63f2bbd6a6ebc78d"
+    },
+    {
+      "id": "5v5ar3ep",
+      "file": "Screen Shot 2021-03-11 at 12.35.01 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider",
+        "Table",
+        "Toast"
+      ],
+      "hash": "6dfae2169e395f8f"
+    },
+    {
+      "id": "qxganqbe",
+      "file": "Screen Shot 2021-03-11 at 12.35.09 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "462fecd33fc1f5ef"
+    },
+    {
+      "id": "dg2a6293",
+      "file": "Screen Shot 2021-03-11 at 12.35.25 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "fd4b9e1ffa1f1b0a"
+    },
+    {
+      "id": "k92ramem",
+      "file": "Screen Shot 2021-03-11 at 12.35.33 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "bd04d36ae1a3621f"
+    },
+    {
+      "id": "v3e6gb6v",
+      "file": "Screen Shot 2021-03-11 at 12.35.39 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "861256fc6b347e23"
+    },
+    {
+      "id": "ph58rct6",
+      "file": "Screen Shot 2021-03-11 at 12.35.55 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "99862e66216b71e9"
+    },
+    {
+      "id": "shzra068",
+      "file": "Screen Shot 2021-03-11 at 12.36.08 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Slider",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "70a80e6fae02dc62"
+    },
+    {
+      "id": "nr6g8qxm",
+      "file": "Screen Shot 2021-03-11 at 12.36.41 PM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "46b25573100a9941"
+    },
+    {
+      "id": "6jst4gke",
+      "file": "Screen Shot 2021-03-11 at 12.36.48 PM.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7c8cbf560810dcae"
+    }
+  ]
+}

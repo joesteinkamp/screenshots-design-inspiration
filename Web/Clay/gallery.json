@@ -1,0 +1,89 @@
+{
+  "name": "Clay",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "High Contrast"
+  ],
+  "tags": [
+    "Command Palette",
+    "CRM/Knowledge Base",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "xnjdp0r0",
+      "file": "Screen Shot 2022-10-29 at 10.03.11 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "b80beb68545610cd"
+    },
+    {
+      "id": "x83n7rvy",
+      "file": "Screen Shot 2022-10-29 at 9.48.10 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "7b81a7c3dd74ed0f"
+    },
+    {
+      "id": "cbbv4vwc",
+      "file": "Screen Shot 2022-10-29 at 9.48.22 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "e282c811c405b2ec"
+    },
+    {
+      "id": "g69apy2q",
+      "file": "Screen Shot 2022-10-29 at 9.48.36 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "362ec10cbe1eaca6"
+    },
+    {
+      "id": "2ghm5gw3",
+      "file": "Screen Shot 2022-10-29 at 9.48.49 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e2c573d5e1e172f4"
+    },
+    {
+      "id": "7yr1wyg0",
+      "file": "Screen Shot 2022-10-29 at 9.49.00 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "4dc8cfffb0b43a3a"
+    }
+  ]
+}

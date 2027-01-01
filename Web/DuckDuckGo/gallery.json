@@ -1,0 +1,111 @@
+{
+  "name": "DuckDuckGo",
+  "category": "Research & Search",
+  "styles": [
+    "Dark Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Search Engine",
+    "Grid Layout",
+    "Grid Gallery"
+  ],
+  "screenshots": [
+    {
+      "id": "etdq5vc5",
+      "file": "screenshot-duckduckgo.com-2020.04.01-13_38_34.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2426b8611495582a"
+    },
+    {
+      "id": "atewd2jr",
+      "file": "screenshot-duckduckgo.com-2020.04.01-13_38_50.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "421e7385cc42fc84"
+    },
+    {
+      "id": "n8kapmb2",
+      "file": "screenshot-duckduckgo.com-2020.04.01-13_39_07.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "44e068e1a497e117"
+    },
+    {
+      "id": "3thy33w9",
+      "file": "screenshot-duckduckgo.com-2020.04.01-13_39_28.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Search Bar"
+      ],
+      "hash": "8e029dddf41e4067"
+    },
+    {
+      "id": "hq8t224g",
+      "file": "screenshot-duckduckgo.com-2020.04.01-13_39_38.png",
+      "tags": [
+        "Browse & Discover",
+        "Carousel",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "49eff720f70adc3c"
+    },
+    {
+      "id": "e61mj8m2",
+      "file": "screenshot-duckduckgo.com-2020.04.01-13_39_49.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "90c2e8c16fef0886"
+    },
+    {
+      "id": "6d1t8w2y",
+      "file": "screenshot-duckduckgo.com-2020.04.01-13_40_21.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Switch",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "ebd67dc9d4796648"
+    }
+  ]
+}

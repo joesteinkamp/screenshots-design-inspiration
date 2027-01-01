@@ -1,0 +1,91 @@
+{
+  "name": "MyWeather",
+  "category": "Utilities & System",
+  "styles": [
+    "Illustrated",
+    "Minimalist",
+    "Pastel Palette"
+  ],
+  "tags": [
+    "Card Layout",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "mpxn6ff0",
+      "file": "20181210_034204000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Progress Indicator",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "523333aa9ec1b1b4"
+    },
+    {
+      "id": "hnmn7pz7",
+      "file": "20181210_034216000_iOS.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "cf462b582f64625f"
+    },
+    {
+      "id": "gpy81wbz",
+      "file": "20181210_034233000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field"
+      ],
+      "hash": "3e1c6c59459fe276"
+    },
+    {
+      "id": "ta4b47yk",
+      "file": "20181210_034307000_iOS.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Segmented Control",
+        "Button"
+      ],
+      "hash": "807c4d1432e8d173"
+    },
+    {
+      "id": "4gn9rbea",
+      "file": "20181210_034314000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f5695aae8d34c793"
+    },
+    {
+      "id": "4ne0nesx",
+      "file": "20181210_034321000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "d273b9905af62607"
+    }
+  ]
+}

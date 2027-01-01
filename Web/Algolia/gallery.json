@@ -1,0 +1,449 @@
+{
+  "name": "Algolia",
+  "category": "Development & No-code",
+  "styles": [
+    "Mixed Light & Dark"
+  ],
+  "tags": [
+    "Dashboard",
+    "Analytics",
+    "Developer-focused",
+    "Data Visualization",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "zhpehxn9",
+      "file": "Screen Shot 2021-08-04 at 8.29.57 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "4fd5d91c1baa585f"
+    },
+    {
+      "id": "nex8w2py",
+      "file": "Screen Shot 2021-08-04 at 8.30.04 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Dropdown Menu",
+        "Tile",
+        "Badge",
+        "Button"
+      ],
+      "hash": "d8bd8af758874ee1"
+    },
+    {
+      "id": "1znaqc2x",
+      "file": "Screen Shot 2021-08-04 at 8.30.21 PM.png",
+      "tags": [
+        "Dashboard",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Banner",
+        "Table",
+        "Accordion"
+      ],
+      "hash": "46d2eb495e7bf0ac"
+    },
+    {
+      "id": "brkf7g2f",
+      "file": "Screen Shot 2021-08-04 at 8.30.40 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Banner",
+        "Tab"
+      ],
+      "hash": "b234f071c7bf4ac1"
+    },
+    {
+      "id": "57s7bqdk",
+      "file": "Screen Shot 2021-08-04 at 8.30.45 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "e2b7fe9410af4428"
+    },
+    {
+      "id": "0p1yfhhy",
+      "file": "Screen Shot 2021-08-04 at 8.30.48 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Hero Image"
+      ],
+      "hash": "6d29ba5db8bd9e9a"
+    },
+    {
+      "id": "tvn90g06",
+      "file": "Screen Shot 2021-08-04 at 8.31.02 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "d1c184fa1b977a57"
+    },
+    {
+      "id": "cdc26w68",
+      "file": "Screen Shot 2021-08-04 at 8.32.21 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Card"
+      ],
+      "hash": "c81bd78955fa8196"
+    },
+    {
+      "id": "qzf6qkb2",
+      "file": "Screen Shot 2021-08-04 at 8.32.27 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "526371a75277d0f4"
+    },
+    {
+      "id": "zqe8cxmz",
+      "file": "Screen Shot 2021-08-04 at 8.32.37 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "45b1f2605c232afb"
+    },
+    {
+      "id": "c53tz96c",
+      "file": "Screen Shot 2021-08-04 at 8.32.46 PM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "bde3792d8fa4d596"
+    },
+    {
+      "id": "kfsjh28d",
+      "file": "Screen Shot 2021-08-04 at 8.33.22 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "1bc89e4d44938e47"
+    },
+    {
+      "id": "32g2ybmm",
+      "file": "Screen Shot 2021-08-04 at 8.34.05 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a3191babc4fbf578"
+    },
+    {
+      "id": "h8te8nfk",
+      "file": "Screen Shot 2021-08-04 at 8.35.32 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "a7acf8ca5a80a8c2"
+    },
+    {
+      "id": "zm1eqvm9",
+      "file": "Screen Shot 2021-08-04 at 8.36.09 PM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Accordion",
+        "Button",
+        "Toast"
+      ],
+      "hash": "a70cf2eb3f56b14e"
+    },
+    {
+      "id": "7rys2jnp",
+      "file": "Screen Shot 2021-08-04 at 8.36.46 PM.png",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "7a67530f3fb49ca8"
+    },
+    {
+      "id": "0t1k8qt4",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (1).png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "171938cebc1a1611"
+    },
+    {
+      "id": "p8dyazkm",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (10).png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "8b1f67eefcd1cc4c"
+    },
+    {
+      "id": "813kkkxw",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (11).png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "e3cd98a57434b225"
+    },
+    {
+      "id": "fjffn3g6",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (12).png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Side Navigation"
+      ],
+      "hash": "d7f6d37f8add67e1"
+    },
+    {
+      "id": "p5twxt7p",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (13).png",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Grid List",
+        "Progress Indicator",
+        "Table",
+        "Tab"
+      ],
+      "hash": "e8897c6fd8226ac7"
+    },
+    {
+      "id": "bts1zmcf",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (2).png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "1f5fa2485603e852"
+    },
+    {
+      "id": "qwt93t5r",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (3).png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "202da0f778cee7fa"
+    },
+    {
+      "id": "4z1qr95j",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (4).png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "503de8d98bcdc118"
+    },
+    {
+      "id": "rb3ycwh9",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (5).png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "1d045115a7024c01"
+    },
+    {
+      "id": "9j0amteg",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (6).png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "c203d47d7fdd34d8"
+    },
+    {
+      "id": "mmpyt3wz",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (7).png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "ed5e3805108a1e0a"
+    },
+    {
+      "id": "mqctt33w",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (8).png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "97d12dc7a24dadde"
+    },
+    {
+      "id": "8ef4g6c3",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop) (9).png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "38f11380577715b6"
+    },
+    {
+      "id": "32brvn52",
+      "file": "www.algolia.com_apps_M7UZDC8HEQ_dashboard(Desktop).png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "798b6e399f50b1af"
+    },
+    {
+      "id": "v53wy5er",
+      "file": "www.algolia.com_users_sign_in(Desktop).png",
+      "tags": [
+        "Login",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "09d3069397f0b4cf"
+    }
+  ]
+}

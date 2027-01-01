@@ -1,0 +1,82 @@
+{
+  "name": "Lonely Planet",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Image-heavy",
+    "Minimalist"
+  ],
+  "tags": [
+    "Card Layout",
+    "Map Integration"
+  ],
+  "screenshots": [
+    {
+      "id": "vrs75npk",
+      "file": "20190114_010650000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "78fbf3ebcce58a62"
+    },
+    {
+      "id": "dhd5679z",
+      "file": "20190114_010737000_iOS.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7203f30bddaddde5"
+    },
+    {
+      "id": "p57zkghb",
+      "file": "20190114_010743000_iOS.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Banner"
+      ],
+      "hash": "89d36eb8173b9a17"
+    },
+    {
+      "id": "vg3sg2x7",
+      "file": "20190114_010836000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Hero Image"
+      ],
+      "hash": "3a765b5f0370a126"
+    },
+    {
+      "id": "55anxssn",
+      "file": "20190114_010910000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "717785021d66b194"
+    }
+  ]
+}

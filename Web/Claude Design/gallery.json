@@ -1,0 +1,588 @@
+{
+  "name": "Claude Design",
+  "category": "Design & Creative",
+  "styles": [],
+  "tags": [
+    "AI Assistant",
+    "Chat Interface",
+    "Creative Workspace",
+    "Productivity"
+  ],
+  "screenshots": [
+    {
+      "id": "5q40z3wg",
+      "file": "Screenshot 2026-04-20 at 9.32.56 AM.png",
+      "tags": [
+        "Empty State",
+        "Multi-Column Layout",
+        "File Upload",
+        "Tab",
+        "Chip",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e4734e668c5e8502"
+    },
+    {
+      "id": "39hnz5a9",
+      "file": "Screenshot 2026-04-20 at 9.33.00 AM.png",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Tab",
+        "Chip",
+        "File Upload",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e4624ad08b236870"
+    },
+    {
+      "id": "1xacbtaa",
+      "file": "Screenshot 2026-04-20 at 9.34.13 AM.png",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Tab",
+        "Chip",
+        "File Upload",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "38f2fd2734a0efc5"
+    },
+    {
+      "id": "npzd62qj",
+      "file": "Screenshot 2026-04-20 at 9.34.31 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Multi-Column Layout",
+        "Tree",
+        "Thumbnail",
+        "Tab",
+        "File Upload",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1d486d297e11f339"
+    },
+    {
+      "id": "3c4hsxaz",
+      "file": "Screenshot 2026-04-20 at 9.35.00 AM.png",
+      "tags": [
+        "Canvas",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3279996529fd12e3"
+    },
+    {
+      "id": "tm6hk88f",
+      "file": "Screenshot 2026-04-20 at 9.42.54 AM.png",
+      "tags": [
+        "Canvas",
+        "Multi-Column Layout",
+        "Checkbox",
+        "Accordion",
+        "Card",
+        "Color Picker",
+        "Switch",
+        "Button"
+      ],
+      "hash": "deab4e29f93138de"
+    },
+    {
+      "id": "rb2f9vkn",
+      "file": "Screenshot 2026-07-29 at 6.44.11 AM.png",
+      "tags": [
+        "Action Option",
+        "Popover",
+        "Select",
+        "Grid List",
+        "Thumbnail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "58d4d10049cc04c3"
+    },
+    {
+      "id": "s81axcmt",
+      "file": "Screenshot 2026-07-29 at 6.44.15 AM.png",
+      "tags": [
+        "Action Option",
+        "Popover",
+        "Search Bar",
+        "Grid List",
+        "Select",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b52103d3eedb4910"
+    },
+    {
+      "id": "63zyjvm8",
+      "file": "Screenshot 2026-07-29 at 6.44.20 AM.png",
+      "tags": [
+        "Add & Create",
+        "Dialog",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "05357af01135dc34"
+    },
+    {
+      "id": "b8v4nb2d",
+      "file": "Screenshot 2026-07-29 at 6.44.26 AM.png",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "File Upload",
+        "Button",
+        "Link",
+        "Top Navigation Bar"
+      ],
+      "hash": "d742c2fa074751e9"
+    },
+    {
+      "id": "7ryzeq74",
+      "file": "Screenshot 2026-07-29 at 6.44.35 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Button",
+        "Link",
+        "Icon"
+      ],
+      "hash": "bec10a56b426adc1"
+    },
+    {
+      "id": "sxqbzbr2",
+      "file": "Screenshot 2026-07-29 at 6.44.56 AM.png",
+      "tags": [
+        "Action Option",
+        "Dropdown Menu",
+        "File Upload",
+        "Select",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ff93a65864064384"
+    },
+    {
+      "id": "s0frrf3v",
+      "file": "Screenshot 2026-07-29 at 6.45.02 AM.png",
+      "tags": [
+        "Action Option",
+        "Dropdown Menu",
+        "Stacked List",
+        "Select",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "847b6e377e11c7d7"
+    },
+    {
+      "id": "bj8rz801",
+      "file": "Screenshot 2026-07-29 at 6.45.16 AM.png",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Tile",
+        "Button",
+        "Icon"
+      ],
+      "hash": "375c2b733caab6a9"
+    },
+    {
+      "id": "257ww0sv",
+      "file": "Screenshot 2026-07-29 at 6.45.22 AM.png",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Tile",
+        "Button",
+        "Icon"
+      ],
+      "hash": "907c3b4894980b79"
+    },
+    {
+      "id": "pbv089n5",
+      "file": "Screenshot 2026-07-29 at 6.45.26 AM.png",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Chip",
+        "Button",
+        "Icon"
+      ],
+      "hash": "7ed7f47fa4250bed"
+    },
+    {
+      "id": "yhxa56k9",
+      "file": "Screenshot 2026-07-29 at 6.45.36 AM.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Dialog",
+        "Button",
+        "Icon"
+      ],
+      "hash": "6a9d1e2b17afac8a"
+    },
+    {
+      "id": "zsvvjqxg",
+      "file": "Screenshot 2026-07-29 at 6.45.43 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "5d06e3359c30ba94"
+    },
+    {
+      "id": "wzvh35ge",
+      "file": "Screenshot 2026-07-29 at 6.45.46 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "2670ce5acced8f16"
+    },
+    {
+      "id": "075wg4aa",
+      "file": "Screenshot 2026-07-29 at 6.45.49 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "0f5ea1cce06d574a"
+    },
+    {
+      "id": "s8y5mdtk",
+      "file": "Screenshot 2026-07-29 at 6.45.52 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "c65586daa7ec9a88"
+    },
+    {
+      "id": "qt51cex2",
+      "file": "Screenshot 2026-07-29 at 6.45.54 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "87cd9addb3acd346"
+    },
+    {
+      "id": "zmrb55b3",
+      "file": "Screenshot 2026-07-29 at 6.45.59 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "f73bb0477dfdaa57"
+    },
+    {
+      "id": "p7ff6ekf",
+      "file": "Screenshot 2026-07-29 at 6.46.07 AM.png",
+      "tags": [
+        "Feature Info",
+        "Popover",
+        "Stacked List",
+        "Button",
+        "Top Navigation Bar"
+      ],
+      "hash": "d65a4a358363800d"
+    },
+    {
+      "id": "pfcg4hvt",
+      "file": "Screenshot 2026-07-29 at 6.46.28 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Select",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Illustration"
+      ],
+      "hash": "a7182ab32a0cb28c"
+    },
+    {
+      "id": "ntwn45sv",
+      "file": "Screenshot 2026-07-29 at 6.46.36 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Grid List",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Button",
+        "Thumbnail"
+      ],
+      "hash": "189bd68c2779ac26"
+    },
+    {
+      "id": "4bswc113",
+      "file": "Screenshot 2026-07-29 at 6.46.44 AM.png",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Select",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "69117b42ec664fe1"
+    },
+    {
+      "id": "3sjnmpcw",
+      "file": "Screenshot 2026-07-29 at 6.46.48 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Select",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "9002d72269596f70"
+    },
+    {
+      "id": "z78ehgx9",
+      "file": "Screenshot 2026-07-29 at 9.04.56 AM.png",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Chip",
+        "Slider",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Top Navigation Bar"
+      ],
+      "hash": "6d6e82ef6b85091d"
+    },
+    {
+      "id": "ek8443mw",
+      "file": "Screenshot 2026-07-29 at 9.05.03 AM.png",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Chip",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Top Navigation Bar"
+      ],
+      "hash": "2a3ce6a881cc46be"
+    },
+    {
+      "id": "663hc331",
+      "file": "Screenshot 2026-07-29 at 9.05.07 AM.png",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Text Field",
+        "Grid List",
+        "Card",
+        "Thumbnail",
+        "Button",
+        "Chip"
+      ],
+      "hash": "17b1172d0623367c"
+    },
+    {
+      "id": "24bgkd58",
+      "file": "Screenshot 2026-07-29 at 9.07.44 AM.png",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Chip",
+        "Text Field",
+        "Button",
+        "Card",
+        "Top Navigation Bar"
+      ],
+      "hash": "5a252b4a56b3f648"
+    },
+    {
+      "id": "j8fm6qh1",
+      "file": "Screenshot 2026-07-29 at 9.07.53 AM.png",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Chip",
+        "Text Field",
+        "Button",
+        "Card",
+        "Top Navigation Bar"
+      ],
+      "hash": "3263f85f8df13ff1"
+    },
+    {
+      "id": "pe9fnme6",
+      "file": "Screenshot 2026-07-29 at 9.15.05 AM.png",
+      "tags": [
+        "Canvas",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Thumbnail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Chip"
+      ],
+      "hash": "15e65dccfdbc6b73"
+    },
+    {
+      "id": "jw105t8t",
+      "file": "Screenshot 2026-07-29 at 9.15.36 AM.png",
+      "tags": [
+        "Edit",
+        "Multi-Column Layout",
+        "Tree",
+        "Tab",
+        "Toolbar",
+        "Button",
+        "Thumbnail"
+      ],
+      "hash": "4f9fab4eb7be72d3"
+    },
+    {
+      "id": "gfpx9kyf",
+      "file": "Screenshot 2026-07-29 at 9.15.38 AM.png",
+      "tags": [
+        "Edit",
+        "Multi-Column Layout",
+        "Tree",
+        "Tab",
+        "Text Field",
+        "Toolbar",
+        "Color Picker",
+        "Thumbnail"
+      ],
+      "hash": "14c6e89baf436776"
+    },
+    {
+      "id": "yefc3xka",
+      "file": "Screenshot 2026-07-29 at 9.15.47 AM.png",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Thumbnail",
+        "Text Field",
+        "Button",
+        "Tooltip"
+      ],
+      "hash": "42a0fa24b35f0e4e"
+    },
+    {
+      "id": "nkjy77an",
+      "file": "Screenshot 2026-07-29 at 9.15.49 AM.png",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Popover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Toolbar",
+        "Thumbnail"
+      ],
+      "hash": "1ae0f3e0fa6e208b"
+    },
+    {
+      "id": "m37hgeye",
+      "file": "Screenshot 2026-07-29 at 9.16.23 AM.png",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Popover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Toolbar",
+        "Thumbnail"
+      ],
+      "hash": "36262d370b62818d"
+    },
+    {
+      "id": "3nnze3rb",
+      "file": "Screenshot 2026-07-29 at 9.16.37 AM.png",
+      "tags": [
+        "Canvas",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Thumbnail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Chip"
+      ],
+      "hash": "d9afad46dfcf19ee"
+    },
+    {
+      "id": "gvqv5c8c",
+      "file": "Screenshot 2026-07-29 at 9.16.55 AM.png",
+      "tags": [
+        "Action Option",
+        "Multi-Column Layout",
+        "Dropdown Menu",
+        "Stacked List",
+        "Thumbnail",
+        "Toolbar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "040509c0bb3ba9db"
+    },
+    {
+      "id": "nk32db0h",
+      "file": "Screenshot 2026-07-29 at 9.17.05 AM.png",
+      "tags": [
+        "Canvas",
+        "Multi-Column Layout",
+        "Text Field",
+        "Toolbar",
+        "Button",
+        "Card",
+        "Stacked List"
+      ],
+      "hash": "8aeddbc5cf6903a8"
+    }
+  ]
+}

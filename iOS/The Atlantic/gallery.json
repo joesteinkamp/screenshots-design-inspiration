@@ -1,0 +1,360 @@
+{
+  "name": "The Atlantic",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Text-led",
+    "Serif Typography",
+    "Editorial",
+    "High Contrast"
+  ],
+  "tags": [
+    "Minimalist List"
+  ],
+  "screenshots": [
+    {
+      "id": "32jzx0sy",
+      "file": "IMG_0873.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "59fbe7adb1b8452f"
+    },
+    {
+      "id": "gmc64060",
+      "file": "IMG_0874.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar",
+        "Tab"
+      ],
+      "hash": "69adb45986d09d9a"
+    },
+    {
+      "id": "a5qk6h8v",
+      "file": "IMG_0875.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Tab"
+      ],
+      "hash": "5794702493f55e08"
+    },
+    {
+      "id": "1qhh01zc",
+      "file": "IMG_0876.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5ac99382062adfc9"
+    },
+    {
+      "id": "dk23r6cc",
+      "file": "IMG_0877.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "5200290de11879f6"
+    },
+    {
+      "id": "ksy08pwp",
+      "file": "IMG_0878.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Button"
+      ],
+      "hash": "ee1016b9ec124a32"
+    },
+    {
+      "id": "sxkjph0e",
+      "file": "IMG_0879.PNG",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "7b02ea8e7b7e8e56"
+    },
+    {
+      "id": "r4c6wy5p",
+      "file": "IMG_0880.PNG",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "5de8f994b9af4c78"
+    },
+    {
+      "id": "xqvy4z8d",
+      "file": "IMG_0881.PNG",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "cc923ccb2c9809c7"
+    },
+    {
+      "id": "9mg95345",
+      "file": "IMG_0882.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "ecd10bf2248ae80c"
+    },
+    {
+      "id": "c5t9c8fc",
+      "file": "IMG_0883.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "c382f8ca66ba3949"
+    },
+    {
+      "id": "z2262ktz",
+      "file": "IMG_0884.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "ef50d9bba16ad2fc"
+    },
+    {
+      "id": "19xmwtmr",
+      "file": "IMG_0885.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "caa7da3dc34ed091"
+    },
+    {
+      "id": "jtcme0b9",
+      "file": "IMG_0886.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "f532cb8875729dd7"
+    },
+    {
+      "id": "xj8yshgs",
+      "file": "IMG_0887.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5032230b41a861eb"
+    },
+    {
+      "id": "7xbvtmcd",
+      "file": "IMG_0888.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "8fa9d4e4a52a5a3e"
+    },
+    {
+      "id": "fs4j6jtc",
+      "file": "IMG_0889.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "41f2f0d284091788"
+    },
+    {
+      "id": "cswvjgrf",
+      "file": "IMG_0890.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Text Field",
+        "Segmented Control",
+        "Button",
+        "Divider"
+      ],
+      "hash": "cb2cd3e7e506f473"
+    },
+    {
+      "id": "r8hkxx99",
+      "file": "IMG_0891.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "90dcf1ad08847e81"
+    },
+    {
+      "id": "fpdcs3t6",
+      "file": "IMG_0892.PNG",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "030f7e1de2de768f"
+    },
+    {
+      "id": "2qx820s9",
+      "file": "IMG_0893.PNG",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7ba0ce38b09bba64"
+    },
+    {
+      "id": "qbeqf0wz",
+      "file": "IMG_0894.PNG",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Divider",
+        "Button"
+      ],
+      "hash": "a3c21e3737df2b66"
+    },
+    {
+      "id": "qbpsfhqa",
+      "file": "IMG_0895.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d68053b6e267f13f"
+    },
+    {
+      "id": "4bys3v0m",
+      "file": "IMG_0896.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "05a4f49a6ee49a20"
+    },
+    {
+      "id": "qjcmar5j",
+      "file": "IMG_0897.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8da32531e477b537"
+    },
+    {
+      "id": "g2ev15h3",
+      "file": "IMG_0898.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Switch"
+      ],
+      "hash": "1f8505983c3ee873"
+    },
+    {
+      "id": "8s4gr94h",
+      "file": "IMG_0899.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "02e8e65cf2dcef5e"
+    },
+    {
+      "id": "hr1w6ve9",
+      "file": "IMG_0900.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Slider"
+      ],
+      "hash": "2e48404cfb197b13"
+    }
+  ]
+}

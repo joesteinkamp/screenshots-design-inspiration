@@ -1,0 +1,452 @@
+{
+  "name": "Claude",
+  "category": "AI Chat & Agents",
+  "styles": [],
+  "tags": [
+    "AI Assistant",
+    "Chat Interface",
+    "Conversational AI",
+    "Productivity",
+    "LLM"
+  ],
+  "screenshots": [
+    {
+      "id": "g37h70y5",
+      "file": "Screenshot 2026-04-20 at 8.31.49 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "480407db0bcb1949"
+    },
+    {
+      "id": "xj74t8tn",
+      "file": "Screenshot 2026-04-20 at 8.32.03 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ab1e276328138cac"
+    },
+    {
+      "id": "11ve0ga2",
+      "file": "Screenshot 2026-04-20 at 8.32.10 AM.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b3cadb0f7ae93d0a"
+    },
+    {
+      "id": "mnc09ba8",
+      "file": "Screenshot 2026-04-20 at 8.32.19 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "2d6b314d76a63f13"
+    },
+    {
+      "id": "afrg2d1p",
+      "file": "Screenshot 2026-04-20 at 8.32.26 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e8a2a650a0500eed"
+    },
+    {
+      "id": "nvvy2p7y",
+      "file": "Screenshot 2026-04-20 at 8.32.30 AM.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "18b74b14e6b17fa6"
+    },
+    {
+      "id": "bc4tjttx",
+      "file": "Screenshot 2026-04-20 at 8.32.42 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "28ec6bd06b811938"
+    },
+    {
+      "id": "6dbmwgmk",
+      "file": "Screenshot 2026-04-20 at 8.32.51 AM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "c761a74becc79b53"
+    },
+    {
+      "id": "ck7kef7r",
+      "file": "Screenshot 2026-04-20 at 8.33.00 AM.png",
+      "tags": [
+        "Chat Bot",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "3337e365391f35c2"
+    },
+    {
+      "id": "tksrc6rr",
+      "file": "Screenshot 2026-04-20 at 8.39.48 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Progress Indicator"
+      ],
+      "hash": "834b0b2cec282290"
+    },
+    {
+      "id": "417n2fv1",
+      "file": "Screenshot 2026-04-20 at 8.40.00 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e5de0a4c3aa3805e"
+    },
+    {
+      "id": "k7hyndw5",
+      "file": "Screenshot 2026-04-20 at 8.40.07 AM.png",
+      "tags": [
+        "Chat Bot",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Toast"
+      ],
+      "hash": "4acb2713fc49c12b"
+    },
+    {
+      "id": "h1189bbj",
+      "file": "Screenshot 2026-04-20 at 8.42.31 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "9a7e201893197fee"
+    },
+    {
+      "id": "gtxk75ty",
+      "file": "Screenshot 2026-04-20 at 8.42.42 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Page Control",
+        "Search Bar"
+      ],
+      "hash": "aa3d11c32be4fedd"
+    },
+    {
+      "id": "9gnn1w0j",
+      "file": "Screenshot 2026-04-20 at 8.44.07 AM.png",
+      "tags": [
+        "Chat Bot",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Color Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "1abb1bcb463b2b32"
+    },
+    {
+      "id": "40d0jnn4",
+      "file": "Screenshot 2026-09-02 at 9.21.34 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dark Mode",
+        "Dialog",
+        "Illustration",
+        "Page Control",
+        "Button"
+      ],
+      "hash": "d3c59256f8dc7fc7"
+    },
+    {
+      "id": "2pw27vk7",
+      "file": "Screenshot 2026-09-02 at 9.21.37 PM.png",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Dialog",
+        "Tile",
+        "Page Control",
+        "Button"
+      ],
+      "hash": "14294512680de807"
+    },
+    {
+      "id": "azesfv43",
+      "file": "Screenshot 2026-09-02 at 9.21.40 PM.png",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Dialog",
+        "Tile",
+        "Page Control",
+        "Button"
+      ],
+      "hash": "482e313bac3cc69e"
+    },
+    {
+      "id": "xtvqf2b2",
+      "file": "Screenshot 2026-09-02 at 9.21.43 PM.png",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Dialog",
+        "Stacked List",
+        "Icon",
+        "Page Control",
+        "Button"
+      ],
+      "hash": "5f404828849fbce0"
+    },
+    {
+      "id": "9t43zhd5",
+      "file": "Screenshot 2026-09-02 at 9.21.51 PM.png",
+      "tags": [
+        "Set",
+        "Dark Mode",
+        "Dialog",
+        "Text Field",
+        "Stacked List",
+        "Page Control",
+        "Button",
+        "Icon"
+      ],
+      "hash": "ce9d1ac4e12496c8"
+    },
+    {
+      "id": "yc1xerz2",
+      "file": "Screenshot 2026-09-02 at 9.22.31 PM.png",
+      "tags": [
+        "Set",
+        "Dark Mode",
+        "Dialog",
+        "Text Field",
+        "Stacked List",
+        "Page Control",
+        "Button",
+        "Icon"
+      ],
+      "hash": "3f71b624e860411d"
+    },
+    {
+      "id": "mm5jsxwd",
+      "file": "Screenshot_2026-07-24_at_1_19_51_PM_anon.png",
+      "tags": [
+        "Dashboard",
+        "Multi-Column Layout",
+        "Card",
+        "Table",
+        "Side Navigation",
+        "Button",
+        "Select"
+      ],
+      "hash": "49a16a093982375e"
+    },
+    {
+      "id": "423444b0",
+      "file": "Screenshot_2026-07-24_at_1_23_09_PM_anon.png",
+      "tags": [
+        "Dashboard",
+        "Multi-Column Layout",
+        "Card",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "c80c73180c3d785f"
+    },
+    {
+      "id": "xkzarcf5",
+      "file": "Screenshot_2026-07-24_at_1_23_19_PM_anon.png",
+      "tags": [
+        "Dashboard",
+        "Multi-Column Layout",
+        "Card",
+        "Table",
+        "Side Navigation",
+        "Segmented Control",
+        "Select"
+      ],
+      "hash": "d9250b7cab8eeae5"
+    },
+    {
+      "id": "0pfa0vnh",
+      "file": "Screenshot_2026-07-24_at_1_23_32_PM_anon.png",
+      "tags": [
+        "Chat Bot",
+        "Text Field",
+        "Chip",
+        "Button",
+        "Select",
+        "Side Navigation"
+      ],
+      "hash": "7c98161eef6c2296"
+    },
+    {
+      "id": "bhmwy1en",
+      "file": "Screenshot_2026-07-24_at_1_24_08_PM_anon.png",
+      "tags": [
+        "Dashboard",
+        "Multi-Column Layout",
+        "Card",
+        "Table",
+        "Segmented Control",
+        "Side Navigation",
+        "Button",
+        "Icon"
+      ],
+      "hash": "0122114490418c84"
+    },
+    {
+      "id": "23nafkcm",
+      "file": "Screenshot_2026-07-24_at_1_24_20_PM_anon.png",
+      "tags": [
+        "Dashboard",
+        "Multi-Column Layout",
+        "Card",
+        "Table",
+        "Side Navigation",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "289a82e528be5864"
+    },
+    {
+      "id": "xzqxg7br",
+      "file": "Screenshot_2026-07-24_at_1_24_44_PM_anon.png",
+      "tags": [
+        "Dashboard",
+        "Multi-Column Layout",
+        "Tab",
+        "Search Bar",
+        "Table",
+        "Card",
+        "Button",
+        "Side Navigation"
+      ],
+      "hash": "d62a61d76acc11aa"
+    },
+    {
+      "id": "egkh86av",
+      "file": "Screenshot_2026-07-24_at_1_24_55_PM_anon.png",
+      "tags": [
+        "Dashboard",
+        "Multi-Column Layout",
+        "Card",
+        "Segmented Control",
+        "Side Navigation",
+        "Icon"
+      ],
+      "hash": "c1baba78e4945391"
+    },
+    {
+      "id": "vfmpb7t8",
+      "file": "Screenshot_2026-07-24_at_1_26_19_PM_anon.png",
+      "tags": [
+        "Dashboard",
+        "Multi-Column Layout",
+        "Card",
+        "Table",
+        "Select",
+        "Segmented Control",
+        "Side Navigation",
+        "Button"
+      ],
+      "hash": "41a49c73dee2f80a"
+    },
+    {
+      "id": "32nfa96b",
+      "file": "Screenshot_2026-07-24_at_1_28_23_PM_anon.png",
+      "tags": [
+        "Billing",
+        "Multi-Column Layout",
+        "Side Navigation",
+        "Banner",
+        "Table",
+        "Button",
+        "Link",
+        "Divider"
+      ],
+      "hash": "061937fe7539e4c0"
+    },
+    {
+      "id": "cw914x3q",
+      "file": "Screenshot_2026-07-24_at_1_28_29_PM_anon.png",
+      "tags": [
+        "Settings & Preferences",
+        "Multi-Column Layout",
+        "Switch",
+        "Progress Indicator",
+        "Table",
+        "Search Bar",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "8c1df2cd5e81d87e"
+    },
+    {
+      "id": "7f25qqxn",
+      "file": "Screenshot_2026-07-24_at_1_28_45_PM_anon.png",
+      "tags": [
+        "Settings & Preferences",
+        "Multi-Column Layout",
+        "Switch",
+        "Progress Indicator",
+        "Table",
+        "Tab",
+        "Side Navigation",
+        "Select"
+      ],
+      "hash": "640c85da009b9462"
+    }
+  ]
+}

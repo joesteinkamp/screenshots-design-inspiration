@@ -1,0 +1,122 @@
+{
+  "name": "Nintendo",
+  "category": "Entertainment",
+  "styles": [
+    "Colorful",
+    "Minimalist",
+    "Illustrated"
+  ],
+  "tags": [
+    "Simple Navigation",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "94wbtdc7",
+      "file": "20181218_031653000_iOS.png",
+      "tags": [
+        "Signup",
+        "Banner",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "5a025dba0c4b55b1"
+    },
+    {
+      "id": "v7nz928z",
+      "file": "20181218_031656000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "5ecd4cf65a30df54"
+    },
+    {
+      "id": "47ckxvcy",
+      "file": "20181218_031658000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Link"
+      ],
+      "hash": "56cb119c457f219f"
+    },
+    {
+      "id": "xebvtp84",
+      "file": "20181218_031700000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Illustration",
+        "Icon"
+      ],
+      "hash": "9dec1a28fab91723"
+    },
+    {
+      "id": "988z44vt",
+      "file": "20181218_031704000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d87865198f8158fa"
+    },
+    {
+      "id": "z7nd007b",
+      "file": "20181218_031812000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "10cd86af515f3d82"
+    },
+    {
+      "id": "4zwdeqac",
+      "file": "20181218_031815000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6a183b004bb8a2ed"
+    },
+    {
+      "id": "z6rpkdc7",
+      "file": "20181218_031819000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "93d0dd99e0f47661"
+    },
+    {
+      "id": "mypggyng",
+      "file": "20181218_031823000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "6f24fb39c5ffa148"
+    }
+  ]
+}

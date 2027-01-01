@@ -1,0 +1,312 @@
+{
+  "name": "MixPanel",
+  "category": "Analytics & Data",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Analytics",
+    "Dashboard",
+    "Charts",
+    "Filters",
+    "SaaS"
+  ],
+  "screenshots": [
+    {
+      "id": "azdqd55x",
+      "file": "Dashboard.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e15f16f5d5551f60"
+    },
+    {
+      "id": "m68vxz56",
+      "file": "mixpanel-demo-1.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "86ff2b964187e044"
+    },
+    {
+      "id": "6e2j4bya",
+      "file": "mixpanel-demo-2.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "f34d5b4abfc87578"
+    },
+    {
+      "id": "2g26vfd7",
+      "file": "old_Dashboards.png",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "f0177c88950e5233"
+    },
+    {
+      "id": "1qkm9772",
+      "file": "old_Flows.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d14b47b9d5138c48"
+    },
+    {
+      "id": "vd2zpf9m",
+      "file": "old_Insights-report-visualization.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "d6abdd77e602d7b1"
+    },
+    {
+      "id": "8zdd5e13",
+      "file": "old_Mixpanel-Funnel-Analysis-.png",
+      "tags": [
+        "Charts",
+        "Progress Indicator",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "516bebb90f1ef786"
+    },
+    {
+      "id": "bxc2vwnv",
+      "file": "old_Mixpanel-Funnel-Analysis-report.png",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Badge"
+      ],
+      "hash": "266509fd70f36515"
+    },
+    {
+      "id": "rbkm9hmz",
+      "file": "old_Mixpanel-Retention-Analysis-of-two-cohorts.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Dropdown Menu",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "f06d2e7ada04a5a4"
+    },
+    {
+      "id": "b1zneeg4",
+      "file": "old_cohorts.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Text Field"
+      ],
+      "hash": "3e0e1516ba41443b"
+    },
+    {
+      "id": "ykm4e610",
+      "file": "old_custom-alerts.png",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu",
+        "Slider",
+        "Button"
+      ],
+      "hash": "743e1ce7d6ea7b8e"
+    },
+    {
+      "id": "7wz7fjxg",
+      "file": "old_granular-behavioral-targeting.png",
+      "tags": [
+        "Filter & Sort",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "143e8ef3c6d0675f"
+    },
+    {
+      "id": "wbqhh3ga",
+      "file": "old_group-analytics-hero-1.png",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "119b918a2a078e79"
+    },
+    {
+      "id": "ahfgtw62",
+      "file": "old_img-iq.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Toast",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "681958e31b889d32"
+    },
+    {
+      "id": "wcnmwnn3",
+      "file": "old_img24.png",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "174d31d8fd2f93b4"
+    },
+    {
+      "id": "9c1h4kmw",
+      "file": "old_img25.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Button",
+        "Divider"
+      ],
+      "hash": "9c1ccfd6f1dba625"
+    },
+    {
+      "id": "qf976qyb",
+      "file": "old_img26.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "392eef1953bd1d55"
+    },
+    {
+      "id": "p2p9j5sc",
+      "file": "old_img27.png",
+      "tags": [
+        "Dashboard",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Progress Indicator"
+      ],
+      "hash": "48b2b52af94f72e5"
+    },
+    {
+      "id": "kq1yghf9",
+      "file": "old_img37.png",
+      "tags": [
+        "Edit",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "44951c8547f0d4b0"
+    },
+    {
+      "id": "kp63m18q",
+      "file": "old_img38.png",
+      "tags": [
+        "Filter & Sort",
+        "Kanban Board",
+        "Multi-Column Layout",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Badge"
+      ],
+      "hash": "0811d437be95e873"
+    },
+    {
+      "id": "12kmd4fm",
+      "file": "old_img63.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Select"
+      ],
+      "hash": "c083e930328223dc"
+    },
+    {
+      "id": "69xsa5rt",
+      "file": "old_lexicon-data-dictionary-1.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "4afc62e40f77b8cd"
+    },
+    {
+      "id": "s16cfyzn",
+      "file": "old_user-group-1.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Divider",
+        "Table"
+      ],
+      "hash": "dc755d0f4c25baf5"
+    }
+  ]
+}

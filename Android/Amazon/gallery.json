@@ -1,0 +1,81 @@
+{
+  "name": "Amazon",
+  "category": "Shopping & Services",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Bold Promotional Cards",
+    "Filters",
+    "Product Grid",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "bqdcnk1k",
+      "file": "Screenshot_20260730-194003.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "60235000ec369bb3"
+    },
+    {
+      "id": "6evyz2s0",
+      "file": "Screenshot_20260730-194010.png",
+      "tags": [
+        "Home",
+        "Product Detail",
+        "Cart & Bag",
+        "Button",
+        "Card",
+        "Thumbnail",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7611bfb92cdf1e0f"
+    },
+    {
+      "id": "y154h4zg",
+      "file": "Screenshot_20260730-194037.png",
+      "tags": [
+        "Cart & Bag",
+        "Button",
+        "Checkbox",
+        "Rating Control",
+        "Progress Indicator",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "1ed88335514eef85"
+    },
+    {
+      "id": "bxp3chtt",
+      "file": "Screenshot_20260730-194046.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Drawer"
+      ],
+      "hash": "05342e7dd9c05aad"
+    },
+    {
+      "id": "e2s0wrfb",
+      "file": "Screenshot_20260730-194103.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0e405e63ed0ffc93"
+    }
+  ]
+}

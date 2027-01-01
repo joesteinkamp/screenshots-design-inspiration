@@ -1,0 +1,234 @@
+{
+  "name": "Outreach",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Dashboard",
+    "Enterprise SaaS",
+    "Sidebar Navigation",
+    "Analytics"
+  ],
+  "screenshots": [
+    {
+      "id": "5sb3m7qm",
+      "file": "1b7041462e9b1583cfea80d6620a58f0.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "b4650560c05829fb"
+    },
+    {
+      "id": "6329fwpf",
+      "file": "AnalyticsAndReporting-1.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bd74f419bc14afd4"
+    },
+    {
+      "id": "s13y8q6c",
+      "file": "AnalyticsAndReporting-2.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Tab"
+      ],
+      "hash": "2a31e7bbcb1d4399"
+    },
+    {
+      "id": "rz2gmygb",
+      "file": "CoachingAnalytics-1.png",
+      "tags": [
+        "Leaderboard",
+        "Badge",
+        "Card",
+        "Table",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e79986bda2c9916b"
+    },
+    {
+      "id": "ft4b53py",
+      "file": "CoachingAnalytics-2.png",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "76f70027f7a5a25a"
+    },
+    {
+      "id": "5e09fvtj",
+      "file": "Hero.png",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Tab",
+        "Text Field"
+      ],
+      "hash": "0f0ba9e37aff1293"
+    },
+    {
+      "id": "fg3kvydm",
+      "file": "SalesEmailAndTracking.png",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "873c6e815aba0e8c"
+    },
+    {
+      "id": "s21kc0ka",
+      "file": "SalesRepWorkflow-1.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Badge",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "a91e231d9a728cee"
+    },
+    {
+      "id": "pjgyntam",
+      "file": "SalesRepWorkflow-2.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "7bb15e7e75420ed4"
+    },
+    {
+      "id": "g7s8z48f",
+      "file": "SalesSequences-1.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "8338d913776eabcb"
+    },
+    {
+      "id": "qsxrb80y",
+      "file": "SalesSequences-2.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "6e548f780b7894a4"
+    },
+    {
+      "id": "ej18mpgb",
+      "file": "SalesSequences-3.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Icon"
+      ],
+      "hash": "87e5341cee7b0ddc"
+    },
+    {
+      "id": "tb6nx2jw",
+      "file": "meeting-types-thumbnail.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "423a3646a43ab5ea"
+    },
+    {
+      "id": "ynb04aat",
+      "file": "meetings1.png",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "3a1019420b72ec44"
+    },
+    {
+      "id": "sn6ve45v",
+      "file": "pre-call.png",
+      "tags": [
+        "Call",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "ba871b076d269fa2"
+    },
+    {
+      "id": "pxq40hrw",
+      "file": "sales-texting.jpg",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Toast",
+        "Search Bar"
+      ],
+      "hash": "f658cbca54235ede"
+    }
+  ]
+}

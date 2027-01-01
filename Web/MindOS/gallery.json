@@ -1,0 +1,327 @@
+{
+  "name": "MindOS",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Minimalist",
+    "Modern"
+  ],
+  "tags": [
+    "AI Assistant",
+    "Chat Interface",
+    "Onboarding",
+    "Avatar"
+  ],
+  "screenshots": [
+    {
+      "id": "4m6kk2da",
+      "file": "Screenshot 2024-03-28 at 12.16.27 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Link",
+        "Toast"
+      ],
+      "hash": "f8c2d3c2726d5681"
+    },
+    {
+      "id": "ybsz6nr3",
+      "file": "Screenshot 2024-03-28 at 12.16.42 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "285b1885c89b19dd"
+    },
+    {
+      "id": "g04we7vq",
+      "file": "Screenshot 2024-03-28 at 12.16.52 PM.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Card",
+        "Carousel",
+        "Text Field"
+      ],
+      "hash": "6f6bc83b53d6f8f6"
+    },
+    {
+      "id": "b1a7tc86",
+      "file": "Screenshot 2024-03-28 at 12.17.02 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "269c049f9a51de4f"
+    },
+    {
+      "id": "62hgtd63",
+      "file": "Screenshot 2024-03-28 at 12.17.30 PM.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "ab4ae44c05efffeb"
+    },
+    {
+      "id": "47mvjf0h",
+      "file": "Screenshot 2024-03-28 at 12.17.35 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Combobox",
+        "Icon"
+      ],
+      "hash": "5c156c812f913639"
+    },
+    {
+      "id": "57w9me7j",
+      "file": "Screenshot 2024-03-28 at 12.18.52 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "5c86934eda8f9ac3"
+    },
+    {
+      "id": "1t34nqh1",
+      "file": "Screenshot 2024-03-28 at 12.19.06 PM.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Dialog",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1e615348d501b03b"
+    },
+    {
+      "id": "j4mbs3mf",
+      "file": "Screenshot 2024-03-28 at 12.21.33 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9b87fef482162dd3"
+    },
+    {
+      "id": "0b76xppn",
+      "file": "Screenshot 2024-03-28 at 12.22.05 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "ed433005c455cfad"
+    },
+    {
+      "id": "5e6zdddg",
+      "file": "Screenshot 2024-03-28 at 12.22.41 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "0de867409ed5d534"
+    },
+    {
+      "id": "r2j2vdwk",
+      "file": "Screenshot 2024-03-28 at 12.22.48 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "d20cd1d1880a7ed8"
+    },
+    {
+      "id": "37z5nxy1",
+      "file": "Screenshot 2024-03-28 at 12.23.47 PM.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "40ad8fc4e9b7e311"
+    },
+    {
+      "id": "nb3v259w",
+      "file": "Screenshot 2024-03-28 at 12.24.06 PM.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "10ab6a7c8d0a93ea"
+    },
+    {
+      "id": "6ev5k3vy",
+      "file": "Screenshot 2024-03-28 at 12.25.01 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "b44a710eb0740b6e"
+    },
+    {
+      "id": "5h6t13wr",
+      "file": "Screenshot 2024-03-28 at 12.25.18 PM.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "6d124252afba79fc"
+    },
+    {
+      "id": "ccxtr03p",
+      "file": "Screenshot 2024-03-28 at 12.25.39 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "307e246ad9c6984d"
+    },
+    {
+      "id": "n2y00st0",
+      "file": "Screenshot 2024-03-28 at 12.25.42 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tab",
+        "Banner",
+        "Card"
+      ],
+      "hash": "184a3525562f76ee"
+    },
+    {
+      "id": "5bcpna30",
+      "file": "Screenshot 2024-03-28 at 12.25.45 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "718665e8bc937906"
+    },
+    {
+      "id": "zgm6fj0y",
+      "file": "Screenshot 2024-03-28 at 12.25.54 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Card",
+        "Icon"
+      ],
+      "hash": "8daae4ca1b3d1024"
+    },
+    {
+      "id": "kty4rxz6",
+      "file": "Screenshot 2024-03-28 at 12.25.58 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "6ffecb9b6c5da8d2"
+    },
+    {
+      "id": "psv3szs2",
+      "file": "Screenshot 2024-03-28 at 12.26.01 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "becaee7c0c9b45f6"
+    },
+    {
+      "id": "39h49txm",
+      "file": "Screenshot 2024-03-28 at 12.26.04 PM.png",
+      "tags": [
+        "Publish",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Banner",
+        "Progress Indicator"
+      ],
+      "hash": "353ae6b0943d5f59"
+    }
+  ]
+}

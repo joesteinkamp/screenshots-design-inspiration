@@ -1,0 +1,41 @@
+{
+  "name": "Resy",
+  "category": "Food & Dining",
+  "styles": [
+    "High Contrast"
+  ],
+  "tags": [
+    "Survey",
+    "Rating System",
+    "Minimalist Forms",
+    "Brand Accents"
+  ],
+  "screenshots": [
+    {
+      "id": "q9ze0g2z",
+      "file": "20190320_125101000_iOS.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9615595c0fbbea69"
+    },
+    {
+      "id": "bd4259yh",
+      "file": "20190320_125115000_iOS.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "b7988babb646f9bc"
+    }
+  ]
+}

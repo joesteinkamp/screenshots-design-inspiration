@@ -1,0 +1,876 @@
+{
+  "name": "Otter AI",
+  "category": "Notes & Documents",
+  "styles": [
+    "Mixed Light & Dark",
+    "Image-heavy",
+    "Information-dense"
+  ],
+  "tags": [
+    "Transcription Dashboard",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "kjxmxqt2",
+      "file": "Screen Shot 2019-11-03 at 8.06.59 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dialog",
+        "Icon"
+      ],
+      "hash": "0eaaec37efdb3dc1"
+    },
+    {
+      "id": "qrgdapa0",
+      "file": "Screen Shot 2019-11-03 at 8.07.17 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "306c55a716cf9030"
+    },
+    {
+      "id": "d180q9bs",
+      "file": "Screen Shot 2019-11-03 at 8.07.48 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Progress Indicator",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "8b6b1aece75ec0f0"
+    },
+    {
+      "id": "ycbptmbh",
+      "file": "Screen Shot 2019-11-03 at 8.08.04 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "cc535fa9638898dc"
+    },
+    {
+      "id": "atp5nc27",
+      "file": "Screen Shot 2019-11-03 at 8.08.17 PM.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "4aa893d92246903e"
+    },
+    {
+      "id": "ysqtdrer",
+      "file": "Screen Shot 2019-11-03 at 8.08.26 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "d1fe248385e6c3fe"
+    },
+    {
+      "id": "9ba1gr20",
+      "file": "Screen Shot 2019-11-03 at 8.09.25 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "b5acf8fa194cbe45"
+    },
+    {
+      "id": "wnaeabps",
+      "file": "Screen Shot 2019-11-03 at 8.09.32 PM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "a3634d9c9fd4f6d7"
+    },
+    {
+      "id": "6s82zhma",
+      "file": "Screen Shot 2019-11-03 at 8.09.50 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Card",
+        "Dialog",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "38d766caf689177f"
+    },
+    {
+      "id": "k79wewty",
+      "file": "Screen Shot 2019-11-03 at 8.09.56 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "aa0756bf0965c13c"
+    },
+    {
+      "id": "3z48rnjv",
+      "file": "Screen Shot 2019-11-03 at 8.10.38 PM.png",
+      "tags": [
+        "Home",
+        "My Account & Profile",
+        "Media Editor",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "hash": "b9a93713f172ef92"
+    },
+    {
+      "id": "bspvpztc",
+      "file": "Screen Shot 2019-11-03 at 8.13.03 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7962a142602ec528"
+    },
+    {
+      "id": "vqeeff8c",
+      "file": "Screen Shot 2019-11-03 at 8.13.31 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile",
+        "Search Bar"
+      ],
+      "hash": "f96a6f3c32d5afe5"
+    },
+    {
+      "id": "33baf6qn",
+      "file": "Screen Shot 2019-11-03 at 8.14.05 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "4ab1fe773cca6e7f"
+    },
+    {
+      "id": "cnnec9mp",
+      "file": "Screen Shot 2019-11-03 at 8.14.17 PM.png",
+      "tags": [
+        "Home",
+        "My Account & Profile",
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "4fe86f32a98bb2a9"
+    },
+    {
+      "id": "bk236p75",
+      "file": "Screen Shot 2019-11-03 at 8.14.40 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "43293e41b25dab5d"
+    },
+    {
+      "id": "1vd3x95w",
+      "file": "Screen Shot 2019-11-03 at 8.15.02 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "8b285002010c1fbc"
+    },
+    {
+      "id": "62e66vgn",
+      "file": "Screen Shot 2019-11-03 at 8.15.37 PM.png",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "6801a1dba9f34858"
+    },
+    {
+      "id": "f6cvf0cj",
+      "file": "Screen Shot 2019-11-03 at 8.15.58 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Card",
+        "Dialog",
+        "Text Field",
+        "Tooltip"
+      ],
+      "hash": "67a1721c7027bc3a"
+    },
+    {
+      "id": "nzt4bssf",
+      "file": "screencapture-2019-11-03-20_06_17.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "38b89b04eff858ed"
+    },
+    {
+      "id": "v4m1p05f",
+      "file": "screencapture-2019-11-03-20_06_28.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "e57245094ce4885b"
+    },
+    {
+      "id": "b4rvv43m",
+      "file": "screencapture-2019-11-03-20_06_41.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Side Navigation",
+        "Banner"
+      ],
+      "hash": "d37cbdd7377adb32"
+    },
+    {
+      "id": "c9shdt0z",
+      "file": "screencapture-2019-11-03-20_08_48.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Side Navigation",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "ee36cdb4a418fae3"
+    },
+    {
+      "id": "b7cqtegy",
+      "file": "screencapture-2019-11-03-20_08_54.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Search Bar"
+      ],
+      "hash": "7ca43c5abbe56048"
+    },
+    {
+      "id": "kcghawn6",
+      "file": "screencapture-2019-11-03-20_16_19.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "2202878e755b8804"
+    },
+    {
+      "id": "v6k69npn",
+      "file": "screencapture-2019-11-03-20_16_59.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "a3d7ec2ad8e92550"
+    },
+    {
+      "id": "jjaqz5sf",
+      "file": "screencapture-2019-11-03-20_17_57.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2b57d9ca0d3ab943"
+    },
+    {
+      "id": "2zrh1zyt",
+      "file": "screencapture-2019-11-03-20_18_15.png",
+      "tags": [
+        "Action Option",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "ec2354b9ef37330f"
+    },
+    {
+      "id": "m17a59ff",
+      "file": "screencapture-2019-11-03-20_18_23.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "be121a627add6d4d"
+    },
+    {
+      "id": "0mctnddm",
+      "file": "screencapture-2019-11-03-20_18_55.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "55b121a37c6b2e01"
+    },
+    {
+      "id": "6tab6wcb",
+      "file": "screencapture-2019-11-03-20_19_03.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "a059238cf67a3c6a"
+    },
+    {
+      "id": "s4t64zwp",
+      "file": "screencapture-2019-11-03-20_19_16.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "b22e0461b4284ef4"
+    },
+    {
+      "id": "tvy2e099",
+      "file": "screencapture-2019-11-03-20_19_26.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "72fdacf6195efc61"
+    },
+    {
+      "id": "yzj6ma52",
+      "file": "screencapture-2019-11-03-20_19_37.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Side Navigation",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "921b8db20aa6591f"
+    },
+    {
+      "id": "z6nzj3gb",
+      "file": "screencapture-2019-11-03-20_20_16.png",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Divider",
+        "Progress Indicator",
+        "Search Bar"
+      ],
+      "hash": "a3c37f45668ede37"
+    },
+    {
+      "id": "nk3v01f3",
+      "file": "z_extras_image0-1.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "bc30aaece8044c05"
+    },
+    {
+      "id": "vdsn8dtg",
+      "file": "z_extras_image0-2.png",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ea702916f5c91bb7"
+    },
+    {
+      "id": "2jx6drzr",
+      "file": "z_extras_image0-3.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "a33cd0c2fc3d94fb"
+    },
+    {
+      "id": "g8w9rf73",
+      "file": "z_extras_image1 (1).png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "934fd28f43462022"
+    },
+    {
+      "id": "qkcd6vb4",
+      "file": "z_extras_image1 (2).png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "8e8c74cb047c7bca"
+    },
+    {
+      "id": "b22vnfqw",
+      "file": "z_extras_image1 (3).png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "1c80d4df243bd1df"
+    },
+    {
+      "id": "43qjhkyb",
+      "file": "z_extras_image1.png",
+      "tags": [
+        "Note Detail",
+        "Text Field"
+      ],
+      "hash": "baa3c7fa9b1a2ef2"
+    },
+    {
+      "id": "0kfrfs79",
+      "file": "z_extras_image10.jpg",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "6129d6d47008510a"
+    },
+    {
+      "id": "77kjzxjn",
+      "file": "z_extras_image12.jpg",
+      "tags": [
+        "Other Content",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "756f04369029c67c"
+    },
+    {
+      "id": "z8sa10r1",
+      "file": "z_extras_image13.png",
+      "tags": [
+        "Other Content",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Link"
+      ],
+      "hash": "9cdfcdd203c2557d"
+    },
+    {
+      "id": "9690zf82",
+      "file": "z_extras_image2 (1).png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ef027578d629e2ab"
+    },
+    {
+      "id": "s734j596",
+      "file": "z_extras_image2.jpg",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9e94c72151d7f910"
+    },
+    {
+      "id": "ahcv7vpf",
+      "file": "z_extras_image2.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Avatar",
+        "Editable Text",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "7a197f19cc990c55"
+    },
+    {
+      "id": "x5p90wz8",
+      "file": "z_extras_image4.jpg",
+      "tags": [
+        "Pricing",
+        "Text Field",
+        "Progress Indicator",
+        "Button"
+      ],
+      "hash": "17daf5ef97f050bb"
+    },
+    {
+      "id": "f6qk80s6",
+      "file": "z_extras_image5 (1).png",
+      "tags": [
+        "Other Content",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "2766600d1a323cc5"
+    },
+    {
+      "id": "zp0hm316",
+      "file": "z_extras_image5 (2).png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "48383c0826207ab6"
+    },
+    {
+      "id": "4h4ypqx0",
+      "file": "z_extras_image5.jpg",
+      "tags": [
+        "Browse & Discover",
+        "Text Field"
+      ],
+      "hash": "8b665bf9b4ae69de"
+    },
+    {
+      "id": "a9weq4h2",
+      "file": "z_extras_image5.png",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Progress Indicator",
+        "Text Field",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "97da5fa13ddf52f1"
+    },
+    {
+      "id": "y32fceyv",
+      "file": "z_extras_image6 (1).png",
+      "tags": [
+        "Audio & Video Recorder",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8d08d7bc9d6418de"
+    },
+    {
+      "id": "e0bb9z1w",
+      "file": "z_extras_image6.jpg",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "1bd605c82acc8f35"
+    },
+    {
+      "id": "etggwes7",
+      "file": "z_extras_image6.png",
+      "tags": [
+        "Chat Detail",
+        "Link",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "23646d3c47c3ccee"
+    },
+    {
+      "id": "shmyzhcs",
+      "file": "z_extras_image7 (1).png",
+      "tags": [
+        "Other Content",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "005645659d8eac4a"
+    },
+    {
+      "id": "smj954h7",
+      "file": "z_extras_image7 (2).png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f6294f2dce8fedc7"
+    },
+    {
+      "id": "psd2kd38",
+      "file": "z_extras_image7.jpg",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "62125df2c51c0761"
+    },
+    {
+      "id": "vd9v9nf1",
+      "file": "z_extras_image7.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "6f124ecd78fa3190"
+    },
+    {
+      "id": "j8017ybz",
+      "file": "z_extras_image8.jpg",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cdc5714b7c9aa381"
+    },
+    {
+      "id": "syr70cf4",
+      "file": "z_extras_image8.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "f18d120ad8033880"
+    },
+    {
+      "id": "t9nz0jhq",
+      "file": "z_extras_image9 (1).png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "934fd28f43462022"
+    },
+    {
+      "id": "wggc3a4e",
+      "file": "z_extras_image9 (2).png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Dropdown Menu"
+      ],
+      "hash": "9ab81332d956bfb8"
+    },
+    {
+      "id": "my3mhdgs",
+      "file": "z_extras_image9 (3).png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "30c8eeed63a86ccf"
+    },
+    {
+      "id": "pyjnw5kz",
+      "file": "z_extras_image9.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "30c8eeed63a86ccf"
+    },
+    {
+      "id": "jmvs6rpd",
+      "file": "z_extras_otter-hero-screens-2.png",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Search",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "139e361c0b21b5a2"
+    },
+    {
+      "id": "k837m1h3",
+      "file": "z_extras_product-image.png",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "b214603d85d07fc7"
+    }
+  ]
+}

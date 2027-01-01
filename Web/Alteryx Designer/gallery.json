@@ -1,0 +1,109 @@
+{
+  "name": "Alteryx Designer",
+  "category": "Analytics & Data",
+  "styles": [
+    "Technical",
+    "Information-dense"
+  ],
+  "tags": [
+    "Node-based Canvas",
+    "Workflow Builder",
+    "Functional",
+    "Canvas"
+  ],
+  "screenshots": [
+    {
+      "id": "6gtt6dqh",
+      "file": "Accelerate-Outcomes-Low-Code-No-Code.gif",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Table",
+        "Banner"
+      ],
+      "hash": "ae427b66ff4d4e53"
+    },
+    {
+      "id": "jdpt0g5v",
+      "file": "Automate-Actions.gif",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Divider"
+      ],
+      "hash": "31d79ba2842c44d1"
+    },
+    {
+      "id": "4tnsxh6s",
+      "file": "Automate-Business-Processes-_v2.gif",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "dd8dd8db465da01d"
+    },
+    {
+      "id": "ywny12a6",
+      "file": "Enrich-Insights-Location-Intelligence.gif",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "d58061af72a771dd"
+    },
+    {
+      "id": "vd8myt5t",
+      "file": "Experience-Faster-Smarter-Data-Prep-copy.gif",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Dropdown Menu",
+        "Banner"
+      ],
+      "hash": "b410b5e030b68f15"
+    },
+    {
+      "id": "5b1mx7fb",
+      "file": "Speed-Text-Mining-PDF.gif",
+      "tags": [
+        "Other Content",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "a35de64f814570b4"
+    },
+    {
+      "id": "yt8mhadq",
+      "file": "Visualize-and-Profile-HQ-Data.gif",
+      "tags": [
+        "Canvas",
+        "Tile",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tab",
+        "Segmented Control"
+      ],
+      "hash": "416543bc43a06eb9"
+    }
+  ]
+}

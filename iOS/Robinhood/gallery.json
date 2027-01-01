@@ -1,0 +1,518 @@
+{
+  "name": "Robinhood",
+  "category": "Investing & Markets",
+  "styles": [
+    "Dark Mode",
+    "Colorful",
+    "Green Accents",
+    "Illustrated",
+    "Minimalist"
+  ],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "5rvjdzww",
+      "file": "20180415_160701000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f98ffbc5f0ed466d"
+    },
+    {
+      "id": "rq4pd63f",
+      "file": "20180415_160705000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cbd6c763053edcc8"
+    },
+    {
+      "id": "2febvwky",
+      "file": "20180415_160709000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "7bc40be07cd7e798"
+    },
+    {
+      "id": "758g218s",
+      "file": "20180415_160713000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Text Field"
+      ],
+      "hash": "d974bef7f9e5a83f"
+    },
+    {
+      "id": "as3rzwex",
+      "file": "20180415_160718000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e60a8a1b0b88f4bc"
+    },
+    {
+      "id": "pf0hjrna",
+      "file": "20180415_160721000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "90639fa2457c2b43"
+    },
+    {
+      "id": "nrtg9cv5",
+      "file": "20180415_160724000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "38b66c3e7f28fda2"
+    },
+    {
+      "id": "68kygaw7",
+      "file": "20180415_160726000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "089907e434d70ef7"
+    },
+    {
+      "id": "dhgbbfzk",
+      "file": "20180415_160728000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "6c28b5dbe1753e57"
+    },
+    {
+      "id": "9cywvvd9",
+      "file": "20180415_160733000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "d40be9e94b40dedb"
+    },
+    {
+      "id": "9s627941",
+      "file": "20180415_160738000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "64dcb1d7a3b387cf"
+    },
+    {
+      "id": "zs81qt0r",
+      "file": "20180415_160742000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6423cd88b975f2c0"
+    },
+    {
+      "id": "csdk83nk",
+      "file": "20180415_160745000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2c2fd1869d7397c4"
+    },
+    {
+      "id": "cjfs9d14",
+      "file": "20180415_160751000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Loading Indicator",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "36b888ea9d390089"
+    },
+    {
+      "id": "r1r47pee",
+      "file": "20180415_160757000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "db18de37b1139105"
+    },
+    {
+      "id": "t6d07p6v",
+      "file": "20181205_193103000_iOS.png",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Icon",
+        "Avatar",
+        "Banner",
+        "Text Field"
+      ],
+      "hash": "f6081a912a88636b"
+    },
+    {
+      "id": "kj3t9djk",
+      "file": "20181213_203643000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "79d1fc109496343d"
+    },
+    {
+      "id": "twkyxd5a",
+      "file": "20181213_203648000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "5b4001b23e03e7e2"
+    },
+    {
+      "id": "2kxct29r",
+      "file": "20181215_171320000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "71376bd1fcf1356c"
+    },
+    {
+      "id": "svq5hgab",
+      "file": "20181215_220415000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "b6650504c888b5f9"
+    },
+    {
+      "id": "5xay6mrq",
+      "file": "20181215_220428000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "f2270f3ee2d297e1"
+    },
+    {
+      "id": "6zs2gctg",
+      "file": "20181215_220458000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "c6225886034a073d"
+    },
+    {
+      "id": "z3ern8k3",
+      "file": "20181226_143816000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "84b6d5476c3a0427"
+    },
+    {
+      "id": "cb8ns1d8",
+      "file": "20181226_143829000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "8c94a87a2be7e8e9"
+    },
+    {
+      "id": "px0xtzc1",
+      "file": "20181226_143833000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "9e3ba1493ae87885"
+    },
+    {
+      "id": "tey43gg3",
+      "file": "20181226_143837000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4618a096aef58bda"
+    },
+    {
+      "id": "gbq6j1gd",
+      "file": "20181226_143841000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "066ed7ed18211d6c"
+    },
+    {
+      "id": "6cnynbbb",
+      "file": "20181226_143844000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "3f42448b507e7c15"
+    },
+    {
+      "id": "ezgpdhns",
+      "file": "20181226_143847000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Badge"
+      ],
+      "hash": "6634f981a5ddca57"
+    },
+    {
+      "id": "abez6xkw",
+      "file": "20181226_143856000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "393d56067ca0c2fe"
+    },
+    {
+      "id": "vppm7n0z",
+      "file": "20181226_143902000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "77def7a03a8abcd1"
+    },
+    {
+      "id": "3es55xt3",
+      "file": "20181226_143919000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Slider"
+      ],
+      "hash": "157ec46a180a4136"
+    },
+    {
+      "id": "f962nzg8",
+      "file": "20181226_143926000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "697637da0183ab43"
+    },
+    {
+      "id": "qht26q41",
+      "file": "IMG_1325.PNG.png",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "c7540ed0de197995"
+    },
+    {
+      "id": "d0enwyv4",
+      "file": "IMG_1326.PNG.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d181272b94bc504d"
+    },
+    {
+      "id": "d0yr0r1k",
+      "file": "IMG_1327.PNG.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Card"
+      ],
+      "hash": "9323f15ce03161a5"
+    },
+    {
+      "id": "r93xnjh8",
+      "file": "IMG_1328.PNG.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4897ea879b341705"
+    },
+    {
+      "id": "se73fy4j",
+      "file": "IMG_1329.PNG.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "db2bf9187f90ce22"
+    },
+    {
+      "id": "46pb04jv",
+      "file": "IMG_1330.PNG.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "9697a3f4eb932bea"
+    },
+    {
+      "id": "veft3qj1",
+      "file": "IMG_1331.PNG.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "0c857806dc6cca8c"
+    },
+    {
+      "id": "mz6m6jjw",
+      "file": "IMG_1332.PNG.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "01bd7a01b81a44eb"
+    },
+    {
+      "id": "ajrzyt4f",
+      "file": "IMG_1333.PNG.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "cea3aa58602f62bb"
+    },
+    {
+      "id": "aw8s108v",
+      "file": "IMG_1334.PNG.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "bac1ff28ace41f15"
+    }
+  ]
+}

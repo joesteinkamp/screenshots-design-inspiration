@@ -1,0 +1,451 @@
+{
+  "name": "Bloomberg",
+  "category": "News & Reading",
+  "styles": [
+    "Text-led"
+  ],
+  "tags": [
+    "News Feed",
+    "Permission Dialog",
+    "Subscription Paywall",
+    "Financial Data",
+    "Article View",
+    "Tab Bar Navigation",
+    "Multimedia"
+  ],
+  "screenshots": [
+    {
+      "id": "4ympahzk",
+      "file": "IMG_6930.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "861d015d56b0dc48"
+    },
+    {
+      "id": "f85zcs5v",
+      "file": "IMG_6931.png",
+      "tags": [
+        "Notifications",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b6548ad8358475f0"
+    },
+    {
+      "id": "hyq18jh0",
+      "file": "IMG_6932.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "a6dfcf3462d0cde5"
+    },
+    {
+      "id": "kezzdkek",
+      "file": "IMG_6933.png",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "c65a6ecef24b6d7d"
+    },
+    {
+      "id": "nq03mrcq",
+      "file": "IMG_6934.png",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "2103bc00dbcbbd74"
+    },
+    {
+      "id": "x98mfyyk",
+      "file": "IMG_6935.png",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Carousel",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "a71c04f43d9a9588"
+    },
+    {
+      "id": "jkk9q8cx",
+      "file": "IMG_6936.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Divider"
+      ],
+      "hash": "de24d505e77ce058"
+    },
+    {
+      "id": "cff6cz8y",
+      "file": "IMG_6937.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Divider"
+      ],
+      "hash": "eaab6d095294fc19"
+    },
+    {
+      "id": "gphk97b1",
+      "file": "IMG_6938.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "4b3d6341b5d5cb48"
+    },
+    {
+      "id": "bw0p51d7",
+      "file": "IMG_6939.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "39b6c4fc7456f9f9"
+    },
+    {
+      "id": "35fkeabb",
+      "file": "IMG_6940.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "f9336628bb8dddb9"
+    },
+    {
+      "id": "fx26vz5e",
+      "file": "IMG_6941.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "9853f40044cc4396"
+    },
+    {
+      "id": "0xvyk68w",
+      "file": "IMG_6942.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "de4c1003bb31106e"
+    },
+    {
+      "id": "pvps4ydh",
+      "file": "IMG_6943.png",
+      "tags": [
+        "News Feed",
+        "Text Field"
+      ],
+      "hash": "ba185ad649cc1fed"
+    },
+    {
+      "id": "2nd322x9",
+      "file": "IMG_6944.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "53e34de2b9e0ae8c"
+    },
+    {
+      "id": "8yywzysv",
+      "file": "IMG_6945.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "952ed53888198a14"
+    },
+    {
+      "id": "ncxgzzpn",
+      "file": "IMG_6946.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "a937621de41f4790"
+    },
+    {
+      "id": "nhyzzrxc",
+      "file": "IMG_6947.png",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "535fe6461764a473"
+    },
+    {
+      "id": "69knbwe6",
+      "file": "IMG_6948.png",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "42b9249500492524"
+    },
+    {
+      "id": "24afp0be",
+      "file": "IMG_6949.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "7d9357682cd2ea89"
+    },
+    {
+      "id": "vbmgm8kw",
+      "file": "IMG_6950.png",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Card",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "8e1b0d2107bd7797"
+    },
+    {
+      "id": "dmjyec5m",
+      "file": "IMG_6951.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "1ab0928c8731ba25"
+    },
+    {
+      "id": "84n1etn2",
+      "file": "IMG_6952.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field"
+      ],
+      "hash": "d8f63bce703b5bef"
+    },
+    {
+      "id": "9ajv4j8a",
+      "file": "IMG_8338.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "d06b086f7266f654"
+    },
+    {
+      "id": "6wd9n35m",
+      "file": "IMG_8339.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Top Navigation Bar"
+      ],
+      "hash": "29862028208bdf94"
+    },
+    {
+      "id": "m36khsjg",
+      "file": "IMG_8340.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "050bd871fe448846"
+    },
+    {
+      "id": "gbtjpmtx",
+      "file": "IMG_8341.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f4d588599fe73f0e"
+    },
+    {
+      "id": "rgqvbw04",
+      "file": "IMG_8342.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "551f1f0b20d2b921"
+    },
+    {
+      "id": "47p0fp6p",
+      "file": "IMG_8343.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "965716fc1d16e0e1"
+    },
+    {
+      "id": "05fs5kwm",
+      "file": "IMG_8344.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "ac023d46c21fcae3"
+    },
+    {
+      "id": "fdk69zqn",
+      "file": "IMG_8345.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "91bb65c287fd14ad"
+    },
+    {
+      "id": "77ne9kx5",
+      "file": "IMG_8346.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "28cd1eb0a0bb2783"
+    },
+    {
+      "id": "v6f8gk4y",
+      "file": "IMG_8347.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "62d2dc93fbb1e292"
+    },
+    {
+      "id": "jtg0ht2q",
+      "file": "IMG_8348.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Divider"
+      ],
+      "hash": "56a3f3f27e522873"
+    }
+  ]
+}

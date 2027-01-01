@@ -1,0 +1,55 @@
+{
+  "name": "Yahoo Finance",
+  "category": "Investing & Markets",
+  "styles": [
+    "Retro"
+  ],
+  "tags": [
+    "Finance",
+    "Market Data",
+    "Dashboard",
+    "Charts",
+    "News"
+  ],
+  "screenshots": [
+    {
+      "id": "re1pyvmf",
+      "file": "Screen Shot 2019-08-21 at 10.28.28 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "e55961dcd81e4f57"
+    },
+    {
+      "id": "0d18g1qy",
+      "file": "Screen Shot 2019-08-21 at 10.28.34 AM.png",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Icon"
+      ],
+      "hash": "3a3c606d44d7c50a"
+    },
+    {
+      "id": "7jq9vbha",
+      "file": "screencapture-finance-yahoo-portfolios-2019-08-21-10_33_12.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "cdf2c06c44da4f92"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "name": "Craft",
+  "category": "Notes & Documents",
+  "styles": [
+    "Minimalist",
+    "Clean",
+    "Apple Native"
+  ],
+  "tags": [
+    "Document Editor",
+    "Block-based Interface",
+    "Multi-column Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "m9z0schx",
+      "file": "Screen Shot 2021-04-18 at 8.53.05 AM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "94511ce2ffdd4224"
+    },
+    {
+      "id": "7awmzy55",
+      "file": "Screen Shot 2021-04-18 at 8.53.10 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Card",
+        "Icon"
+      ],
+      "hash": "91629513c7bab81b"
+    },
+    {
+      "id": "j55ckfw0",
+      "file": "Screen Shot 2021-04-18 at 8.53.16 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "cbe95785b006329c"
+    },
+    {
+      "id": "23zg46sb",
+      "file": "Screen Shot 2021-04-18 at 8.53.19 AM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "e7f5bc7314cbe704"
+    },
+    {
+      "id": "hkk0vpfb",
+      "file": "Screen Shot 2021-04-18 at 8.53.25 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e8074ccec324689c"
+    },
+    {
+      "id": "tvb45zej",
+      "file": "Screen Shot 2021-04-18 at 8.53.29 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Tab"
+      ],
+      "hash": "305f43132c6b0041"
+    },
+    {
+      "id": "585ccev0",
+      "file": "Screen Shot 2021-04-18 at 8.53.36 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "15878f50e246b572"
+    },
+    {
+      "id": "f960ve9r",
+      "file": "Screen Shot 2021-04-18 at 8.53.39 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "5d8ec91b710b67da"
+    },
+    {
+      "id": "h049kptw",
+      "file": "Screen Shot 2021-04-18 at 8.53.41 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar"
+      ],
+      "hash": "2402999b637005a2"
+    },
+    {
+      "id": "qqskacmk",
+      "file": "Screen Shot 2021-04-18 at 8.53.43 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Table",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "71da73d6a9743973"
+    },
+    {
+      "id": "nyhn0fte",
+      "file": "Screen Shot 2021-04-18 at 8.53.45 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "83f172ac528eb501"
+    },
+    {
+      "id": "fbx7wnd0",
+      "file": "Screen Shot 2021-04-18 at 8.53.48 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "54a2ece482434b6d"
+    },
+    {
+      "id": "tzpj7afs",
+      "file": "Screen Shot 2021-04-18 at 9.00.48 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Icon"
+      ],
+      "hash": "37349262c6e0d614"
+    },
+    {
+      "id": "qnnqnxah",
+      "file": "Screen Shot 2021-04-18 at 9.00.51 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "003fc0decdf9e742"
+    },
+    {
+      "id": "fy6vjtz9",
+      "file": "Screen Shot 2021-04-18 at 9.01.09 AM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "a6a8814921ad0125"
+    },
+    {
+      "id": "qf002x8c",
+      "file": "Screen Shot 2021-04-18 at 9.01.20 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Table",
+        "Tab"
+      ],
+      "hash": "271c556988ecc440"
+    },
+    {
+      "id": "svakb6wk",
+      "file": "Screen Shot 2021-04-18 at 9.01.44 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7eb50245e8972766"
+    },
+    {
+      "id": "fg54pvb7",
+      "file": "Screen Shot 2021-04-18 at 9.01.58 AM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "4263472917c1158d"
+    },
+    {
+      "id": "yxmd512e",
+      "file": "Screen Shot 2021-04-18 at 9.02.08 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Icon",
+        "Table"
+      ],
+      "hash": "5b8134de3e3b3a19"
+    },
+    {
+      "id": "rrscy2kg",
+      "file": "Screen Shot 2021-04-18 at 9.02.12 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "4180bb5102eae358"
+    },
+    {
+      "id": "h3n8emgc",
+      "file": "Screen Shot 2021-04-18 at 9.02.15 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "5d5ad19383d925bc"
+    },
+    {
+      "id": "5tehqc6b",
+      "file": "Screen Shot 2021-04-18 at 9.02.21 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Link"
+      ],
+      "hash": "652eb3c77e998f56"
+    },
+    {
+      "id": "6a49f5bj",
+      "file": "Screen Shot 2021-04-18 at 9.02.56 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Color Picker",
+        "Segmented Control",
+        "Icon",
+        "Table"
+      ],
+      "hash": "230b2522b30a8f3f"
+    },
+    {
+      "id": "z457hgws",
+      "file": "Screen Shot 2021-04-18 at 9.02.59 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Segmented Control"
+      ],
+      "hash": "1baf2679b80e2be5"
+    },
+    {
+      "id": "dn7jzrgy",
+      "file": "Screen Shot 2021-04-18 at 9.03.01 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "e999c7690732388e"
+    },
+    {
+      "id": "4vx3cr6m",
+      "file": "Screen Shot 2021-04-18 at 9.03.03 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Combobox",
+        "Date Picker"
+      ],
+      "hash": "cb0a7242f9bab3ba"
+    },
+    {
+      "id": "md2ga07f",
+      "file": "Screen Shot 2021-04-18 at 9.03.05 AM.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Dropdown Menu"
+      ],
+      "hash": "e588fb2bc5621838"
+    },
+    {
+      "id": "xr23e7ej",
+      "file": "Screen Shot 2021-04-18 at 9.03.10 AM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "676581319962900b"
+    },
+    {
+      "id": "pye2jcza",
+      "file": "Screen Shot 2021-04-18 at 9.03.21 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Table"
+      ],
+      "hash": "aa0972eb904d9326"
+    },
+    {
+      "id": "nmkhc6hv",
+      "file": "Screen Shot 2021-04-18 at 9.03.28 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "a54450af853a50a1"
+    },
+    {
+      "id": "kc6mwvrh",
+      "file": "Screen Shot 2021-04-18 at 9.03.35 AM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "49a885e541437e11"
+    },
+    {
+      "id": "fn4xs4vy",
+      "file": "Screen Shot 2021-04-18 at 9.03.38 AM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "1b2f9032bc8c9e0f"
+    },
+    {
+      "id": "3hfz9ybb",
+      "file": "Screen Shot 2021-04-18 at 9.03.51 AM.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "32498a87eb9edbfb"
+    }
+  ]
+}

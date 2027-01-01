@@ -1,0 +1,287 @@
+{
+  "name": "Rakuten Kobo",
+  "category": "News & Reading",
+  "styles": [
+    "Clean",
+    "Red & Pink Accents",
+    "Serif Typography"
+  ],
+  "tags": [
+    "Library View",
+    "Content-focused"
+  ],
+  "screenshots": [
+    {
+      "id": "jsy4spha",
+      "file": "IMG_6824.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6144c5477684e834"
+    },
+    {
+      "id": "9jx7xey2",
+      "file": "IMG_6825.png",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1372fc7c251ed7be"
+    },
+    {
+      "id": "sk30v8sk",
+      "file": "IMG_6826.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b2787890a4fa26b0"
+    },
+    {
+      "id": "tk6xbgv1",
+      "file": "IMG_6827.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "7c102162837eab62"
+    },
+    {
+      "id": "03wpyxf9",
+      "file": "IMG_6828.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3d678f7ea3cd732c"
+    },
+    {
+      "id": "d3x45sh5",
+      "file": "IMG_6829.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7520b858f7fe9d69"
+    },
+    {
+      "id": "hcn2gnjp",
+      "file": "IMG_6830.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c774c623ad03bf78"
+    },
+    {
+      "id": "5k638xss",
+      "file": "IMG_6831.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "def75328ab46a33f"
+    },
+    {
+      "id": "awfqmacb",
+      "file": "IMG_6988.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Search Bar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "77567ea7392489ec"
+    },
+    {
+      "id": "h4drrkp7",
+      "file": "IMG_6989.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "e126e29ed974ddc3"
+    },
+    {
+      "id": "8018mm7s",
+      "file": "IMG_6990.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "dc88078028b8de7c"
+    },
+    {
+      "id": "wk0nwgnk",
+      "file": "IMG_6991.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card"
+      ],
+      "hash": "ecc751e7adf6ca9e"
+    },
+    {
+      "id": "131prrp3",
+      "file": "IMG_6992.png",
+      "tags": [
+        "Bookmarks & Collections",
+        "Hero Image",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7cf00df2408e35c7"
+    },
+    {
+      "id": "rta91h06",
+      "file": "IMG_6993.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control"
+      ],
+      "hash": "a4af5db7855d2f9c"
+    },
+    {
+      "id": "9qwd0wjq",
+      "file": "IMG_6994.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "25838e871f7d0492"
+    },
+    {
+      "id": "6q8qvqkm",
+      "file": "IMG_6995.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Slider",
+        "Button",
+        "Link"
+      ],
+      "hash": "c6e1875b12e487e4"
+    },
+    {
+      "id": "cfygajr5",
+      "file": "IMG_6996.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Slider",
+        "Text Field"
+      ],
+      "hash": "e59004c6695ff6be"
+    },
+    {
+      "id": "kfg0a5rz",
+      "file": "IMG_6997.png",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "83f09202ce3398dd"
+    },
+    {
+      "id": "wcvy60c3",
+      "file": "IMG_6998.png",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Checkbox",
+        "Radio Button",
+        "Segmented Control",
+        "Button"
+      ],
+      "hash": "ee494afc34280b06"
+    },
+    {
+      "id": "hzsx3b33",
+      "file": "IMG_6999.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "05d6b28f6b6de6ef"
+    },
+    {
+      "id": "6xgh94k9",
+      "file": "IMG_7001.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Segmented Control",
+        "Button"
+      ],
+      "hash": "ee68d47a2f8e715a"
+    },
+    {
+      "id": "tnwvkv03",
+      "file": "IMG_7002.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Keyboard Key",
+        "Text Field"
+      ],
+      "hash": "b0a084260812b6ff"
+    },
+    {
+      "id": "qd38zrgw",
+      "file": "IMG_7004.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "a777f5e7dc333028"
+    }
+  ]
+}

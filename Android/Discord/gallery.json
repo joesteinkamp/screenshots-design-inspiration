@@ -1,0 +1,95 @@
+{
+  "name": "Discord",
+  "category": "Social & Community",
+  "styles": [
+    "Dark Mode",
+    "Illustrated",
+    "Purple Accents"
+  ],
+  "tags": [
+    "What's New Modal",
+    "Bottom Sheet"
+  ],
+  "screenshots": [
+    {
+      "id": "1wa9v1r6",
+      "file": "Screenshot_20260730-181103.png",
+      "tags": [
+        "Account Setup",
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "a93e632ade9020ae"
+    },
+    {
+      "id": "9p9804fz",
+      "file": "Screenshot_20260730-181138.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dialog",
+        "Tooltip"
+      ],
+      "hash": "3545d82f224ba530"
+    },
+    {
+      "id": "z0kgc1n6",
+      "file": "Screenshot_20260730-181158.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Avatar",
+        "Text Field"
+      ],
+      "hash": "a6679cec69f07115"
+    },
+    {
+      "id": "29jp87j1",
+      "file": "Screenshot_20260730-181206.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Avatar",
+        "Text Field"
+      ],
+      "hash": "2487a4bbccac2a1f"
+    },
+    {
+      "id": "z16r203s",
+      "file": "Screenshot_20260730-193411.png",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Avatar",
+        "Text Field"
+      ],
+      "hash": "ec6386d25e0d4a58"
+    },
+    {
+      "id": "95t64rgd",
+      "file": "Screenshot_20260730-193415.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "0ee354cde2308633"
+    },
+    {
+      "id": "6wn447zg",
+      "file": "Screenshot_20260730-193421.png",
+      "tags": [
+        "Account Setup",
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Switch",
+        "Text Field"
+      ],
+      "hash": "3f2de3a1e129bede"
+    }
+  ]
+}

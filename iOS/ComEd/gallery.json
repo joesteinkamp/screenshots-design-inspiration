@@ -1,0 +1,40 @@
+{
+  "name": "ComEd",
+  "category": "Utilities & System",
+  "styles": [
+    "Red & Pink Accents"
+  ],
+  "tags": [
+    "Login/Signup",
+    "Utility",
+    "Card Layout",
+    "Guest Access",
+    "Form Fields",
+    "Brand-centric",
+    "Secure Login"
+  ],
+  "screenshots": [
+    {
+      "id": "5yx4nfh3",
+      "file": "20190209_200539000_iOS.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "17bbc9f8268e181f"
+    },
+    {
+      "id": "14ve7f2m",
+      "file": "20190209_200541000_iOS.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "14c1bc1f89635c39"
+    }
+  ]
+}

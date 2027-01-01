@@ -1,0 +1,553 @@
+{
+  "name": "Facebook",
+  "category": "Social & Community",
+  "styles": [],
+  "tags": [
+    "Social Feed",
+    "Dashboard",
+    "Multi-column Layout",
+    "Activity Cards",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "h4g39rsy",
+      "file": "Screen Shot 2020-04-03 at 4.33.19 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8bb8c77e29c592da"
+    },
+    {
+      "id": "pctjp3fm",
+      "file": "Screen Shot 2020-04-03 at 4.34.34 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Hero Image"
+      ],
+      "hash": "e36c5a24652e2732"
+    },
+    {
+      "id": "7vx5kjca",
+      "file": "Screen Shot 2020-04-03 at 4.41.40 PM.png",
+      "tags": [
+        "Social Feed",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "899250c4d7141b87"
+    },
+    {
+      "id": "kd2dr3ge",
+      "file": "Screen Shot 2020-04-03 at 4.43.38 PM.png",
+      "tags": [
+        "User / Group Profile",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "b5c78db0fd23f434"
+    },
+    {
+      "id": "4tgpptbz",
+      "file": "Screen Shot 2020-04-03 at 4.50.53 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4b221cfa064cc69a"
+    },
+    {
+      "id": "15b8sfn0",
+      "file": "dims.jpeg",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4aa37c904eb68b7d"
+    },
+    {
+      "id": "rr7bvtqp",
+      "file": "facebook-switch-to-classic-design.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "b1edf43339ab426f"
+    },
+    {
+      "id": "x05a5tm5",
+      "file": "facebook.-dark-mode.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "db1258fd12375682"
+    },
+    {
+      "id": "4qkkr603",
+      "file": "new-facebook-design-wide.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "7e6ff72c0aa912cd"
+    },
+    {
+      "id": "pqky236h",
+      "file": "regular-facebook-design-new.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "f6117b21720c41d3"
+    },
+    {
+      "id": "h8y965bt",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_27_00.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f1bfdd2fee078b90"
+    },
+    {
+      "id": "3mx7gf3g",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_27_29.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Banner",
+        "Card",
+        "Icon"
+      ],
+      "hash": "691220c5d701d870"
+    },
+    {
+      "id": "01nz09t4",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_27_44.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "59b039d139f57329"
+    },
+    {
+      "id": "0tc27vk8",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_28_02.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "3474552d5547b867"
+    },
+    {
+      "id": "3a949e44",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_28_28.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4b336059247a17ad"
+    },
+    {
+      "id": "91n25x9w",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_28_41.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "03efe2b094b96817"
+    },
+    {
+      "id": "btqcz2f6",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_28_52.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "1258edb7bda7af59"
+    },
+    {
+      "id": "cw31a1j7",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_29_39.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "b8b0406f88fe3e1c"
+    },
+    {
+      "id": "bqbvrf1f",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_32_33.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "0f25fd555fa26e9a"
+    },
+    {
+      "id": "xssdn5v4",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_33_38.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "fee0cd5b58d363aa"
+    },
+    {
+      "id": "mg8bgg97",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_35_36.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b9c7cafdc92dbbfd"
+    },
+    {
+      "id": "zm103xs4",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_36_20.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Map Pin",
+        "Divider"
+      ],
+      "hash": "6f04cdf45f103dbc"
+    },
+    {
+      "id": "yxz1gv34",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_37_11.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "baa3cd9b26b793cc"
+    },
+    {
+      "id": "kamsm7k9",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_37_21.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card"
+      ],
+      "hash": "e2045915821904dc"
+    },
+    {
+      "id": "hz0fttrs",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_37_50.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "8d665aa66d03e56a"
+    },
+    {
+      "id": "s8bazmkd",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_38_30.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "f58774923567bac4"
+    },
+    {
+      "id": "cqxr4dq3",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_38_57.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Icon",
+        "Photo",
+        "Tab",
+        "Text Field"
+      ],
+      "hash": "d58d67d07613804f"
+    },
+    {
+      "id": "bb1pmg98",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_39_08.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5e9bd45910cc5324"
+    },
+    {
+      "id": "50b6ghae",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_40_05.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Icon",
+        "Map Pin"
+      ],
+      "hash": "44b3696e7bb2582a"
+    },
+    {
+      "id": "ersn98w4",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_43_08.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Search Bar",
+        "Text Field",
+        "Tile",
+        "Top Navigation Bar"
+      ],
+      "hash": "a4dc115d213d1fe3"
+    },
+    {
+      "id": "1w2tb71c",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_45_46.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "7f23dea80de7a12d"
+    },
+    {
+      "id": "vsg2n2yp",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_47_00.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "37f7bd2e27ea3530"
+    },
+    {
+      "id": "c32zg5m5",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_48_26.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "564a44a9ba097687"
+    },
+    {
+      "id": "hh10z75r",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_50_34.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "bbf506dd8e94aa43"
+    },
+    {
+      "id": "z30dsrep",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_53_48.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Map Pin"
+      ],
+      "hash": "d90900b271d874ab"
+    },
+    {
+      "id": "dvrxhs2b",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_54_06.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Map Pin",
+        "Badge"
+      ],
+      "hash": "559f8daf6d434c3d"
+    },
+    {
+      "id": "mxdbdr9s",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_54_42.png",
+      "tags": [
+        "Social Feed",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "3fd9dfa1d89d45dd"
+    },
+    {
+      "id": "44kp3pw8",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_56_28.png",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "819a2f1c2b800ef2"
+    },
+    {
+      "id": "mwv6wd7z",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_57_04.png",
+      "tags": [
+        "Social Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "3f416ce757fd5504"
+    }
+  ]
+}

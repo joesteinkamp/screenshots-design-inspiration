@@ -1,0 +1,318 @@
+{
+  "name": "Lugg",
+  "category": "Shopping & Services",
+  "styles": [
+    "Dark Mode",
+    "Illustrated"
+  ],
+  "tags": [
+    "High-Contrast Buttons",
+    "Onboarding Carousel"
+  ],
+  "screenshots": [
+    {
+      "id": "0g4p76hv",
+      "file": "20180426_024037000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "befc21e18d6b3e6b"
+    },
+    {
+      "id": "gv1ewmph",
+      "file": "20180426_024041000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a6aee5440ac593b9"
+    },
+    {
+      "id": "2tpkzen1",
+      "file": "20180426_024046000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "337685434ef586f6"
+    },
+    {
+      "id": "csv39egp",
+      "file": "20180426_024055000_iOS.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "dfd7feb3326def92"
+    },
+    {
+      "id": "t3w8dy4h",
+      "file": "20180426_024107000_iOS.png",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "1fb5514120cf08e0"
+    },
+    {
+      "id": "e5mct119",
+      "file": "20180426_024118000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9a21022ea2526bab"
+    },
+    {
+      "id": "9zq9gant",
+      "file": "20180426_024130000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "deed7141102d264b"
+    },
+    {
+      "id": "z2wqskrn",
+      "file": "20180426_024146000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "e7b91efc72f4fb80"
+    },
+    {
+      "id": "2taezs8d",
+      "file": "20180426_024149000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "04b355f12d1efb74"
+    },
+    {
+      "id": "gg472qz3",
+      "file": "20180426_024211000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "3343622250013e3d"
+    },
+    {
+      "id": "geqb0k7s",
+      "file": "20180426_024223000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "5ab720b6ea554a39"
+    },
+    {
+      "id": "n8pfdnd8",
+      "file": "20180426_024236000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Tile"
+      ],
+      "hash": "e514142a471b01ac"
+    },
+    {
+      "id": "mp93r0c0",
+      "file": "20180426_024335000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "3c60aa42cd77548c"
+    },
+    {
+      "id": "hmb68fjx",
+      "file": "20180426_024354000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Banner",
+        "Card"
+      ],
+      "hash": "8185c9f9f095fca5"
+    },
+    {
+      "id": "rdtzdszv",
+      "file": "20180426_024357000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "8166fb9df2c313bc"
+    },
+    {
+      "id": "0ad9dsc1",
+      "file": "20180426_024405000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "9bf095b6ea51e7c7"
+    },
+    {
+      "id": "1jaq9at9",
+      "file": "20180426_024410000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Progress Indicator"
+      ],
+      "hash": "65b20246055e7d60"
+    },
+    {
+      "id": "z22nq7ke",
+      "file": "20180426_024435000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Button",
+        "Text Field",
+        "Slider"
+      ],
+      "hash": "b7b8f6b191d79de9"
+    },
+    {
+      "id": "nb61ftve",
+      "file": "20180426_024445000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "7dfdcbdb0e5e30f8"
+    },
+    {
+      "id": "7wzsg6vv",
+      "file": "20180426_024453000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Segmented Control"
+      ],
+      "hash": "e3812b22a103a011"
+    },
+    {
+      "id": "a4v2kq07",
+      "file": "20180426_024511000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "86815d6027ef4c65"
+    },
+    {
+      "id": "xax56ezf",
+      "file": "20180426_024532000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "ca6aa9b32940fd35"
+    },
+    {
+      "id": "fwjskpgn",
+      "file": "20180426_024535000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Icon"
+      ],
+      "hash": "ed56208b8dc54902"
+    },
+    {
+      "id": "j65eh5xc",
+      "file": "20180426_024549000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "881494a4ce10f39b"
+    },
+    {
+      "id": "jvnf2b7q",
+      "file": "20180426_024556000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "877d49b44b42a65e"
+    }
+  ]
+}

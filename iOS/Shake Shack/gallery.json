@@ -1,0 +1,268 @@
+{
+  "name": "Shake Shack",
+  "category": "Food & Dining",
+  "styles": [
+    "Light Mode",
+    "Image-heavy",
+    "Clean Typography",
+    "Green Accents"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "qej2thz5",
+      "file": "20181230_175747000_iOS.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fc780f111cb8af0f"
+    },
+    {
+      "id": "9yda0k05",
+      "file": "20181230_175755000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "cb82d38c63d8e0a5"
+    },
+    {
+      "id": "d8wykaqa",
+      "file": "20181230_180149000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "8fa02e2183c5e954"
+    },
+    {
+      "id": "r6wf1nqj",
+      "file": "20181230_180231000_iOS.png",
+      "tags": [
+        "Cart & Bag",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Editable Text",
+        "Floating Action Button",
+        "Icon"
+      ],
+      "hash": "c28958d10c3e7ce4"
+    },
+    {
+      "id": "v0pthryk",
+      "file": "20181230_180234000_iOS.png",
+      "tags": [
+        "Cart & Bag",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog",
+        "Toast"
+      ],
+      "hash": "4d81aafb98b735dd"
+    },
+    {
+      "id": "7v9fgm94",
+      "file": "20181230_180240000_iOS.png",
+      "tags": [
+        "Cart & Bag",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "2f031bd9d8f05c9c"
+    },
+    {
+      "id": "x3jp47ad",
+      "file": "20181230_180301000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "721bba91b9355743"
+    },
+    {
+      "id": "gmt460tm",
+      "file": "20181230_180306000_iOS.png",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "21976b9970aa8cc5"
+    },
+    {
+      "id": "wy7ev89n",
+      "file": "20181230_180311000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "43af638f5b7db732"
+    },
+    {
+      "id": "0dj26g67",
+      "file": "20181230_180317000_iOS.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "412a46155c1ff783"
+    },
+    {
+      "id": "gsqz8cpd",
+      "file": "20181230_180326000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ee82ee4000014b68"
+    },
+    {
+      "id": "smgkf33x",
+      "file": "20181230_180333000_iOS.png",
+      "tags": [
+        "Cart & Bag",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9670805808dca6ac"
+    },
+    {
+      "id": "qdyfnw1x",
+      "file": "20181230_180337000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bcb40feda41562a1"
+    },
+    {
+      "id": "1m7bsxvr",
+      "file": "20181230_180344000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "0a1b320ea6eb02d0"
+    },
+    {
+      "id": "d5cd931t",
+      "file": "20181230_180356000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "8f9636be899e266e"
+    },
+    {
+      "id": "yft0cvfe",
+      "file": "20181230_180412000_iOS.png",
+      "tags": [
+        "Payment Method",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "8ba77adb4ecc0b82"
+    },
+    {
+      "id": "yfra9sha",
+      "file": "20181230_180415000_iOS.png",
+      "tags": [
+        "Payment Method",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "53bc2d63041be3d6"
+    },
+    {
+      "id": "bp0nmveq",
+      "file": "20181230_180424000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fbef769e2d313394"
+    },
+    {
+      "id": "hadrv2tc",
+      "file": "20181230_180524000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "31c67e154d621e13"
+    },
+    {
+      "id": "9n6tncy5",
+      "file": "20181230_180535000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "45c933319321c7c5"
+    },
+    {
+      "id": "mxm0h95f",
+      "file": "20181230_185356000_iOS.png",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c634d210c02508a1"
+    },
+    {
+      "id": "ea5gkfee",
+      "file": "20181230_225817000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "38f7cab15dbcf186"
+    }
+  ]
+}

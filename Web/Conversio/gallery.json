@@ -1,0 +1,69 @@
+{
+  "name": "Conversio",
+  "category": "Marketing & CRM",
+  "styles": [],
+  "tags": [
+    "E-commerce Marketing",
+    "Marketing/Receipt Templates",
+    "Form-heavy Logic",
+    "Grid Layout",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "1mvfnwtb",
+      "file": "light.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Slider",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "ff9dac75036a0245"
+    },
+    {
+      "id": "fevw8kzh",
+      "file": "recipe_list.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "69f17a5a63f32f62"
+    },
+    {
+      "id": "nergh4kp",
+      "file": "reviews_widget-1.png",
+      "tags": [
+        "Shop & Storefront",
+        "Card",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "f73ecb8dd9645fb7"
+    },
+    {
+      "id": "nkan1cer",
+      "file": "workflowrecipe_long.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "3bf7b1c53cb941d0"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "name": "Instapage",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Clean",
+    "Minimalist"
+  ],
+  "tags": [
+    "Onboarding",
+    "Sign-up Flow",
+    "Grid Layout",
+    "Marketing"
+  ],
+  "screenshots": [
+    {
+      "id": "rfnzhmcd",
+      "file": "5c0972c43ae945ea21da6c46_Demio - Step 5-p-1080.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Dialog"
+      ],
+      "hash": "c491fd781c2cfd76"
+    },
+    {
+      "id": "01zcgzr8",
+      "file": "5c0972ec6e75a0392446439b_Instapage - Step 1-p-1080.png",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "fc9e057f3c9e07c0"
+    },
+    {
+      "id": "geq0hpw1",
+      "file": "5c0972ef3ae945d021da6c65_Instapage - Step 2-p-1080.png",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "79ad248e4ae28df9"
+    },
+    {
+      "id": "99edbypb",
+      "file": "5c0972f3179c1ca0b40fdcfc_Instapage - Step 3-p-1080.png",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "7b01d1349b8e1d90"
+    },
+    {
+      "id": "e45e939h",
+      "file": "5c0972f66e75a032334643a0_Instapage - Step 4-p-1080.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "e2d89d040a3461c7"
+    },
+    {
+      "id": "b32mwakt",
+      "file": "5c0972fb973d4d31cbabc839_Instapage - Step 6-p-1080.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "51f617ede77df48b"
+    }
+  ]
+}

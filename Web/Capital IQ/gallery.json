@@ -1,0 +1,1396 @@
+{
+  "name": "Capital IQ",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Analytics",
+    "Financial Terminal",
+    "Tabbed Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "nxsk15y3",
+      "file": "Screen Shot 2019-10-08 at 8.46.45 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "f91ec98f0e66830d"
+    },
+    {
+      "id": "36x1m4gd",
+      "file": "Screen Shot 2019-10-08 at 8.46.53 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b1b28c94356d62da"
+    },
+    {
+      "id": "353c3csc",
+      "file": "Screen Shot 2019-10-08 at 8.47.01 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "566814418f7e9ce0"
+    },
+    {
+      "id": "3qqf11ne",
+      "file": "Screen Shot 2019-10-08 at 8.47.07 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "fae1937c086a1464"
+    },
+    {
+      "id": "k1bd9yyw",
+      "file": "Screen Shot 2019-10-08 at 8.47.13 AM.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Button",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ad68bc8dd6a13d21"
+    },
+    {
+      "id": "0kfbq0s9",
+      "file": "Screen Shot 2019-10-08 at 8.47.23 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "fd8657396ef551dd"
+    },
+    {
+      "id": "tzjf2d12",
+      "file": "Screen Shot 2019-10-08 at 8.47.32 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "9f8cf8491069fcfc"
+    },
+    {
+      "id": "r524xft9",
+      "file": "Screen Shot 2019-10-08 at 8.47.39 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "7bdc191e9a660b23"
+    },
+    {
+      "id": "35vnww7q",
+      "file": "Screen Shot 2019-10-08 at 8.47.51 AM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "fcfc5b387bd6c171"
+    },
+    {
+      "id": "b2yp30cd",
+      "file": "Screen Shot 2019-10-08 at 8.51.33 AM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "29f6118474c1edeb"
+    },
+    {
+      "id": "202adxjk",
+      "file": "Screen Shot 2019-10-08 at 9.06.48 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "e63e69c1cad47f28"
+    },
+    {
+      "id": "gp8fvh86",
+      "file": "Screen Shot 2019-10-08 at 9.09.39 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "2247b00233796442"
+    },
+    {
+      "id": "v6ccx91p",
+      "file": "Screen Shot 2022-11-13 at 1.33.23 PM.png",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "2025591daace6893"
+    },
+    {
+      "id": "rxt6aqjj",
+      "file": "Screen Shot 2022-11-13 at 1.33.34 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "3e301e00cb75e85a"
+    },
+    {
+      "id": "v5zk8f8q",
+      "file": "Screen Shot 2022-11-13 at 1.33.54 PM.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "03a1b0bf186fae85"
+    },
+    {
+      "id": "qsz5g66h",
+      "file": "Screen Shot 2022-11-13 at 1.34.22 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "42107b1e60d99255"
+    },
+    {
+      "id": "da7njg1z",
+      "file": "Screen Shot 2022-11-13 at 1.34.47 PM.png",
+      "tags": [
+        "Dashboard",
+        "Charts",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "afc6bdfc81fdd62f"
+    },
+    {
+      "id": "ga1xkvp5",
+      "file": "Screen Shot 2022-11-13 at 1.34.58 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "84003e48c333363f"
+    },
+    {
+      "id": "pnd331yw",
+      "file": "Screen Shot 2022-11-13 at 1.35.09 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "50673425783297a8"
+    },
+    {
+      "id": "yg9tfge8",
+      "file": "Screen Shot 2022-11-13 at 1.35.16 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5fcbf5dc1442280d"
+    },
+    {
+      "id": "0a5sxjqe",
+      "file": "screencapture-capitaliq-CIQDotNet-Alerts-Create-aspx-2019-10-08-08_51_44.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Radio Button",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "b5cccdbee2a2168c"
+    },
+    {
+      "id": "mxxx32e5",
+      "file": "screencapture-capitaliq-CIQDotNet-Alerts-History-aspx-2019-10-08-08_51_20.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Side Navigation",
+        "Tab"
+      ],
+      "hash": "506eb4831e3d8e57"
+    },
+    {
+      "id": "khv74tk5",
+      "file": "screencapture-capitaliq-CIQDotNet-AlphaWorks-MonthlyReport-aspx-2019-10-08-09_04_29.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "b00df65749c4bc68"
+    },
+    {
+      "id": "zty0s5m4",
+      "file": "screencapture-capitaliq-CIQDotNet-AlphaWorks-MyDailyReport-aspx-2019-10-08-09_04_41.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "f2ec0856b73c2de3"
+    },
+    {
+      "id": "6atcpfrf",
+      "file": "screencapture-capitaliq-CIQDotNet-AlphaWorks-Snapshot-aspx-2019-10-08-09_03_14.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "1b8405e656bfaf19"
+    },
+    {
+      "id": "rghccjp7",
+      "file": "screencapture-capitaliq-CIQDotNet-Alphaworks-Calendar-aspx-2019-10-08-09_03_47.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "8653c06f28f159d1"
+    },
+    {
+      "id": "fk09hv7g",
+      "file": "screencapture-capitaliq-CIQDotNet-Alphaworks-CountryMonitor-aspx-2019-10-08-09_04_15.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "4d84d929519831df"
+    },
+    {
+      "id": "sm64vsct",
+      "file": "screencapture-capitaliq-CIQDotNet-Alphaworks-FactorHome-aspx-2019-10-08-09_05_08.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3141b28420a42f1d"
+    },
+    {
+      "id": "g2vhmhbv",
+      "file": "screencapture-capitaliq-CIQDotNet-Alphaworks-MarketMonitor-aspx-2019-10-08-09_03_34.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "a2e24411a5c03316"
+    },
+    {
+      "id": "ecc9vskw",
+      "file": "screencapture-capitaliq-CIQDotNet-Alphaworks-RegimeMonitor-aspx-2019-10-08-09_04_00.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "6ea9ba352d02c15e"
+    },
+    {
+      "id": "98bndk8f",
+      "file": "screencapture-capitaliq-CIQDotNet-Alphaworks-ResearchArticlePage-aspx-2019-10-08-09_04_50.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "4774cdc96d4917d0"
+    },
+    {
+      "id": "1enwpzpd",
+      "file": "screencapture-capitaliq-CIQDotNet-Alphaworks-UserSettings-aspx-2019-10-08-09_05_19.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Table"
+      ],
+      "hash": "7f558afc625c59cb"
+    },
+    {
+      "id": "fxeg30vn",
+      "file": "screencapture-capitaliq-CIQDotNet-Analytics-aspx-2019-10-08-09_02_19.png",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "fd41333767b64851"
+    },
+    {
+      "id": "90fecy72",
+      "file": "screencapture-capitaliq-CIQDotNet-BusinessRel-Competitors-aspx-2019-10-08-09_08_07.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "c558766f167672dc"
+    },
+    {
+      "id": "pkj7yq8g",
+      "file": "screencapture-capitaliq-CIQDotNet-CRMLists-CoverageLists-aspx-2019-10-08-09_02_59.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "2ecb1db9393c3a4a"
+    },
+    {
+      "id": "4f66cxan",
+      "file": "screencapture-capitaliq-CIQDotNet-CRMLists-OutlookContacts-aspx-2019-10-08-08_52_40.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Navigation Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d0f8e12cd765234c"
+    },
+    {
+      "id": "m6n9fvzq",
+      "file": "screencapture-capitaliq-CIQDotNet-Charting-MySavedChartsAndAlbums-aspx-2019-10-08-09_02_50.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider"
+      ],
+      "hash": "901c09382bc876d6"
+    },
+    {
+      "id": "0dkr9a0m",
+      "file": "screencapture-capitaliq-CIQDotNet-Charting4-ModernBuilder-aspx-2019-10-08-09_02_28.png",
+      "tags": [
+        "Charts",
+        "Tab",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Button"
+      ],
+      "hash": "bd4e03740142c9f6"
+    },
+    {
+      "id": "ecwtbw4w",
+      "file": "screencapture-capitaliq-CIQDotNet-CompanyAlerts-MyAlerts-aspx-2019-10-08-08_51_10.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "1cfedb965df0bce9"
+    },
+    {
+      "id": "1492p4mj",
+      "file": "screencapture-capitaliq-CIQDotNet-Comps-MyCompSets-aspx-2019-10-08-08_52_16.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table"
+      ],
+      "hash": "d59764f2ce7aa7f1"
+    },
+    {
+      "id": "7svhvzra",
+      "file": "screencapture-capitaliq-CIQDotNet-CoverageMgt-ActivityLog-MyActivityLogs-aspx-2019-10-08-08_50_44.png",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "951313245209cdf3"
+    },
+    {
+      "id": "wny8wkq5",
+      "file": "screencapture-capitaliq-CIQDotNet-DocManagement-ReportsCenter-aspx-2019-10-08-08_52_01.png",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Tree",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "5adfa20d1c7de7ea"
+    },
+    {
+      "id": "m50cs8f5",
+      "file": "screencapture-capitaliq-CIQDotNet-Filings-FilingsAnnualReports-aspx-2019-10-08-09_09_02.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "c70ce34e3d56ce16"
+    },
+    {
+      "id": "gty8gbwr",
+      "file": "screencapture-capitaliq-CIQDotNet-Filings-FilingsAnnualReports-aspx-2019-10-08-09_09_19.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "fa8557ff72197abd"
+    },
+    {
+      "id": "extqxm74",
+      "file": "screencapture-capitaliq-CIQDotNet-Financial-IncomeStatement-aspx-2019-10-08-09_08_47.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "b6e1e5cd0f795d6f"
+    },
+    {
+      "id": "04cpdwx7",
+      "file": "screencapture-capitaliq-CIQDotNet-Financial-Multiples-aspx-2019-10-08-09_08_37.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "e5ba0bec18b321fa"
+    },
+    {
+      "id": "54xsgr2h",
+      "file": "screencapture-capitaliq-CIQDotNet-Financial-glossary-aspx-2019-10-08-08_52_28.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "1719b6025bf5e95d"
+    },
+    {
+      "id": "ag2h0tne",
+      "file": "screencapture-capitaliq-CIQDotNet-FixedIncome-SovereignAnalysis-aspx-2019-10-08-09_07_36.png",
+      "tags": [
+        "Dashboard",
+        "Map Pin",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "8cbcc71ddd246e08"
+    },
+    {
+      "id": "dk9npkfx",
+      "file": "screencapture-capitaliq-CIQDotNet-IndustryIntelligence-FundRaisingsVisualization-aspx-2019-10-08-08_58_12.png",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "6bdff91294b5ddf1"
+    },
+    {
+      "id": "r6txvek2",
+      "file": "screencapture-capitaliq-CIQDotNet-IndustryIntelligence-FundRaisingsVisualization-aspx-2019-10-08-08_58_59.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Accordion",
+        "Search Bar",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "daadcd1ad90d8bf8"
+    },
+    {
+      "id": "gzw4qaka",
+      "file": "screencapture-capitaliq-CIQDotNet-IndustryIntelligence-PrivatePlacementsVisualization-aspx-2019-10-08-08_56_03.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Grid List",
+        "Search Bar",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "c95e61c71f8356c1"
+    },
+    {
+      "id": "9y1bsdvd",
+      "file": "screencapture-capitaliq-CIQDotNet-IndustryIntelligence-PrivatePlacementsVisualization-aspx-2019-10-08-08_56_17.png",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Side Navigation",
+        "Banner"
+      ],
+      "hash": "0c0c3b319758588a"
+    },
+    {
+      "id": "rfkg6yhf",
+      "file": "screencapture-capitaliq-CIQDotNet-IndustryIntelligence-equityAnalysis-aspx-2019-10-08-09_01_16.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Grid List",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "b923a22b244a48cf"
+    },
+    {
+      "id": "xwsqjb1x",
+      "file": "screencapture-capitaliq-CIQDotNet-IndustryIntelligence-fixedIncomeAnalysis-aspx-2019-10-08-08_56_52.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "11da591b98d37769"
+    },
+    {
+      "id": "rbvzm4n2",
+      "file": "screencapture-capitaliq-CIQDotNet-IndustryIntelligence-industryAnalysis-aspx-2019-10-08-08_54_37.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Badge",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bf30f6111df5052d"
+    },
+    {
+      "id": "wwxsrh5y",
+      "file": "screencapture-capitaliq-CIQDotNet-IndustryIntelligence-mandaanalysis-aspx-2019-10-08-08_55_12.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e7319e1451043c1e"
+    },
+    {
+      "id": "e7k12qjz",
+      "file": "screencapture-capitaliq-CIQDotNet-KeyDevs-EventCalendar-aspx-2019-10-08-09_12_06.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "fb295a80ac6bfe76"
+    },
+    {
+      "id": "0pbdr4j3",
+      "file": "screencapture-capitaliq-CIQDotNet-KeyDevs-KeyDevDetails-aspx-2019-10-08-09_00_44.png",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "029111c179061caa"
+    },
+    {
+      "id": "pmap3nyn",
+      "file": "screencapture-capitaliq-CIQDotNet-KeyDevs-KeyDevDetails-aspx-2019-10-08-09_10_48.png",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar"
+      ],
+      "hash": "17ac26aa9d3f0702"
+    },
+    {
+      "id": "a0nq62pk",
+      "file": "screencapture-capitaliq-CIQDotNet-Lists-WatchLists-aspx-2019-10-08-08_54_03.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "a7117ae9b706239d"
+    },
+    {
+      "id": "9nfqw5tk",
+      "file": "screencapture-capitaliq-CIQDotNet-Lists-WatchLists-aspx-2019-10-08-08_54_11.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "c945aa42fcf38d6d"
+    },
+    {
+      "id": "zwbzdjwp",
+      "file": "screencapture-capitaliq-CIQDotNet-MacroEconomics-Overview-aspx-2019-10-08-09_07_21.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Grid List"
+      ],
+      "hash": "4f46822e229c418a"
+    },
+    {
+      "id": "pn63akxn",
+      "file": "screencapture-capitaliq-CIQDotNet-MacroEconomics-SFTools-aspx-2019-10-08-09_05_48.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "49a64d59573f4a91"
+    },
+    {
+      "id": "8s1mqw1t",
+      "file": "screencapture-capitaliq-CIQDotNet-Ownership-CompanySummary-aspx-2019-10-08-09_09_56.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Badge",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d89f56162de9ea0e"
+    },
+    {
+      "id": "n1y3dtwv",
+      "file": "screencapture-capitaliq-CIQDotNet-ReportsBuilder-CompanyReports-aspx-2019-10-08-08_52_57.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "48c75fb05e082b15"
+    },
+    {
+      "id": "n410z2wa",
+      "file": "screencapture-capitaliq-CIQDotNet-Research-InvestmentResearch-aspx-2019-10-08-08_59_15.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Text Field"
+      ],
+      "hash": "138a5c7657f38361"
+    },
+    {
+      "id": "wqpgg2dm",
+      "file": "screencapture-capitaliq-CIQDotNet-Search-Search-aspx-2019-10-08-08_48_12.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1531282ff690bb50"
+    },
+    {
+      "id": "gdj5wrmw",
+      "file": "screencapture-capitaliq-CIQDotNet-Search-Search-aspx-2019-10-08-08_48_32.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Table of Contents"
+      ],
+      "hash": "3da7f0a06b2c1750"
+    },
+    {
+      "id": "z5vekbg0",
+      "file": "screencapture-capitaliq-CIQDotNet-Search-Search-aspx-2019-10-08-08_49_23.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "35832894d653e2a5"
+    },
+    {
+      "id": "vh2dt4sa",
+      "file": "screencapture-capitaliq-CIQDotNet-Search-Search-aspx-2019-10-08-08_49_37.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "98572a790a808ca6"
+    },
+    {
+      "id": "qw45qh40",
+      "file": "screencapture-capitaliq-CIQDotNet-Search-Search-aspx-2019-10-08-08_49_46.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "07519b0939476477"
+    },
+    {
+      "id": "aszhx4d9",
+      "file": "screencapture-capitaliq-CIQDotNet-Search-Search-aspx-2019-10-08-08_49_55.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "54adf300fe8b71d1"
+    },
+    {
+      "id": "ksxrnzx8",
+      "file": "screencapture-capitaliq-CIQDotNet-Search-Search-aspx-2019-10-08-08_50_04.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "4355fa878fdb04cd"
+    },
+    {
+      "id": "dw1kvadq",
+      "file": "screencapture-capitaliq-CIQDotNet-Securities-EquityListings-aspx-2019-10-08-09_08_21.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "f84abe6ce916868f"
+    },
+    {
+      "id": "cj7c7093",
+      "file": "screencapture-capitaliq-CIQDotNet-Spotfire-ViewTemplate-aspx-2019-10-08-08_56_40.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Accordion",
+        "Dropdown Menu",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "5f3a98b569fe153e"
+    },
+    {
+      "id": "z8tw0jhk",
+      "file": "screencapture-capitaliq-CIQDotNet-Spotfire-ViewTemplate-aspx-2019-10-08-09_11_16.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Link",
+        "Table",
+        "Icon"
+      ],
+      "hash": "631d062b4834b9c7"
+    },
+    {
+      "id": "kbqhxyg2",
+      "file": "screencapture-capitaliq-CIQDotNet-Transcripts-Detail-aspx-2019-10-08-09_00_19.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "63addba2f33ef621"
+    },
+    {
+      "id": "spm2h43k",
+      "file": "screencapture-capitaliq-CIQDotNet-Transcripts-Streaming-aspx-2019-10-08-09_12_39.png",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "7938f73398c4aaa6"
+    },
+    {
+      "id": "6vk1c5sh",
+      "file": "screencapture-capitaliq-CIQDotNet-Transcripts-Summary-aspx-2019-10-08-08_59_28.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "6c55b9465a8082cd"
+    },
+    {
+      "id": "a9gdqerw",
+      "file": "screencapture-capitaliq-CIQDotNet-Transcripts-Summary-aspx-2019-10-08-09_12_28.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Text Field"
+      ],
+      "hash": "d1921783d1f8d456"
+    },
+    {
+      "id": "3r1x2yz2",
+      "file": "screencapture-capitaliq-CIQDotNet-company-aspx-2019-10-08-09_07_01.png",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "e53c27ea99ff407d"
+    },
+    {
+      "id": "qfkrk8fs",
+      "file": "screencapture-capitaliq-CIQDotNet-my-dashboard-aspx-2019-10-08-08_46_20.png",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "bfda457ed7de5499"
+    },
+    {
+      "id": "acjgn73e",
+      "file": "screencapture-capitaliq-CIQDotNet-my-dashboard-aspx-2019-10-08-08_50_26.png",
+      "tags": [
+        "Dashboard",
+        "Banner",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "2ef45e34012ae1c5"
+    },
+    {
+      "id": "d52f1mfx",
+      "file": "screencapture-capitaliq-ciqdotnet-Macroeconomics-geographyanalysis-aspx-2019-10-08-08_54_49.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "315777ceb44c55ba"
+    },
+    {
+      "id": "84ep3t58",
+      "file": "screencapture-capitaliq-ciqdotnet-Screening-ScreenBuilderViper-aspx-2019-10-08-09_01_29.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "3bddea6259697912"
+    },
+    {
+      "id": "qt9x6azn",
+      "file": "screencapture-capitaliq-ciqdotnet-Screening-ScreenBuilderViper-aspx-2019-10-08-09_01_50.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "782f3f4777070944"
+    },
+    {
+      "id": "wyyxf409",
+      "file": "screencapture-capitaliq-ciqdotnet-Screening-ScreenBuilderViper-aspx-2019-10-08-09_02_02.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "779dbbe00dd61f3b"
+    },
+    {
+      "id": "1t5cc6rw",
+      "file": "screencapture-capitaliq-ciqdotnet-Transactions-TransactionSummary-aspx-2019-10-08-09_10_10.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Breadcrumbs",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "e7ada9fe13296d85"
+    },
+    {
+      "id": "mdz9n4gk",
+      "file": "screencapture-capitaliq-ciqdotnet-downloads-downloads-aspx-2019-10-08-09_06_03.png",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "411f45d614d082c1"
+    },
+    {
+      "id": "2astxgzp",
+      "file": "screencapture-capitaliq-ciqdotnet-keydevs-CorpTimeline-aspx-2019-10-08-09_10_39.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Breadcrumbs",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0d22f5227bc7d973"
+    },
+    {
+      "id": "3khrd95f",
+      "file": "screencapture-capitaliq-ciqdotnet-news-news-aspx-2019-10-08-09_11_33.png",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5f794bdf5ea14cc7"
+    },
+    {
+      "id": "ppd8zz2r",
+      "file": "screening10_excel-export-screening-tab.png",
+      "tags": [
+        "Home",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8041bced3ec1817e"
+    },
+    {
+      "id": "6c8dqssb",
+      "file": "screening1_capital-iq-screening-co.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "6efa2038550bb2a3"
+    },
+    {
+      "id": "hxtnfwq3",
+      "file": "screening2_geog-search.png",
+      "tags": [
+        "Filter & Sort",
+        "Checkbox",
+        "Search Bar",
+        "Button",
+        "Radio Button",
+        "Text Field"
+      ],
+      "hash": "bd649ed899b388a3"
+    },
+    {
+      "id": "1c6nstf3",
+      "file": "screening3_bus-desc-eng.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Dropdown Menu"
+      ],
+      "hash": "7bc256b127a483fb"
+    },
+    {
+      "id": "8gn8ds7p",
+      "file": "screening4_results-geography-and-business-description.png",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "e6cdda67cc0d86b2"
+    },
+    {
+      "id": "q7tz055w",
+      "file": "screening5_employees1.png",
+      "tags": [
+        "Search",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Button"
+      ],
+      "hash": "f687fef11a0fbe26"
+    },
+    {
+      "id": "00hvnf2x",
+      "file": "screening6_employees-range-1.png",
+      "tags": [
+        "Filter & Sort",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "1c9c873d56adee68"
+    },
+    {
+      "id": "qjtw4n0h",
+      "file": "screening7_view-results.png",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "d1b6b421806a6163"
+    },
+    {
+      "id": "32wn78tk",
+      "file": "screening8_view-results1.png",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Table",
+        "Search Bar"
+      ],
+      "hash": "d1b6b421806a6163"
+    },
+    {
+      "id": "tqrz4svv",
+      "file": "screening9_export-results.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "b8ccbc3ffdacfdea"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "name": "Calendly",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Minimalist",
+    "Clean Typography",
+    "Clean"
+  ],
+  "tags": [
+    "Scheduling Widget",
+    "SaaS",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "f4djs8b6",
+      "file": "Screen Shot 2019-08-22 at 9.06.59 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "b78698ea6c06e027"
+    },
+    {
+      "id": "sn629vh7",
+      "file": "Screen Shot 2019-08-22 at 9.08.32 PM.png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "af5519d37ca72678"
+    },
+    {
+      "id": "afkvsbed",
+      "file": "Screen Shot 2019-08-22 at 9.08.47 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "54deee4eeb5d9de0"
+    },
+    {
+      "id": "y4jqhz87",
+      "file": "Screen Shot 2019-08-22 at 9.08.54 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "134de753b9c8ab99"
+    },
+    {
+      "id": "ap23xd8s",
+      "file": "Screen Shot 2019-08-22 at 9.09.16 PM.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "8074946e922ea1ab"
+    },
+    {
+      "id": "4tgxtrjz",
+      "file": "Screen Shot 2019-08-22 at 9.09.45 PM.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "456409e0a5dfc470"
+    },
+    {
+      "id": "000zh9qx",
+      "file": "Screen Shot 2019-08-22 at 9.09.52 PM.png",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Dropdown Menu"
+      ],
+      "hash": "f551737f4c53bf16"
+    },
+    {
+      "id": "ffsmb90q",
+      "file": "Screen Shot 2019-08-22 at 9.09.59 PM.png",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "66e458d9fe8a5750"
+    },
+    {
+      "id": "qxp9138f",
+      "file": "Screen Shot 2019-08-22 at 9.10.56 PM.png",
+      "tags": [
+        "Event Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5a72fd909654582f"
+    },
+    {
+      "id": "994kgzgh",
+      "file": "Screen Shot 2019-08-22 at 9.11.36 PM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "ac81e20cbb260fac"
+    },
+    {
+      "id": "9sek6qtv",
+      "file": "screencapture-calendly-event-types-19350105-edit-2019-08-22-21_11_48.png",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "a8f12f97e3182f1e"
+    },
+    {
+      "id": "c6j4v3x9",
+      "file": "screencapture-calendly-event-types-19350105-edit-2019-08-22-21_12_00.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "7dad6db4af20600f"
+    },
+    {
+      "id": "xv99kvp3",
+      "file": "screencapture-calendly-event-types-19350105-edit-2019-08-22-21_12_20.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "8116ee7112c763d2"
+    }
+  ]
+}

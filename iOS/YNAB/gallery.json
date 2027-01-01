@@ -1,0 +1,69 @@
+{
+  "name": "YNAB",
+  "category": "Personal Finance",
+  "styles": [
+    "Colorful",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Onboarding",
+    "Minimalist Forms",
+    "Modal Dialog",
+    "Segmented Control"
+  ],
+  "screenshots": [
+    {
+      "id": "zzjb3kq9",
+      "file": "20191027_012245000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e311a8f46a0a86cd"
+    },
+    {
+      "id": "k5a2v63g",
+      "file": "20191027_012256000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "e753ca8382c27e06"
+    },
+    {
+      "id": "f9vqa18p",
+      "file": "20191027_012307000_iOS.png",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7037bc850614c5d2"
+    },
+    {
+      "id": "jsnbskdk",
+      "file": "20191027_012319000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "56a8d29f477ad458"
+    },
+    {
+      "id": "qp79y9wm",
+      "file": "20191027_012326000_iOS.png",
+      "tags": [
+        "Promotions & Rewards",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e2960f4082f95865"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "ChowNow",
+  "category": "Food & Dining",
+  "styles": [
+    "Image-heavy",
+    "Serif Typography"
+  ],
+  "tags": [
+    "Location Permission",
+    "Search and Filter",
+    "Card Layout",
+    "Order Placement",
+    "Restaurant Listing",
+    "Greeting Header"
+  ],
+  "screenshots": [
+    {
+      "id": "xk867pkf",
+      "file": "20180429_144801000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "228b7eaa2c888d6d"
+    },
+    {
+      "id": "86wy2g9a",
+      "file": "20180429_144806000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b98db99b392ad091"
+    },
+    {
+      "id": "3t1q3a0t",
+      "file": "20180429_144813000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "54e5cb8c17911351"
+    }
+  ]
+}

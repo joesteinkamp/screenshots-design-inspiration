@@ -1,0 +1,299 @@
+{
+  "name": "Figma",
+  "category": "Design & Creative",
+  "styles": [],
+  "tags": [
+    "Asset Management",
+    "Tool-heavy",
+    "Sidebar Navigation",
+    "Multi-pane Layout",
+    "Collaboration Settings",
+    "Admin Dashboard"
+  ],
+  "screenshots": [
+    {
+      "id": "1p17cfq2",
+      "file": "Screen Shot 2021-01-07 at 7.56.10 AM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "78d352bc75cae7f4"
+    },
+    {
+      "id": "1fvvcyzw",
+      "file": "Screen Shot 2021-01-07 at 7.56.17 AM.png",
+      "tags": [
+        "Canvas",
+        "Accordion",
+        "Button",
+        "Tab",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e8d08c56d31c7e0a"
+    },
+    {
+      "id": "wpze1gwk",
+      "file": "Screen Shot 2021-01-07 at 7.56.20 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "d9f7d617cdfc7fb6"
+    },
+    {
+      "id": "9jgxdwpq",
+      "file": "Screen Shot 2021-01-07 at 7.56.25 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "5280ebb23f221894"
+    },
+    {
+      "id": "9cqjdkm5",
+      "file": "Screen Shot 2021-01-07 at 7.56.28 AM.png",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Color Picker",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "a56240ccf40d2b9d"
+    },
+    {
+      "id": "w8ezsy8b",
+      "file": "Screen Shot 2021-01-07 at 7.56.32 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Segmented Control",
+        "Color Picker",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "70a15c0405688c8c"
+    },
+    {
+      "id": "2dqn1tav",
+      "file": "Screen Shot 2021-01-07 at 7.56.37 AM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Link"
+      ],
+      "hash": "2197c645b9eb5ce7"
+    },
+    {
+      "id": "5j9ghw95",
+      "file": "Screen Shot 2021-01-07 at 7.56.44 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "4c59d175fae5c9c5"
+    },
+    {
+      "id": "ddb7rdn6",
+      "file": "Screen Shot 2021-01-07 at 7.56.55 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "787a0879705096d5"
+    },
+    {
+      "id": "35snjgnz",
+      "file": "Screen Shot 2021-01-07 at 7.57.28 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Grid List",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "41f378c4db1b32d3"
+    },
+    {
+      "id": "85gfrkgp",
+      "file": "Screen Shot 2021-01-07 at 7.57.40 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Tree"
+      ],
+      "hash": "fff6888e6fe286b0"
+    },
+    {
+      "id": "78ecftrk",
+      "file": "Screen Shot 2021-01-07 at 7.57.46 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "997f1976049ba959"
+    },
+    {
+      "id": "vrx5dsy1",
+      "file": "Screen Shot 2021-01-07 at 7.57.51 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile"
+      ],
+      "hash": "15de1dffb4bef3fc"
+    },
+    {
+      "id": "w4828abm",
+      "file": "Screen Shot 2021-01-07 at 7.57.54 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Grid List",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "1b6085bf86b67d55"
+    },
+    {
+      "id": "8rw3jjw5",
+      "file": "Screen Shot 2021-01-07 at 7.58.10 AM.png",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Tree"
+      ],
+      "hash": "5a0a7bf6c8bdbc08"
+    },
+    {
+      "id": "d2x5na7g",
+      "file": "Screen Shot 2021-01-07 at 7.58.21 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "4a01219e51e44578"
+    },
+    {
+      "id": "ja26z9et",
+      "file": "Screen Shot 2021-01-07 at 7.58.25 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "327252b6a135c6e9"
+    },
+    {
+      "id": "f20974vw",
+      "file": "Screen Shot 2021-01-07 at 7.58.32 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Grid List",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "1b9ae5aaa7fecbe7"
+    },
+    {
+      "id": "5dsjh509",
+      "file": "Screen Shot 2021-01-07 at 7.58.59 AM.png",
+      "tags": [
+        "Canvas",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "6cf8e8619cb3cb09"
+    },
+    {
+      "id": "meyr5vpg",
+      "file": "Screen Shot 2021-01-07 at 7.59.08 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "5c80a340b4250bec"
+    },
+    {
+      "id": "2ywz85vd",
+      "file": "Screen Shot 2021-01-07 at 7.59.27 AM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "367792f79f8a4d68"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Google News",
+  "category": "News & Reading",
+  "styles": [
+    "Material Design"
+  ],
+  "tags": [
+    "Article Cards",
+    "Publisher Attribution",
+    "Permission Dialog",
+    "Tooltip Coachmark"
+  ],
+  "screenshots": [
+    {
+      "id": "xs748a3b",
+      "file": "Screenshot_20260730-194158.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Dialog",
+        "Avatar",
+        "Banner",
+        "Progress Indicator",
+        "Checkbox"
+      ],
+      "hash": "1f4df0856f43a0c0"
+    },
+    {
+      "id": "9bkea0qk",
+      "file": "Screenshot_20260730-194211.png",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Logo"
+      ],
+      "hash": "5b9362d001a65518"
+    },
+    {
+      "id": "a7dkp5qw",
+      "file": "Screenshot_20260730-194236.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Card",
+        "Progress Indicator",
+        "Tab"
+      ],
+      "hash": "e5a6757799b1948a"
+    }
+  ]
+}

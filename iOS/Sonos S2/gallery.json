@@ -1,0 +1,70 @@
+{
+  "name": "Sonos S2",
+  "category": "Entertainment",
+  "styles": [
+    "Mixed Light & Dark",
+    "Minimalist",
+    "Glassmorphism"
+  ],
+  "tags": [
+    "Card Layout",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "y2ffdhf3",
+      "file": "IMG_1320.PNG.png",
+      "tags": [
+        "Song & Podcast Detail",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "c324efb028555be5"
+    },
+    {
+      "id": "5ng59gbd",
+      "file": "IMG_1321.PNG.png",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Icon",
+        "Badge",
+        "Progress Indicator"
+      ],
+      "hash": "48d40ee906ad4c18"
+    },
+    {
+      "id": "8waxt7sh",
+      "file": "IMG_1322.PNG.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Top Navigation Bar"
+      ],
+      "hash": "802b83acfd7faf75"
+    },
+    {
+      "id": "fm384z8k",
+      "file": "IMG_1323.PNG.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b604c9b22ec31d65"
+    }
+  ]
+}

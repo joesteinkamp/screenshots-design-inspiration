@@ -1,0 +1,551 @@
+{
+  "name": "Shiftgig",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Material Design",
+    "Flat Design",
+    "Blue Accents",
+    "Mixed Light & Dark"
+  ],
+  "tags": [
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "hva54av4",
+      "file": "Android_Screenshot_20180320-124014.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "7dac2ce30ed7f1ee"
+    },
+    {
+      "id": "22d1vwgr",
+      "file": "Android_Screenshot_20180320-124029.png",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "bf9bb77ec4b91f63"
+    },
+    {
+      "id": "rjj888ys",
+      "file": "Android_Screenshot_20190516-095806.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f7e89fb8d51a7028"
+    },
+    {
+      "id": "231rsn6z",
+      "file": "Android_Screenshot_20190516-095810.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6146b9be77b4cd38"
+    },
+    {
+      "id": "g9hra3w4",
+      "file": "Android_Screenshot_20190516-095813.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "894f8217a2f25022"
+    },
+    {
+      "id": "rjgbmkdt",
+      "file": "Android_Screenshot_20190516-095817.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4d6cbaff82892cf3"
+    },
+    {
+      "id": "ft8530xs",
+      "file": "Android_Screenshot_20190516-095822.png",
+      "tags": [
+        "Login",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "189708d69454be27"
+    },
+    {
+      "id": "811s3rbm",
+      "file": "Android_Screenshot_20190516-095825.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "224415c1595c428f"
+    },
+    {
+      "id": "hmcqx718",
+      "file": "Android_Screenshot_20190516-111111.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b6c53946d5157722"
+    },
+    {
+      "id": "7s09c1z3",
+      "file": "Android_Screenshot_20190516-111115.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "85a05de91de6b5f8"
+    },
+    {
+      "id": "weyvg2gd",
+      "file": "Android_Screenshot_20190516-111119.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "06dcc0b55b73810c"
+    },
+    {
+      "id": "wbzqqs85",
+      "file": "Android_Screenshot_20190516-111131.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f334128ee51ed132"
+    },
+    {
+      "id": "gjtqfafs",
+      "file": "Android_Screenshot_20190516-111305.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tile",
+        "Tab",
+        "Date Picker"
+      ],
+      "hash": "9e8e059d30452b45"
+    },
+    {
+      "id": "3c2scjt0",
+      "file": "Android_Screenshot_20190516-111310.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile"
+      ],
+      "hash": "8916d65e80ec38d3"
+    },
+    {
+      "id": "gg85n5jq",
+      "file": "Android_Screenshot_20190516-111316.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile",
+        "Tab"
+      ],
+      "hash": "e43c823926db6dd5"
+    },
+    {
+      "id": "dbda6s62",
+      "file": "Android_Screenshot_20190516-111321.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tile",
+        "Text Field",
+        "Badge",
+        "Card"
+      ],
+      "hash": "36dfa83b6f73f6f8"
+    },
+    {
+      "id": "14v7y02p",
+      "file": "Android_Screenshot_20190516-111326.png",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tab",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "eead8b64eb4d2b18"
+    },
+    {
+      "id": "hsjdfkr9",
+      "file": "Android_Screenshot_20190516-111334.png",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "e43b1b4d00d74776"
+    },
+    {
+      "id": "959bvzyj",
+      "file": "Android_Screenshot_20190516-111342.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "253f558189a678b2"
+    },
+    {
+      "id": "7btfs8ez",
+      "file": "Android_Screenshot_20190516-111526.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Map Pin",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "845871029eb1e328"
+    },
+    {
+      "id": "7cewbf0d",
+      "file": "Android_Screenshot_20190516-111535.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "2514953a42d11b14"
+    },
+    {
+      "id": "gnt56nc6",
+      "file": "Android_Screenshot_20190516-111540.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "91da7921f2e0c688"
+    },
+    {
+      "id": "tr1fmge4",
+      "file": "Android_Screenshot_20190516-111555.png",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fd67e15bb95032e4"
+    },
+    {
+      "id": "sc9x0tqz",
+      "file": "Android_Screenshot_20190516-111607.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Map Pin"
+      ],
+      "hash": "29e458f2e7429b18"
+    },
+    {
+      "id": "xcky37vd",
+      "file": "Android_Screenshot_20190516-111613.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a3845c4658b433a6"
+    },
+    {
+      "id": "x5c095xd",
+      "file": "Android_Screenshot_20190516-111627.png",
+      "tags": [
+        "Error",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fc1a45f4cf55d08c"
+    },
+    {
+      "id": "x2zwsssj",
+      "file": "Android_Screenshot_20190516-111719.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0d9d4fdba4116375"
+    },
+    {
+      "id": "qmwpmf7e",
+      "file": "Android_Screenshot_20190516-111725.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5c96590e023a8a10"
+    },
+    {
+      "id": "q7q0fqq5",
+      "file": "Android_Screenshot_20190516-111855.png",
+      "tags": [
+        "Error",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b4806a5c1c7571fe"
+    },
+    {
+      "id": "2a9rzyrv",
+      "file": "Android_Screenshot_20190516-112039.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "43e6261321e301ca"
+    },
+    {
+      "id": "rs1khtgk",
+      "file": "Android_Screenshot_20190516-112050.png",
+      "tags": [
+        "Timer & Clock",
+        "Time Picker",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "648b6975b7fa8f93"
+    },
+    {
+      "id": "58atk0b7",
+      "file": "Android_Screenshot_20190516-112056.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Loading Indicator"
+      ],
+      "hash": "1b090b5c81e06795"
+    },
+    {
+      "id": "vk941xhq",
+      "file": "Android_Screenshot_20190516-112111.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "63dd5cbc3d1160cc"
+    },
+    {
+      "id": "vyjv2gv7",
+      "file": "Android_Screenshot_20190516-112122.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "04a6e55d38f5ac4b"
+    },
+    {
+      "id": "m1vk61r7",
+      "file": "Android_Screenshot_20190516-112150.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3e61618e568e64c5"
+    },
+    {
+      "id": "z7khj0nn",
+      "file": "Android_Screenshot_20190516-112158.png",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "6225169a35becbea"
+    },
+    {
+      "id": "ak8f474z",
+      "file": "Android_Screenshot_20190516-112202.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "6f02a1214bace53f"
+    },
+    {
+      "id": "m8556mbn",
+      "file": "Android_Screenshot_20190516-112215.png",
+      "tags": [
+        "Confirmation",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "af03815d3e6ab0af"
+    },
+    {
+      "id": "2c1gqx94",
+      "file": "Android_Screenshot_20190516-112227.png",
+      "tags": [
+        "Action Option",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "842a062ba2e14026"
+    },
+    {
+      "id": "558w00vq",
+      "file": "Android_Screenshot_20190516-112230.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2055794e20e584f2"
+    },
+    {
+      "id": "myp82wxr",
+      "file": "Android_Screenshot_20190516-112239.png",
+      "tags": [
+        "Timer & Clock",
+        "Time Picker",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "69af7da85081f677"
+    },
+    {
+      "id": "cgm61sf1",
+      "file": "Android_Screenshot_20190516-112244.png",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "dce0b905c6b69ff5"
+    },
+    {
+      "id": "9qze9wvv",
+      "file": "Android_Screenshot_20190516-112248.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Toast"
+      ],
+      "hash": "81126f5f9393dbe3"
+    },
+    {
+      "id": "42b31kfg",
+      "file": "Android_Screenshot_20190516-112254.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5ee1b1dbcf8f9591"
+    },
+    {
+      "id": "0qex5rr9",
+      "file": "Android_Screenshot_20190516-112257.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6d1d25954bdd98cb"
+    },
+    {
+      "id": "ccm755hy",
+      "file": "Android_Screenshot_20190516-112311.png",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Dialog",
+        "Loading Indicator"
+      ],
+      "hash": "ccf0c188b5b028f2"
+    },
+    {
+      "id": "mcb5sa9r",
+      "file": "Android_Screenshot_20190516-112318.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "439fe6658bfa8ba8"
+    }
+  ]
+}

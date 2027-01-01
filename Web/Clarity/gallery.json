@@ -1,0 +1,393 @@
+{
+  "name": "Clarity",
+  "category": "Expert Networks",
+  "styles": [
+    "Professional",
+    "Clean"
+  ],
+  "tags": [
+    "Onboarding",
+    "Forms",
+    "Multi-step Forms"
+  ],
+  "screenshots": [
+    {
+      "id": "zxzymkx4",
+      "file": "Screen Shot 2021-12-16 at 9.15.25 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Toast"
+      ],
+      "hash": "c27532dea9e89979"
+    },
+    {
+      "id": "88cwzc60",
+      "file": "Screen Shot 2021-12-16 at 9.16.26 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "bf522f9c7f539461"
+    },
+    {
+      "id": "vbfe4e9f",
+      "file": "Screen Shot 2021-12-16 at 9.16.33 PM.png",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8909a923e95ad1ef"
+    },
+    {
+      "id": "c614r7bq",
+      "file": "Screen Shot 2021-12-16 at 9.16.39 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "d734173f8598da12"
+    },
+    {
+      "id": "bwn30s42",
+      "file": "Screen Shot 2021-12-16 at 9.16.43 PM.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "ca23946b81d32021"
+    },
+    {
+      "id": "389cwy41",
+      "file": "Screen Shot 2021-12-16 at 9.17.58 PM.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "36d0b8a255120461"
+    },
+    {
+      "id": "erycxj95",
+      "file": "Screen Shot 2021-12-16 at 9.18.15 PM.png",
+      "tags": [
+        "Acknowledgement & Success",
+        "Text Field",
+        "Button",
+        "Logo",
+        "Icon"
+      ],
+      "hash": "15bab5af5aa7f512"
+    },
+    {
+      "id": "3rq2vjmh",
+      "file": "Screen Shot 2021-12-16 at 9.19.11 PM.png",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast"
+      ],
+      "hash": "4cb1c5758d2c5770"
+    },
+    {
+      "id": "pdt95dee",
+      "file": "Screen Shot 2021-12-16 at 9.19.21 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "eafae4bc55fe8699"
+    },
+    {
+      "id": "29rk89bn",
+      "file": "Screen Shot 2021-12-16 at 9.19.32 PM.png",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "7c86e60380e511a0"
+    },
+    {
+      "id": "82thn90c",
+      "file": "Screen Shot 2021-12-16 at 9.19.38 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "30db22e613166d25"
+    },
+    {
+      "id": "cbqpc1t3",
+      "file": "Screen Shot 2021-12-16 at 9.19.52 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Icon"
+      ],
+      "hash": "856d890b9f783159"
+    },
+    {
+      "id": "75yf6acm",
+      "file": "Screen Shot 2021-12-16 at 9.19.58 PM.png",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "779970d7a519e070"
+    },
+    {
+      "id": "jscjn2ep",
+      "file": "Screen Shot 2021-12-16 at 9.20.08 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "51aaf14776bdd8dd"
+    },
+    {
+      "id": "6tpxpqj6",
+      "file": "Screen Shot 2021-12-16 at 9.20.21 PM.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Date Picker",
+        "Time Picker",
+        "Checkbox",
+        "Select"
+      ],
+      "hash": "a7ac0b0a6f93b3e1"
+    },
+    {
+      "id": "tscv5376",
+      "file": "Screen Shot 2021-12-16 at 9.20.27 PM.png",
+      "tags": [
+        "Checkout",
+        "Text Field",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "709ce5684ce3892f"
+    },
+    {
+      "id": "q9kd1mea",
+      "file": "Screen Shot 2021-12-16 at 9.20.36 PM.png",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Badge",
+        "Card"
+      ],
+      "hash": "7a24d59c34872871"
+    },
+    {
+      "id": "esr3frvx",
+      "file": "Screen Shot 2021-12-16 at 9.20.54 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Card",
+        "Divider"
+      ],
+      "hash": "b2e00aaf3c671685"
+    },
+    {
+      "id": "qckaa7wr",
+      "file": "Screen Shot 2021-12-16 at 9.21.07 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "81973a3f96d27d3d"
+    },
+    {
+      "id": "93ngbk81",
+      "file": "Screen Shot 2021-12-16 at 9.21.22 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Divider"
+      ],
+      "hash": "3a5585f296468041"
+    },
+    {
+      "id": "d218dvk2",
+      "file": "Screen Shot 2021-12-16 at 9.21.29 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Rating Control"
+      ],
+      "hash": "f884a3d872aaca62"
+    },
+    {
+      "id": "721wpmj8",
+      "file": "Screen Shot 2021-12-16 at 9.21.46 PM.png",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "3f1cfe733f981d39"
+    },
+    {
+      "id": "rvpwmndq",
+      "file": "Screen Shot 2021-12-16 at 9.21.54 PM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "8c69fa22100979a6"
+    },
+    {
+      "id": "s97qsyn6",
+      "file": "Screen Shot 2021-12-16 at 9.21.57 PM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "6c7ff25f1394762a"
+    },
+    {
+      "id": "n3j8wfy6",
+      "file": "Screen Shot 2021-12-16 at 9.22.09 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "cb4f7de7c79f8b44"
+    },
+    {
+      "id": "6m62jhg8",
+      "file": "Screen Shot 2021-12-16 at 9.22.16 PM.png",
+      "tags": [
+        "My Account & Profile",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "ee60a6478921740a"
+    },
+    {
+      "id": "71apmgp0",
+      "file": "Screen Shot 2021-12-16 at 9.22.25 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "f9d10dadf10a592f"
+    },
+    {
+      "id": "mn51rptv",
+      "file": "Screen Shot 2021-12-16 at 9.22.32 PM.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Link"
+      ],
+      "hash": "3d6847fc6ae4544a"
+    },
+    {
+      "id": "0x25brn4",
+      "file": "Screen Shot 2021-12-16 at 9.22.39 PM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Link",
+        "Divider"
+      ],
+      "hash": "54222a236e2d7709"
+    }
+  ]
+}

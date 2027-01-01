@@ -1,0 +1,89 @@
+{
+  "name": "Lime",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Colorful",
+    "Minimalist"
+  ],
+  "tags": [
+    "Card Layout",
+    "Map Integration"
+  ],
+  "screenshots": [
+    {
+      "id": "dpf8z20n",
+      "file": "20180809_123139000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "089e2a120941e4c0"
+    },
+    {
+      "id": "rr5hh6cs",
+      "file": "20180809_123150000_iOS.png",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field",
+        "Keyboard Key"
+      ],
+      "hash": "54f8c86699aeb759"
+    },
+    {
+      "id": "j0bd08hv",
+      "file": "20180809_123159000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Map Pin",
+        "Loading Indicator"
+      ],
+      "hash": "6ed48106f7042ad1"
+    },
+    {
+      "id": "p740gwrj",
+      "file": "20180809_123202000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Page Control",
+        "Segmented Control"
+      ],
+      "hash": "aee0b629398e11f1"
+    },
+    {
+      "id": "qeepcsz2",
+      "file": "20180809_123207000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "8042a001038fcac8"
+    },
+    {
+      "id": "jb7dkqgm",
+      "file": "20180809_123211000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "ed8c0b59e2de0067"
+    }
+  ]
+}

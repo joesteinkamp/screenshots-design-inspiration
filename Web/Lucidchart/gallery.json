@@ -1,0 +1,478 @@
+{
+  "name": "Lucidchart",
+  "category": "Design & Creative",
+  "styles": [],
+  "tags": [
+    "Diagramming",
+    "Productivity",
+    "Canvas",
+    "Functional",
+    "Tool-heavy",
+    "Collaboration"
+  ],
+  "screenshots": [
+    {
+      "id": "vkwmbtsv",
+      "file": "Screen Shot 2021-03-11 at 12.10.16 PM.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "dee465bf0948956f"
+    },
+    {
+      "id": "9n2psfyy",
+      "file": "Screen Shot 2021-03-11 at 12.10.36 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Dialog",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "5ebc502e13ce6c68"
+    },
+    {
+      "id": "1zmzypbe",
+      "file": "Screen Shot 2021-03-11 at 12.12.29 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "c9c3e7605c15c836"
+    },
+    {
+      "id": "85rh1gaj",
+      "file": "Screen Shot 2021-03-11 at 12.12.35 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "e02d8997fb3d4667"
+    },
+    {
+      "id": "h63hc59r",
+      "file": "Screen Shot 2021-03-11 at 12.12.46 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "600f4677ebed7899"
+    },
+    {
+      "id": "gwmv1q9t",
+      "file": "Screen Shot 2021-03-11 at 12.12.52 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Tile",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "65a566debcdf592f"
+    },
+    {
+      "id": "sp3w8e8a",
+      "file": "Screen Shot 2021-03-11 at 12.13.00 PM.png",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "fc9a26f4d0ed1568"
+    },
+    {
+      "id": "ge9z81dx",
+      "file": "Screen Shot 2021-03-11 at 12.13.06 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d8ecfa73c24e7417"
+    },
+    {
+      "id": "3zn0shb8",
+      "file": "Screen Shot 2021-03-11 at 12.13.21 PM.png",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "cdb6b6d2c9ea89b5"
+    },
+    {
+      "id": "epgxwrx3",
+      "file": "Screen Shot 2021-03-11 at 12.13.27 PM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Toolbar"
+      ],
+      "hash": "1f772aa2a9785a46"
+    },
+    {
+      "id": "z9m67brb",
+      "file": "Screen Shot 2021-03-11 at 12.13.33 PM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9d7e900974c0c6a4"
+    },
+    {
+      "id": "4gprvjvw",
+      "file": "Screen Shot 2021-03-11 at 12.13.40 PM.png",
+      "tags": [
+        "Add & Create",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ce8ff6212fa6ba70"
+    },
+    {
+      "id": "pg3cge94",
+      "file": "Screen Shot 2021-03-11 at 12.13.46 PM.png",
+      "tags": [
+        "Share",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9e919a2baf0d716a"
+    },
+    {
+      "id": "qptfbf6n",
+      "file": "Screen Shot 2021-03-11 at 12.13.51 PM.png",
+      "tags": [
+        "Share",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Dialog",
+        "Avatar"
+      ],
+      "hash": "5915a0a192123c4a"
+    },
+    {
+      "id": "1snrq5vr",
+      "file": "Screen Shot 2021-03-11 at 12.13.56 PM.png",
+      "tags": [
+        "Publish",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Dialog",
+        "Icon"
+      ],
+      "hash": "da840ed64aca1457"
+    },
+    {
+      "id": "j0jhpptc",
+      "file": "Screen Shot 2021-03-11 at 12.13.59 PM.png",
+      "tags": [
+        "Share",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Dialog",
+        "Icon"
+      ],
+      "hash": "37bcf6c6f8e413d0"
+    },
+    {
+      "id": "pv2yqwhf",
+      "file": "Screen Shot 2021-03-11 at 12.14.03 PM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "1b66fcde6c86582b"
+    },
+    {
+      "id": "87s1gcpc",
+      "file": "Screen Shot 2021-03-11 at 12.14.12 PM.png",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "33c6a1e157ead40a"
+    },
+    {
+      "id": "zxwe4xvm",
+      "file": "Screen Shot 2021-03-11 at 12.14.45 PM.png",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "6ed18406b5703bcd"
+    },
+    {
+      "id": "qtcyr9pt",
+      "file": "Screen Shot 2021-03-11 at 12.14.51 PM.png",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "147e8eeb56b1304e"
+    },
+    {
+      "id": "5s3skmxz",
+      "file": "Screen Shot 2021-03-11 at 12.15.02 PM.png",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Dropdown Menu",
+        "Context Menu",
+        "Tile",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "03d9fd85a93d1199"
+    },
+    {
+      "id": "tvqb5n5y",
+      "file": "Screen Shot 2021-03-11 at 12.15.31 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Table",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "c3b75d9b8b5fdc02"
+    },
+    {
+      "id": "czehw3mr",
+      "file": "Screen Shot 2021-03-11 at 12.15.42 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "9de0fd8443496693"
+    },
+    {
+      "id": "b3b7131z",
+      "file": "Screen Shot 2021-03-11 at 12.16.12 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "ad248e0d7f041c6d"
+    },
+    {
+      "id": "44pyexyf",
+      "file": "Screen Shot 2021-03-11 at 12.16.17 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "457f96ed2adf9a8b"
+    },
+    {
+      "id": "118f7kkx",
+      "file": "Screen Shot 2021-03-11 at 12.16.20 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "ad3b5252b6a85e3d"
+    },
+    {
+      "id": "17fjpv4w",
+      "file": "Screen Shot 2021-03-11 at 12.16.34 PM.png",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table"
+      ],
+      "hash": "63ccd9fc325c11c1"
+    },
+    {
+      "id": "skg7y0a4",
+      "file": "Screen Shot 2021-03-11 at 12.16.44 PM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "112fe6836aafaa45"
+    },
+    {
+      "id": "epftq2rz",
+      "file": "Screen Shot 2021-03-11 at 12.16.53 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b4c6616ab31e760b"
+    },
+    {
+      "id": "7rpde71n",
+      "file": "Screen Shot 2021-03-11 at 12.16.58 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "6aed170d0d1e0927"
+    },
+    {
+      "id": "e393jh6a",
+      "file": "Screen Shot 2021-03-11 at 12.17.01 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Card",
+        "Banner"
+      ],
+      "hash": "1270d801b5ef339b"
+    },
+    {
+      "id": "mkfm0p82",
+      "file": "Screen Shot 2021-03-11 at 12.17.10 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "92f261908bc9bd42"
+    },
+    {
+      "id": "s42tqv7x",
+      "file": "Screen Shot 2021-03-11 at 12.17.18 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "9ff1759ac6703c8f"
+    },
+    {
+      "id": "gwe1gwet",
+      "file": "Screen Shot 2021-03-11 at 12.17.24 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Search Bar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8be06c33a0c30cf3"
+    }
+  ]
+}

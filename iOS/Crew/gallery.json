@@ -1,0 +1,368 @@
+{
+  "name": "Crew",
+  "category": "Jobs & Workforce",
+  "styles": [],
+  "tags": [
+    "Team Chat",
+    "Task Management",
+    "Notification List",
+    "Shift Management",
+    "Messaging",
+    "Tab Bar Navigation",
+    "Workplace Communication",
+    "Organization Setup"
+  ],
+  "screenshots": [
+    {
+      "id": "gzahkx6t",
+      "file": "IMG_1556.PNG",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "fe13552f83cf9e37"
+    },
+    {
+      "id": "k1571z54",
+      "file": "IMG_1557.PNG",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Keyboard Key"
+      ],
+      "hash": "7bf980e0620eafc1"
+    },
+    {
+      "id": "29n2ezyg",
+      "file": "IMG_1558.PNG",
+      "tags": [
+        "Notifications",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "08fcf7fb672d8b82"
+    },
+    {
+      "id": "6zete54f",
+      "file": "IMG_1559.PNG",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Icon"
+      ],
+      "hash": "be786053a80e8ce9"
+    },
+    {
+      "id": "gtyxv71j",
+      "file": "IMG_1560.PNG",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e6a5362bbfbd7d35"
+    },
+    {
+      "id": "5xac453r",
+      "file": "IMG_1561.PNG",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "83e6ffbd28b77827"
+    },
+    {
+      "id": "t1etfjq1",
+      "file": "IMG_1562.PNG",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "2b9bca3ec846b65a"
+    },
+    {
+      "id": "qfr79fmx",
+      "file": "IMG_1563.PNG",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Dropdown Menu"
+      ],
+      "hash": "4d0a9e40bccf945b"
+    },
+    {
+      "id": "g1fg9fwa",
+      "file": "IMG_1564.PNG",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b1db093f29fbde26"
+    },
+    {
+      "id": "081tjmsg",
+      "file": "IMG_1565.PNG",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "af27b56fb2372b8d"
+    },
+    {
+      "id": "edpn186s",
+      "file": "IMG_1566.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fe0b9e42c4a8c0c2"
+    },
+    {
+      "id": "83m3d27n",
+      "file": "IMG_1567.PNG",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "1d728de90eb00c75"
+    },
+    {
+      "id": "mnn7pvyq",
+      "file": "IMG_1568.PNG",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tile"
+      ],
+      "hash": "1b25eee36d259ce5"
+    },
+    {
+      "id": "h5d555rz",
+      "file": "IMG_1569.PNG",
+      "tags": [
+        "Action Option",
+        "Date Picker",
+        "Time Picker",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "f4de0e80227f6740"
+    },
+    {
+      "id": "09r93y45",
+      "file": "IMG_1570.PNG",
+      "tags": [
+        "Action Option",
+        "Date Picker",
+        "Time Picker",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "fe39e310ec8a2364"
+    },
+    {
+      "id": "wydwrveb",
+      "file": "IMG_1571.PNG",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Time Picker"
+      ],
+      "hash": "c218655940a8ca02"
+    },
+    {
+      "id": "ezt61rpe",
+      "file": "IMG_1572.PNG",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "65d30490803b168e"
+    },
+    {
+      "id": "b49qj0mv",
+      "file": "IMG_1573.PNG",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Divider"
+      ],
+      "hash": "bb65705a4b6e66f9"
+    },
+    {
+      "id": "jjj2rkxs",
+      "file": "IMG_1574.PNG",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "c3eeb89508e2e15d"
+    },
+    {
+      "id": "s3dxy078",
+      "file": "IMG_1575.PNG",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "2572f4d431c14a71"
+    },
+    {
+      "id": "6q56pdbz",
+      "file": "IMG_1576.PNG",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4c233dcd97b3af93"
+    },
+    {
+      "id": "5aafxyza",
+      "file": "IMG_1577.PNG",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tab",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "7daeb06e0438d5e1"
+    },
+    {
+      "id": "ayx33wvf",
+      "file": "IMG_1578.PNG",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "26d39166f7e5a07f"
+    },
+    {
+      "id": "rkh5hhbz",
+      "file": "IMG_1579.PNG",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "be8dda84591193f0"
+    },
+    {
+      "id": "qp61wc52",
+      "file": "IMG_1580.PNG",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "011d89389a8be093"
+    },
+    {
+      "id": "m1jdhn0s",
+      "file": "IMG_1581.PNG",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "b5e78a6a73275979"
+    },
+    {
+      "id": "bpp5dy0v",
+      "file": "IMG_1582.PNG",
+      "tags": [
+        "Home",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "8c80ac6d688ad408"
+    },
+    {
+      "id": "kjc3jprn",
+      "file": "IMG_1583.PNG",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Link",
+        "Tab"
+      ],
+      "hash": "e94dbdee2fa8e247"
+    }
+  ]
+}

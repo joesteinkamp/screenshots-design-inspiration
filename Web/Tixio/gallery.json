@@ -1,0 +1,502 @@
+{
+  "name": "Tixio",
+  "category": "Utilities & System",
+  "styles": [],
+  "tags": [
+    "Start Page",
+    "Bookmarks",
+    "Dashboard",
+    "Widgets",
+    "Customizable",
+    "Productivity"
+  ],
+  "screenshots": [
+    {
+      "id": "2pxwb4vc",
+      "file": "Business@2x.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "1e6c56355d4faeff"
+    },
+    {
+      "id": "63by6ja0",
+      "file": "Devices.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b8fff995f3b77224"
+    },
+    {
+      "id": "9v5s212g",
+      "file": "Group-15.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "9cb3e00c91ddff21"
+    },
+    {
+      "id": "mkksrcv5",
+      "file": "Group-2.png",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5eace97f8a26ffd8"
+    },
+    {
+      "id": "yrr42de4",
+      "file": "Group-8.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "dbce80b68a67256c"
+    },
+    {
+      "id": "at5g6jwq",
+      "file": "Screen Shot 2019-11-04 at 7.15.14 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion",
+        "Banner",
+        "Card"
+      ],
+      "hash": "4ff3b3b5fea55a01"
+    },
+    {
+      "id": "sj96ynrr",
+      "file": "Screen Shot 2019-11-04 at 7.15.26 AM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog",
+        "Tab"
+      ],
+      "hash": "137aba1ed74300e1"
+    },
+    {
+      "id": "5nz2cmbj",
+      "file": "Screen Shot 2019-11-04 at 7.15.40 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "ad1ad75edc0d0175"
+    },
+    {
+      "id": "7ydy7tt6",
+      "file": "Screen Shot 2019-11-04 at 7.15.48 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "d747ce5563f8a89a"
+    },
+    {
+      "id": "7dhexcsd",
+      "file": "Screen Shot 2019-11-04 at 7.15.58 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider"
+      ],
+      "hash": "811d9c7d68d00dcd"
+    },
+    {
+      "id": "nrvjm8ta",
+      "file": "Screen Shot 2019-11-04 at 7.16.13 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "80d5ae7dd64be547"
+    },
+    {
+      "id": "x7qtsdvr",
+      "file": "Screen Shot 2019-11-04 at 7.17.10 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "bc62dc3b197b896e"
+    },
+    {
+      "id": "fz56pm06",
+      "file": "Screen Shot 2019-11-04 at 7.17.22 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e305f23bd8247d13"
+    },
+    {
+      "id": "563sy9ap",
+      "file": "Screen Shot 2019-11-04 at 7.17.41 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider"
+      ],
+      "hash": "7a9cd1ce4192bb84"
+    },
+    {
+      "id": "q5j9g1n3",
+      "file": "Screen Shot 2019-11-04 at 7.17.50 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Tile",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "850911fdf64b459c"
+    },
+    {
+      "id": "5zm2n27c",
+      "file": "Screen Shot 2019-11-04 at 7.18.20 AM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Avatar",
+        "Icon",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "65a2169c79ee262f"
+    },
+    {
+      "id": "mfqfxfsb",
+      "file": "Screen Shot 2019-11-04 at 7.18.31 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "ae1e4ad330dc9406"
+    },
+    {
+      "id": "5haxvmxg",
+      "file": "Screen Shot 2019-11-04 at 7.18.37 AM.png",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9baf7c5455df950d"
+    },
+    {
+      "id": "22s0mbtd",
+      "file": "Screen Shot 2019-11-04 at 7.19.07 AM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "a36c1c0cd028070d"
+    },
+    {
+      "id": "ygxvjp2s",
+      "file": "Screen Shot 2019-11-04 at 7.19.29 AM.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "819954fdf52cf94d"
+    },
+    {
+      "id": "bfsn15cj",
+      "file": "Screen Shot 2019-11-04 at 7.20.30 AM.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "d3b783c0be4b45d5"
+    },
+    {
+      "id": "emyjrqfk",
+      "file": "Screen Shot 2019-11-04 at 7.20.51 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Avatar",
+        "Button",
+        "Badge"
+      ],
+      "hash": "c263ed66a88a3c2b"
+    },
+    {
+      "id": "fz4g6zkd",
+      "file": "all-settings-side-menu.png",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "b9705c049902c4e1"
+    },
+    {
+      "id": "wctm974s",
+      "file": "screen-001.png",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "eb8d08917b698b7a"
+    },
+    {
+      "id": "dmecbsx3",
+      "file": "screen-002.png",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Link",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "24c74003ab2c3e47"
+    },
+    {
+      "id": "xyd3eag6",
+      "file": "screen-003.png",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Button",
+        "Tile"
+      ],
+      "hash": "17600625aacc1ecf"
+    },
+    {
+      "id": "ycq57r7g",
+      "file": "screen-1.png",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Checkbox",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "51435e2ad180ea98"
+    },
+    {
+      "id": "cqpm1t71",
+      "file": "screen-share.png",
+      "tags": [
+        "Share",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "ac36e91893d8feb0"
+    },
+    {
+      "id": "1wzqqahz",
+      "file": "screen.png",
+      "tags": [
+        "Action Option",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "ba686b2c99329ef1"
+    },
+    {
+      "id": "1r1av2xq",
+      "file": "screencapture-jsteinka-tixio-io-app-board-5dc02447d6aed87318ce501a-2019-11-04-07_14_51.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "ec1c3758848e0d74"
+    },
+    {
+      "id": "eazszqds",
+      "file": "screencapture-jsteinka-tixio-io-app-board-5dc02447d6aed87318ce501a-2019-11-04-07_16_33.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "23769f1edf6825ef"
+    },
+    {
+      "id": "057bwwcf",
+      "file": "screencapture-tixio-io-app-login-2019-11-04-07_11_36.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "43c23ce520f3c6ba"
+    },
+    {
+      "id": "61w850fq",
+      "file": "screencapture-tixio-io-app-signup-companyName-2019-11-04-07_14_20.png",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "fd036c8479b0e786"
+    },
+    {
+      "id": "d1j5w9f5",
+      "file": "screencapture-tixio-io-app-signup-domain-2019-11-04-07_14_10.png",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "a19e93717a9c9633"
+    },
+    {
+      "id": "zrxsyhtk",
+      "file": "screencapture-tixio-io-app-signup-team-2019-11-04-07_13_42.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "e3d458fa153973e0"
+    },
+    {
+      "id": "q9vw8g2p",
+      "file": "screencapture-tixio-io-app-workspacelogin-2019-11-04-07_11_51.png",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner"
+      ],
+      "hash": "9a7cad87bb642500"
+    },
+    {
+      "id": "3t5j24hb",
+      "file": "screencapture-tixio-io-app-workspacelogin-U2FsdGVkX1-bhEYpnMJPS6q7xFyk6Z5tYqs6FXccqPj1JzqNNvkklzbWlDDkYW36vNq6y-XVhi-JkojYoABqdio4TKV4YYuqg00G2m5RegdRje-qYkyQLql9YYCMK1hzkSCioNpre259UwSv7-zV04-klRw8MHiynrgQ7AY8O5X1NLms8obYLS9lFEDcomevmmUAmv.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "4c500c01419a8742"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "name": "Notion",
+  "category": "Notes & Documents",
+  "styles": [
+    "Minimalist",
+    "Clean"
+  ],
+  "tags": [
+    "Modular",
+    "Documentation",
+    "Workspace",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "zy8t6hc9",
+      "file": "Screen Shot 2021-01-05 at 9.16.25 AM.png",
+      "tags": [
+        "Home",
+        "Table",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "da9281da957839b7"
+    },
+    {
+      "id": "7v488wjg",
+      "file": "Screen Shot 2021-01-05 at 9.17.00 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "31e9bce7ff336483"
+    },
+    {
+      "id": "j9arnnt9",
+      "file": "Screen Shot 2021-01-05 at 9.17.15 AM.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "fba3fc4d9f85d439"
+    },
+    {
+      "id": "yvm9pk5w",
+      "file": "Screen Shot 2021-01-05 at 9.17.47 AM.png",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "c763c45bb7b421f3"
+    },
+    {
+      "id": "kzcyj8cp",
+      "file": "Screen Shot 2021-01-05 at 9.18.18 AM.png",
+      "tags": [
+        "Note Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Avatar"
+      ],
+      "hash": "efe9a85a97583ebd"
+    },
+    {
+      "id": "cj246t1z",
+      "file": "Screen Shot 2021-01-05 at 9.18.31 AM.png",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "c574b6792a34e558"
+    },
+    {
+      "id": "7v2z6qpw",
+      "file": "Screenshot 2025-05-14 at 12.01.34 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "d9253efc55dd7219"
+    },
+    {
+      "id": "wnwhav5a",
+      "file": "Screenshot 2025-05-14 at 12.01.37 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "c8f8b054883c9998"
+    },
+    {
+      "id": "qv4k3y26",
+      "file": "Screenshot 2025-05-14 at 12.01.42 PM.png",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "c0824f15f14826fc"
+    },
+    {
+      "id": "9qbzvj1a",
+      "file": "Screenshot 2025-05-14 at 12.01.45 PM.png",
+      "tags": [
+        "Feature Info",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Toast"
+      ],
+      "hash": "c13b1da78bcfd0ac"
+    },
+    {
+      "id": "wx6gjyhg",
+      "file": "Screenshot 2025-05-14 at 12.01.48 PM.png",
+      "tags": [
+        "Feature Info",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "04dd20f75ff405e2"
+    },
+    {
+      "id": "qt8wvnc4",
+      "file": "screenshot-www.notion.so-2020.03.31-21_10_08.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "094f64ca388f9794"
+    },
+    {
+      "id": "4vp8hr4n",
+      "file": "screenshot-www.notion.so-2020.03.31-21_10_18.png",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "9bc83899d74622a6"
+    },
+    {
+      "id": "zsa43gyc",
+      "file": "screenshot-www.notion.so-2020.03.31-21_10_40.png",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "31b7e2603e16c397"
+    },
+    {
+      "id": "f65n3z6v",
+      "file": "screenshot-www.notion.so-2020.03.31-21_11_06.png",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0831cc5c7c7f634e"
+    },
+    {
+      "id": "4n0y435t",
+      "file": "screenshot-www.notion.so-2020.03.31-21_12_04.png",
+      "tags": [
+        "Note Detail",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "c6053cba17428791"
+    },
+    {
+      "id": "1v7rzf1f",
+      "file": "screenshot-www.notion.so-2020.03.31-21_12_31.png",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Card",
+        "Icon"
+      ],
+      "hash": "bfcf0c8a21535a6d"
+    },
+    {
+      "id": "dww6j889",
+      "file": "screenshot-www.notion.so-2020.03.31-21_13_01.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "8ea66e7e3012218a"
+    },
+    {
+      "id": "9m33n64x",
+      "file": "screenshot-www.notion.so-2020.03.31-21_13_40.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Table"
+      ],
+      "hash": "d021a4fc90e82e46"
+    },
+    {
+      "id": "6b1ypapd",
+      "file": "screenshot-www.notion.so-2020.03.31-21_13_54.png",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Icon"
+      ],
+      "hash": "af4f209fb7e88976"
+    },
+    {
+      "id": "p9f3t4f6",
+      "file": "screenshot-www.notion.so-2020.03.31-21_14_07.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "67e9b061aff5030d"
+    },
+    {
+      "id": "x22v1b6k",
+      "file": "screenshot-www.notion.so-2020.03.31-21_14_47.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Dropdown Menu",
+        "Divider"
+      ],
+      "hash": "2aacc7b5ec7bf866"
+    },
+    {
+      "id": "7hkjjdwk",
+      "file": "screenshot-www.notion.so-2020.03.31-21_15_16.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Dropdown Menu",
+        "Divider"
+      ],
+      "hash": "5ff419fd01aad4c5"
+    },
+    {
+      "id": "9yg35avc",
+      "file": "screenshot-www.notion.so-2020.03.31-21_15_54.png",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b659cd027d770565"
+    },
+    {
+      "id": "9ey3x56h",
+      "file": "screenshot-www.notion.so-2020.03.31-21_16_43.png",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "432e47470e2c3613"
+    },
+    {
+      "id": "pn5w0jcn",
+      "file": "screenshot-www.notion.so-2020.03.31-21_16_51.png",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Button",
+        "Divider"
+      ],
+      "hash": "410178ce2236e1e9"
+    },
+    {
+      "id": "k5p43z44",
+      "file": "screenshot-www.notion.so-2020.03.31-21_17_01.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Icon",
+        "Link",
+        "Dropdown Menu"
+      ],
+      "hash": "15dfd0e57b0d9fc5"
+    },
+    {
+      "id": "n3xdjret",
+      "file": "screenshot-www.notion.so-2020.03.31-21_17_34.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "b0dfc55191c0e8ba"
+    },
+    {
+      "id": "7qz41y91",
+      "file": "screenshot-www.notion.so-2020.03.31-21_18_49.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "af04e1529c2818b4"
+    },
+    {
+      "id": "0ab3ya65",
+      "file": "screenshot-www.notion.so-2020.03.31-21_19_14.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5cb24ee14522d803"
+    },
+    {
+      "id": "76ajfaer",
+      "file": "screenshot-www.notion.so-2020.03.31-21_19_26.png",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "436919cd1e41e498"
+    },
+    {
+      "id": "4n7fvner",
+      "file": "screenshot-www.notion.so-2020.03.31-21_20_34.png",
+      "tags": [
+        "Home",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "3859789d5b68186f"
+    },
+    {
+      "id": "bfkf4pvd",
+      "file": "screenshot-www.notion.so-2020.03.31-21_21_09.png",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "4dcba19b28f610f5"
+    }
+  ]
+}

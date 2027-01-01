@@ -1,0 +1,182 @@
+{
+  "name": "Notion",
+  "category": "Notes & Documents",
+  "styles": [
+    "Minimalist",
+    "Icon-rich"
+  ],
+  "tags": [
+    "Nested Page Tree",
+    "Inline Row Actions",
+    "AI Input Bar"
+  ],
+  "screenshots": [
+    {
+      "id": "rac5y4zc",
+      "file": "Screenshot_20260730-181357.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Tile",
+        "Drawer",
+        "Tab",
+        "Page Control",
+        "Progress Indicator"
+      ],
+      "hash": "bbb1e4c1a29f248e"
+    },
+    {
+      "id": "trhwqpsm",
+      "file": "Screenshot_20260730-181419.png",
+      "tags": [
+        "Account Setup",
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "7e6ab08db4267988"
+    },
+    {
+      "id": "bpegavp6",
+      "file": "Screenshot_20260730-181437.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Status Dot"
+      ],
+      "hash": "f8c3270618eedff3"
+    },
+    {
+      "id": "6z0tg1np",
+      "file": "Screenshot_20260730-181507.png",
+      "tags": [
+        "Home",
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "385bf79e9ddb5729"
+    },
+    {
+      "id": "b71c29bh",
+      "file": "Screenshot_20260730-181518.png",
+      "tags": [
+        "Account Setup",
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tab",
+        "Text Field",
+        "Status Dot"
+      ],
+      "hash": "6d422ace2e153854"
+    },
+    {
+      "id": "qcvssjq0",
+      "file": "Screenshot_20260730-181530.png",
+      "tags": [
+        "Home",
+        "Kanban Board",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Divider",
+        "Table",
+        "Toolbar"
+      ],
+      "hash": "c2f4093e0bf39cc3"
+    },
+    {
+      "id": "gpffjdxw",
+      "file": "Screenshot_20260730-181537.png",
+      "tags": [
+        "Account Setup",
+        "Action Option",
+        "Confirmation",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "3da902f15aab7090"
+    },
+    {
+      "id": "hnx775ny",
+      "file": "Screenshot_20260730-181548.png",
+      "tags": [
+        "Account Setup",
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Page Control",
+        "Tab",
+        "Drawer",
+        "Search Bar"
+      ],
+      "hash": "e5fb7e62525b13b4"
+    },
+    {
+      "id": "wybmaybp",
+      "file": "Screenshot_20260730-181554.png",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field",
+        "Drawer",
+        "Dialog",
+        "Page Control"
+      ],
+      "hash": "f519b543352c6075"
+    },
+    {
+      "id": "snqk8q01",
+      "file": "Screenshot_20260803-073602.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "form_factor": "foldable",
+      "hash": "4d8d610f3fb77d78"
+    },
+    {
+      "id": "1mvd8c04",
+      "file": "Screenshot_20260803-073609.png",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Dropdown Menu",
+        "Page Control",
+        "Switch",
+        "Tab",
+        "Slider"
+      ],
+      "form_factor": "foldable",
+      "hash": "c719b941b093ba5a"
+    },
+    {
+      "id": "a3v1xjps",
+      "file": "Screenshot_20260803-073612.png",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Dropdown Menu",
+        "Radio Button",
+        "Slider",
+        "Switch",
+        "Tab"
+      ],
+      "form_factor": "foldable",
+      "hash": "36cbe30896e73ac3"
+    }
+  ]
+}

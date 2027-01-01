@@ -1,0 +1,120 @@
+{
+  "name": "Tally",
+  "category": "Health & Fitness",
+  "styles": [
+    "Light Mode",
+    "Pastel Palette",
+    "Illustrated",
+    "Rounded"
+  ],
+  "tags": [
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "nrnsn7rk",
+      "file": "20180602_172408000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ef4139455534efa8"
+    },
+    {
+      "id": "xr02tgda",
+      "file": "20180602_172410000_iOS.png",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "805c4d2574712637"
+    },
+    {
+      "id": "b29rqcj8",
+      "file": "20180602_172413000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Card",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "166906a3791b800a"
+    },
+    {
+      "id": "y1g2aq3x",
+      "file": "20180602_172418000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "879de2e71494f80d"
+    },
+    {
+      "id": "8qaeecjv",
+      "file": "20180602_172420000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c6de99ed1d3ecd31"
+    },
+    {
+      "id": "8me0vwks",
+      "file": "20180602_172426000_iOS.png",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "4b0a9f403315232d"
+    },
+    {
+      "id": "pq6r249s",
+      "file": "20180602_172430000_iOS.png",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "7d86fbac1230c633"
+    },
+    {
+      "id": "n91m6t4m",
+      "file": "20180602_172434000_iOS.png",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "7c676b608d38e9bb"
+    },
+    {
+      "id": "fa6htdg3",
+      "file": "20180602_172439000_iOS.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Radio Button",
+        "Segmented Control",
+        "Color Picker",
+        "Checkbox"
+      ],
+      "hash": "048012a11761cc0f"
+    }
+  ]
+}

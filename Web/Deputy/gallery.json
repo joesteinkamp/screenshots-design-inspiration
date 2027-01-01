@@ -1,0 +1,95 @@
+{
+  "name": "Deputy",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Minimalist",
+    "Illustrated",
+    "Light Mode"
+  ],
+  "tags": [
+    "Onboarding Tutorial",
+    "Workflow"
+  ],
+  "screenshots": [
+    {
+      "id": "5xyejab6",
+      "file": "Screen Shot 2018-02-19 at 7.22.43 PM.png",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3f9bc79aa7d87eec"
+    },
+    {
+      "id": "g8b6z0fw",
+      "file": "Screen Shot 2018-02-19 at 7.22.52 PM.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Card",
+        "Date Picker",
+        "Tab",
+        "Text Field"
+      ],
+      "hash": "278e993b36371dbb"
+    },
+    {
+      "id": "s63v0d4a",
+      "file": "Screen Shot 2018-02-19 at 7.23.13 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "113332a0659ba19b"
+    },
+    {
+      "id": "zxz75dp4",
+      "file": "Screen Shot 2018-02-19 at 7.23.19 PM.png",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "1e8ff1d1b9b135d5"
+    },
+    {
+      "id": "rvpnxwpq",
+      "file": "Screen Shot 2018-02-19 at 7.23.24 PM.png",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "35e5769915d39631"
+    },
+    {
+      "id": "njyw2tc6",
+      "file": "Screen Shot 2018-02-19 at 7.23.46 PM.png",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast"
+      ],
+      "hash": "765ec4f87793412b"
+    }
+  ]
+}

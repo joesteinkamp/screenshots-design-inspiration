@@ -1,0 +1,275 @@
+{
+  "name": "HotSchedules",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode",
+    "High Contrast"
+  ],
+  "tags": [
+    "List View",
+    "Schedule Grid"
+  ],
+  "screenshots": [
+    {
+      "id": "c6e25xnd",
+      "file": "690x0w-1.jpg",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "c1cb1b4184eefad4"
+    },
+    {
+      "id": "r0cek7kt",
+      "file": "690x0w-10.jpg",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Card"
+      ],
+      "hash": "0059636ccf4e7c93"
+    },
+    {
+      "id": "tbtkjby7",
+      "file": "690x0w-2.jpg",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "09582c9b355424ad"
+    },
+    {
+      "id": "rtp9mwtc",
+      "file": "690x0w-3.jpg",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "09582c9b355424ad"
+    },
+    {
+      "id": "cznxcgzf",
+      "file": "690x0w-4.jpg",
+      "tags": [
+        "Emails & Messages",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "27285ec3e245eea6"
+    },
+    {
+      "id": "tk43kdkx",
+      "file": "690x0w-5.jpg",
+      "tags": [
+        "Notifications",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "a7fa22fa0b6fffb0"
+    },
+    {
+      "id": "phje5qgj",
+      "file": "690x0w-6.jpg",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "6b5e7f32ed4111ff"
+    },
+    {
+      "id": "a8f9ey2c",
+      "file": "690x0w-7.jpg",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "eb8e8128354117de"
+    },
+    {
+      "id": "v53dnhrq",
+      "file": "690x0w-8.jpg",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "dfe2e149912b6add"
+    },
+    {
+      "id": "rq45hhzm",
+      "file": "690x0w-9.jpg",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Table",
+        "Badge"
+      ],
+      "hash": "cfbc7c35faeaf771"
+    },
+    {
+      "id": "grj6hvjx",
+      "file": "690x0w.jpg",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "33556de6948c4aea"
+    },
+    {
+      "id": "anrhr288",
+      "file": "942x0w-1.jpg",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b48255911202556a"
+    },
+    {
+      "id": "qaqwb1tx",
+      "file": "942x0w-2.jpg",
+      "tags": [
+        "Home",
+        "Table",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d08eb861e7d616dd"
+    },
+    {
+      "id": "e7fk6kp7",
+      "file": "942x0w.jpg",
+      "tags": [
+        "Home",
+        "Table",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d08eb861e7d616dd"
+    },
+    {
+      "id": "nj0mmnzx",
+      "file": "unnamed-1.jpg",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile"
+      ],
+      "hash": "d62ee6d2c1fd0812"
+    },
+    {
+      "id": "7r4qmd3n",
+      "file": "unnamed-2.jpg",
+      "tags": [
+        "Home",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "053227e57c18e786"
+    },
+    {
+      "id": "w0extb0s",
+      "file": "unnamed-3.jpg",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "b0dc59cf6ced815d"
+    },
+    {
+      "id": "hakvjp5y",
+      "file": "unnamed-4.jpg",
+      "tags": [
+        "Home",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Divider",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "d09199ea9ade4f3b"
+    },
+    {
+      "id": "wm7jpbfd",
+      "file": "unnamed-5.jpg",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "7f401571a7b6dd77"
+    },
+    {
+      "id": "4f7bhdhd",
+      "file": "unnamed-6.jpg",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "b3ba98c4c55f91cb"
+    },
+    {
+      "id": "mk2f95j6",
+      "file": "unnamed.jpg",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "43c754dd5fae022e"
+    }
+  ]
+}

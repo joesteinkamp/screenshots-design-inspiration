@@ -1,0 +1,436 @@
+{
+  "name": "Dolly",
+  "category": "Shopping & Services",
+  "styles": [
+    "Colorful",
+    "Clean",
+    "Image-heavy"
+  ],
+  "tags": [
+    "List View",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "hn8sm2dq",
+      "file": "20180615_131727000_iOS.png",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "59fd493bb0f12812"
+    },
+    {
+      "id": "wxgxwvbe",
+      "file": "20180615_131735000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8c18b6b5a8875748"
+    },
+    {
+      "id": "1vhkvwq5",
+      "file": "20180615_131742000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "f0aec751d79615f2"
+    },
+    {
+      "id": "set7kgyr",
+      "file": "20180615_131749000_iOS.png",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d6df6ef6656e7120"
+    },
+    {
+      "id": "n3v5s4nb",
+      "file": "20180615_131752000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "fa8434e2b412669e"
+    },
+    {
+      "id": "38bvtaq1",
+      "file": "20180615_131835000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "25b790587e9dc72a"
+    },
+    {
+      "id": "vq5w4e98",
+      "file": "20180615_131901000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Card",
+        "Divider"
+      ],
+      "hash": "57627a754237f5ad"
+    },
+    {
+      "id": "ccknfjdq",
+      "file": "20180615_131907000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "15af1a181a1fb63f"
+    },
+    {
+      "id": "k6fx1hx2",
+      "file": "20180615_131920000_iOS.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "59b88054aa7599e8"
+    },
+    {
+      "id": "g9npqgp8",
+      "file": "20180615_131927000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "196e3d900c0b6c4a"
+    },
+    {
+      "id": "3kj0cnd7",
+      "file": "20180615_131935000_iOS.png",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "38ae8b134acfc397"
+    },
+    {
+      "id": "te7ej54x",
+      "file": "20180615_131941000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "51176bdb75026567"
+    },
+    {
+      "id": "46nk23ks",
+      "file": "20180615_131955000_iOS.png",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Keyboard Key",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "09854394025ebad9"
+    },
+    {
+      "id": "fmq6wyby",
+      "file": "20180615_132006000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c7be61c1d47606b7"
+    },
+    {
+      "id": "x6d59xpj",
+      "file": "20180615_132010000_iOS.png",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Card",
+        "Divider"
+      ],
+      "hash": "b2e6c86dcb7e916e"
+    },
+    {
+      "id": "xfh8bkke",
+      "file": "20180615_132018000_iOS.png",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "ceab447a06836005"
+    },
+    {
+      "id": "983ep7v1",
+      "file": "20180615_132027000_iOS.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Radio Button",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "bd0a366aac191d04"
+    },
+    {
+      "id": "n30pnarj",
+      "file": "20180615_132048000_iOS.png",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Radio Button",
+        "Dropdown Menu"
+      ],
+      "hash": "de88bb2d698d4b7f"
+    },
+    {
+      "id": "ts6grkmv",
+      "file": "20180615_132109000_iOS.png",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "61603ca52a0ecb01"
+    },
+    {
+      "id": "tfvxdxtw",
+      "file": "20180615_132112000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "af53bbda5aab3465"
+    },
+    {
+      "id": "5qsqt6rb",
+      "file": "20180615_132118000_iOS.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Dropdown Menu",
+        "Keyboard Key"
+      ],
+      "hash": "23aa3db829207a77"
+    },
+    {
+      "id": "0s83fa6s",
+      "file": "20180615_132143000_iOS.png",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "0faf10603053e447"
+    },
+    {
+      "id": "y7tq0znb",
+      "file": "20180615_132150000_iOS.png",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Slider",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "89dbdcaa04038a2c"
+    },
+    {
+      "id": "wy9xe2vb",
+      "file": "20180615_132154000_iOS.png",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "168ad2b84843f210"
+    },
+    {
+      "id": "xkqnyr6x",
+      "file": "20180615_132207000_iOS.png",
+      "tags": [
+        "Media Editor",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "f766359cf059e0ac"
+    },
+    {
+      "id": "z7369r54",
+      "file": "20180615_132215000_iOS.png",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "2bd423cb651db577"
+    },
+    {
+      "id": "4n4ajtpb",
+      "file": "20180615_132222000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "d5d4a4a31db5b05b"
+    },
+    {
+      "id": "czbrqdzs",
+      "file": "20180615_132230000_iOS.png",
+      "tags": [
+        "Date & Time",
+        "Button",
+        "Date Picker",
+        "Text Field"
+      ],
+      "hash": "225e8881695a084d"
+    },
+    {
+      "id": "h4ebegrf",
+      "file": "20180615_132237000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Date Picker"
+      ],
+      "hash": "a573559f7c51f692"
+    },
+    {
+      "id": "c7k74nee",
+      "file": "20180615_132252000_iOS.png",
+      "tags": [
+        "Date & Time",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "e34b31b835a8e2df"
+    },
+    {
+      "id": "w3q0pkea",
+      "file": "20180615_132308000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Date Picker",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "609db381f2dae093"
+    },
+    {
+      "id": "3yap6zbv",
+      "file": "20180615_132313000_iOS.png",
+      "tags": [
+        "Date & Time",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "c2f2a65a1ccb32c7"
+    },
+    {
+      "id": "wrzq2244",
+      "file": "20180615_132317000_iOS.png",
+      "tags": [
+        "Action Option",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Slider",
+        "Tab"
+      ],
+      "hash": "1ad389513803adb5"
+    },
+    {
+      "id": "9ewrva9e",
+      "file": "20180615_132327000_iOS.png",
+      "tags": [
+        "Date & Time",
+        "Date Picker",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "bdff74de0a76f476"
+    },
+    {
+      "id": "e61a9g76",
+      "file": "20180615_132331000_iOS.png",
+      "tags": [
+        "Checkout",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "448cb8b6b6a12b58"
+    },
+    {
+      "id": "1z7n8hb3",
+      "file": "20180615_132401000_iOS.png",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "089f6a80a40fa3d5"
+    }
+  ]
+}

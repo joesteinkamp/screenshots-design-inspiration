@@ -1,0 +1,394 @@
+{
+  "name": "Questia",
+  "category": "Research & Search",
+  "styles": [
+    "Information-dense",
+    "Professional",
+    "Retro"
+  ],
+  "tags": [
+    "Search",
+    "Academic",
+    "Library View"
+  ],
+  "screenshots": [
+    {
+      "id": "3vjx7ds2",
+      "file": "Screen Shot 2019-11-03 at 7.26.56 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "ccb1619772ef9fec"
+    },
+    {
+      "id": "3jj95rp8",
+      "file": "Screen Shot 2019-11-03 at 7.27.28 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "e24e348066f31d68"
+    },
+    {
+      "id": "72pq58e8",
+      "file": "Screen Shot 2019-11-03 at 7.27.52 PM.png",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Hero Image"
+      ],
+      "hash": "30b2c5cb3a61dee8"
+    },
+    {
+      "id": "wvtchmzj",
+      "file": "Screen Shot 2019-11-03 at 7.29.11 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Table"
+      ],
+      "hash": "28fb9272c7199369"
+    },
+    {
+      "id": "g4avx1ng",
+      "file": "Screen Shot 2019-11-03 at 7.30.09 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "73310bb7351c1b62"
+    },
+    {
+      "id": "2gvw7k7s",
+      "file": "Screen Shot 2019-11-03 at 7.30.41 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Table",
+        "Badge"
+      ],
+      "hash": "0fc1d580f74d0a86"
+    },
+    {
+      "id": "0jj3f8k9",
+      "file": "Screen Shot 2019-11-03 at 7.33.07 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Progress Indicator",
+        "Search Bar"
+      ],
+      "hash": "8e46228861d9c11f"
+    },
+    {
+      "id": "vs6cen7z",
+      "file": "Screen Shot 2019-11-03 at 7.33.35 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "3128e2ceeb6d6a38"
+    },
+    {
+      "id": "xpz1svye",
+      "file": "Screen Shot 2019-11-03 at 7.34.04 PM.png",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c6a879f087a829fe"
+    },
+    {
+      "id": "cxw1vmvz",
+      "file": "Screen Shot 2019-11-03 at 7.34.14 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image",
+        "Progress Indicator"
+      ],
+      "hash": "328c048e363d8755"
+    },
+    {
+      "id": "az7ymj5c",
+      "file": "Screen Shot 2019-11-03 at 7.34.26 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "3736bb2355b93e98"
+    },
+    {
+      "id": "9hfd0nmb",
+      "file": "Screen Shot 2019-11-03 at 7.34.42 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Dialog",
+        "Text Field",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "bdf5ce0844fe0b58"
+    },
+    {
+      "id": "rdws5hht",
+      "file": "Screen Shot 2019-11-03 at 7.35.12 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider",
+        "Table of Contents"
+      ],
+      "hash": "552570c0a00b1a30"
+    },
+    {
+      "id": "zbwdwtdf",
+      "file": "Screen Shot 2019-11-03 at 7.35.40 PM.png",
+      "tags": [
+        "Article Detail",
+        "Table of Contents",
+        "Text Field",
+        "Button",
+        "Link",
+        "Icon"
+      ],
+      "hash": "5dc289c6d8fe2832"
+    },
+    {
+      "id": "d1kb6r28",
+      "file": "Screen Shot 2019-11-03 at 7.35.54 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Tab"
+      ],
+      "hash": "e49b8321e60e459d"
+    },
+    {
+      "id": "kbae02s7",
+      "file": "Screen Shot 2019-11-03 at 7.36.18 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Search Bar",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "a1a049b192dda025"
+    },
+    {
+      "id": "rp2q081b",
+      "file": "Screen Shot 2019-11-03 at 7.36.39 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Search Bar",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "57e78584539edcd7"
+    },
+    {
+      "id": "pxyv9b48",
+      "file": "Screen Shot 2019-11-03 at 7.36.59 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Search Bar",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "4bc3e6d233bf152a"
+    },
+    {
+      "id": "g7haetmk",
+      "file": "Screen Shot 2019-11-03 at 7.37.20 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "bb55468210eee2fc"
+    },
+    {
+      "id": "s2f0nt6y",
+      "file": "Screen Shot 2019-11-03 at 7.37.25 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "830667b967e8eaa1"
+    },
+    {
+      "id": "p39k76n7",
+      "file": "Screen Shot 2019-11-03 at 7.37.34 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "f2db20dda90249c4"
+    },
+    {
+      "id": "ybzjgq2s",
+      "file": "Screen Shot 2019-11-03 at 7.39.04 PM.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Search Bar",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "714fcba5a64dbbbc"
+    },
+    {
+      "id": "5qg6m7ra",
+      "file": "Screen Shot 2019-11-03 at 7.41.01 PM.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d072112ba86f0564"
+    },
+    {
+      "id": "ntfmermk",
+      "file": "Screen Shot 2019-11-03 at 7.41.11 PM.png",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8841d7a339210091"
+    },
+    {
+      "id": "edxtm35r",
+      "file": "screencapture-questia-2019-11-03-19_26_15.png",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "95e9531c212a7a00"
+    },
+    {
+      "id": "r8cspwwc",
+      "file": "screencapture-questia-library-107614932-pleasure-with-products-beyond-usability-2019-11-03-19_32_25.png",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Card",
+        "Icon",
+        "Link"
+      ],
+      "hash": "028d6d82743cd990"
+    },
+    {
+      "id": "88kksf1z",
+      "file": "screencapture-questia-library-art-and-architecture-2019-11-03-19_39_55.png",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "7c931a08da1cbe61"
+    },
+    {
+      "id": "m8jatq5a",
+      "file": "screencapture-questia-searchglobal-2019-11-03-19_31_42.png",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Pagination",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "2395a70862b6557c"
+    }
+  ]
+}
