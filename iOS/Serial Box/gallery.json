@@ -14,6 +14,8 @@
     {
       "id": "tkqk7c7n",
       "file": "IMG_6704.png",
+      "title": "Serial fiction home with featured title",
+      "description": "Home with large comic cover art, read and listen buttons and a Trending Now cover carousel.",
       "tags": [
         "Home",
         "Hero Image",
@@ -28,6 +30,8 @@
     {
       "id": "vbgx8j9k",
       "file": "IMG_6705.png",
+      "title": "Trending, new and preorder cover rows",
+      "description": "Home scrolled to emoji-labelled carousels of trending, newest and preorder serial covers.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -42,6 +46,8 @@
     {
       "id": "7aeq3g72",
       "file": "IMG_6706.png",
+      "title": "Genre and bingeable cover carousels",
+      "description": "Home scrolled to sci-fi best sellers, bingeable picks and a women-led themed row.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -56,6 +62,8 @@
     {
       "id": "rkmsz6me",
       "file": "IMG_6707.png",
+      "title": "Themed rows including classic books",
+      "description": "Home scrolled to bingeable, themed and classics carousels, the classics using coloured silhouette covers.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -70,6 +78,8 @@
     {
       "id": "dnxmp8k0",
       "file": "IMG_6708.png",
+      "title": "All serials catalogue cards",
+      "description": "List of cards with cover, genre, title, blurb, credits and Listen and Read buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -84,6 +94,8 @@
     {
       "id": "7fet7rdf",
       "file": "IMG_6709.png",
+      "title": "Empty library with browse button",
+      "description": "Library screen with a small icon, empty message, red Browse All Serials button and outlined Try Again.",
       "tags": [
         "Empty State",
         "Text Field",
@@ -95,6 +107,8 @@
     {
       "id": "pjw62vgn",
       "file": "IMG_6710.png",
+      "title": "More menu with account and support",
+      "description": "Settings list with restore purchases, help, review, contact, legal rows and sign out beside the account email.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -106,6 +120,8 @@
     {
       "id": "rr9aqm43",
       "file": "IMG_6711.png",
+      "title": "Episode title page in reader",
+      "description": "Starry full-page episode number with header, progress slider and toolbar for info, share, text and audio.",
       "tags": [
         "Song & Podcast Detail",
         "Hero Image",
@@ -119,6 +135,8 @@
     {
       "id": "kte40tf1",
       "file": "IMG_6712.png",
+      "title": "Episode reader opening with recap link",
+      "description": "Serif reading page with a red previously-on recap prompt, location heading and completion percentage.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -128,6 +146,8 @@
     {
       "id": "kr84kvyg",
       "file": "IMG_6713.png",
+      "title": "Reading page with progress percentage",
+      "description": "Plain serif text page with no controls and a percentage complete in the corner.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -139,6 +159,8 @@
     {
       "id": "x8gkzn1e",
       "file": "IMG_6714.png",
+      "title": "Reader text size, style and color panel",
+      "description": "Bottom panel over the text with smaller or larger, page or scroll, and light or dark options.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -151,6 +173,8 @@
     {
       "id": "8t0frzzf",
       "file": "IMG_6715.png",
+      "title": "Audio playback with download progress",
+      "description": "Episode art over a player showing download percentage, 30-second skips, pause, speed and a switch to reading.",
       "tags": [
         "Loading",
         "Progress Indicator",
@@ -163,6 +187,8 @@
     {
       "id": "52fbshs2",
       "file": "IMG_6716.png",
+      "title": "Last page of an episode",
+      "description": "Final dialogue lines and a copyright line near 96 percent complete.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -172,6 +198,8 @@
     {
       "id": "0t2bae9t",
       "file": "IMG_6717.png",
+      "title": "End of episode purchase prompt",
+      "description": "Continue the story screen with a reaction image, coming soon note, Buy season button and outlined sample button.",
       "tags": [
         "Product Detail",
         "Button",
@@ -184,6 +212,8 @@
     {
       "id": "3mv3sjf8",
       "file": "IMG_6718.png",
+      "title": "New episode notification opt-in dialog",
+      "description": "Alert with No thanks and Notify me over the dimmed reader asking to announce new episodes.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -195,6 +225,8 @@
     {
       "id": "67zwrg5p",
       "file": "IMG_6719.png",
+      "title": "Notification alert over serial home",
+      "description": "The iOS notification permission alert over the dimmed home screen with a mini player.",
       "tags": [
         "Permission",
         "Dialog",
@@ -206,6 +238,8 @@
     {
       "id": "ktsr9ny9",
       "file": "IMG_6720.png",
+      "title": "Home with persistent mini player",
+      "description": "Featured serial home with read and listen buttons and a mini player docked above the tab bar.",
       "tags": [
         "Home",
         "Hero Image",
@@ -220,6 +254,8 @@
     {
       "id": "crs0p2ct",
       "file": "IMG_6721.png",
+      "title": "Library card for an in-progress serial",
+      "description": "Library entry showing last read episode, listen and read icons, season purchase status and a View button.",
       "tags": [
         "My Account & Profile",
         "Button",
@@ -234,6 +270,8 @@
     {
       "id": "ar8re6pr",
       "file": "IMG_6722.png",
+      "title": "Series page with episode nearly finished",
+      "description": "Series detail with banner, read, listen and buy buttons, episode progress at 93 percent, synopsis and mini player.",
       "tags": [
         "Product Detail",
         "Button",
@@ -247,6 +285,8 @@
     {
       "id": "e358k8kh",
       "file": "IMG_6723.png",
+      "title": "Series page with first episode complete",
+      "description": "The same series page with episode progress at 100 percent and the mini player moved to episode two.",
       "tags": [
         "Product Detail",
         "Button",

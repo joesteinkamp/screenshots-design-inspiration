@@ -136,6 +136,8 @@
     {
       "id": "ys8za42b",
       "file": "20180613_130435000_iOS.png",
+      "title": "City event map with event detail sheet",
+      "description": "Full-screen city map crowded with category pins and cluster counts, Map/List toggle on top, and a bottom sheet previewing a selected concert with host avatar and share button.",
       "tags": [
         "Map",
         "Map Pin",
@@ -150,6 +152,8 @@
     {
       "id": "jh4wxwdg",
       "file": "20180613_130443000_iOS.png",
+      "title": "Expanded event sheet with long description",
+      "description": "Event detail sheet pulled up over most of the map, showing verified host avatar, share button, event title and a long block of description text.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -161,6 +165,8 @@
     {
       "id": "w0mz0802",
       "file": "20180613_130451000_iOS.png",
+      "title": "Map user popover with chat and wave",
+      "description": "Popover card over the event map for an anonymous user, showing last-active time and two large buttons for messaging and waving, with filter and add buttons below.",
       "tags": [
         "Map",
         "Map Pin",
@@ -175,6 +181,8 @@
     {
       "id": "tknf4zev",
       "file": "20180613_130457000_iOS.png",
+      "title": "Sign-in required alert over map",
+      "description": "System alert saying you must be signed in, with Okay and Sign in choices, over a dimmed map and user popover card.",
       "tags": [
         "Login",
         "Button",
@@ -186,6 +194,8 @@
     {
       "id": "3a33ngzr",
       "file": "20180613_130520000_iOS.png",
+      "title": "Event map with drag benefit preview",
+      "description": "Map with clustered music, donation and party pins above a collapsed bottom sheet previewing a benefit event with host avatar and share button.",
       "tags": [
         "Map",
         "Map Pin",
@@ -200,6 +210,8 @@
     {
       "id": "0g8cdgcd",
       "file": "20180613_130527000_iOS.png",
+      "title": "Event sheet footer with check-in buttons",
+      "description": "Bottom of a scrolled event sheet with lineup text, date and time, interested and Check in buttons, directions and flag icons, and a comment field.",
       "tags": [
         "Event Detail",
         "Text Field",
@@ -210,6 +222,8 @@
     {
       "id": "681r81hc",
       "file": "20180613_130535000_iOS.png",
+      "title": "Add-content action menu over dimmed map",
+      "description": "Expanded floating action button on the map offering to snap a photo, ask a question about the area or add an event, each with an icon.",
       "tags": [
         "Map",
         "Map Pin",
@@ -224,6 +238,8 @@
     {
       "id": "zgn71gr1",
       "file": "20180613_130552000_iOS.png",
+      "title": "Map category filter sheet, default",
+      "description": "Bottom sheet for filtering the map, with a Map Chat switch on and unchecked radio rows for Food, Happy Hour and Music with colored icons.",
       "tags": [
         "Map",
         "Checkbox",
@@ -237,6 +253,8 @@
     {
       "id": "f13vjc8a",
       "file": "20180613_130600000_iOS.png",
+      "title": "Map category filter with food checked",
+      "description": "Same category filter sheet with Food checked, which reveals a Filter Map button in the sheet header.",
       "tags": [
         "Map",
         "Checkbox",
@@ -251,6 +269,8 @@
     {
       "id": "5vwc1bqs",
       "file": "20180613_130604000_iOS.png",
+      "title": "Signed-out side menu drawer over map",
+      "description": "Left drawer with a Sign in header, links for messages, leaderboard, profile, notifications and settings, and a Sign in button at the bottom.",
       "tags": [
         "Account Setup",
         "Button",

@@ -13,6 +13,8 @@
     {
       "id": "sd21067y",
       "file": "IMG_8281.png",
+      "title": "News welcome sheet with sign in or skip",
+      "description": "Dark first-run bottom panel with the app icon, welcome line, Sign in button and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -24,6 +26,8 @@
     {
       "id": "hayj1hv6",
       "file": "IMG_8282.png",
+      "title": "Headlines story card with publisher logo",
+      "description": "Dark headlines tab with category tabs and a large image story card, segment progress bars and View Full Coverage.",
       "tags": [
         "News Feed",
         "Card",
@@ -38,6 +42,8 @@
     {
       "id": "chgh457p",
       "file": "IMG_8283.png",
+      "title": "Headlines card on second story slide",
+      "description": "Same headlines tab advanced to another publisher's video frame in the segmented story card.",
       "tags": [
         "News Feed",
         "Card",
@@ -52,6 +58,8 @@
     {
       "id": "f7fhjyre",
       "file": "IMG_8284.png",
+      "title": "Headlines card with summary text overlay",
+      "description": "The story card showing a highlighted text summary over the footage above the headline.",
       "tags": [
         "News Feed",
         "Card",
@@ -66,6 +74,8 @@
     {
       "id": "p7q37gbs",
       "file": "IMG_8285.png",
+      "title": "Following tab empty topics and sources",
+      "description": "Dark sections for topics, sources and local, each with an add button, explanation and illustration.",
       "tags": [
         "News Feed",
         "Button",
@@ -80,6 +90,8 @@
     {
       "id": "3ptqszpg",
       "file": "IMG_8286.png",
+      "title": "Following tab empty saved searches and stories",
+      "description": "Lower part of the following tab with illustrated empty states for saved searches and saved stories.",
       "tags": [
         "News Feed",
         "Card",
@@ -93,6 +105,8 @@
     {
       "id": "vbc79rfy",
       "file": "IMG_8287.png",
+      "title": "Newsstand with explore intro card",
+      "description": "Newsstand tab with a dismissible intro card above horizontal rows of publisher logos with star buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -107,6 +121,8 @@
     {
       "id": "6mrfq5gb",
       "file": "IMG_8288.png",
+      "title": "Sign-in required snackbar on newsstand",
+      "description": "Publisher rows with a white snackbar at the bottom saying sign-in is needed for the feature.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -120,6 +136,8 @@
     {
       "id": "6d01bva2",
       "file": "IMG_8289.png",
+      "title": "Newsstand featured topics story carousels",
+      "description": "Topic sections such as street art with large swipeable article cards and photo credits.",
       "tags": [
         "News Feed",
         "Card",
@@ -134,6 +152,8 @@
     {
       "id": "bvc2v9g6",
       "file": "IMG_8290.png",
+      "title": "Publisher page with video stories",
+      "description": "Source page with logo and name above large video cards with headlines and timestamps.",
       "tags": [
         "News Feed",
         "Card",
@@ -148,6 +168,8 @@
     {
       "id": "nc0vat5b",
       "file": "IMG_8291.png",
+      "title": "Popular sources ranked list",
+      "description": "Numbered list of five publishers with logos and follow stars, View more and category tiles below.",
       "tags": [
         "News Feed",
         "Card",
@@ -162,6 +184,8 @@
     {
       "id": "fwrtr96p",
       "file": "IMG_8292.png",
+      "title": "Account menu card over newsstand",
+      "description": "Dimmed newsstand with a popup offering account choice, settings, help and policy links.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -174,6 +198,8 @@
     {
       "id": "pdwabwms",
       "file": "IMG_8293.png",
+      "title": "Signed-out For you tab, dark",
+      "description": "Three illustrated benefits for briefing, personalised news and weather with a Sign in button.",
       "tags": [
         "Home",
         "Button",
@@ -186,6 +212,8 @@
     {
       "id": "fpw3se82",
       "file": "IMG_8294.png",
+      "title": "Topic search with suggestions, dark",
+      "description": "Search field over featured and in-the-news topic lists with follow stars and the keyboard open.",
       "tags": [
         "News Feed",
         "Search Bar",
@@ -200,6 +228,8 @@
     {
       "id": "1crywa57",
       "file": "IMG_8295.png",
+      "title": "Topic page with lead story, dark",
+      "description": "Topic header with a letter avatar and a large news card with photo, headline and full coverage link.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -213,6 +243,8 @@
     {
       "id": "4xds1gjm",
       "file": "IMG_8296.png",
+      "title": "Story overflow action sheet",
+      "description": "Dimmed topic page with a bottom menu for Share, Add to Siri, Report an issue and Cancel.",
       "tags": [
         "News Feed",
         "Button",
@@ -226,6 +258,8 @@
     {
       "id": "3gzr9s9m",
       "file": "IMG_8297.png",
+      "title": "Signed-out For you tab, light",
+      "description": "White page listing three illustrated benefits above a Sign in button and four-tab bar.",
       "tags": [
         "News Feed",
         "Button",
@@ -238,6 +272,8 @@
     {
       "id": "b053s4rb",
       "file": "IMG_8298.png",
+      "title": "Account menu popup over For you",
+      "description": "Light version of the account card with settings and help, over the dimmed benefits page.",
       "tags": [
         "Login",
         "Button",
@@ -250,6 +286,8 @@
     {
       "id": "9q7y083g",
       "file": "IMG_8299.png",
+      "title": "Topic search with suggestions, light",
+      "description": "White search screen with featured and trending topics, follow stars and keyboard.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -264,6 +302,8 @@
     {
       "id": "4g3rfk3e",
       "file": "IMG_8300.png",
+      "title": "Topic page with lead story, light",
+      "description": "Letter avatar header on white above a dark photo story card and View Full Coverage link.",
       "tags": [
         "News Feed",
         "Card",
@@ -278,6 +318,8 @@
     {
       "id": "2hbsq1sp",
       "file": "IMG_8301.png",
+      "title": "Headlines feed of article cards, light",
+      "description": "White headlines list with large video and photo cards, publisher wordmarks, headlines and overflow buttons.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -292,6 +334,8 @@
     {
       "id": "m370x4sh",
       "file": "IMG_8302.png",
+      "title": "Following tab empty saved items, light",
+      "description": "Light sections for local, saved searches and saved stories with illustrations and empty-state text.",
       "tags": [
         "News Feed",
         "Card",
@@ -305,6 +349,8 @@
     {
       "id": "rvsrz18r",
       "file": "IMG_8303.png",
+      "title": "Popular sources ranked list, light",
+      "description": "White newsstand with five numbered publishers, follow stars, View more and category tiles.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -318,6 +364,8 @@
     {
       "id": "h5cgg0yx",
       "file": "IMG_8304.png",
+      "title": "Newsstand publisher rows by category, light",
+      "description": "Horizontal rows of square publisher logos with star buttons under news and science headings.",
       "tags": [
         "Browse & Discover",
         "Card",

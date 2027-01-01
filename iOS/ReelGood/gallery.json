@@ -14,6 +14,8 @@
     {
       "id": "avrqc6tn",
       "file": "IMG_0163.PNG",
+      "title": "Intro slide: every streaming service in one app",
+      "description": "Dark onboarding slide with a cluster of streaming logos, headline, short text, Next button and vertical page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -24,6 +26,8 @@
     {
       "id": "7zft2xeq",
       "file": "IMG_0164.PNG",
+      "title": "Intro slide: find where to watch",
+      "description": "Second dark onboarding slide showing a movie poster with search and service tags, a know-where-to-watch headline and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -36,6 +40,8 @@
     {
       "id": "enqxc4z7",
       "file": "IMG_0165.PNG",
+      "title": "Intro slide: track shows and movies",
+      "description": "Third dark onboarding slide with a framed cartoon artwork labelled New Episode, headline about keeping track and a Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -49,6 +55,8 @@
     {
       "id": "m43zfkce",
       "file": "IMG_0166.PNG",
+      "title": "Intro slide: recommendations and ratings",
+      "description": "Final dark onboarding slide with rated posters and a neon thumbs-up, a green Let's Go button and a Login link.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -61,6 +69,8 @@
     {
       "id": "784zh80x",
       "file": "IMG_0167.PNG",
+      "title": "Streaming service picker with coach tip",
+      "description": "Select Services list of unselected streaming apps with Add All options and a white tooltip saying to tap each service you use.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -73,6 +83,8 @@
     {
       "id": "gq82b41e",
       "file": "IMG_0168.PNG",
+      "title": "Streaming services all selected",
+      "description": "The service list with nearly every row filled purple and ticked, and a floating green Go button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -86,6 +98,8 @@
     {
       "id": "yzm12c68",
       "file": "IMG_0169.PNG",
+      "title": "Discover screen with services coach mark",
+      "description": "Search and Browse Your Services chips with a tooltip counting selected services and a Got it button, above category rows and trending posters.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -100,6 +114,8 @@
     {
       "id": "1m3s61b3",
       "file": "IMG_0170.PNG",
+      "title": "Discover home with services and categories",
+      "description": "Discover tab with search, service logo strip, Movies, TV Shows and Recently Added rows, and a Trending TV Shows poster carousel with ratings.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -114,6 +130,8 @@
     {
       "id": "bcxc58nt",
       "file": "IMG_0171.PNG",
+      "title": "Free account sign-up sheet",
+      "description": "Closable sheet with promo artwork, text on tracking shows with a free account, Apple, Facebook, Google and email buttons and a log in link.",
       "tags": [
         "Signup",
         "Button",
@@ -128,6 +146,8 @@
     {
       "id": "5vrery8p",
       "file": "IMG_0172.PNG",
+      "title": "Stay updated notification pre-prompt",
+      "description": "Small alert with Not Now and Yes asking to send notifications for tracked titles, over the dimmed Discover screen.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -141,6 +161,8 @@
     {
       "id": "ec17zn8p",
       "file": "IMG_0173.PNG",
+      "title": "System notification alert over Discover",
+      "description": "The iOS notification permission alert with Don't Allow and Allow over the dimmed Discover tab.",
       "tags": [
         "Permission",
         "Dialog",
@@ -152,6 +174,8 @@
     {
       "id": "31pjrp2q",
       "file": "IMG_0174.PNG",
+      "title": "Trending movies and popular TV carousels",
+      "description": "Discover scrolled to horizontal poster rows for Trending Movies and Popular TV Shows, each poster tagged with a service and two ratings.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -166,6 +190,8 @@
     {
       "id": "318njr64",
       "file": "IMG_0175.PNG",
+      "title": "Popular and holiday movie carousels",
+      "description": "Discover scrolled to Popular Movies and Best Holiday Movies poster rows with View All links and rating scores.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -180,6 +206,8 @@
     {
       "id": "dj7gn8ha",
       "file": "IMG_0176.PNG",
+      "title": "New movies and new TV show rows",
+      "description": "Discover scrolled to New Movies and New TV Shows carousels, with posters badged by streaming service.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -194,6 +222,8 @@
     {
       "id": "v4ffj2xq",
       "file": "IMG_0177.PNG",
+      "title": "Top rated movies and TV rows",
+      "description": "Discover scrolled to IMDb top rated movie and TV carousels with ratings under each poster.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -208,6 +238,8 @@
     {
       "id": "4je9mpdt",
       "file": "IMG_0178.PNG",
+      "title": "Popular actors and directors avatar row",
+      "description": "Discover scrolled to top rated TV, a row of circular actor photos with names and the start of Browse by Service.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -222,6 +254,8 @@
     {
       "id": "gjb59j18",
       "file": "IMG_0179.PNG",
+      "title": "Browse by service and featured collections",
+      "description": "Discover scrolled to per-service best-of cards, tinted featured collection tiles and a roulette promo card.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -236,6 +270,8 @@
     {
       "id": "gb6zj96d",
       "file": "IMG_0180.PNG",
+      "title": "Watch Next tab with no tracked shows",
+      "description": "Watch Next screen with TV and Movies toggle, All Tracked TV row, Continue Watching and Coming Soon tabs and an illustrated empty message.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -250,6 +286,8 @@
     {
       "id": "rbkeq0s2",
       "file": "IMG_0181.PNG",
+      "title": "Settings with selected services grid",
+      "description": "Settings screen showing a four-column grid of chosen streaming service logos, an Edit Services button and the notification section below.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -262,6 +300,8 @@
     {
       "id": "mg4me9xk",
       "file": "IMG_0182.PNG",
+      "title": "Notification and browse settings",
+      "description": "Settings rows with dropdowns for movie, episode and newsletter alerts, followed by browse toggles such as making Watch Next the home.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -273,6 +313,8 @@
     {
       "id": "qpynqm1r",
       "file": "IMG_0183.PNG",
+      "title": "Notification channel choice sheet",
+      "description": "Settings dimmed behind a sheet asking how to get to-see movie alerts: push only, email only, both or none.",
       "tags": [
         "Settings & Preferences",
         "Dropdown Menu",
@@ -285,6 +327,8 @@
     {
       "id": "gz6drdks",
       "file": "IMG_0184.PNG",
+      "title": "Browse toggles and TV remote settings",
+      "description": "Settings scrolled to browse toggles with ON and OFF labels, above the heading and explanation for a play on TV remote feature.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -296,6 +340,8 @@
     {
       "id": "nepjg115",
       "file": "IMG_0185.PNG",
+      "title": "Remote control settings with no devices found",
+      "description": "Settings section with a remote control toggle on, a Detected Devices row with Re-scan, an empty result and links to add a Roku and troubleshoot.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -308,6 +354,8 @@
     {
       "id": "zfrkwwvk",
       "file": "IMG_0186.PNG",
+      "title": "All movies grid with genre tiles",
+      "description": "Movie browse screen with a horizontal genre tile row, full-width Sort and Filters buttons and a two-column poster grid.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -322,6 +370,8 @@
     {
       "id": "xm22stq5",
       "file": "IMG_0187.PNG",
+      "title": "Movie sort options panel",
+      "description": "All Movies screen with an inline Sort By panel listing default, popularity, date, alphabetical and score orderings, with a close button.",
       "tags": [
         "Browse & Discover",
         "Dropdown Menu",
@@ -336,6 +386,8 @@
     {
       "id": "9xgbvk4r",
       "file": "IMG_0188.PNG",
+      "title": "Movie filter range sliders panel",
+      "description": "Filter panel with dual-handle sliders for IMDb rating, app score and release year and a green Set button over the movie grid.",
       "tags": [
         "Browse & Discover",
         "Slider",
@@ -349,6 +401,8 @@
     {
       "id": "6zyfdmea",
       "file": "IMG_0189.PNG",
+      "title": "Movie detail sheet with watch actions",
+      "description": "Movie page with still-image header, ratings, synopsis, round To See, Seen It, Rate It and Trailer buttons, and play-on service rows.",
       "tags": [
         "Product Detail",
         "Button",
@@ -363,6 +417,8 @@
     {
       "id": "jrwr517z",
       "file": "IMG_0190.PNG",
+      "title": "Movie detail: collections and also watched",
+      "description": "Detail page scrolled to related collection tiles, a People Also Watched poster row and a 100 score ring with rankings.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -377,6 +433,8 @@
     {
       "id": "ae4zqh11",
       "file": "IMG_0191.PNG",
+      "title": "Movie score summary and cast list",
+      "description": "Detail page scrolled to the score ring and explanation, followed by a Cast & Crew list with circular headshots and roles.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -388,6 +446,8 @@
     {
       "id": "9xg6pcv9",
       "file": "IMG_0192.PNG",
+      "title": "End of crew list with feedback button",
+      "description": "Bottom of a movie page with crew rows of headshots and roles, then a data problem question and a Send Feedback button.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -400,6 +460,8 @@
     {
       "id": "gj4mxm96",
       "file": "IMG_0193.PNG",
+      "title": "Quick rate sheet for a seen movie",
+      "description": "Bottom sheet over the movie grid with the poster, To See and Seen toggles with Seen selected, and Love, Like and Dislike buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -414,6 +476,8 @@
     {
       "id": "rda18s7z",
       "file": "IMG_0194.PNG",
+      "title": "Marked seen toast over rating sheet",
+      "description": "The quick rate sheet for another movie with a white toast above it confirming it was marked seen.",
       "tags": [
         "Browse & Discover",
         "Banner",
@@ -428,6 +492,8 @@
     {
       "id": "6ck1q22q",
       "file": "IMG_0195.PNG",
+      "title": "Confirm unmarking all episodes",
+      "description": "Confirmation sheet over a series detail page asking to unmark every episode, with stacked Yes and No buttons.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -439,6 +505,8 @@
     {
       "id": "0pz8phss",
       "file": "IMG_0196.PNG",
+      "title": "Confirm stop tracking a series",
+      "description": "Confirmation sheet over the same series page asking whether to stop tracking the show, with Yes and No buttons.",
       "tags": [
         "Product Detail",
         "Button",
@@ -451,6 +519,8 @@
     {
       "id": "beeftdh3",
       "file": "IMG_0197.PNG",
+      "title": "Series episode list with expanded pilot",
+      "description": "Show page on the Episodes tab with season tabs, an Unmark Season Seen button and an expanded episode card with synopsis and play options.",
       "tags": [
         "Browse & Discover",
         "Button",

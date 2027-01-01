@@ -12,6 +12,8 @@
     {
       "id": "g6nharqn",
       "file": "20190608_194817000_iOS.png",
+      "title": "Health data access explainer screen",
+      "description": "Blue gradient intro asking for movement data, with an illustration of two enabled health toggles and an OK button.",
       "tags": [
         "Permission",
         "Button",
@@ -23,6 +25,8 @@
     {
       "id": "qgzbbv0r",
       "file": "20190608_194822000_iOS.png",
+      "title": "iOS Health permission sheet for steps",
+      "description": "System Health Access screen with Turn All Categories On and toggles for active energy and steps, both off.",
       "tags": [
         "Permission",
         "Switch",
@@ -35,6 +39,8 @@
     {
       "id": "d9nh30dk",
       "file": "20190608_194829000_iOS.png",
+      "title": "Notification priming with quick tip",
+      "description": "Gradient screen suggesting notifications to improve success, with a banner illustration, Allow Notifications button and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -46,6 +52,8 @@
     {
       "id": "rp0ezxhf",
       "file": "20190608_194833000_iOS.png",
+      "title": "Notification permission alert over tip",
+      "description": "iOS notification permission alert shown over the dimmed quick tip priming screen.",
       "tags": [
         "Permission",
         "Button",
@@ -57,6 +65,8 @@
     {
       "id": "q5a85erj",
       "file": "20190608_194928000_iOS.png",
+      "title": "Tip a friend referral screen",
+      "description": "Purple full-screen invite with a megaphone illustration, short share pitch, Choose a Friend button and close icon.",
       "tags": [
         "Social Feed",
         "Icon",
@@ -68,6 +78,8 @@
     {
       "id": "ekg7ghrs",
       "file": "20190608_194932000_iOS.png",
+      "title": "Daily step goal stepper with settings",
+      "description": "Trophy illustration over a step target with minus and plus buttons and Set Goal, then rows for smart notifications, invite and tour.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -81,6 +93,8 @@
     {
       "id": "qbay5s62",
       "file": "20190608_194953000_iOS.png",
+      "title": "Share calories burned action sheet",
+      "description": "Action sheet to share what was burned, over a dimmed dashboard showing calories as food icons and a step count.",
       "tags": [
         "Home",
         "Button",
@@ -91,6 +105,8 @@
     {
       "id": "q4deb5xc",
       "file": "20190608_195053000_iOS.png",
+      "title": "Food equivalent detail with nutrition bars",
+      "description": "Blue detail view with a pizza slice icon, calories converted to steps, and percentage bars for carbs, protein and fat.",
       "tags": [
         "Product Detail",
         "Icon",

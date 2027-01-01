@@ -14,6 +14,8 @@
     {
       "id": "jsy4spha",
       "file": "IMG_6824.png",
+      "title": "Notification priming screen with photo header",
+      "description": "Pre-permission screen with a candlelit photo on top, a question about notifying you, a red Yes, Notify Me button and a Not Now link.",
       "tags": [
         "Signup",
         "Button",
@@ -24,6 +26,8 @@
     {
       "id": "9jx7xey2",
       "file": "IMG_6825.png",
+      "title": "Notification permission alert over sign-in",
+      "description": "The iOS notification alert with Don't Allow and Allow shown over the dimmed book store sign-in screen.",
       "tags": [
         "Signup",
         "Dialog",
@@ -35,6 +39,8 @@
     {
       "id": "sk30v8sk",
       "file": "IMG_6826.png",
+      "title": "Book app sign-in with featured ebooks",
+      "description": "Welcome screen with a search field, eBooks and Audiobooks tabs with eBooks selected, a cover carousel, Google and Facebook buttons and a red account button.",
       "tags": [
         "Signup",
         "Button",
@@ -49,6 +55,8 @@
     {
       "id": "tk6xbgv1",
       "file": "IMG_6827.png",
+      "title": "Book preview overview with sign-in prompt",
+      "description": "Book detail sheet with Close and share, cover, star rating, Read button, a boxed prompt to sign in to save the preview, and a synopsis.",
       "tags": [
         "Product Detail",
         "Button",
@@ -60,6 +68,8 @@
     {
       "id": "03wpyxf9",
       "file": "IMG_6828.png",
+      "title": "Reader tutorial: turning to the next page",
+      "description": "Coach screen with an e-reader diagram highlighting the right edge, instruction text, page dots, a Next button and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -71,6 +81,8 @@
     {
       "id": "d3x45sh5",
       "file": "IMG_6829.png",
+      "title": "Reader tutorial: going back a page",
+      "description": "Second coach screen with a plain e-reader diagram, instructions to tap left or swipe right, page dots and a Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -82,6 +94,8 @@
     {
       "id": "hcn2gnjp",
       "file": "IMG_6830.png",
+      "title": "Reader tutorial: opening the reading menu",
+      "description": "Last coach screen showing an e-reader diagram with top and bottom toolbars, text about tapping the middle, and an Ok, got it button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -93,6 +107,8 @@
     {
       "id": "5k638xss",
       "file": "IMG_6831.png",
+      "title": "Ebook preview with menu and account banner",
+      "description": "Book page with top back, contents and search bar, a free account banner, body text, page 1 of 5 and a toolbar of reading settings.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -106,6 +122,8 @@
     {
       "id": "awfqmacb",
       "file": "IMG_6988.png",
+      "title": "Sign-in welcome with ebook cover carousel",
+      "description": "Store welcome screen on the eBooks tab with a different row of three fiction covers, search field and Google, Facebook and account sign-in buttons.",
       "tags": [
         "Signup",
         "Button",
@@ -120,6 +138,8 @@
     {
       "id": "h4drrkp7",
       "file": "IMG_6989.png",
+      "title": "Sign-in welcome on audiobooks tab",
+      "description": "The same welcome screen with Audiobooks selected, showing square audiobook covers with headphone badges above the sign-in buttons.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -132,6 +152,8 @@
     {
       "id": "8018mm7s",
       "file": "IMG_6990.png",
+      "title": "Book search results list",
+      "description": "Search screen with a typed title, Cancel, a Discover header and rows of cover thumbnails with title, subtitle and author.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -146,6 +168,8 @@
     {
       "id": "wk0nwgnk",
       "file": "IMG_6991.png",
+      "title": "Book overview with rating and synopsis",
+      "description": "Detail page with back and share, cover, author, four-star average, red Read button, sign-in to save box and a truncated synopsis.",
       "tags": [
         "Product Detail",
         "Button",
@@ -158,6 +182,8 @@
     {
       "id": "131prrp3",
       "file": "IMG_6992.png",
+      "title": "Ebook cover page in reader",
+      "description": "Full-screen reader view showing only the book's cover art, dark with red tones and smoke lettering, on a white page.",
       "tags": [
         "Bookmarks & Collections",
         "Hero Image",
@@ -169,6 +195,8 @@
     {
       "id": "rta91h06",
       "file": "IMG_6993.png",
+      "title": "Immersive reading page with no controls",
+      "description": "Full-screen ebook page of review quotes in serif type with all bars hidden and a small page counter in the corner.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -179,6 +207,8 @@
     {
       "id": "9qwd0wjq",
       "file": "IMG_6994.png",
+      "title": "Reader toolbar with display setting icons",
+      "description": "Reading page with top navigation, account banner and a bottom bar showing page number and icons for navigation, brightness, font, tools and help.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -189,6 +219,8 @@
     {
       "id": "6q8qvqkm",
       "file": "IMG_6995.png",
+      "title": "Reader page scrubber slider",
+      "description": "Reading page with the bottom bar switched to a page slider with jump arrows and a page 2 of 5 label.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -202,6 +234,8 @@
     {
       "id": "cfygajr5",
       "file": "IMG_6996.png",
+      "title": "Reading theme and brightness panel",
+      "description": "Bottom panel over the dimmed page with theme choices Default, Cyan, Sepia, Charcoal and Night, and a brightness slider.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -213,6 +247,8 @@
     {
       "id": "kfg0a5rz",
       "file": "IMG_6997.png",
+      "title": "Font size and typeface picker",
+      "description": "Panel over the reader with a font size slider and a list of typefaces, with Georgia checked.",
       "tags": [
         "Settings & Preferences",
         "Slider",
@@ -226,6 +262,8 @@
     {
       "id": "wcvy60c3",
       "file": "IMG_6998.png",
+      "title": "Page presentation and alignment settings",
+      "description": "Reader settings panel with toggles for styling, reader notes and orientation lock, then text alignment and page transition choices.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -240,6 +278,8 @@
     {
       "id": "hzsx3b33",
       "file": "IMG_6999.png",
+      "title": "Reader help sheet with Getting Around",
+      "description": "Dimmed reading page with a small bottom panel headed Learn About the App holding a single Getting Around row.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -251,6 +291,8 @@
     {
       "id": "6xgh94k9",
       "file": "IMG_7001.png",
+      "title": "Ebook table of contents",
+      "description": "Contents list with nested parts and chapters, unavailable ones greyed, and bottom tabs for Overview, Contents, Annotations and Stats.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -263,6 +305,8 @@
     {
       "id": "tnwvkv03",
       "file": "IMG_7002.png",
+      "title": "Search inside book, empty state",
+      "description": "In-book search with an empty field and Close, italic text explaining keyword results, and the keyboard open.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -274,6 +318,8 @@
     {
       "id": "qd38zrgw",
       "file": "IMG_7004.png",
+      "title": "Reader overflow menu with Report Problem",
+      "description": "Reading page with the top-right more menu open showing one Report Problem item, over the account banner and review quotes.",
       "tags": [
         "Article Detail",
         "Text Field",

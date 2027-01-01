@@ -15,6 +15,8 @@
     {
       "id": "f0ny5r2n",
       "file": "20180518_200324000_iOS.png",
+      "title": "Onboarding slide with map of local pros",
+      "description": "First intro page with a pale street map dotted with blue pins, a headline about local pros, page dots and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Map Pin",
@@ -26,6 +28,8 @@
     {
       "id": "em71q44b",
       "file": "20180518_200327000_iOS.png",
+      "title": "Quotes onboarding slide mid-animation",
+      "description": "Intro page about free quotes showing two checklist cards sliding on an empty canvas, with faded Back and Next links and page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Checkbox",
@@ -37,6 +41,8 @@
     {
       "id": "2q6m7pzk",
       "file": "20180518_200330000_iOS.png",
+      "title": "Onboarding slide: get free quotes",
+      "description": "Intro page with a checklist card ringed by concentric circles and three avatar icons, above copy about receiving quotes.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -49,6 +55,8 @@
     {
       "id": "780fz30f",
       "file": "20180518_200335000_iOS.png",
+      "title": "Onboarding slide: compare and hire a pro",
+      "description": "Final intro page with three stacked pro cards showing stars and price marks, one checked, with Back and Done.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -62,6 +70,8 @@
     {
       "id": "fxwt4atg",
       "file": "20180518_200338000_iOS.png",
+      "title": "Sign-up options with Facebook, Google, email",
+      "description": "Login landing with close X, brand mark, large value headline, two social buttons, an email link and legal text.",
       "tags": [
         "Signup",
         "Button",
@@ -74,6 +84,8 @@
     {
       "id": "8myf1qav",
       "file": "20180518_200347000_iOS.png",
+      "title": "Email entry step with empty field",
+      "description": "Single-field sign-up step asking for email, with a full-width Next bar docked above the keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -85,6 +97,8 @@
     {
       "id": "cns7k6cw",
       "file": "20180518_200355000_iOS.png",
+      "title": "Email entry step with address typed",
+      "description": "Sign-up step with the email field filled in, a blue Next bar and the email keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -97,6 +111,8 @@
     {
       "id": "wt8xmgg7",
       "file": "20180518_200400000_iOS.png",
+      "title": "Create password step, empty masked field",
+      "description": "Password creation step with an empty field, a Show toggle, Next bar and the keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -108,6 +124,8 @@
     {
       "id": "n4pxnpnz",
       "file": "20180518_200405000_iOS.png",
+      "title": "Create password step with text revealed",
+      "description": "Password creation step with the typed entry shown in plain text, a Hide toggle and keyboard suggestions above the keys.",
       "tags": [
         "Signup",
         "Text Field",
@@ -121,6 +139,8 @@
     {
       "id": "tqy1ve45",
       "file": "20180518_200423000_iOS.png",
+      "title": "Name entry step before creating account",
+      "description": "Final sign-up step with empty first and last name fields and a Create Account bar above the keyboard.",
       "tags": [
         "Signup",
         "Text Field",

@@ -12,6 +12,8 @@
     {
       "id": "6fw3hq4a",
       "file": "20180424_222426000_iOS.png",
+      "title": "Event time picker on day timeline",
+      "description": "Modal card with an hourly day view, overlapping busy events and a draggable blue block for the new time. Appears to be Microsoft Outlook's picker.",
       "tags": [
         "Calendar",
         "Time Picker",
@@ -26,6 +28,8 @@
     {
       "id": "c4zsgrs1",
       "file": "20180424_222431000_iOS.png",
+      "title": "Start and end time wheel picker",
+      "description": "Modal with Start Time and End Time tabs over scroll wheels for day, hour, minute and AM/PM. Appears to be Microsoft Outlook's picker.",
       "tags": [
         "Timer & Clock",
         "Time Picker",
@@ -39,6 +43,8 @@
     {
       "id": "x45ys86p",
       "file": "20180424_222438000_iOS.png",
+      "title": "Month calendar date picker modal",
+      "description": "Card with the chosen date and time range over a month grid, the day circled in blue, and page dots. Appears to be Microsoft Outlook's picker.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -50,6 +56,8 @@
     {
       "id": "qy0n59qj",
       "file": "20180425_131439000_iOS.png",
+      "title": "Welcome slide for task app",
+      "description": "Solid blue onboarding screen with centered welcome heading, a short pitch about keeping on top of things and a round arrow button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -61,6 +69,8 @@
     {
       "id": "rxbryqbp",
       "file": "20180425_131446000_iOS.png",
+      "title": "Onboarding slide explaining action cards",
+      "description": "Black onboarding slide with three stacked task cards, the middle one highlighted, above an explanation of cards, notes and reminders.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -71,6 +81,8 @@
     {
       "id": "ekpb917q",
       "file": "20180425_131455000_iOS.png",
+      "title": "Onboarding slide explaining lists",
+      "description": "Black slide showing a colored list card holding three tasks, with neighbouring lists peeking in, and text on sorting cards into lists.",
       "tags": [
         "Action Option",
         "Button",
@@ -81,6 +93,8 @@
     {
       "id": "60ch5m3e",
       "file": "20180425_131504000_iOS.png",
+      "title": "Onboarding slide explaining the schedule",
+      "description": "Black slide with a sample Today agenda of colored task cards and a lunch event, explaining that cards are sorted by day.",
       "tags": [
         "Home",
         "Button",
@@ -92,6 +106,8 @@
     {
       "id": "wgz4n970",
       "file": "20180425_131508000_iOS.png",
+      "title": "Onboarding slide to slide-complete actions",
+      "description": "Black slide teaching completion by swiping, with a large green Slide to complete control at the bottom.",
       "tags": [
         "Action Option",
         "Button",
@@ -102,6 +118,8 @@
     {
       "id": "b296eqze",
       "file": "20180425_131521000_iOS.png",
+      "title": "Siri permission alert over weekly schedule",
+      "description": "System alert asking to use the app with Siri, over a dimmed Schedule screen with an explanatory hint.",
       "tags": [
         "Action Option",
         "Dialog",
@@ -113,6 +131,8 @@
     {
       "id": "wdna6ma1",
       "file": "20180425_131526000_iOS.png",
+      "title": "Calendar access alert over weekly schedule",
+      "description": "System alert requesting calendar access to display events, over the dimmed Schedule screen.",
       "tags": [
         "Permission",
         "Dialog",
@@ -124,6 +144,8 @@
     {
       "id": "z5f7whe6",
       "file": "20180425_131531000_iOS.png",
+      "title": "Notification alert over weekly schedule",
+      "description": "System notification permission alert over the dimmed Schedule screen and its day list.",
       "tags": [
         "Permission",
         "Dialog",
@@ -135,6 +157,8 @@
     {
       "id": "9tb3y6md",
       "file": "20180425_131535000_iOS.png",
+      "title": "Weekly schedule with first-run hint",
+      "description": "Schedule screen with a plus button, a paragraph on planning and dragging actions with Got It, empty day headings and bottom icons.",
       "tags": [
         "Home",
         "Button",
@@ -146,6 +170,8 @@
     {
       "id": "996dz21h",
       "file": "20180425_131546000_iOS.png",
+      "title": "Empty weekly schedule by day",
+      "description": "Schedule screen listing Today through Sunday with dates and no actions, hint dismissed, with four bottom navigation icons.",
       "tags": [
         "Home",
         "Button",
@@ -158,6 +184,8 @@
     {
       "id": "jyaxhr6p",
       "file": "20180425_131551000_iOS.png",
+      "title": "New action entry with choose list",
+      "description": "Task composer card with placeholder text and date, a Choose List button, cancel and confirm bar and keyboard.",
       "tags": [
         "Edit",
         "Text Field",
@@ -169,6 +197,8 @@
     {
       "id": "zhb723tx",
       "file": "20180425_131610000_iOS.png",
+      "title": "Companion calendar app upsell screen",
+      "description": "Promotion with a large app icon inviting the user to add their calendar, a blue free trial button and a No thanks link.",
       "tags": [
         "Feature Info",
         "Button",
@@ -180,6 +210,8 @@
     {
       "id": "v4x1wrpz",
       "file": "20180425_131641000_iOS.png",
+      "title": "Weekly schedule with one action today",
+      "description": "Schedule list where a white task card sits under Today with its date, other days empty.",
       "tags": [
         "Home",
         "Button",
@@ -192,6 +224,8 @@
     {
       "id": "txmc3twz",
       "file": "20180425_131734000_iOS.png",
+      "title": "Name new list sheet, placeholder",
+      "description": "Bottom sheet over a dimmed background with an empty New List name field, keyboard and Done key.",
       "tags": [
         "Add & Create",
         "Text Field",
@@ -203,6 +237,8 @@
     {
       "id": "53d00qpq",
       "file": "20180425_131738000_iOS.png",
+      "title": "Name new list sheet, text typed",
+      "description": "The list naming sheet with the name typed in black and keyboard suggestions updated.",
       "tags": [
         "Add & Create",
         "Text Field",
@@ -214,6 +250,8 @@
     {
       "id": "h3yrfwq9",
       "file": "20180425_131742000_iOS.png",
+      "title": "Floating color swatch picker for list",
+      "description": "Full-screen color chooser with circular swatches scattered freely under a heading, and a close button at the bottom.",
       "tags": [
         "Select",
         "Color Picker",
@@ -225,6 +263,8 @@
     {
       "id": "99st8g2t",
       "file": "20180425_131746000_iOS.png",
+      "title": "Empty colored list with add prompt",
+      "description": "Solid blue list view with a centered plus and hint to add the first action, list name in the bottom bar.",
       "tags": [
         "Add & Create",
         "Button",
@@ -236,6 +276,8 @@
     {
       "id": "jb85skgt",
       "file": "20180425_131810000_iOS.png",
+      "title": "Colored list with one action card",
+      "description": "Blue list view holding one task card and an add-card tile below, with the list name and two icons at the bottom.",
       "tags": [
         "Home",
         "Button",

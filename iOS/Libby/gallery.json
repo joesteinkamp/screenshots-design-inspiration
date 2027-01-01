@@ -13,6 +13,8 @@
     {
       "id": "0d3gcn7w",
       "file": "IMG_6799.png",
+      "title": "Chat onboarding asks about library card",
+      "description": "Black chat-style welcome from a mascot explaining free ebooks, asking whether the user has a library card with Yes and Not Yet.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -24,6 +26,8 @@
     {
       "id": "244haj60",
       "file": "IMG_6800.png",
+      "title": "Options for finding your library",
+      "description": "Chat bubbles offering to copy cards from another device, search for a library or have it guessed.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -34,6 +38,8 @@
     {
       "id": "6dfme9qr",
       "file": "IMG_6801.png",
+      "title": "Nearest library guess on map",
+      "description": "Chat showing a dark map with a location dot and a card for the nearest public library, with confirm or keep looking.",
       "tags": [
         "Map",
         "Map Pin",
@@ -47,6 +53,8 @@
     {
       "id": "7rk5pdd1",
       "file": "IMG_6802.png",
+      "title": "Add library card choices",
+      "description": "Chat step for the chosen library with links to enter account details, request a card or skip.",
       "tags": [
         "Signup",
         "Button",
@@ -57,6 +65,8 @@
     {
       "id": "3xvbbz9k",
       "file": "IMG_6803.png",
+      "title": "Library card number and PIN form",
+      "description": "Chat sign-in with a filled card number field, focused empty PIN field, help text and Sign In.",
       "tags": [
         "Signup",
         "Button",
@@ -67,6 +77,8 @@
     {
       "id": "3ww15ysx",
       "file": "IMG_6804.png",
+      "title": "How to get a library card advice",
+      "description": "Long chat explanation about joining at a branch and old fines, with Show Nearby Branches and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -77,6 +89,8 @@
     {
       "id": "znjq5sq4",
       "file": "IMG_6805.png",
+      "title": "Card verification failed error in chat",
+      "description": "Error bubble quoting the library's mismatch message, with help link, Skip This Step and Try Again.",
       "tags": [
         "Error",
         "Text Field",
@@ -89,6 +103,8 @@
     {
       "id": "tn9x0nzg",
       "file": "IMG_6806.png",
+      "title": "Library home with holiday reads shelf",
+      "description": "Dark catalog home with search, library logo banner, preferences and explore bar and a cover grid above Library and Shelf tabs.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -103,6 +119,8 @@
     {
       "id": "vr5bjpk2",
       "file": "IMG_6807.png",
+      "title": "Holiday reads home, repeat capture",
+      "description": "Second capture that looks the same as the catalog home with search, library banner and holiday book covers.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -117,6 +135,8 @@
     {
       "id": "mapahztn",
       "file": "IMG_6808.png",
+      "title": "Library menu with new and popular links",
+      "description": "Pull-down catalog panel with add card prompt, book illustration and what's new and what's popular bubbles with links.",
       "tags": [
         "Signup",
         "Button",
@@ -128,6 +148,8 @@
     {
       "id": "490q2qr1",
       "file": "IMG_6809.png",
+      "title": "Explore catalog guides and curated shelf",
+      "description": "Catalog scrolled to availability links, an Explore banner and the start of a humorous fiction shelf.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -140,6 +162,8 @@
     {
       "id": "bwzmkp10",
       "file": "IMG_6810.png",
+      "title": "Curated shelf of four book covers",
+      "description": "Two-by-two humorous fiction covers with a librarians' picks link, followed by a crafts collection heading.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -153,6 +177,8 @@
     {
       "id": "hyc1qx8g",
       "file": "IMG_6811.png",
+      "title": "Crafts shelf above subject category counts",
+      "description": "Curated crafts cover grid with a link to all titles and rows for fiction and nonfiction with title counts.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -167,6 +193,8 @@
     {
       "id": "4rzqq1ds",
       "file": "IMG_6812.png",
+      "title": "Best books collection with refine bar",
+      "description": "Collection page describing the year's recommendations with subject links, preferences and refine controls, and a book row with actions.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -181,6 +209,8 @@
     {
       "id": "mkh351j2",
       "file": "IMG_6813.png",
+      "title": "Copies available popover with borrow",
+      "description": "Dimmed nonfiction list with a popover by one title stating copies owned and available, with a Borrow action.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -194,6 +224,8 @@
     {
       "id": "zmgsk81n",
       "file": "IMG_6814.png",
+      "title": "Borrowing book prompts for library card",
+      "description": "Screen naming the book being borrowed with large cover, then a chat prompt to add a library card first.",
       "tags": [
         "Browse & Discover",
         "Button",

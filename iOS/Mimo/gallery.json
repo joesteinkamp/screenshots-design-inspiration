@@ -14,6 +14,8 @@
     {
       "id": "rvavmngs",
       "file": "20191027_012416000_iOS.png",
+      "title": "Intro carousel about learning to code",
+      "description": "First of three onboarding slides with a robot mascot and app icons, heading, page dots, Get Started button and Log in link.",
       "tags": [
         "Home",
         "Illustration",
@@ -25,6 +27,8 @@
     {
       "id": "4hfgc8qb",
       "file": "20191027_012418000_iOS.png",
+      "title": "Intro carousel about building projects",
+      "description": "Second onboarding slide with the mascot beside a screen, code window and checklist, explaining step-by-step real projects.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -36,6 +40,8 @@
     {
       "id": "a7rjr073",
       "file": "20191027_012420000_iOS.png",
+      "title": "Intro carousel about joining community",
+      "description": "Third onboarding slide with the mascot surrounded by user avatars, inviting people to get advice and help each other.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -48,6 +54,8 @@
     {
       "id": "beazmyx5",
       "file": "20191027_012423000_iOS.png",
+      "title": "Personalization questions welcome with mascot",
+      "description": "Introduction step explaining a few questions will build a custom curriculum, with a large robot mascot and a Let's Go button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -59,6 +67,8 @@
     {
       "id": "h0pcrfzk",
       "file": "20191027_012428000_iOS.png",
+      "title": "Reason for learning to code choices",
+      "description": "Onboarding question with four tappable cards with icons for career, becoming a developer, building a project or fun.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -71,6 +81,8 @@
     {
       "id": "f9nh4msj",
       "file": "20191027_012443000_iOS.png",
+      "title": "Coding experience level slider question",
+      "description": "Experience step with a book illustration and three-stop slider from none to a lot, set to none, with an encouraging caption.",
       "tags": [
         "Guided Tour & Tutorial",
         "Slider",
@@ -83,6 +95,8 @@
     {
       "id": "k1zta6dv",
       "file": "20191027_012454000_iOS.png",
+      "title": "Daily learning goal radio options",
+      "description": "Goal step with a target illustration and casual, regular and serious options listing points and minutes, casual selected.",
       "tags": [
         "Goal & Task",
         "Radio Button",
@@ -96,6 +110,8 @@
     {
       "id": "mvy5z818",
       "file": "20191027_012502000_iOS.png",
+      "title": "Daily reminder time picker priming",
+      "description": "Reminder step with a bell illustration, a time dropdown, Enable Notifications button and Not Now link.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -107,6 +123,8 @@
     {
       "id": "nv7tjrfp",
       "file": "20191027_012506000_iOS.png",
+      "title": "Notification alert during curriculum building",
+      "description": "System notification permission alert over a dimmed loading screen that says a personalized curriculum is being put together.",
       "tags": [
         "Permission",
         "Dialog",
@@ -118,6 +136,8 @@
     {
       "id": "zvna60cm",
       "file": "20191027_012508000_iOS.png",
+      "title": "Curriculum ready with blank browser preview",
+      "description": "Result step with a code editor tab bar set to Browser over an empty preview panel, and a Start Learning button.",
       "tags": [
         "Home",
         "Button",
@@ -129,6 +149,8 @@
     {
       "id": "a1p5p4cr",
       "file": "20191027_012512000_iOS.png",
+      "title": "Curriculum preview of voting web page",
+      "description": "Browser tab of the sample project showing a panda photo, vote count and upvote and downvote buttons above Start Learning.",
       "tags": [
         "Article Detail",
         "Button",
@@ -143,6 +165,8 @@
     {
       "id": "ncqqvh4m",
       "file": "20191027_012522000_iOS.png",
+      "title": "Curriculum preview JavaScript code tab",
+      "description": "Sample project editor on the script file tab, with syntax-highlighted upvote and downvote functions on a dark background.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -153,6 +177,8 @@
     {
       "id": "qb93f4x9",
       "file": "20191027_012524000_iOS.png",
+      "title": "Curriculum preview CSS code tab",
+      "description": "Sample project editor on the stylesheet tab, showing highlighted body, heading and image crop rules.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -163,6 +189,8 @@
     {
       "id": "xwb42dq9",
       "file": "20191027_012526000_iOS.png",
+      "title": "Curriculum preview HTML code tab",
+      "description": "Sample project editor on the HTML file tab, showing highlighted markup for the voting page above Start Learning.",
       "tags": [
         "Code Editor",
         "Button",
@@ -173,6 +201,8 @@
     {
       "id": "rjv2vsjs",
       "file": "20191027_012535000_iOS.png",
+      "title": "Create profile to save curriculum",
+      "description": "Signup screen with mascot and avatars, terms line, Facebook and Google buttons, an email signup link and Log in at top.",
       "tags": [
         "Signup",
         "Avatar",
@@ -186,6 +216,8 @@
     {
       "id": "sjkgfeyq",
       "file": "20191027_012541000_iOS.png",
+      "title": "Website sign-in consent over signup",
+      "description": "System alert asking to use the app's website to sign in, with Cancel and Continue, over the dimmed signup screen.",
       "tags": [
         "Account Setup",
         "Button",
@@ -197,6 +229,8 @@
     {
       "id": "ap5jthfz",
       "file": "20191027_012549000_iOS.png",
+      "title": "Premium free trial paywall",
+      "description": "Paywall with locked book illustration, three icon benefits, a 7-day free trial button, yearly price fine print and Skip link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -208,6 +242,8 @@
     {
       "id": "sahyasdq",
       "file": "20191027_012557000_iOS.png",
+      "title": "Paywall exit confirmation comparing plans",
+      "description": "Are you sure screen with basic and premium book art, an outlined continue-with-basic button and a green free trial button.",
       "tags": [
         "Checkout",
         "Button",
@@ -218,6 +254,8 @@
     {
       "id": "x8yt84c5",
       "file": "20191027_012602000_iOS.png",
+      "title": "Coding track home with lesson path",
+      "description": "Learn tab with a space flag header, point and streak counters, track progress and summary, and HTML basics lesson tiles, later ones locked.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -232,6 +270,8 @@
     {
       "id": "y72nvfb4",
       "file": "20191027_012614000_iOS.png",
+      "title": "Lesson tile grid with project cards",
+      "description": "Scrolled learning path mixing small locked lesson tiles with wide illustrated project cards, under a compact header.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -246,6 +286,8 @@
     {
       "id": "82jhpwh0",
       "file": "20191027_012618000_iOS.png",
+      "title": "CSS basics section of lesson path",
+      "description": "Two-column grid of locked stylesheet lessons under a CSS Basics pill divider, with a landing page project card peeking below.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -260,6 +302,8 @@
     {
       "id": "wyn418bx",
       "file": "20191027_012621000_iOS.png",
+      "title": "Landing page project and JavaScript basics",
+      "description": "Learning path with an illustrated project card above a JavaScript Basics divider and tiles on variables and functions.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -274,6 +318,8 @@
     {
       "id": "bvt7p00e",
       "file": "20191027_012626000_iOS.png",
+      "title": "Voting feature project in lesson path",
+      "description": "Lesson tiles around a purple panda upvote project card, followed by a Types and Comparisons section header.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -288,6 +334,8 @@
     {
       "id": "kncg8jhd",
       "file": "20191027_012629000_iOS.png",
+      "title": "Types and comparisons lessons with new tag",
+      "description": "Section of six locked lesson tiles on input, booleans and comparisons, one with a blue New badge, before the loops section.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -301,6 +349,8 @@
     {
       "id": "qwrvcjtg",
       "file": "20191027_012632000_iOS.png",
+      "title": "Conditionals and loops lesson tiles",
+      "description": "Two-column grid of locked JavaScript tiles about decisions, else statements and loops under a section pill.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -314,6 +364,8 @@
     {
       "id": "dbtgfp0f",
       "file": "20191027_012635000_iOS.png",
+      "title": "Arrays section of lesson path",
+      "description": "Locked tiles on grouping, changing and pushing array values, between the loops section and the intermediate functions divider.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -327,6 +379,8 @@
     {
       "id": "fzzfqwp3",
       "file": "20191027_012639000_iOS.png",
+      "title": "Intermediate functions lesson tiles",
+      "description": "Locked lesson grid on parameters, return values and anonymous functions, ending at the objects and classes divider.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -340,6 +394,8 @@
     {
       "id": "0n6n23zp",
       "file": "20191027_012643000_iOS.png",
+      "title": "Objects and classes lesson tiles",
+      "description": "Dense two-column grid of locked tiles on objects, methods, classes, instances and inheritance.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -353,6 +409,8 @@
     {
       "id": "jpxa18x9",
       "file": "20191027_012650000_iOS.png",
+      "title": "Certificate progress at end of track",
+      "description": "Track footer with a greyed badge in a progress ring at zero, encouragement text, disabled Get Certificate button and rocket illustration.",
       "tags": [
         "Home",
         "Avatar",
@@ -367,6 +425,8 @@
     {
       "id": "asmwa1rq",
       "file": "20191027_012657000_iOS.png",
+      "title": "Course catalog with horizontal shelves",
+      "description": "Courses tab with search field and illustrated course cards scrolling sideways under tools, recommended and trending headings.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -381,6 +441,8 @@
     {
       "id": "ft9vhv5g",
       "file": "20191027_012702000_iOS.png",
+      "title": "Trending courses and category browse list",
+      "description": "Courses tab with a sideways row of illustrated trending courses above a Browse Categories list of dark bars with colored edges.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -394,6 +456,8 @@
     {
       "id": "4s82f0bn",
       "file": "20191027_012706000_iOS.png",
+      "title": "Full list of course categories",
+      "description": "Scrolled Courses tab showing eight category bars from mobile and web development to certificates and cybersecurity.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -407,6 +471,8 @@
     {
       "id": "bkm2vrac",
       "file": "20191027_012719000_iOS.png",
+      "title": "Daily coding challenge card",
+      "description": "Challenges tab with one dated challenge card and Solve Challenge button, a language switch in the header and a level progress bar at bottom.",
       "tags": [
         "Charts",
         "Button",
@@ -419,6 +485,8 @@
     {
       "id": "5ae22wzq",
       "file": "20191027_012726000_iOS.png",
+      "title": "Challenge language picker action sheet",
+      "description": "iOS action sheet choosing JavaScript or Swift for daily challenges, over the dimmed challenge card.",
       "tags": [
         "Action Option",
         "Button",
@@ -430,6 +498,8 @@
     {
       "id": "y75prtv9",
       "file": "20191027_012730000_iOS.png",
+      "title": "Profile with no saved code empty state",
+      "description": "Profile tab with photo, account details and a box illustration saying no code is saved yet, above a New Playground button.",
       "tags": [
         "Home",
         "Avatar",
@@ -443,6 +513,8 @@
     {
       "id": "6eje4dyd",
       "file": "20191027_012734000_iOS.png",
+      "title": "Settings list with reminder toggle",
+      "description": "Settings grouped into account, notifications and share sections, with go-premium row, daily reminder switch on and reminder time.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -456,6 +528,8 @@
     {
       "id": "nrc75msj",
       "file": "20191027_012751000_iOS.png",
+      "title": "Lesson intro welcoming to the track",
+      "description": "First lesson slide with an empty progress bar, flag illustration, welcome text and a round green next button.",
       "tags": [
         "Feature Info",
         "Icon",
@@ -467,6 +541,8 @@
     {
       "id": "w3sy3a5g",
       "file": "20191027_012755000_iOS.png",
+      "title": "Lesson slide introducing HTML",
+      "description": "Explanatory lesson step with a webpage illustration and two paragraphs on what HTML does, progress just started.",
       "tags": [
         "Feature Info",
         "Illustration",
@@ -478,6 +554,8 @@
     {
       "id": "g24ma9zn",
       "file": "20191027_012801000_iOS.png",
+      "title": "Tag-building exercise with empty editor",
+      "description": "Interactive lesson with instructions, a blank code editor and tappable snippet chips to assemble a tag, run button disabled.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -488,6 +566,8 @@
     {
       "id": "sg4tr7gp",
       "file": "20191027_012810000_iOS.png",
+      "title": "Tag-building exercise with first snippet added",
+      "description": "The same exercise after tapping one angle bracket into the editor, that chip greyed out and undo and delete enabled.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -498,6 +578,8 @@
     {
       "id": "71aa9xh5",
       "file": "20191027_012813000_iOS.png",
+      "title": "Completed tag ready to run",
+      "description": "Editor holds the full assembled HTML tag, all snippet chips used and the blue run button enabled.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -508,6 +590,8 @@
     {
       "id": "spbqcxz0",
       "file": "20191027_012817000_iOS.png",
+      "title": "Correct tag answer with points reward",
+      "description": "Finished tag exercise showing a green success line with a plus ten points badge and next arrow.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -518,6 +602,8 @@
     {
       "id": "qj85cmxx",
       "file": "20191027_012822000_iOS.png",
+      "title": "Lesson explaining the opening tag",
+      "description": "Reading step with a short paragraph on opening tags and a small read-only code editor, with a next button.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -528,6 +614,8 @@
     {
       "id": "aggky36n",
       "file": "20191027_012831000_iOS.png",
+      "title": "Closing tag exercise ready to run",
+      "description": "Question on adding a closing tag, with the chosen snippet placed in the editor, chips below and run enabled.",
       "tags": [
         "Quiz",
         "Button",
@@ -538,6 +626,8 @@
     {
       "id": "rwynn876",
       "file": "20191027_012833000_iOS.png",
+      "title": "Closing tag answered correctly",
+      "description": "Closing tag exercise in success state with opening and closing tags in the editor and a points badge.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -548,6 +638,8 @@
     {
       "id": "5d942fqy",
       "file": "20191027_012839000_iOS.png",
+      "title": "Drag code lines exercise, unsorted",
+      "description": "Reorder task with three draggable code rows where the body line sits after the closing tag, run button disabled.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -559,6 +651,8 @@
     {
       "id": "7qa0sdev",
       "file": "20191027_012843000_iOS.png",
+      "title": "Drag code lines exercise, reordered",
+      "description": "Same reorder task with the body line moved between the HTML tags, and the run button now blue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -570,6 +664,8 @@
     {
       "id": "cmggfcg1",
       "file": "20191027_012846000_iOS.png",
+      "title": "Drag code lines exercise solved",
+      "description": "Correctly ordered draggable code rows with a green success line, points badge and next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -583,6 +679,8 @@
     {
       "id": "50ymftzh",
       "file": "20191027_012850000_iOS.png",
+      "title": "Fill body content exercise, empty",
+      "description": "Editor with a cursor between HTML tags and three unused chips for text and body tags, asking to display a phrase.",
       "tags": [
         "Code Editor",
         "Button",
@@ -593,6 +691,8 @@
     {
       "id": "zky6mg16",
       "file": "20191027_012903000_iOS.png",
+      "title": "Fill body content exercise, filled",
+      "description": "Body tags and phrase assembled in the editor, chips greyed out, with run, undo and delete enabled.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -603,6 +703,8 @@
     {
       "id": "jc6jeknx",
       "file": "20191027_012916000_iOS.png",
+      "title": "Complete body element exercise with blanks",
+      "description": "Element lesson with highlighted blank slots around a line of text in the editor and three tag chips below.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -613,6 +715,8 @@
     {
       "id": "hzydsedb",
       "file": "20191027_012935000_iOS.png",
+      "title": "Code playground upgrade popup with spotlight",
+      "description": "Modal promoting a premium code playground with Upgrade and Not Now, spotlighting a round code button on the dimmed lesson.",
       "tags": [
         "Feature Info",
         "Button",
@@ -626,6 +730,8 @@
     {
       "id": "kdr4x1e9",
       "file": "20191027_012942000_iOS.png",
+      "title": "Solved element exercise with playground button",
+      "description": "Correct body element exercise with points badge, next arrow and the new code playground button at bottom left.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -639,6 +745,8 @@
     {
       "id": "gyvje3er",
       "file": "20191027_012949000_iOS.png",
+      "title": "Two-choice quiz about body tags, unanswered",
+      "description": "Multiple choice question with two answer cards, neither selected, and a disabled run button.",
       "tags": [
         "Quiz",
         "Button",
@@ -651,6 +759,8 @@
     {
       "id": "jr93gvp8",
       "file": "20191027_013002000_iOS.png",
+      "title": "Quiz answer selected before checking",
+      "description": "Body tag question with the first answer card highlighted blue and the run button enabled.",
       "tags": [
         "Quiz",
         "Button",
@@ -661,6 +771,8 @@
     {
       "id": "6nk5fmwt",
       "file": "20191027_013004000_iOS.png",
+      "title": "Body tag quiz marked correct",
+      "description": "Chosen answer turned green with a points badge and next arrow below.",
       "tags": [
         "Quiz",
         "Button",
@@ -673,6 +785,8 @@
     {
       "id": "vh01vvsk",
       "file": "20191027_013016000_iOS.png",
+      "title": "Quiz on what makes a tag, correct",
+      "description": "Two-answer question asking how a tag is recognised, with the angle brackets answer shown green.",
       "tags": [
         "Quiz",
         "Button",
@@ -683,6 +797,8 @@
     {
       "id": "r1fmc5ea",
       "file": "20191027_013030000_iOS.png",
+      "title": "Quiz on element definition, correct",
+      "description": "Question asking what makes up an element, with the tags-plus-content answer highlighted green.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -694,6 +810,8 @@
     {
       "id": "20z2txek",
       "file": "20191027_013041000_iOS.png",
+      "title": "Quiz on where page text goes",
+      "description": "Correctly answered question about where displayed text belongs, the between body tags option in green.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -706,6 +824,8 @@
     {
       "id": "aa2f2qtt",
       "file": "20191027_013057000_iOS.png",
+      "title": "Quiz on identifying closing tags",
+      "description": "Correctly answered question about what marks a closing tag, with the slash answer highlighted green.",
       "tags": [
         "Quiz",
         "Button",
@@ -718,6 +838,8 @@
     {
       "id": "7kp5yna4",
       "file": "20191027_013111000_iOS.png",
+      "title": "Add missing brackets to opening tag",
+      "description": "Short coding task where bracket signs were filled into a tag, shown solved with points badge and playground button.",
       "tags": [
         "Code Editor",
         "Button",
@@ -730,6 +852,8 @@
     {
       "id": "snvga874",
       "file": "20191027_013120000_iOS.png",
+      "title": "Add missing slash to closing tag",
+      "description": "Solved task completing a closing tag in the editor, with the success bar and next arrow.",
       "tags": [
         "Code Editor",
         "Button",
@@ -742,6 +866,8 @@
     {
       "id": "240z4wtm",
       "file": "20191027_013125000_iOS.png",
+      "title": "Typing exercise with code symbol keyboard",
+      "description": "Editor with a gap in the closing body tag, a row of code symbol keys above the iOS keyboard and a disabled run button.",
       "tags": [
         "Code Editor",
         "Text Field",
@@ -753,6 +879,8 @@
     {
       "id": "7v43c23a",
       "file": "20191027_013133000_iOS.png",
+      "title": "Browser output after completing webpage",
+      "description": "Editor switched to the Browser tab rendering the typed line of text, with points badge and next arrow.",
       "tags": [
         "Code Editor",
         "Button",
@@ -763,6 +891,8 @@
     {
       "id": "xy55pry5",
       "file": "20191027_013138000_iOS.png",
+      "title": "Lesson complete streak and week tracker",
+      "description": "Post-lesson screen with a points ring, seven weekday circles with today checked, a mascot streak message and Continue.",
       "tags": [
         "Goal & Task",
         "Avatar",
@@ -776,6 +906,8 @@
     {
       "id": "8nx3eskj",
       "file": "20191027_013145000_iOS.png",
+      "title": "Track home with first lesson progress",
+      "description": "Learn tab with flag header, updated points and streak counters, and a progress bar on the first lesson tile.",
       "tags": [
         "Browse & Discover",
         "Banner",
@@ -790,6 +922,8 @@
     {
       "id": "1x3dwxtq",
       "file": "20191027_013226000_iOS.png",
+      "title": "Daily goal dropdown with streak stats",
+      "description": "Panel opened from the header counters showing a points ring, current and longest streak and last seven days, page dimmed below.",
       "tags": [
         "Home",
         "Avatar",
@@ -804,6 +938,8 @@
     {
       "id": "wpq1z12p",
       "file": "20191027_021954000_iOS.png",
+      "title": "Welcome email header in mail app",
+      "description": "Dark mail client showing a welcome email with logo, Get Started label, greeting headline and mascot illustration.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -816,6 +952,8 @@
     {
       "id": "p14wh093",
       "file": "20191027_022001000_iOS.png",
+      "title": "Onboarding email tip on daily goals",
+      "description": "Scrolled welcome email introducing three tips, with a target icon section about setting a daily goal.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -828,6 +966,8 @@
     {
       "id": "qy0b34a4",
       "file": "20191027_022005000_iOS.png",
+      "title": "Onboarding email streak and premium tips",
+      "description": "Lower part of the welcome email with centered sections on keeping a streak and getting premium, and a reply bar.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -839,6 +979,8 @@
     {
       "id": "3vb86t6q",
       "file": "20191027_022009000_iOS.png",
+      "title": "Welcome email discount offer button",
+      "description": "Email section pitching the premium plan with a welcome-offer annual price and a green Apply Discount button, reply bar below.",
       "tags": [
         "Feature Info",
         "Button",
@@ -849,6 +991,8 @@
     {
       "id": "m5ptepep",
       "file": "20191027_022011000_iOS.png",
+      "title": "Welcome email footer with unsubscribe link",
+      "description": "Bottom of the welcome email showing the discount button, company postal line and an unsubscribe link in dark mode.",
       "tags": [
         "Feature Info",
         "Text Field",

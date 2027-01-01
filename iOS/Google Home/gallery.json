@@ -14,6 +14,8 @@
     {
       "id": "4drxyj1z",
       "file": "20190822_022913000_iOS.png",
+      "title": "Smart home welcome with geometric art",
+      "description": "First-run screen with a welcome heading, one-line promise, flat shape illustration and a Get Started button bottom right.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -25,6 +27,8 @@
     {
       "id": "npgm48q0",
       "file": "20190822_022916000_iOS.png",
+      "title": "Account chooser with nothing selected",
+      "description": "Setup step listing two signed-in accounts and another-account option, legal text and a disabled OK button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -37,6 +41,8 @@
     {
       "id": "2v1qk3wc",
       "file": "20190822_022919000_iOS.png",
+      "title": "Account chooser with account checked",
+      "description": "The same account list with a blue check on the first row and OK enabled.",
       "tags": [
         "Account Setup",
         "Button",
@@ -50,6 +56,8 @@
     {
       "id": "c6thgmnb",
       "file": "20190822_022921000_iOS.png",
+      "title": "Choose a home step, unselected",
+      "description": "Setup list with an existing home and its address plus Create another home, with Next disabled.",
       "tags": [
         "Account Setup",
         "Button",
@@ -60,6 +68,8 @@
     {
       "id": "fjgg9z7n",
       "file": "20190822_022924000_iOS.png",
+      "title": "Choose a home step, selected",
+      "description": "The home row now shows a blue check and the Next button is enabled.",
       "tags": [
         "Account Setup",
         "Button",
@@ -71,6 +81,8 @@
     {
       "id": "3x18q146",
       "file": "20190822_022927000_iOS.png",
+      "title": "Searching for devices animation screen",
+      "description": "Waiting state with a heading, abstract geometric shapes and a Cancel link.",
       "tags": [
         "Loading",
         "Loading Indicator",
@@ -82,6 +94,8 @@
     {
       "id": "y80ms0vy",
       "file": "20190822_022938000_iOS.png",
+      "title": "No devices found with setup question",
+      "description": "Empty result asking whether a device is being set up, with shapes, No and Yes actions.",
       "tags": [
         "Empty State",
         "Text Field",
@@ -94,6 +108,8 @@
     {
       "id": "m0xgsd7z",
       "file": "20190822_022942000_iOS.png",
+      "title": "Home dashboard with shortcuts and rooms",
+      "description": "Home screen with invite chip, round shortcut buttons for lights, music and routines, room sections with a speaker and a mic button.",
       "tags": [
         "Home",
         "Button",

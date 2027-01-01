@@ -14,6 +14,8 @@
     {
       "id": "zgdaswr3",
       "file": "20180602_171743000_iOS.png",
+      "title": "Habit tracker intro with goal bars",
+      "description": "Onboarding page with a phone illustration of coloured progress bars for habits and a swipe hint.",
       "tags": [
         "Guided Tour & Tutorial",
         "Card",
@@ -25,6 +27,8 @@
     {
       "id": "v85nfwab",
       "file": "20180602_171747000_iOS.png",
+      "title": "Tutorial to log water, first tap",
+      "description": "Interactive step with a habit bar one quarter filled, instruction to tap the zero and streak note.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -35,6 +39,8 @@
     {
       "id": "ebxdbf14",
       "file": "20180602_171757000_iOS.png",
+      "title": "Water logging tutorial, three of four",
+      "description": "Same tutorial with the habit bar three quarters filled and streak still at zero.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -45,6 +51,8 @@
     {
       "id": "g6ajd64e",
       "file": "20180602_171801000_iOS.png",
+      "title": "Water goal met, streak at one",
+      "description": "Habit bar fully filled and the streak counter raised to one.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -55,6 +63,8 @@
     {
       "id": "z1e981dj",
       "file": "20180602_171812000_iOS.png",
+      "title": "Streak tutorial with two days checked",
+      "description": "Weekday circles with two ticks above a partly filled habit bar showing a streak of two.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -65,6 +75,8 @@
     {
       "id": "q9q30m6t",
       "file": "20180602_171819000_iOS.png",
+      "title": "Streak tutorial with three days complete",
+      "description": "Three weekday circles ticked over a full habit bar with a streak of three.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -75,6 +87,8 @@
     {
       "id": "hzz93rhm",
       "file": "20180602_171825000_iOS.png",
+      "title": "Broken streak warning with crossed day",
+      "description": "A missed day is crossed out, the habit bar is half filled and the streak shows zero.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -86,6 +100,8 @@
     {
       "id": "dce14m9c",
       "file": "20180602_171835000_iOS.png",
+      "title": "Habit detail tip with weekly bar chart",
+      "description": "Intro page prompting a tap on the habit name, with a small weekly bar chart of glasses.",
       "tags": [
         "Dashboard",
         "Progress Indicator",
@@ -97,6 +113,8 @@
     {
       "id": "mhwz97zd",
       "file": "20180602_171839000_iOS.png",
+      "title": "Habit detail tip with month calendar",
+      "description": "Same tip showing a calendar with completed days circled and goal and streak totals.",
       "tags": [
         "Calendar",
         "Text Field",
@@ -107,6 +125,8 @@
     {
       "id": "229djhv2",
       "file": "20180602_171935000_iOS.png",
+      "title": "Create first goal prompt with plus",
+      "description": "Near-empty final page with an encouraging headline, large plus sign and instruction to create a goal.",
       "tags": [
         "Home",
         "Text Field",
@@ -118,6 +138,8 @@
     {
       "id": "73qz63qz",
       "file": "20180602_171946000_iOS.png",
+      "title": "New habit form with goal settings",
+      "description": "Create form with name and ideas button, build or quit, goal period, target, group, weekdays and color, Cancel and Save.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -132,6 +154,8 @@
     {
       "id": "dx3mckdb",
       "file": "20180602_172003000_iOS.png",
+      "title": "Habit ideas list: health and productivity",
+      "description": "Suggestion screen with icon-headed categories and tappable habit names, with Done.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -142,6 +166,8 @@
     {
       "id": "0g99q5mt",
       "file": "20180602_172011000_iOS.png",
+      "title": "Habit ideas list: fitness, money, growth",
+      "description": "Scrolled suggestions for getting fit, saving money and growing personally, with a row overlapping a header.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -153,6 +179,8 @@
     {
       "id": "fghkq57x",
       "file": "20180602_172029000_iOS.png",
+      "title": "Habit form entering goal on number pad",
+      "description": "Named habit with build and daily selected, goal field active above a numeric keypad with Done.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -166,6 +194,8 @@
     {
       "id": "hgppcrxm",
       "file": "20180602_172035000_iOS.png",
+      "title": "Empty habit groups bottom panel",
+      "description": "Bottom panel covering most of the screen, titled Groups with Create and close buttons and no items.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -176,6 +206,8 @@
     {
       "id": "1f7v6pem",
       "file": "20180602_172047000_iOS.png",
+      "title": "Notification alert over habit options",
+      "description": "Dimmed form with color swatches and badge settings behind the system notification prompt.",
       "tags": [
         "Settings & Preferences",
         "Dialog",
@@ -187,6 +219,8 @@
     {
       "id": "47mtht5p",
       "file": "20180602_172057000_iOS.png",
+      "title": "Empty reminders list with add button",
+      "description": "Reminders screen with only a wide blue plus button and Done.",
       "tags": [
         "Add & Create",
         "Button",
@@ -197,6 +231,8 @@
     {
       "id": "g3ca9dew",
       "file": "20180602_172101000_iOS.png",
+      "title": "Create reminder with date time wheel",
+      "description": "Sheet with empty reminder text, date and time wheel and repeat option pills.",
       "tags": [
         "Action Option",
         "Button",
@@ -210,6 +246,8 @@
     {
       "id": "8p4fxqx7",
       "file": "20180602_172110000_iOS.png",
+      "title": "Create reminder with text entered",
+      "description": "Same reminder sheet with notification text typed and repeat set to none.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -222,6 +260,8 @@
     {
       "id": "z0nn7scr",
       "file": "20180602_172130000_iOS.png",
+      "title": "Reminder list with one daily alert",
+      "description": "Reminders screen showing a toggled daily evening reminder above the add button.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -233,6 +273,8 @@
     {
       "id": "yhgzp7c3",
       "file": "20180602_172145000_iOS.png",
+      "title": "Habit options with one reminder set",
+      "description": "Color swatches, badge and chart target toggles, reminder count, units and an empty motivation field.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -246,6 +288,8 @@
     {
       "id": "e8zj0j55",
       "file": "20180602_172157000_iOS.png",
+      "title": "Habit options with motivation note filled",
+      "description": "Same options list with an encouraging phrase typed into the motivation field.",
       "tags": [
         "Settings & Preferences",
         "Radio Button",
@@ -259,6 +303,8 @@
     {
       "id": "f02rzqf7",
       "file": "20180602_172200000_iOS.png",
+      "title": "Filled habit form ready to save",
+      "description": "Create form with name, build, daily goal of one, no group, weekday chips and color swatches.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -272,6 +318,8 @@
     {
       "id": "j658weta",
       "file": "20180602_172211000_iOS.png",
+      "title": "Goal filter sheet with chip groups",
+      "description": "Filter by goal period, type, tracking, status and group using pill buttons, with Apply Filter.",
       "tags": [
         "Filter & Sort",
         "Button",
@@ -285,6 +333,8 @@
     {
       "id": "mvfsbhtv",
       "file": "20180602_172226000_iOS.png",
+      "title": "Habit app settings with backup options",
+      "description": "Settings list with sort control, reminder sound and snooze, Dropbox backup, passcode, archive and CSV export.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -299,6 +349,8 @@
     {
       "id": "83kxq5cy",
       "file": "20180602_172230000_iOS.png",
+      "title": "Weekly habit summary with empty chart",
+      "description": "Week, month and year toggle above an empty chart with zero goals and streak totals.",
       "tags": [
         "Dashboard",
         "Text Field"
@@ -308,6 +360,8 @@
     {
       "id": "jqggw306",
       "file": "20180602_172239000_iOS.png",
+      "title": "Habit detail not yet logged",
+      "description": "Red header with minus and plus around dashes, daily progress bar, month calendar, stats and toolbar.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -322,6 +376,8 @@
     {
       "id": "3waex918",
       "file": "20180602_172246000_iOS.png",
+      "title": "Habit detail after logging once",
+      "description": "Same detail view showing a count of one, filled progress bar, today marked and streaks at one.",
       "tags": [
         "Goal & Task",
         "Button",

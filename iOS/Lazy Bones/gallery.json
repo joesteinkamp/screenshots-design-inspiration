@@ -13,6 +13,8 @@
     {
       "id": "tef9h1hm",
       "file": "20191027_033304000_iOS.png",
+      "title": "Habit app welcome with mascot, dark",
+      "description": "First of three onboarding slides with headline, smiling blob mascot, colored circles, page dots and a Get started button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -26,6 +28,8 @@
     {
       "id": "ttcdnddv",
       "file": "20191027_033306000_iOS.png",
+      "title": "Onboarding about building positive habits",
+      "description": "Second dark slide with an illustration of a person walking a dog, headline about consistency, page dots and Get started.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -39,6 +43,8 @@
     {
       "id": "t0m74h0k",
       "file": "20191027_033310000_iOS.png",
+      "title": "Onboarding with trophy encouragement slide",
+      "description": "Third dark slide saying they have you covered, with a trophy illustration, colored circles and Get started.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -52,6 +58,8 @@
     {
       "id": "dxc6gq85",
       "file": "20191027_033313000_iOS.png",
+      "title": "Free trial paywall with skip link, dark",
+      "description": "Paywall with benefits list, outlined yearly trial card, restore purchases, renewal fine print and Skip at top right.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -62,6 +70,8 @@
     {
       "id": "9k24pw7f",
       "file": "20191027_033318000_iOS.png",
+      "title": "Confirm skipping free trial alert",
+      "description": "Alert over the dimmed paywall asking to confirm skipping the trial, with Cancel and Skip free trial.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -73,6 +83,8 @@
     {
       "id": "90gm0kgw",
       "file": "20191027_033322000_iOS.png",
+      "title": "Explore habit categories with search, dark",
+      "description": "Explore sheet with search, suggestion chips, a create habit card and a two-column masonry of photo category cards.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -87,6 +99,8 @@
     {
       "id": "5hh5azrf",
       "file": "20191027_033326000_iOS.png",
+      "title": "Essential habit suggestions list, dark",
+      "description": "Category list of suggested habits with emoji, colored titles, short descriptions and a plus button on each row.",
       "tags": [
         "Home",
         "Text Field",
@@ -99,6 +113,8 @@
     {
       "id": "nt0vncc4",
       "file": "20191027_033331000_iOS.png",
+      "title": "Today habit checklist with weekday selector",
+      "description": "Dark Today view with weekday circles, Evening and All Day segments, one unchecked morning habit and a bottom bar with add button.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -113,6 +129,8 @@
     {
       "id": "jn3d84dd",
       "file": "20191027_033338000_iOS.png",
+      "title": "Habit detail with month calendar and mood",
+      "description": "Dark habit sheet with the habit row, month calendar, completion legend and a three-emoji mood question.",
       "tags": [
         "Calendar",
         "Button",
@@ -126,6 +144,8 @@
     {
       "id": "h376rehk",
       "file": "20191027_033344000_iOS.png",
+      "title": "Habit streak stats with locked mood chart",
+      "description": "Mood emoji, best and current streak and total columns, above a demo mood chart with a crown Unlock label.",
       "tags": [
         "Progress",
         "Rating Control",
@@ -140,6 +160,8 @@
     {
       "id": "h4p5pxkc",
       "file": "20191027_033349000_iOS.png",
+      "title": "Locked premium charts on habit detail",
+      "description": "Habit sheet with blurred-out demo mood and completion time area charts, each marked Unlock, and an empty notes section.",
       "tags": [
         "Dashboard",
         "Avatar",
@@ -154,6 +176,8 @@
     {
       "id": "phbw5ddy",
       "file": "20191027_033352000_iOS.png",
+      "title": "Habit detail bottom with stat feedback link",
+      "description": "Scrolled end of the habit sheet with empty notes, a locked time-complete chart and a link to suggest new stats.",
       "tags": [
         "Home",
         "Avatar",
@@ -166,6 +190,8 @@
     {
       "id": "dm860e2t",
       "file": "20191027_033355000_iOS.png",
+      "title": "Edit or cancel action sheet on habit",
+      "description": "Two-option action sheet with Edit and Cancel over the dimmed habit statistics.",
       "tags": [
         "Edit",
         "Button",
@@ -177,6 +203,8 @@
     {
       "id": "h7wbtsyj",
       "file": "20191027_033359000_iOS.png",
+      "title": "Edit habit form with colors and schedule",
+      "description": "Update screen with name field, color swatches, time-of-day choices, weekday circles and description above the keyboard.",
       "tags": [
         "Goal & Task",
         "Segmented Control",
@@ -190,6 +218,8 @@
     {
       "id": "ba8qebzg",
       "file": "20191027_033405000_iOS.png",
+      "title": "Habit reminder toggles for times of day",
+      "description": "Scrolled update form with description and toggles for morning, afternoon, evening, location and timer reminders.",
       "tags": [
         "Settings & Preferences",
         "Text Field",
@@ -201,6 +231,8 @@
     {
       "id": "5wwh77tz",
       "file": "20191027_033408000_iOS.png",
+      "title": "Habit form end with Siri and delete",
+      "description": "Bottom of the update form with reminder toggles, an Add to Siri button and a red Delete link.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -213,6 +245,8 @@
     {
       "id": "02cz1jzk",
       "file": "20191027_033411000_iOS.png",
+      "title": "Add voice shortcut sheet for habit",
+      "description": "System Add to Siri sheet with phrase field, a card describing the habit completion action and a blue confirm button.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -224,6 +258,8 @@
     {
       "id": "wt49keeq",
       "file": "20191027_033427000_iOS.png",
+      "title": "Stats calendar with perfect day streaks, dark",
+      "description": "Dark Stats tab with month calendar, perfect day legend, current and best streak rows at zero and a bottom icon bar.",
       "tags": [
         "Progress",
         "Text Field",
@@ -238,6 +274,8 @@
     {
       "id": "1x7y280z",
       "file": "20191027_033432000_iOS.png",
+      "title": "Stats totals below locked mood chart",
+      "description": "Scrolled stats with a locked demo mood chart and rows of totals and per-day averages for individuals and groups.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -250,6 +288,8 @@
     {
       "id": "jjr69943",
       "file": "20191027_033435000_iOS.png",
+      "title": "Stats page end with idea request",
+      "description": "Bottom of the stats list with total and average rows and a prompt to suggest a new statistic.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -261,6 +301,8 @@
     {
       "id": "0tncrtsp",
       "file": "20191027_033438000_iOS.png",
+      "title": "Awards with first badge earned",
+      "description": "Awards tab with one completed badge card with share icon under Done, and locked goal cards starting under Getting there.",
       "tags": [
         "Achievements & Awards",
         "Badge",
@@ -274,6 +316,8 @@
     {
       "id": "9yetqxj2",
       "file": "20191027_033443000_iOS.png",
+      "title": "Award cards for first habit and mood",
+      "description": "Two-column outlined badge grid for first habit, first mood, first note and tracking two habits with a partial progress ring.",
       "tags": [
         "Achievements & Awards",
         "Tile",
@@ -287,6 +331,8 @@
     {
       "id": "qdq62w4z",
       "file": "20191027_033447000_iOS.png",
+      "title": "Habit tracking awards with progress rings",
+      "description": "Badge grid showing percent progress arcs for tracking 4, 7 and 15 habits, plus a complete 10 habits card.",
       "tags": [
         "Achievements & Awards",
         "Badge",
@@ -300,6 +346,8 @@
     {
       "id": "rp2mvk3a",
       "file": "20191027_033450000_iOS.png",
+      "title": "Habit completion milestone badges at zero",
+      "description": "Blue-outlined badge cards for completing 25, 50, 100 and 200 habits, all at zero percent.",
       "tags": [
         "Achievements & Awards",
         "Tile",
@@ -312,6 +360,8 @@
     {
       "id": "pkhcf6qk",
       "file": "20191027_033453000_iOS.png",
+      "title": "Perfect day streak award badges",
+      "description": "Badge grid with a 350 habits card and calendar-icon awards for 2, 3 and 7 perfect days, all unstarted.",
       "tags": [
         "Achievements & Awards",
         "Card",
@@ -325,6 +375,8 @@
     {
       "id": "p8qvvhf9",
       "file": "20191027_033504000_iOS.png",
+      "title": "Habit completed celebration with streak count",
+      "description": "Large overlay message praising completion and showing a streak of one with confetti dots over the dimmed Today list.",
       "tags": [
         "Goal & Task",
         "Text Field",
@@ -337,6 +389,8 @@
     {
       "id": "qsks3q0b",
       "file": "20191027_033528000_iOS.png",
+      "title": "Limited time half-off subscription offer",
+      "description": "Special offer paywall with a 12 month card showing a struck-through price and discount, restore link and renewal terms.",
       "tags": [
         "Promotions & Rewards",
         "Text Field",
@@ -348,6 +402,8 @@
     {
       "id": "bv7q2qz0",
       "file": "20191027_033533000_iOS.png",
+      "title": "Running habit detail with completion calendar",
+      "description": "Habit sheet for a run with month calendar, done legend, mood emoji choices and stat icons peeking below.",
       "tags": [
         "Calendar",
         "Button",
@@ -361,6 +417,8 @@
     {
       "id": "mdnbswy9",
       "file": "20191027_033550000_iOS.png",
+      "title": "Notification permission while setting reminder",
+      "description": "System notification alert over the dimmed habit reminders form where the evening toggle has just been turned on.",
       "tags": [
         "Permission",
         "Dialog",
@@ -372,6 +430,8 @@
     {
       "id": "a2yyhmjg",
       "file": "20191027_033552000_iOS.png",
+      "title": "Reminder time picker under evening toggle",
+      "description": "Habit form with the evening reminder on and an inline hour, minute and AM/PM wheel set to late morning.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -385,6 +445,8 @@
     {
       "id": "0hp6xt4y",
       "file": "20191027_033559000_iOS.png",
+      "title": "Location permission for place-based reminders",
+      "description": "System location alert with three choices over the habit form, explaining location is needed for reminders.",
       "tags": [
         "Permission",
         "Dialog",
@@ -396,6 +458,8 @@
     {
       "id": "tx4fgz2g",
       "file": "20191027_033603000_iOS.png",
+      "title": "Location reminder enabled with set location row",
+      "description": "Habit form with evening and location toggles on, an inline time wheel and a Set location row.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -409,6 +473,8 @@
     {
       "id": "t81zyr9q",
       "file": "20191027_033608000_iOS.png",
+      "title": "Address search with arriving or leaving toggle",
+      "description": "Location picker with an empty address field, Arriving and Leaving segments and the keyboard open, dark.",
       "tags": [
         "Search",
         "Search Bar",
@@ -421,6 +487,8 @@
     {
       "id": "k7mz3e68",
       "file": "20191027_033620000_iOS.png",
+      "title": "Place search result for location reminder",
+      "description": "Location picker with a station name typed, Arriving selected and one matching place result row.",
       "tags": [
         "Search",
         "Search Bar",
@@ -434,6 +502,8 @@
     {
       "id": "25h9f4yf",
       "file": "20191027_033623000_iOS.png",
+      "title": "Habit reminders saved with arrival location",
+      "description": "Habit form showing evening reminder at night, location toggle on with an arriving-at row, Siri button and Delete.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -447,6 +517,8 @@
     {
       "id": "fb1vyn60",
       "file": "20191027_033637000_iOS.png",
+      "title": "Reminder form scrolled to location rule",
+      "description": "Same reminder form at a slightly different scroll position, with time wheel, arrival rule, timer toggle and Add to Siri.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -460,6 +532,8 @@
     {
       "id": "6v7th6xv",
       "file": "20191027_033654000_iOS.png",
+      "title": "Today list with streak and offer timer, dark",
+      "description": "Today view with one completed and one open habit grouped by time of day, and a floating gift countdown above the bottom bar.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -474,6 +548,8 @@
     {
       "id": "bheav7t0",
       "file": "20191027_033700000_iOS.png",
+      "title": "Subscription upgrade with three plan columns",
+      "description": "Upgrade paywall comparing 12, 6 and 1 month cards with savings labels and per-month prices, plus restore purchases.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -487,6 +563,8 @@
     {
       "id": "cdh76gd8",
       "file": "20191027_033705000_iOS.png",
+      "title": "Settings or cancel action sheet on Today",
+      "description": "Action sheet with Settings and Cancel over the dimmed daily habit list.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -501,6 +579,8 @@
     {
       "id": "07fk7a69",
       "file": "20191027_033708000_iOS.png",
+      "title": "Settings header with developer social links",
+      "description": "Purple settings sheet crediting the developer with social icons and version, followed by account rows for upgrade and sync.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -515,6 +595,8 @@
     {
       "id": "2f8jqerb",
       "file": "20191027_033713000_iOS.png",
+      "title": "Settings experience toggles, dark",
+      "description": "Settings sheet section with tutorial, app icon, motivation, sounds and haptics toggles, reminders and appearance.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -527,6 +609,8 @@
     {
       "id": "aah2ks28",
       "file": "20191027_033717000_iOS.png",
+      "title": "Settings about links with system theme on",
+      "description": "Dark settings with the system default appearance toggle on and about rows for rating, sharing, feedback and legal.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -539,6 +623,8 @@
     {
       "id": "51efsrqy",
       "file": "20191027_033724000_iOS.png",
+      "title": "Appearance toggles for system and dark theme",
+      "description": "Light settings sheet with system default and dark toggles both off above the about links.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -552,6 +638,8 @@
     {
       "id": "c86ghwcg",
       "file": "20191027_033731000_iOS.png",
+      "title": "Today list with streak and offer timer, light",
+      "description": "Light Today view with a completed habit faded, an open run habit, weekday circles and a floating gift countdown.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -566,6 +654,8 @@
     {
       "id": "998k8ek4",
       "file": "20191027_033737000_iOS.png",
+      "title": "Habit calendar and mood check, light",
+      "description": "Light habit sheet for a run with month calendar, completion legend and bad, okay and great mood choices.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -580,6 +670,8 @@
     {
       "id": "qe8v11p6",
       "file": "20191027_033745000_iOS.png",
+      "title": "Explore habit categories with search, light",
+      "description": "Light explore sheet with search, suggestion chips, create habit card and photo category cards.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -594,6 +686,8 @@
     {
       "id": "dgbfkg4s",
       "file": "20191027_033757000_iOS.png",
+      "title": "Stats totals with one habit completed",
+      "description": "Light stats list under a locked demo chart, with totals and per-day averages, a feedback link and gift countdown.",
       "tags": [
         "Dashboard",
         "Card",
@@ -608,6 +702,8 @@
     {
       "id": "49qspmg4",
       "file": "20191027_033800000_iOS.png",
+      "title": "Stats calendar with perfect day streaks, light",
+      "description": "Light Stats tab with month calendar highlighting today, legend, streak rows and a floating countdown.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -622,6 +718,8 @@
     {
       "id": "fz6vz3cz",
       "file": "20191027_033808000_iOS.png",
+      "title": "Award badges in progress, light",
+      "description": "Light two-column badge grid with progress rings for mood, notes, habit tracking and multi-day use, and a countdown chip.",
       "tags": [
         "Achievements & Awards",
         "Card",

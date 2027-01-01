@@ -14,6 +14,8 @@
     {
       "id": "dc6cdzaq",
       "file": "IMG_0347.png",
+      "title": "White splash screen with wordmark",
+      "description": "Launch screen with a centered grey outlined app wordmark on white.",
       "tags": [
         "Home",
         "Logo",
@@ -25,6 +27,8 @@
     {
       "id": "fqbgtfra",
       "file": "IMG_0348.png",
+      "title": "Animated bot greeting mid-transition",
+      "description": "Dark onboarding frame with faded tilted greeting words fading in above a peeking robot outline, Login at top.",
       "tags": [
         "Loading",
         "Text Field",
@@ -37,6 +41,8 @@
     {
       "id": "zms0tbcg",
       "file": "IMG_0349.png",
+      "title": "News bot introduces itself",
+      "description": "Dark onboarding screen with a large first-person greeting above a line-drawn robot peeking up.",
       "tags": [
         "Home",
         "Text Field",
@@ -48,6 +54,8 @@
     {
       "id": "vk4n3rgs",
       "file": "IMG_0350.png",
+      "title": "Personal newspaper setup start screen",
+      "description": "Dark onboarding with a heading offering to set up a personal newspaper, a teal start button and terms line.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -58,6 +66,8 @@
     {
       "id": "yamdqqhd",
       "file": "IMG_0351.png",
+      "title": "Source choice prompt, illustration loading",
+      "description": "Question on which sources to read, with the bot and an emerging panel, Choose Your Sources button and automatic selection link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -69,6 +79,8 @@
     {
       "id": "rm0844c2",
       "file": "IMG_0352.png",
+      "title": "Source choice prompt with logo grid",
+      "description": "The sources question with the bot holding up a grid of publisher logos, a lightbulb, and the two choice actions.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -82,6 +94,8 @@
     {
       "id": "2hw5xvxc",
       "file": "IMG_0353.png",
+      "title": "Preferred sources picker with logo tiles",
+      "description": "Sources screen with filter and search controls, Free and Premium toggle and a two-column grid of publisher logos.",
       "tags": [
         "Browse & Discover",
         "Button",
@@ -94,6 +108,8 @@
     {
       "id": "vxref3pw",
       "file": "IMG_0354.png",
+      "title": "Source language filter sheet, none selected",
+      "description": "Bottom sheet with Language and Country tabs and a list of language switches all off.",
       "tags": [
         "Filter & Sort",
         "Button",
@@ -107,6 +123,8 @@
     {
       "id": "12bjy0am",
       "file": "IMG_0355.png",
+      "title": "Source language filter with English on",
+      "description": "The language filter sheet with one switch turned on and a dot badge on the filter button.",
       "tags": [
         "Filter & Sort",
         "Button",
@@ -120,6 +138,8 @@
     {
       "id": "y1jxa2cs",
       "file": "IMG_0356.png",
+      "title": "Source country filter sheet",
+      "description": "Filter sheet on the Country tab listing countries with switches, all off.",
       "tags": [
         "Filter & Sort",
         "Button",
@@ -133,6 +153,8 @@
     {
       "id": "gshdmfbj",
       "file": "IMG_0357.png",
+      "title": "Filtered sources grid with active badge",
+      "description": "Publisher logo grid after filtering, with a badge on Filter and Free selected.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -147,6 +169,8 @@
     {
       "id": "7k4809wt",
       "file": "IMG_0358.png",
+      "title": "Selected sources with done button",
+      "description": "Logo grid with several publishers dimmed and check-marked, and a full-width teal Done button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -161,6 +185,8 @@
     {
       "id": "e6xkk2e7",
       "file": "IMG_0359.png",
+      "title": "Trending headlines while personal news loads",
+      "description": "Dark home with topic tabs, a horizontal carousel of headline bundle cards and a spinner under Your Personal News.",
       "tags": [
         "News Feed",
         "Card",
@@ -175,6 +201,8 @@
     {
       "id": "b4n1s82s",
       "file": "IMG_0360.png",
+      "title": "Home feed with trending and personal news",
+      "description": "Dark home showing the trending bundle carousel above the first loaded personal news cards.",
       "tags": [
         "News Feed",
         "Card",
@@ -189,6 +217,8 @@
     {
       "id": "5q6gxmme",
       "file": "IMG_0361.png",
+      "title": "Story bundle cards with pagination dashes",
+      "description": "Large news cards with source logo, share and bookmark, progress dashes and a Read All Articles button.",
       "tags": [
         "News Feed",
         "Card",
@@ -203,6 +233,8 @@
     {
       "id": "arzqbccv",
       "file": "IMG_0362.png",
+      "title": "Story bundle card with photo collage",
+      "description": "Personal news card with a split photo headline, source and time, pagination dashes and read-all button.",
       "tags": [
         "News Feed",
         "Card",
@@ -217,6 +249,8 @@
     {
       "id": "nn713exs",
       "file": "IMG_0363.png",
+      "title": "Bundled coverage page with share header",
+      "description": "From other sources view with a blurred photo header, headline and Share This Bundle, then the first article with topic chips.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -231,6 +265,8 @@
     {
       "id": "s1ea6z46",
       "file": "IMG_0364.png",
+      "title": "Other sources article list with chips",
+      "description": "Bundle list of articles from different publishers, each with photo, share, bookmark and person, place and topic chips.",
       "tags": [
         "News Feed",
         "Card",
@@ -245,6 +281,8 @@
     {
       "id": "rhsf8v99",
       "file": "IMG_0365.png",
+      "title": "Feed article with dislike and tags",
+      "description": "Home feed item with thumbs-down, share and bookmark, a game artwork and rows of tag chips.",
       "tags": [
         "News Feed",
         "Card",
@@ -259,6 +297,8 @@
     {
       "id": "k2ymjf14",
       "file": "IMG_0366.png",
+      "title": "Topic tag page with follow button",
+      "description": "Page for one company tag listing related articles with chips and a Follow link in the header.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -273,6 +313,8 @@
     {
       "id": "w74ga6rv",
       "file": "IMG_0367.png",
+      "title": "Create custom channel form",
+      "description": "Form with keyword search, a selected tag, channel name, Pro source option and a teal Save And Go To Channel button.",
       "tags": [
         "Account Setup",
         "Search Bar",
@@ -286,6 +328,8 @@
     {
       "id": "449x2rsr",
       "file": "IMG_0368.png",
+      "title": "Naming a channel with keyboard open",
+      "description": "Create channel form while typing the channel name, dark keyboard covering the lower half.",
       "tags": [
         "Account Setup",
         "Search Bar",
@@ -299,6 +343,8 @@
     {
       "id": "2nmewqv0",
       "file": "IMG_0369.png",
+      "title": "Channel keyword search with tag suggestions",
+      "description": "Typed keyword with suggested tag chips and an add custom search chip, save button above the keyboard.",
       "tags": [
         "Add & Create",
         "Button",
@@ -312,6 +358,8 @@
     {
       "id": "y0qnj2ds",
       "file": "IMG_0370.png",
+      "title": "Channel form with two tags added",
+      "description": "Create channel form holding two removable tags, the newest highlighted orange, with name filled in.",
       "tags": [
         "Account Setup",
         "Button",
@@ -325,6 +373,8 @@
     {
       "id": "58xt8pey",
       "file": "IMG_0371.png",
+      "title": "Custom channel page with banner header",
+      "description": "New channel view with a blurred banner, title and description, followed by the first article and its chips.",
       "tags": [
         "News Feed",
         "Card",
@@ -339,6 +389,8 @@
     {
       "id": "0k7cbx1t",
       "file": "IMG_0372.png",
+      "title": "Custom channel feed of bundled stories",
+      "description": "Scrolled channel feed with tag chips, a console photo article marked read all, and a saved bookmark icon.",
       "tags": [
         "News Feed",
         "Card",
@@ -353,6 +405,8 @@
     {
       "id": "n5e7jdv6",
       "file": "IMG_0373.png",
+      "title": "Bookmarks list grouped by date",
+      "description": "Saved articles under a date heading with photos, chips and trash icons for removal.",
       "tags": [
         "News Feed",
         "Card",
@@ -367,6 +421,8 @@
     {
       "id": "eh2g1623",
       "file": "IMG_0374.png",
+      "title": "In-app browser showing source article",
+      "description": "Embedded web view of a publisher article with Close, address bar, headline, listen button and navigation toolbar.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -381,6 +437,8 @@
     {
       "id": "tjkp3n9q",
       "file": "IMG_0375.png",
+      "title": "News search with trending topic chips",
+      "description": "Search tab with a single search field and a wrapped cloud of trending topic pills.",
       "tags": [
         "Search",
         "Search Bar",
@@ -395,6 +453,8 @@
     {
       "id": "zbqce8rh",
       "file": "IMG_0376.png",
+      "title": "Menu with complete profile banner",
+      "description": "Menu tab with a teal profile banner above rows for kiosk, history, settings and log in.",
       "tags": [
         "Home",
         "Button",
@@ -409,6 +469,8 @@
     {
       "id": "3han0a92",
       "file": "IMG_0377.png",
+      "title": "Reading history grouped by date",
+      "description": "History page under a date heading with one article card, bookmark filled, photo and topic chips.",
       "tags": [
         "News Feed",
         "Card",
@@ -423,6 +485,8 @@
     {
       "id": "8xj9twfy",
       "file": "IMG_0378.png",
+      "title": "Settings with dark mode toggle on",
+      "description": "Dark settings list with account rows for editing and deleting, notification management and the Dark Mode switch enabled.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -434,6 +498,8 @@
     {
       "id": "7k2wx7cy",
       "file": "IMG_0379.png",
+      "title": "News home feed in light mode",
+      "description": "White home with topic tabs, trending headline cards with read-all buttons and the first personal news card.",
       "tags": [
         "News Feed",
         "Card",
@@ -448,6 +514,8 @@
     {
       "id": "tnjr5kmr",
       "file": "IMG_0380.png",
+      "title": "Light feed with topic tabs scrolled",
+      "description": "Light article list under lifestyle, politics and digital tabs, with dislike, share and save icons and tag chips.",
       "tags": [
         "News Feed",
         "Card",
@@ -462,6 +530,8 @@
     {
       "id": "ykjt4nrf",
       "file": "IMG_0381.png",
+      "title": "Complete profile with email signup",
+      "description": "Create account screen with one teal Sign up with Email button and a login link.",
       "tags": [
         "Signup",
         "Button",
@@ -473,6 +543,8 @@
     {
       "id": "h586844c",
       "file": "IMG_0382.png",
+      "title": "Notification settings with single toggle",
+      "description": "Manage notifications page with one trending badge switch on and a note that more features are coming.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -484,6 +556,8 @@
     {
       "id": "ga0a2s8y",
       "file": "IMG_0383.png",
+      "title": "Edit profile with wheel pickers",
+      "description": "Profile form with picture placeholder, name fields and inline wheels for country and language, Save in header.",
       "tags": [
         "Account Setup",
         "Button",

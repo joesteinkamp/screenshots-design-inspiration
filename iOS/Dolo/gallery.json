@@ -14,6 +14,8 @@
     {
       "id": "tcfx4tnd",
       "file": "20180511_232627000_iOS.png",
+      "title": "Nearby posts onboarding illustration",
+      "description": "First of four intro pages with a drawing of a rollerskating creature in a street, headline, dots and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -26,6 +28,8 @@
     {
       "id": "6tjrvvyc",
       "file": "20180511_232632000_iOS.png",
+      "title": "Onboarding about posting to anyone nearby",
+      "description": "Second intro page with a stadium and blimp illustration, headline and footnote, Prev and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -37,6 +41,8 @@
     {
       "id": "eywxmgj8",
       "file": "20180511_232637000_iOS.png",
+      "title": "Onboarding about choosing a mask",
+      "description": "Third intro page with masked people at a bus stop illustration and a playful note.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -48,6 +54,8 @@
     {
       "id": "f26wt16e",
       "file": "20180511_232645000_iOS.png",
+      "title": "Final onboarding page with terms links",
+      "description": "Party illustration, headline, terms and privacy links, page dots, Prev and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -59,6 +67,8 @@
     {
       "id": "nvxej400",
       "file": "20180511_232650000_iOS.png",
+      "title": "Enable location card on nearby feed",
+      "description": "Card with a pin and Enable Location button over a dimmed nearby screen.",
       "tags": [
         "Feature Info",
         "Icon",
@@ -70,6 +80,8 @@
     {
       "id": "bhqvr1xx",
       "file": "20180511_232653000_iOS.png",
+      "title": "Location alert for nearby conversations",
+      "description": "System location dialog over a dimmed nearby screen with a patterned background.",
       "tags": [
         "Permission",
         "Dialog",
@@ -81,6 +93,8 @@
     {
       "id": "rdy9xnmt",
       "file": "20180511_232714000_iOS.png",
+      "title": "Nearby feed with places and profile prompt",
+      "description": "Create profile prompt, collapsible nearby places list, then local posts with distance tags and bottom tabs.",
       "tags": [
         "Signup",
         "Button",
@@ -94,6 +108,8 @@
     {
       "id": "2kqgwz2d",
       "file": "20180511_233011000_iOS.png",
+      "title": "Nearby feed with updated place suggestions",
+      "description": "Same feed layout later in the session, with a different first venue in the nearby places card.",
       "tags": [
         "Home",
         "Button",
@@ -107,6 +123,8 @@
     {
       "id": "pcrjc12q",
       "file": "20180511_233016000_iOS.png",
+      "title": "Place page with map and check in",
+      "description": "Gradient header with follow button, map with pin, who's here check-in card and posts from the place.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -120,6 +138,8 @@
     {
       "id": "606kxgfb",
       "file": "20180511_233029000_iOS.png",
+      "title": "Following tab signed-out empty state",
+      "description": "Posts, places and people tabs over a star card explaining following, with Sign Up and Sign In.",
       "tags": [
         "Browse & Discover",
         "Button",

@@ -13,6 +13,8 @@
     {
       "id": "07sqds5v",
       "file": "IMG_8488.png",
+      "title": "Splash screen with spinner on blue",
+      "description": "Solid blue launch screen with the ladder icon, wordmark and loading spinner.",
       "tags": [
         "Loading",
         "Loading Indicator",
@@ -24,6 +26,8 @@
     {
       "id": "6hc3gcwv",
       "file": "IMG_8489.png",
+      "title": "Notification pre-permission card",
+      "description": "Dimmed onboarding behind a card with a hand-and-coffee illustration, Allow Notifications button and Not now.",
       "tags": [
         "Signup",
         "Button",
@@ -35,6 +39,8 @@
     {
       "id": "574spt8a",
       "file": "IMG_8490.png",
+      "title": "System notification alert over reading question",
+      "description": "iOS notification prompt on the dimmed onboarding question about weeks per book.",
       "tags": [
         "Permission",
         "Dialog",
@@ -46,6 +52,8 @@
     {
       "id": "9ntvm4n1",
       "file": "IMG_8491.png",
+      "title": "Provocative onboarding question on reading speed",
+      "description": "Illustration of a frustrated reader, a question with highlighted phrase, login link and Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -57,6 +65,8 @@
     {
       "id": "axcmzg8m",
       "file": "IMG_8492.png",
+      "title": "Daily reading time wheel picker",
+      "description": "Onboarding question with a vertical minute picker and Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -68,6 +78,8 @@
     {
       "id": "cnzkt58x",
       "file": "IMG_8493.png",
+      "title": "Weekly book goal slider",
+      "description": "Question with a winking character praising the goal, a large number and a slider.",
       "tags": [
         "Goal & Task",
         "Slider",
@@ -79,6 +91,8 @@
     {
       "id": "1kzajycj",
       "file": "IMG_8494.png",
+      "title": "Goal checklist with emoji, none chosen",
+      "description": "Card list of personal goals with emoji and empty circle selectors above Continue.",
       "tags": [
         "Goal & Task",
         "Radio Button",
@@ -91,6 +105,8 @@
     {
       "id": "keb1rksh",
       "file": "IMG_8495.png",
+      "title": "Goal checklist with one selected",
+      "description": "Same goal cards with the first tinted and ticked.",
       "tags": [
         "Goal & Task",
         "Checkbox",
@@ -103,6 +119,8 @@
     {
       "id": "ctaqa307",
       "file": "IMG_8496.png",
+      "title": "Value slide about 15-minute book summaries",
+      "description": "Illustration of an orange squeezed into a glass with a headline about bite-sized books and Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -114,6 +132,8 @@
     {
       "id": "w42b1qzh",
       "file": "IMG_8497.png",
+      "title": "Personalising loader with progress ring",
+      "description": "Large blue ring around a message that suitable books are being picked.",
       "tags": [
         "Loading",
         "Loading Indicator",
@@ -125,6 +145,8 @@
     {
       "id": "aq59rg19",
       "file": "IMG_8498.png",
+      "title": "Personalised plan chart of reading growth",
+      "description": "Headline about finishing more books above a line chart from now to week four, and Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -135,6 +157,8 @@
     {
       "id": "spf0mcyc",
       "file": "IMG_8499.png",
+      "title": "Login options with Google and Apple",
+      "description": "Centred logo and prompt with two social buttons, an email link and a Later chip.",
       "tags": [
         "Signup",
         "Button",
@@ -146,6 +170,8 @@
     {
       "id": "bt9smwzy",
       "file": "IMG_8500.png",
+      "title": "Sign in with Apple explainer sheet",
+      "description": "Dark system sheet listing ease, privacy and hidden email benefits with Continue.",
       "tags": [
         "Signup",
         "Button",
@@ -157,6 +183,8 @@
     {
       "id": "m03m4t7r",
       "file": "IMG_8501.png",
+      "title": "Apple account sheet, email choice unset",
+      "description": "System sheet for creating an account with name and share or hide email radios, Continue disabled.",
       "tags": [
         "Signup",
         "Button",
@@ -168,6 +196,8 @@
     {
       "id": "y3b6c7d9",
       "file": "IMG_8502.png",
+      "title": "Apple account sheet with hide email chosen",
+      "description": "The same sheet with the hide email radio ticked and Continue enabled.",
       "tags": [
         "Signup",
         "Button",
@@ -179,6 +209,8 @@
     {
       "id": "atn4d97b",
       "file": "IMG_8503.png",
+      "title": "Yearly trial paywall with location chips",
+      "description": "Illustration of a commuter, learn-anywhere headline with place tags, price terms, subscribe button and legal links.",
       "tags": [
         "Feature Info",
         "Illustration",
@@ -190,6 +222,8 @@
     {
       "id": "nhry5nej",
       "file": "IMG_8504.png",
+      "title": "Free daily read locked gift popup",
+      "description": "Yellow card over the dimmed Discover page showing a strapped book to tap and unlock.",
       "tags": [
         "Browse & Discover",
         "Illustration",
@@ -203,6 +237,8 @@
     {
       "id": "h9znm7yx",
       "file": "IMG_8505.png",
+      "title": "Unlocked daily read with listen or read",
+      "description": "Yellow popup revealing a book cover with countdown timer and split Listen and Read button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -217,6 +253,8 @@
     {
       "id": "b7erm9aa",
       "file": "IMG_8506.png",
+      "title": "App rating prompt over book summary",
+      "description": "Star rating dialog with Not Now on the dimmed summary reader.",
       "tags": [
         "Feedback",
         "Rating Control",
@@ -228,6 +266,8 @@
     {
       "id": "rxbtrb6x",
       "file": "IMG_8507.png",
+      "title": "Book summary reader first chapter",
+      "description": "Serif summary text under a title bar with contents and settings icons and floating play, audio and text toggles.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -242,6 +282,8 @@
     {
       "id": "kat8kx2y",
       "file": "IMG_8508.png",
+      "title": "Audio player for first summary chapter",
+      "description": "Large book cover, chapter count and title, scrubber, speed, skip controls and audio or text switch.",
       "tags": [
         "Bookmarks & Collections",
         "Card",
@@ -256,6 +298,8 @@
     {
       "id": "gzsxp254",
       "file": "IMG_8509.png",
+      "title": "Audio player on second chapter",
+      "description": "Same player advanced to chapter two, with the previous-track button now active.",
       "tags": [
         "Product Detail",
         "Hero Image",
@@ -269,6 +313,8 @@
     {
       "id": "gq1jdpxw",
       "file": "IMG_8510.png",
+      "title": "Summary reader while audio plays",
+      "description": "Chapter two text with a floating pause button and audio and text toggles over it.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -283,6 +329,8 @@
     {
       "id": "64s094nb",
       "file": "IMG_8511.png",
+      "title": "Summary insight callout and chapter pager",
+      "description": "Reader with a lightning-marked highlighted insight, share and save icons and previous or next chapter controls.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -293,6 +341,8 @@
     {
       "id": "7krsd63f",
       "file": "IMG_8512.png",
+      "title": "Summary chapter three with key insight",
+      "description": "Immersive reading view with heading, body text and a marked takeaway, toolbar hidden.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -303,6 +353,8 @@
     {
       "id": "291q972q",
       "file": "IMG_8513.png",
+      "title": "Reader display settings sheet, light",
+      "description": "Bottom sheet with two theme swatches and text size steppers over the dimmed text.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -313,6 +365,8 @@
     {
       "id": "1cdvrzz4",
       "file": "IMG_8514.png",
+      "title": "Reader display settings sheet, dark",
+      "description": "The same sheet with the dark swatch selected and the page text shown on charcoal.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -323,6 +377,8 @@
     {
       "id": "6cpbf50x",
       "file": "IMG_8515.png",
+      "title": "Chapter list sheet with current highlighted",
+      "description": "Numbered chapter list under Chapters and Insights tabs, the third row filled blue.",
       "tags": [
         "Class & Lesson Detail",
         "Text Field",
@@ -333,6 +389,8 @@
     {
       "id": "t3yt9nya",
       "file": "IMG_8516.png",
+      "title": "Key insights list sheet",
+      "description": "Insights tab listing takeaways with chapter labels, share and save icons.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -344,6 +402,8 @@
     {
       "id": "gvtx72mq",
       "file": "IMG_8517.png",
+      "title": "Text selection menu in summary reader",
+      "description": "Highlighted passage with handles and a popup offering Highlight, Look Up and Share.",
       "tags": [
         "Article Detail",
         "Text Field",

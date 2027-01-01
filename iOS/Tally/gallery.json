@@ -14,6 +14,8 @@
     {
       "id": "nrnsn7rk",
       "file": "20180602_172408000_iOS.png",
+      "title": "Habit tracker intro with mountain illustration",
+      "description": "First onboarding slide with a large product wordmark, tagline, a cartoon person planting a flag on a peak and a swipe hint.",
       "tags": [
         "Feature Info",
         "Avatar",
@@ -27,6 +29,8 @@
     {
       "id": "xr02tgda",
       "file": "20180602_172410000_iOS.png",
+      "title": "Onboarding slide about building good habits",
+      "description": "Tour slide with a colored headline and a phone illustration holding a two-by-two grid of colorful tally tiles for positive habits.",
       "tags": [
         "Home",
         "Card",
@@ -40,6 +44,8 @@
     {
       "id": "b29rqcj8",
       "file": "20180602_172413000_iOS.png",
+      "title": "Onboarding slide about breaking bad habits",
+      "description": "Tour slide with a red headline and a phone illustration of four colored counter tiles tracking habits to cut down.",
       "tags": [
         "Feature Info",
         "Card",
@@ -51,6 +57,8 @@
     {
       "id": "y1g2aq3x",
       "file": "20180602_172418000_iOS.png",
+      "title": "Interactive tutorial: tap the count to log",
+      "description": "Practice step with a single orange counter tile for books read and a prompt to tap the number to try logging.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -61,6 +69,8 @@
     {
       "id": "8qaeecjv",
       "file": "20180602_172420000_iOS.png",
+      "title": "Tap-to-log tutorial after count increments",
+      "description": "The same practice step after tapping: the orange tile's count is one higher and its timestamp reads zero minutes ago.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -71,6 +81,8 @@
     {
       "id": "8me0vwks",
       "file": "20180602_172426000_iOS.png",
+      "title": "Interactive tutorial: tap the name for stats",
+      "description": "Practice step with a blue cigarettes counter tile and a prompt to tap its name to see statistics.",
       "tags": [
         "Home",
         "Text Field",
@@ -82,6 +94,8 @@
     {
       "id": "pq6r249s",
       "file": "20180602_172430000_iOS.png",
+      "title": "Tutorial showing weekly bar chart stats",
+      "description": "Practice step revealing a weekly bar chart with daily bars against gray tracks and a week total, in place of the counter tile.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -93,6 +107,8 @@
     {
       "id": "n91m6t4m",
       "file": "20180602_172434000_iOS.png",
+      "title": "Create your first tally call to action",
+      "description": "Final onboarding screen with a large plus button and a cartoon weightlifter illustration under a Ready heading.",
       "tags": [
         "News Feed",
         "Avatar",
@@ -105,6 +121,8 @@
     {
       "id": "fa6htdg3",
       "file": "20180602_172439000_iOS.png",
+      "title": "New counter creation form with color swatches",
+      "description": "Form with Cancel and Save, a name field with ideas button, segmented reset period, group dropdown, start value, target toggle and color dots.",
       "tags": [
         "Signup",
         "Button",

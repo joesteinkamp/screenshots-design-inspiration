@@ -14,6 +14,8 @@
     {
       "id": "k22zpb06",
       "file": "IMG_8477.png",
+      "title": "Onboarding tour: read news from favorite sources",
+      "description": "First tour slide with Skip, a Swipe to continue heading, a phone mockup showing a grid of news source logos, a caption and page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -27,6 +29,8 @@
     {
       "id": "qk3gxhm7",
       "file": "IMG_8478.png",
+      "title": "Onboarding tip: tap and hold to pick sources",
+      "description": "Tour slide with a phone mockup of the source grid with green checkmarks, a tap-and-hold gesture icon, caption and page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -41,6 +45,8 @@
     {
       "id": "csgep0y8",
       "file": "IMG_8479.png",
+      "title": "Onboarding tip: instant article summaries",
+      "description": "Tour slide showing a phone mockup of an article summary with a car photo and Read Full Article button, above a caption about summaries.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -53,6 +59,8 @@
     {
       "id": "xcxsvds0",
       "file": "IMG_8480.png",
+      "title": "Onboarding tip: swipe to save an article",
+      "description": "Tour slide with a phone mockup of the news list where a swiped row reveals Save Article, plus a swipe gesture icon and caption.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -64,6 +72,8 @@
     {
       "id": "2d6xb90y",
       "file": "IMG_8481.png",
+      "title": "Onboarding tip: night mode in settings",
+      "description": "Tour slide with a phone mockup of the feed split between dark and light themes, a moon icon and a caption pointing to Settings.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -75,6 +85,8 @@
     {
       "id": "e641zyp2",
       "file": "IMG_8482.png",
+      "title": "Onboarding tip: saved articles tab",
+      "description": "Tour slide with a phone mockup of the Saved list of articles and thumbnails, a paperclip icon and caption, with Skip and page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Card",
@@ -87,6 +99,8 @@
     {
       "id": "6zw2efs2",
       "file": "IMG_8483.png",
+      "title": "Onboarding tip: tap a source for its articles",
+      "description": "Tour slide with a phone mockup sliding from the source grid to that source's article list, a tap icon and caption.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -101,6 +115,8 @@
     {
       "id": "fnx0xjzw",
       "file": "IMG_8484.png",
+      "title": "Welcome screen with single Go button",
+      "description": "White final tour page with a centered welcome heading naming the app, one large green Go button and page dots at the last position.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -111,6 +127,8 @@
     {
       "id": "7mn4zkmj",
       "file": "IMG_8485.png",
+      "title": "Pick sources with instruction alert",
+      "description": "Dimmed grid of news source logos behind a popup with a yellow warning icon asking to pick at least one source, with a Done button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -122,6 +140,8 @@
     {
       "id": "fja9cb1e",
       "file": "IMG_8486.png",
+      "title": "News source picker grid, none selected",
+      "description": "Pick Sources screen with a green header, Done link and a three-column grid of publication logos with names, none checked.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -134,6 +154,8 @@
     {
       "id": "rds3bvde",
       "file": "IMG_8487.png",
+      "title": "News source picker with one source checked",
+      "description": "Three-column grid of publication logos under a Pick Sources header, with a green checkmark badge on one tile and Done in the corner.",
       "tags": [
         "Browse & Discover",
         "Card",

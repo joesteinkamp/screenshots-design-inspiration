@@ -13,6 +13,8 @@
     {
       "id": "eyswa3rb",
       "file": "IMG_7382.png",
+      "title": "Insurance splash with pink liquid animation",
+      "description": "Launch screen with a pink wave and droplets pouring down over a faint script wordmark.",
       "tags": [
         "Loading",
         "Logo",
@@ -24,6 +26,8 @@
     {
       "id": "jwy39tp5",
       "file": "IMG_7383.png",
+      "title": "Insurance intro over line-art city skyline",
+      "description": "First of four onboarding slides introducing bot-powered renters and homeowners cover, with skyline illustration and swipe hint.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -36,6 +40,8 @@
     {
       "id": "h5nte3vs",
       "file": "IMG_7384.png",
+      "title": "Pricing pitch onboarding slide",
+      "description": "Second slide on no brokers and low monthly prices, continuing the skyline, with a Sign In link and page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -47,6 +53,8 @@
     {
       "id": "60ap4ghx",
       "file": "IMG_7385.png",
+      "title": "Instant claims onboarding slide",
+      "description": "Third slide about starting in seconds and filing claims in minutes, over a bridge and buildings illustration.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -58,6 +66,8 @@
     {
       "id": "6fsp7vfm",
       "file": "IMG_7386.png",
+      "title": "Final intro slide with price check button",
+      "description": "Last slide with a filled prices button and outlined Sign In above the skyline with a statue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -70,6 +80,8 @@
     {
       "id": "zd1ynkm2",
       "file": "IMG_7387.png",
+      "title": "Sign-up method choice in modal",
+      "description": "Card over a blurred backdrop offering Facebook sign-up or an email address link, with a Login link below.",
       "tags": [
         "Signup",
         "Button",
@@ -81,6 +93,8 @@
     {
       "id": "mwj09cf9",
       "file": "IMG_7388.png",
+      "title": "Empty sign-up form card",
+      "description": "Modal form with name, email and password fields, terms checkbox unchecked and a disabled Sign Up bar.",
       "tags": [
         "Signup",
         "Button",
@@ -94,6 +108,8 @@
     {
       "id": "by0502kk",
       "file": "IMG_7389.png",
+      "title": "Filled sign-up form with terms accepted",
+      "description": "Sign-up card with names and email entered, password field focused, terms ticked and an active pink button.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -107,6 +123,8 @@
     {
       "id": "e6re2wx4",
       "file": "IMG_7390.png",
+      "title": "Password reset email sent confirmation",
+      "description": "Card with an envelope check icon telling the user to open the reset link, with a Login bar and sign up link.",
       "tags": [
         "Verification",
         "Icon",
@@ -118,6 +136,8 @@
     {
       "id": "xtf3bc5k",
       "file": "IMG_7391.png",
+      "title": "Forgot password form with keyboard",
+      "description": "Reset card with explanation, a prefilled email field and Send bar, above an email keyboard.",
       "tags": [
         "Signup",
         "Button",
@@ -130,6 +150,8 @@
     {
       "id": "226zf8v9",
       "file": "IMG_7392.png",
+      "title": "Insurance chatbot greeting asks home address",
+      "description": "Chat onboarding with an assistant avatar and star rating, welcome bubbles, a map address card and Rent or Own buttons.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -142,6 +164,8 @@
     {
       "id": "7h4ac24x",
       "file": "IMG_7393.png",
+      "title": "Chat quote asking rent or own",
+      "description": "Insurance chat with map card and typed address reply, then the question of renting or owning with two bottom buttons.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -155,6 +179,8 @@
     {
       "id": "ph7beq4a",
       "file": "IMG_7394.png",
+      "title": "Chat quote reason choices as list",
+      "description": "Chat asking whether the user is closing on a new home or switching insurers, answered with three stacked option rows.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -166,6 +192,8 @@
     {
       "id": "by47q5k8",
       "file": "IMG_7395.png",
+      "title": "Property type choice in quote chat",
+      "description": "Chat question about property type with condo, co-op and house buttons across the bottom.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -177,6 +205,8 @@
     {
       "id": "tn9qr763",
       "file": "IMG_7397.png",
+      "title": "Home size question with text input",
+      "description": "Quote chat showing earlier answers and asking square footage, with a Type here field and send arrow.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -188,6 +218,8 @@
     {
       "id": "qrhjsfmm",
       "file": "IMG_7398.png",
+      "title": "Home size entry with number pad",
+      "description": "Same size question with the input field focused and a numeric keypad open.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -200,6 +232,8 @@
     {
       "id": "45vfwdpa",
       "file": "IMG_7399.png",
+      "title": "Safety features checklist inside chat",
+      "description": "Chat prompt with unchecked fire alarm, burglar alarm and doorman boxes and a Next button.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -212,6 +246,8 @@
     {
       "id": "hv5n5sv2",
       "file": "IMG_7400.png",
+      "title": "Safety features selected in chat checklist",
+      "description": "The chat checklist with fire alarm and doorman ticked in pink, burglar alarm unticked, and Next.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -224,6 +260,8 @@
     {
       "id": "28g377t9",
       "file": "IMG_7401.png",
+      "title": "Birthday date wheel in quote chat",
+      "description": "Chat nearing the end asks for a birth date with a month, day and year wheel and a Choose button.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -236,6 +274,8 @@
     {
       "id": "eay9c1wt",
       "file": "IMG_7402.png",
+      "title": "Final chat questions and terms agreement",
+      "description": "Chat about mortgage and prior claims with a warning on accuracy, a terms of service card, agreement reply and typing dots.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -247,6 +287,8 @@
     {
       "id": "zj37y5qc",
       "file": "IMG_7403.png",
+      "title": "Analyzing data progress inside chat",
+      "description": "Chat crunching numbers with a progress bar connecting to databases and star ratings appearing for building factors.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -260,6 +302,8 @@
     {
       "id": "btx5e7ya",
       "file": "IMG_7404.png",
+      "title": "Analysis complete with building star ratings",
+      "description": "Finished analysis listing four risk factors as star ratings, followed by a button to see the price.",
       "tags": [
         "Chat Detail",
         "Avatar",
@@ -271,6 +315,8 @@
     {
       "id": "8vqtcpcm",
       "file": "IMG_7405.png",
+      "title": "Insurance quote with monthly price circle",
+      "description": "Quote overview with tabs, large monthly price in a pink circle, start date, deductible, coverage icons and payment buttons.",
       "tags": [
         "Product Detail",
         "Button",

@@ -14,6 +14,8 @@
     {
       "id": "x8zrm2wr",
       "file": "20190609_035334000_iOS.png",
+      "title": "Poll scheduler login with social options",
+      "description": "Blue patterned welcome with logo, Facebook, Google and email buttons and legal links.",
       "tags": [
         "Signup",
         "Button",
@@ -26,6 +28,8 @@
     {
       "id": "njg62wnh",
       "file": "20190609_035338000_iOS.png",
+      "title": "Google sign-in consent alert on login",
+      "description": "Dimmed welcome screen with a system prompt to use google.com to sign in.",
       "tags": [
         "Signup",
         "Button",
@@ -38,6 +42,8 @@
     {
       "id": "4k660xy4",
       "file": "20190609_035349000_iOS.png",
+      "title": "Logging in spinner on welcome screen",
+      "description": "Black loading box with spinner over the login buttons.",
       "tags": [
         "Login",
         "Button",
@@ -50,6 +56,8 @@
     {
       "id": "mxke0jpn",
       "file": "20190609_035354000_iOS.png",
+      "title": "Empty polls home with get started tip",
+      "description": "Greeting, skeleton poll cards, View Example link and a coral tooltip pointing to the round add button.",
       "tags": [
         "Home",
         "Card",
@@ -62,6 +70,8 @@
     {
       "id": "8t1kbvet",
       "file": "20190609_035416000_iOS.png",
+      "title": "Blank new poll form",
+      "description": "Title, Select Dates, optional location and note, and settings rows, with Create disabled.",
       "tags": [
         "News Feed",
         "Text Field",
@@ -74,6 +84,8 @@
     {
       "id": "n56htatz",
       "file": "20190609_035432000_iOS.png",
+      "title": "Date selection with connect calendar card",
+      "description": "Scrolling month grid with a bottom card inviting calendar connection for availability.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -87,6 +99,8 @@
     {
       "id": "bv4qx5c0",
       "file": "20190609_035437000_iOS.png",
+      "title": "Calendar access alert over date picker",
+      "description": "Dimmed month grid with the system request to access the calendar.",
       "tags": [
         "Permission",
         "Dialog",
@@ -98,6 +112,8 @@
     {
       "id": "jgarkjzj",
       "file": "20190609_035449000_iOS.png",
+      "title": "Date picker showing calendar event dots",
+      "description": "Month grid with coloured event dots and a bottom agenda for the first two days.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -112,6 +128,8 @@
     {
       "id": "vrk8cfhm",
       "file": "20190609_035522000_iOS.png",
+      "title": "One date selected with add time",
+      "description": "A single day circled with drag handles, an Add Time row and the day's events below.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -126,6 +144,8 @@
     {
       "id": "n2xfyg0g",
       "file": "20190609_035529000_iOS.png",
+      "title": "Dragged date range spanning two weeks",
+      "description": "Blue band selecting consecutive days with handles, counted as one date, above the agenda.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -138,6 +158,8 @@
     {
       "id": "fmqxt224",
       "file": "20190609_035539000_iOS.png",
+      "title": "Two long date ranges across months",
+      "description": "Calendar with extended blue selection bands in two months and events for the last day.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -152,6 +174,8 @@
     {
       "id": "s0b2rm3m",
       "file": "20190609_035550000_iOS.png",
+      "title": "Four selected dates with agenda",
+      "description": "A range plus separate single days highlighted, header counting four dates, event list below.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -165,6 +189,8 @@
     {
       "id": "fwd4dkza",
       "file": "20190609_035608000_iOS.png",
+      "title": "New poll with date option cards",
+      "description": "Form with title filled, a horizontal row of chosen date cards, optional fields and active Create.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -178,6 +204,8 @@
     {
       "id": "fhaz0wr0",
       "file": "20190609_035619000_iOS.png",
+      "title": "Poll location search with preset options",
+      "description": "Search field over nearby places, to be defined, conference call, phone, Skype and online rows, keyboard open.",
       "tags": [
         "Search",
         "Search Bar",
@@ -190,6 +218,8 @@
     {
       "id": "0s69t29d",
       "file": "20190609_035631000_iOS.png",
+      "title": "Poll voting settings toggles",
+      "description": "Four switches for if-need-be votes, hidden poll, one vote each and vote limits, with explanations.",
       "tags": [
         "Settings & Preferences",
         "Checkbox",
@@ -201,6 +231,8 @@
     {
       "id": "5e1epwnh",
       "file": "20190609_035640000_iOS.png",
+      "title": "Poll created congratulations popup",
+      "description": "Dimmed poll page with a sunglasses emoji card prompting the creator to invite guests.",
       "tags": [
         "Confirmation",
         "Toast",
@@ -212,6 +244,8 @@
     {
       "id": "9f53r9vs",
       "file": "20190609_035644000_iOS.png",
+      "title": "Invite participants share sheet",
+      "description": "Bottom sheet with round buttons for messaging apps, email, copy link and more over the poll.",
       "tags": [
         "Invite Teammates",
         "Button",
@@ -224,6 +258,8 @@
     {
       "id": "rafk6r2z",
       "file": "20190609_035652000_iOS.png",
+      "title": "Prefilled text message poll invite",
+      "description": "New message composer with invitation text and voting link, above a dark keyboard.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -236,6 +272,8 @@
     {
       "id": "d4kbdp0y",
       "file": "20190609_035703000_iOS.png",
+      "title": "Notification opt-in popup for poll",
+      "description": "Bell card over the poll offering Allow Notifications or Maybe Later.",
       "tags": [
         "Permission",
         "Button",
@@ -247,6 +285,8 @@
     {
       "id": "dcd5c0wg",
       "file": "20190609_035733000_iOS.png",
+      "title": "Poll option expanded to day timeline",
+      "description": "Hour-by-hour view with a proposed all-day bar above existing events, and the voter row at the bottom.",
       "tags": [
         "Calendar",
         "Accordion",
@@ -260,6 +300,8 @@
     {
       "id": "axwx5aad",
       "file": "20190609_035736000_iOS.png",
+      "title": "Poll option list with availability marked",
+      "description": "Dated options with vote counts, one ticked and starred, Revert changes and a green bar with Done.",
       "tags": [
         "Calendar",
         "Button",
@@ -273,6 +315,8 @@
     {
       "id": "kdk8y113",
       "file": "20190609_035747000_iOS.png",
+      "title": "Edit availability grid with one tick",
+      "description": "Table of date columns and the voter's row with one option ticked, Cancel and Save.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -286,6 +330,8 @@
     {
       "id": "gasrdcqf",
       "file": "20190609_035751000_iOS.png",
+      "title": "Availability grid with two ticks",
+      "description": "Same voting grid scrolled right with two consecutive options ticked.",
       "tags": [
         "Calendar",
         "Date Picker",
@@ -298,6 +344,8 @@
     {
       "id": "qy82hajn",
       "file": "20190609_035804000_iOS.png",
+      "title": "Participation updated banner on poll grid",
+      "description": "Green confirmation strip over the voting grid with an Add a person row and Done.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -310,6 +358,8 @@
     {
       "id": "tq9fkgwy",
       "file": "20190609_035824000_iOS.png",
+      "title": "Notification opt-in popup over comments",
+      "description": "Bell card over a poll comment thread offering Allow Notifications or Maybe Later.",
       "tags": [
         "Permission",
         "Button",
@@ -320,6 +370,8 @@
     {
       "id": "p8xm65p3",
       "file": "20190609_035837000_iOS.png",
+      "title": "Poll participant options action sheet",
+      "description": "Action sheet over the poll to disable notifications, remove yourself or cancel.",
       "tags": [
         "Action Option",
         "Button",
@@ -331,6 +383,8 @@
     {
       "id": "wn59e2qc",
       "file": "20190609_035848000_iOS.png",
+      "title": "Polls home with one active poll",
+      "description": "List with a single poll row showing latest activity and comment count, and a round add button.",
       "tags": [
         "Home",
         "Avatar",
@@ -343,6 +397,8 @@
     {
       "id": "e7dfr4em",
       "file": "20190609_035905000_iOS.png",
+      "title": "Voting grid with add a person row",
+      "description": "Editing view of date columns with one tick and a green add person row, Done in the bar.",
       "tags": [
         "Calendar",
         "Button",
@@ -356,6 +412,8 @@
     {
       "id": "xnsdbnt7",
       "file": "20190609_035909000_iOS.png",
+      "title": "Edit poll form with delete option",
+      "description": "Title, date option cards, optional location and note, settings and a red Delete Poll.",
       "tags": [
         "Edit",
         "Button",
@@ -369,6 +427,8 @@
     {
       "id": "kv2hek5w",
       "file": "20190609_035916000_iOS.png",
+      "title": "Close poll explainer bottom sheet",
+      "description": "Star illustration sheet explaining that closing stops voting and informs participants, with Continue.",
       "tags": [
         "Action Option",
         "Button",
@@ -380,6 +440,8 @@
     {
       "id": "qaqgch3a",
       "file": "20190609_035922000_iOS.png",
+      "title": "Close poll with no final option picked",
+      "description": "Sheet of date cards with empty stars and a Close Without Final Option button.",
       "tags": [
         "Action Option",
         "Button",
@@ -394,6 +456,8 @@
     {
       "id": "kb5bg58m",
       "file": "20190609_035933000_iOS.png",
+      "title": "Close poll with final option starred",
+      "description": "One date card starred in yellow and the Close Poll button turned blue.",
       "tags": [
         "Action Option",
         "Button",
@@ -408,6 +472,8 @@
     {
       "id": "089tx4vr",
       "file": "20190609_035940000_iOS.png",
+      "title": "Poll closed dialog offering calendar event",
+      "description": "Card with a dart emoji and buttons to add to calendar, share results or dismiss.",
       "tags": [
         "Confirmation",
         "Button",
@@ -419,6 +485,8 @@
     {
       "id": "g13zyv3c",
       "file": "20190609_035945000_iOS.png",
+      "title": "Share poll results sheet",
+      "description": "Preview card of the chosen date with Messages, copy link and more options buttons.",
       "tags": [
         "Home",
         "Button",
@@ -433,6 +501,8 @@
     {
       "id": "3ay06e3f",
       "file": "20190609_035950000_iOS.png",
+      "title": "Text message with poll result preview",
+      "description": "Message composer containing the result image card, final date text and link, with dark keyboard.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -447,6 +517,8 @@
     {
       "id": "2kcx4m2p",
       "file": "20190609_040013000_iOS.png",
+      "title": "Closed poll page with final date",
+      "description": "Header with title, participation row, starred date card, Add to Calendar, Share Results and delete or reopen bar.",
       "tags": [
         "Home",
         "Button",
@@ -460,6 +532,8 @@
     {
       "id": "tk1zcekk",
       "file": "20190609_040020000_iOS.png",
+      "title": "Home list showing closed poll result",
+      "description": "Poll card expanded with the picked date and an Add to Calendar link above the add button.",
       "tags": [
         "Home",
         "Button",
@@ -474,6 +548,8 @@
     {
       "id": "es8ep5wk",
       "file": "20190609_040026000_iOS.png",
+      "title": "Account menu with large initials avatar",
+      "description": "Profile header over rows for profile, password, notifications, calendars, about, help and sharing.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -486,6 +562,8 @@
     {
       "id": "ma2e8y4e",
       "file": "20190609_040032000_iOS.png",
+      "title": "Account menu scrolled to log out",
+      "description": "Same account list scrolled to reveal Clear Cache and Log Out.",
       "tags": [
         "Settings & Preferences",
         "Button",
@@ -498,6 +576,8 @@
     {
       "id": "frv0dhe2",
       "file": "20190609_040036000_iOS.png",
+      "title": "Notification toggles with mobile off",
+      "description": "Email switch on and mobile switch off, with text explaining poll notifications.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -508,6 +588,8 @@
     {
       "id": "2pczg8ma",
       "file": "20190609_040039000_iOS.png",
+      "title": "System notification alert on settings",
+      "description": "Dimmed notification toggles, both on, behind the system permission prompt.",
       "tags": [
         "Permission",
         "Dialog",
@@ -519,6 +601,8 @@
     {
       "id": "s6k2s3e8",
       "file": "20190609_040050000_iOS.png",
+      "title": "Calendar toggles with incoming mail banner",
+      "description": "List of calendars with coloured dots and switches on, covered at top by a push banner from a mail app.",
       "tags": [
         "Settings & Preferences",
         "Switch",
@@ -531,6 +615,8 @@
     {
       "id": "g365yqh2",
       "file": "20190609_040124000_iOS.png",
+      "title": "Email saying push notifications enabled",
+      "description": "Message in a mail app explaining that email alerts were switched off, with an enable button and reply bar.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -542,6 +628,8 @@
     {
       "id": "6eefkqc3",
       "file": "20190609_040127000_iOS.png",
+      "title": "Push notification email scrolled to button",
+      "description": "Rest of the same message with the Enable e-mail notification button and company footer.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -552,6 +640,8 @@
     {
       "id": "4z8t9e7p",
       "file": "20190609_040132000_iOS.png",
+      "title": "Email about a new poll comment",
+      "description": "Mail showing the quoted comment with Go to your poll and Add a comment buttons.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -566,6 +656,8 @@
     {
       "id": "edhvh5n2",
       "file": "20190609_040135000_iOS.png",
+      "title": "Comment email scrolled to footer",
+      "description": "Comment notification body with buttons, company address footer and unsubscribe link.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -580,6 +672,8 @@
     {
       "id": "zqcsz3j0",
       "file": "20190609_040143000_iOS.png",
+      "title": "Email that someone participated in poll",
+      "description": "Mail with buttons to view the poll or close it and send invites, plus a final option tip.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -593,6 +687,8 @@
     {
       "id": "hax0dbqn",
       "file": "20190609_040146000_iOS.png",
+      "title": "Participation email with invitation and store badges",
+      "description": "Lower part of the email with a tip box, partner invitation button, app store badges and footer.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -607,6 +703,8 @@
     {
       "id": "frq2f842",
       "file": "20190609_040151000_iOS.png",
+      "title": "Poll created email with invite button",
+      "description": "Mail with a blue title card, Invite participants button and a free trial link.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -621,6 +719,8 @@
     {
       "id": "4688cnz1",
       "file": "20190609_040200000_iOS.png",
+      "title": "Promotional block inside poll email",
+      "description": "Marketing section aimed at assistants with a trial offer, photo, read more link and store badges.",
       "tags": [
         "Home",
         "Button",
@@ -635,6 +735,8 @@
     {
       "id": "t1qxh8wg",
       "file": "20190609_040207000_iOS.png",
+      "title": "Welcome email for new account",
+      "description": "Mail greeting the new user with getting started rows for account and calendar connection.",
       "tags": [
         "Emails & Messages",
         "Button",
@@ -648,6 +750,8 @@
     {
       "id": "9qtvd41g",
       "file": "20190609_040212000_iOS.png",
+      "title": "Welcome email setup links and sign-off",
+      "description": "Scrolled welcome mail with calendar and address book links, team sign-off and footer.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",

@@ -13,6 +13,8 @@
     {
       "id": "hsr5chb2",
       "file": "20180911_123308000_iOS.png",
+      "title": "Onboarding slide: discover videos and recipes",
+      "description": "Photo of a hand holding a phone with the recipe app, above an orange gradient panel with a welcome headline, page dots and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -26,6 +28,8 @@
     {
       "id": "dq03wrvk",
       "file": "20180911_123315000_iOS.png",
+      "title": "Onboarding slide introducing the saves tab",
+      "description": "Hand-held phone showing a raspberry recipe video over an orange gradient, with a headline about saving favorites, dots and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -38,6 +42,8 @@
     {
       "id": "hvhq3sgx",
       "file": "20180911_123324000_iOS.png",
+      "title": "Premium upsell onboarding slide with free trial",
+      "description": "Last intro slide with a hand-held phone mockup, premium benefits headline, a white Try it free pill button, page dots and Skip.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -51,6 +57,8 @@
     {
       "id": "mcxqqjxm",
       "file": "20180911_123334000_iOS.png",
+      "title": "Coach mark announcing new TV tab",
+      "description": "Dimmed home feed with a white tooltip pointing at the highlighted TV icon in the tab bar, announcing new streaming shows, with a close X.",
       "tags": [
         "Video Player",
         "Button",
@@ -63,6 +71,8 @@
     {
       "id": "1jbd5kpp",
       "file": "20180911_123348000_iOS.png",
+      "title": "Video home feed with series premiere hero",
+      "description": "Home feed topped by an autoplaying video card with pause and mute, series blurb and Watch Now button, then a stacked daily recipe card.",
       "tags": [
         "Home",
         "Hero Image",
@@ -77,6 +87,8 @@
     {
       "id": "kzp21g05",
       "file": "20180911_123358000_iOS.png",
+      "title": "Daily featured recipe as stacked cards",
+      "description": "Large photo card of a cake with category tag, title and bookmark, layered over other cards in a swipeable stack.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -91,6 +103,8 @@
     {
       "id": "xzyptk10",
       "file": "20180911_123420000_iOS.png",
+      "title": "Recipe category carousel and upgrade card",
+      "description": "Home feed with a horizontal row of large category photos above a full-width upgrade promo card.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -105,6 +119,8 @@
     {
       "id": "6m0m8rdq",
       "file": "20180911_123430000_iOS.png",
+      "title": "Upgrade promo card with free trial button",
+      "description": "Photo-backed upsell card with a Try It Free button in the home feed, followed by a shop section of product cards.",
       "tags": [
         "Home",
         "Button",
@@ -119,6 +135,8 @@
     {
       "id": "rbgz2mh3",
       "file": "20180911_123437000_iOS.png",
+      "title": "In-feed shop carousel of cookware",
+      "description": "Home feed section of store cards with product photo, starting price, short blurb and green Shop Now button, above featured shows.",
       "tags": [
         "Shop & Storefront",
         "Card",
@@ -132,6 +150,8 @@
     {
       "id": "fe5n42f2",
       "file": "20180911_123440000_iOS.png",
+      "title": "Featured shows and themed recipe rows",
+      "description": "Home feed with horizontally scrolling large artwork cards for featured shows and a themed channel section below.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -146,6 +166,8 @@
     {
       "id": "cwvqcrcw",
       "file": "20180911_123447000_iOS.png",
+      "title": "Channel recipe carousels with food tags",
+      "description": "Feed of horizontal rows, each card showing a photo, red Food tag, recipe title and author byline.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -160,6 +182,8 @@
     {
       "id": "yxc9c2jp",
       "file": "20180911_123453000_iOS.png",
+      "title": "Social and travel video channel rows",
+      "description": "Feed with a carousel of host-led food videos with tags and titles, then a travel section beginning below.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -174,6 +198,8 @@
     {
       "id": "rpah5fzc",
       "file": "20180911_123559000_iOS.png",
+      "title": "Recipe page with playing video and view limit",
+      "description": "Recipe detail with step video on top, title, component filter chips, ingredient checklist and a bottom bar counting free videos left.",
       "tags": [
         "Recipe Detail",
         "Hero Image",
@@ -188,6 +214,8 @@
     {
       "id": "vfqenz0j",
       "file": "20180911_123603000_iOS.png",
+      "title": "Recipe ingredients checklist and shopping list",
+      "description": "Scrolled recipe with component chips, unchecked ingredient circles, a blue Save as a shopping list button and numbered instructions.",
       "tags": [
         "Recipe Detail",
         "Button",
@@ -199,6 +227,8 @@
     {
       "id": "a3321t94",
       "file": "20180911_123608000_iOS.png",
+      "title": "Recipe checklist with one ingredient ticked",
+      "description": "Same recipe view with the first ingredient group checked in blue, above the shopping list button and instructions.",
       "tags": [
         "Recipe Detail",
         "Checkbox",
@@ -210,6 +240,8 @@
     {
       "id": "e7vb161n",
       "file": "20180911_123623000_iOS.png",
+      "title": "Recipe filtered to icing ingredients",
+      "description": "Recipe with the Icing chip selected, listing measured ingredients with check circles, shopping list button and its instructions.",
       "tags": [
         "Recipe Detail",
         "Button",
@@ -221,6 +253,8 @@
     {
       "id": "w1ec7kfz",
       "file": "20180911_123629000_iOS.png",
+      "title": "End of recipe with related recommendations",
+      "description": "Recipe instructions followed by a shaded More recipes you might like carousel, with a collapsed free video counter bar at the bottom.",
       "tags": [
         "Recipe Detail",
         "Text Field",
@@ -233,6 +267,8 @@
     {
       "id": "987g68bn",
       "file": "20180911_123636000_iOS.png",
+      "title": "Expanded free video limit upgrade drawer",
+      "description": "Recipe page with the bottom quota bar opened to show an upgrade message and an orange Upgrade Now button.",
       "tags": [
         "Recipe Detail",
         "Text Field",
@@ -245,6 +281,8 @@
     {
       "id": "nrefdc7a",
       "file": "20180911_123643000_iOS.png",
+      "title": "Subscription plan picker carousel with trial",
+      "description": "Select Your Plan screen with a swipeable pricing card listing monthly price and benefits, a trial button and page dots.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -255,6 +293,8 @@
     {
       "id": "83dtrkxe",
       "file": "20180911_123726000_iOS.png",
+      "title": "Recipe search with category tabs",
+      "description": "Search tab with a search field, tabs for recipes, shows, creators and classes, a featured category row and a large recipe card.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -269,6 +309,8 @@
     {
       "id": "xqxyqxwh",
       "file": "20180911_123742000_iOS.png",
+      "title": "Live TV player with program schedule, dark",
+      "description": "Live channel video with a free preview countdown above the current show details and a list of upcoming episodes with thumbnails.",
       "tags": [
         "Browse & Discover",
         "Banner",
@@ -281,6 +323,8 @@
     {
       "id": "vn97k8rn",
       "file": "20180911_123751000_iOS.png",
+      "title": "Empty saved videos state with Explore button",
+      "description": "My Saves tab with no saved videos, a short explanation and a green Explore button above the tab bar.",
       "tags": [
         "Browse & Discover",
         "Text Field",
@@ -292,6 +336,8 @@
     {
       "id": "nq7q8kt3",
       "file": "20180911_123754000_iOS.png",
+      "title": "Signed-out profile menu with account prompt",
+      "description": "Profile tab greeting the guest, with a large Create your account button and chevron rows for sign in, autoplay, language, contact and settings.",
       "tags": [
         "Signup",
         "Button",

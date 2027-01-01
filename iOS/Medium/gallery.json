@@ -13,6 +13,8 @@
     {
       "id": "rxf36krw",
       "file": "IMG_8184.png",
+      "title": "Notification permission alert over daily reads",
+      "description": "iOS notification permission alert over a dimmed dark daily reading list, with a coach-mark bar about saving stories beneath.",
       "tags": [
         "Permission",
         "Button",
@@ -24,6 +26,8 @@
     {
       "id": "zzhj9m98",
       "file": "IMG_8185.png",
+      "title": "Swipe to save story coach mark",
+      "description": "Dark daily reading list with one row swiped to reveal a green Save action, and a bottom tip with a Got it button explaining bookmarking.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -38,6 +42,8 @@
     {
       "id": "60mkbd0c",
       "file": "IMG_8186.png",
+      "title": "Swipe to dismiss story coach mark",
+      "description": "Daily reading list with a row swiped the other way to show an orange Dismiss action, and a bottom tip explaining it.",
       "tags": [
         "Home",
         "Card",
@@ -52,6 +58,8 @@
     {
       "id": "h7dcthjt",
       "file": "IMG_8187.png",
+      "title": "Tooltip about muting authors and publications",
+      "description": "Dimmed dark reading list with a green tooltip pointing at a story's overflow dots, explaining muting to tune recommendations.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -66,6 +74,8 @@
     {
       "id": "8jedw662",
       "file": "IMG_8188.png",
+      "title": "Daily reading list with done button",
+      "description": "Dark home list of five recommended stories with thumbnails and read times, a tune recommendations link and a Done for Today button.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -80,6 +90,8 @@
     {
       "id": "n03mkmeb",
       "file": "IMG_8189.png",
+      "title": "Home feed with recommendation reason labels",
+      "description": "Dark article feed grouped by reading history and network, each entry with thumbnail, author, date, bookmark and overflow, and New for you below.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -94,6 +106,8 @@
     {
       "id": "h4b3d9dm",
       "file": "IMG_8190.png",
+      "title": "New for you carousel, first publication",
+      "description": "Publication avatar strip with the first selected, showing a card of its three latest stories, with Customize and See all links.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -108,6 +122,8 @@
     {
       "id": "7h25x500",
       "file": "IMG_8191.png",
+      "title": "New for you carousel, second publication",
+      "description": "The same publication strip with the second icon selected, swapping the card to that publication's three recent stories.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -122,6 +138,8 @@
     {
       "id": "1nc1jj20",
       "file": "IMG_8192.png",
+      "title": "Saving and archiving explainer dialog",
+      "description": "Modal over the reading list explaining the bookmark, archive and remove icons in three rows, with a Got it button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -133,6 +151,8 @@
     {
       "id": "f1rddzsf",
       "file": "IMG_8193.png",
+      "title": "Reading list archived stories tab",
+      "description": "Dark reading list on the Archived tab, with story rows showing thumbnails, dates and a remove-from-archive icon.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -147,6 +167,8 @@
     {
       "id": "2867y908",
       "file": "IMG_8194.png",
+      "title": "Reading list recently viewed tab",
+      "description": "Dark reading list on Recently viewed, with story rows carrying subtitles, thumbnails, author, date and bookmark buttons.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -161,6 +183,8 @@
     {
       "id": "d87542bk",
       "file": "IMG_8195.png",
+      "title": "Highlighted passages reading list tab, dark",
+      "description": "Reading list on the Highlighted tab showing a quoted passage in highlighted serif text with its source story below.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -172,6 +196,8 @@
     {
       "id": "xz522ahc",
       "file": "IMG_8196.png",
+      "title": "Create tab with story or series, dark",
+      "description": "Dark Create screen with a typewriter photo above two option cards, Write a story and Create a series, each with a short explanation.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -186,6 +212,8 @@
     {
       "id": "gddagcdf",
       "file": "IMG_8197.png",
+      "title": "Follower and highlight activity list, dark",
+      "description": "Dark activity feed of follow and highlight notifications with avatars, dates and follow-back plus or check buttons.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -200,6 +228,8 @@
     {
       "id": "rpvdrz3s",
       "file": "IMG_8198.png",
+      "title": "Account menu with night mode on, dark",
+      "description": "You tab with profile link, membership prompt, series, stories, stats and settings rows, and the night mode switch turned on.",
       "tags": [
         "Settings & Preferences",
         "Avatar",
@@ -214,6 +244,8 @@
     {
       "id": "yytdga81",
       "file": "IMG_8199.png",
+      "title": "Account menu with night mode off, light",
+      "description": "You tab on white with profile link, membership prompt, content and settings rows, and the night mode switch turned off.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -227,6 +259,8 @@
     {
       "id": "jmqr3gyh",
       "file": "IMG_8200.png",
+      "title": "Follower and highlight activity list, light",
+      "description": "Activity feed on white listing follow and highlight notifications with avatars, dates and follow-back plus or check buttons.",
       "tags": [
         "Social Feed",
         "Avatar",
@@ -241,6 +275,8 @@
     {
       "id": "1kzym553",
       "file": "IMG_8201.png",
+      "title": "Create tab with story or series, light",
+      "description": "Light Create screen with a typewriter photo above Write a story and Create a series option cards.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -252,6 +288,8 @@
     {
       "id": "yjmctp55",
       "file": "IMG_8202.png",
+      "title": "Highlighted passages reading list tab, light",
+      "description": "Reading list on the Highlighted tab in light mode, showing a long highlighted quote attributed to the reader.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -263,6 +301,8 @@
     {
       "id": "mj1ex0pt",
       "file": "IMG_8203.png",
+      "title": "Home feed with contributed story carousel",
+      "description": "Light home feed with horizontally scrolling story cards on a pale yellow band, then recommendations labeled by reading history and network.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -277,6 +317,8 @@
     {
       "id": "g0ve5n4w",
       "file": "IMG_8204.png",
+      "title": "Article with clap button tooltip",
+      "description": "Story page with illustration and serif title, and a green tooltip over the clap icon explaining how claps show support.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -291,6 +333,8 @@
     {
       "id": "5220xskc",
       "file": "IMG_8205.png",
+      "title": "Article opening with illustration and byline",
+      "description": "Light story page with publication header, large engraving, serif title, author and read time, and a toolbar for clap, share, save and text size.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -305,6 +349,8 @@
     {
       "id": "vttp2rp7",
       "file": "IMG_8206.png",
+      "title": "Article body text reading view",
+      "description": "Scrolled story showing full-width serif paragraphs with an inline link and the bottom toolbar, header hidden.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -317,6 +363,8 @@
     {
       "id": "hktk4afw",
       "file": "IMG_8207.png",
+      "title": "Text selection menu with highlight and respond",
+      "description": "Article sentence selected in green with drag handles and a floating menu offering Highlight, Respond, Share and more.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -329,6 +377,8 @@
     {
       "id": "dh4d391n",
       "file": "IMG_8208.png",
+      "title": "Selected text action sheet with define",
+      "description": "Dimmed article with an iOS action sheet offering Define, Copy and Cancel.",
       "tags": [
         "Article Detail",
         "Button",
@@ -340,6 +390,8 @@
     {
       "id": "81130zn8",
       "file": "IMG_8209.png",
+      "title": "Text size and brightness popover, mid brightness",
+      "description": "Popover above the reader toolbar with two font-size buttons, a brightness slider at the middle and a night mode switch turned off.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -353,6 +405,8 @@
     {
       "id": "495vgz3a",
       "file": "IMG_8210.png",
+      "title": "Reader popover with brightness at maximum",
+      "description": "Same reading settings popover over the article, with the brightness slider dragged fully to the right.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -366,6 +420,8 @@
     {
       "id": "z5dmttrq",
       "file": "IMG_8211.png",
+      "title": "Article at very large text size",
+      "description": "Story page with enlarged dynamic type, where the title and body fill the screen and the author name is truncated.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -379,6 +435,8 @@
     {
       "id": "wjq9asnd",
       "file": "IMG_8212.png",
+      "title": "Article at small text size",
+      "description": "Story page at a reduced font size, fitting title, byline and several paragraphs above the reader toolbar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -392,6 +450,8 @@
     {
       "id": "8z87mcrs",
       "file": "IMG_8213.png",
+      "title": "Article reader in night mode",
+      "description": "Story page with a near-black background, white serif title, byline and body text, and a dark bottom toolbar.",
       "tags": [
         "Article Detail",
         "Text Field",

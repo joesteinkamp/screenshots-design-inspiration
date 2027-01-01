@@ -14,6 +14,8 @@
     {
       "id": "hn8sm2dq",
       "file": "20180615_131727000_iOS.png",
+      "title": "Moving service welcome with get started",
+      "description": "Photo background of a mover carrying a chair, logo, tagline, Get Started button and quote and sign-in links.",
       "tags": [
         "Home",
         "Avatar",
@@ -26,6 +28,8 @@
     {
       "id": "wxgxwvbe",
       "file": "20180615_131735000_iOS.png",
+      "title": "GPS permission primer for faster booking",
+      "description": "Location pin, explanation, green Allow GPS button and a link to choose a market instead.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -36,6 +40,8 @@
     {
       "id": "1vhkvwq5",
       "file": "20180615_131742000_iOS.png",
+      "title": "City selection list for service areas",
+      "description": "Pin icon and availability text over rows of cities with chevrons and a suggestion link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -47,6 +53,8 @@
     {
       "id": "set7kgyr",
       "file": "20180615_131749000_iOS.png",
+      "title": "Location alert over GPS primer",
+      "description": "Dimmed primer with the system while-using location dialog.",
       "tags": [
         "Permission",
         "Dialog",
@@ -58,6 +66,8 @@
     {
       "id": "n3v5s4nb",
       "file": "20180615_131752000_iOS.png",
+      "title": "Move type selection list with icons",
+      "description": "Card rows for micro-move, labor only, apartment move, donation, store pickup and more, with Continue.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -69,6 +79,8 @@
     {
       "id": "38bvtaq1",
       "file": "20180615_131835000_iOS.png",
+      "title": "Apartment move pricing explainer modal",
+      "description": "Popup over the locations map explaining helpers use pickups and multiple trips cost no extra, with Close.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dialog",
@@ -80,6 +92,8 @@
     {
       "id": "vq5w4e98",
       "file": "20180615_131901000_iOS.png",
+      "title": "Empty pickup and drop-off locations map",
+      "description": "Lettered location rows, add another and unknown options over a map, privacy note, Back and Continue.",
       "tags": [
         "Map",
         "Map Pin",
@@ -94,6 +108,8 @@
     {
       "id": "ccknfjdq",
       "file": "20180615_131907000_iOS.png",
+      "title": "Pickup point pin on map",
+      "description": "Address bar with an A pin on a city map and a green Select This Location button.",
       "tags": [
         "Map",
         "Map Pin",
@@ -105,6 +121,8 @@
     {
       "id": "k6fx1hx2",
       "file": "20180615_131920000_iOS.png",
+      "title": "Address autocomplete for first stop",
+      "description": "Typed house number with a list of suggested street addresses and the keyboard.",
       "tags": [
         "Search",
         "Search Bar",
@@ -116,6 +134,8 @@
     {
       "id": "g9npqgp8",
       "file": "20180615_131927000_iOS.png",
+      "title": "Confirm first stop pin near lakefront",
+      "description": "Chosen address in the search bar with the A marker near the shore and Select This Location.",
       "tags": [
         "Map",
         "Map Pin",
@@ -127,6 +147,8 @@
     {
       "id": "3kj0cnd7",
       "file": "20180615_131935000_iOS.png",
+      "title": "Locations with first stop filled",
+      "description": "Location list with stop A filled and B empty over a zoomed map, privacy note and Continue.",
       "tags": [
         "Account Setup",
         "Button",
@@ -138,6 +160,8 @@
     {
       "id": "te7ej54x",
       "file": "20180615_131941000_iOS.png",
+      "title": "Second stop pin on map",
+      "description": "B marker beside the current location dot with its address in the search bar and the select button.",
       "tags": [
         "Map",
         "Map Pin",
@@ -149,6 +173,8 @@
     {
       "id": "46nk23ks",
       "file": "20180615_131955000_iOS.png",
+      "title": "Address autocomplete for second stop",
+      "description": "Partial address typed with five suggestions listed above the keyboard.",
       "tags": [
         "Search",
         "Search Bar",
@@ -163,6 +189,8 @@
     {
       "id": "fmq6wyby",
       "file": "20180615_132006000_iOS.png",
+      "title": "Confirm downtown drop-off pin",
+      "description": "B marker on a downtown map with the chosen address and Select This Location.",
       "tags": [
         "Map",
         "Map Pin",
@@ -174,6 +202,8 @@
     {
       "id": "x6d59xpj",
       "file": "20180615_132010000_iOS.png",
+      "title": "Both stops set with route map",
+      "description": "Two filled location rows over a city map showing A and B markers, with Back and Continue.",
       "tags": [
         "Map",
         "Map Pin",
@@ -188,6 +218,8 @@
     {
       "id": "xfh8bkke",
       "file": "20180615_132018000_iOS.png",
+      "title": "Location details with stairs stepper",
+      "description": "Per-stop form with unit number, stairs stepper, elevator, ride-along and hardwood options and parking notes.",
       "tags": [
         "Signup",
         "Radio Button",
@@ -202,6 +234,8 @@
     {
       "id": "983ep7v1",
       "file": "20180615_132027000_iOS.png",
+      "title": "Location details with elevator checked",
+      "description": "Same stop details form with the Elevator Building option ticked in green.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -216,6 +250,8 @@
     {
       "id": "n30pnarj",
       "file": "20180615_132048000_iOS.png",
+      "title": "Location details for second stop",
+      "description": "Form scrolled to the drop-off's unit, stairs, elevator, hardwood and parking fields.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -229,6 +265,8 @@
     {
       "id": "ts6grkmv",
       "file": "20180615_132109000_iOS.png",
+      "title": "Add items to truck empty state",
+      "description": "Zero total items counter, bulleted instructions about adding items and fees, and a green Add Item button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -239,6 +277,8 @@
     {
       "id": "tfvxdxtw",
       "file": "20180615_132112000_iOS.png",
+      "title": "Item search with size guide link",
+      "description": "Item Details screen asking what to move, with an empty search field, Cancel and a size guide link.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -250,6 +290,8 @@
     {
       "id": "5qsqt6rb",
       "file": "20180615_132118000_iOS.png",
+      "title": "Item search autocomplete for couch sizes",
+      "description": "Typed search with a list of couch variants by length and seating, above the open keyboard.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -262,6 +304,8 @@
     {
       "id": "0s83fa6s",
       "file": "20180615_132143000_iOS.png",
+      "title": "Couch item form with quantity stepper",
+      "description": "Selected item with quantity controls, red sleeper sofa warning, breakdown option, photo and detail buttons and Add bar.",
       "tags": [
         "Add & Create",
         "Button",
@@ -273,6 +317,8 @@
     {
       "id": "y7tq0znb",
       "file": "20180615_132150000_iOS.png",
+      "title": "Add item photo source action sheet",
+      "description": "Dimmed item form with Choose Image, Take Picture and Cancel.",
       "tags": [
         "Add & Create",
         "Button",
@@ -287,6 +333,8 @@
     {
       "id": "wy9xe2vb",
       "file": "20180615_132154000_iOS.png",
+      "title": "Camera permission alert for item photos",
+      "description": "Black camera screen with a system prompt explaining photos show the helper what is being moved.",
       "tags": [
         "Permission",
         "Button",
@@ -298,6 +346,8 @@
     {
       "id": "xkqnyr6x",
       "file": "20180615_132207000_iOS.png",
+      "title": "Photo review with retake or use",
+      "description": "Captured image preview, a solid red-orange surface, with Retake and Use Photo on black.",
       "tags": [
         "Media Editor",
         "Button",
@@ -309,6 +359,8 @@
     {
       "id": "z7369r54",
       "file": "20180615_132215000_iOS.png",
+      "title": "Item details with photo and dimensions",
+      "description": "Breakdown box checked, photo thumbnail added, optional width, depth, height, weight and notes fields and Add button.",
       "tags": [
         "Product Detail",
         "Text Field",
@@ -320,6 +372,8 @@
     {
       "id": "4n4ajtpb",
       "file": "20180615_132222000_iOS.png",
+      "title": "Helper count choice cards",
+      "description": "Two cards for two helpers with a truck or one helper plus yourself, with icons and Back and Continue.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -331,6 +385,8 @@
     {
       "id": "czbrqdzs",
       "file": "20180615_132230000_iOS.png",
+      "title": "Date picker week with unavailable days",
+      "description": "Week strip with past days greyed, prices under dates, one day selected and two start time buttons.",
       "tags": [
         "Date & Time",
         "Button",
@@ -342,6 +398,8 @@
     {
       "id": "h4ebegrf",
       "file": "20180615_132237000_iOS.png",
+      "title": "Following week prices before date selection",
+      "description": "Next week of dates with starting prices, none highlighted, and first and last start time buttons.",
       "tags": [
         "Action Option",
         "Button",
@@ -353,6 +411,8 @@
     {
       "id": "c7k74nee",
       "file": "20180615_132252000_iOS.png",
+      "title": "Date picker with Saturday selected",
+      "description": "Week strip with the last day circled, summary bar updated and both time buttons still unset.",
       "tags": [
         "Date & Time",
         "Date Picker",
@@ -365,6 +425,8 @@
     {
       "id": "w3q0pkea",
       "file": "20180615_132308000_iOS.png",
+      "title": "First available start time wheel",
+      "description": "Modal time wheel over the date screen with a Select Time button and Close.",
       "tags": [
         "Action Option",
         "Date Picker",
@@ -376,6 +438,8 @@
     {
       "id": "3yap6zbv",
       "file": "20180615_132313000_iOS.png",
+      "title": "Arrival window with first time set",
+      "description": "Earliest start shown in an outlined box while the last start button still asks to select a time.",
       "tags": [
         "Date & Time",
         "Date Picker",
@@ -388,6 +452,8 @@
     {
       "id": "wrzq2244",
       "file": "20180615_132317000_iOS.png",
+      "title": "Last available start time wheel",
+      "description": "Modal time wheel for the end of the arrival window, with Select Time and Close.",
       "tags": [
         "Action Option",
         "Date Picker",
@@ -402,6 +468,8 @@
     {
       "id": "9ewrva9e",
       "file": "20180615_132327000_iOS.png",
+      "title": "Arrival window fully chosen",
+      "description": "Selected date with both earliest and latest start times in outlined boxes, ready to continue.",
       "tags": [
         "Date & Time",
         "Date Picker",
@@ -414,6 +482,8 @@
     {
       "id": "e61a9g76",
       "file": "20180615_132331000_iOS.png",
+      "title": "Upfront price with protection and service level",
+      "description": "Large price, discount code link, damage protection button and service cards with Standard ticked.",
       "tags": [
         "Checkout",
         "Button",
@@ -425,6 +495,8 @@
     {
       "id": "1z7n8hb3",
       "file": "20180615_132401000_iOS.png",
+      "title": "Price explanation modal",
+      "description": "Popup over the price screen explaining the estimate, possible adjustments and tipping, with Close.",
       "tags": [
         "Feature Info",
         "Text Field",

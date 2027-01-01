@@ -13,6 +13,8 @@
     {
       "id": "tec37x13",
       "file": "20180909_181122000_iOS.png",
+      "title": "Trip planning intro illustration",
+      "description": "Teal first onboarding page with a traveller and backpack illustration, Get Started button and page dots.",
       "tags": [
         "Feature Info",
         "Illustration",
@@ -24,6 +26,8 @@
     {
       "id": "q3xd0v5s",
       "file": "20180909_181128000_iOS.png",
+      "title": "Location permission priming with castle art",
+      "description": "Pre-permission screen explaining nearby discovery, with a round castle illustration and Deny or Allow buttons.",
       "tags": [
         "Permission",
         "Button",
@@ -34,6 +38,8 @@
     {
       "id": "xh1vxat4",
       "file": "20180909_181133000_iOS.png",
+      "title": "System location alert over priming screen",
+      "description": "iOS location permission prompt on the dimmed castle explanation page.",
       "tags": [
         "Permission",
         "Dialog",
@@ -45,6 +51,8 @@
     {
       "id": "ndhmbgdg",
       "file": "20180909_181136000_iOS.png",
+      "title": "Notification permission priming screen",
+      "description": "Pre-permission page with a phone illustration, travel alerts pitch and Deny or Allow.",
       "tags": [
         "Permission",
         "Button",
@@ -55,6 +63,8 @@
     {
       "id": "1xeyt2z0",
       "file": "20180909_181142000_iOS.png",
+      "title": "System notification alert over priming screen",
+      "description": "iOS notification prompt on the dimmed travel alerts explanation.",
       "tags": [
         "Permission",
         "Dialog",
@@ -66,6 +76,8 @@
     {
       "id": "w6eb7znb",
       "file": "20180909_181145000_iOS.png",
+      "title": "Google account picker list",
+      "description": "Full-screen chooser with three accounts, avatars and a use another account row.",
       "tags": [
         "Login",
         "Button",
@@ -78,6 +90,8 @@
     {
       "id": "8bnsyycr",
       "file": "20180909_181200000_iOS.png",
+      "title": "Trips list with email import notice",
+      "description": "Your trips screen with a blue Got it banner, destination search, current location card and photo cards for upcoming and past trips.",
       "tags": [
         "Home",
         "Card",

@@ -15,6 +15,8 @@
     {
       "id": "9v17xr5w",
       "file": "20180220_013316000_iOS.png",
+      "title": "Kiosk welcome carousel: face recognition",
+      "description": "Full-bleed photo intro about facial recognition at clock in, with Log In, Create Account, Try Demo and page dots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -26,6 +28,8 @@
     {
       "id": "2p2m8fb8",
       "file": "20180220_013322000_iOS.png",
+      "title": "Kiosk welcome carousel: team updates",
+      "description": "Second intro slide over a workshop photo about task notifications and newsfeed, with sign-in buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -36,6 +40,8 @@
     {
       "id": "ffs7c0v3",
       "file": "20180220_013326000_iOS.png",
+      "title": "Kiosk welcome carousel: leave management",
+      "description": "Third intro slide over a photo of a smiling person in glasses, about managing leave and availability.",
       "tags": [
         "Home",
         "Avatar",
@@ -47,6 +53,8 @@
     {
       "id": "53ybhys7",
       "file": "20180220_013330000_iOS.png",
+      "title": "Kiosk welcome carousel: try the tutorial",
+      "description": "Final intro slide over a hard hat photo inviting a free tutorial, with the three entry buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -57,6 +65,8 @@
     {
       "id": "jcphtyny",
       "file": "20180220_013339000_iOS.png",
+      "title": "Demo preparing popup on welcome screen",
+      "description": "Dimmed welcome slide with a small Try Demo preparing popup.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -71,6 +81,8 @@
     {
       "id": "60c489th",
       "file": "20180220_013416000_iOS.png",
+      "title": "Demo instructions dialog with PIN",
+      "description": "Alert over the welcome screen explaining to pick an employee and use the demo PIN, with Ok.",
       "tags": [
         "Guided Tour & Tutorial",
         "Dialog",
@@ -82,6 +94,8 @@
     {
       "id": "pkg3pyjb",
       "file": "20180220_013504000_iOS.png",
+      "title": "Location permission alert over kiosk roster",
+      "description": "Dimmed employee list with a system location request for starting and ending shifts.",
       "tags": [
         "Permission",
         "Dialog",
@@ -93,6 +107,8 @@
     {
       "id": "h18ha67t",
       "file": "20180220_013508000_iOS.png",
+      "title": "Kiosk employee roster, all staff",
+      "description": "All, On Shift and Scheduled segments over search and a photo list with status dots and A-Z index.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -107,6 +123,8 @@
     {
       "id": "kf37tnqy",
       "file": "20180220_013529000_iOS.png",
+      "title": "Kiosk roster filtered to on shift",
+      "description": "On Shift segment showing only two people with green status dots.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -120,6 +138,8 @@
     {
       "id": "v84vs3zq",
       "file": "20180220_013534000_iOS.png",
+      "title": "Kiosk roster filtered to scheduled",
+      "description": "Scheduled segment showing two people with blue and red status dots.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -132,6 +152,8 @@
     {
       "id": "w4j6achs",
       "file": "20180220_013546000_iOS.png",
+      "title": "Empty kiosk PIN entry keypad",
+      "description": "Employee photo with status dot, four empty PIN circles, round number keys, Clear and Forgot Pin.",
       "tags": [
         "Signup",
         "Button",
@@ -145,6 +167,8 @@
     {
       "id": "ay8s5hnj",
       "file": "20180220_013550000_iOS.png",
+      "title": "Kiosk PIN entry with three digits",
+      "description": "PIN screen with three of four circles filled on the round keypad.",
       "tags": [
         "Signup",
         "Button",
@@ -158,6 +182,8 @@
     {
       "id": "0693s0xt",
       "file": "20180220_013554000_iOS.png",
+      "title": "Clocked-in dashboard with break and end",
+      "description": "Large employee photo, elapsed timer, yellow Start Break and red End Shift, an in-progress shift card and blue tab bar.",
       "tags": [
         "Home",
         "Avatar",
@@ -171,6 +197,8 @@
     {
       "id": "cd6ngxpq",
       "file": "20180220_013602000_iOS.png",
+      "title": "Month calendar with shifts and timesheets",
+      "description": "Full month grid with today circled in orange, shift and timesheet chips, Today and add actions.",
       "tags": [
         "Calendar",
         "Button",
@@ -183,6 +211,8 @@
     {
       "id": "1g8s8zw1",
       "file": "20180220_013605000_iOS.png",
+      "title": "Task groups: mine and assigned",
+      "description": "Groups screen with My Tasks and Tasks You've Assigned rows above the blue tab bar.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -194,6 +224,8 @@
     {
       "id": "nfw4kwqx",
       "file": "20180220_013609000_iOS.png",
+      "title": "Kiosk news feed with confirmation post",
+      "description": "All Posts list with three demo announcements, one flagged requires confirmation with a photo.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -208,6 +240,8 @@
     {
       "id": "xfkrmbr4",
       "file": "20180220_013615000_iOS.png",
+      "title": "On-break dashboard with break timer",
+      "description": "Employee photo with amber dot, timer, yellow End Break with duration, red End Shift and an On Break card.",
       "tags": [
         "Home",
         "Avatar",
@@ -222,6 +256,8 @@
     {
       "id": "wfzttwjq",
       "file": "20180220_013624000_iOS.png",
+      "title": "End shift summary before confirming",
+      "description": "Start, end and meal break fields, total time, a comment box with photo and a large red End Shift button.",
       "tags": [
         "Action Option",
         "Button",
@@ -234,6 +270,8 @@
     {
       "id": "hczksq0q",
       "file": "20180220_013630000_iOS.png",
+      "title": "Short shift deletion warning dialog",
+      "description": "Alert warning the timesheet will be deleted as it is under the minimum duration, with Cancel and Continue.",
       "tags": [
         "Confirmation",
         "Dialog",
@@ -245,6 +283,8 @@
     {
       "id": "j1ccx0v5",
       "file": "20180220_013634000_iOS.png",
+      "title": "Camera permission for timesheet photos",
+      "description": "Blank dimmed screen with the system alert requesting camera access for start and end shift photos.",
       "tags": [
         "Permission",
         "Dialog",
@@ -256,6 +296,8 @@
     {
       "id": "brye9jg6",
       "file": "20180220_013641000_iOS.png",
+      "title": "Shift photo camera with Take Picture",
+      "description": "Live camera view of a ceiling and door frame with a large blue Take Picture button.",
       "tags": [
         "Media Editor",
         "Button",
@@ -267,6 +309,8 @@
     {
       "id": "yrxfrkkm",
       "file": "20180220_013651000_iOS.png",
+      "title": "Late employee ready to start shift",
+      "description": "Photo with red dot, area selector set to Office, green Start Shift and a Late shift card.",
       "tags": [
         "Home",
         "Avatar",
@@ -280,6 +324,8 @@
     {
       "id": "xpc919d2",
       "file": "20180220_014253000_iOS.png",
+      "title": "Start shift with bar area selected",
+      "description": "Same late start screen for another employee, with Bar as the chosen area.",
       "tags": [
         "My Account & Profile",
         "Avatar",
@@ -292,6 +338,8 @@
     {
       "id": "ggaagtkw",
       "file": "20180220_014304000_iOS.png",
+      "title": "Face detection box on camera capture",
+      "description": "Camera view with a blue square around a face on a displayed photo, above Take Picture.",
       "tags": [
         "Media Editor",
         "Avatar",
@@ -303,6 +351,8 @@
     {
       "id": "shw744r0",
       "file": "20180220_020458000_iOS.png",
+      "title": "End shift summary for longer shift",
+      "description": "End Shift form for a different employee with times, a longer total, empty comment and red button.",
       "tags": [
         "Action Option",
         "Button",
@@ -315,6 +365,8 @@
     {
       "id": "856955a5",
       "file": "20180220_020617000_iOS.png",
+      "title": "Dim camera capture of wall and frame",
+      "description": "Camera view of a mostly plain wall, a frame corner at bottom right, with the blue Take Picture button.",
       "tags": [
         "Media Editor",
         "Button",

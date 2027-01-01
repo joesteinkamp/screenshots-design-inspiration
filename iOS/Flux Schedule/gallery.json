@@ -15,6 +15,8 @@
     {
       "id": "t2rdgrpp",
       "file": "20180814_174858000_iOS.png",
+      "title": "Scheduler tutorial on locking a task",
+      "description": "Blue instruction banner above one task row with time, swirl button, name and duration, and Back and Next buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -25,6 +27,8 @@
     {
       "id": "n91e11cc",
       "file": "20180814_174900000_iOS.png",
+      "title": "Scheduler tutorial with task locked",
+      "description": "The same lock lesson after tapping, with a padlock icon replacing the swirl on the task row.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -35,6 +39,8 @@
     {
       "id": "ravmxa88",
       "file": "20180814_174904000_iOS.png",
+      "title": "Scheduler tutorial on drag to reorder",
+      "description": "Instruction banner asking to hold and drag to reorder, with two task rows and Back and Next.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -47,6 +53,8 @@
     {
       "id": "h724prwp",
       "file": "20180814_175045000_iOS.png",
+      "title": "Scheduler tutorial on swipe to delete",
+      "description": "Banner teaching swipe-left deletion with a single task row and a Done button, before swiping.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -57,6 +65,8 @@
     {
       "id": "ac0he93s",
       "file": "20180814_175048000_iOS.png",
+      "title": "Swiped task row revealing Delete button",
+      "description": "The deletion lesson with the row shifted left to expose a red Delete action.",
       "tags": [
         "Goal & Task",
         "Button",

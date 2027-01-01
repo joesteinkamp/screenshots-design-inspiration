@@ -13,6 +13,8 @@
     {
       "id": "dpf8z20n",
       "file": "20180809_123139000_iOS.png",
+      "title": "Scooter app sign-up by phone number",
+      "description": "Logo and scooter illustration above a phone number field, Next button, Facebook option and sign-in link.",
       "tags": [
         "Signup",
         "Button",
@@ -24,6 +26,8 @@
     {
       "id": "rr5hh6cs",
       "file": "20180809_123150000_iOS.png",
+      "title": "Four-digit SMS verification code entry",
+      "description": "Code entry with four blank slots, disabled Next, resend link and a keypad offering autofill from messages.",
       "tags": [
         "Verification",
         "Button",
@@ -35,6 +39,8 @@
     {
       "id": "j0bd08hv",
       "file": "20180809_123159000_iOS.png",
+      "title": "Location permission primer over scooter map",
+      "description": "Illustrated map of vehicle pins above an explanation and an Enable Location Services button.",
       "tags": [
         "Signup",
         "Button",
@@ -49,6 +55,8 @@
     {
       "id": "p740gwrj",
       "file": "20180809_123202000_iOS.png",
+      "title": "System location alert over permission primer",
+      "description": "iOS location dialog with while using, always and don't allow choices over the dimmed primer.",
       "tags": [
         "Permission",
         "Button",
@@ -63,6 +71,8 @@
     {
       "id": "qeepcsz2",
       "file": "20180809_123207000_iOS.png",
+      "title": "Notification alert over loading ride map",
+      "description": "System notification permission dialog over a dimmed home with a how-to banner and Ride button before the map loads.",
       "tags": [
         "Permission",
         "Button",
@@ -74,6 +84,8 @@
     {
       "id": "jb7dkqgm",
       "file": "20180809_123211000_iOS.png",
+      "title": "Ride map home with unlock button",
+      "description": "Street map with current location, a how-to-ride banner, floating Ride button and refresh, locate and report controls.",
       "tags": [
         "Guided Tour & Tutorial",
         "Map Pin",

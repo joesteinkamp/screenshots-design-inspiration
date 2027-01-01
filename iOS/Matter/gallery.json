@@ -12,6 +12,8 @@
     {
       "id": "00d33hak",
       "file": "IMG_1650.PNG",
+      "title": "Social reading app sign-in screen, dark",
+      "description": "Black launch screen with a dotted letter logo, one-line pitch for a social reading app, and Sign in with Apple and Sign in with Email buttons.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -23,6 +25,8 @@
     {
       "id": "7m7br7f9",
       "file": "IMG_1651.PNG",
+      "title": "Email entry for magic sign-in link",
+      "description": "Onboarding step asking for an email to send a passwordless link, with an empty field, blue send button and keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -34,6 +38,8 @@
     {
       "id": "ph015849",
       "file": "IMG_1652.PNG",
+      "title": "Check your email confirmation step",
+      "description": "Centered envelope icon with a heading and instruction to tap the button in the confirmation email, with a back arrow.",
       "tags": [
         "Verification",
         "Icon",
@@ -45,6 +51,8 @@
     {
       "id": "gxp5dn5y",
       "file": "IMG_1653.PNG",
+      "title": "Name entry with last name empty",
+      "description": "Onboarding name form with first name filled, last name placeholder, a disabled Continue button and keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -56,6 +64,8 @@
     {
       "id": "hv2v8py7",
       "file": "IMG_1654.PNG",
+      "title": "Completed name entry with active Continue",
+      "description": "Onboarding name form with both first and last name filled, an enabled blue Continue button and keyboard open.",
       "tags": [
         "Signup",
         "Text Field",
@@ -67,6 +77,8 @@
     {
       "id": "3m14s27r",
       "file": "IMG_1655.PNG",
+      "title": "Empty profile photo upload step",
+      "description": "Welcome step with a dashed circular camera placeholder prompting a profile picture, above a disabled Continue button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -78,6 +90,8 @@
     {
       "id": "es644and",
       "file": "IMG_1656.PNG",
+      "title": "Camera permission prompt for profile photo",
+      "description": "System permission alert to access the camera, shown over a black camera capture view with shutter, cancel and flip controls.",
       "tags": [
         "Permission",
         "Button",
@@ -90,6 +104,8 @@
     {
       "id": "mg3pw95z",
       "file": "IMG_1657.PNG",
+      "title": "Profile photo added, ready to continue",
+      "description": "Welcome step with the chosen photo cropped into a circle above an upload prompt, and an enabled Continue button.",
       "tags": [
         "Account Setup",
         "Avatar",
@@ -101,6 +117,8 @@
     {
       "id": "yeqeyfmv",
       "file": "IMG_1658.PNG",
+      "title": "Choose username handle, empty field",
+      "description": "Onboarding step asking which handle to use, with an @ prefix field, disabled Continue button and keyboard with name suggestion.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -112,6 +130,8 @@
     {
       "id": "5hrszy3d",
       "file": "IMG_1659.PNG",
+      "title": "Username handle confirmed as available",
+      "description": "Handle step with a typed username, an availability message with a party emoji below the field, and an enabled Continue button.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -124,6 +144,8 @@
     {
       "id": "hmqcz3h3",
       "file": "IMG_1660.PNG",
+      "title": "Find your people onboarding intro",
+      "description": "Centered group silhouette icon explaining that phone number and contacts are requested to connect people, with a Continue button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -135,6 +157,8 @@
     {
       "id": "ws933rdx",
       "file": "IMG_1661.PNG",
+      "title": "Phone number entry with numeric keypad",
+      "description": "Onboarding step asking for a number so contacts can find you, with country code selector, placeholder field and disabled text-me-a-code button.",
       "tags": [
         "Verification",
         "Text Field",
@@ -146,6 +170,8 @@
     {
       "id": "5fc71jt5",
       "file": "IMG_1662.PNG",
+      "title": "Connect contacts step with SMS code banner",
+      "description": "Contacts permission pitch with a privacy note on hashing, Connect Contacts and Not now actions, and an incoming verification code message banner on top.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -157,6 +183,8 @@
     {
       "id": "w4sp1pxz",
       "file": "IMG_1663.PNG",
+      "title": "Notification permission priming screen",
+      "description": "Bell icon with an explanation of restrained notification use, an Allow Notifications button and a Not now link.",
       "tags": [
         "Permission",
         "Button",
@@ -167,6 +195,8 @@
     {
       "id": "keyqpesj",
       "file": "IMG_1664.PNG",
+      "title": "System notification permission alert",
+      "description": "iOS alert asking to send notifications, with Don't Allow and Allow, over the dimmed priming screen.",
       "tags": [
         "Permission",
         "Dialog",
@@ -178,6 +208,8 @@
     {
       "id": "rkb5cqn5",
       "file": "IMG_1665.PNG",
+      "title": "Connect Twitter to find writers",
+      "description": "Onboarding step with a bird icon offering to import followed writers, a Connect Twitter button and Not now link.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -189,6 +221,8 @@
     {
       "id": "bzzk2c4g",
       "file": "IMG_1666.PNG",
+      "title": "Twitter sign-in consent alert",
+      "description": "System dialog asking to use twitter.com to sign in, over the dimmed connect step whose button shows a loading spinner.",
       "tags": [
         "Login",
         "Button",
@@ -200,6 +234,8 @@
     {
       "id": "4spp9cjb",
       "file": "IMG_1667.PNG",
+      "title": "No writers found empty state",
+      "description": "Pencil icon with a message that no feeds matched the people followed on Twitter, noting writers can be added manually, and a Next button.",
       "tags": [
         "Empty State",
         "Icon",
@@ -211,6 +247,8 @@
     {
       "id": "w6y7nagx",
       "file": "IMG_1668.PNG",
+      "title": "Suggested writers grid to follow",
+      "description": "Follow Writers screen with intro text, a four-column grid of writer avatars and names, and a button to go to the feed.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -224,6 +262,8 @@
     {
       "id": "dx8zbhzc",
       "file": "IMG_1669.PNG",
+      "title": "Writer grid with one selected",
+      "description": "Scrolled four-column grid of writers to follow, with a check badge on one selected avatar and a Take Me to the Feed button.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -238,6 +278,8 @@
     {
       "id": "k4fykkrv",
       "file": "IMG_1670.PNG",
+      "title": "Discover article feed with comments, dark",
+      "description": "Dark reading feed with Discover and Inbox tabs, article entries with source, tags and excerpt, quoted reader comments beneath, and a bottom tab bar.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -252,6 +294,8 @@
     {
       "id": "n9c6ms3j",
       "file": "IMG_1671.PNG",
+      "title": "Article reader view in dark mode",
+      "description": "Dark reader with publication byline, serif body text, listen button with word count, and a bottom toolbar for back, more, text settings, post and save.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -266,6 +310,8 @@
     {
       "id": "ndsbfpr7",
       "file": "IMG_1672.PNG",
+      "title": "Article overflow actions bottom sheet",
+      "description": "Bottom sheet over a dimmed article with Play, Save to Queue, Add to Favorites, Post, Share, Copy URL, View on Web and Report.",
       "tags": [
         "Article Detail",
         "Button",
@@ -280,6 +326,8 @@
     {
       "id": "kmghw108",
       "file": "IMG_1673.PNG",
+      "title": "Saved to queue toast over article",
+      "description": "Dark article reader with a centered translucent confirmation showing a bookmark icon after saving to the reading queue.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -294,6 +342,8 @@
     {
       "id": "0r9cxr7v",
       "file": "IMG_1674.PNG",
+      "title": "Reader display settings for theme and size",
+      "description": "Settings panel under a dark article with a theme selector, brightness slider, two font-size buttons and page dots showing the first page.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -305,6 +355,8 @@
     {
       "id": "8y6d342d",
       "file": "IMG_1675.PNG",
+      "title": "Reader typography settings for font and spacing",
+      "description": "Second page of the reader settings panel with a font picker and three line-spacing options, the middle one selected.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -317,6 +369,8 @@
     {
       "id": "hwjjx4dq",
       "file": "IMG_1676.PNG",
+      "title": "Compose post about an article",
+      "description": "Sheet with an attached article card, an optional comment prompt, a blue Post button and the dark keyboard open.",
       "tags": [
         "Post Detail",
         "Text Field",
@@ -329,6 +383,8 @@
     {
       "id": "ga78v0g8",
       "file": "IMG_1677.PNG",
+      "title": "Read-aloud with word highlight and mini player",
+      "description": "Dark article being narrated, the current word highlighted in blue, with a docked mini player showing time left and pause, above the reader toolbar.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -343,6 +399,8 @@
     {
       "id": "btb9zwwg",
       "file": "IMG_1678.PNG",
+      "title": "Expanded audio player over article",
+      "description": "Blue player sheet with publication logo, title, scrubber, skip and pause controls and playback speed, over the article with a highlighted word.",
       "tags": [
         "Audio Player",
         "Button",
@@ -356,6 +414,8 @@
     {
       "id": "adm0hp36",
       "file": "IMG_1679.PNG",
+      "title": "Search with suggested follows, dark",
+      "description": "Search tab with a field for articles, writers and users, and a list of suggested accounts each with avatar, publication and a plus button.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -370,6 +430,8 @@
     {
       "id": "8xzsfxxz",
       "file": "IMG_1680.PNG",
+      "title": "Empty activity tab with pulse icon",
+      "description": "Dark Activity screen with an add-friend button and a centered waveform icon saying to stay tuned, before any notifications exist.",
       "tags": [
         "Empty State",
         "Icon",
@@ -382,6 +444,8 @@
     {
       "id": "27p3qw5m",
       "file": "IMG_1681.PNG",
+      "title": "Reading queue with browser extension banner",
+      "description": "Dark Queue tab listing one saved article with a play-all button, and a dismissible bottom panel to add the Chrome extension by scanning a QR code.",
       "tags": [
         "Home",
         "Button",
@@ -396,6 +460,8 @@
     {
       "id": "5fwfth6k",
       "file": "IMG_1682.PNG",
+      "title": "QR scanner with extension setup steps",
+      "description": "Camera view for scanning a code, with a close button and three numbered steps for installing a desktop browser extension below.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -406,6 +472,8 @@
     {
       "id": "q9d9mvrh",
       "file": "IMG_1683.PNG",
+      "title": "Library tab with saved collection folders",
+      "description": "Dark Library list with colored icon rows for Favorites, Highlights, Recently viewed and Archive.",
       "tags": [
         "Home",
         "Tab",
@@ -418,6 +486,8 @@
     {
       "id": "kmr2nwvb",
       "file": "IMG_1684.PNG",
+      "title": "Inbox of followed writers and new posts",
+      "description": "Dark Inbox with a grid of followed writers showing unread badges and an add tile, above this week's newsletter posts with excerpts.",
       "tags": [
         "Browse & Discover",
         "Avatar",
@@ -432,6 +502,8 @@
     {
       "id": "maahgaec",
       "file": "IMG_1685.PNG",
+      "title": "Own profile with first post placeholder",
+      "description": "Dark profile with avatar, handle, Edit button, following and follower counts, and a skeleton card inviting a first article post.",
       "tags": [
         "User / Group Profile",
         "Avatar",
@@ -445,6 +517,8 @@
     {
       "id": "7pjfxygk",
       "file": "IMG_1686.PNG",
+      "title": "Settings sheet with colored icon rows",
+      "description": "Dark settings list covering integrations, push notifications, theme, browser extension, newsletters, data export, feedback and invite links.",
       "tags": [
         "Settings & Preferences",
         "Button",

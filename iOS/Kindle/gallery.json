@@ -436,6 +436,8 @@
     {
       "id": "qxfknzyw",
       "file": "IMG_6873.png",
+      "title": "Dictionary definition card for selected word",
+      "description": "Book page with one word selected, the highlight color popover above it and a bottom dictionary card giving pronunciation and definition.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -450,6 +452,8 @@
     {
       "id": "geggd42r",
       "file": "IMG_6874.png",
+      "title": "Book store page with free reading option",
+      "description": "Book detail with subscription banner, cover, author, rating, orange read and listen button, sample and list buttons and edition facts.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -464,6 +468,8 @@
     {
       "id": "exy7fzq7",
       "file": "IMG_6875.png",
+      "title": "Book borrowed confirmation with top picks",
+      "description": "Thank-you state saying the book will appear in the library, with Read and Listen Now, Continue Browsing and recommended covers.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -478,6 +484,8 @@
     {
       "id": "09d2skvn",
       "file": "IMG_6876.png",
+      "title": "About this book popup with author bio",
+      "description": "Modal over the reader with book summary, typical reading time and an author card with photo, Follow button and biography.",
       "tags": [
         "Bookmarks & Collections",
         "Card",
@@ -492,6 +500,8 @@
     {
       "id": "9qqjt7py",
       "file": "IMG_6877.png",
+      "title": "Opening page with large drop cap",
+      "description": "Distraction-free first page of a story with a drop cap, justified serif text and location and percent in the corners.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -502,6 +512,8 @@
     {
       "id": "373bz5qe",
       "file": "IMG_6878.png",
+      "title": "Audiobook onboarding showing narration download",
+      "description": "First of three illustrated steps with a magnified circle on the narration download control, page dots and a Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -512,6 +524,8 @@
     {
       "id": "0n7x9byw",
       "file": "IMG_6879.png",
+      "title": "Audiobook onboarding about player features",
+      "description": "Second step diagram pointing from the mini player to the full audio player, explaining speed and sleep timer, with Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Banner",
@@ -525,6 +539,8 @@
     {
       "id": "1hc12dp9",
       "file": "IMG_6880.png",
+      "title": "Audiobook onboarding on switching to reading",
+      "description": "Third step diagram showing the book icon returning from the audio player to text, with a Done button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Text Field",
@@ -537,6 +553,8 @@
     {
       "id": "0ebag6bd",
       "file": "IMG_6881.png",
+      "title": "Reader overview while audiobook downloads",
+      "description": "Page carousel with top toolbar and location slider, and a bottom audio bar showing download size, cancel link and greyed play.",
       "tags": [
         "Article Detail",
         "Text Field",
@@ -551,6 +569,8 @@
     {
       "id": "xpddryvg",
       "file": "IMG_6882.png",
+      "title": "Read-along with single word highlighted",
+      "description": "Story page during narration with one word shaded in grey as the audio reaches it.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -560,6 +580,8 @@
     {
       "id": "kb9ync71",
       "file": "IMG_6883.png",
+      "title": "Read-along with phrase highlighted",
+      "description": "Story page during narration with a multi-word phrase shaded grey to follow the audio.",
       "tags": [
         "Article Detail",
         "Text Field"
@@ -569,6 +591,8 @@
     {
       "id": "sfdz2eqb",
       "file": "IMG_6884.png",
+      "title": "Full-screen audiobook player",
+      "description": "Player with top icons for contents, speed, sleep timer and bookmark, square cover art, skip 30 and play controls, and a progress slider.",
       "tags": [
         "Bookmarks & Collections",
         "Button",

@@ -13,6 +13,8 @@
     {
       "id": "bjpzj4tm",
       "file": "20190114_011246000_iOS.png",
+      "title": "Returning user sign-in with two options",
+      "description": "Welcome-back screen with Facebook and email pill buttons and a privacy reassurance line.",
       "tags": [
         "Login",
         "Button",
@@ -24,6 +26,8 @@
     {
       "id": "tb3exgfb",
       "file": "20190114_011257000_iOS.png",
+      "title": "Terms acceptance with unchecked box",
+      "description": "Privacy policy and terms document with green curved header, agreement checkbox and disabled OK button.",
       "tags": [
         "Signup",
         "Checkbox",
@@ -35,6 +39,8 @@
     {
       "id": "h3yr3dx1",
       "file": "20190114_011306000_iOS.png",
+      "title": "Terms scrolled to end and accepted",
+      "description": "End of the legal text with company contact details, the agreement box ticked and OK enabled.",
       "tags": [
         "Confirmation",
         "Checkbox",
@@ -46,6 +52,8 @@
     {
       "id": "mjd3gb7s",
       "file": "20190114_011323000_iOS.png",
+      "title": "Health goal selection on green gradient",
+      "description": "Goal question with three large white pill cards for being healthier, losing weight or gaining weight.",
       "tags": [
         "Goal & Task",
         "Button",
@@ -56,6 +64,8 @@
     {
       "id": "w0pva6hw",
       "file": "20190114_011336000_iOS.png",
+      "title": "Basics intro asking female or male",
+      "description": "Your basics step greeting the user with two green buttons to choose sex.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -66,6 +76,8 @@
     {
       "id": "kc92r1cc",
       "file": "20190114_011346000_iOS.png",
+      "title": "Age entry with number pad",
+      "description": "Empty age, height and weight fields with unit toggles, age focused, and a keypad with Cancel and Next.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -78,6 +90,8 @@
     {
       "id": "e62r98wx",
       "file": "20190114_011354000_iOS.png",
+      "title": "Height picker in feet and inches",
+      "description": "Basics form with empty height and weight fields and a two-column feet and inches wheel at the bottom.",
       "tags": [
         "Account Setup",
         "Text Field",
@@ -89,6 +103,8 @@
     {
       "id": "1rdarj0a",
       "file": "20190114_011420000_iOS.png",
+      "title": "Completed body basics with emoji values",
+      "description": "Sex toggle selected and age, height and weight filled, each with an emoji, above a Next button.",
       "tags": [
         "Account Setup",
         "Button",
@@ -100,6 +116,8 @@
     {
       "id": "557etaw6",
       "file": "20190114_011424000_iOS.png",
+      "title": "Register account prompt to save settings",
+      "description": "Registration step with Facebook and email pill buttons and a note about not sharing without permission.",
       "tags": [
         "Signup",
         "Button",
@@ -111,6 +129,8 @@
     {
       "id": "v6kmdwr8",
       "file": "20190114_011427000_iOS.png",
+      "title": "Empty email registration form",
+      "description": "Envelope illustration over email, password and first name fields, with a disabled Done bar and keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -122,6 +142,8 @@
     {
       "id": "8g5y2h2e",
       "file": "20190114_011447000_iOS.png",
+      "title": "Registration form validated with checkmarks",
+      "description": "Email, masked password and first name filled with green ticks and an active Done bar above the keyboard.",
       "tags": [
         "Signup",
         "Text Field",
@@ -134,6 +156,8 @@
     {
       "id": "32b5645q",
       "file": "20190114_011455000_iOS.png",
+      "title": "Recommended diet plan card",
+      "description": "Plan suggestion with an avocado card, short pitch, two checked benefits, Try This Plan and Not Now.",
       "tags": [
         "Home",
         "Card",
@@ -147,6 +171,8 @@
     {
       "id": "ybp96gem",
       "file": "20190114_011503000_iOS.png",
+      "title": "Premium paywall with three durations, dark",
+      "description": "Dark premium screen with score carousel, three subscription cards with the middle marked popular, and a gradient button.",
       "tags": [
         "Subscription & Paywall",
         "Button",
@@ -160,6 +186,8 @@
     {
       "id": "hvztce9f",
       "file": "20190114_011521000_iOS.png",
+      "title": "Notification pre-prompt with success statistic",
+      "description": "Screen mimicking a notification banner, claiming higher success, with Trigger Notifications and Not Now.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -170,6 +198,8 @@
     {
       "id": "gnydz84c",
       "file": "20190114_011528000_iOS.png",
+      "title": "System notification alert over pre-prompt",
+      "description": "iOS notification permission dialog over the dimmed success statistic screen.",
       "tags": [
         "Permission",
         "Button",
@@ -181,6 +211,8 @@
     {
       "id": "7g2mtg5r",
       "file": "20190114_011545000_iOS.png",
+      "title": "First breakfast search prompt",
+      "description": "Green meal screen with a focused search pill, a large hint to add a food and the keyboard.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -194,6 +226,8 @@
     {
       "id": "y9xye34x",
       "file": "20190114_011554000_iOS.png",
+      "title": "Food search results with add buttons",
+      "description": "Results for eggs listing name, calories and serving with plus buttons, under the search field with keyboard open.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -207,6 +241,8 @@
     {
       "id": "4nhsa734",
       "file": "20190114_011559000_iOS.png",
+      "title": "Food added confirmation in meal log",
+      "description": "Breakfast screen showing the just-added item with a green check, plus camera and Done buttons.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -221,6 +257,8 @@
     {
       "id": "c0xq1jcn",
       "file": "20190114_011607000_iOS.png",
+      "title": "Apple mascot dialog to enable health sync",
+      "description": "Modal with a cartoon apple asking to enable Apple Health and notifications, with Enable and Later.",
       "tags": [
         "Guided Tour & Tutorial",
         "Avatar",
@@ -233,6 +271,8 @@
     {
       "id": "a9mf287r",
       "file": "20190114_011613000_iOS.png",
+      "title": "System health data access permissions",
+      "description": "iOS Health Access sheet with all categories off, Turn All Categories On and read-data toggles.",
       "tags": [
         "Permission",
         "Checkbox",
@@ -244,6 +284,8 @@
     {
       "id": "5x1892qd",
       "file": "20190114_011624000_iOS.png",
+      "title": "Meal search highlighting photo camera",
+      "description": "Breakfast search prompt with an animated camera button beside the search field and keyboard open.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -257,6 +299,8 @@
     {
       "id": "df88q466",
       "file": "20190114_011653000_iOS.png",
+      "title": "Meal log with just added and recent",
+      "description": "Breakfast list showing a newly added food with check and a recent item with plus, then Done.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -271,6 +315,8 @@
     {
       "id": "yrgk5akq",
       "file": "20190114_011658000_iOS.png",
+      "title": "Calorie diary with remaining ring",
+      "description": "Diary with premium discount banner, calories-left ring, eaten and burned, macros, date switcher and promo cards.",
       "tags": [
         "Home",
         "Badge",
@@ -285,6 +331,8 @@
     {
       "id": "vsqdxbdv",
       "file": "20190114_011719000_iOS.png",
+      "title": "Daily progress and intake breakdown",
+      "description": "Detail view with a weekly calorie chart and progress bars for calories, carbs, protein and fat above an upgrade pitch.",
       "tags": [
         "Dashboard",
         "Text Field",
@@ -295,6 +343,8 @@
     {
       "id": "hqhkhyvq",
       "file": "20190114_011742000_iOS.png",
+      "title": "Diary meals list with score card",
+      "description": "Scrolled diary with a health score announcement card, logged breakfast with a face rating and an add lunch row.",
       "tags": [
         "Home",
         "Button",
@@ -309,6 +359,8 @@
     {
       "id": "djkgf2ng",
       "file": "20190114_011750000_iOS.png",
+      "title": "Health test food preference question",
+      "description": "Question one of 41 with a curved green header, four plain answer rows and a disabled Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -319,6 +371,8 @@
     {
       "id": "jt5fyw1k",
       "file": "20190114_011755000_iOS.png",
+      "title": "Food preference answer selected",
+      "description": "Same preference question with the no-preference row highlighted and ticked and Next enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -330,6 +384,8 @@
     {
       "id": "hdbybw53",
       "file": "20190114_011801000_iOS.png",
+      "title": "Health test allergy question",
+      "description": "Question two listing allergy rows from none to nuts with a disabled Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -341,6 +397,8 @@
     {
       "id": "w331jxvr",
       "file": "20190114_011808000_iOS.png",
+      "title": "Allergy question with none selected",
+      "description": "Allergy list with None highlighted and ticked and the Next button enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -352,6 +410,8 @@
     {
       "id": "avg9x921",
       "file": "20190114_012705000_iOS.png",
+      "title": "Current health score intro slide",
+      "description": "First of five explainer slides with a phone illustration showing a score bubble and a Next button.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -363,6 +423,8 @@
     {
       "id": "b4fcnwdn",
       "file": "20190114_012709000_iOS.png",
+      "title": "Score explainer with volume overlay",
+      "description": "Smarter Score slide with an apple core illustration, partly covered by the system volume indicator.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -375,6 +437,8 @@
     {
       "id": "def0t1km",
       "file": "20190114_012712000_iOS.png",
+      "title": "Smarter score explainer slide",
+      "description": "Second explainer slide with apple core artwork, text on analyzing tracking habits, page dots and Next.",
       "tags": [
         "Guided Tour & Tutorial",
         "Illustration",
@@ -386,6 +450,8 @@
     {
       "id": "vdva16s2",
       "file": "20190114_012717000_iOS.png",
+      "title": "Recommended intake explainer slide",
+      "description": "Fourth explainer slide with a checklist phone illustration and text about eating in balance.",
       "tags": [
         "Guided Tour & Tutorial",
         "Icon",
@@ -397,6 +463,8 @@
     {
       "id": "m6xb3973",
       "file": "20190114_012725000_iOS.png",
+      "title": "Health score gauge with rating bands",
+      "description": "Result screen with a vertical scale from off-track to perfect, a score bubble and a highlights section below.",
       "tags": [
         "Home",
         "Text Field"
@@ -406,6 +474,8 @@
     {
       "id": "pp4z0agb",
       "file": "20190114_012821000_iOS.png",
+      "title": "Empty lunch search with tracking options",
+      "description": "Lunch screen with search, camera, barcode and favorites options and a centered hint over a blank list.",
       "tags": [
         "Browse & Discover",
         "Search Bar",
@@ -418,6 +488,8 @@
     {
       "id": "em3ekdke",
       "file": "20190114_012857000_iOS.png",
+      "title": "Diet quiz question about cravings",
+      "description": "Question one of six on a purple header with large centered answer rows and a disabled Next.",
       "tags": [
         "Quiz",
         "Text Field",
@@ -429,6 +501,8 @@
     {
       "id": "rsraapg3",
       "file": "20190114_012911000_iOS.png",
+      "title": "Diet quiz weight loss question",
+      "description": "Question two with four answers, a thin progress bar and no selection yet.",
       "tags": [
         "Quiz",
         "Button",
@@ -440,6 +514,8 @@
     {
       "id": "vbm4eq0n",
       "file": "20190114_012934000_iOS.png",
+      "title": "Weight loss answer selected in quiz",
+      "description": "The weight loss question with one answer ticked and Next turned green.",
       "tags": [
         "Quiz",
         "Button",
@@ -452,6 +528,8 @@
     {
       "id": "581vghqd",
       "file": "20190114_012958000_iOS.png",
+      "title": "Quiz grocery shopping yes or no",
+      "description": "Question five with two tall answer rows, Yes ticked, progress bar and an active Next.",
       "tags": [
         "Quiz",
         "Button",
@@ -466,6 +544,8 @@
     {
       "id": "w7g97af6",
       "file": "20190114_013006000_iOS.png",
+      "title": "Meal plan detail with start button",
+      "description": "Plan page with an avocado gradient header, Start Plan, description, checklist of inclusions and an expert photo.",
       "tags": [
         "Home",
         "Button",
@@ -479,6 +559,8 @@
     {
       "id": "v13eddw8",
       "file": "20190114_013011000_iOS.png",
+      "title": "Meal plan expert quote section",
+      "description": "Scrolled plan page with a floating Start Plan button over a nutritionist portrait and a large quote on the diet.",
       "tags": [
         "Article Detail",
         "Avatar",
@@ -490,6 +572,8 @@
     {
       "id": "pr97xp95",
       "file": "20190114_013026000_iOS.png",
+      "title": "Diet plans hub with recommended hero",
+      "description": "Plans tab with a full-width recommended plan hero carousel, Read More, and rows of meal plan and diet cards.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -504,6 +588,8 @@
     {
       "id": "39j9n6ht",
       "file": "20190114_013032000_iOS.png",
+      "title": "Diet plan categories with colored cards",
+      "description": "Scrolled plans tab with balanced, keto and fasting, and health tool sections as horizontal gradient cards.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -518,6 +604,8 @@
     {
       "id": "nkjh7w8n",
       "file": "20190114_013052000_iOS.png",
+      "title": "Recipe home with trending and breakfast",
+      "description": "Recipes tab with search and filter, a featured category card carousel and breakfast recipe cards with calories.",
       "tags": [
         "Browse & Discover",
         "Card",
@@ -532,6 +620,8 @@
     {
       "id": "jzztp76g",
       "file": "20190114_013128000_iOS.png",
+      "title": "Recipe category filter with calorie ranges",
+      "description": "Categories modal listing a checked stew category and calorie range rows with radio circles and Done.",
       "tags": [
         "Browse & Discover",
         "Segmented Control",
@@ -543,6 +633,8 @@
     {
       "id": "276wvesf",
       "file": "20190114_013142000_iOS.png",
+      "title": "Filtered recipe results with removable chips",
+      "description": "Recipe search with two filter chips, a filter count badge and a single matching recipe card.",
       "tags": [
         "Browse & Discover",
         "Card",

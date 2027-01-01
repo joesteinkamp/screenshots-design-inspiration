@@ -14,6 +14,8 @@
     {
       "id": "019g1yq6",
       "file": "20190910_013303000_iOS.png",
+      "title": "Business chat privacy explainer sheet, dark",
+      "description": "Modal sheet of long body text explaining business messaging and privacy in Messages, with a title bar and Done button in dark mode.",
       "tags": [
         "Feature Info",
         "Text Field",
@@ -24,6 +26,8 @@
     {
       "id": "9a1smrv8",
       "file": "20190910_013703000_iOS.png",
+      "title": "Support complaint sent in business chat",
+      "description": "Messages thread with a branded pink header, one long outgoing complaint about network speeds marked Delivered, and the iMessage app strip.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -37,6 +41,8 @@
     {
       "id": "6kyeq5y3",
       "file": "20190910_013727000_iOS.png",
+      "title": "Automated reply with list picker card",
+      "description": "Business chat where the company replies with a greeting and a photo card asking whether the sender is a customer, to be tapped to answer.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -50,6 +56,8 @@
     {
       "id": "q04a71pw",
       "file": "20190910_013729000_iOS.png",
+      "title": "List picker sheet with two emoji answers",
+      "description": "Dark bottom sheet asking if you are a customer, with two emoji options, nothing selected and Deselect and Send dimmed.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -62,6 +70,8 @@
     {
       "id": "m79vcgq5",
       "file": "20190910_013734000_iOS.png",
+      "title": "List picker with an answer selected",
+      "description": "The customer question sheet with a blue checkmark on the first emoji option and the Deselect and Send actions enabled.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -74,6 +84,8 @@
     {
       "id": "eef0a8ve",
       "file": "20190910_013748000_iOS.png",
+      "title": "Chat prompt to log in and verify account",
+      "description": "Messages thread showing the chosen answer as a reply bubble, then a message and rich image card asking to get the app and log in.",
       "tags": [
         "Chat Detail",
         "Button",
@@ -87,6 +99,8 @@
     {
       "id": "r37t3ak4",
       "file": "20190910_013754000_iOS.png",
+      "title": "In-chat app store listing with Get button",
+      "description": "App Store sheet inside Messages showing the carrier app icon, Get button, rating, category rank and preview screenshots, dark theme.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -101,6 +115,8 @@
     {
       "id": "bh7k1mgq",
       "file": "20190910_013835000_iOS.png",
+      "title": "In-chat app store listing after install",
+      "description": "The same App Store sheet inside Messages with the button now reading Open, above ratings and preview screenshots.",
       "tags": [
         "Guided Tour & Tutorial",
         "Button",
@@ -115,6 +131,8 @@
     {
       "id": "0bgr4ygy",
       "file": "20190910_013838000_iOS.png",
+      "title": "Account verification login inside chat sheet",
+      "description": "White login form in a bottom sheet with phone or email and password fields, Face ID icon, two checkboxes, Log in button and help links.",
       "tags": [
         "Login",
         "Text Field",
@@ -128,6 +146,8 @@
     {
       "id": "xgqd0wct",
       "file": "20190910_013929000_iOS.png",
+      "title": "Processing spinner over account web menu",
+      "description": "Dimmed mobile account page listing support, store locator and coverage links with footer policies, overlaid by a Processing spinner box.",
       "tags": [
         "Loading",
         "Loading Indicator",
@@ -139,6 +159,8 @@
     {
       "id": "5wf5591k",
       "file": "20190910_014025000_iOS.png",
+      "title": "Returning user login with prefilled number",
+      "description": "Welcome back form in a chat sheet with a prefilled phone field, password field with Face ID, checkboxes, a Not Me link and Log in button.",
       "tags": [
         "Login",
         "Text Field",
@@ -152,6 +174,8 @@
     {
       "id": "s5x206pb",
       "file": "20190910_014056000_iOS.png",
+      "title": "Blank chat app sheet while loading",
+      "description": "Bottom sheet with the carrier header and close button over an entirely white body that has not loaded any content.",
       "tags": [
         "Loading",
         "Top Navigation Bar",
@@ -163,6 +187,8 @@
     {
       "id": "07yzwajj",
       "file": "20190910_014213000_iOS.png",
+      "title": "Password-only login with loading logo overlap",
+      "description": "Personalized welcome back screen with a password field, two checkboxes and Log in button, with the brand logo overlaid on the forgot password link.",
       "tags": [
         "Login",
         "Button",
@@ -176,6 +202,8 @@
     {
       "id": "27efnra8",
       "file": "20190910_014353000_iOS.png",
+      "title": "New message compose with in-chat app panel",
+      "description": "Dark New Message view of the business conversation, with the carrier app panel below offering help and a Log in button.",
       "tags": [
         "Chat Detail",
         "Text Field",
@@ -189,6 +217,8 @@
     {
       "id": "yk10x24y",
       "file": "20190910_015757000_iOS.png",
+      "title": "Typical network speed stats web page",
+      "description": "Mobile web page stacking large round icons with download, upload and latency figures, plus a floating chat with an expert button.",
       "tags": [
         "Feature Info",
         "Icon",
