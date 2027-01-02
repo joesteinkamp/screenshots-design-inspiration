@@ -176,6 +176,7 @@ async function main() {
   for (const r of settled) {
     if (r.status === "fulfilled") {
       const { source, items } = r.value;
+      if (!items) continue; // skipped, and said so itself
       console.log(`  ✓ ${source}: ${items.length} candidates`);
       okSources.push(source);
       raw.push(...items.map((c) => ({ ...c, feed: source })));

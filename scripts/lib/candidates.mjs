@@ -6,9 +6,9 @@ const NAME_NOISE = /\b(inc|llc|ltd|co|corp|the)\b|\.(io|com|app|ai|dev|co|xyz|so
 
 // Hosts where one domain serves many products. The path names the product.
 // Treating these as one product once dropped 49 of Product Hunt's 50 entries.
-const SHARED_BY_PATH = /^(producthunt\.com|github\.com|gitlab\.com|apps\.apple\.com|play\.google\.com|chromewebstore\.google\.com|huggingface\.co|testflight\.apple\.com)$/;
+const SHARED_BY_PATH = /^(producthunt\.com|github\.com|gitlab\.com|codeberg\.org|apps\.apple\.com|play\.google\.com|chromewebstore\.google\.com|huggingface\.co|testflight\.apple\.com)$/;
 // Hosts where each subdomain is its own product.
-const SHARED_BY_SUBDOMAIN = /\.(github\.io|gitlab\.io|vercel\.app|netlify\.app|pages\.dev|web\.app|firebaseapp\.com|herokuapp\.com|fly\.dev|onrender\.com|replit\.app|lovable\.app|framer\.(website|app)|webflow\.io|notion\.site|substack\.com|streamlit\.app|hf\.space)$/;
+const SHARED_BY_SUBDOMAIN = /\.(github\.io|workers\.dev|itch\.io|up\.railway\.app|gitlab\.io|vercel\.app|netlify\.app|pages\.dev|web\.app|firebaseapp\.com|herokuapp\.com|fly\.dev|onrender\.com|replit\.app|lovable\.app|framer\.(website|app)|webflow\.io|notion\.site|substack\.com|streamlit\.app|hf\.space)$/;
 
 export function normalizeName(name) {
   return String(name || "")
@@ -26,9 +26,9 @@ export function productKey(url) {
   try { u = new URL(url); } catch { return ""; }
   const host = u.hostname.replace(/^www\./, "").toLowerCase();
   if (SHARED_BY_PATH.test(host)) {
-    if (host === "play.google.com") return `${host}/${u.searchParams.get("id") || ""}`;
+    if (host === "play.google.com") return u.searchParams.get("id") ? `${host}/${u.searchParams.get("id").toLowerCase()}` : "";
     const parts = u.pathname.split("/").filter(Boolean);
-    const id = host === "apps.apple.com" ? parts.find((p) => /^id\d+$/.test(p)) : parts.slice(0, 2).join("/");
+    const id = host === "apps.apple.com" ? parts.find((p) => /^id\d+$/.test(p)) : parts.slice(0, /^(spaces|datasets)$/.test(parts[0]) ? 3 : 2).join("/");
     return id ? `${host}/${id.toLowerCase()}` : "";
   }
   if (SHARED_BY_SUBDOMAIN.test(host)) return host;
@@ -48,7 +48,10 @@ export function mergeCandidates(raw, { existing = new Set(), seen = { names: [],
     if (!c.name || !/^https?:\/\//i.test(c.url || "")) continue;
     const name = normalizeName(c.name), key = productKey(c.url);
     if (!name || existing.has(name) || seenNames.has(name) || (key && seenKeys.has(key))) continue;
-    const same = byName.get(name) || (key && byKey.get(key));
+    let same = (key && byKey.get(key)) || byName.get(name);
+    // One name, two sites of their own: different products. A Product Hunt page
+    // is only a listing, so there the name is all we have to go on.
+    if (same && productKey(same.url) !== key && byKey.get(key) !== same && ![same.url, c.url].some((x) => productKey(x).startsWith("producthunt.com/"))) same = null;
     if (same) {
       if (!same.sources.includes(c.source)) same.sources.push(c.source);
       same.tagline ||= c.tagline;
@@ -56,7 +59,7 @@ export function mergeCandidates(raw, { existing = new Set(), seen = { names: [],
       continue;
     }
     const item = { ...c, sources: [c.source] };
-    byName.set(name, item);
+    if (!byName.has(name)) byName.set(name, item);
     if (key) byKey.set(key, item);
     out.push(item);
   }

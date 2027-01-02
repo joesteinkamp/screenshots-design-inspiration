@@ -23,6 +23,8 @@ export const QUERY =
 const NOT_PRODUCTS =
   /(^|\.)(x\.com|twitter\.com|t\.co|youtube\.com|youtu\.be|instagram\.com|tiktok\.com|facebook\.com|linkedin\.com|reddit\.com|threads\.(net|com)|bsky\.app|twitch\.tv|discord\.(gg|com)|t\.me|medium\.com|substack\.com|patreon\.com|kickstarter\.com|gofundme\.com|amazon\.[a-z.]+|ebay\.com|etsy\.com|spotify\.com|music\.apple\.com|steampowered\.com|nytimes\.com|techcrunch\.com|theverge\.com|bloomberg\.com|reuters\.com|cnbc\.com|forbes\.com|wikipedia\.org|arxiv\.org|linktr\.ee|bit\.ly|lnkd\.in|forms\.gle|docs\.google\.com|opensea\.io|pump\.fun|dexscreener\.com)$/i;
 
+const STORES = /^(play\.google\.com|apps\.apple\.com|testflight\.apple\.com|chromewebstore\.google\.com)$/;
+
 function nameFrom(title, url) {
   const u = new URL(url);
   if (/(^|\.)producthunt\.com$/.test(u.hostname)) {
@@ -32,6 +34,8 @@ function nameFrom(title, url) {
     return fromTitle && !/^product hunt$/i.test(fromTitle) ? fromTitle : slug.replace(/-\d+$/, "").replace(/-/g, " ");
   }
   const host = u.hostname.replace(/^www\./, "");
+  if (STORES.test(host)) // the address holds only an id, so without a title there is no name
+    return clean(title).replace(/\u200e/g, "").split(/\s+[-–—|]\s+|:\s+|\s+on the App\s+Store/)[0].replace(/^(Google Play|App\s+Store)$/i, "").trim();
   const key = productKey(url);
   const word = (key.includes("/") ? key.split("/").pop() : key === host ? host.split(".")[0] : key.split(".")[0]).replace(/[^a-z0-9]/gi, "");
   // Page titles read "Name - tagline" or "Tagline | Name": use the part that matches the address.
@@ -54,7 +58,7 @@ export function parsePosts(data) {
       if (!name || inPost.has(key)) continue; // one post counts once per product
       inPost.add(key);
       const shared = key.includes("/");
-      const item = found.get(key) || { name, url: shared ? u.origin + u.pathname : u.origin, likes: 0 };
+      const item = found.get(key) || { name, url: shared ? u.origin + u.pathname + (u.hostname === "play.google.com" ? `?id=${encodeURIComponent(u.searchParams.get("id"))}` : "") : u.origin, likes: 0 };
       item.likes += likes;
       found.set(key, item);
     }
@@ -64,11 +68,12 @@ export function parsePosts(data) {
 }
 
 export async function fetchCandidates() {
-  const token = process.env.X_BEARER_TOKEN;
+  const token = process.env.X_BEARER_TOKEN?.trim();
   if (!token) {
     console.log("  – x: skipped, X_BEARER_TOKEN is not set");
-    return [];
+    return null;
   }
+  if (/[^\x21-\x7e]/.test(token)) throw new Error("X_BEARER_TOKEN is malformed"); // fetch would print it
   const params = new URLSearchParams({
     query: QUERY, max_results: String(MAX_POSTS), sort_order: "relevancy", "tweet.fields": "entities,public_metrics",
   });

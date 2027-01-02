@@ -32,7 +32,7 @@ are used in a way their terms permit (public APIs / published feeds, no site scr
 ### Turning on X
 
 X bills about $0.005 per post returned. Each run makes one search for at most
-100 posts, so a run costs at most about $0.50 and weekly runs about $2 a month
+100 posts (retried if X is busy), so a run costs at most about $0.50 and weekly runs about $2 a month
 (prices checked 2027-01-01). Buy credits and set a spending limit in the X
 developer console, then add the token as a repository secret named
 `X_BEARER_TOKEN`. Remove the secret to turn X off. Only product names and
@@ -63,8 +63,9 @@ node scripts/crawl-candidates.mjs --dry-run
 # A subset of sources:
 node scripts/crawl-candidates.mjs --sources hn,yc --limit 10
 
-# Full run (what CI does):
-node scripts/crawl-candidates.mjs --sources producthunt,yc,hn,github --limit 30
+# What CI does on Mondays, and on every other day:
+node scripts/crawl-candidates.mjs --sources producthunt,x,yc,hn,github --limit 30
+node scripts/crawl-candidates.mjs --sources producthunt --limit 10
 ```
 
 npm shortcuts: `npm run crawl` and `npm run crawl:dry-run`.
@@ -79,7 +80,8 @@ A product found by several sources becomes one row that lists them all, and thos
 rows come first.
 Previously-surfaced names and domains are persisted in
 [`seen.json`](seen.json) — committed by the crawler's own PR — so the same
-candidates don't reappear whether or not they were ultimately added.
+candidates don't reappear. Merge that PR to keep this record: closing it unmerged
+loses it, and its candidates can come back.
 
 ## Layout
 

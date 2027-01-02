@@ -7,8 +7,9 @@ name: Product candidate crawler
 
 on:
   schedule:
-    # Daily 09:00 UTC: Product Hunt's feed only holds 50 products.
-    - cron: '0 9 * * *'
+    # 09:00 UTC. Daily because Product Hunt's feed only holds 50 products.
+    - cron: '0 9 * * 1' # every source; the crawl step checks for this exact text
+    - cron: '0 9 * * 0,2-6' # Product Hunt only
   workflow_dispatch:
     inputs:
       sources:
@@ -52,7 +53,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          open=$(gh pr list --head crawler/candidates --state open --json number --jq length)
+          open=$(gh pr list --head crawler/candidates --state open --json isCrossRepository --jq 'map(select(.isCrossRepository | not)) | length')
           if [ "$open" != "0" ]; then
             git fetch origin crawler/candidates
             git checkout FETCH_HEAD -- crawler/candidates crawler/seen.json
@@ -66,12 +67,14 @@ jobs:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           SOURCES: ${{ github.event.inputs.sources }}
           LIMIT: ${{ github.event.inputs.limit }}
+          # Which schedule fired, not today's weekday: runs can start a day late.
+          SCHEDULE: ${{ github.event.schedule }}
         run: |
           if [ -z "$SOURCES" ]; then
             # Every day: a short list of new Product Hunt launches. Mondays: every
             # source, including X, which searches 7 days back and bills per post.
             SOURCES=producthunt; LIMIT=10
-            if [ "$(date -u +%u)" = "1" ]; then SOURCES=producthunt,x,yc,hn,github; LIMIT=30; fi
+            if [ "$SCHEDULE" = "0 9 * * 1" ]; then SOURCES=producthunt,x,yc,hn,github; LIMIT=30; fi
           fi
           node scripts/crawl-candidates.mjs --sources "$SOURCES" --limit "${LIMIT:-30}"
 
@@ -98,5 +101,6 @@ jobs:
             sources' images** — they're copyrighted.
 
             Merging this PR only records the candidate list + dedupe state; it
-            adds no gallery content. See `crawler/README.md` for how this works.
+            adds no gallery content. Add screenshots in a separate PR: this branch is
+            rebuilt daily and only keeps the crawler's own files. See `crawler/README.md` for how this works.
           delete-branch: false

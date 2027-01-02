@@ -14,8 +14,10 @@
 import { fetchText, clean, stripHtml, decodeEntities } from "./util.mjs";
 
 const FEED_URL = "https://www.producthunt.com/feed";
-// The feed also carries older products that are active again. Keep recent launches.
-const MAX_AGE_DAYS = 14;
+// The feed also carries old products that are active again. Its date is when the
+// page was made, often weeks before launch, and it has no launch date. So the
+// window is wide; seen.json is what stops repeats.
+const MAX_AGE_DAYS = 60;
 
 // Minimal RSS/Atom item extractor. PH's feed is Atom (<entry>), but we also
 // accept RSS (<item>) so the adapter survives a feed-format change.
