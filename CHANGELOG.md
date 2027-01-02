@@ -3,6 +3,17 @@
 Decisions behind AI-made changes to this repo — what changed, what prompted it,
 why this approach, and what was considered and rejected.
 
+## 2027-01-02 — Daily Product Hunt launches and optional X source (Claude)
+
+- **What:** Fixed a bug that kept 1 of 50 Product Hunt entries. Product Hunt now
+  runs daily and all sources run on Mondays. Unreviewed lists are kept. Added X,
+  off until a key is set.
+- **Original ask:** Crawl new Product Hunt products and popular mentions on X.
+- **Why this approach:** Product Hunt's feed holds only 50 products, so weekly
+  runs miss launches. X's official API costs at most about $0.50 a run.
+- **Rejected:** Scraping X, and a 14-day limit, because the feed has no launch
+  date.
+
 ## 2027-01-01 — Switched the screenshot tagger to Qwen3.5-4B (Claude)
 
 - **What:** Made Qwen3.5-4B the default, moved the tag list into a system
