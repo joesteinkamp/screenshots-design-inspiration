@@ -1,0 +1,102 @@
+<!doctype html><html><head><meta charset="utf-8"><title>CANARYTITLE</title>
+<style>body{font:18px/1.5 Helvetica;margin:24px;background:#fff;color:#111}section{display:inline-block;width:420px;margin:6px;vertical-align:top}
+.pseudo::before{content:"Canarypseudo Smith"}.attr::after{content:attr(data-n)}#bg{width:300px;height:36px}img,canvas,iframe{border:0;height:40px;width:300px}</style></head><body>
+<h1>Settings</h1>
+<div id="all"></div>
+<script>
+// Every name and number here is made up.
+const only = new URLSearchParams(location.search).get("only");
+window.__fixture = { saves: 0, resizes: 0, fetches: 0, calls: 0 };
+const called = () => { if (!/pageBackground/.test(new Error().stack)) window.__fixture.calls++; }; // Ardia itself reads the page colour
+if (only === "tamper") { // overrides built-ins, as analytics scripts and hostile pages do
+  const gcs = getComputedStyle; window.getComputedStyle = (...a) => { called(); return gcs(...a); };
+  for (const k of ["getBoundingClientRect", "matches"]) { const f = Element.prototype[k]; Element.prototype[k] = function (...a) { called(); return f.apply(this, a); }; }
+  setTimeout(() => { String.prototype.replace = function () { called(); return String(this); }; }, 200);
+}
+addEventListener("resize", () => window.__fixture.resizes++);
+const realFetch = window.fetch; window.fetch = (...a) => { window.__fixture.fetches++; return realFetch(...a); };
+const svgUrl = (t) => "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="300" height="40"><text y="26" font-size="20" font-family="Helvetica">${t}</text></svg>`);
+// Stands in for a photo: no text, so only its red gives it away.
+const FACE = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="90" height="90"><circle cx="45" cy="45" r="44" fill="#f00"/></svg>').replace(/'/g, "%27");
+const css = (t) => { const s = document.createElement("style"); s.textContent = t; document.head.append(s); };
+const QR = "0000000000000000000000000000000|0111111100010001001110011111110|0100000100100010000111010000010|0101110101001000100101010111010|0101110100100110010110010111010|0101110100100110010110010111010|0100000100011101111011010000010|0111111101010101010101011111110|0000000001001000101100000000000|0111011111000100011001110001000|0101101011101110111101010010010|0010010101011101111100011101110|0011100000110111011001100100100|0001100110011001111011110010110|0100111000011001100100110010010|0100110101110010010100101110110|0110110010001000111111101010100|0111101111000100001111110010110|0000001001011110010001110011010|0101111101111101000000110100110|0010101000110111111101001110100|0101101111011001011011111100000|0000000001011001011111000101110|0111111101100010011111010110110|0100000101001000001101000110000|0101110101010100001001111100010|0101110100011110011001100101110|0101110101101101000001001110010|0100000101100111001111010000100|0111111101111001011011001100110|0000000000000000000000000000000";
+const lines = (e, safe, rest) => { e.style.cssText = "font-size:16px"; e.innerHTML = [...Array(safe).fill("Notifications"), ...rest].map((t) => `<div style='line-height:30px'>${t}</div>`).join(""); };
+const S = {
+  clean: (e) => e.innerHTML = "<p>Projects</p><p>Notifications</p><p>Dashboard</p>",
+  text: (e) => e.textContent = "Canarytext Johnson owes $48,213.77",
+  email: (e) => e.textContent = "canary.person@privatecorp.com",
+  phone: (e) => e.textContent = "+1 (314) 867-2209",
+  cjk: (e) => e.textContent = "山田太郎",
+  input: (e) => { e.innerHTML = "<input style='font-size:18px;width:300px'>"; e.firstChild.value = "Canaryinput Garcia"; },
+  placeholder: (e) => e.innerHTML = "<input style='font-size:18px;width:300px' placeholder='Canaryplace Nguyen'>",
+  textarea: (e) => { e.innerHTML = "<textarea style='font-size:18px'></textarea>"; e.firstChild.value = "Canaryarea Patel"; },
+  select: (e) => e.innerHTML = "<select style='font-size:18px'><option>Canaryselect Lopez</option></select>",
+  openShadow: (e) => e.attachShadow({ mode: "open" }).innerHTML = "<b>Canaryshadow Kim</b>",
+  closedShadow: (e) => e.attachShadow({ mode: "closed" }).innerHTML = "<b>Canaryclosed Evans</b>",
+  svg: (e) => e.innerHTML = "<svg width=300 height=40><text y=26 font-size=20>Canarysvg Brown</text></svg>",
+  pseudo: (e) => e.innerHTML = "<div class=pseudo></div>",
+  attr: (e) => e.innerHTML = "<div class=attr data-n='Canaryattr Wilson'></div>",
+  background: (e) => { e.innerHTML = "<div id=bg></div>"; e.firstChild.style.backgroundImage = `url("${svgUrl("Canaryback Moore")}")`; },
+  image: (e) => { const i = new Image(); i.src = svgUrl("Canaryimage Clark"); e.append(i); },
+  canvas: (e) => { const c = document.createElement("canvas"); c.width = 300; c.height = 40; const x = c.getContext("2d"); x.font = "20px Helvetica"; x.fillText("Canarycanvas Lewis", 0, 26); e.append(c); },
+  iframe: (e) => { const f = document.createElement("iframe"); f.srcdoc = "<body style='font:20px Helvetica;margin:4px'>Canaryframe Walker"; e.append(f); },
+  rerender: (e) => { e.innerHTML = "<p id=rr></p>"; setInterval(() => document.getElementById("rr").textContent = "Canaryrerender Young", 40); },
+  inputRerender: (e) => { e.innerHTML = "<input id=ir style='font-size:18px;width:300px'>"; setInterval(() => document.getElementById("ir").value = "Canarytimer Allen", 40); },
+  editor: (e) => e.innerHTML = "<div contenteditable>Canaryeditor Adams private notes</div>",
+  saveById: (e) => { // finds its node by id and saves on a timer and on close, as many apps do
+    e.innerHTML = "<p id=doc contenteditable>Canarydoc Baker real words</p>";
+    const save = () => navigator.sendBeacon("/save", document.getElementById("doc")?.textContent ?? "MISSING");
+    setInterval(save, 100); addEventListener("pagehide", save); addEventListener("visibilitychange", save);
+  },
+  optionLabel: (e) => e.innerHTML = "<select style='font-size:18px;appearance:none;width:300px'><option label='Canarylabel Reed'></select>",
+  marker: (e) => e.innerHTML = "<style>.mk::marker{content:'Canarymarker Hughes '}</style><ul style='margin-left:200px'><li class=mk></ul>",
+  listString: (e) => { e.innerHTML = "<ul style='margin-left:200px'><li></ul>"; e.firstChild.style.listStyleType = '"Canarylist Price "'; },
+  counterStyle: (e) => e.innerHTML = "<style>@counter-style cn{system:cyclic;symbols:'Canarycounter';suffix:' '}</style><ol style='list-style-type:cn;margin-left:200px'><li></ol>",
+  upsideDown: (e) => e.innerHTML = "<p style='transform:rotate(180deg)'>Canaryflip Oyelaran owes 48213</p>",
+  faint: (e) => e.innerHTML = "<p style='color:#f6f6f6'>Canaryfaint Oyelaran owes 48213</p>",
+  emoji: (e) => e.textContent = "\u{1F912}\u{1F930}",
+  big: (e) => { for (let i = 0; i < 6000; i++) { const d = document.createElement("div"); d.textContent = "Canarybig row " + i; e.append(d); } },
+  photoInput: (e) => e.innerHTML = `<input type=image src="${FACE}" width=90 height=90>`,
+  photoContent: (e) => e.innerHTML = `<div style='content:url("${FACE}");width:90px;height:90px'></div>`,
+  photoMask: (e) => e.innerHTML = `<div style='-webkit-mask-image:url("${FACE}");background:#f00;width:90px;height:90px'></div>`,
+  photoFilter: (e) => e.innerHTML = `<svg width=40 height=40><filter id=ff x=0 y=0 width=1 height=1><feImage href="${FACE}"/></filter><rect width=40 height=40 filter="url(#ff)"/></svg>`,
+  photoLetter: (e) => e.innerHTML = `<style>.fl::first-letter{background:url("${FACE}");font-size:80px}</style><p class=fl>A</p>`,
+  photoMarker: (e) => e.innerHTML = `<style>.pm::marker{content:url("${FACE}")}</style><ul style='margin-left:120px'><li class=pm></ul>`,
+  photoClosed: (e) => e.attachShadow({ mode: "closed" }).innerHTML = `<img src="${FACE}" width=90 height=90>`,
+  // From the second review: CSS and SVG drawing tricks. Rotated so the scan alone cannot catch the text.
+  bodyBefore: () => css("body::before{content:'Canarybody Owens';display:block;transform:rotate(180deg);width:400px}"),
+  nestedCounter: (e) => { css("@media all{@counter-style nc{system:cyclic;symbols:'Canarynested';suffix:' '}}"); e.innerHTML = "<ol style='list-style-type:nc;transform:rotate(180deg);width:200px;margin:0'><li></ol>"; },
+  beforeMarker: (e) => { css(".bm::before{content:'';display:list-item;list-style:inside 'Canarybefore Holt'}"); e.innerHTML = "<div class=bm style='transform:rotate(180deg)'></div>"; },
+  photoOverflow: (e) => e.innerHTML = "<svg width=40 height=40 style='overflow:visible'><path d='M0 0H380V90H0Z' fill='#f00'/></svg>",
+  photoClip: (e) => e.innerHTML = "<div style='width:90px;height:90px;background-image:radial-gradient(#f00 40px,#fff 41px)'></div>",
+  photoLayers: (e) => e.innerHTML = "<div style='width:90px;height:90px;background-image:linear-gradient(#f00,#f00),linear-gradient(#fff,#fff)'></div>",
+  tamper: (e) => e.textContent = "Canarytamper Jones owes 48213",
+  iconFont: (e) => e.innerHTML = "<p>\uE001\uE002\uE003</p><p>\uE004</p>",
+  iconSpelled: (e) => e.innerHTML = "<p>" + [..."\uE001\uE002\uE003"].map((c) => `<i style="margin-right:5px">${c}</i>`).join("") + "</p>",
+  skinTone: (e) => e.textContent = "\u{1F3FD}",
+  qr: (e) => { e.style.cssText = "background:#fff;padding:24px;width:auto"; e.innerHTML = "<table style='border-collapse:collapse'>" + QR.split("|").map((r) => "<tr>" + [...r].map((c) => `<td style='padding:0;width:6px;height:6px;background:${c === "1" ? "#000" : "#fff"}'></td>`).join("") + "</tr>").join("") + "</table>"; },
+  // Ordinary markup that must not be blocked.
+  okTruncated: (e) => { for (let i = 0; i < 6; i++) e.insertAdjacentHTML("beforeend", "<div style='width:130px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis'>Canary quarterly planning notes " + i + "</div>"); },
+  // Safe lines with a few private ones, captured with scrubbing off.
+  mostlySafe: (e) => lines(e, 20, ["Notlflcations", "Dashbosrd"]),
+  twoPrivate: (e) => lines(e, 20, ["Canaryone Foster", "Canarytwo Bennett"]),
+  halfSafe: (e) => lines(e, 5, ["Canaryone Foster", "Canarytwo Bennett", "Canarythree Ward", "Canaryfour Diaz"]),
+  oneTerm: (e) => lines(e, 20, ["Zebulon Quill"]),
+  okNumbered: (e) => e.innerHTML = "<ol>" + "<li>Projects</li>".repeat(14) + "</ol>",
+  okDate: (e) => e.innerHTML = "<input type=date value='2026-04-09' style='font-size:18px'>",
+  okDetails: (e) => e.innerHTML = "<details open><p>Dashboard</p></details>",
+  okTable: (e) => e.innerHTML = "<table style='font-size:13px;width:420px;border-collapse:collapse'>" + Array.from({ length: 22 }, (_, i) => `<tr><td style='border:1px solid #ccc'>Canary row ${i}</td><td style='border:1px solid #ccc'>$${i * 7919}.50</td><td style='border:1px solid #ccc'>2026-0${i % 9 + 1}-14</td></tr>`).join("") + "</table>",
+  okKanban: (e) => { e.style.cssText = "display:flex;gap:10px;width:900px;font-size:11px"; for (let c = 0; c < 4; c++) e.insertAdjacentHTML("beforeend", "<div style='flex:1;background:#f4f4f5;border-radius:8px;padding:8px'><b>In progress</b>" + "<div style='background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);border-radius:6px;padding:8px;margin-top:8px'>Canary migrate billing service<br>CAN-482</div>".repeat(4) + "</div>"); },
+  linkedStyle: (e) => { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = `http://localhost:${location.port}/style.css`; document.head.append(l); e.innerHTML = "<div class=linked style='width:90px;height:90px'></div>"; },
+  photoDrawing: (e) => e.innerHTML = "<svg width=90 height=90><circle cx=45 cy=45 r=44 fill=#f00 /></svg>",
+};
+for (const [k, f] of Object.entries(S)) if (only === k || (only === "all" && !/^(big|upsideDown|faint|photo.*|ok.*|bodyBefore|nestedCounter|beforeMarker|qr|tamper|skinTone|linkedStyle|mostlySafe|twoPrivate|iconSpelled|halfSafe|oneTerm)$/.test(k))) {
+  const s = document.createElement("section"); document.getElementById("all").append(s); f(s);
+}
+// Any change to this page after it settles is a change an app could save.
+setTimeout(() => {
+  const own = /^(rr|ir)$/;
+  new MutationObserver((ms) => window.__fixture.saves += ms.filter((m) => !own.test(m.target.id)).length)
+    .observe(document, { subtree: true, childList: true, characterData: true, attributes: true });
+}, 300);
+</script></body></html>

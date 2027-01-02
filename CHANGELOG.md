@@ -3,6 +3,19 @@
 Decisions behind AI-made changes to this repo — what changed, what prompted it,
 why this approach, and what was considered and rejected.
 
+## 2027-01-02 — Signed-in screen capture with privacy checks (Claude)
+
+- **What:** Added the `capture-screens` skill and `scripts/capture/`. It
+  captures pages through Ardia or Playwright, replaces private text, scans the
+  result, and needs a person's approval.
+- **Original ask:** Automate screenshots using logged-in sessions, with privacy
+  checks.
+- **Why this approach:** The live page is only read; a scrubbed copy is
+  photographed in a separate tab, so nothing can be saved back to the app.
+- **Rejected:** Editing the live page (apps could save placeholder text),
+  blurring (can miss things), `playwright-cli` (saves page contents to disk),
+  and unattended signup.
+
 ## 2027-01-01 — Switched the screenshot tagger to Qwen3.5-4B (Claude)
 
 - **What:** Made Qwen3.5-4B the default, moved the tag list into a system
