@@ -4,7 +4,7 @@
 const ALIKE = Object.fromEntries([..."авекмнорстухіјѕαβεικνορτυχ"].map((c, i) => [c, "abekmhopctyxijsabeiknoptux"[i]]));
 const fold = (s) => s.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
   .replace(/[\p{L}\p{N}]+/gu, (w) => { const l = w.replace(/./gu, (c) => ALIKE[c] || c); return /^[a-z0-9]+$/.test(l) && /[a-z0-9]/.test(w) ? l : w; });
-const tokens = (s) => fold(s).match(/[\p{L}\p{N}]+/gu) || [];
+export const tokens = (s) => fold(s).match(/[\p{L}\p{N}]+/gu) || [];
 const squash = (s) => tokens(s).join("");
 
 // Recognition sometimes drops a space. Accept only whole known words run together.
@@ -13,6 +13,25 @@ function joined(t, words) {
   for (let i = 3; i <= t.length; i++)
     for (let j = 0; j <= i - 3 && !reach[i]; j++) if (reach[j] && words.has(t.slice(j, i))) reach[i] = true;
   return !!reach[t.length];
+}
+
+function edits(a, b) {
+  let row = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j++) next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] !== b[j - 1]));
+    row = next;
+  }
+  return row[b.length];
+}
+/**
+ * False if a line holds text that looks new, not a misread or cut-off safe word.
+ * One to three Latin letters or digits prove nothing: garbled icons read that way.
+ */
+export function nearMiss(line, { allow, issued }) {
+  const words = [...new Set([...allow, ...issued].flatMap(tokens))];
+  return tokens(line).every((t) => t.length === 1 || /^[a-z0-9]{1,3}$/.test(t) || /^[2347]+$/.test(t) || words.some((w) =>
+    w === t || (w.startsWith(t) && issued.some((s) => tokens(s).includes(w))) || edits(t, w) <= (t.length >= 8 ? 2 : t.length >= 4 ? 1 : 0)));
 }
 
 /**

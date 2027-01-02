@@ -44,7 +44,7 @@ function readPage(cfg) {
     "border-top-left-radius border-top-right-radius border-bottom-right-radius border-bottom-left-radius " +
     "border-collapse border-spacing background-color background-image box-shadow opacity visibility overflow-x overflow-y " +
     "transform transform-origin flex-direction flex-wrap justify-content align-items align-content align-self justify-self " +
-    "justify-items order row-gap column-gap grid-template-columns grid-template-rows grid-column-start grid-column-end " +
+    "justify-items order row-gap column-gap grid-template-areas grid-template-columns grid-template-rows grid-column-start grid-column-end " +
     "grid-row-start grid-row-end vertical-align table-layout color font-family font-size font-weight font-style " +
     "font-stretch font-variant-caps font-feature-settings line-height letter-spacing word-spacing text-align text-indent " +
     "text-transform text-decoration-line text-decoration-color text-decoration-style text-overflow white-space word-break " +
@@ -54,6 +54,7 @@ function readPage(cfg) {
   const layers = (v) => v.split(/,(?![^(]*\))/).length;
   function value(p, v) {
     if (p === "font-family" || p === "font-feature-settings") return /^[\w\s,"'.-]+$/.test(v) ? v : "";
+    if (p === "grid-template-areas") return /^[\w\s".-]+$/.test(v) ? v : ""; // names only, never drawn
     if (p === "background-image") // one simple fade; layered gradients can draw pictures
       return /^linear-gradient\(/.test(v) && !/gradient.*gradient|url|image/.test(v) && stops(v) <= 5 ? v : "";
     if (p === "box-shadow") return layers(v) <= 4 ? v : "";
@@ -208,6 +209,17 @@ async function drawCopy(page) {
   for (const f of later) f();
   await Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 4000))]);
 
+  // One icon character alone is an icon. Several side by side can spell something,
+  // even when each has an element of its own.
+  const glyphs = [], icons = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (icons.nextNode()) if (/^\s*\p{Co}\s*$/u.test(icons.currentNode.data)) {
+    const range = document.createRange(); range.selectNodeContents(icons.currentNode);
+    glyphs.push([icons.currentNode, range.getBoundingClientRect()]);
+  }
+  const touching = glyphs.filter(([n, a]) => glyphs.some(([m, b]) => m !== n && a.width && b.width && Math.abs(a.top - b.top) < a.height / 2 &&
+    Math.max(a.left, b.left) - Math.min(a.right, b.right) < 3));
+  for (const [n] of touching) n.data = "·";
+
   // Re-check what was drawn without trusting what readPage meant to send.
   const norm = (s) => s.replace(/\s+/g, " ").trim();
   const known = new Set([...page.allow, ...page.issued].map(norm));
@@ -216,5 +228,5 @@ async function drawCopy(page) {
   while (walk.nextNode()) { const s = walk.currentNode.data; if (/[\p{L}\p{N}\p{So}\p{Emoji_Modifier}]|\p{Co}.*\p{Co}/su.test(s) && !known.has(norm(s))) left++; }
   left += document.body.querySelectorAll("img,image,canvas,video,iframe,embed,object,script,foreignObject,use,[style],[href],[src]").length;
   if (/url\(|(^|[;,])content\s*:|path\(/.test(page.styles.join())) left++;
-  return left;
+  return [left, touching.length];
 }

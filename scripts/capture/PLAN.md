@@ -1,6 +1,6 @@
 # Plan: find products, create accounts, capture screens
 
-Status: capture is built and tested on fake pages only. The other two stages are proposals.
+Status: capture is built for Ardia and Playwright. Tested on fake pages, including one behind a sign-in, and on a few public sites. The other two stages are proposals.
 
 ```
 find (crawler, exists) -> user picks -> account (assisted) -> seed made-up data -> capture (built) -> user approves -> PR
@@ -32,7 +32,7 @@ See `.claude/skills/capture-screens/SKILL.md`.
 ## Three lenses
 
 - **User:** three decisions per product: pick, finish signup, approve images.
-- **Developer:** plain Node and one Swift file; no new dependencies. macOS only, because scanning uses Apple's on-device text recognition.
+- **Developer:** plain Node and one Swift file; nothing added to `package.json`; the Playwright option uses the installed `playwright-cli`. macOS only, because scanning uses Apple's on-device text recognition.
 - **Agent:** reason codes instead of page text, so an agent can act on a failure without seeing private content.
 
 ## What would prove this wrong
@@ -43,7 +43,9 @@ See `.claude/skills/capture-screens/SKILL.md`.
 
 ## Known limits
 
-- Tested on fake pages only. Real apps will look different in places: photos, charts, masked icons and numbered lists are simplified.
+- No one has yet reviewed a capture of a real signed-in app. Real apps will look different in places: photos, charts, masked icons and numbered lists are simplified.
+- The scan is a backstop, not proof: it can miss very faint or very short text. Replacing the text comes first, and a person looks last.
+- Some busy marketing pages are still blocked.
 - Small icons (up to 48px) and plain coloured boxes are kept as they are.
 - Opening a page can still mark things as read or show the user as online.
 - The approval step stops mistakes, not a program already running as the user.
@@ -54,4 +56,6 @@ See `.claude/skills/capture-screens/SKILL.md`.
 - Replacing text in the live page: editors can treat it as the user's edit and save it. Capture only reads the live page and photographs a scrubbed copy in a separate blank tab.
 - Swapping a scrubbed copy into the live tab (first version): an independent review showed apps that find nodes by id would save placeholder text over real data.
 - Copying the page's CSS and filtering it (second version): a second review drew private text and shapes with CSS the filter did not know. The copy now carries only an approved list of measured styles.
+- `playwright-cli` for capture: it prints page titles and saves page snapshots to disk. The Playwright library does neither.
+- Blocking a page for any unconfirmed line: text recognition misreads a few placeholders on every dense page, so almost no real page passed.
 - Blurring: it can miss things, and it makes poor design reference.
