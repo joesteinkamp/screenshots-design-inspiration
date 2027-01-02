@@ -3,6 +3,16 @@
 Decisions behind AI-made changes to this repo — what changed, what prompted it,
 why this approach, and what was considered and rejected.
 
+## 2027-01-01 — Switched the screenshot tagger to Qwen3.5-4B (Claude)
+
+- **What:** Made Qwen3.5-4B the default, moved the tag list into a system
+  message, turned reasoning off, replaced `fetch`, and pinned llama.cpp.
+- **Original ask:** Use a better local open model in GitHub Actions.
+- **Why this approach:** It's about the same download size with much higher
+  published vision scores. The prompt change keeps caching working.
+- **Rejected:** Qwen3.5-9B (slower for a small gain), Gemma 4 E4B (lower
+  scores), and Inkling 2 Mini and Qwen4-35B-A3B (too big for the runner).
+
 ## 2027-01-01 — One record per product, with permanent example IDs (Claude)
 
 - **What:** Replaced `tags.json` and page frontmatter with one `gallery.json`

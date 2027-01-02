@@ -29,7 +29,7 @@ export function fixture(t, files = {}, { vocabulary = VOCABULARY } = {}) {
 
   write(root, "_config.yml", "platforms: [Web, Android]\nphone_platforms: [Android]\n");
   write(root, "screenshot_tags.csv",
-    "Type,Group,Tag,Description\nScreens,A,Login,Sign in\nUI Elements,B,Button,Press\n" +
+    "Type,Group,Tag,Description\nScreens,A,Login,Sign in\nScreens,A,Dark Mode,Dark\nUI Elements,B,Button,Press\n" +
     "UI Elements,B,Card,Box\nUI Elements,B,Icon,Glyph\n");
   for (const [name, content] of Object.entries({ ...vocabulary, ...files })) write(root, name, content);
 

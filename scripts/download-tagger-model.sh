@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 #
-# Downloads Qwen2.5-VL-Instruct GGUF weights for local screenshot tagging.
+# Downloads GGUF vision model weights for local screenshot tagging.
 #
 # Files land in scripts/.models/ (gitignored). Re-running is a no-op once the
-# files exist; pass --force to redownload. The 3B and 7B filenames differ, so
-# both sizes can sit side by side and you can switch with TAGGER_MODEL_SIZE
+# files exist; pass --force to redownload. The filenames differ per size,
+# so they can sit side by side and you can switch with TAGGER_MODEL_SIZE
 # without redownloading.
 #
-# Pick a size with TAGGER_MODEL_SIZE=3b|7b (default 3b), or override the exact
+# Pick a size with TAGGER_MODEL_SIZE=4b|3b|7b (default 4b), or override the exact
 # artifacts with TAGGER_MODEL_REPO / TAGGER_MODEL_FILE / TAGGER_MMPROJ_FILE.
 # See scripts/lib/tagger-model.sh.
 

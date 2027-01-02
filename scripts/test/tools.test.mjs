@@ -216,6 +216,21 @@ test("auto-tag: counts only untagged stills, then tags and captions them", async
   assert.equal(exists(root, "Web/Acme/tags.json"), false);
 });
 
+test("auto-tag: Dark Mode is kept on dark screens and removed from light ones", async (t) => {
+  const root = fixture(t, {
+    "Web/Acme/dark.png": await picture(64, 128, "#111"),
+    "Web/Acme/light.png": await picture(64, 128, "#f8f8fc"),
+  });
+  const model = await fakeModel(t, () => ({
+    screens: ["Login", "Dark Mode"],
+    ui_elements: ["Button", "Card", "Icon"],
+  }));
+  const result = await runAsync(root, "auto-tag.mjs", "--backend", "local", "--local-url", model.url);
+  assert.equal(result.code, 0, result.all);
+  assert.deepEqual(entry(root, "Web/Acme", "dark.png").tags, ["Login", "Dark Mode", "Button", "Card", "Icon"]);
+  assert.deepEqual(entry(root, "Web/Acme", "light.png").tags, ["Login", "Button", "Card", "Icon"]);
+});
+
 test("auto-tag: a product sync cannot fix never sinks the run", async (t) => {
   const image = await picture(64, 128, "#00f");
   const broken = "---\nlayout: [unclosed\n---\n";
