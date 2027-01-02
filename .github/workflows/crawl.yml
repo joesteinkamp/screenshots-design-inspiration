@@ -7,18 +7,18 @@ name: Product candidate crawler
 
 on:
   schedule:
-    # Weekly, Mondays 09:00 UTC.
-    - cron: '0 9 * * 1'
+    # Daily 09:00 UTC: Product Hunt's feed only holds 50 products.
+    - cron: '0 9 * * *'
   workflow_dispatch:
     inputs:
       sources:
-        description: 'Comma-separated sources (yc,hn,github,producthunt)'
+        description: 'Comma-separated sources (producthunt,x,yc,hn,github). x is paid.'
         required: false
-        default: 'yc,hn,github,producthunt'
+        default: 'producthunt,yc,hn,github'
       limit:
         description: 'Max candidates per run'
         required: false
-        default: '15'
+        default: '30'
 
 permissions:
   contents: write
@@ -46,15 +46,34 @@ jobs:
       - name: Install Node dependencies
         run: npm ci
 
+      # The PR branch is rebuilt from master on every run. Start from the open
+      # PR's files so lists nobody has reviewed yet are added to, not replaced.
+      - name: Keep unreviewed lists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          open=$(gh pr list --head crawler/candidates --state open --json number --jq length)
+          if [ "$open" != "0" ]; then
+            git fetch origin crawler/candidates
+            git checkout FETCH_HEAD -- crawler/candidates crawler/seen.json
+          fi
+
       - name: Crawl for product candidates
         env:
-          # Built-in token lifts the GitHub Search API rate limit; no other
-          # secrets are needed — every source is token-free or uses this.
+          # Built-in token lifts the GitHub Search API rate limit.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional and paid: without it the X source is skipped.
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          SOURCES: ${{ github.event.inputs.sources }}
+          LIMIT: ${{ github.event.inputs.limit }}
         run: |
-          node scripts/crawl-candidates.mjs \
-            --sources "${{ github.event.inputs.sources || 'yc,hn,github,producthunt' }}" \
-            --limit "${{ github.event.inputs.limit || '15' }}"
+          if [ -z "$SOURCES" ]; then
+            # Every day: a short list of new Product Hunt launches. Mondays: every
+            # source, including X, which searches 7 days back and bills per post.
+            SOURCES=producthunt; LIMIT=10
+            if [ "$(date -u +%u)" = "1" ]; then SOURCES=producthunt,x,yc,hn,github; LIMIT=30; fi
+          fi
+          node scripts/crawl-candidates.mjs --sources "$SOURCES" --limit "${LIMIT:-30}"
 
       - name: Open candidate PR
         uses: peter-evans/create-pull-request@v7
@@ -66,8 +85,8 @@ jobs:
           add-paths: |
             crawler/candidates/**
             crawler/seen.json
-          commit-message: "chore(crawler): weekly product candidates"
-          title: "Product candidates — weekly crawl"
+          commit-message: "chore(crawler): product candidates"
+          title: "Product candidates"
           body: |
             Automated discovery-only crawl. Each row in the manifest under
             `crawler/candidates/` is a **candidate** — a product found on a

@@ -1,7 +1,7 @@
 # Product candidate crawler
 
 A **discovery-only** crawler that surfaces newly-launched products worth adding
-to the gallery. It runs weekly (and on demand) as a GitHub Action, dedupes
+to the gallery. It runs daily for Product Hunt, on Mondays for every source, and on demand, as a GitHub Action, dedupes
 against the products already here, and opens a PR with a candidate manifest for
 a human to review.
 
@@ -18,15 +18,25 @@ a human to review.
 
 ## Sources
 
-All sources are token-free or use the built-in `GITHUB_TOKEN`, and all are used
-in a way their terms permit (public APIs / published feeds, no site scraping).
+All sources except X are token-free or use the built-in `GITHUB_TOKEN`, and all
+are used in a way their terms permit (public APIs / published feeds, no site scraping).
 
 | Source | How | Yields |
 |--------|-----|--------|
+| **Product Hunt** | Public **RSS feed** (`/feed`), daily | product name + tagline + PH post link |
+| **X** | Official recent-search API, Mondays. **Paid and off by default** | products linked from popular launch posts |
 | **Y Combinator** | `yc-oss/api` daily JSON (most recent batches) | company name + website |
 | **Hacker News "Show HN"** | Algolia HN Search API | launch title + product URL |
 | **GitHub** | Search API (recent, well-starred repos with a homepage) | repo name + homepage |
-| **Product Hunt** | Public **RSS feed** (`/feed`) | product name + tagline + PH post link |
+
+### Turning on X
+
+X bills about $0.005 per post returned. Each run makes one search for at most
+100 posts, so a run costs at most about $0.50 and weekly runs about $2 a month
+(prices checked 2027-01-01). Buy credits and set a spending limit in the X
+developer console, then add the token as a repository secret named
+`X_BEARER_TOKEN`. Remove the secret to turn X off. Only product names and
+addresses are kept, never posts, authors or counts.
 
 ### Deliberately excluded
 
@@ -54,7 +64,7 @@ node scripts/crawl-candidates.mjs --dry-run
 node scripts/crawl-candidates.mjs --sources hn,yc --limit 10
 
 # Full run (what CI does):
-node scripts/crawl-candidates.mjs --sources yc,hn,github,producthunt --limit 15
+node scripts/crawl-candidates.mjs --sources producthunt,yc,hn,github --limit 30
 ```
 
 npm shortcuts: `npm run crawl` and `npm run crawl:dry-run`.
@@ -63,7 +73,10 @@ npm shortcuts: `npm run crawl` and `npm run crawl:dry-run`.
 
 A candidate is dropped if its normalized name matches an existing gallery
 folder (folder names equal the `gallery-directory` frontmatter, so they are the
-catalog), or if its name/domain was already surfaced in a previous run.
+catalog), or if its name or address was already surfaced in a previous run. On
+shared sites such as Product Hunt or GitHub the path counts, not just the domain.
+A product found by several sources becomes one row that lists them all, and those
+rows come first.
 Previously-surfaced names and domains are persisted in
 [`seen.json`](seen.json) — committed by the crawler's own PR — so the same
 candidates don't reappear whether or not they were ultimately added.
@@ -79,5 +92,5 @@ scripts/
   crawl-candidates.mjs   # engine: fetch → normalize → dedupe → cap → write
   sources/
     util.mjs             # fetch + retry + text helpers
-    yc.mjs  hn.mjs  github.mjs  producthunt.mjs
+    producthunt.mjs  x.mjs  yc.mjs  hn.mjs  github.mjs
 ```

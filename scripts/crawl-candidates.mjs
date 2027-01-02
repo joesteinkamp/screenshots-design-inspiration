@@ -4,7 +4,7 @@
  * crawl-candidates.mjs
  *
  * Discovery-only product crawler. Pulls freshly-launched products from a set
- * of ToS-clean sources (YC, Hacker News "Show HN", GitHub, Product Hunt RSS),
+ * of ToS-clean sources (Product Hunt RSS, X API, YC, Hacker News "Show HN", GitHub),
  * dedupes them against the ~410 products already in the gallery and against a
  * persisted `crawler/seen.json`, then writes a human-reviewable candidate
  * manifest under `crawler/candidates/<date>.md`.
@@ -27,20 +27,20 @@ import { fetchCandidates as yc } from "./sources/yc.mjs";
 import { fetchCandidates as hn } from "./sources/hn.mjs";
 import { fetchCandidates as github } from "./sources/github.mjs";
 import { fetchCandidates as producthunt } from "./sources/producthunt.mjs";
+import { fetchCandidates as x } from "./sources/x.mjs";
+import { mergeCandidates, normalizeName, pick, productKey } from "./lib/candidates.mjs";
 import { loadPlatforms } from "./lib/platforms.mjs";
 
 // ---------------------------------------------------------------------------
 // Config
 // ---------------------------------------------------------------------------
 
-const SOURCES = { yc, hn, github, producthunt };
-const DEFAULT_LIMIT = 15;
+const SOURCES = { producthunt, x, yc, hn, github };
+// How many each source adds per round when filling the list.
+const WEIGHTS = { producthunt: 3, x: 3 };
+const DEFAULT_LIMIT = 30;
 const SEEN_PATH = "crawler/seen.json";
 const CANDIDATES_DIR = "crawler/candidates";
-
-// Company/legal suffixes and TLD-ish fragments stripped when normalizing a
-// name for dedupe. Keeps "Foo, Inc." and "Foo.io" from looking distinct.
-const NAME_NOISE = /\b(inc|llc|ltd|co|corp|the)\b|\.(io|com|app|ai|dev|co|xyz|so|sh)\b/gi;
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -64,30 +64,6 @@ function parseArgs() {
 
 function repoRoot() {
   return path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-}
-
-// Normalize a product name to a dedupe key: lowercase, drop diacritics, strip
-// legal/TLD noise and punctuation, collapse whitespace.
-function normalizeName(name) {
-  return String(name || "")
-    .normalize("NFKD")
-    .replace(/[̀-ͯ]/g, "") // drop decomposed combining accents
-    .toLowerCase()
-    .replace(NAME_NOISE, " ")
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
-}
-
-// Registrable-ish domain from a URL: hostname minus leading www., last two
-// labels. Good enough to catch "app.foo.com" vs "foo.com" as the same product.
-function domainOf(url) {
-  try {
-    const host = new URL(url).hostname.replace(/^www\./, "").toLowerCase();
-    const parts = host.split(".");
-    return parts.length > 2 ? parts.slice(-2).join(".") : host;
-  } catch {
-    return "";
-  }
 }
 
 // The set of names already represented as gallery folders (the folders are the
@@ -136,7 +112,7 @@ function suggestPlatform(candidate) {
 }
 
 function escapePipes(s) {
-  return String(s || "").replace(/\|/g, "\\|");
+  return String(s || "").replace(/\s+/g, " ").replace(/\|/g, "\\|");
 }
 
 function buildManifest(dateStr, candidates, stats) {
@@ -160,7 +136,7 @@ function buildManifest(dateStr, candidates, stats) {
   lines.push("|---|---------|-----|--------|-----------|---------|");
   for (const c of candidates) {
     lines.push(
-      `| [ ] | ${escapePipes(c.name)} | ${escapePipes(c.url)} | ${escapePipes(c.source)} | ` +
+      `| [ ] | ${escapePipes(c.name)} | ${escapePipes(c.url)} | ${escapePipes(c.sources.join(" + "))} | ` +
         `${c.platform} | ${escapePipes(c.tagline)} |`
     );
   }
@@ -202,36 +178,18 @@ async function main() {
       const { source, items } = r.value;
       console.log(`  ✓ ${source}: ${items.length} candidates`);
       okSources.push(source);
-      raw.push(...items);
+      raw.push(...items.map((c) => ({ ...c, feed: source })));
     } else {
       console.error(`  ✗ source failed: ${r.reason?.message || r.reason}`);
     }
   }
 
   // Dedupe: against existing gallery folders, against seen.json, and within
-  // this batch (first occurrence wins).
-  const existing = existingProductNames(root);
+  // this batch (repeats are folded into one row).
   const seen = loadSeen(root);
-  const seenNames = new Set(seen.names);
-  const seenDomains = new Set(seen.domains.filter(Boolean));
-  const batchNames = new Set();
-  const batchDomains = new Set();
-
-  const fresh = [];
-  for (const c of raw) {
-    if (!c.name || !c.url) continue;
-    const key = normalizeName(c.name);
-    const dom = domainOf(c.url);
-    if (!key) continue;
-    if (existing.has(key)) continue;
-    if (seenNames.has(key) || (dom && seenDomains.has(dom))) continue;
-    if (batchNames.has(key) || (dom && batchDomains.has(dom))) continue;
-    batchNames.add(key);
-    if (dom) batchDomains.add(dom);
-    fresh.push({ ...c, platform: suggestPlatform(c) });
-  }
-
-  const capped = fresh.slice(0, flags.limit);
+  const fresh = mergeCandidates(raw, { existing: existingProductNames(root), seen })
+    .map((c) => ({ ...c, platform: suggestPlatform(c) }));
+  const capped = pick(fresh, flags.limit, WEIGHTS);
 
   console.log(
     `\nFetched ${raw.length} raw · ${fresh.length} new after dedupe · ${capped.length} in manifest`
@@ -257,14 +215,16 @@ async function main() {
 
   // Persist: manifest file + updated seen.json (record everything we surfaced
   // so it doesn't reappear next run, accepted or not).
-  const outPath = path.join(root, CANDIDATES_DIR, `${dateStr}.md`);
+  // A second run on one day gets its own file rather than replacing the first.
+  let outPath = path.join(root, CANDIDATES_DIR, `${dateStr}.md`);
+  for (let n = 2; fs.existsSync(outPath); n++) outPath = path.join(root, CANDIDATES_DIR, `${dateStr}-${n}.md`);
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, manifest, "utf-8");
   console.log(`Wrote ${path.relative(root, outPath)}`);
 
   for (const c of capped) {
     seen.names.push(normalizeName(c.name));
-    const dom = domainOf(c.url);
+    const dom = productKey(c.url);
     if (dom) seen.domains.push(dom);
   }
   writeSeen(root, seen);
