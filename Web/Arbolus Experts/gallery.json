@@ -1,0 +1,62 @@
+{
+  "name": "Arbolus Experts",
+  "category": "Expert Networks",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Profile Management",
+    "Chat Interface",
+    "Survey",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "9nj6h6be",
+      "file": "64749fd64f38bb8792f3b1d0_export screem-09-p-800.png",
+      "title": "Expert account page with background and history",
+      "description": "Settings view with a profile header, contact, locations and industries cards on the left and collapsible background and role sections.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Card"
+      ],
+      "hash": "25b227e5254574d7"
+    },
+    {
+      "id": "n88wqdt3",
+      "file": "6474aeaf453365df38104fb0_web elementos-11-p-800.png",
+      "title": "Project support chat with consultation card",
+      "description": "Project chat with a channel list and a support thread, a who-is-here notice, a scheduled consultation card and a formatting composer.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Divider",
+        "Toast"
+      ],
+      "hash": "4ad427f4252687d1"
+    },
+    {
+      "id": "j3dgsd64",
+      "file": "6479bae07ce345b17375ac9b_web elementos-12 (1)-p-800.png",
+      "title": "Record video answer to survey question",
+      "description": "Split screen with a progress list of survey questions on the left and a webcam preview with a large red Record button on the right.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "b973e9157977bfea"
+    }
+  ]
+}

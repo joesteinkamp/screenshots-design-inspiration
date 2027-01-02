@@ -1,0 +1,103 @@
+{
+  "name": "MyWeather",
+  "category": "Utilities & System",
+  "styles": [
+    "Illustrated",
+    "Minimalist",
+    "Pastel Palette"
+  ],
+  "tags": [
+    "Card Layout",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "mpxn6ff0",
+      "file": "20181210_034204000_iOS.png",
+      "title": "Weather today with living indices timeline",
+      "description": "Timeline-style weather screen with current conditions, lifestyle index cards, moon phase, sun arc chart and daily forecasts.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Progress Indicator",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "523333aa9ec1b1b4"
+    },
+    {
+      "id": "hnmn7pz7",
+      "file": "20181210_034216000_iOS.png",
+      "title": "Weather module management checklist",
+      "description": "Settings list of weather modules with circular checks, nested sub-options, drag handles and a Reset button.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "cf462b582f64625f"
+    },
+    {
+      "id": "gpy81wbz",
+      "file": "20181210_034233000_iOS.png",
+      "title": "Clothing, sun and cold index advice",
+      "description": "Scrolled weather timeline with text advice for dressing, sun protection and catching colds, above moon and sunrise graphics.",
+      "tags": [
+        "Home",
+        "Text Field"
+      ],
+      "hash": "3e1c6c59459fe276"
+    },
+    {
+      "id": "ta4b47yk",
+      "file": "20181210_034307000_iOS.png",
+      "title": "Hourly forecast vertical timeline",
+      "description": "Hour-by-hour conditions and temperatures on a vertical yellow line, with a sunrise marker and the day's summary at top.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Segmented Control",
+        "Button"
+      ],
+      "hash": "807c4d1432e8d173"
+    },
+    {
+      "id": "4gn9rbea",
+      "file": "20181210_034314000_iOS.png",
+      "title": "Multi-city five-day forecast table",
+      "description": "World view comparing four cities in rows with daily icons and high and low temperatures, and add, edit and share buttons.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f5695aae8d34c793"
+    },
+    {
+      "id": "4ne0nesx",
+      "file": "20181210_034321000_iOS.png",
+      "title": "Shareable weather postcard carousel",
+      "description": "Share tab with a swipeable illustrated card for today and tomorrow, a tap-to-write caption line and an orange share button.",
+      "tags": [
+        "Home",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "d273b9905af62607"
+    }
+  ]
+}

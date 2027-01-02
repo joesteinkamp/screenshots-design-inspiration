@@ -1,0 +1,162 @@
+{
+  "name": "Learn",
+  "category": "Learning & Education",
+  "styles": [
+    "Colorful"
+  ],
+  "tags": [
+    "Card Layout",
+    "List View",
+    "Progress Indicator"
+  ],
+  "screenshots": [
+    {
+      "id": "mkg26djp",
+      "file": "20190113_233012000_iOS.png",
+      "title": "Updated terms consent dialog, unchecked",
+      "description": "GDPR terms modal over a dimmed course home with an unticked agreement box and disabled Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c5291fd067ee697f"
+    },
+    {
+      "id": "vs0bhmkf",
+      "file": "20190113_233020000_iOS.png",
+      "title": "Updated terms consent dialog, agreed",
+      "description": "Same terms modal with the box ticked and the green Continue button enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "a51b6f1c7d5bbfc2"
+    },
+    {
+      "id": "zp7d4tfd",
+      "file": "20190113_233028000_iOS.png",
+      "title": "Course home with progress ring",
+      "description": "Green learning home with zero percent ring, greeting and a swipeable course card listing its lessons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f69efcfa78089941"
+    },
+    {
+      "id": "xhsfbdjz",
+      "file": "20190113_233050000_iOS.png",
+      "title": "About screen promoting companion investing app",
+      "description": "About sheet with a download card for the investing app and rows for company info, share, rate and contact.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "1bc07fbb643daeba"
+    },
+    {
+      "id": "g1ycezeg",
+      "file": "20190113_233137000_iOS.png",
+      "title": "Lesson reader with play audio button, light",
+      "description": "Text lesson with bullets and numbered points, text size, night toggle and Close on top, and a floating Play Audio button.",
+      "tags": [
+        "Class & Lesson Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5f06608ecb306e90"
+    },
+    {
+      "id": "vxn304hs",
+      "file": "20190113_233142000_iOS.png",
+      "title": "Lesson reader with play audio button, dark",
+      "description": "The stock lesson in night mode with white text on black, a Day toggle and the floating audio button.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3a9d5b61d57d249c"
+    },
+    {
+      "id": "fvx7qx5y",
+      "file": "20190113_233147000_iOS.png",
+      "title": "Lesson text size slider open",
+      "description": "Lesson reader with a font size slider under the toolbar between small and large Aa labels.",
+      "tags": [
+        "Class & Lesson Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d829dec83bc1eb67"
+    },
+    {
+      "id": "y22ac5da",
+      "file": "20190113_233155000_iOS.png",
+      "title": "Lesson audio playing with pause button",
+      "description": "Lesson text with the floating button switched to Pause Audio.",
+      "tags": [
+        "Class & Lesson Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2506b7c8e73f27c3"
+    },
+    {
+      "id": "7vwxq4g7",
+      "file": "20190113_233225000_iOS.png",
+      "title": "Lesson end with next lesson card",
+      "description": "Bottom of a lesson with Play Audio and a raised card linking to the next lesson.",
+      "tags": [
+        "Class & Lesson Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bd21c479e47b8203"
+    },
+    {
+      "id": "gqhp8298",
+      "file": "20190113_233541000_iOS.png",
+      "title": "Course home with continue reading prompt",
+      "description": "Green home with 13 percent ring, encouragement, Continue Reading button and a Basics course card of lessons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8eb7f6c201c248ac"
+    },
+    {
+      "id": "9qyk3jj6",
+      "file": "20190113_234417000_iOS.png",
+      "title": "In-app message upselling investing app",
+      "description": "Chat-style popup from a team member over a dimmed lesson, with pitch text, Discover Invest button and emoji reactions.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "3014a379725f5f35"
+    },
+    {
+      "id": "n2qpfww8",
+      "file": "20190114_004810000_iOS.png",
+      "title": "Companion app promo modal with brand icons",
+      "description": "Modal with a collage of company app icons, headline, Download Invest button and Maybe Later over the course cards.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f45dd505923e94c8"
+    }
+  ]
+}

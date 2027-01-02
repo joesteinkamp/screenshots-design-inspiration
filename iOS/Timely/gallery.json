@@ -1,0 +1,79 @@
+{
+  "name": "Timely",
+  "category": "Work & Project Management",
+  "styles": [
+    "Light Mode",
+    "Minimalist",
+    "Pastel Palette",
+    "Bold Typography"
+  ],
+  "tags": [
+    "Card Layout",
+    "Onboarding Illustrations"
+  ],
+  "screenshots": [
+    {
+      "id": "qx9mdjs1",
+      "file": "20190114_010227000_iOS.png",
+      "title": "Time tracking onboarding: log time easily",
+      "description": "First intro slide with a blue logged hours card and ruler dial, headline, short copy and page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "632ab65d92924824"
+    },
+    {
+      "id": "exw3ytb7",
+      "file": "20190114_010240000_iOS.png",
+      "title": "Onboarding slide on automatic time tracking",
+      "description": "Intro slide with an illustration of a timeline of places, meetings and documents above copy about a desktop tracker.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3564cd00b2a306f8"
+    },
+    {
+      "id": "tbgrxj70",
+      "file": "20190114_010243000_iOS.png",
+      "title": "Onboarding slide promoting desktop companion",
+      "description": "Intro slide showing laptop, phone and watch mockups of a scheduling calendar, with a website link in the copy.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "18d30c049d4ca8d7"
+    },
+    {
+      "id": "nndt821e",
+      "file": "20190114_010249000_iOS.png",
+      "title": "Free trial sign-up slide with Login choice",
+      "description": "Last intro slide with a calendar illustration of the trial days, copy about the free trial and Login and Sign Up buttons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d93e63a39b5d35db"
+    },
+    {
+      "id": "ays5bhda",
+      "file": "20190114_010253000_iOS.png",
+      "title": "Trial sign-up form with keyboard open",
+      "description": "Form with Cancel and a disabled Start Trial, fields for name, email, password and company, and a link for existing accounts.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "ba1651a47a2d75e8"
+    }
+  ]
+}

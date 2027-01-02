@@ -1,0 +1,388 @@
+{
+  "name": "Dropbox",
+  "category": "Notes & Documents",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "File Management",
+    "Sidebar Navigation",
+    "Modal Onboarding",
+    "Grid & List Views"
+  ],
+  "screenshots": [
+    {
+      "id": "se0rybxt",
+      "file": "Screen Shot 2021-01-27 at 9.52.10 PM.png",
+      "title": "File storage home with recent and starred",
+      "description": "Home page with left navigation, upgrade banner, suggested, recent and starred sections and a column of create and upload actions.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Search Bar",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "5d4dda2d56cfa55c"
+    },
+    {
+      "id": "hj6pacmm",
+      "file": "Screen Shot 2021-01-27 at 9.53.08 PM.png",
+      "title": "Folder overview examples modal, team space",
+      "description": "Dialog with three space types, Team Space selected, previewing a welcome note with mentions and pinned folders on green.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "5a3420a2429a0f24"
+    },
+    {
+      "id": "7wc8hpf9",
+      "file": "Screen Shot 2021-01-27 at 9.53.11 PM.png",
+      "title": "Overview examples modal, project space",
+      "description": "Same dialog with Project Space selected, previewing drafts and final instructions and pinned folders on a coral background.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Toast"
+      ],
+      "hash": "f78d726b0aec00cb"
+    },
+    {
+      "id": "9fa9cvmk",
+      "file": "Screen Shot 2021-01-27 at 9.53.30 PM.png",
+      "title": "Overview examples modal, personal space",
+      "description": "Same dialog with Personal Space selected, previewing a note and checklist for vacation photos on an orange background.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Tab"
+      ],
+      "hash": "ce239982144d2b78"
+    },
+    {
+      "id": "0j0sr065",
+      "file": "Screen Shot 2021-01-27 at 9.53.58 PM.png",
+      "title": "Shared folders list on Recents tab",
+      "description": "Shared page with tabs and a table of folders with size and shared date, plus a Create shared folder button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "8e264157e30a196c"
+    },
+    {
+      "id": "9wynz05g",
+      "file": "Screen Shot 2021-01-27 at 9.54.01 PM.png",
+      "title": "Shared files tab empty state",
+      "description": "Shared page on the Files tab with one line saying shared files will appear there, over blank ruled rows.",
+      "tags": [
+        "Browse & Discover",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8843c42f25e7a651"
+    },
+    {
+      "id": "y6rce5vc",
+      "file": "Screen Shot 2021-01-27 at 9.54.08 PM.png",
+      "title": "File requests empty state with illustration",
+      "description": "Open and closed tabs, a New request button and a centred drawing with a prompt to request files from anyone.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "9aa4cb2c16de32a0"
+    },
+    {
+      "id": "rrcea39g",
+      "file": "Screen Shot 2021-01-27 at 9.54.23 PM.png",
+      "title": "Deleted files empty state with filters",
+      "description": "Trash page with a bin illustration, retention and upgrade note, and date, person and folder filters on the right.",
+      "tags": [
+        "Dashboard",
+        "Banner",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "587d64a8e8d98a8e"
+    },
+    {
+      "id": "f6yzhsvj",
+      "file": "Screen Shot 2021-01-27 at 9.54.44 PM.png",
+      "title": "File list with uploaded file selected",
+      "description": "All files table with a highlighted checked PDF row, preview details panel and an upload complete toast.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Toast"
+      ],
+      "hash": "35fe7125a09df8dc"
+    },
+    {
+      "id": "yzs7xt28",
+      "file": "Screen Shot 2021-01-27 at 9.54.52 PM.png",
+      "title": "PDF preview with comment panel",
+      "description": "Document viewer with a comment box, quick reply chips, right tool rail and upload toast.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "459eb69c68cff535"
+    },
+    {
+      "id": "3nfheb11",
+      "file": "Screen Shot 2021-01-27 at 9.54.59 PM.png",
+      "title": "PDF with first comment posted",
+      "description": "Viewer with a highlighted page outline and a comment thread showing resolve, edit, delete and a reply field.",
+      "tags": [
+        "Emails & Messages",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "69ff3b13b75324a9"
+    },
+    {
+      "id": "3nws32kz",
+      "file": "Screen Shot 2021-01-27 at 9.55.03 PM.png",
+      "title": "Sticker picker in PDF comment reply",
+      "description": "Open sticker grid with category tabs below the reply field of a comment on the document.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "7dd9fa350b6ef2f9"
+    },
+    {
+      "id": "616t7xye",
+      "file": "Screen Shot 2021-01-27 at 9.55.56 PM.png",
+      "title": "Commenting on highlighted PDF text",
+      "description": "Text passage highlighted in yellow with a draft comment, mention and Post controls, above earlier comments and a sticker.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Page Control",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "52db01d36810d2f7"
+    },
+    {
+      "id": "eqnfmkwg",
+      "file": "Screen Shot 2021-01-27 at 9.56.11 PM.png",
+      "title": "Area annotation box on PDF page",
+      "description": "Resizable yellow rectangle drawn around a paragraph with the comment list including a sticker at the side.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "a2a8e9b4cfe9fa9d"
+    },
+    {
+      "id": "hjq21kcs",
+      "file": "Screen Shot 2021-01-27 at 9.56.14 PM.png",
+      "title": "File details and activity sidebar",
+      "description": "PDF viewer with an info panel showing modified date, size, versions, connect apps prompt and activity, with an About tooltip.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "5570ea0d360724e3"
+    },
+    {
+      "id": "1jfhsgew",
+      "file": "Screen Shot 2021-01-27 at 9.56.20 PM.png",
+      "title": "Traffic insights upgrade panel",
+      "description": "PDF viewer with a side panel locked behind a paid plan, offering Try for free and Tell me more.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Button",
+        "Link",
+        "Avatar"
+      ],
+      "hash": "ab1a9730b7c05bdf"
+    },
+    {
+      "id": "2yx9qhsw",
+      "file": "Screen Shot 2021-01-27 at 9.56.26 PM.png",
+      "title": "Watermark editor in trial mode",
+      "description": "Dark editing view with a draft-watermarked page and controls for text, position, colour, rotation, opacity and size.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Slider",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "76f53da7558c8c0f"
+    },
+    {
+      "id": "nk8ntzg2",
+      "file": "Screen Shot 2021-01-27 at 9.56.39 PM.png",
+      "title": "E-signature account linking consent modal",
+      "description": "Two-panel dialog over the PDF promoting signature requests, with access terms, an agree checkbox and disabled Agree button.",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "d927c4a42d4f2498"
+    },
+    {
+      "id": "bqg9v1tv",
+      "file": "Screen Shot 2021-01-27 at 9.56.44 PM.png",
+      "title": "PDF viewer overflow actions menu",
+      "description": "More menu beside the details panel listing download, version history, comment toggles and unsubscribe.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "a9fb844f6c4f828e"
+    },
+    {
+      "id": "h2n6qhgb",
+      "file": "Screen Shot 2021-01-27 at 9.56.56 PM.png",
+      "title": "PDF viewer back button tooltip",
+      "description": "Document with details panel, page controls and a tooltip on the back arrow returning to the file list.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "ab039b920eacce2e"
+    },
+    {
+      "id": "jsspnfj0",
+      "file": "Screen Shot 2021-01-27 at 9.57.00 PM.png",
+      "title": "Add to starred tooltip on file name",
+      "description": "Document viewer hovering the star beside the filename, with the file details panel on the right.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "87bbe8eb699acf50"
+    },
+    {
+      "id": "znvg24n0",
+      "file": "Screen Shot 2021-01-27 at 9.57.11 PM.png",
+      "title": "Notifications dropdown with upgrade offer",
+      "description": "Bell menu open over the viewer showing one unread promotional notice with an Upgrade now button.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Page Control",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d505f32f51f0cbcf"
+    },
+    {
+      "id": "w9mgqe5r",
+      "file": "Screen Shot 2021-01-27 at 9.58.42 PM.png",
+      "title": "Folder overview note with tasks saved",
+      "description": "File list topped by a short checklist with a mention, selected PDF with preview and a toast that the overview changed.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "File Upload",
+        "Search Bar",
+        "Table",
+        "Toast"
+      ],
+      "hash": "544cdee29400e0a2"
+    },
+    {
+      "id": "9vebd4cb",
+      "file": "Screen Shot 2021-01-27 at 9.58.45 PM.png",
+      "title": "Editing folder overview with format toolbar",
+      "description": "Inline editor over the file list with a black formatting bar and Done, holding checklist items and text.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "333e61374934add3"
+    }
+  ]
+}

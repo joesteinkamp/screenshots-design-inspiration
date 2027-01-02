@@ -1,0 +1,90 @@
+{
+  "name": "Teamweek",
+  "category": "Work & Project Management",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Gantt Chart",
+    "Calendar",
+    "Project Management",
+    "Timeline",
+    "SaaS"
+  ],
+  "screenshots": [
+    {
+      "id": "5rkw6esy",
+      "file": "product_add_change_tasks-604f9828.png",
+      "title": "Task edit modal dragging a checklist item",
+      "description": "Timeline planner behind a dialog with project, dates, hours and notes, plus a checklist with one item being dragged.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Time Picker"
+      ],
+      "hash": "bb437c2f77f09fae"
+    },
+    {
+      "id": "j96pxarg",
+      "file": "product_group_months-73b89e92.png",
+      "title": "Team timeline with multi-day task bars",
+      "description": "Month planner with people in a left rail, a tinted top lane and blue, yellow, green and hatched time off bars.",
+      "tags": [
+        "Calendar",
+        "Card",
+        "Divider",
+        "Table",
+        "Tab"
+      ],
+      "hash": "b6cc17db90fc2301"
+    },
+    {
+      "id": "yy822bmr",
+      "file": "product_groups_view-8030bbb4.png",
+      "title": "Month team planner with time off bar",
+      "description": "Near-duplicate month view: three people's lanes of project bars, a hatched vacation block and a Month view switcher.",
+      "tags": [
+        "Calendar",
+        "Tab",
+        "Date Picker",
+        "Button",
+        "Tile",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "d22d0d54b388cbc4"
+    },
+    {
+      "id": "vfnk50ft",
+      "file": "product_projects_view-0da9c328.png",
+      "title": "Project timeline grouped by segments",
+      "description": "Marketing and Product lanes with yellow sprint bars, struck-through completed items and an Add Segment link.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Divider",
+        "Table",
+        "Top Navigation Bar"
+      ],
+      "hash": "d48adb940f481132"
+    },
+    {
+      "id": "ex7yz4ms",
+      "file": "product_zoom_levels-10843b21.png",
+      "title": "Timeline view range menu open",
+      "description": "Team planner with the bottom right menu listing week, month selected, three months and annual.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "ea43ca8c2e45622f"
+    }
+  ]
+}

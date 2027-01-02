@@ -1,0 +1,378 @@
+{
+  "name": "Quartz",
+  "category": "News & Reading",
+  "styles": [
+    "Editorial",
+    "Text-led",
+    "Minimalist",
+    "High Contrast"
+  ],
+  "tags": [
+    "News",
+    "Grid Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "3syf8tv5",
+      "file": "Screen Shot 2021-04-21 at 10.25.55 AM.png",
+      "title": "News homepage with three-column morning briefing",
+      "description": "Weekly guide at left, greeting with large protest photo and summary in the center, latest stories at right.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b76db1010fbb9642"
+    },
+    {
+      "id": "3aqzs8fg",
+      "file": "Screen Shot 2021-04-21 at 10.26.11 AM.png",
+      "title": "News site footer with link columns",
+      "description": "Bottom of the homepage with a membership button, discover, topics and more link lists and legal links.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b6cacd1f43060af7"
+    },
+    {
+      "id": "fbt6t5ca",
+      "file": "Screen Shot 2021-04-21 at 10.26.24 AM.png",
+      "title": "Slide-out navigation menu with search",
+      "description": "Open side drawer with search field, social icons and described section links over a dimmed homepage.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "56ceb4cfdd4784d2"
+    },
+    {
+      "id": "w7czz2p0",
+      "file": "Screen Shot 2021-04-21 at 10.26.29 AM.png",
+      "title": "Discover page with latest story cards",
+      "description": "Large page heading, section tabs with All selected and a three-card Latest row.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "b807007117323b8a"
+    },
+    {
+      "id": "ddbeyzp1",
+      "file": "Screen Shot 2021-04-21 at 10.26.38 AM.png",
+      "title": "Trending stories band and topics",
+      "description": "Gray band of three trending article cards followed by the start of a Topics section.",
+      "tags": [
+        "Home",
+        "Card",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "cab58f9f1b14f41d"
+    },
+    {
+      "id": "69327hw6",
+      "file": "Screen Shot 2021-04-21 at 10.26.44 AM.png",
+      "title": "Topic sections with icon headers",
+      "description": "Topic rows with circular icons and three image cards each, the cursor resting on one icon.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Grid List"
+      ],
+      "hash": "cbaf8c3fc2d8c257"
+    },
+    {
+      "id": "jcmtx048",
+      "file": "Screen Shot 2021-04-21 at 10.26.57 AM.png",
+      "title": "News homepage topic section and field guides",
+      "description": "Three-column story cards under a Work and management topic row, a More topics link, then a grey Field Guides band with another row of image cards.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "6ead72382d212fe5"
+    },
+    {
+      "id": "hg4xn4ye",
+      "file": "Screen Shot 2021-04-21 at 10.27.16 AM.png",
+      "title": "Latest stories feed with edition tabs",
+      "description": "Large centred Latest heading over tabs for each edition, followed by a single-column list of stories with square thumbnails and very large headlines.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "8883a5b72d9ae3cc"
+    },
+    {
+      "id": "netr1w59",
+      "file": "Screen Shot 2021-04-21 at 10.27.27 AM.png",
+      "title": "Topics dropdown open over topic index page",
+      "description": "Obsessions menu open at top left, listing topics with round thumbnails and one-line summaries, over a topic index page with blob-masked photos.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "091eff5f37c60a88"
+    },
+    {
+      "id": "zthpkyej",
+      "file": "Screen Shot 2021-04-21 at 10.27.29 AM.png",
+      "title": "Topic index with blob-shaped photo cards",
+      "description": "Centred Obsessions heading, intro text and two tabs above an offset grid of topics illustrated by photos cut into organic blob shapes.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "e9fedb9e03e247ad"
+    },
+    {
+      "id": "adn4t04y",
+      "file": "Screen Shot 2021-04-21 at 10.27.38 AM.png",
+      "title": "Topic landing page with collage hero",
+      "description": "Centred hero artwork collage above a large topic title, descriptive paragraph, art credit and tabs for essentials or all stories.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4ef1a242e9bac5f8"
+    },
+    {
+      "id": "qj9s1f5w",
+      "file": "Screen Shot 2021-04-21 at 10.27.42 AM.png",
+      "title": "Topic essentials with by-the-digits figures",
+      "description": "Narrow reading column on a topic page listing key statistics with blue highlighted numbers, then a Where to watch section with flag bullets.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "e1bef7cef8b0c710"
+    },
+    {
+      "id": "pjgv46ef",
+      "file": "Screen Shot 2021-04-21 at 10.27.49 AM.png",
+      "title": "Article header with large headline and hero photo",
+      "description": "Top of a news article with a small blue kicker, a two-line headline and a wide photo under the site navigation bar.",
+      "tags": [
+        "Article Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1a699fc694ddabd1"
+    },
+    {
+      "id": "8s0976e8",
+      "file": "Screen Shot 2021-04-21 at 10.27.53 AM.png",
+      "title": "Article body with byline and topic link",
+      "description": "Article scrolled below the hero image: caption, a related topic card, author byline with avatar, then serif body text with blue links.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "ab4b60c5231d1e0f"
+    },
+    {
+      "id": "vhm0qhhn",
+      "file": "Screen Shot 2021-04-21 at 10.28.02 AM.png",
+      "title": "Article paywall with membership benefits, light",
+      "description": "Faded article text gives way to a membership pitch with Start free trial and Log in buttons, above a grey box listing benefits with icons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "9bb4c7b9120bf82b"
+    },
+    {
+      "id": "az11ayw4",
+      "file": "Screen Shot 2021-04-21 at 10.28.09 AM.png",
+      "title": "Paywall benefits end and context card stack",
+      "description": "Bottom of the grey membership benefits box and a Japanese edition note, followed by an essentials section with a tappable stack of fact cards.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "1795cc019834bbb0"
+    },
+    {
+      "id": "te9y2e5n",
+      "file": "Screen Shot 2021-04-21 at 10.28.13 AM.png",
+      "title": "Tappable fact card with photo and statistic",
+      "description": "Story-style card with a segmented progress bar, a tip to tap to advance, and a One big number section with a market photo.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "8a7aa22a3f497215"
+    },
+    {
+      "id": "p690zarh",
+      "file": "Screen Shot 2021-04-21 at 10.28.28 AM.png",
+      "title": "Fact card pager above site footer",
+      "description": "End of the context card showing photo, highlighted statistic and previous and next arrows at 1 of 13, followed by a multi-column footer.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "72d6a54a013319b3"
+    },
+    {
+      "id": "8ctdr49f",
+      "file": "Screen Shot 2021-04-21 at 10.28.32 AM.png",
+      "title": "Featured projects dropdown menu open",
+      "description": "Navigation dropdown at top right listing editorial projects with circular artwork and summaries, over a Featured page with illustrated tiles.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "2f7e38d18f9f3028"
+    },
+    {
+      "id": "9de0y2q7",
+      "file": "Screen Shot 2021-04-21 at 10.28.36 AM.png",
+      "title": "Newsletter dropdown menu over featured page",
+      "description": "Emails menu open at top right listing newsletters with black circular icons and short descriptions, over the Featured landing page.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8fd4df602286b851"
+    },
+    {
+      "id": "337y6jnh",
+      "file": "Screen Shot 2021-04-21 at 10.28.40 AM.png",
+      "title": "Log in form with social sign-in options",
+      "description": "Centred login page with email and password fields, show-password and email-link options, a blue Log in button, social buttons and footer.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "a7f55b1a5b8424d2"
+    },
+    {
+      "id": "2zexy0ve",
+      "file": "Screen Shot 2021-04-21 at 2.01.57 PM.png",
+      "title": "Discover page with story rows, dark",
+      "description": "Dark mode discovery hub with section tabs, a three-card Latest row with a More stories link, and the start of a Trending row.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "3f205dec29f0baff"
+    },
+    {
+      "id": "9bfmtw50",
+      "file": "Screen Shot 2021-04-21 at 2.02.04 PM.png",
+      "title": "Latest stories dropdown over dark feed",
+      "description": "Dark mode navigation flyout listing recent headlines with thumbnails and timestamps, opened over the Latest feed page.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "4be4ce58dbb61004"
+    },
+    {
+      "id": "yf0h4efn",
+      "file": "Screen Shot 2021-04-21 at 2.02.12 PM.png",
+      "title": "Article paywall with membership benefits, dark",
+      "description": "Dark mode paywall: faded article text, membership headline, Start free trial and Log in buttons, and a benefits box with icons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5c9e84eaa1765d10"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "name": "Xperiti",
+  "category": "Expert Networks",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Research",
+    "B2B",
+    "Dashboard"
+  ],
+  "screenshots": [
+    {
+      "id": "7pcyc3an",
+      "file": "Screen Shot 2021-04-20 at 11.15.56 AM.png",
+      "title": "Expert search landing page hero",
+      "description": "Marketing home with a wavy teal gradient, headline, single search field with free search button and a trusted-by logo row.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Search Bar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e3fb1d1b3bdb10a7"
+    },
+    {
+      "id": "6t0aghxc",
+      "file": "Screen Shot 2021-04-20 at 11.16.08 AM.png",
+      "title": "Describe your need for expert call",
+      "description": "Scheduling step with underlined question fields, a green tip bubble, drag-and-drop file zone and Go back and Next buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Tooltip",
+        "Icon"
+      ],
+      "hash": "2aeba5e9ad2782bf"
+    },
+    {
+      "id": "41f033kh",
+      "file": "Screen Shot 2021-04-20 at 11.16.26 AM.png",
+      "title": "Search submitted countdown overlay",
+      "description": "Dimmed engagements page with a confetti blob showing a 24-hour countdown and thank-you message.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Progress Indicator",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0331c850ce64e39a"
+    },
+    {
+      "id": "dsp6yact",
+      "file": "Screen Shot 2021-04-20 at 11.16.37 AM.png",
+      "title": "My engagements dashboard with agenda",
+      "description": "Upcoming agenda cards above a grid of expert cards tagged new mission, waiting approval or call scheduled.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "fb0a6f5ab32c0d91"
+    },
+    {
+      "id": "64kc5258",
+      "file": "Screen Shot 2021-04-20 at 11.16.48 AM.png",
+      "title": "Engagement cards and recent searches",
+      "description": "Scrolled grid of expert cards with status tags, a Show more button and a recent searches list with Search again links.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e6a3d58942b08598"
+    },
+    {
+      "id": "5z9ahpxx",
+      "file": "Screen Shot 2021-04-20 at 11.16.57 AM.png",
+      "title": "Notifications dropdown with updates list",
+      "description": "Header notification panel open with four repeated update rows and View all, over an otherwise blank page.",
+      "tags": [
+        "Notifications",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bbd21c3dda71924d"
+    },
+    {
+      "id": "ypb6d40y",
+      "file": "Screen Shot 2021-04-20 at 11.17.08 AM.png",
+      "title": "Expert profile with engage button",
+      "description": "Profile header with credentials and highlight chips, message and engage buttons, billing rate, engagement orbit graphic and reviews.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Rating Control",
+        "Card",
+        "Divider"
+      ],
+      "hash": "11a4e9949e5a9cbf"
+    },
+    {
+      "id": "wnqj56t8",
+      "file": "Screen Shot 2021-04-20 at 11.17.16 AM.png",
+      "title": "Expert profile experience and publications",
+      "description": "Scrolled profile with a work history timeline, publications list and a right column of star-rated reviews.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Rating Control",
+        "Divider",
+        "Card"
+      ],
+      "hash": "2fee74fa7b4567d0"
+    },
+    {
+      "id": "7xgtz60d",
+      "file": "Screen Shot 2021-04-20 at 11.17.24 AM.png",
+      "title": "Expert profile awards and media lists",
+      "description": "Stacked list cards for publications, awards and media, each row with source and date and a View more link.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "7fb0079097d457d3"
+    },
+    {
+      "id": "j0xp87m3",
+      "file": "Screen Shot 2021-04-20 at 11.17.28 AM.png",
+      "title": "Expert profile patents and page footer",
+      "description": "End of profile with patents list, IP ownership text, a data disclaimer and footer columns.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "c9cf2f576d569315"
+    },
+    {
+      "id": "f9ecd3wx",
+      "file": "Screen Shot 2021-04-20 at 11.17.39 AM.png",
+      "title": "Propose call times on week calendar",
+      "description": "Week grid with two drawn time blocks, one unavailable day and a hint to choose at least three dates.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tile",
+        "Text Field"
+      ],
+      "hash": "13231eadb7732edf"
+    },
+    {
+      "id": "mwjd67bt",
+      "file": "Screen Shot 2021-04-20 at 11.17.44 AM.png",
+      "title": "Call proposal footer with happiness meter",
+      "description": "Bottom of the time-slot calendar with Go back, a five-dot schedule happiness meter and Propose a call button.",
+      "tags": [
+        "Calendar",
+        "Time Picker",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "33c55b8e18ed1f0c"
+    },
+    {
+      "id": "r718m46y",
+      "file": "Screen Shot 2021-04-20 at 11.17.55 AM.png",
+      "title": "Voice call screen with side chat",
+      "description": "In-call view with timer, self preview, voice call graphic, mute, hang-up and share controls, and a chat panel with a file.",
+      "tags": [
+        "Call",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "05762db6b67c11d4"
+    },
+    {
+      "id": "ptkegv64",
+      "file": "Screen Shot 2021-04-20 at 11.18.02 AM.png",
+      "title": "Call completed modal with rating",
+      "description": "Dimmed call screen under a summary dialog with duration, next step tiles and a star rating bar.",
+      "tags": [
+        "Call",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Toast"
+      ],
+      "hash": "bb6fbbabbd786caf"
+    }
+  ]
+}

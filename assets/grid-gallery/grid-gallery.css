@@ -37,69 +37,179 @@
   opacity: 0.98;
 }
 
+/* Lightbox: close on top, media in the middle, caption and arrows below, so
+   nothing ever sits over the screenshot. */
 #gg-screen {
   position: fixed;
+  inset: 0;
   width: 100%;
   height: 100%;
-  top: 0;
-  left: 0;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: var(--spacing-sm);
+  border: 0;
   background: var(--backdrop-color);
+  color: var(--text-primary);
   z-index: 9999;
-  text-align: center;
+}
+
+#gg-screen[open] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+#gg-screen::backdrop {
+  background: transparent;
+}
+
+.gg-bar {
+  display: flex;
+  justify-content: flex-end;
 }
 
 #gg-screen .gg-image {
-  height: 100%;
-  display: inline-flex;
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
   justify-content: center;
   align-items: center;
 }
 
-#gg-screen .gg-image img {
+#gg-screen .gg-image img,
+#gg-screen .gg-image video {
+  min-width: 0;
+  min-height: 0;
   max-width: 100%;
   max-height: 100%;
-  margin: 0 auto;
+}
+
+.gg-footer {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--spacing-md);
+}
+
+.gg-caption {
+  flex: 1;
+  min-width: 0;
+  max-width: 48rem;
+  max-height: 30vh;
+  overflow: auto;
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  /* Solid: through the backdrop the page's own text muddies the caption. */
+  background: var(--bg-color);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.gg-caption p {
+  max-width: 80ch;
+  margin: 0 0 var(--spacing-xs);
+}
+
+.gg-title {
+  font-weight: var(--font-weight-semibold);
+}
+
+.gg-permalink,
+.gg-permalink:hover {
+  display: inline-block;
+  min-height: 24px;
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
+.gg-nav {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-left: auto;
 }
 
 .gg-btn {
-  width: 35px;
-  height: 35px;
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
   background: var(--main-color);
   color: var(--txt-color);
-  text-align: center;
-  line-height: 35px;
-  cursor: pointer;
-  -moz-transition: all 0.4s ease;
-  -o-transition: all 0.4s ease;
-  -webkit-transition: all 0.4s ease;
-  transition: all 0.4s ease;
+  font: inherit;
   font-size: 20px;
-  box-sizing: border-box;
-  padding-left: 2px;
-  position: fixed;
-  bottom: 10px;
+  cursor: pointer;
+  transition: background 0.4s ease;
 }
 
 .gg-btn:hover {
   background: var(--secondary-color);
 }
 
-.gg-close {
-  top: 10px;
+/* Kept in place, so the other arrow doesn't move under the pointer. */
+.gg-btn[hidden] {
+  visibility: hidden;
 }
 
-.gg-close,
-.gg-next {
-  right: 10px;
+.gg-btn:focus-visible,
+.gg-caption:focus-visible,
+.gg-permalink:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
 }
 
-.gg-prev {
-  right: 50px;
+@media (max-width: 768px) {
+  .gg-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .gg-nav {
+    justify-content: flex-end;
+  }
 }
 
-.gg-prev,
-.gg-next {
-  bottom: 10px;
+/* A phone on its side: stacked rows would halve the screenshot, so the caption
+   and controls take a column beside it. */
+@media (max-height: 500px) and (min-width: 600px) {
+  #gg-screen[open] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 16rem);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .gg-bar {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  #gg-screen .gg-image {
+    grid-column: 1;
+    grid-row: 1 / 3;
+  }
+
+  .gg-footer {
+    grid-column: 2;
+    grid-row: 2;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-end;
+    min-height: 0;
+  }
+
+  .gg-caption {
+    flex: 0 1 auto;
+    min-height: 0;
+    max-height: none;
+  }
+
+  .gg-nav {
+    justify-content: flex-end;
+  }
 }
 
 @media (min-width: 478px) {

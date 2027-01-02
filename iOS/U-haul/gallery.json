@@ -1,0 +1,29 @@
+{
+  "name": "U-haul",
+  "category": "Shopping & Services",
+  "styles": [
+    "Warm Palette",
+    "Light Mode"
+  ],
+  "tags": [
+    "Progress Indicator",
+    "Workflow",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "8mf4q4az",
+      "file": "20180623_150625000_iOS.png",
+      "title": "Rental key pickup step with progress bar",
+      "description": "Step six of seven in a truck rental pickup, showing a key illustration, key code, confirm button and a problem link.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "8b84712c27d0d494"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "name": "Eero",
+  "category": "Utilities & System",
+  "styles": [
+    "Blue Accents"
+  ],
+  "tags": [
+    "Status-first Dashboard",
+    "Stat Cards",
+    "Collapsible Sections",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "38j6xgp5",
+      "file": "Screenshot_20260730-193615.png",
+      "title": "Mesh wifi home with node status list",
+      "description": "Navy network dashboard listing internet and mesh routers with signal icons, above a light panel of online and offline device counts, profiles and an upsell.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "0eec42258632d171"
+    },
+    {
+      "id": "ayyydk13",
+      "file": "Screenshot_20260730-193645.png",
+      "title": "Connected devices grouped by category",
+      "description": "Device list with search, sort and filter chips and collapsible groups such as computers and entertainment, each row showing wifi strength.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Chip",
+        "Divider",
+        "Page Control"
+      ],
+      "hash": "a604fdd396b85468"
+    },
+    {
+      "id": "y4ybesyv",
+      "file": "Screenshot_20260730-193656.png",
+      "title": "Single device detail with pause control",
+      "description": "Device page with online status, profile, pause device link, connection and activity rows, port forwarding and IP address entries.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Status Dot"
+      ],
+      "hash": "a0fdc4927849ff22"
+    },
+    {
+      "id": "mbzkxj3t",
+      "file": "Screenshot_20260730-193703.png",
+      "title": "Weekly network activity with floating bubble",
+      "description": "Activity tab with peak speeds, downloaded and uploaded data bar charts and an upsell row, with a floating overlay bubble covering the Home tab.",
+      "tags": [
+        "Home",
+        "Button",
+        "Progress Indicator",
+        "Table",
+        "Table of Contents",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "ea1ab6d4f7e90f5d"
+    },
+    {
+      "id": "bgeqh0es",
+      "file": "Screenshot_20260730-193705.png",
+      "title": "Weekly internet speed and data charts",
+      "description": "Activity tab showing fastest download and upload, small daily bar charts for data used and a subscription unlock banner.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Slider",
+        "Progress Indicator",
+        "Card",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "5d87bdb7abe03c68"
+    },
+    {
+      "id": "7kqwjkh3",
+      "file": "Screenshot_20260730-193718.png",
+      "title": "Network settings grouped list",
+      "description": "Settings tab with grouped rows for wifi name, guest network, advanced networking, software updates, appearance and account.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Page Control",
+        "Drawer",
+        "Top Navigation Bar"
+      ],
+      "hash": "8d1de7fe7c6979da"
+    },
+    {
+      "id": "sb15ybpv",
+      "file": "Screenshot_20260730-193725.png",
+      "title": "Network action sheet over settings",
+      "description": "Bottom sheet over dimmed settings offering Transfer Network, Create a network and Cancel.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Drawer",
+        "Dialog"
+      ],
+      "hash": "c26a8463d2b7519a"
+    },
+    {
+      "id": "cd0t4wbm",
+      "file": "Screenshot_20260803-072352.png",
+      "title": "Wide mesh network dashboard on foldable",
+      "description": "Large-screen version of the network home with node list across the full width and device count and profile tiles side by side below.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Drawer",
+        "Progress Indicator"
+      ],
+      "form_factor": "foldable",
+      "hash": "971732d3d2b538e4"
+    }
+  ]
+}

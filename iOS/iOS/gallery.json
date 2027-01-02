@@ -1,0 +1,82 @@
+{
+  "name": "iOS",
+  "category": "Utilities & System",
+  "styles": [
+    "Glassmorphism",
+    "Rounded",
+    "Bold Typography",
+    "Modern"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "s72dntte",
+      "file": "20180722_133935000_iOS.png",
+      "title": "Lock screen morning weather greeting",
+      "description": "Dark lock screen with time, a good morning message with forecast and temperature, Dismiss, flashlight and camera.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "272a8fba337b6290"
+    },
+    {
+      "id": "pjmvabex",
+      "file": "20180818_170340000_iOS.png",
+      "title": "What's new feature list for messaging",
+      "description": "White sheet with three icon rows describing new messaging features and a blue Continue button.",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f9ce8824ac9ce3e0"
+    },
+    {
+      "id": "nhbny1rb",
+      "file": "20181219_234036000_iOS.png",
+      "title": "Set up new tablet proximity card",
+      "description": "Bottom card over a dimmed text conversation showing a tablet image and Unlock to Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "2a98d0774d4a6009"
+    },
+    {
+      "id": "xdte7ag7",
+      "file": "20181219_234052000_iOS.png",
+      "title": "Tablet setup transfer waiting card",
+      "description": "Bottom card asking to keep the phone near the new tablet, with a loading spinner.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Loading Indicator",
+        "Text Field"
+      ],
+      "hash": "183d135468b76a1b"
+    },
+    {
+      "id": "xe1zy09z",
+      "file": "20190701_131034000_iOS.png",
+      "title": "Prompt to have messages read aloud",
+      "description": "Bottom card over an email offering voice assistant message announcements on earbuds, with Not Now.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9647edf48ac517d7"
+    }
+  ]
+}

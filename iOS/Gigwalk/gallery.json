@@ -1,0 +1,518 @@
+{
+  "name": "Gigwalk",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Blue Accents"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "ghw2fdk0",
+      "file": "1200x500GW_header.jpg",
+      "title": "Photo of people holding phones",
+      "description": "Marketing photograph, not a UI screen: hands holding smartphones, one showing a map and list.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "f4ec2a8f19e682d4"
+    },
+    {
+      "id": "aedsehf1",
+      "file": "20180211_210407000_iOS.png",
+      "title": "Notification alert over login screen",
+      "description": "iOS notification permission prompt on a dimmed email and password login with a sign-up button.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b6bb1b32c5b9d434"
+    },
+    {
+      "id": "csv6e4t9",
+      "file": "20180211_210409000_iOS.png",
+      "title": "Location permission alert over login screen",
+      "description": "iOS location prompt for finding nearby work on top of the dimmed login form.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "977cd62d3b58a17a"
+    },
+    {
+      "id": "3j51bfec",
+      "file": "20180211_210413000_iOS.png",
+      "title": "Login form with new user sign-up",
+      "description": "Script logo above email and password fields, a blue Login button, divider and a separate Sign Up section.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f3f24c370cce99c8"
+    },
+    {
+      "id": "xm1xqfay",
+      "file": "20180211_210420000_iOS.png",
+      "title": "Sign-up form top with Facebook option",
+      "description": "Signup page with a Facebook button and labelled rows for email, password, required and optional fields.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "e3f65fbe2dac1260"
+    },
+    {
+      "id": "rmp0by0f",
+      "file": "20180211_210426000_iOS.png",
+      "title": "Sign-up form bottom with submit button",
+      "description": "Scrolled signup showing required and optional personal fields ending in a blue Sign Up button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "094c80e22232d425"
+    },
+    {
+      "id": "qt321h1r",
+      "file": "20180211_211235000_iOS.png",
+      "title": "Sign-up form typing email verification",
+      "description": "Signup with the verify email field active, autocomplete suggestions and the email keyboard.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "d6201cadefbe135d"
+    },
+    {
+      "id": "v7vse4pb",
+      "file": "20180211_211301000_iOS.png",
+      "title": "Birthday wheel picker on sign-up",
+      "description": "Filled signup fields above a three-column date wheel with a Done button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Button"
+      ],
+      "hash": "884cfbfb9bcfb13a"
+    },
+    {
+      "id": "j78qjx8b",
+      "file": "20180211_211316000_iOS.png",
+      "title": "Completed sign-up form ready to submit",
+      "description": "Signup with passwords, names and birthday filled, optional fields blank and the Sign Up button below.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "e19425478ce79de4"
+    },
+    {
+      "id": "5rwyrswa",
+      "file": "20180211_211328000_iOS.png",
+      "title": "Nearby paid tasks on map and list",
+      "description": "All-tasks screen with price pins on a regional map above a list of audit jobs with due time, distance and pay badges.",
+      "tags": [
+        "Browse & Discover",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b1eeac3948dda436"
+    },
+    {
+      "id": "yyqf40jm",
+      "file": "20180211_211357000_iOS.png",
+      "title": "Task locations map with similar jobs",
+      "description": "Job header with pay badge over a map of pins and a list of matching breakfast menu audits with due time and distance.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Map Pin",
+        "Badge",
+        "Button"
+      ],
+      "hash": "56361710272f6888"
+    },
+    {
+      "id": "6fseb1gb",
+      "file": "20180211_211410000_iOS.png",
+      "title": "Task detail with red timing warning",
+      "description": "Job page with a map, location band and due date, then a red breakfast-hours notice and description above an Apply button.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Map Pin",
+        "Banner"
+      ],
+      "hash": "f5925bd46bdf7e75"
+    },
+    {
+      "id": "a2xhjbh1",
+      "file": "20180211_211419000_iOS.png",
+      "title": "Task detail listing required photos",
+      "description": "Scrolled description with a bulleted list of storefront, dining area and menu photos, with a sticky Apply button.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "84e42b7358c5a109"
+    },
+    {
+      "id": "7a5q458m",
+      "file": "20180211_211425000_iOS.png",
+      "title": "Task detail photo guidelines section",
+      "description": "Description scrolled to photo guidelines, a red rejection warning and bullet rules for readable menu shots.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Badge"
+      ],
+      "hash": "41d9c3d31d4015f4"
+    },
+    {
+      "id": "gp55x32m",
+      "file": "20180211_211430000_iOS.png",
+      "title": "Task detail reminders and deadline note",
+      "description": "Further down the description: hard-copy menu rules, professionalism reminder and completion hours above Apply.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "971f1ff7522bffa7"
+    },
+    {
+      "id": "v612zz15",
+      "file": "20180211_211433000_iOS.png",
+      "title": "Task detail end with no-extensions notice",
+      "description": "Bottom of the job description ending in a notice that no extensions will be given, with Apply pinned.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "bf74891cd305ea24"
+    },
+    {
+      "id": "64emxkvw",
+      "file": "20180211_211446000_iOS.png",
+      "title": "Side menu with avatar over gig map",
+      "description": "Drawer with a blue cloud header, silhouette avatar and settings button, and links for gigs, notifications and support.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "2748f0813f351390"
+    },
+    {
+      "id": "cnke6sbf",
+      "file": "20180211_211451000_iOS.png",
+      "title": "My gigs tabs with empty current work",
+      "description": "My Gigs screen with Current work, Applied for and In review tabs and a blank body.",
+      "tags": [
+        "Home",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6ad888ac0dbe9ef7"
+    },
+    {
+      "id": "hzm6jbdq",
+      "file": "20180211_211457000_iOS.png",
+      "title": "Empty notifications screen",
+      "description": "Notifications page with a menu button and title over a completely blank area, with no empty-state message.",
+      "tags": [
+        "Notifications",
+        "Top Navigation Bar",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "3c630c61955337a2"
+    },
+    {
+      "id": "04ysfj60",
+      "file": "20180211_211508000_iOS.png",
+      "title": "Worker profile with activity heatmap",
+      "description": "Profile with gig and earnings counters, a not-enough-data performance score and a 90-day activity grid.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Grid List",
+        "Progress Indicator"
+      ],
+      "hash": "6370c249729e7314"
+    },
+    {
+      "id": "ez85aa5e",
+      "file": "20180211_211512000_iOS.png",
+      "title": "Profile gig stats and empty certifications",
+      "description": "Scrolled profile with zero-value stat rows and a certifications panel saying there are none.",
+      "tags": [
+        "My Account & Profile",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "039902c296913398"
+    },
+    {
+      "id": "b0pv0bq0",
+      "file": "20180211_211533000_iOS.png",
+      "title": "Full-screen map of paid tasks",
+      "description": "All-gigs map crowded with blue price pins around a city, with menu and Done in the header.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "481632967a3b544f"
+    },
+    {
+      "id": "6fvfkg1z",
+      "file": "20180211_211544000_iOS.png",
+      "title": "Map pin callout with task summary",
+      "description": "Zoomed price-pin map with a callout showing one job's name, address and pay.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "003e1d42bd51c867"
+    },
+    {
+      "id": "wf7k3nf2",
+      "file": "690x0w-1.jpg",
+      "title": "Promo for choosing completion time",
+      "description": "Marketing panel with a phone showing radio options for when the job will be finished and Submit application.",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "ae03bd9c18e168e3"
+    },
+    {
+      "id": "pm8nfg83",
+      "file": "690x0w-2.jpg",
+      "title": "Promo for tracking active and nearby tasks",
+      "description": "Marketing panel with a phone showing a map, a job in progress and nearby opportunities with pay circles.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Map Pin",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "aa166e0bf9f46f21"
+    },
+    {
+      "id": "vnkye504",
+      "file": "690x0w-3.jpg",
+      "title": "Promo for photo and survey tasks",
+      "description": "Marketing panel with a phone showing a mystery shop checklist of photo and question steps and a submit button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6f23b1ab51a2d2a4"
+    },
+    {
+      "id": "rp0zja8b",
+      "file": "690x0w-4.jpg",
+      "title": "Promo for finding tasks instantly",
+      "description": "Marketing panel with a phone showing a map of price pins above a list of jobs with pay amounts.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Map Pin",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "a67b6720eb09359c"
+    },
+    {
+      "id": "3wzj88bb",
+      "file": "690x0w.jpg",
+      "title": "Promo for activity and income tracking",
+      "description": "Marketing panel with a phone profile showing totals, performance ranking bands, a trend line and activity heatmap.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Progress Indicator",
+        "Tile",
+        "Table"
+      ],
+      "hash": "d36f3a9ad783107b"
+    },
+    {
+      "id": "f3xdszhc",
+      "file": "two_phones_overlay.png",
+      "title": "Android calendar and ticket map mockup",
+      "description": "Two overlapping phones: a calendar with month, week and today menu, and a map with a list of completed tickets.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tile",
+        "Accordion",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "362f2a19d3539145"
+    },
+    {
+      "id": "bwa3r8ca",
+      "file": "unnamed-1.png",
+      "title": "Android task instructions with example photo",
+      "description": "Long instruction text with a sample menu photograph and a pink Apply for this gig button.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Photo"
+      ],
+      "hash": "00e90cd43482e529"
+    },
+    {
+      "id": "adpm96se",
+      "file": "unnamed-2.png",
+      "title": "Offline task sync progress overlay",
+      "description": "Dimmed checklist with a syncing toast, a per-task progress bar, a waiting item and a Close button.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Progress Indicator"
+      ],
+      "hash": "ae4d659d413b28ba"
+    },
+    {
+      "id": "ge91214h",
+      "file": "unnamed-3.png",
+      "title": "Android task detail with countdown and map",
+      "description": "Blue header with job name and pay over a map, countdown to due date, store address, distance, duration and instructions.",
+      "tags": [
+        "Product Detail",
+        "Map Pin",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "76c814e21d7e3cff"
+    },
+    {
+      "id": "130v811x",
+      "file": "unnamed-4.png",
+      "title": "Android task list with pay tags",
+      "description": "List with an urgent active job on top and nearby jobs showing price blocks, location counts and category icons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "9a4ddac310ee7e9c"
+    },
+    {
+      "id": "10xkmmt6",
+      "file": "unnamed-5.png",
+      "title": "Profile reputation score with activity grid",
+      "description": "Android mockup with photo, totals, a large reputation score with trend line and a 90-day activity heatmap.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Icon"
+      ],
+      "hash": "1cfd74705715e86a"
+    },
+    {
+      "id": "k02cexj9",
+      "file": "unnamed.png",
+      "title": "Android full-screen map of nearby tasks",
+      "description": "City map with blue and pink price pins, a list toggle at bottom left and a locate button.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c92c20ada8d7ee43"
+    },
+    {
+      "id": "ad3335sq",
+      "file": "updated-screenshots.png",
+      "title": "Calendar and available tasks dual mockup",
+      "description": "Two overlapping phones showing a month calendar with task counts and a map of available jobs above a list.",
+      "tags": [
+        "Calendar",
+        "Map",
+        "Accordion",
+        "Button",
+        "Card",
+        "Date Picker",
+        "Divider",
+        "Map Pin"
+      ],
+      "form_factor": "tablet",
+      "hash": "a4862aed8554ce38"
+    }
+  ]
+}

@@ -7,7 +7,13 @@ on:
       - 'Android/**/index.html'
       - 'Web/**/index.html'
       - 'Email/**/index.html'
+      - 'iOS/**/gallery.json'
+      - 'Android/**/gallery.json'
+      - 'Web/**/gallery.json'
+      - 'Email/**/gallery.json'
       - 'scripts/validate-frontmatter.mjs'
+      - 'scripts/lib/records.mjs'
+      - 'scripts/lib/validate-records.mjs'
       - '.github/workflows/pr-validate.yml'
 
 permissions:
@@ -35,24 +41,33 @@ jobs:
       - name: Install Node dependencies
         run: npm ci
 
-      - name: List changed index.html files
-        id: changed
+      # Folder names come from the pull request and can hold commas, spaces or
+      # quotes, so the list stays in a NUL-separated file: never interpolated,
+      # never joined.
+      - name: List changed gallery files
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
         run: |
-          base_sha=$(git merge-base HEAD origin/${{ github.event.pull_request.base.ref }})
-          files=$(git diff --name-only "$base_sha" HEAD -- 'iOS/**/index.html' 'Android/**/index.html' 'Web/**/index.html' 'Email/**/index.html' | tr '\n' ',' | sed 's/,$//')
-          echo "files=$files" >> "$GITHUB_OUTPUT"
-          echo "Changed index.html files: $files"
+          base_sha=$(git merge-base HEAD "origin/$BASE_REF")
+          # Deleted files are listed too (--no-renames shows both sides of a
+          # move): losing a record loses the ids its links depend on.
+          git diff -z --name-only --no-renames "$base_sha" HEAD -- \
+            'iOS/**/index.html' 'Android/**/index.html' 'Web/**/index.html' 'Email/**/index.html' \
+            'iOS/**/gallery.json' 'Android/**/gallery.json' 'Web/**/gallery.json' 'Email/**/gallery.json' \
+            > changed-files
+          echo "Changed gallery files:"
+          tr '\n\0' '?\n' < changed-files
 
       - name: Run validator (dry-run)
         id: validate
         run: |
-          if [ -z "${{ steps.changed.outputs.files }}" ]; then
+          if [ ! -s changed-files ]; then
             echo "No content files changed; nothing to validate."
             echo '{"summary":{"files":0,"fixed":0,"warnings":0,"errors":0},"results":[]}' > report.json
             exit 0
           fi
           set +e
-          node scripts/validate-frontmatter.mjs --json --paths="${{ steps.changed.outputs.files }}" > report.json
+          node scripts/validate-frontmatter.mjs --json --paths-file=changed-files > report.json
           code=$?
           set -e
           echo "validator_exit=$code" >> "$GITHUB_OUTPUT"

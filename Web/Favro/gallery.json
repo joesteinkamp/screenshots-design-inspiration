@@ -1,0 +1,108 @@
+{
+  "name": "Favro",
+  "category": "Work & Project Management",
+  "styles": [
+    "Modern"
+  ],
+  "tags": [
+    "Project Management",
+    "Kanban",
+    "Productivity",
+    "Collaboration",
+    "Agile Workflow"
+  ],
+  "screenshots": [
+    {
+      "id": "metr8201",
+      "file": "Screenshot 2019-05-31 at 13.53.48.png",
+      "title": "Timeline view with time scale dropdown",
+      "description": "Gantt-style board of coloured task bars with avatars and a menu choosing week, month, quarter or year.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Segmented Control",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ad67b0718d227d8b"
+    },
+    {
+      "id": "5p0bzp78",
+      "file": "Screenshot 2019-06-24 at 15.49.22.png",
+      "title": "Backlog table with bulk action bar",
+      "description": "Two checked rows in a list with tags and estimates, a blue selection toolbar and a kanban column alongside.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table"
+      ],
+      "hash": "5c9013f17d487bfb"
+    },
+    {
+      "id": "xk988mcx",
+      "file": "Screenshot 2019-06-24 at 15.49.40.png",
+      "title": "Add number column popover",
+      "description": "Form with name, type, aggregation, unit and placement toggles and a live example over a table.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Dropdown Menu",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "7893652c8fe531cc"
+    },
+    {
+      "id": "fqz3k365",
+      "file": "Screenshot 2019-06-24 at 15.59.59.png",
+      "title": "Kanban swimlanes with board menu",
+      "description": "Board with fast and main lanes, card limits and an open options menu with a lane and column submenu.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "d59bd4aecd0bf326"
+    },
+    {
+      "id": "6jgfqy2w",
+      "file": "Screenshot 2020-02-18 at 16.11.12.png",
+      "title": "Task detail beside personal card list",
+      "description": "Purple sidebar, my cards column and an open card with members, priority, status and a notes area.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Tab"
+      ],
+      "hash": "cb4183ea1afc32be"
+    },
+    {
+      "id": "41z0srch",
+      "file": "unifiedviews.gif",
+      "title": "Collection with sheet, kanban and timeline",
+      "description": "Stacked boards on a photo background showing a table widget above a three-column kanban.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Divider",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "4bd9700b9786f600"
+    }
+  ]
+}

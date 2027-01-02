@@ -1,0 +1,246 @@
+{
+  "name": "Quibi",
+  "category": "Entertainment",
+  "styles": [
+    "Dark Mode",
+    "Purple Accents",
+    "Illustrated",
+    "High Contrast"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "pt40krd5",
+      "file": "IMG_7781.png",
+      "title": "Video app welcome with tilted poster collage",
+      "description": "Dark launch screen with a large logo over a collage of show posters, pricing line, page dots, a purple free trial button and Sign In.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "cfc71d16332568f6"
+    },
+    {
+      "id": "cx7a4938",
+      "file": "IMG_7782.png",
+      "title": "Welcome carousel slide on daily news",
+      "description": "Second of four dark intro slides with a Daily News heading, illustration of a hand holding a phone, page dots, trial button and Sign In.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "89f653bcb3106ce1"
+    },
+    {
+      "id": "zr9xsztg",
+      "file": "IMG_7783.png",
+      "title": "Welcome carousel slide on original shows",
+      "description": "Third dark intro slide headed Movie-Quality Shows with an illustration of a car, clapperboard and studio light above the trial and Sign In actions.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Hero Image"
+      ],
+      "hash": "58ff25c41726ab73"
+    },
+    {
+      "id": "48gz6w42",
+      "file": "IMG_7784.png",
+      "title": "Welcome carousel slide on phone-first episodes",
+      "description": "Last dark intro slide headed Designed for your Phone, with an illustration of a phone held inside a car, trial button and Sign In.",
+      "tags": [
+        "Feature Info",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b8b5d405ef3a9604"
+    },
+    {
+      "id": "fg83q5km",
+      "file": "IMG_7785.png",
+      "title": "Sign-up email step, empty field",
+      "description": "Black single-question screen asking for an email, with a step indicator, Help link, disabled round arrow button and keyboard open.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "b319e3b4d52058ee"
+    },
+    {
+      "id": "0n62v370",
+      "file": "IMG_7786.png",
+      "title": "Sign-up email step with address entered",
+      "description": "The email question filled in with purple text and underline spell check, the round arrow button now active above the keyboard.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Icon"
+      ],
+      "hash": "819fb9cfc8390339"
+    },
+    {
+      "id": "b0vhhfer",
+      "file": "IMG_7787.png",
+      "title": "Password step with show toggle",
+      "description": "Black password screen labelled with the entered email, an empty password field with eye toggle, Forgot password link and inactive arrow button.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "5530f0b85a125492"
+    },
+    {
+      "id": "bgqcv95y",
+      "file": "IMG_7788.png",
+      "title": "Password step, field placeholder cleared",
+      "description": "The password question with an empty field showing no placeholder text, the eye toggle, Forgot password link and a greyed arrow button.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "34628d08fd5578a7"
+    },
+    {
+      "id": "g03t95k4",
+      "file": "IMG_7789.png",
+      "title": "Today for you episode card feed",
+      "description": "Dark home feed with one tall featured episode card showing artwork, genre, length and synopsis, and a four-tab bar for For You, Browse, Following and Downloads.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "fa733d6fda986aee"
+    },
+    {
+      "id": "j79d93dv",
+      "file": "IMG_7790.png",
+      "title": "Browse tab with search and featured show",
+      "description": "Dark browse screen with a search field over a full-width featured documentary with play button, then a Trending row of landscape art.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "5e14921e4a9352ba"
+    },
+    {
+      "id": "njq5pbd0",
+      "file": "IMG_7791.png",
+      "title": "Following tab empty state",
+      "description": "Dark Following screen with a purple bookmark icon, a hint to press and hold a show to follow it, and a Browse button above the tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1ba71cde1797011c"
+    },
+    {
+      "id": "dv75004q",
+      "file": "IMG_7792.png",
+      "title": "Downloads tab empty state",
+      "description": "Dark Downloads screen with a purple download arrow, a line saying downloaded episodes appear here, and a Browse button.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "f872fb0a07267cad"
+    },
+    {
+      "id": "7eksbgnx",
+      "file": "IMG_7793.png",
+      "title": "Download settings bottom sheet",
+      "description": "The empty Downloads screen dimmed behind a bottom sheet with a Download Settings row and a Done button.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "49da8cca27b99f8e"
+    },
+    {
+      "id": "xhg5dzm6",
+      "file": "IMG_7794.png",
+      "title": "Video quality and download settings",
+      "description": "Dark settings list with a Wi-Fi only download toggle, streaming and download quality rows showing current values, and Clear Downloads.",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "031ef5da48cf5aa3"
+    },
+    {
+      "id": "r4r0r3vv",
+      "file": "IMG_7795.png",
+      "title": "Full-screen video ad with countdown",
+      "description": "Vertical video ad showing wheat stalks and a message about organic farmland, letterboxed with an Ad timer at the bottom.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "40b89bce85c3e9aa"
+    },
+    {
+      "id": "haan483v",
+      "file": "IMG_7796.png",
+      "title": "Vertical video player with side scrubber",
+      "description": "Black player with controls shown while playing: close, show and episode title, a vertical timeline near its start, pause, 10-second skips, captions and share.",
+      "tags": [
+        "Audio Player",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "01330a2f8730a444"
+    },
+    {
+      "id": "xxge0whv",
+      "file": "IMG_7797.png",
+      "title": "Paused player scrubbed near the end",
+      "description": "The same black player paused, the vertical scrubber dragged near the bottom with elapsed and remaining times beside it.",
+      "tags": [
+        "Video Player",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "27ed761fb1ddb655"
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "name": "Threads",
+  "category": "Communication",
+  "styles": [
+    "Minimalist",
+    "Light Mode",
+    "Modern"
+  ],
+  "tags": [
+    "Messaging",
+    "Thread-based",
+    "Collaboration"
+  ],
+  "screenshots": [
+    {
+      "id": "y01w9yv4",
+      "file": "Screen Shot 2022-05-01 at 12.26.07 PM.png",
+      "title": "Sign up card with single sign-on options",
+      "description": "Centered card with Sign In and Sign Up toggle, Google and Slack buttons and an email link over an icon pattern.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Link"
+      ],
+      "hash": "2f4ea5d81481da25"
+    },
+    {
+      "id": "8r2ddd3e",
+      "file": "Screen Shot 2022-05-01 at 12.26.20 PM.png",
+      "title": "Name entry step of sign up",
+      "description": "Small centered card with filled first and last name fields and a Continue button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "3ec1087bff2c2987"
+    },
+    {
+      "id": "d8g96zr1",
+      "file": "Screen Shot 2022-05-01 at 12.26.32 PM.png",
+      "title": "Role and company size survey, empty",
+      "description": "Option tiles for role and company size, a referral dropdown and a disabled Submit button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "fb704350f71c05a2"
+    },
+    {
+      "id": "ry5me8xb",
+      "file": "Screen Shot 2022-05-01 at 12.27.04 PM.png",
+      "title": "Role and company size survey, completed",
+      "description": "The signup survey with two tiles checked, a referral source chosen and Submit enabled.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "c8cc346e84a4c1dd"
+    },
+    {
+      "id": "hpm1tbcf",
+      "file": "Screen Shot 2022-05-01 at 12.27.19 PM.png",
+      "title": "Welcome message from an illustrated CEO",
+      "description": "Logo and rocket rider illustration above a chat-style card with an avatar greeting and a Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "e64b13ca5b16c09c"
+    },
+    {
+      "id": "k7v3gsxc",
+      "file": "Screen Shot 2022-05-01 at 12.27.32 PM.png",
+      "title": "Product tour offer after CEO welcome",
+      "description": "Same welcome screen with the card asking about a tour, offering back, Not now and Sure buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "1da0dedca7922a41"
+    },
+    {
+      "id": "7xfat9px",
+      "file": "Screen Shot 2022-05-01 at 12.27.44 PM.png",
+      "title": "Product tour explaining a discussion thread",
+      "description": "Guided tour over a long team update post with sidebar and audience panel; an avatar speech card at the bottom explains what a thread is, with back and next buttons.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "148057b91c27e7e9"
+    },
+    {
+      "id": "t6hsp5ka",
+      "file": "Screen Shot 2022-05-01 at 12.28.00 PM.png",
+      "title": "Product tour pointing at thread audience panel",
+      "description": "Tour step over a thread, with an eyes marker beside the follow-up list and audience avatars on the right and an avatar speech card explaining who has seen it.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "97494508981e966e"
+    },
+    {
+      "id": "j91r7rgv",
+      "file": "Screen Shot 2022-05-01 at 12.28.14 PM.png",
+      "title": "Product tour pointing to inbox navigation",
+      "description": "Tour step with a marker next to Inbox in the left sidebar and a speech card offering to show the inbox, over a dimmed thread post.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "1c8ad0ad947863de"
+    },
+    {
+      "id": "ctfbf9bw",
+      "file": "Screen Shot 2022-05-01 at 12.28.34 PM.png",
+      "title": "Product tour introducing inbox triage",
+      "description": "Inbox split into Notifications and Follow up lists with preview and follow-up buttons, and an avatar speech card on triaging discussions.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "23de707cd6e33047"
+    },
+    {
+      "id": "t5rr4ybq",
+      "file": "Screen Shot 2022-05-01 at 12.28.45 PM.png",
+      "title": "Product tour highlighting incoming response requests",
+      "description": "Inbox tour step with a bell marker on the notification rows and a speech card about previewing a request and promising to follow up.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Divider"
+      ],
+      "hash": "9a73c04bcc5fb61e"
+    },
+    {
+      "id": "kr3vfvdm",
+      "file": "Screen Shot 2022-05-01 at 12.29.00 PM.png",
+      "title": "Product tour explaining the follow up section",
+      "description": "Inbox tour step with a handshake marker beside the Follow up list and a speech card saying deferred threads move there.",
+      "tags": [
+        "Invite Teammates",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "98a3145f0c791a41"
+    },
+    {
+      "id": "2cv984mn",
+      "file": "Screen Shot 2022-05-01 at 12.29.07 PM.png",
+      "title": "Product tour finished confirmation dialog",
+      "description": "Centred dialog over a blurred purple overlay announcing the end of the tour, with buttons to replay it or continue to your own organization.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6797812f9e295219"
+    },
+    {
+      "id": "8hsb2vzx",
+      "file": "Screen Shot 2022-05-01 at 12.29.16 PM.png",
+      "title": "Name your organization onboarding dialog",
+      "description": "Modal asking where you work, with a prefilled organization name field and a Next button, over a dimmed empty inbox.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "0d98b2086d7aadcd"
+    },
+    {
+      "id": "x4bnn0zd",
+      "file": "Screen Shot 2022-05-01 at 12.29.25 PM.png",
+      "title": "Onboarding dialog explaining discussion forums",
+      "description": "Modal introducing forums, with an Announcements posting target, three bullets on why to share announcements there and a Next button, over a dimmed inbox.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4dbc6e7dde85c951"
+    },
+    {
+      "id": "2myebtfr",
+      "file": "Screen Shot 2022-05-01 at 12.29.42 PM.png",
+      "title": "First thread composer with prewritten template",
+      "description": "Onboarding modal containing a new thread editor with forum picker, subject and a templated announcement body, with a Post button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "bf68d13dc0e4bf91"
+    },
+    {
+      "id": "hj35gj7v",
+      "file": "Screen Shot 2022-05-01 at 12.30.00 PM.png",
+      "title": "Thread composer with insert block menu",
+      "description": "First thread onboarding modal with the Add menu open, offering links to a thread or forum, a divider and a table of contents.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "1daaaa5fb5cf32aa"
+    },
+    {
+      "id": "mw7tywcf",
+      "file": "Screen Shot 2022-05-01 at 12.30.07 PM.png",
+      "title": "Thread composer with formatting toolbar open",
+      "description": "First thread onboarding modal with the text formatting bar expanded above the footer: headings, bold, lists, quote and code.",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "cc570acf4e0a5249"
+    },
+    {
+      "id": "rzpecdcp",
+      "file": "Screen Shot 2022-05-01 at 12.32.13 PM.png",
+      "title": "Posted first thread with share tour prompt",
+      "description": "Published announcement with getting started checklist on the right, a speech card suggesting sharing it, and a bot mention toast at bottom left.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "51e151e64e760a1c"
+    },
+    {
+      "id": "8agzfmdd",
+      "file": "Screen Shot 2022-05-01 at 12.32.30 PM.png",
+      "title": "Tour spotlight on copy share link button",
+      "description": "Dimmed thread page with the Copy public share link button glowing and an avatar speech card telling the user to click it.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Toast",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "056f1311dd87f7d4"
+    },
+    {
+      "id": "3g9n7frq",
+      "file": "Screen Shot 2022-05-01 at 12.32.38 PM.png",
+      "title": "Tour prompt to send the copied link",
+      "description": "Final sharing tour card over a dimmed thread, asking the user to paste the link into email or chat, with back and Done buttons.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "458b0ae4647d4b66"
+    },
+    {
+      "id": "katjg4q3",
+      "file": "Screen Shot 2022-05-01 at 12.32.59 PM.png",
+      "title": "Link copied toast on thread page",
+      "description": "Announcement thread with share button and checklist in a right panel, and a dark Link copied toast over the comment box.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "da2f7408190ef59a"
+    },
+    {
+      "id": "67erdy7r",
+      "file": "Screen Shot 2022-05-01 at 12.33.14 PM.png",
+      "title": "Public share link disabled toast",
+      "description": "Thread page with a toast confirming the public link was turned off; the right panel button now offers to create and copy a new link.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "fd170223ce48a875"
+    },
+    {
+      "id": "sk7kbghn",
+      "file": "Screen Shot 2022-05-01 at 12.33.22 PM.png",
+      "title": "Start a thread dropdown with scheduling options",
+      "description": "Thread page with the split button menu open beside the sidebar, offering recurring threads and schedule send.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "74605e21ba211358"
+    },
+    {
+      "id": "rga2y50h",
+      "file": "Screen Shot 2022-05-01 at 12.33.29 PM.png",
+      "title": "Schedule new thread docked composer",
+      "description": "Thread page with a composer docked bottom right showing send date, forum, response request and subject fields, plus a More options tooltip.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Accordion",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "a8198ecc6f9081d8"
+    },
+    {
+      "id": "4gz4z4gn",
+      "file": "Screen Shot 2022-05-01 at 12.33.39 PM.png",
+      "title": "Send date and time picker for scheduled thread",
+      "description": "Month calendar and time dropdown popover open above the docked schedule composer, over an announcement thread.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Date Picker",
+        "Time Picker",
+        "Accordion"
+      ],
+      "hash": "36242ec911542f87"
+    },
+    {
+      "id": "52pekwf3",
+      "file": "Screen Shot 2022-05-01 at 12.33.49 PM.png",
+      "title": "Forum chip menu in schedule composer",
+      "description": "Docked scheduling composer with a small menu on the forum chip offering View members or Remove.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "654da624913c5606"
+    },
+    {
+      "id": "58wh5prw",
+      "file": "Screen Shot 2022-05-01 at 12.33.56 PM.png",
+      "title": "Forum audience members modal",
+      "description": "Dialog titled Forum Audience with a Members tab listing a single member, over a dimmed thread and composer.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "73ebe6d98f6da120"
+    },
+    {
+      "id": "1wktbk9k",
+      "file": "Screen Shot 2022-05-01 at 12.36.20 PM.png",
+      "title": "Follow up reminder time menu on thread",
+      "description": "Thread page with the follow-up icon menu open, offering one hour, three hours, tomorrow, later or custom, each with a keyboard shortcut.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "44785e4a50918368"
+    },
+    {
+      "id": "ztznk4h2",
+      "file": "Screen Shot 2022-05-01 at 12.36.28 PM.png",
+      "title": "Tooltip for branching a new thread",
+      "description": "Announcement thread with a hover tooltip on the branch icon, offering to create a new thread about this one, with its shortcut key.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "96e1fe1dcebcab7c"
+    },
+    {
+      "id": "sjm658xj",
+      "file": "Screen Shot 2022-05-01 at 12.36.37 PM.png",
+      "title": "Thread more options menu with shortcuts",
+      "description": "Overflow menu on a thread listing edit, duplicate, pin, move, delete and creating tasks in other tools, each with a keyboard chord.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "bcdb69516cab5c87"
+    },
+    {
+      "id": "h0hnga5k",
+      "file": "Screen Shot 2022-05-01 at 12.36.59 PM.png",
+      "title": "Inbox with get started checklist cards",
+      "description": "New-account inbox with a tip banner, four getting started action cards, a trial days badge and a list of unread bot mentions.",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "f381ede58a69ac8c"
+    },
+    {
+      "id": "pmgb3r1h",
+      "file": "Screen Shot 2022-05-01 at 12.37.11 PM.png",
+      "title": "Notification settings menu on inbox row",
+      "description": "Inbox with a hovered row showing quick actions and an open menu choosing all, relevant or necessary notifications, each with shortcuts.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Toast"
+      ],
+      "hash": "665a3a301d30c26b"
+    },
+    {
+      "id": "b8aq441w",
+      "file": "Screen Shot 2022-05-01 at 12.37.46 PM.png",
+      "title": "Direct discussions page with a bot",
+      "description": "Direct message page with Notifications above All threads, an Unread Only toggle off and a private forum badge in the right column.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "bea76c8502d09f14"
+    },
+    {
+      "id": "8d0vadh1",
+      "file": "Screen Shot 2022-05-01 at 12.37.53 PM.png",
+      "title": "Direct discussions filtered to unread only",
+      "description": "Direct message page with the Unread Only toggle switched on, highlighting the All threads list of three items below notifications.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a7f9e0d71f1a380f"
+    },
+    {
+      "id": "40ar6531",
+      "file": "Screen Shot 2022-05-01 at 12.38.32 PM.png",
+      "title": "Billing trial overview with account menu",
+      "description": "Organization billing page showing trial plan usage, upgrade button and account statistics, with the avatar menu open for profile, do not disturb, settings and log out.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Tab"
+      ],
+      "hash": "ab832584945f3704"
+    },
+    {
+      "id": "wacs061p",
+      "file": "Screen Shot 2022-05-01 at 12.38.44 PM.png",
+      "title": "Empty decisions page with filter sidebar",
+      "description": "Decisions view with an illustration empty state, a getting started card row and a right filter panel for forums, authors, audience and comments.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "8fa501fcd78fcb68"
+    },
+    {
+      "id": "k2mk68ex",
+      "file": "Screen Shot 2022-05-01 at 12.38.54 PM.png",
+      "title": "Sent threads tab with one item",
+      "description": "Sent page with Sent and Scheduled tabs, a getting started card row and a list holding a single thread.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "49ead503ed1dc348"
+    },
+    {
+      "id": "gsrev909",
+      "file": "Screen Shot 2022-05-01 at 12.39.00 PM.png",
+      "title": "Recently visited threads list",
+      "description": "Short list of two recently opened threads with author, forum and preview text, under a sidebar-highlighted Recently visited heading.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "8760c04b95b66a04"
+    },
+    {
+      "id": "09056nc0",
+      "file": "Screen Shot 2022-05-01 at 12.39.07 PM.png",
+      "title": "Empty drafts page with illustration",
+      "description": "Drafts view with no items, showing a centred illustration and a line explaining that unshared work is saved there.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "bae79be747fe227b"
+    },
+    {
+      "id": "rqexcqmb",
+      "file": "Screen Shot 2022-05-01 at 12.39.17 PM.png",
+      "title": "All threads feed with onboarding cards",
+      "description": "All threads list with an Unread Only toggle off, completed getting started cards and five threads from a bot and the user.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "4b901d0816366953"
+    },
+    {
+      "id": "9d51nxts",
+      "file": "Screen Shot 2022-05-01 at 12.39.27 PM.png",
+      "title": "Empty search dropdown over thread list",
+      "description": "Search overlay opened from the top bar with an empty field and a Start a full search row, dimming the All threads page.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "244b4f41cc0c51d7"
+    },
+    {
+      "id": "5y3ftrsc",
+      "file": "Screen Shot 2022-05-01 at 12.39.41 PM.png",
+      "title": "Search results dropdown for typed query",
+      "description": "Search overlay with a typed query listing a full-search row and matching threads with forum, date and author, over a dimmed list.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "8e414710e87caf7e"
+    }
+  ]
+}

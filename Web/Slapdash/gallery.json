@@ -1,0 +1,187 @@
+{
+  "name": "Slapdash",
+  "category": "Utilities & System",
+  "styles": [
+    "Minimalist",
+    "Dark Mode"
+  ],
+  "tags": [
+    "Productivity",
+    "Launcher",
+    "Command Palette",
+    "Fast"
+  ],
+  "screenshots": [
+    {
+      "id": "aa5rrkkb",
+      "file": "Screen Shot 2021-10-13 at 9.35.15 AM.png",
+      "title": "Launcher home with app icons and activity",
+      "description": "Dark desktop app with sidebar, search bar, round connected-app buttons and a recent activity list of documents and meetings.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "348effe86309b175"
+    },
+    {
+      "id": "g3zyhzdf",
+      "file": "Screen Shot 2021-10-13 at 9.35.21 AM.png",
+      "title": "Search landing with app explore cards",
+      "description": "Dark search page with an Add Filter button and a grid of stacked cards, one per connected app with its account.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "c316b65b727b43ea"
+    },
+    {
+      "id": "tvvf8gm0",
+      "file": "Screen Shot 2021-10-13 at 9.35.24 AM.png",
+      "title": "Add filter menu with filter types",
+      "description": "Small dropdown listing apps, type, date, property, parent and person, opened over the app cards.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e949f98452be0617"
+    },
+    {
+      "id": "qz1n0ea0",
+      "file": "Screen Shot 2021-10-13 at 9.35.28 AM.png",
+      "title": "App filter picker with checkbox options",
+      "description": "Filter chip with a searchable submenu of connected apps, none yet selected, above the explore cards.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "35e922e274e43e04"
+    },
+    {
+      "id": "dgjrh9zt",
+      "file": "Screen Shot 2021-10-13 at 9.35.39 AM.png",
+      "title": "Results filtered to one app",
+      "description": "File list with an app filter chip and its picker open, plus open all, sort, view and save as space buttons.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0d5b11c0202342fe"
+    },
+    {
+      "id": "6ryxz4gq",
+      "file": "Screen Shot 2021-10-13 at 9.36.00 AM.png",
+      "title": "Search field suggestions for app filters",
+      "description": "Focused empty search box expanding into Filter by rows for each app and document type, the first one highlighted.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "ae676440296791f8"
+    },
+    {
+      "id": "ap6d373m",
+      "file": "Screen Shot 2021-10-13 at 9.36.08 AM.png",
+      "title": "Typeahead filter suggestions while typing",
+      "description": "Search box with partial text showing a literal search row followed by matching filter shortcuts for apps and file types.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "607eee9cc839905f"
+    },
+    {
+      "id": "jb2zj732",
+      "file": "Screen Shot 2021-10-13 at 9.36.42 AM.png",
+      "title": "Command bar with active tab actions",
+      "description": "Dark palette listing the current tab, a highlighted add to space action and slash commands for mail and calendar.",
+      "tags": [
+        "Command Palette",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "e7265c335bfca025"
+    },
+    {
+      "id": "nbxp38wx",
+      "file": "Screen Shot 2021-10-13 at 9.37.46 AM.png",
+      "title": "Full-window file search results list",
+      "description": "Dense dark results page for a typed query with filter and sort controls and rows of documents with highlighted snippets.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "93fa311b20e0cdb0"
+    },
+    {
+      "id": "wzdwvsnp",
+      "file": "Screen Shot 2021-10-13 at 9.39.00 AM.png",
+      "title": "Command bar scoped to drive search",
+      "description": "Palette with Search and drive chips, a search row and recent documents, sheets and folders listed without a query.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "b226db928277f6c4"
+    },
+    {
+      "id": "gcjd16a5",
+      "file": "Screen Shot 2021-10-13 at 9.39.45 AM.png",
+      "title": "Command bar results with highlighted terms",
+      "description": "Scoped palette with a typed query, underlined matches in titles and snippets, and an Open hint on the selected result.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "8ab0e876b557f9a9"
+    }
+  ]
+}

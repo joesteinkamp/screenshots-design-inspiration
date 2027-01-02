@@ -1,0 +1,162 @@
+{
+  "name": "Drift",
+  "category": "Marketing & CRM",
+  "styles": [],
+  "tags": [
+    "Conversational UI",
+    "Onboarding Wizard",
+    "Personalization",
+    "Integration-heavy"
+  ],
+  "screenshots": [
+    {
+      "id": "e294qdr4",
+      "file": "5c093a123ae94524d6da11a6_Drift - Step 1-p-1080.png",
+      "title": "Email signup with testimonial sidebar",
+      "description": "Minimal get-started page with a work email field and button on the left and a customer quote carousel on a blue illustrated panel.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "4c8d071c0b804d8e"
+    },
+    {
+      "id": "f1kwynm6",
+      "file": "5c093a167b3820573eab92cc_Drift - Step 2 with free plan-p-1080.png",
+      "title": "Setup welcome modal with data prefill",
+      "description": "Dialog with a staff photo introducing onboarding, a Let's Go button and a checked option to prefill information.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "1f4c9616c18d8337"
+    },
+    {
+      "id": "gwr002e3",
+      "file": "5c093a1a2862dd0ab345665c_Drift - Step 3-p-1080.png",
+      "title": "Chat widget colour and theme setup",
+      "description": "Onboarding step with progress bar, colour hex input, widget icon choices and language select beside a preview panel.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Color Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "b7f2911e78b979a2"
+    },
+    {
+      "id": "pcmcqt77",
+      "file": "5c093a1f3ae94590adda11ad_Drift - Step 4-p-1080.png",
+      "title": "Welcome message setup with live preview",
+      "description": "Onboarding step with avatar upload and greeting field on the left and the resulting chat popup previewed on the blue panel.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f7dff2d29dabcacf"
+    },
+    {
+      "id": "jaq7dr8e",
+      "file": "5c093a222862dd5de245665d_Drift - Step 5-p-1080.png",
+      "title": "Profile details with chat sidebar preview",
+      "description": "Step collecting name, company and URL, with a sample chat conversation shown on the right and disabled next button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Toast"
+      ],
+      "hash": "8dea83682a0048a2"
+    },
+    {
+      "id": "grhts0zt",
+      "file": "5c093a26a482fe0b04b1322b_Drift - Step 6-p-1080.png",
+      "title": "Finish account with password and role",
+      "description": "Onboarding step with password, telephone and department fields, terms note and a black and white investor testimonial.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5d00627cb5986c78"
+    },
+    {
+      "id": "qrhzam3g",
+      "file": "5c093a2a973d4d9e07ab74b6_Drift - Step 7.png",
+      "title": "Use case selection checkbox grid",
+      "description": "Setup step asking what the product is for, with nine emoji-labelled checkbox cards in three columns.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e2a3213353fcdaab"
+    },
+    {
+      "id": "ecq80pys",
+      "file": "5c093a30e4eab143efa9cef9_Drift - Step 8.png",
+      "title": "Install code yourself or send to teammate",
+      "description": "Final setup step with two large choice cards beside a customer testimonial on a blue panel.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "173a148963b6ce5a"
+    },
+    {
+      "id": "tfvrj51y",
+      "file": "5c093a33179c1c97410f8c7e_Drift - Step 9.png",
+      "title": "Connect Slack onboarding step",
+      "description": "Centred integration card explaining the benefit, with Connect Account and Skip, under a banner warning installation is incomplete.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Link",
+        "Banner"
+      ],
+      "hash": "7c685315742355ba"
+    },
+    {
+      "id": "52fyxyd2",
+      "file": "5c093a363ae945856ada11dc_Drift - Step 10.png",
+      "title": "Dashboard with getting started checklist",
+      "description": "Home with an icon rail, notification banner, a 3 of 5 tasks card, team photo and a promo with metric previews.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "9708f972e7c78eaf"
+    }
+  ]
+}

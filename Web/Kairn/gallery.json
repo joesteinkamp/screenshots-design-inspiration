@@ -1,0 +1,271 @@
+{
+  "name": "Kairn",
+  "category": "Work & Project Management",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Productivity",
+    "Task List",
+    "Task Management",
+    "Sidebar Navigation",
+    "SaaS"
+  ],
+  "screenshots": [
+    {
+      "id": "7f65q3xa",
+      "file": "Screen Shot 2022-03-15 at 9.43.10 AM.png",
+      "title": "Onboarding welcome card with three benefits",
+      "description": "White card on a dark background with a progress ring, three emoji benefit columns and a setup button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "36926f8022c47b72"
+    },
+    {
+      "id": "gk01zb9p",
+      "file": "Screen Shot 2022-03-15 at 9.43.17 AM.png",
+      "title": "Onboarding name and display name step",
+      "description": "Card with prefilled full name and display name inputs, Next button and a back to previous question link.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "d0867594cc5ccd76"
+    },
+    {
+      "id": "ahabweq2",
+      "file": "Screen Shot 2022-03-15 at 9.43.36 AM.png",
+      "title": "Onboarding goals multi-select checklist",
+      "description": "Question card asking how the app can help, with four checkboxes, one ticked, and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7cf77a9343412ed9"
+    },
+    {
+      "id": "3j4x9gpx",
+      "file": "Screen Shot 2022-03-15 at 9.44.04 AM.png",
+      "title": "Onboarding work habits question with tags",
+      "description": "Checklist about organizing days where options carry small priority, date or person tags as examples.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d5d56b252d3071e5"
+    },
+    {
+      "id": "rmdree5r",
+      "file": "Screen Shot 2022-03-15 at 9.44.38 AM.png",
+      "title": "Onboarding task source integrations step",
+      "description": "Two columns of app checkboxes with logos, three selected, above a get started button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "27f8b9f9a6071192"
+    },
+    {
+      "id": "vgnf2tgk",
+      "file": "Screen Shot 2022-03-15 at 9.44.49 AM.png",
+      "title": "Starter task list with view tabs",
+      "description": "Dark sidebar and a My tasks page with All tab, prefilled onboarding tasks and tags for board, priority and date.",
+      "tags": [
+        "Home",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "05552d5bced03723"
+    },
+    {
+      "id": "856xvpmh",
+      "file": "Screen Shot 2022-03-15 at 9.44.59 AM.png",
+      "title": "Planned tasks grouped by day",
+      "description": "Planned tab splitting tasks under today and tomorrow headings, each with its own add task row.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "3e0360718cb35423"
+    },
+    {
+      "id": "v978f3p2",
+      "file": "Screen Shot 2022-03-15 at 9.45.06 AM.png",
+      "title": "Tasks in impact priority columns",
+      "description": "Impact tab with High, Medium and Low columns of task cards and add rows, using flame icons.",
+      "tags": [
+        "Home",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "889d384ea77587f8"
+    },
+    {
+      "id": "qwk546s0",
+      "file": "Screen Shot 2022-03-15 at 9.45.16 AM.png",
+      "title": "Shared tasks empty state",
+      "description": "Shared by tab with a faded paper plane and one line saying shared tasks will appear there.",
+      "tags": [
+        "Kanban Board",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "ed3d7d59dc0d6b1f"
+    },
+    {
+      "id": "4pcp7645",
+      "file": "Screen Shot 2022-03-15 at 9.45.35 AM.png",
+      "title": "Achieved tasks view with one completion",
+      "description": "Achieved tab listing a single checked task under today's date.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Badge"
+      ],
+      "hash": "d50b0993b3bf537a"
+    },
+    {
+      "id": "fzy02m8t",
+      "file": "Screen Shot 2022-03-15 at 9.45.44 AM.png",
+      "title": "Empty notifications popover from sidebar",
+      "description": "Small panel beside the sidebar with a faded bell, explanation text and links to connect chat or invite people.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Link",
+        "Toast"
+      ],
+      "hash": "c985f703b9424be0"
+    },
+    {
+      "id": "dkdjxzze",
+      "file": "Screen Shot 2022-03-15 at 9.46.01 AM.png",
+      "title": "Onboarding project board task list",
+      "description": "Welcome board with All and Achieved tabs and checklist tasks tagged with assignee, priority and date.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "70b72aefee6ecf83"
+    },
+    {
+      "id": "anbrm3t2",
+      "file": "Screen Shot 2022-03-15 at 9.46.11 AM.png",
+      "title": "What's new changelog popover",
+      "description": "Announcement list with New badges opening from the sidebar over the welcome board.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Badge"
+      ],
+      "hash": "d6b0b1396e2ed787"
+    },
+    {
+      "id": "5pr54x91",
+      "file": "Screen Shot 2022-03-15 at 9.47.02 AM.png",
+      "title": "Task search with filter toggles",
+      "description": "Empty search field above four on-off filters and all seven tasks listed recent first.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "7f060e7e1856b289"
+    },
+    {
+      "id": "dydfx9ea",
+      "file": "Screen Shot 2022-03-15 at 9.47.10 AM.png",
+      "title": "Task search results for a keyword",
+      "description": "A typed query narrows the list to two tasks, the first row shaded on hover.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "48270ac86c6398ee"
+    },
+    {
+      "id": "jr3xe5e6",
+      "file": "Screen Shot 2022-03-15 at 9.47.16 AM.png",
+      "title": "Impact dropdown on a search result",
+      "description": "Priority menu open on a task tag, offering no impact, high, medium and low.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Icon"
+      ],
+      "hash": "83bc3823b7fbcb20"
+    },
+    {
+      "id": "841gym82",
+      "file": "Screen Shot 2022-03-15 at 9.47.23 AM.png",
+      "title": "Due date picker on a task",
+      "description": "Date menu with no date, today, tomorrow and next week shortcuts above a month calendar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Date Picker",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9628ad3bc938b622"
+    }
+  ]
+}

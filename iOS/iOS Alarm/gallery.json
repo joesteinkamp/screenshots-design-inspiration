@@ -1,0 +1,30 @@
+{
+  "name": "iOS Alarm",
+  "category": "Utilities & System",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "High Contrast"
+  ],
+  "tags": [
+    "Centered Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "jkwd9whd",
+      "file": "20180427_120520000_iOS.png",
+      "title": "Alarm ringing on lock screen",
+      "description": "Dark lock screen with an Alarm label, large orange Snooze button and a Stop button below.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Switch",
+        "Tab"
+      ],
+      "hash": "f9e371cbf857c2ab"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "Coda",
+  "category": "Notes & Documents",
+  "styles": [
+    "Illustrated"
+  ],
+  "tags": [
+    "Google Sign-in",
+    "Permission Dialog",
+    "Search Bar",
+    "Segmented Control",
+    "Card Layout",
+    "Document Management",
+    "Workspace"
+  ],
+  "screenshots": [
+    {
+      "id": "yymbmydk",
+      "file": "20190227_173715000_iOS.png",
+      "title": "Sign in with Google landing",
+      "description": "Coral splash with logo and tagline, a Google sign-in button, terms link, illustrated people and a short video link.",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "4d9f44b9a642f123"
+    },
+    {
+      "id": "d8f7883w",
+      "file": "20190227_173734000_iOS.png",
+      "title": "System web sign-in consent alert",
+      "description": "Native alert asking to use the website to sign in, with Cancel and Continue, over the dimmed landing page.",
+      "tags": [
+        "Login",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fa3c39fcf5c77a92"
+    },
+    {
+      "id": "b1prg92j",
+      "file": "20190227_173742000_iOS.png",
+      "title": "Enable notifications card over doc list",
+      "description": "Modal with an illustration, Don't miss out headline, Enable notifications button and Skip for now over the dimmed docs home.",
+      "tags": [
+        "Feature Info",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4ec757027de404f8"
+    },
+    {
+      "id": "216mnz4x",
+      "file": "20190227_173751000_iOS.png",
+      "title": "Docs home with new doc tile",
+      "description": "Home with search bar, avatar, All docs and Created by me toggle and two tiles, New Doc and a welcome doc.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Search Bar"
+      ],
+      "hash": "9d50737b57003487"
+    },
+    {
+      "id": "yv174wmc",
+      "file": "20190227_173801000_iOS.png",
+      "title": "Welcome doc intro with section links",
+      "description": "Document view with a welcome heading, bullet tips, a linked list of sections and a bottom section tab bar.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "d946e3690fea81b7"
+    },
+    {
+      "id": "ghkskzvv",
+      "file": "20190227_173806000_iOS.png",
+      "title": "Welcome doc sections and help note",
+      "description": "Scrolled doc showing section links with icons, a help paragraph and a short what is it explanation.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "2c91998536de5911"
+    },
+    {
+      "id": "ab4zjy0q",
+      "file": "20190227_173809000_iOS.png",
+      "title": "Doc with embedded product tour video",
+      "description": "Scrolled doc with help text, an explanation and an embedded YouTube player above the section tabs.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "40b22ebe73cc8c92"
+    }
+  ]
+}

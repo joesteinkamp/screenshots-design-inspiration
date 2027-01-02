@@ -1,0 +1,47 @@
+{
+  "name": "Mosaic Stream",
+  "category": "Expert Networks",
+  "styles": [
+    "Text-led",
+    "Professional"
+  ],
+  "tags": [
+    "Feed",
+    "Information-driven",
+    "Simple Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "cmqs3p1r",
+      "file": "Screen Shot 2021-05-10 at 2.15.07 PM.png",
+      "title": "Public transcript preview with trial form",
+      "description": "Gated research page showing company, headline and timestamped contents, with a sticky free trial sign-up card.",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Link"
+      ],
+      "hash": "c4217f97a2de0c3b"
+    },
+    {
+      "id": "2s9yc0wr",
+      "file": "Screen Shot 2021-05-10 at 2.15.09 PM.png",
+      "title": "Related transcripts list and page footer",
+      "description": "Scrolled research page with more interviews by date, disclaimer, copyright footer and the trial form alongside.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion",
+        "Card",
+        "Banner"
+      ],
+      "hash": "856ef7f4655e30d7"
+    }
+  ]
+}

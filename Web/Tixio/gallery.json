@@ -1,0 +1,576 @@
+{
+  "name": "Tixio",
+  "category": "Utilities & System",
+  "styles": [],
+  "tags": [
+    "Start Page",
+    "Bookmarks",
+    "Dashboard",
+    "Widgets",
+    "Customizable",
+    "Productivity"
+  ],
+  "screenshots": [
+    {
+      "id": "2pxwb4vc",
+      "file": "Business@2x.png",
+      "title": "Editable bookmark widget with delete hover",
+      "description": "Close-up of a bookmark card in edit mode listing three apps with descriptions and links, a hovered remove icon, URL field and Clear and Done.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "1e6c56355d4faeff"
+    },
+    {
+      "id": "63by6ja0",
+      "file": "Devices.png",
+      "title": "Marketing mockup of dashboard across devices",
+      "description": "Promotional composition showing a widget board on a laptop, a phone version and a dark wiki screen on a tablet.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b8fff995f3b77224"
+    },
+    {
+      "id": "9v5s212g",
+      "file": "Group-15.png",
+      "title": "Landing hero with laptop on purple background",
+      "description": "Marketing graphic of a tilted laptop showing a widget dashboard over a purple gradient with decorative triangles.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "9cb3e00c91ddff21"
+    },
+    {
+      "id": "mkksrcv5",
+      "file": "Group-2.png",
+      "title": "Sharing settings modal with permission menu",
+      "description": "Dialog listing people with access, a sync checkbox and a role dropdown open offering owner, organize, add, change or view only.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5eace97f8a26ffd8"
+    },
+    {
+      "id": "yrr42de4",
+      "file": "Group-8.png",
+      "title": "Checklist widget options menu",
+      "description": "Close-up of a task card with All, Active and Completed tabs and its menu open for hiding parts, moving, duplicating, sharing and deleting.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "dbce80b68a67256c"
+    },
+    {
+      "id": "at5g6jwq",
+      "file": "Screen Shot 2019-11-04 at 7.15.14 AM.png",
+      "title": "Board tour tooltip about switching boards",
+      "description": "Dimmed widget dashboard of bookmark cards with a numbered coachmark and progress dots explaining the board sidebar.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion",
+        "Banner",
+        "Card"
+      ],
+      "hash": "4ff3b3b5fea55a01"
+    },
+    {
+      "id": "sj96ynrr",
+      "file": "Screen Shot 2019-11-04 at 7.15.26 AM.png",
+      "title": "Board tour tooltip on share button",
+      "description": "Third tour step anchored under the Share button over a dimmed grid of bookmark and task widgets, with Skip, Back and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog",
+        "Tab"
+      ],
+      "hash": "137aba1ed74300e1"
+    },
+    {
+      "id": "5nz2cmbj",
+      "file": "Screen Shot 2019-11-04 at 7.15.40 AM.png",
+      "title": "Board tour tooltip on add widget",
+      "description": "Tour coachmark beneath the Add Widget button on a dimmed bookmark dashboard, with step dots and Back and Next buttons.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "ad1ad75edc0d0175"
+    },
+    {
+      "id": "7ydy7tt6",
+      "file": "Screen Shot 2019-11-04 at 7.15.48 AM.png",
+      "title": "Board tour tooltip on board settings",
+      "description": "Tour step pointing at the overflow menu to introduce board settings, over a dimmed widget grid.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "d747ce5563f8a89a"
+    },
+    {
+      "id": "7dhexcsd",
+      "file": "Screen Shot 2019-11-04 at 7.15.58 AM.png",
+      "title": "Board tour tooltip on board activity logs",
+      "description": "Tour coachmark by the activity icon introducing board logs, with progress dots over a dimmed dashboard.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider"
+      ],
+      "hash": "811d9c7d68d00dcd"
+    },
+    {
+      "id": "nrvjm8ta",
+      "file": "Screen Shot 2019-11-04 at 7.16.13 AM.png",
+      "title": "Final board tour step on open tabs",
+      "description": "Last coachmark by the tabs icon with Done and Back buttons over a dimmed bookmark dashboard.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "80d5ae7dd64be547"
+    },
+    {
+      "id": "x7qtsdvr",
+      "file": "Screen Shot 2019-11-04 at 7.17.10 AM.png",
+      "title": "Start page board of bookmark widgets",
+      "description": "Dashboard grid of categorised bookmark cards with brand icons, a task list and notes widget, a dark icon rail and an add widget slot.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "bc62dc3b197b896e"
+    },
+    {
+      "id": "fz56pm06",
+      "file": "Screen Shot 2019-11-04 at 7.17.22 AM.png",
+      "title": "Add widget type menu on board",
+      "description": "Widget dashboard with a small menu open from the Add Widget slot listing bookmarks, checklist, rich notes, RSS feed and web page.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e305f23bd8247d13"
+    },
+    {
+      "id": "563sy9ap",
+      "file": "Screen Shot 2019-11-04 at 7.17.41 AM.png",
+      "title": "Board list sidebar expanded beside widgets",
+      "description": "Dashboard with an extra sidebar open showing the current board and a New button, squeezing the widget columns.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider"
+      ],
+      "hash": "7a9cd1ce4192bb84"
+    },
+    {
+      "id": "q5j9g1n3",
+      "file": "Screen Shot 2019-11-04 at 7.17.50 AM.png",
+      "title": "New board or folder creation popover",
+      "description": "Popover from the New button with New Board and New Folder tabs, a name field and Create Board, over the bookmark grid.",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Tile",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "850911fdf64b459c"
+    },
+    {
+      "id": "5zm2n27c",
+      "file": "Screen Shot 2019-11-04 at 7.18.20 AM.png",
+      "title": "Empty new board canvas",
+      "description": "Blank board with only the header actions and dark icon rail, before any widgets are added.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Avatar",
+        "Icon",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "65a2169c79ee262f"
+    },
+    {
+      "id": "mfqfxfsb",
+      "file": "Screen Shot 2019-11-04 at 7.18.31 AM.png",
+      "title": "Add card drawer on empty board",
+      "description": "Right side panel on a blank board with Add Card and Settings tabs, listing bookmark, checklist, notes, RSS and web page cards.",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "ae1e4ad330dc9406"
+    },
+    {
+      "id": "5haxvmxg",
+      "file": "Screen Shot 2019-11-04 at 7.18.37 AM.png",
+      "title": "Board settings drawer with background options",
+      "description": "Right panel with board name, colour swatches, background image dropzone, share, import and export links and Save Changes.",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9baf7c5455df950d"
+    },
+    {
+      "id": "22s0mbtd",
+      "file": "Screen Shot 2019-11-04 at 7.19.07 AM.png",
+      "title": "Empty wiki space with new wiki prompt",
+      "description": "Three-column wiki layout with dark navigation, an empty list column with a New Wiki button and hint, and a blank content pane.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "a36c1c0cd028070d"
+    },
+    {
+      "id": "ygxvjp2s",
+      "file": "Screen Shot 2019-11-04 at 7.19.29 AM.png",
+      "title": "Create channel modal with permissions",
+      "description": "Dialog over a darkened wiki page with a channel name field, open access toggle, workspace sharing row and Save.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "819954fdf52cf94d"
+    },
+    {
+      "id": "bfsn15cj",
+      "file": "Screen Shot 2019-11-04 at 7.20.30 AM.png",
+      "title": "New blank wiki page in channel",
+      "description": "Wiki editor with channel sidebar, page tree column, an empty page with an add content button and an Edit Mode control.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "d3b783c0be4b45d5"
+    },
+    {
+      "id": "emyjrqfk",
+      "file": "Screen Shot 2019-11-04 at 7.20.51 AM.png",
+      "title": "Connect cloud storage empty files page",
+      "description": "All Files section with an empty state asking to connect an app, offering Google Drive, OneDrive and Dropbox tiles.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Avatar",
+        "Button",
+        "Badge"
+      ],
+      "hash": "c263ed66a88a3c2b"
+    },
+    {
+      "id": "fz4g6zkd",
+      "file": "all-settings-side-menu.png",
+      "title": "Board selector popup with delete tooltip",
+      "description": "Close-up of a dark board list with a hovered row showing edit and delete icons, a Delete Board tooltip and Add board.",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "b9705c049902c4e1"
+    },
+    {
+      "id": "wctm974s",
+      "file": "screen-001.png",
+      "title": "Dragging a bookmark within a widget",
+      "description": "Close-up of a bookmark card with one item lifted over a dashed drop slot and an Add/Edit tooltip on the menu icon.",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "eb8d08917b698b7a"
+    },
+    {
+      "id": "dmecbsx3",
+      "file": "screen-002.png",
+      "title": "Add RSS feed modal with feed list",
+      "description": "Dialog with a feed URL field, Add and Clear buttons and added feeds with logos, one row showing a Remove link.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Link",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "24c74003ab2c3e47"
+    },
+    {
+      "id": "xyd3eag6",
+      "file": "screen-003.png",
+      "title": "Manage workplaces modal with existing list",
+      "description": "Dialog for adding a workplace with name and description fields above a list of existing ones with initials and an Edit link.",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Button",
+        "Tile"
+      ],
+      "hash": "17600625aacc1ecf"
+    },
+    {
+      "id": "ycq57r7g",
+      "file": "screen-1.png",
+      "title": "Rich note inline text formatting toolbar",
+      "description": "Close-up of a note widget with selected text and a dark formatting bar, overlapped by a small app shortcut grid card.",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Checkbox",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "51435e2ad180ea98"
+    },
+    {
+      "id": "cqpm1t71",
+      "file": "screen-share.png",
+      "title": "Share board modal with link settings",
+      "description": "Dialog with invite chips and permission menu, a member list with Action dropdowns, a copyable link and an optional password.",
+      "tags": [
+        "Share",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "ac36e91893d8feb0"
+    },
+    {
+      "id": "1wzqqahz",
+      "file": "screen.png",
+      "title": "Task widget menu with hide toggles",
+      "description": "Close-up of a checklist card with its menu open: hide add bar and header switches, move, duplicate, share, settings and delete.",
+      "tags": [
+        "Action Option",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "ba686b2c99329ef1"
+    },
+    {
+      "id": "1r1av2xq",
+      "file": "screencapture-jsteinka-tixio-io-app-board-5dc02447d6aed87318ce501a-2019-11-04-07_14_51.png",
+      "title": "Board tour first step on workspace",
+      "description": "Dimmed widget dashboard with a coachmark by the logo explaining the workspace area, with progress dots, Skip and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "ec1c3758848e0d74"
+    },
+    {
+      "id": "eazszqds",
+      "file": "screencapture-jsteinka-tixio-io-app-board-5dc02447d6aed87318ce501a-2019-11-04-07_16_33.png",
+      "title": "Bookmark board with truncated side rail",
+      "description": "Widget dashboard of categorised links, task list and notes, captured with the dark icon rail ending partway down the page.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "23769f1edf6825ef"
+    },
+    {
+      "id": "057bwwcf",
+      "file": "screencapture-tixio-io-app-login-2019-11-04-07_11_36.png",
+      "title": "Join or create workspace screen",
+      "description": "Centred card with a work email lookup and a team URL field, a join another link and a row of brand logos.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "43c23ce520f3c6ba"
+    },
+    {
+      "id": "61w850fq",
+      "file": "screencapture-tixio-io-app-signup-companyName-2019-11-04-07_14_20.png",
+      "title": "Company name onboarding step",
+      "description": "Single card asking for the company name, with a note that it names the team and a green continue button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "fd036c8479b0e786"
+    },
+    {
+      "id": "d1j5w9f5",
+      "file": "screencapture-tixio-io-app-signup-domain-2019-11-04-07_14_10.png",
+      "title": "Workspace domain selection step",
+      "description": "Onboarding card asking for a team subdomain with a fixed domain suffix and a continue button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "a19e93717a9c9633"
+    },
+    {
+      "id": "zrxsyhtk",
+      "file": "screencapture-tixio-io-app-signup-team-2019-11-04-07_13_42.png",
+      "title": "Free account sign-up with social options",
+      "description": "Registration card with email field, Google, Slack and Facebook sign-up buttons, terms text, a join link and brand logos.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "e3d458fa153973e0"
+    },
+    {
+      "id": "q9vw8g2p",
+      "file": "screencapture-tixio-io-app-workspacelogin-2019-11-04-07_11_51.png",
+      "title": "Launch workspace screen with empty list",
+      "description": "Card saying your email lets you join a workspace, with no workspace listed and no button, above a join another link.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner"
+      ],
+      "hash": "9a7cad87bb642500"
+    },
+    {
+      "id": "3t5j24hb",
+      "file": "screencapture-tixio-io-app-workspacelogin-U2FsdGVkX1-bhEYpnMJPS6q7xFyk6Z5tYqs6FXccqPj1JzqNNvkklzbWlDDkYW36vNq6y-XVhi-JkojYoABqdio4TKV4YYuqg00G2m5RegdRje-qYkyQLql9YYCMK1hzkSCioNpre259UwSv7-zV04-klRw8MHiynrgQ7AY8O5X1NLms8obYLS9lFEDcomevmmUAmv.png",
+      "title": "Launch workspace with continue button",
+      "description": "Same launch card with a green Continue to workspace creation button above the text about joining an existing workspace.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "4c500c01419a8742"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "name": "Visily",
+  "category": "Design & Creative",
+  "styles": [],
+  "tags": [
+    "Wireframing",
+    "AI",
+    "Canvas",
+    "UI Building",
+    "SaaS"
+  ],
+  "screenshots": [
+    {
+      "id": "50kkf2ys",
+      "file": "Screenshot 2025-03-13 at 9.42.20 PM.png",
+      "title": "New workspace setup with use case choices",
+      "description": "Onboarding card with the workspace name on the left and stacked options for what the design tool will be used for.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "58249aedaf464b9b"
+    },
+    {
+      "id": "qs6pw8za",
+      "file": "Screenshot 2025-03-13 at 9.42.30 PM.png",
+      "title": "Role selection onboarding question",
+      "description": "Centred card with a two-column grid of job role buttons and a step counter of two of four.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "1939a54faa492870"
+    },
+    {
+      "id": "495bee9k",
+      "file": "Screenshot 2025-03-13 at 9.42.35 PM.png",
+      "title": "Company size onboarding question",
+      "description": "Card with employee count ranges in two columns, step three of four with arrows.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2bc214c897c6881d"
+    },
+    {
+      "id": "4akexfap",
+      "file": "Screenshot 2025-03-13 at 9.42.38 PM.png",
+      "title": "Referral source onboarding question",
+      "description": "Final of four questions asking how you heard of the product, with channel buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "f851d8269070e941"
+    },
+    {
+      "id": "557afnz4",
+      "file": "Screenshot 2025-03-13 at 9.42.43 PM.png",
+      "title": "Choose first task tile grid",
+      "description": "Start screen with large tiles for high or low fidelity UI and diagrams, and smaller generate and import tiles.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "77461351c6dd9588"
+    },
+    {
+      "id": "w0p679kd",
+      "file": "Screenshot 2025-03-13 at 9.43.51 PM.png",
+      "title": "Template library intro modal",
+      "description": "Popup promoting web and mobile templates with a Got it button over the dimmed template browser.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "204571b97c2df7da"
+    },
+    {
+      "id": "gamj3xs3",
+      "file": "Screenshot 2025-03-13 at 9.43.58 PM.png",
+      "title": "App template gallery browser",
+      "description": "Modal with Screens, Apps, Flows and Diagrams tabs, search, web or mobile toggle and colourful template cards.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "0dbbd02011430246"
+    },
+    {
+      "id": "8gxrywry",
+      "file": "Screenshot 2025-03-13 at 9.45.40 PM.png",
+      "title": "Screen template selected in filtered gallery",
+      "description": "Search and filter screen templates with one ticked and an Add 1 template button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile",
+        "Search Bar"
+      ],
+      "hash": "80481170d57c3968"
+    },
+    {
+      "id": "hm6fg9tr",
+      "file": "Screenshot 2025-03-13 at 9.45.50 PM.png",
+      "title": "Add menu tooltip in design editor",
+      "description": "Canvas editor with the Add menu open for wireframes and diagrams and a first coachmark beside it.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Tile"
+      ],
+      "hash": "e800877d56a896eb"
+    },
+    {
+      "id": "vet1zvdv",
+      "file": "Screenshot 2025-03-13 at 9.45.53 PM.png",
+      "title": "UI library tooltip in design editor",
+      "description": "Second coachmark pointing at the elements panel of basic and smart components beside a canvas mockup.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Tile"
+      ],
+      "hash": "9640e755aeb1cc4e"
+    },
+    {
+      "id": "jvt3dm08",
+      "file": "Screenshot 2025-03-13 at 9.45.57 PM.png",
+      "title": "Canvas overview with welcome guide board",
+      "description": "Editor zoomed out showing an annotated getting started board with sticky notes next to an imported screen.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Radio Button"
+      ],
+      "hash": "9225521c14fe93aa"
+    },
+    {
+      "id": "29qq07ez",
+      "file": "Screenshot 2025-03-13 at 9.46.31 PM.png",
+      "title": "AI assistant panel with suggested actions",
+      "description": "Editor with an image selected, a floating image toolbar and an AI chat listing generate and modify options.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "50c855aaca173aa4"
+    },
+    {
+      "id": "f2h0p77p",
+      "file": "Screenshot 2025-03-13 at 9.46.38 PM.png",
+      "title": "AI text to design platform choice",
+      "description": "Assistant chat asking what to generate, with mobile app, website and web app tiles and credit cost.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "105a02bb5f28260f"
+    },
+    {
+      "id": "bem9cn4q",
+      "file": "Screenshot 2025-03-13 at 9.47.16 PM.png",
+      "title": "AI chat choosing entire app or screen",
+      "description": "Chat history with a follow-up offering Entire app or Single screen tiles after picking a web app.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "ba674f8ee20dc244"
+    },
+    {
+      "id": "rv29y35f",
+      "file": "Screenshot 2025-03-13 at 9.47.22 PM.png",
+      "title": "AI chat prompt field for screen description",
+      "description": "Assistant panel with a text area to describe the screen and dropdowns for platform and scope.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "4839cbe2018d59ff"
+    }
+  ]
+}

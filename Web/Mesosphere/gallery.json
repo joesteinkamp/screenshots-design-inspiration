@@ -1,0 +1,72 @@
+{
+  "name": "Mesosphere",
+  "category": "Development & No-code",
+  "styles": [
+    "Information-dense",
+    "Dark Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "Enterprise",
+    "Sidebar Navigation",
+    "Service Management"
+  ],
+  "screenshots": [
+    {
+      "id": "3ma83zfw",
+      "file": "1-12.png",
+      "title": "Cluster services table grouped by folder",
+      "description": "Promo shot of a dark-sidebar console listing services with status, version, region and resource columns, one updating.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "da0f043fc8437b1b"
+    },
+    {
+      "id": "2khzjb31",
+      "file": "LOGIN-EE-Modal_View-1_12.png",
+      "title": "Enterprise login card on purple gradient",
+      "description": "Centred username and password card with Log In button and privacy note under the logo.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e0b7e0b138f5e434"
+    },
+    {
+      "id": "1r9xy5zh",
+      "file": "meso.png",
+      "title": "Service configuration editor and services list",
+      "description": "Two overlapping windows: a form with JSON editor and review button, and a services table with sidebar.",
+      "tags": [
+        "Dashboard",
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "8ec8ff1e84f679bc"
+    },
+    {
+      "id": "d81qj2zt",
+      "file": "service-group3.png",
+      "title": "Create new user modal, dark overlay",
+      "description": "Dialog with name, username and masked password fields and Cancel and Create User buttons over a dimmed users page.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "33df8e59a428dc17"
+    }
+  ]
+}

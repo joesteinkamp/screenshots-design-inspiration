@@ -1,0 +1,402 @@
+{
+  "name": "LazyHabit",
+  "category": "Health & Fitness",
+  "styles": [
+    "Dark Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Card Layout",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "qyw39yqh",
+      "file": "20191027_031856000_iOS.png",
+      "title": "Welcome dialog over empty routines list",
+      "description": "Modal recommending the Explore and Practice tabs with an acknowledgement button, over a dimmed routines screen.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6e39012c39462018"
+    },
+    {
+      "id": "zhkcwv29",
+      "file": "20191027_031858000_iOS.png",
+      "title": "Empty routines list with create prompt",
+      "description": "Empty state telling the user to tap plus or add from Explore, with a four-item terracotta tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "f5846706b39d453f"
+    },
+    {
+      "id": "06xvw6qq",
+      "file": "20191027_032105000_iOS.png",
+      "title": "New routine name prompt, empty",
+      "description": "First creation step asking which routine to build, with a blank centered field and disabled Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a9cd9cd8be65ba72"
+    },
+    {
+      "id": "7esp1jmw",
+      "file": "20191027_032119000_iOS.png",
+      "title": "New routine name entered",
+      "description": "Routine creation question with a name typed in the field and the Next link now active.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "528c03b41355399b"
+    },
+    {
+      "id": "9d10w649",
+      "file": "20191027_032124000_iOS.png",
+      "title": "Mini milestone breakdown step, empty",
+      "description": "Step asking to split the routine into mini milestones, with a single add row and disabled Next.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "8a88c12a0cb5d41b"
+    },
+    {
+      "id": "dbayjd7j",
+      "file": "20191027_032133000_iOS.png",
+      "title": "Adding first milestone with keyboard",
+      "description": "Milestone step with one short entry typed, an add row below and the keyboard with a done key.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "cdc1ba7b2a18cf40"
+    },
+    {
+      "id": "9zbb54xm",
+      "file": "20191027_032242000_iOS.png",
+      "title": "Routine setup ready confirmation",
+      "description": "Text-only completion step explaining further customization in Routines and adding to practice, with Done.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d325317bd51a2bad"
+    },
+    {
+      "id": "ss7hmk2f",
+      "file": "20191027_032250000_iOS.png",
+      "title": "Routines list with one routine card",
+      "description": "Routines tab showing a grey card with routine name, date and counts of mini goals and prerequisites.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3148be6cbd59ea42"
+    },
+    {
+      "id": "bv6cc5xr",
+      "file": "20191027_032254000_iOS.png",
+      "title": "Empty practice tab with add prompt",
+      "description": "Practice screen with only a line inviting the user to tap plus to add a practice item, above the tab bar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "91a1aa8f6cd630d6"
+    },
+    {
+      "id": "zc4hdaqa",
+      "file": "20191027_032257000_iOS.png",
+      "title": "Practice mode choice with FAQ",
+      "description": "Two selectable cards for visualization practice or reminder schedule, followed by an FAQ section explaining visualization.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7f70e0caff4dc5d6"
+    },
+    {
+      "id": "2gzvk9bt",
+      "file": "20191027_032303000_iOS.png",
+      "title": "Practice mode FAQ scrolled into view",
+      "description": "Scrolled mode chooser showing the reminder schedule card above FAQ answers for both practice modes, with Next disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field"
+      ],
+      "hash": "9dd2787c4e2a1296"
+    },
+    {
+      "id": "90qpckyh",
+      "file": "20191027_032308000_iOS.png",
+      "title": "Visualization practice mode selected",
+      "description": "Practice mode cards with the visualization option outlined in terracotta and Next now active, FAQ below.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "3f8ffcb1e299dac9"
+    },
+    {
+      "id": "5dbrx76j",
+      "file": "20191027_032311000_iOS.png",
+      "title": "Select routine step with nothing chosen",
+      "description": "Setup step listing a single routine card to pick, with Next disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0ad5754b04f434f3"
+    },
+    {
+      "id": "nwcj4d0c",
+      "file": "20191027_032315000_iOS.png",
+      "title": "Routine selected with outlined card",
+      "description": "Select Routine step with the only card outlined as chosen and Next enabled.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Top Navigation Bar"
+      ],
+      "hash": "1088ddfe0b68ba00"
+    },
+    {
+      "id": "dvhzhv8s",
+      "file": "20191027_032319000_iOS.png",
+      "title": "Trigger description step with two types",
+      "description": "Step choosing between after an event or when feeling a certain way, with an empty event field and examples.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7ba44d828d65747d"
+    },
+    {
+      "id": "020pmg44",
+      "file": "20191027_032338000_iOS.png",
+      "title": "Typing a trigger event for routine",
+      "description": "Trigger step with an event typed into the field, a clear icon and the keyboard open with done.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "0de56d45fbfd7f6a"
+    },
+    {
+      "id": "14a728an",
+      "file": "20191027_032343000_iOS.png",
+      "title": "Optional starting ritual with suggestion chips",
+      "description": "Empty ritual field with recommendation text and a centered column of fill-in suggestion pills.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4f9247f365480ff0"
+    },
+    {
+      "id": "pfabfgpe",
+      "file": "20191027_032352000_iOS.png",
+      "title": "Starting ritual filled from suggestion",
+      "description": "Same ritual step with a suggested phrase placed in the field and the suggestion pills still listed.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bbdf966745708db2"
+    },
+    {
+      "id": "q74dxebp",
+      "file": "20191027_032356000_iOS.png",
+      "title": "Notification pre-prompt for practice reminders",
+      "description": "Custom dialog with Okay, turn on and Not Now buttons over the dimmed practice reminder screen.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2df9283f143ea43c"
+    },
+    {
+      "id": "e2d8fp9v",
+      "file": "20191027_032359000_iOS.png",
+      "title": "System notification prompt over reminder setup",
+      "description": "iOS notification permission alert over the dimmed reminder time and weekday selector.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "27910e6924e1c08d"
+    },
+    {
+      "id": "zm0jb0dg",
+      "file": "20191027_032402000_iOS.png",
+      "title": "Practice reminder time and weekday picker",
+      "description": "Reminder screen with large time, seven day toggles with weekdays selected and an I don't need a reminder button.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "c90ad3c71a4e7e43"
+    },
+    {
+      "id": "pttz9gjf",
+      "file": "20191027_032405000_iOS.png",
+      "title": "Set time wheel bottom sheet",
+      "description": "Bottom sheet with hour, minute and AM/PM wheel, Confirm and Cancel over the dimmed reminder screen.",
+      "tags": [
+        "Timer & Clock",
+        "Time Picker",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "cddbe7f32624add4"
+    },
+    {
+      "id": "38vjyygq",
+      "file": "20191027_032413000_iOS.png",
+      "title": "Practice list with scheduled routine card",
+      "description": "Practice tab with one card showing routine name, time, active weekdays, mode and a round list button.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "95b3236e793ef358"
+    },
+    {
+      "id": "2rjvwn0x",
+      "file": "20191027_032420000_iOS.png",
+      "title": "Explore routine recipes by category",
+      "description": "Explore tab with horizontally scrolling tiles grouped under Health, Fitness, Productivity and Self Improvement.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "a982a87b7b77b859"
+    },
+    {
+      "id": "0yagycv3",
+      "file": "20191027_032424000_iOS.png",
+      "title": "Sleep routine recipes list",
+      "description": "Category list of grey cards with title, summary, mini goal and prerequisite counts and an app-friendly tag.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "ba71eada96132084"
+    },
+    {
+      "id": "bg1sb5fb",
+      "file": "20191027_032430000_iOS.png",
+      "title": "Sleep recipes scrolled to bedtime prep",
+      "description": "Further down the sleep list, cards for dimming lights, closing devices, bathing and relaxing the body.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "a66f96c1a615b2c4"
+    },
+    {
+      "id": "xpgk8pqw",
+      "file": "20191027_032441000_iOS.png",
+      "title": "Routine recipe detail with play preview",
+      "description": "Recipe page with description, Play Preview button, numbered prerequisites, timed mini goals, app option toggle and Save.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "202eb1adce0418d7"
+    },
+    {
+      "id": "02ym803r",
+      "file": "20191027_032445000_iOS.png",
+      "title": "Guided routine step with countdown dots",
+      "description": "Full-screen routine player showing the current step, a row of ten dots, a Play button and Next link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "b192a28ee7f514ea"
+    },
+    {
+      "id": "5gbftney",
+      "file": "20191027_032458000_iOS.png",
+      "title": "Routine step asking to open an app",
+      "description": "Player step telling the user to open a nature sounds app manually, showing its icon and a Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "188da8c311a52110"
+    },
+    {
+      "id": "qaqrw4mj",
+      "file": "20191027_032521000_iOS.png",
+      "title": "Settings with premium, legal and about",
+      "description": "Settings tab with upgrade row, feedback and legal links and an about block with identifier, version and timezone.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "62d08c2a6ca179d1"
+    }
+  ]
+}

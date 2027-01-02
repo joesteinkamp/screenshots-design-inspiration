@@ -1,0 +1,46 @@
+{
+  "name": "Amazon",
+  "category": "Shopping & Services",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Product-focused",
+    "Grid Layout",
+    "Complex Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "hh0kgyv8",
+      "file": "Screen Shot 2019-08-20 at 11.32.40 AM.png",
+      "title": "Product page with cart side panel",
+      "description": "Retail watch listing with image thumbnails, deal pricing, color swatches, a buy options box and a right cart sidebar.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Gallery",
+        "Icon"
+      ],
+      "hash": "18c7beb236a2dec4"
+    },
+    {
+      "id": "ht039wd4",
+      "file": "Screen Shot 2019-08-20 at 11.32.49 AM.png",
+      "title": "Watch listing with cart quantity controls",
+      "description": "Retail product page with a cart sidebar showing quantity, delete and save for later, and a purple note-taking app bar along the bottom.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Gallery",
+        "Icon"
+      ],
+      "hash": "b3c96a18aa065f58"
+    }
+  ]
+}

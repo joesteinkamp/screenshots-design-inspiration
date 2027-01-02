@@ -1,0 +1,854 @@
+{
+  "name": "Forge Business",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Minimalist",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Enterprise",
+    "Forms",
+    "Account Settings",
+    "Data-entry"
+  ],
+  "screenshots": [
+    {
+      "id": "vz9a1tam",
+      "file": "Forge - Ordering Flow.png",
+      "title": "Thumbnail strip of a scheduling app flow",
+      "description": "Contact sheet of many tiny admin screens with side panels and modals in sequence; individual screens are too small to read.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "f7cbb2bd0eefa1ac"
+    },
+    {
+      "id": "ym8fyx52",
+      "file": "Screen Shot 2017-12-04 at 3.18.41 PM.png",
+      "title": "Account sign-up form with split photo",
+      "description": "Registration screen with a photo panel carrying a tagline and app store badges, and a filled form for name, phone, email and password.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "261a3f24e57952cd"
+    },
+    {
+      "id": "fgextmxr",
+      "file": "Screen Shot 2017-12-04 at 3.19.01 PM.png",
+      "title": "One-time business setup empty state",
+      "description": "Settings page on the Corporation tab with welcome text, a Create Corporation button and an option to claim an existing business.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "2ef1ed46e853901a"
+    },
+    {
+      "id": "rvyp1xrg",
+      "file": "Screen Shot 2017-12-04 at 3.25.49 PM.png",
+      "title": "Create corporation drawer with default limits",
+      "description": "Right-side panel with an empty name field, steppers for shift drop window, clock-in window and hour limits, and a disabled submit button.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "f470c98dbae50150"
+    },
+    {
+      "id": "jrn2smhb",
+      "file": "Screen Shot 2017-12-04 at 3.29.04 PM.png",
+      "title": "Create corporation drawer ready to submit",
+      "description": "Side panel with the corporation name filled in, shift window and hour limit steppers, and the Create button now enabled.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "22c02630fe545986"
+    },
+    {
+      "id": "nyjtqvwz",
+      "file": "Screen Shot 2017-12-04 at 3.29.55 PM.png",
+      "title": "Create brand drawer with logo upload",
+      "description": "Short right-side panel with a brand name field, a placeholder logo with Upload Photo button and Create Brand, over dimmed settings.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "0b7bafd705de39c6"
+    },
+    {
+      "id": "07wafm6z",
+      "file": "Screen Shot 2017-12-04 at 3.30.12 PM.png",
+      "title": "Trial start notice during location setup",
+      "description": "Small modal over dimmed settings explaining the trial begins once the first location is created, with an I Understand button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "1792c291c58f38e3"
+    },
+    {
+      "id": "j8afbqke",
+      "file": "Screen Shot 2017-12-05 at 9.15.14 AM.png",
+      "title": "Empty create location drawer form",
+      "description": "Right-side panel with banner upload, location name, street, city, state, zip and time zone fields, all blank.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "958cd9db2e4d5546"
+    },
+    {
+      "id": "kgnf5hyt",
+      "file": "Screen Shot 2017-12-05 at 9.16.30 AM.png",
+      "title": "Location form with state dropdown open",
+      "description": "Create location panel with name and street filled and the state select expanded into a long list of states.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Select",
+        "Button",
+        "Banner"
+      ],
+      "hash": "20ad7200c2686a85"
+    },
+    {
+      "id": "wr35bve3",
+      "file": "Screen Shot 2017-12-05 at 9.17.24 AM.png",
+      "title": "Completed create location form",
+      "description": "Create location panel with all address fields, state and time zone filled in, ready to submit.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "cc9a00c4c14d723e"
+    },
+    {
+      "id": "qrx4vem1",
+      "file": "Screen Shot 2017-12-05 at 9.18.05 AM.png",
+      "title": "Locations settings list with trial banner",
+      "description": "Location tab listing one store with deactivate and edit buttons, a New Location button and a purple bar counting down the trial.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "ec9e33d9e518c8b5"
+    },
+    {
+      "id": "3ybb2dkx",
+      "file": "Screen Shot 2017-12-05 at 9.19.11 AM.png",
+      "title": "Job positions empty state with illustration",
+      "description": "Positions page with an illustration of two people at a laptop, explanation of what positions are and a Create a Position button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "4c858832e45832bf"
+    },
+    {
+      "id": "xqseyrqr",
+      "file": "Screen Shot 2017-12-05 at 9.19.24 AM.png",
+      "title": "Blank new position drawer form",
+      "description": "Side panel with name, description, minimum age, lifting requirement, wage, bonus and team member fields plus a public or private toggle.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Radio Button"
+      ],
+      "hash": "d90b4b09bdb5e52c"
+    },
+    {
+      "id": "byhcwke4",
+      "file": "Screen Shot 2017-12-05 at 9.22.50 AM.png",
+      "title": "Position form with minimum age dropdown",
+      "description": "New position panel with name and description filled and the minimum age select open listing age options.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Button"
+      ],
+      "hash": "e9017432836bf196"
+    },
+    {
+      "id": "k9e4aj40",
+      "file": "Screen Shot 2017-12-05 at 9.23.07 AM.png",
+      "title": "Position form with lifting weight dropdown",
+      "description": "New position panel with the lift or carry requirement select open, offering weight thresholds.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Slider",
+        "Checkbox",
+        "Radio Button"
+      ],
+      "hash": "0007fbbf73f58ced"
+    },
+    {
+      "id": "jjq9dbnx",
+      "file": "Screen Shot 2017-12-05 at 9.23.46 AM.png",
+      "title": "Filled position form with assigned member",
+      "description": "New position panel completed with age, weight, hourly wage and a removable team member chip, visibility set to public.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Slider",
+        "Checkbox"
+      ],
+      "hash": "24c65f40f6f24854"
+    },
+    {
+      "id": "6cyye2jv",
+      "file": "Screen Shot 2017-12-05 at 9.25.30 AM.png",
+      "title": "Positions table with one role",
+      "description": "Job positions list with title and team member count columns, a View and Edit button, and New Position action in the header.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "0627efb4db67681a"
+    },
+    {
+      "id": "aabctn7c",
+      "file": "Screen Shot 2017-12-05 at 9.25.41 AM.png",
+      "title": "Edit position details page",
+      "description": "Full-page position form with populated fields, a team member chip, private visibility selected and Save Changes and Cancel buttons.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "aa39c6b8f1fe0b00"
+    },
+    {
+      "id": "m7qbsbz9",
+      "file": "Screen Shot 2017-12-05 at 9.26.29 AM.png",
+      "title": "Talent search grid of candidate cards",
+      "description": "Find talent page with role, distance and search filters above a four-column grid of candidate cards with avatar, star rating and Profile button.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Card",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "02baeb445689b7ab"
+    },
+    {
+      "id": "7hf4yv2z",
+      "file": "Screen Shot 2017-12-05 at 9.26.59 AM.png",
+      "title": "Filtered talent search with two results",
+      "description": "Candidate search for one role title showing two profile cards under a results heading, with Search and Clear buttons.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "3fc6ddf9ca9be78e"
+    },
+    {
+      "id": "073hzqmv",
+      "file": "Screen Shot 2017-12-05 at 9.27.08 AM.png",
+      "title": "Candidate profile drawer with invite control",
+      "description": "Side panel with bio, work experience, education and references, ending in a position select and a disabled Ask to Apply button.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "e3c99f86e260f337"
+    },
+    {
+      "id": "h3cvkmg5",
+      "file": "Screen Shot 2017-12-05 at 9.27.22 AM.png",
+      "title": "Choosing a position to invite candidate",
+      "description": "Candidate profile panel with the position dropdown open showing one available role above the disabled invite button.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "73e79b2e0b6cfade"
+    },
+    {
+      "id": "av86pc21",
+      "file": "Screen Shot 2017-12-05 at 9.27.48 AM.png",
+      "title": "No pending applications empty state",
+      "description": "Team page Applications tab with a document illustration, short explanation and a Find Talent button.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Icon",
+        "Card"
+      ],
+      "hash": "f5f93b683aad6cc6"
+    },
+    {
+      "id": "tr81ka3q",
+      "file": "Screen Shot 2017-12-05 at 9.28.05 AM.png",
+      "title": "Team members tab with one card",
+      "description": "Team page showing a single member card with rating, contact details and Profile button, and a Message Team button in the header.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d2bf8201788b9b0e"
+    },
+    {
+      "id": "9cx9m7w7",
+      "file": "Screen Shot 2017-12-05 at 9.28.14 AM.png",
+      "title": "Invite team member inline form",
+      "description": "Invite tab with a single row of first name, last name, email and a role select beside an Invite button.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "f03a16e59dfe88fb"
+    },
+    {
+      "id": "006dg706",
+      "file": "Screen Shot 2017-12-05 at 9.28.46 AM.png",
+      "title": "Managers tab with single manager card",
+      "description": "Team page Managers tab showing one centered person card with rating and contact details, without a profile button.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "c1207d1727ec8cf6"
+    },
+    {
+      "id": "9wm2ndvr",
+      "file": "Screen Shot 2017-12-05 at 9.28.56 AM.png",
+      "title": "Invite manager inline form",
+      "description": "Invite Managers tab with one row of first name, last name and email fields and an Invite button, no role select.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Side Navigation",
+        "Banner"
+      ],
+      "hash": "5132d312f37691d1"
+    },
+    {
+      "id": "rpmbm539",
+      "file": "Screen Shot 2017-12-05 at 9.30.10 AM.png",
+      "title": "Team member drawer with hour limits",
+      "description": "Side panel listing a member's active position with Revoke, an assign-position select and steppers for daily, weekly and monthly hour limits.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "5cc4406a8578db1b"
+    },
+    {
+      "id": "stfa5bad",
+      "file": "Screen Shot 2017-12-05 at 9.30.36 AM.png",
+      "title": "Empty weekly shift schedule",
+      "description": "Week view with day columns each offering Add Shift, scheduled and booked totals, Day and Week toggle, print and New Shift.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "716d525d1af447d3"
+    },
+    {
+      "id": "0zpzfhj4",
+      "file": "Screen Shot 2017-12-05 at 9.30.49 AM.png",
+      "title": "Day view with no shifts today",
+      "description": "Single-day schedule empty state with a smiley speech-bubble icon, a message that there are no shifts and an Add New Shift button.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "ca20215771c307d5"
+    },
+    {
+      "id": "sf4rwk3n",
+      "file": "Screen Shot 2017-12-05 at 9.31.22 AM.png",
+      "title": "Create shift drawer with default times",
+      "description": "Side panel over the week schedule with position, start and end, repeat, instructions, head count, team members and manager fields.",
+      "tags": [
+        "Dashboard",
+        "Suggestions & Similar Items",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Checkbox",
+        "Date Picker"
+      ],
+      "hash": "3dd7641a9f8db2a1"
+    },
+    {
+      "id": "zkdbb5wx",
+      "file": "Screen Shot 2017-12-05 at 9.31.36 AM.png",
+      "title": "Create shift position dropdown open",
+      "description": "Shift creation panel with the position select expanded showing one role, other fields still at defaults.",
+      "tags": [
+        "Dashboard",
+        "Suggestions & Similar Items",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Tile",
+        "Tab"
+      ],
+      "hash": "49b469b4fab48fbf"
+    },
+    {
+      "id": "wqykc2jn",
+      "file": "Screen Shot 2017-12-05 at 9.31.56 AM.png",
+      "title": "Date and time picker in shift form",
+      "description": "Create shift panel with a month calendar and hour, minute and AM/PM controls popped over the start date field.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Date Picker",
+        "Text Field",
+        "Table",
+        "Card"
+      ],
+      "hash": "d48982d5ff71ddc8"
+    },
+    {
+      "id": "920nzqsq",
+      "file": "Screen Shot 2017-12-05 at 9.36.30 AM.png",
+      "title": "Shift form with arrival instructions added",
+      "description": "Create shift panel with position chosen and an instruction note typed about where to arrive, no members assigned yet.",
+      "tags": [
+        "Dashboard",
+        "Suggestions & Similar Items",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Slider"
+      ],
+      "hash": "d0790f8eee464651"
+    },
+    {
+      "id": "q1syh1j2",
+      "file": "Screen Shot 2017-12-05 at 9.36.42 AM.png",
+      "title": "Assigning a team member to a shift",
+      "description": "Create shift panel with the team members dropdown open offering one person to add.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Checkbox",
+        "Tile"
+      ],
+      "hash": "6e81ffd044065c2c"
+    },
+    {
+      "id": "eqqpbn93",
+      "file": "Screen Shot 2017-12-05 at 9.36.51 AM.png",
+      "title": "Completed shift form with assigned member",
+      "description": "Create shift panel fully filled, with a green removable member chip and the Create Shift button below.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Checkbox",
+        "Date Picker"
+      ],
+      "hash": "15c11e7e8f4c06ca"
+    },
+    {
+      "id": "tzqmx3va",
+      "file": "Screen Shot 2017-12-05 at 9.37.12 AM.png",
+      "title": "Week schedule with first shift created",
+      "description": "Weekly view with one shift card in today's column showing time, role, member avatar and a filled indicator.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "55da79d15c3b4a1f"
+    },
+    {
+      "id": "d9hycwzq",
+      "file": "Screen Shot 2017-12-05 at 9.37.25 AM.png",
+      "title": "Shift card hover actions in week view",
+      "description": "Week schedule with a hovered shift card covered by a dark overlay offering view, duplicate and delete icons.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "95c31d3c0be754ed"
+    },
+    {
+      "id": "jn9hdt5j",
+      "file": "Screen Shot 2017-12-05 at 9.38.10 AM.png",
+      "title": "Repeating shift options in create drawer",
+      "description": "Create shift panel with Repeat Shift checked, revealing weekday checkboxes and a note that members cannot be assigned directly.",
+      "tags": [
+        "Dashboard",
+        "Suggestions & Similar Items",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Checkbox",
+        "Date Picker"
+      ],
+      "hash": "780ed8b93c73083d"
+    },
+    {
+      "id": "an1ejt86",
+      "file": "Screen Shot 2017-12-05 at 9.38.28 AM.png",
+      "title": "Week schedule with filled and open shifts",
+      "description": "Week view with two shift cards in one day, one flagged filled in green and one unfilled in red.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "16f270be667bfc2e"
+    },
+    {
+      "id": "129wt6zp",
+      "file": "Screen Shot 2017-12-05 at 9.39.00 AM.png",
+      "title": "Week schedule with four stacked shifts",
+      "description": "Today's column holds four shift cards, one with a member assigned and three with red unfilled indicators.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "c9f142de39c61a13"
+    },
+    {
+      "id": "tbd4crhh",
+      "file": "Screen Shot 2017-12-05 at 9.39.20 AM.png",
+      "title": "Edit shift drawer with delete icon",
+      "description": "Side panel for an existing shift with prefilled position and times, trash icon in the header and an Update Shift button.",
+      "tags": [
+        "Dashboard",
+        "Suggestions & Similar Items",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "dcabb6ab9e0dfb85"
+    },
+    {
+      "id": "974gkt1j",
+      "file": "Screen Shot 2017-12-05 at 9.39.38 AM.png",
+      "title": "Day view shift list with assign links",
+      "description": "Daily schedule as full-width shift rows with filled or remaining counts, view, duplicate and delete icons and Assign Team Member links.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "46a6e667992bc4c5"
+    },
+    {
+      "id": "h9xtr087",
+      "file": "Screen Shot 2017-12-05 at 9.40.07 AM.png",
+      "title": "Week schedule with hours and spend totals",
+      "description": "Week view with four shift cards in one column and header and footer totals for scheduled and booked hours and spend.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ef1ce53154695ed3"
+    },
+    {
+      "id": "49g4se6d",
+      "file": "Screen Shot 2017-12-05 at 9.41.06 AM.png",
+      "title": "Day view with one filled, three open",
+      "description": "Daily shift rows where the first is filled with an avatar and three show remaining head counts, with updated totals.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "18406351c4836974"
+    },
+    {
+      "id": "h9aj3s3c",
+      "file": "Screen Shot 2017-12-05 at 9.41.28 AM.png",
+      "title": "Day view with three unfilled shifts",
+      "description": "Daily list of three shift rows, all with remaining spots in red and no members assigned.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "4591ebd5807f92e3"
+    },
+    {
+      "id": "ha9x9gzd",
+      "file": "Screen Shot 2017-12-05 at 9.42.11 AM.png",
+      "title": "Timeclock empty state with rating preview",
+      "description": "Timeclock page with an illustrative stack of star-rating rows and a message that there are no completed bookings to rate.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "445275f62fe6eee4"
+    },
+    {
+      "id": "b0ztwsjx",
+      "file": "Screen Shot 2017-12-05 at 9.42.24 AM.png",
+      "title": "Account settings with password change fields",
+      "description": "Account tab with labelled rows for name, email, phone and current and new password, and a disabled Save button.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Page Control",
+        "Tab"
+      ],
+      "hash": "33bdaa11eb8a3d0d"
+    },
+    {
+      "id": "t0fyqd1v",
+      "file": "Screen Shot 2017-12-05 at 9.42.33 AM.png",
+      "title": "Location settings inside full sidebar navigation",
+      "description": "Location tab listing one store with deactivate and edit icons, shown with the complete product navigation and Settings highlighted.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "8cd2e68527e52907"
+    },
+    {
+      "id": "zjxjjjgp",
+      "file": "Screen Shot 2017-12-05 at 9.42.43 AM.png",
+      "title": "Brand settings tab with single entry",
+      "description": "Brand tab showing one brand name row with a pencil edit button and an otherwise empty page.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "5b0e16502716cded"
+    },
+    {
+      "id": "xyaq6whq",
+      "file": "Screen Shot 2017-12-05 at 9.42.52 AM.png",
+      "title": "Corporation settings tab with single entry",
+      "description": "Corporation tab showing one company name row with a pencil edit button and nothing else.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "52a360a8214043e0"
+    },
+    {
+      "id": "vmwgvjce",
+      "file": "Screen Shot 2017-12-05 at 9.43.00 AM.png",
+      "title": "Billing tab with monthly plan and invoices",
+      "description": "Payment details card with monthly price, active locations and missing payment method, beside an invoices card listing the upcoming charge and trial.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "264a2cc83b51ac23"
+    },
+    {
+      "id": "5w116tsv",
+      "file": "Screen Shot 2017-12-05 at 9.43.44 AM.png",
+      "title": "Past-shift error toast during shift creation",
+      "description": "Create shift panel with a red error toast at bottom right saying a member is unavailable because the shift started in the past.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Toast"
+      ],
+      "hash": "280a3b0ea7a10e91"
+    },
+    {
+      "id": "yk81d5wr",
+      "file": "Screen Shot 2017-12-05 at 9.44.35 AM.png",
+      "title": "Day view with partially filled shift",
+      "description": "Three shift rows where the middle one has one member of several assigned and the others are still open.",
+      "tags": [
+        "Schedule",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "2cedf5f242847882"
+    },
+    {
+      "id": "1n3jgeyh",
+      "file": "Screen Shot 2017-12-05 at 9.44.45 AM.png",
+      "title": "Dashboard with daily metrics and upcoming shifts",
+      "description": "Greeting header with counts for pending applications, interviews and shifts today, above three small upcoming shift cards.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9f3944f4e38f9228"
+    }
+  ]
+}

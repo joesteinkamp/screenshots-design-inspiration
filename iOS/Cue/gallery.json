@@ -1,0 +1,788 @@
+{
+  "name": "Cue",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Minimalist",
+    "Light Mode",
+    "Blue Accents",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Onboarding",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "hgqzgsnh",
+      "file": "20191027_030944000_iOS.png",
+      "title": "Social calendar welcome with sign up",
+      "description": "Launch screen with a blue lightning logo, welcome tagline, large Sign Up button and a Login link for existing accounts.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "a0ce531bea9ab6a5"
+    },
+    {
+      "id": "qtw4v1q2",
+      "file": "20191027_030948000_iOS.png",
+      "title": "Sign-up name entry with legal notice",
+      "description": "First and last name fields, privacy and terms links, a disabled Continue button and the keyboard open.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "e49552f029ac384b"
+    },
+    {
+      "id": "vj7feen2",
+      "file": "20191027_031000000_iOS.png",
+      "title": "Phone number entry for SMS verification",
+      "description": "Number field with US country code, disabled Continue and a numeric keypad.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "9e4d32abd3f68610"
+    },
+    {
+      "id": "fyp4fayv",
+      "file": "20191027_031014000_iOS.png",
+      "title": "Four-digit SMS confirmation code filled",
+      "description": "Code screen with four digits entered, a Resend Code link, active Continue and numeric keypad.",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field",
+        "Keyboard Key"
+      ],
+      "hash": "bf49086a5107fd39"
+    },
+    {
+      "id": "7mfha0ns",
+      "file": "20191027_031028000_iOS.png",
+      "title": "Username picker with availability confirmation",
+      "description": "Username field with an available message and thumbs up, active Continue button and keyboard.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "25cbdf45f5d742d2"
+    },
+    {
+      "id": "mrbg98wz",
+      "file": "20191027_031031000_iOS.png",
+      "title": "Empty password creation with Show toggle",
+      "description": "Password step stating an eight character minimum, empty field with Show, disabled Continue and keyboard with password autofill.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "1b128cee89bb6562"
+    },
+    {
+      "id": "5fvapawz",
+      "file": "20191027_031045000_iOS.png",
+      "title": "Valid password entered during sign-up",
+      "description": "Masked password with a valid confirmation line and the Continue button enabled above the keyboard.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "604e1513494e4fab"
+    },
+    {
+      "id": "4tjz18g5",
+      "file": "20191027_031050000_iOS.png",
+      "title": "Profile picture upload prompt, required",
+      "description": "Centred camera button and headline saying defaults and initials are not liked, with Continue disabled.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "8909dfbc883a4806"
+    },
+    {
+      "id": "gt5dch1c",
+      "file": "20191027_031055000_iOS.png",
+      "title": "Profile photo source action sheet",
+      "description": "Dimmed upload step with an action sheet offering Camera Roll, Take Photo and Cancel.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "54c23c7f2035489e"
+    },
+    {
+      "id": "47v758sq",
+      "file": "20191027_031100000_iOS.png",
+      "title": "Photo album picker list",
+      "description": "System photo picker listing albums with thumbnails, item counts and chevrons, with Cancel in the bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "205e9d4fd3b6f659"
+    },
+    {
+      "id": "zj58jq28",
+      "file": "20191027_031124000_iOS.png",
+      "title": "Profile picture accepted with preview",
+      "description": "Circular preview of an uploaded dog photo with a looks great message and active Continue button.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "42fd8c352d9ca58f"
+    },
+    {
+      "id": "7fhc3zg0",
+      "file": "20191027_031129000_iOS.png",
+      "title": "Notification permission primer, page one",
+      "description": "Red bell icon, headline about never forgetting plans, explanation, Continue button and three page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cb99a227698818b5"
+    },
+    {
+      "id": "e7w0hevf",
+      "file": "20191027_031133000_iOS.png",
+      "title": "System notification alert over primer",
+      "description": "Dimmed notifications primer with the system dialog offering Don't Allow or Allow.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "d8c8998961e67dd9"
+    },
+    {
+      "id": "h8em1dht",
+      "file": "20191027_031136000_iOS.png",
+      "title": "Contacts access primer for finding friends",
+      "description": "Blue person icon, connect with friends headline, privacy note, Continue and the second page dot active.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "8299df3dd0616eee"
+    },
+    {
+      "id": "79v11xrh",
+      "file": "20191027_031138000_iOS.png",
+      "title": "System contacts alert over primer",
+      "description": "Dimmed friends primer with the contacts permission dialog explaining invitations and chat.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1aa8267184ce1cad"
+    },
+    {
+      "id": "vp2scmb0",
+      "file": "20191027_031142000_iOS.png",
+      "title": "Location access primer for nearby events",
+      "description": "Blue arrow icon, headline about what is nearby, privacy explanation, Continue and the third page dot.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "9ca532910c300ffc"
+    },
+    {
+      "id": "89vcv3ht",
+      "file": "20191027_031145000_iOS.png",
+      "title": "Location permission alert with three choices",
+      "description": "Dimmed location primer under a system alert offering while using, once or don't allow.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "07524f435725a94e"
+    },
+    {
+      "id": "xe1mcbsp",
+      "file": "20191027_031148000_iOS.png",
+      "title": "Google Calendar connect step with skip",
+      "description": "Onboarding page with the calendar icon, explanation of syncing accounts, Connect button and Skip link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "a7ac2445cf3702fc"
+    },
+    {
+      "id": "ygh18qyj",
+      "file": "20191027_031202000_iOS.png",
+      "title": "Add friends contact list with coach panel",
+      "description": "Searchable contact list with coloured initials and Invite buttons, Skip and Next, and a blue tip panel about real friends.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "324c333bd7bb7e99"
+    },
+    {
+      "id": "yzzgc089",
+      "file": "20191027_031207000_iOS.png",
+      "title": "Discover calendars carousel with intro tip",
+      "description": "Calendar discovery page with a sports league carousel card and show artwork, plus a blue tip panel with a Got it button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Card",
+        "Divider"
+      ],
+      "hash": "231e105056eeed4b"
+    },
+    {
+      "id": "1934yd69",
+      "file": "20191027_031219000_iOS.png",
+      "title": "Followed streaming calendar card with tip",
+      "description": "Discovery feed showing a streaming service card with follower count and Following state, above the blue tip panel.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d97455b064bf377d"
+    },
+    {
+      "id": "v5hsjbe0",
+      "file": "20191027_031237000_iOS.png",
+      "title": "Technology calendar card with follow button",
+      "description": "Discover list with a colourful technology calendar card, follower count, description and blue Follow button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "08bc84e6d635b83b"
+    },
+    {
+      "id": "ctbkjj8e",
+      "file": "20191027_031304000_iOS.png",
+      "title": "Sports team calendars with carousel",
+      "description": "Discover page with a baseball team card in a horizontal carousel and a Follow button, then hockey teams below.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "db63c42836d0bb8a"
+    },
+    {
+      "id": "mbrbhd6z",
+      "file": "20191027_031316000_iOS.png",
+      "title": "Home screen coach marks for navigation",
+      "description": "Chat home with black tooltip bubbles labelling calendar, profile, maps and the create button, plus status and new chat rows.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Tab",
+        "Card"
+      ],
+      "hash": "abee6f3a199d09d7"
+    },
+    {
+      "id": "znkpcbjd",
+      "file": "20191027_031321000_iOS.png",
+      "title": "Calendar coach marks for gestures and filters",
+      "description": "Month calendar over an event feed with tooltips explaining swiping months, dragging views and discovering calendars.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "1afcc840b66bb476"
+    },
+    {
+      "id": "3f8wgyq0",
+      "file": "20191027_031332000_iOS.png",
+      "title": "Month calendar with show premiere feed",
+      "description": "Tan gradient month grid above a sheet of all-day premiere events with artwork, Share buttons and floating controls.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "66cee5b1056bc569"
+    },
+    {
+      "id": "wcvmk66r",
+      "file": "20191027_031342000_iOS.png",
+      "title": "Expanded event feed under month header",
+      "description": "Event sheet pulled up to cover the grid, listing episodes by date with images and Share buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "2412bf4d230aa2ed"
+    },
+    {
+      "id": "jmvapxe3",
+      "file": "20191027_031424000_iOS.png",
+      "title": "Share event recipient picker with search",
+      "description": "Share screen with search, one added contact with remove icon, all contacts list, Send and the keyboard.",
+      "tags": [
+        "Add & Create",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "889003ea6c2e8893"
+    },
+    {
+      "id": "kr5qbmeb",
+      "file": "20191027_031431000_iOS.png",
+      "title": "Shared show card preview before sending",
+      "description": "Chat with a large event card labelled as shared, a close button, message input and keyboard.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "f12e0ef52fc679ea"
+    },
+    {
+      "id": "5gpcjed7",
+      "file": "20191027_031440000_iOS.png",
+      "title": "Chat with event card and thumbs up",
+      "description": "Conversation showing a sent premiere card with a Create Event link and a large thumbs up, keyboard open.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Thumbnail",
+        "Icon"
+      ],
+      "hash": "3192aeb40c607d77"
+    },
+    {
+      "id": "9gmzjn72",
+      "file": "20191027_031445000_iOS.png",
+      "title": "New event form prefilled from shared show",
+      "description": "Blue header with title and Save over all day toggle, dates, people, location, repeat, guest toggles and description.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Page Control",
+        "Radio Button"
+      ],
+      "hash": "4a50cab885e3fb24"
+    },
+    {
+      "id": "1qr0rw8m",
+      "file": "20191027_031451000_iOS.png",
+      "title": "Event form scrolled to full description",
+      "description": "Lower part of the prefilled event form with people, location, repeat, guest permissions and the whole synopsis.",
+      "tags": [
+        "Event Detail",
+        "Text Field",
+        "Switch",
+        "Checkbox",
+        "Accordion"
+      ],
+      "hash": "470dd7fc9d945868"
+    },
+    {
+      "id": "zzw94ywe",
+      "file": "20191027_031454000_iOS.png",
+      "title": "Chat thread with shared card delivered",
+      "description": "Conversation with a timestamp, shared premiere card, thumbs up with delivery tick and input with GIF button.",
+      "tags": [
+        "Post Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "967de8b765bd4a9f"
+    },
+    {
+      "id": "8f0dcdhy",
+      "file": "20191027_031459000_iOS.png",
+      "title": "Chat contact details and settings",
+      "description": "Profile screen with large initial avatar, notifications, emoji and chat color rows, shared photos and links, and people.",
+      "tags": [
+        "Settings & Preferences",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "d809cfa20c5af1a8"
+    },
+    {
+      "id": "0492ghg4",
+      "file": "20191027_031505000_iOS.png",
+      "title": "Chat details scrolled to create group",
+      "description": "Same contact settings scrolled so the avatar is cut off and the Create Group action is visible.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "4b1b163573800559"
+    },
+    {
+      "id": "72xq21fw",
+      "file": "20191027_031516000_iOS.png",
+      "title": "Home chat list with one conversation",
+      "description": "Home screen with calendar, avatar and map buttons, a status bubble, one chat row and a floating plus button.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "961e74ec51277da4"
+    },
+    {
+      "id": "mq59q66b",
+      "file": "20191027_031520000_iOS.png",
+      "title": "Events map filtered to today",
+      "description": "Full-screen city map with current location dot, close and locate buttons and date filter chips, Today selected.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "c9309d38ef2c4dd2"
+    },
+    {
+      "id": "5aj8gbcf",
+      "file": "20191027_031531000_iOS.png",
+      "title": "Events map showing tomorrow's ticket pin",
+      "description": "City map with Tomorrow selected and a blue ticket marker for an event near downtown.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "05cb3cb0eec1e05f"
+    },
+    {
+      "id": "g3mmcqkz",
+      "file": "20191027_031535000_iOS.png",
+      "title": "Local event detail with ticket artwork",
+      "description": "Event page with illustrated ticket header, add and share buttons, dates, location map, ride-hail buttons and description.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Map Pin",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "141b53734c981af0"
+    },
+    {
+      "id": "d54w2q45",
+      "file": "20191027_031538000_iOS.png",
+      "title": "Local event detail scrolled to description",
+      "description": "Same festival page with the header collapsed, showing map, ride buttons, speaker list and a learn more link.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Map Pin",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Link"
+      ],
+      "hash": "eab5dc8388743afa"
+    },
+    {
+      "id": "chxrsrtj",
+      "file": "20191027_031623000_iOS.png",
+      "title": "Create menu for event, reminder, status, message",
+      "description": "Blurred white overlay with four round action buttons along the bottom and a close button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "0f38b8080820bc47"
+    },
+    {
+      "id": "3bfxvt2b",
+      "file": "20191027_031630000_iOS.png",
+      "title": "New event with recommended suggestion cards",
+      "description": "Blue title entry header over a carousel of recommended activity cards, such as a workout class, with the keyboard open.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Keyboard Key",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9290cdc8a88e0147"
+    },
+    {
+      "id": "m922dvwy",
+      "file": "20191027_031637000_iOS.png",
+      "title": "Event suggestions list from shower to FaceTime",
+      "description": "New event screen with an All Suggestions list of colour-coded icons: shower, show, dentist, movie, ride and video call.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "2c5c744bc09d7033"
+    },
+    {
+      "id": "rf8vtxek",
+      "file": "20191027_031640000_iOS.png",
+      "title": "Event suggestions: calls, classes and sleep",
+      "description": "Scrolled suggestion list with video calls, boxing class, theater, birthday, driving range and sleep above the keyboard.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "83a6545943278b4f"
+    },
+    {
+      "id": "7bsvap9v",
+      "file": "20191027_031643000_iOS.png",
+      "title": "Event suggestions: date night to burgers",
+      "description": "Suggestion list showing date night, movie, laundry, spa, game night, brunch and burgers with coloured icons.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Tile",
+        "Dropdown Menu"
+      ],
+      "hash": "309615d94a73546c"
+    },
+    {
+      "id": "pvtd3sad",
+      "file": "20191027_031647000_iOS.png",
+      "title": "Event suggestions: photography to basketball",
+      "description": "Suggestion rows for photography, dinner, bike ride, surfing, a video game, study and pickup basketball.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "2178925823bcc251"
+    },
+    {
+      "id": "sgv7k3zq",
+      "file": "20191027_031651000_iOS.png",
+      "title": "Event suggestions: lunch to meditation",
+      "description": "Suggestion rows for lunch, TV, bus, ping pong, a sitcom, meditation and a strategy game.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "648c732667d5a7e3"
+    },
+    {
+      "id": "y3ntbgjg",
+      "file": "20191027_031653000_iOS.png",
+      "title": "Event suggestions: breakfast to shopping",
+      "description": "Suggestion rows for breakfast, a sitcom, swimming, bowling, flossing, barbecue and shopping.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Tile"
+      ],
+      "hash": "34419ed205e206c2"
+    },
+    {
+      "id": "qfzyjv8g",
+      "file": "20191027_031657000_iOS.png",
+      "title": "Event suggestions: games, market and nap",
+      "description": "Suggestion rows for video games, a TV show, farmers market, learning to code, hotel and nap.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "c2b482a955334c66"
+    },
+    {
+      "id": "58ffsqzj",
+      "file": "20191027_031702000_iOS.png",
+      "title": "Event suggestions: stretching to TV shows",
+      "description": "Suggestion rows for stretch, watching TV, art museum, TV series, party and massage.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "3ac1fba3a2ce6eaf"
+    },
+    {
+      "id": "4gzd209p",
+      "file": "20191027_031705000_iOS.png",
+      "title": "Event suggestions: running, vacation and beach",
+      "description": "Suggestion rows for running, vacation, beach, a cartoon, a video game and food delivery.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Tile"
+      ],
+      "hash": "e6ae13a94b9c20ab"
+    },
+    {
+      "id": "nvf27m26",
+      "file": "20191027_031708000_iOS.png",
+      "title": "Event suggestions: messaging to arts and crafts",
+      "description": "Suggestion rows for message, ride, video games, meeting, pickup soccer, haircut and arts and crafts.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "811b6238bdd5a460"
+    },
+    {
+      "id": "76vff6pz",
+      "file": "20191027_031711000_iOS.png",
+      "title": "Event suggestions end: pickup to drinks",
+      "description": "Last part of the suggestion list with pickup, concert, volunteer, TV series, podcast, journal and drinks.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Tile"
+      ],
+      "hash": "413a38bdbc6794cf"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "name": "Bolt",
+  "category": "Development & No-code",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Onboarding",
+    "Survey",
+    "Progressive Disclosure",
+    "Modal Dialog"
+  ],
+  "screenshots": [
+    {
+      "id": "j6fh90na",
+      "file": "Screenshot 2025-05-21 at 8.03.57 PM.png",
+      "title": "Onboarding survey intro with token reward",
+      "description": "Modal over a dimmed code builder inviting the user to answer questions, with a reward note and start button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "fe2cdea6de1867f0"
+    },
+    {
+      "id": "204x02df",
+      "file": "Screenshot 2025-05-21 at 8.04.00 PM.png",
+      "title": "Role question with unselected chips",
+      "description": "Step one of five with role chips in a wrapped row, progress bar and disabled Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "7e845c78f3e95756"
+    },
+    {
+      "id": "0eh15zmt",
+      "file": "Screenshot 2025-05-21 at 8.04.03 PM.png",
+      "title": "Role question with designer chosen",
+      "description": "Role chip highlighted in blue and the Next button enabled on the first survey step.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "98ea232da1518306"
+    },
+    {
+      "id": "wmgykrby",
+      "file": "Screenshot 2025-05-21 at 8.04.05 PM.png",
+      "title": "Workplace type icon cards",
+      "description": "Step two with six icon tiles for freelancer through agency, none selected.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "75d80c84fa04ccb0"
+    },
+    {
+      "id": "cn49rbc7",
+      "file": "Screenshot 2025-05-21 at 8.04.10 PM.png",
+      "title": "Workplace card selected, large enterprise",
+      "description": "Same six-tile grid with one tile outlined in blue and Next active.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b1a5a21d97f600e5"
+    },
+    {
+      "id": "be8m9m9r",
+      "file": "Screenshot 2025-05-21 at 8.04.12 PM.png",
+      "title": "Building experience level options",
+      "description": "Step three with four stacked choices from beginner to advanced, each with a short explanation.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button",
+        "Slider"
+      ],
+      "hash": "d79c790ce01e6db0"
+    },
+    {
+      "id": "679xenka",
+      "file": "Screenshot 2025-05-21 at 8.04.23 PM.png",
+      "title": "Experience level chosen with hover state",
+      "description": "Basic option outlined as selected while the next row shows a lighter hover fill.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "fd371acf0f255acf"
+    },
+    {
+      "id": "f4s3pmjq",
+      "file": "Screenshot 2025-05-21 at 8.04.25 PM.png",
+      "title": "Audience question with six tiles",
+      "description": "Step four asking who products are built for, with icon tiles and Next disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "11b66c3b565f4fb6"
+    },
+    {
+      "id": "62k2qxj1",
+      "file": "Screenshot 2025-05-21 at 8.04.36 PM.png",
+      "title": "Audience tile selected for personal use",
+      "description": "First icon tile highlighted on the audience step with Next enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "7e824c74b9d370eb"
+    },
+    {
+      "id": "6p5j143e",
+      "file": "Screenshot 2025-05-21 at 8.04.38 PM.png",
+      "title": "Goals multi-select, nothing chosen",
+      "description": "Final step with five stacked options, select all that apply note and disabled Complete button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast",
+        "Tab"
+      ],
+      "hash": "e6e827d0bd81f220"
+    },
+    {
+      "id": "qa0ww12y",
+      "file": "Screenshot 2025-05-21 at 8.04.49 PM.png",
+      "title": "Goals multi-select with three chosen",
+      "description": "Three goal rows outlined in blue and the Complete button enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "d0b7267ebb40a9dd"
+    },
+    {
+      "id": "szzh21py",
+      "file": "Screenshot 2025-05-21 at 8.04.53 PM.png",
+      "title": "Token reward success modal",
+      "description": "Gift icon, confirmation that extra tokens were added and a button to start building.",
+      "tags": [
+        "Confirmation",
+        "Toast",
+        "Button",
+        "Icon"
+      ],
+      "hash": "2a6084296cba2175"
+    },
+    {
+      "id": "pa47pabe",
+      "file": "Screenshot 2025-05-21 at 8.05.19 PM.png",
+      "title": "AI code builder with live preview",
+      "description": "Chat panel with import progress steps on the left and a preview of an empty analysis dashboard on the right.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "1629ce7102db986a"
+    }
+  ]
+}

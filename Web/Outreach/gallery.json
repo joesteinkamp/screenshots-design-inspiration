@@ -1,0 +1,266 @@
+{
+  "name": "Outreach",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Dashboard",
+    "Enterprise SaaS",
+    "Sidebar Navigation",
+    "Analytics"
+  ],
+  "screenshots": [
+    {
+      "id": "5sb3m7qm",
+      "file": "1b7041462e9b1583cfea80d6620a58f0.png",
+      "title": "Meetings agenda with search options panel",
+      "description": "Angled mockup on a blue gradient with a filter panel of dates, type and tags beside a list of scheduled meetings by day.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "b4650560c05829fb"
+    },
+    {
+      "id": "6329fwpf",
+      "file": "AnalyticsAndReporting-1.png",
+      "title": "Prospect list with call time heatmap",
+      "description": "CRM list grouped by last contact with status tags, stage counts on top and a side column with a heatmap and stacked bar chart.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bd74f419bc14afd4"
+    },
+    {
+      "id": "s13y8q6c",
+      "file": "AnalyticsAndReporting-2.png",
+      "title": "Email sequence steps with template toggles",
+      "description": "Sequence overview listing day-by-day email and call steps, on and off template variants and delivery, open and reply rates.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Tab"
+      ],
+      "hash": "2a31e7bbcb1d4399"
+    },
+    {
+      "id": "rz2gmygb",
+      "file": "CoachingAnalytics-1.png",
+      "title": "Magnified team leaderboard by deliveries",
+      "description": "Marketing crop with a circular zoom on a ranked team list with a trophy, over a leaderboard page.",
+      "tags": [
+        "Leaderboard",
+        "Badge",
+        "Card",
+        "Table",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e79986bda2c9916b"
+    },
+    {
+      "id": "ft4b53py",
+      "file": "CoachingAnalytics-2.png",
+      "title": "Magnified rep stats over team calendar",
+      "description": "Circular zoom on per-person cards of prospects, meetings and calls, over a color-blocked team day schedule.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "76f70027f7a5a25a"
+    },
+    {
+      "id": "5e09fvtj",
+      "file": "Hero.png",
+      "title": "Sales reports with call outcome bar chart",
+      "description": "Reports page with prospect, delivery and call summary numbers, a stacked daily bar chart with legend and leaderboards.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Tab",
+        "Text Field"
+      ],
+      "hash": "0f0ba9e37aff1293"
+    },
+    {
+      "id": "fg3kvydm",
+      "file": "SalesEmailAndTracking.png",
+      "title": "Email client with tracking popover and CRM sidebar",
+      "description": "Inbox thread with an opens and clicks popover and a right panel of contact details, engagement score rings and activity.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "873c6e815aba0e8c"
+    },
+    {
+      "id": "s21kc0ka",
+      "file": "SalesRepWorkflow-1.png",
+      "title": "Task queue with priority and overdue labels",
+      "description": "Task list with type counts, rows of contacts with activity icons, priority tags and overdue dates.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Badge",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "a91e231d9a728cee"
+    },
+    {
+      "id": "pjgyntam",
+      "file": "SalesRepWorkflow-2.png",
+      "title": "Team dashboard with schedule and agenda",
+      "description": "Overview with KPI tiles, a multi-person day calendar, rep stat cards and a right timeline of today's agenda.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "7bb15e7e75420ed4"
+    },
+    {
+      "id": "g7s8z48f",
+      "file": "SalesSequences-1.png",
+      "title": "Choose a sequence modal with preview",
+      "description": "Dialog with searchable sequence list on the left and a step preview with merge field highlights and Apply on the right.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "8338d913776eabcb"
+    },
+    {
+      "id": "qsxrb80y",
+      "file": "SalesSequences-2.png",
+      "title": "Sequences table with toggles and engagement rates",
+      "description": "List of sequences with on switches, shared or private badges, tags and delivered and reply percentages.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "6e548f780b7894a4"
+    },
+    {
+      "id": "ej18mpgb",
+      "file": "SalesSequences-3.png",
+      "title": "Automation trigger rules in settings",
+      "description": "Settings with a grouped side menu and a list of when-then rules, each toggled off with a count.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Icon"
+      ],
+      "hash": "87e5341cee7b0ddc"
+    },
+    {
+      "id": "tb6nx2jw",
+      "file": "meeting-types-thumbnail.png",
+      "title": "Meeting types table by creator",
+      "description": "Marketing-framed list of meeting type templates with default, shared or private badges, previews and an add button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "423a3646a43ab5ea"
+    },
+    {
+      "id": "ynb04aat",
+      "file": "meetings1.png",
+      "title": "Week calendar scheduler with meeting details",
+      "description": "Work-week calendar with booked and busy blocks beside a side form for title, time, guests, location and Send Meeting Invite.",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "3a1019420b72ec44"
+    },
+    {
+      "id": "sn6ve45v",
+      "file": "pre-call.png",
+      "title": "Browser calling popover, magnified",
+      "description": "Circular zoom on a make a call panel with caller and recipient numbers, record call checkbox and button over a faded list.",
+      "tags": [
+        "Call",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "ba871b076d269fa2"
+    },
+    {
+      "id": "pxq40hrw",
+      "file": "sales-texting.jpg",
+      "title": "SMS inbox with chat thread",
+      "description": "Messages view with a conversation list on the left and a text thread with purple outgoing bubbles and a composer.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Toast",
+        "Search Bar"
+      ],
+      "hash": "f658cbca54235ede"
+    }
+  ]
+}

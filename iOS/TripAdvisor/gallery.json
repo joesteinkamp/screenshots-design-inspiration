@@ -1,0 +1,556 @@
+{
+  "name": "TripAdvisor",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Dark Mode",
+    "Bold Typography",
+    "Green Accents"
+  ],
+  "tags": [
+    "Pill Buttons",
+    "Centered Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "ze7x08z1",
+      "file": "IMG_2854.PNG",
+      "title": "Trip planning sign-in with social buttons",
+      "description": "Dark sign-in screen with Skip, owl logo, large headline, legal links and outlined Apple, Google, Facebook and email buttons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "d0bb2cc40e107200"
+    },
+    {
+      "id": "67c49wpf",
+      "file": "IMG_2855.PNG",
+      "title": "Location permission primer for nearby spots",
+      "description": "Dark pre-prompt with a pin icon, large headline, a white Allow location data button and a Not now link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b32a6c2b9a5d83b5"
+    },
+    {
+      "id": "asg6qkyg",
+      "file": "IMG_2856.PNG",
+      "title": "System location alert with map preview",
+      "description": "iOS location alert showing a precise-location map and three choices, over the dimmed location primer.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog",
+        "Map Pin"
+      ],
+      "hash": "ee8c49b8ca168851"
+    },
+    {
+      "id": "q2ccxm1s",
+      "file": "IMG_2857.PNG",
+      "title": "Notification primer for price drops",
+      "description": "Dark pre-prompt with a bell icon, headline about deals, an Allow notifications button and Not now link.",
+      "tags": [
+        "Notifications",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "aea6be49b9077687"
+    },
+    {
+      "id": "nmtm6pbz",
+      "file": "IMG_2858.PNG",
+      "title": "Travel explore home with category pills",
+      "description": "Explore tab with a purple header, hotel and activity pills, a large illustrated banner and a bottom tab bar, dark theme.",
+      "tags": [
+        "Browse & Discover",
+        "Illustration",
+        "Avatar",
+        "Icon",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "61e552e3c483f434"
+    },
+    {
+      "id": "z51p8qdy",
+      "file": "IMG_2859.PNG",
+      "title": "Illustrated editorial travel guide card",
+      "description": "Scrolled explore feed with a full-width national parks illustration, headline and Check them out button above a trending row.",
+      "tags": [
+        "Browse & Discover",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Tab"
+      ],
+      "hash": "60420653d8f2445f"
+    },
+    {
+      "id": "gr0v9ynt",
+      "file": "IMG_2860.PNG",
+      "title": "Trending tours and boutique stay carousels",
+      "description": "Dark feed with horizontal photo cards carrying save hearts, bubble ratings and categories under two section headings.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "97b9808351f5d016"
+    },
+    {
+      "id": "ngecxgrw",
+      "file": "IMG_2861.PNG",
+      "title": "Search tab with nearby attractions list",
+      "description": "Dark search screen with a Where to field and rows of nearby attractions with thumbnail, bubble rating, distance and save heart.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "6e839c8d327977f3"
+    },
+    {
+      "id": "855za9s8",
+      "file": "IMG_2862.PNG",
+      "title": "Trip planning tab with create trip form, dark",
+      "description": "Dark Plan tab with Trips, Saves and Bookings tabs, icon list of benefits, a trip name field and Create Trip button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "20ed2f53bff0ea27"
+    },
+    {
+      "id": "0fmeagrt",
+      "file": "IMG_2863.PNG",
+      "title": "Empty saves tab with login link",
+      "description": "Plan screen on the Saves tab, showing a no saves message and a link to log in, otherwise blank.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1cead9b381cf9820"
+    },
+    {
+      "id": "0xfznf5y",
+      "file": "IMG_2864.PNG",
+      "title": "Bookings tab requiring login",
+      "description": "Plan screen on the Bookings tab with only a single log in link on a dark empty background.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Tab"
+      ],
+      "hash": "b44f3ab334653988"
+    },
+    {
+      "id": "rjyae866",
+      "file": "IMG_2866.PNG",
+      "title": "Destination search with popular suggestions",
+      "description": "Focused search field with keyboard open, a Nearby row and a list of popular destinations below.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "1620685bea09aa49"
+    },
+    {
+      "id": "espacrwt",
+      "file": "IMG_2867.PNG",
+      "title": "Search autocomplete for partial query",
+      "description": "Typed partial term with mixed suggestions: a city, resorts with thumbnails and keyword searches, above the keyboard.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Keyboard Key"
+      ],
+      "hash": "50f60acb0a67d91b"
+    },
+    {
+      "id": "mk60mmwf",
+      "file": "IMG_2868.PNG",
+      "title": "Destination overview with sponsored hero photo",
+      "description": "City page with section tabs, a sponsored photo carousel with image count, city name, View map button and an ad below.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "be209ca857747881"
+    },
+    {
+      "id": "872bsp2q",
+      "file": "IMG_2869.PNG",
+      "title": "Destination map with pins and place card",
+      "description": "Dark map view with category pins and clusters, List and Filters pills, and a selected attraction card along the bottom.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "3d4552de5a8e4f76"
+    },
+    {
+      "id": "r8max58f",
+      "file": "IMG_2870.PNG",
+      "title": "Map filters sheet: categories and rating",
+      "description": "Bottom sheet with category pills and bubble rating thresholds, a Clear filters link and Show results button.",
+      "tags": [
+        "Filter & Sort",
+        "Rating Control",
+        "Segmented Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7892455759c6548b"
+    },
+    {
+      "id": "e4pzhv89",
+      "file": "IMG_2871.PNG",
+      "title": "Attraction detail with booking button, dark",
+      "description": "Place page with photo hero, name, rating, ranking, website and call links, tour price and a yellow See options button.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "c9409fbd78eb165c"
+    },
+    {
+      "id": "hy9q65qc",
+      "file": "IMG_2872.PNG",
+      "title": "Attraction photo gallery mosaic",
+      "description": "Full-screen grid of traveler photos, one wide image on top and smaller tiles below, with a back arrow and title.",
+      "tags": [
+        "Browse & Discover",
+        "Carousel",
+        "Photo",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "faa45e36af447798"
+    },
+    {
+      "id": "nezh4drf",
+      "file": "IMG_2873.PNG",
+      "title": "Attraction about text collapsed with ad",
+      "description": "Place page section with See options, truncated description with Read more, an award badge and a sponsored video ad.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "7793efe7964be9fa"
+    },
+    {
+      "id": "99ngc7kz",
+      "file": "IMG_2874.PNG",
+      "title": "Attraction about text expanded, dark",
+      "description": "The same place section with the full description shown and a Read less link, followed by the award and video ad.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "9b1e16038c504bcf"
+    },
+    {
+      "id": "0baqwe6z",
+      "file": "IMG_2875.PNG",
+      "title": "Location map and nearby places, dark",
+      "description": "Place page section with address, small map, nearby restaurant and attraction rows and a Contribute heading.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Map Pin",
+        "Rating Control"
+      ],
+      "hash": "a8ee3b5dbe01c380"
+    },
+    {
+      "id": "4p1qd02m",
+      "file": "IMG_2876.PNG",
+      "title": "Review summary with rating distribution bars",
+      "description": "Write review and upload photo buttons, Reviews and Q&A tabs, review search, filter pills and a five-level rating bar chart.",
+      "tags": [
+        "Reviews & Ratings",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Search Bar",
+        "Segmented Control",
+        "Badge"
+      ],
+      "hash": "49c735386f4dea4e"
+    },
+    {
+      "id": "5fb0ynk7",
+      "file": "IMG_2877.PNG",
+      "title": "Review filters sheet by season and visit",
+      "description": "Bottom sheet of pill filters for traveler rating, month and trip type, with Clear filters and Show reviews.",
+      "tags": [
+        "Filter & Sort",
+        "Rating Control",
+        "Segmented Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "05e2302446f1a49d"
+    },
+    {
+      "id": "3wbw3879",
+      "file": "IMG_2878.PNG",
+      "title": "Expanded traveler review in review list",
+      "description": "Review with avatar, bubble rating, title, full text, helpful thumb and disclaimer, followed by the next review.",
+      "tags": [
+        "Reviews & Ratings",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9ca7e485f1d00ad9"
+    },
+    {
+      "id": "k32x0tg3",
+      "file": "IMG_2879.PNG",
+      "title": "Report review action sheet",
+      "description": "Dimmed review page with a bottom sheet offering the single action of reporting the review.",
+      "tags": [
+        "Reviews & Ratings",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "728e2a14c38f7ce1"
+    },
+    {
+      "id": "ym93fspe",
+      "file": "IMG_2880.PNG",
+      "title": "Attraction questions and answers, dark",
+      "description": "Q&A tab with an Ask a question button, a visitor question and an indented reply with a link to all replies.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "cf2db3ce957f7606"
+    },
+    {
+      "id": "ghx9p4hd",
+      "file": "IMG_2881.PNG",
+      "title": "Attraction questions and answers, light",
+      "description": "White Q&A section with a black Ask a question button, a question thread and nested answer.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "bca4686cf4627678"
+    },
+    {
+      "id": "hc4j513d",
+      "file": "IMG_2882.PNG",
+      "title": "Location map and nearby places, light",
+      "description": "White place section with address, map pins, nearby restaurant and attraction rows and review and photo buttons.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Map Pin",
+        "Rating Control"
+      ],
+      "hash": "3fbdc71ebd93ff92"
+    },
+    {
+      "id": "sf25p4e8",
+      "file": "IMG_2883.PNG",
+      "title": "Attraction about text expanded, light",
+      "description": "White place page with name, rating, tour price, See options button, full description with Read less and an award badge.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "e9bd8e67ee26b1de"
+    },
+    {
+      "id": "e0ygdtrr",
+      "file": "IMG_2884.PNG",
+      "title": "Attraction detail with booking button, light",
+      "description": "White place page with aerial photo hero and count, name, rating, contact links, tour price and See options.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Icon"
+      ],
+      "hash": "86ac362c8073f21e"
+    },
+    {
+      "id": "fhp11npj",
+      "file": "IMG_2885.PNG",
+      "title": "Similar places carousel at page end",
+      "description": "End of a place page with a View all button, a popular-with-travelers card row and a suggest edits note.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "e2d07033159d2178"
+    },
+    {
+      "id": "gtxm0yrf",
+      "file": "IMG_2886.PNG",
+      "title": "Trip planning tab with create trip form, light",
+      "description": "White Plan tab listing four benefits with green icons, a trip name field, Create Trip button and login link.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1e90df1f81fc94e8"
+    },
+    {
+      "id": "37tr8zbf",
+      "file": "IMG_2887.PNG",
+      "title": "Review tab with write and upload tiles",
+      "description": "Review screen with two large food illustrations holding Write a review and Upload a photo buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "30753f13512455c9"
+    },
+    {
+      "id": "s6j9n7g3",
+      "file": "IMG_2889.PNG",
+      "title": "City overview page with things to do",
+      "description": "Destination page with section tabs, canyon hero photo, city name, truncated intro, View map and a Do carousel.",
+      "tags": [
+        "Browse & Discover",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "56e02dda20482d82"
+    },
+    {
+      "id": "yxnrwkr0",
+      "file": "IMG_2891.PNG",
+      "title": "New trip form as pushed screen",
+      "description": "Plan screen with back and close icons, the benefits list, an empty trip name field and Create Trip button, without tab bar.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1fedab3896b53958"
+    },
+    {
+      "id": "azsmy70q",
+      "file": "IMG_2893.PNG",
+      "title": "Trips list with one saved trip",
+      "description": "Plan tab showing a large trip cover photo with a lock and save count, and a Create a Trip button at the bottom.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b506b2b3252e6475"
+    },
+    {
+      "id": "4153gt41",
+      "file": "IMG_2894.PNG",
+      "title": "Saved trip detail with map and item",
+      "description": "Trip page with a map header, trip name, edit list toggle, add dates button, a saved attraction card and floating plus button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Rating Control",
+        "Avatar"
+      ],
+      "hash": "b3cb462219f1d564"
+    }
+  ]
+}

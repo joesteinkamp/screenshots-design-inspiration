@@ -1,0 +1,86 @@
+{
+  "name": "danelfin",
+  "category": "Investing & Markets",
+  "styles": [],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "jaq5ehmh",
+      "file": "Screenshot 2024-03-27 at 4.29.27 PM.png",
+      "title": "Stock AI score overview page",
+      "description": "Stock page with sale countdown banner, circular score and sub-scores, five-year price chart and key stats sidebar.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "cd3aa88cac11559d"
+    },
+    {
+      "id": "5cpj74y7",
+      "file": "Screenshot 2024-03-27 at 4.29.31 PM.png",
+      "title": "Stock score explanation tooltip",
+      "description": "Same stock overview with a dark tooltip explaining the AI score over the score ring.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Carousel",
+        "Checkbox"
+      ],
+      "hash": "41c09abf2c67abe6"
+    },
+    {
+      "id": "8h553014",
+      "file": "Screenshot 2024-03-27 at 4.29.38 PM.png",
+      "title": "AI score signal table",
+      "description": "Stock analysis tab listing alpha signals with current value, decile dots, odds bar and relevance.",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "5f4f8e3d0af513de"
+    },
+    {
+      "id": "54gact93",
+      "file": "Screenshot 2024-03-27 at 4.29.53 PM.png",
+      "title": "Fundamental signals locked behind Pro",
+      "description": "Fundamental tab where signal names and values show locks and upgrade links while odds stay visible.",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "de45bdc2c0df6c0b"
+    },
+    {
+      "id": "v3x3vaes",
+      "file": "Screenshot 2024-03-27 at 4.29.57 PM.png",
+      "title": "Technical signals locked behind Pro",
+      "description": "Technical tab of the stock analysis with a summary and rows of locked signals with odds bars.",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "5bf74a21afc7ce1a"
+    }
+  ]
+}

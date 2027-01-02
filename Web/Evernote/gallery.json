@@ -1,0 +1,347 @@
+{
+  "name": "Evernote",
+  "category": "Notes & Documents",
+  "styles": [],
+  "tags": [
+    "Productivity",
+    "Note-taking",
+    "Three-pane Layout",
+    "Dashboard",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "14v9ggga",
+      "file": "Screen Shot 2019-11-03 at 4.23.17 PM.png",
+      "title": "Desktop app download modal over notes",
+      "description": "Three-pane notes app dimmed behind a dialog with device illustration urging the desktop app download.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "f791ef80a55c60e6"
+    },
+    {
+      "id": "t96cg9kw",
+      "file": "Screen Shot 2019-11-03 at 4.23.55 PM.png",
+      "title": "Collapsible sidebar coach mark",
+      "description": "Blue tooltip pointing at the sidebar collapse arrow beside a note list and a view-only note.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "1869581c05ec903e"
+    },
+    {
+      "id": "hghc2r8s",
+      "file": "Screen Shot 2019-11-03 at 4.24.08 PM.png",
+      "title": "Beta editor announcement modal",
+      "description": "Centred dialog with an editor illustration, explanation of the new editing experience and an OK button.",
+      "tags": [
+        "Feature Info",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "5a36a667a47d65ab"
+    },
+    {
+      "id": "xcvwjbhr",
+      "file": "Screen Shot 2019-11-03 at 4.24.22 PM.png",
+      "title": "Beta editor tooltip with feedback prompt",
+      "description": "Blue callout anchored to the beta editor menu at the bottom of a view-only note with an Ok action.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "84d3b81fac01e5ba"
+    },
+    {
+      "id": "7c5qme53",
+      "file": "Screen Shot 2019-11-03 at 4.28.34 PM.png",
+      "title": "Note editor with formatted table",
+      "description": "Dark sidebar, note list and an editor with formatting toolbar showing a green-headed table of linked names.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Search Bar",
+        "Checkbox"
+      ],
+      "hash": "bc532befdca64595"
+    },
+    {
+      "id": "n59yksff",
+      "file": "Screen Shot 2019-11-03 at 4.28.47 PM.png",
+      "title": "Note insert menu with block types",
+      "description": "Plus button menu open in the editor listing table, divider, attachment, photo and code block.",
+      "tags": [
+        "Note Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "a726cbdcadd6df61"
+    },
+    {
+      "id": "y6y58qh4",
+      "file": "Screen Shot 2019-11-03 at 4.29.10 PM.png",
+      "title": "Note search results with highlighted matches",
+      "description": "Search term in the sidebar field, one result in the list and matching words highlighted in the note.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Table",
+        "Button",
+        "Search Bar",
+        "Avatar"
+      ],
+      "hash": "566748bb1b3ce870"
+    },
+    {
+      "id": "fdh67mgn",
+      "file": "Screen Shot 2019-11-03 at 4.29.41 PM.png",
+      "title": "Shared note with diagram image selected",
+      "description": "Note list hidden; a double diamond design process diagram is selected with zoom and more controls.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "b405a7d8d755454a"
+    },
+    {
+      "id": "h10zm0vg",
+      "file": "Screen Shot 2019-11-03 at 4.31.22 PM.png",
+      "title": "View options coming soon tooltip",
+      "description": "Dark popover on the note list layout icon announcing more views and linking to a quick survey.",
+      "tags": [
+        "Home",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Toast"
+      ],
+      "hash": "255bd072f0559ca1"
+    },
+    {
+      "id": "5kv3hbc2",
+      "file": "Screen Shot 2019-11-03 at 4.32.11 PM.png",
+      "title": "Share note dialog with link disabled",
+      "description": "Modal with a shareable link toggle off, invite field and permission dropdown.",
+      "tags": [
+        "Share",
+        "Dialog",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Link"
+      ],
+      "hash": "9a61a6e6ee3140c7"
+    },
+    {
+      "id": "envh4p80",
+      "file": "Screen Shot 2019-11-03 at 4.32.20 PM.png",
+      "title": "Share note dialog with link enabled",
+      "description": "Share modal with toggle on, Copy link, view permission note, who has access and Stop sharing.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "f6fb6d96756b1650"
+    },
+    {
+      "id": "hwg1nh6q",
+      "file": "Screen Shot 2019-11-03 at 4.32.31 PM.png",
+      "title": "Stop sharing confirmation dialog",
+      "description": "Confirm modal explaining the link will be disabled and invitees removed, with Cancel and red Stop sharing.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "065ecdb01fbc4fa3"
+    },
+    {
+      "id": "tw8thk78",
+      "file": "Screen Shot 2019-11-03 at 4.32.40 PM.png",
+      "title": "Note sort order dropdown",
+      "description": "Sort menu over the note list with date and title options, most recently updated checked.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "038d9b7aa9df39af"
+    },
+    {
+      "id": "y40crn5p",
+      "file": "Screen Shot 2019-11-03 at 4.32.46 PM.png",
+      "title": "Notebook actions overflow menu",
+      "description": "Menu from the note list header with share notebook, rename, add to shortcuts and a greyed move.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "dc8be31535b4ce50"
+    },
+    {
+      "id": "sk7837w4",
+      "file": "Screen Shot 2019-11-03 at 4.33.01 PM.png",
+      "title": "Notebook view with sidebar shortcut",
+      "description": "Single-note notebook where the sidebar Shortcuts section is expanded showing the added notebook.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "dd7c5f61a9d29f66"
+    },
+    {
+      "id": "ctp1mfhj",
+      "file": "Screen Shot 2019-11-03 at 4.34.05 PM.png",
+      "title": "Filter notes by tag popover",
+      "description": "Tag search popover from the note list header listing two tags above a note with a table.",
+      "tags": [
+        "Note Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "1041f38a12f7e0fb"
+    },
+    {
+      "id": "fex7vear",
+      "file": "Screen Shot 2019-11-03 at 4.35.01 PM.png",
+      "title": "Tag chip context menu in note",
+      "description": "Menu at the bottom of the editor offering filter by tag, remove and a disabled delete.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Dropdown Menu",
+        "Table",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "6e2d053060b1e59e"
+    },
+    {
+      "id": "dq3wr5rz",
+      "file": "Screen Shot 2019-11-03 at 4.35.07 PM.png",
+      "title": "Tags directory grouped by letter",
+      "description": "Full-width tag list under alphabetical headings with counts, a search field and New Tag link.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "9d02d200f3cbfa8e"
+    },
+    {
+      "id": "q0wyez9g",
+      "file": "Screen Shot 2019-11-03 at 4.35.14 PM.png",
+      "title": "Note list filtered by tag chip",
+      "description": "All notes narrowed to one result with a removable green tag chip, and the same tag on the note.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "dfe55d472ca7a1d9"
+    },
+    {
+      "id": "e3sh3wbh",
+      "file": "Screen Shot 2019-11-03 at 4.35.21 PM.png",
+      "title": "Create new tag dialog",
+      "description": "Small modal with a name field, Cancel and disabled Done over the dimmed tags page.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "1a705cd92a71a131"
+    },
+    {
+      "id": "ac2hd3fp",
+      "file": "Screen Shot 2019-11-03 at 4.35.48 PM.png",
+      "title": "Shared with me list",
+      "description": "Table of one shared note with sharer and date columns beside the dark sidebar.",
+      "tags": [
+        "Browse & Discover",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "6033d4eacc56a31c"
+    },
+    {
+      "id": "xfnp8ctr",
+      "file": "screencapture-surveymonkey-r-NoteViews-2019-11-03-16_31_44.png",
+      "title": "Long survey about note view options",
+      "description": "Tall, very small survey page with questions each illustrated by layout thumbnails and a submit button.",
+      "tags": [
+        "Feature Info",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "422a35c2486c49b9"
+    }
+  ]
+}

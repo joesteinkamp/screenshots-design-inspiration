@@ -1,0 +1,137 @@
+{
+  "name": "Whoop",
+  "category": "Health & Fitness",
+  "styles": [
+    "Dark Mode",
+    "Colorful",
+    "Modern"
+  ],
+  "tags": [
+    "Data Visualization",
+    "Card Layout",
+    "Sporty Aesthetic"
+  ],
+  "screenshots": [
+    {
+      "id": "ga20yfee",
+      "file": "IMG_1312.PNG.png",
+      "title": "Daily overview with recovery and strain ring",
+      "description": "Dark fitness home with date switcher and tabs, a recovery and strain ring, start activity button, sleep entry and device sync status.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "8a50804d3e7d224e"
+    },
+    {
+      "id": "x1tgcs3r",
+      "file": "IMG_1313.PNG.png",
+      "title": "Weekly strain and recovery trend chart",
+      "description": "Expanded overview with a coaching note, dual-axis line chart over seven days and zone distribution bars, dark.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "6a26d279853e58ef"
+    },
+    {
+      "id": "3zhsrqj4",
+      "file": "IMG_1314.PNG.png",
+      "title": "Day strain ring with training advice",
+      "description": "Strain tab with a large circular gauge, no activities pill and a card advising today's strain range, dark.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "41871347e3fb8e4f"
+    },
+    {
+      "id": "f5jdsg71",
+      "file": "IMG_1315.PNG.png",
+      "title": "Sleep performance score with hours needed",
+      "description": "Sleep tab with a large percentage, slept versus needed values and an optimal sleep card, dark.",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Progress Indicator",
+        "Badge",
+        "Card"
+      ],
+      "hash": "f84c546cf1a1e0db"
+    },
+    {
+      "id": "bbgcyt6f",
+      "file": "IMG_1316.PNG.png",
+      "title": "Weekly performance assessment report",
+      "description": "Report page with a summary verdict, strain versus recovery scatter chart and sleep consistency chart on dark.",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Progress Indicator",
+        "Card"
+      ],
+      "hash": "b1c105d64536aa40"
+    },
+    {
+      "id": "8kz05csp",
+      "file": "IMG_1317.PNG.png",
+      "title": "Weekly strain breakdown report page",
+      "description": "White report card with a headline, circular average strain gauge and a comparison of activity time and count.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "20a17e754f9f7a1b"
+    },
+    {
+      "id": "yffxk601",
+      "file": "IMG_1318.PNG.png",
+      "title": "Community teams and member stories",
+      "description": "Dark community tab with a carousel of recommended teams, your team rank, create or join buttons and story cards.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2ae2053d9e9a86f6"
+    },
+    {
+      "id": "19avjp7m",
+      "file": "IMG_1319.PNG.png",
+      "title": "Live activity start over route map",
+      "description": "Dark street map with an activity selector, large heart rate circle, strain coach toggle and a red Start Activity button.",
+      "tags": [
+        "Home",
+        "Map Pin",
+        "Card",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "29d9f775e61ad1ff"
+    }
+  ]
+}

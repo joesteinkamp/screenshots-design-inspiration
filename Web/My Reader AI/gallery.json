@@ -1,0 +1,127 @@
+{
+  "name": "My Reader AI",
+  "category": "Research & Search",
+  "styles": [
+    "Clean",
+    "Minimalist"
+  ],
+  "tags": [
+    "Chat Interface",
+    "SaaS",
+    "Onboarding",
+    "Utility"
+  ],
+  "screenshots": [
+    {
+      "id": "fz9j6879",
+      "file": "Screenshot 2024-03-27 at 9.21.58 PM.png",
+      "title": "About-you onboarding form, nav disabled",
+      "description": "Form for name, role, reading interests and referral source with Submit, beside a greyed-out sidebar.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "5af3482b16e9c62e"
+    },
+    {
+      "id": "5pberwt2",
+      "file": "Screenshot 2024-03-27 at 9.24.31 PM.png",
+      "title": "Upload books and documents screen",
+      "description": "Heading, supported formats and a single choose file control in a card, with left navigation.",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "7c781db419da57f9"
+    },
+    {
+      "id": "1cx0h5sm",
+      "file": "Screenshot 2024-03-27 at 9.25.38 PM.png",
+      "title": "Upload processing notice under file picker",
+      "description": "Same upload card with a message that the book will be searchable later and an email will follow.",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "d972cd248d12a9a2"
+    },
+    {
+      "id": "sadjrj1c",
+      "file": "Screenshot 2024-03-28 at 9.20.40 AM.png",
+      "title": "Empty library chat with how it works",
+      "description": "Library and book selectors, a two-bullet explainer card and a question box showing remaining daily queries.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Banner",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "e6f552e529a01cb0"
+    },
+    {
+      "id": "gmr6reve",
+      "file": "Screenshot 2024-03-28 at 9.21.19 AM.png",
+      "title": "Answer with suggested follow-up questions",
+      "description": "Question and reply with copy and thumbs actions, three follow-up prompts and a collapsed sources accordion.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "601090c6dc981f11"
+    },
+    {
+      "id": "ehvf97e2",
+      "file": "Screenshot 2024-03-28 at 9.21.33 AM.png",
+      "title": "Expanded relevant source sections",
+      "description": "Open accordion of excerpts from an uploaded PDF, each with file name and Read more.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "94fe8939933a225f"
+    },
+    {
+      "id": "era01eqb",
+      "file": "Screenshot 2024-03-28 at 9.22.25 AM.png",
+      "title": "Customer base answer with follow-ups",
+      "description": "Second chat exchange with a short paragraph, three suggested questions and collapsed sources.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "71a9a3d6733683c8"
+    },
+    {
+      "id": "1zww227n",
+      "file": "Screenshot 2024-03-28 at 9.22.46 AM.png",
+      "title": "Long multi-paragraph document answer",
+      "description": "Scrolled chat showing a three-paragraph reply on strategy followed by more suggested questions.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "4e48b5c066df7e88"
+    }
+  ]
+}

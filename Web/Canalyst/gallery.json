@@ -1,0 +1,535 @@
+{
+  "name": "Canalyst",
+  "category": "Investing & Markets",
+  "styles": [
+    "Professional",
+    "Information-dense"
+  ],
+  "tags": [
+    "Financial Dashboard",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "68yjr3rx",
+      "file": "Screen Shot 2022-07-14 at 8.55.38 PM 11.02.23 AM.png",
+      "title": "Research home with recent model updates",
+      "description": "Left nav, black search bar, lists of recent financial model updates and a What's New column.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Card",
+        "Search Bar",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "c6698408bed6b910"
+    },
+    {
+      "id": "hb5kqgaf",
+      "file": "Screen Shot 2022-07-14 at 8.55.48 PM 11.02.23 AM.png",
+      "title": "Model format download modal",
+      "description": "Dialog with period order, drivers worksheet and colour scheme dropdowns, Download and Cancel.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "f4536082ba99e6ec"
+    },
+    {
+      "id": "8h0szygz",
+      "file": "Screen Shot 2022-07-14 at 8.55.54 PM 11.02.23 AM.png",
+      "title": "Download modal with period order menu open",
+      "description": "Format dialog with the first dropdown expanded to annual-grouped or chronological.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "28c680c9cd52cfdb"
+    },
+    {
+      "id": "7excxyj0",
+      "file": "Screen Shot 2022-07-14 at 8.56.01 PM 11.02.23 AM.png",
+      "title": "Download modal with drivers worksheet menu",
+      "description": "Format dialog with the middle dropdown expanded to with or without a drivers sheet.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "793074c8f6b3e712"
+    },
+    {
+      "id": "hd0f0b7n",
+      "file": "Screen Shot 2022-07-14 at 8.56.11 PM 11.02.23 AM.png",
+      "title": "Download modal with colour scheme menu",
+      "description": "Scrolled format dialog with the colour scheme dropdown showing two long options.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "f2048d3f5ef9e93b"
+    },
+    {
+      "id": "6mh3qq15",
+      "file": "Screen Shot 2022-07-14 at 8.57.42 PM 11.02.23 AM.png",
+      "title": "Model update request form modal",
+      "description": "Dialog with contact details, reason dropdown, prefilled company field and comments box.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "2a8484edb518c423"
+    },
+    {
+      "id": "afw1158e",
+      "file": "Screen Shot 2022-07-14 at 8.57.52 PM 11.02.23 AM.png",
+      "title": "Update reason dropdown in request modal",
+      "description": "Request dialog with four reason options expanded over the dimmed home page.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "c739457d949cd483"
+    },
+    {
+      "id": "82nk2bkc",
+      "file": "Screen Shot 2022-07-14 at 8.58.12 PM 11.02.23 AM.png",
+      "title": "Ticker search autocomplete with shortcuts",
+      "description": "Typed query shows two company matches with Download buttons and keyboard hints.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "dcbd3f4c479b54da"
+    },
+    {
+      "id": "4kj038e8",
+      "file": "Screen Shot 2022-07-14 at 8.59.03 PM 11.02.23 AM.png",
+      "title": "Upcoming IPO model list",
+      "description": "Breadcrumbed file rows with update dates and star, request and download icons, plus sort control.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "6411e7ceb2ecaff2"
+    },
+    {
+      "id": "7ac0qvfc",
+      "file": "Screen Shot 2022-07-14 at 8.59.14 PM 11.02.23 AM.png",
+      "title": "IPO list with sort menu open",
+      "description": "Sort dropdown expanded with name and update-date orderings over the company file rows.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Dropdown Menu",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "2f7ecf4c9e32ee98"
+    },
+    {
+      "id": "prhjq729",
+      "file": "Screen Shot 2022-07-14 at 9.00.06 PM 11.02.23 AM.png",
+      "title": "Company folders by region",
+      "description": "Breadcrumb and a short list of folder rows with file counts.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "d6a3c965cded7ec6"
+    },
+    {
+      "id": "szd6qfdz",
+      "file": "Screen Shot 2022-07-14 at 9.00.13 PM 11.02.23 AM.png",
+      "title": "US companies folders by sector",
+      "description": "Folder rows for industry sectors with file counts, under a two-level breadcrumb.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar",
+        "Divider"
+      ],
+      "hash": "834bf392f23c4115"
+    },
+    {
+      "id": "4mgxkx8d",
+      "file": "Screen Shot 2022-07-14 at 9.00.51 PM 11.02.23 AM.png",
+      "title": "Financials sector subfolder list",
+      "description": "Seven industry folders such as banks and insurance with file counts.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "2b571f15a4062604"
+    },
+    {
+      "id": "wdc863n5",
+      "file": "Screen Shot 2022-07-14 at 9.01.06 PM 11.02.23 AM.png",
+      "title": "Banks industry subfolder list",
+      "description": "Four bank category folders with file counts and empty space below.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "4bb7b91f4a0eb162"
+    },
+    {
+      "id": "e719ebk3",
+      "file": "Screen Shot 2022-07-14 at 9.01.19 PM 11.02.23 AM.png",
+      "title": "Diversified banks model file list",
+      "description": "Deep breadcrumb above bank company rows with update dates, action icons and sort.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Icon"
+      ],
+      "hash": "03f96d683219ed5a"
+    },
+    {
+      "id": "hx1k2xjt",
+      "file": "Screen Shot 2022-07-14 at 9.03.08 PM 11.02.23 AM.png",
+      "title": "Comparative dashboards download list",
+      "description": "Intro line and rows of industry dashboard files, each with an update date and download icon.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "c6d725f8d37519fd"
+    },
+    {
+      "id": "jqv5whbm",
+      "file": "Screen Shot 2022-07-14 at 9.03.30 PM 11.02.23 AM.png",
+      "title": "Modeling toolkit download cards",
+      "description": "Three columns with screenshot thumbnails for an add-in, standalone program and quick start guide.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "58be91d5ee3068ed"
+    },
+    {
+      "id": "nqh2dddp",
+      "file": "Screen Shot 2022-07-14 at 9.04.26 PM 11.02.23 AM.png",
+      "title": "Drop-in spreadsheet template cards",
+      "description": "Two spreadsheet previews, buyout and reverse valuation models, each with Download.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "41eda87d560bac33"
+    },
+    {
+      "id": "1f2wwgjs",
+      "file": "Screen Shot 2022-07-14 at 9.05.05 PM 11.02.23 AM.png",
+      "title": "Contact form with subject menu open",
+      "description": "Support form card with the subject dropdown expanded to four request types.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "2b34de65a9fd3282"
+    },
+    {
+      "id": "jct9zcpz",
+      "file": "Screen Shot 2022-07-14 at 9.05.15 PM 11.02.23 AM.png",
+      "title": "Watch list with one company",
+      "description": "Single starred model row in a card with a sort dropdown.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "4cf2bc120b8e93d9"
+    },
+    {
+      "id": "7v81gche",
+      "file": "Screen Shot 2022-07-14 at 9.05.23 PM 11.02.23 AM.png",
+      "title": "Account settings menu list",
+      "description": "Icon rows for API tokens, password, email, model format and multi-factor setup.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Card"
+      ],
+      "hash": "a573b7985bf34f3c"
+    },
+    {
+      "id": "skdra0gz",
+      "file": "Screen Shot 2022-07-14 at 9.06.00 PM 11.02.23 AM.png",
+      "title": "API tokens page with none created",
+      "description": "Empty state explaining bearer authentication with Create New API Token and Back.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Link",
+        "Search Bar",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "49060a91de165c48"
+    },
+    {
+      "id": "4cpws7n2",
+      "file": "Screen Shot 2022-07-14 at 9.06.26 PM 11.02.23 AM.png",
+      "title": "Change password form with requirements",
+      "description": "Old, new and confirm fields beside a checklist of password rules.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "ae1138c1e9041404"
+    },
+    {
+      "id": "c0h0d6w6",
+      "file": "Screen Shot 2022-07-14 at 9.07.06 PM 11.02.23 AM.png",
+      "title": "Email notification preferences with sector checkboxes",
+      "description": "Settings card with a download-update toggle and checkbox columns of sectors per region.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "bc4aee41715b5ce6"
+    },
+    {
+      "id": "d45mh8zf",
+      "file": "Screen Shot 2022-07-14 at 9.07.48 PM 11.02.23 AM.png",
+      "title": "Sector checklist preferences with Save and Back",
+      "description": "Settings card of sector checkboxes grouped by region, with one sector ticked in each group, Save and Back buttons, and a left navigation sidebar.",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Search Bar",
+        "Banner"
+      ],
+      "hash": "38a4ecead512b162"
+    },
+    {
+      "id": "v285vj3z",
+      "file": "Screen Shot 2022-07-15 at 11.56.08 AM.png",
+      "title": "Platform marketing section with video player",
+      "description": "Marketing page section with a centred product demo video above a left-aligned heading, paragraph about expert call transcripts and a Learn More link.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "3d4a33f2d16e3d46"
+    },
+    {
+      "id": "6kfkv289",
+      "file": "Screen Shot 2022-07-15 at 11.56.21 AM.png",
+      "title": "Video demo above platform description block",
+      "description": "Landing page block showing an embedded product video with playback controls, then a short platform description and Learn More link, with wide white space.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "3aa623f38fdb0448"
+    },
+    {
+      "id": "b9es4n9k",
+      "file": "Screen Shot 2022-07-15 at 11.59.39 AM.png",
+      "title": "Customer testimonials in three cards",
+      "description": "Marketing section with a centred success headline over three bordered cards, each with a company logo, a quote and an attribution.",
+      "tags": [
+        "Article Detail",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "824c773a70c678ad"
+    },
+    {
+      "id": "nnaafy76",
+      "file": "Screen Shot 2022-07-15 at 12.03.05 PM.png",
+      "title": "Required reason-for-contact dropdown field",
+      "description": "Close crop of one form field: a required question label above a select box showing its Please Select placeholder.",
+      "tags": [
+        "Select",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "3bc06c295e1f8f06"
+    },
+    {
+      "id": "h8dd3tqw",
+      "file": "Screen Shot 2022-07-19 at 11.03.53 AM.png",
+      "title": "Company model search results list",
+      "description": "Search results as stacked company rows with update dates and star, request, download and more icons, one row highlighted; left sidebar and ticker search.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b7fc27381473eca6"
+    },
+    {
+      "id": "gpcv3a9j",
+      "file": "Screen Shot 2022-07-19 at 11.06.18 AM.png",
+      "title": "Add to watch list tooltip on result row",
+      "description": "Company results list with the star icon of the highlighted row in hover state and an Add to Watch List tooltip above it.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Search Bar",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "fa3a1ea10a4efa9a"
+    },
+    {
+      "id": "qt4xvfv3",
+      "file": "Screen Shot 2022-07-19 at 11.06.30 AM.png",
+      "title": "Alternate download format tooltip on row",
+      "description": "Company results list with the more-options icon of the highlighted row hovered, showing a Download a Different Format tooltip.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Table"
+      ],
+      "hash": "f0d9701be53bb0ac"
+    },
+    {
+      "id": "epaydt3w",
+      "file": "Screen Shot 2022-07-19 at 11.06.37 AM.png",
+      "title": "Download tooltip on company result row",
+      "description": "Company results list with the file download icon of the highlighted row hovered and a Download tooltip above it.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "9c8efa16cadc9136"
+    },
+    {
+      "id": "hrh1tf70",
+      "file": "Screen Shot 2022-07-19 at 11.06.43 AM.png",
+      "title": "Request an update tooltip on result row",
+      "description": "Company results list with the refresh-question icon of the highlighted row hovered, showing a Request an Update tooltip.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Icon",
+        "Button"
+      ],
+      "hash": "40c5d5d6b0abbe3a"
+    }
+  ]
+}

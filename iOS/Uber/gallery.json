@@ -1,0 +1,32 @@
+{
+  "name": "Uber",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "High Contrast"
+  ],
+  "tags": [
+    "Map View",
+    "Card Layout",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "s9th9c0a",
+      "file": "20180528_200414000_iOS.png",
+      "title": "Schedule a ride with route map and fare",
+      "description": "Map with a route between two labelled points above a ride option card with price range, payment card and schedule button.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "3d1c22a244ecddfd"
+    }
+  ]
+}

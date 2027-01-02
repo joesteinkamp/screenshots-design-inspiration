@@ -1,0 +1,508 @@
+{
+  "name": "Bipsync",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Professional"
+  ],
+  "tags": [
+    "Multi-pane Layout",
+    "Integrated",
+    "Analytics"
+  ],
+  "screenshots": [
+    {
+      "id": "jyynw6hn",
+      "file": "Bipsync_ClientAdmin.jpg",
+      "title": "Admin edit user form with validation",
+      "description": "Dark sidebar admin with user fields, group tags, green success checks, access checkboxes and override settings.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "d7a31b22c7dd52a0"
+    },
+    {
+      "id": "5vhzd4xx",
+      "file": "Bipsync_Design_Process.jpg",
+      "title": "Web clipper popup over news article",
+      "description": "Browser page with a dark extension panel confirming the article was clipped, with company tag, sharing select and Done.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "f5408e5ee6f52922"
+    },
+    {
+      "id": "gsvfjd7z",
+      "file": "Compliance-01-01.png",
+      "title": "Note composition stacked bar widget",
+      "description": "Card with horizontal segmented bars breaking notes down by author, origin, company, industry and country, plus a range dropdown.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Progress Indicator"
+      ],
+      "hash": "9b52d2029d59bb17"
+    },
+    {
+      "id": "335yv779",
+      "file": "Compliance-02-01.png",
+      "title": "Comments thread on a note",
+      "description": "Panel with a count badge and three comments with avatars, timestamps and grey body text.",
+      "tags": [
+        "Comments",
+        "Avatar",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "dfeb146cede28804"
+    },
+    {
+      "id": "k0vyf6p6",
+      "file": "Compliance-Hero-02.png",
+      "title": "Compliance report statistics window",
+      "description": "Filter sidebar beside a line chart of notes by date, author bars, an origin pie and an overview table.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Grid List",
+        "Progress Indicator",
+        "Table",
+        "Table of Contents"
+      ],
+      "hash": "c44199291f806898"
+    },
+    {
+      "id": "zfb683k2",
+      "file": "ComplianceReport_Hero-02-01.png",
+      "title": "Compliance report bar chart close-up",
+      "description": "Cropped report window with date range and keyword filters, tabs and coloured bars of notes by created date.",
+      "tags": [
+        "Dashboard",
+        "Date Picker",
+        "Search Bar",
+        "Button",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "407dc73fababee0e"
+    },
+    {
+      "id": "xjgj308j",
+      "file": "Deployment-and-Support-image-01-SOURCE.png",
+      "title": "Company name matching table",
+      "description": "List pairing original names with local matches, with matched and completion segmented filters and edit pencils.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "6d71b990641f7258"
+    },
+    {
+      "id": "vjpsebn7",
+      "file": "Deployment-and-Support-image-02.png",
+      "title": "Archive request dialog",
+      "description": "Overlapping modals with team token, format, PDF and HTML checkboxes, delivery method and a Request Archive button.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Select",
+        "Dialog"
+      ],
+      "hash": "f15e916197cea1e5"
+    },
+    {
+      "id": "t464s19t",
+      "file": "Homepage-hero-Image-SOURCE.png",
+      "title": "Research note editor over compliance report",
+      "description": "Three-column notes app with a stacked bar chart inside a note, layered above a report window.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Color Picker",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "1d0334c1f24de797"
+    },
+    {
+      "id": "15bhspjw",
+      "file": "Homepage-image-04.png",
+      "title": "Tablet company view with short interest note",
+      "description": "Landscape tablet with a company list beside a stock quote and two-series price chart under a news-style headline.",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "3a92329162f247b6"
+    },
+    {
+      "id": "wa5r5ahx",
+      "file": "Homepage-image-05.png",
+      "title": "Open ideas history chart with aging table",
+      "description": "Stacked monthly columns by status above a table of totals and average age, with assignee, range and view dropdowns.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge"
+      ],
+      "hash": "ca7de9d52905c865"
+    },
+    {
+      "id": "e24trtk4",
+      "file": "How-we-help-image-01-1.png",
+      "title": "Notifications popover in notes app",
+      "description": "Dark navigation with a bell badge and an open list of comment and edit alerts with avatars and times.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "9d3a79782f82b891"
+    },
+    {
+      "id": "h7kd5tby",
+      "file": "How-we-help-image-02-SOURCE.png",
+      "title": "Historic price chart with trade markers",
+      "description": "Two-year line chart with green and red triangles marking sells and buys, legend buttons and a range dropdown.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Grid List",
+        "Table"
+      ],
+      "hash": "7758d612e054af3d"
+    },
+    {
+      "id": "kaqdhr10",
+      "file": "How-we-help-image-03-SOURCE.png",
+      "title": "Note version history overlay",
+      "description": "Dated version list with the current one highlighted in blue beside a preview of the report and its chart.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3a0da12eb7c384f3"
+    },
+    {
+      "id": "k5kn83m4",
+      "file": "How-we-help-image-04-SOURCE.png",
+      "title": "Closed ideas funnel chart",
+      "description": "Colour-stepped funnel across five statuses with idea counts and progression percentages and an assignee filter.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "4ad804be65aafcda"
+    },
+    {
+      "id": "4yq3ejw9",
+      "file": "In-device_vn6.png",
+      "title": "Notes app across laptop, phone and tablet",
+      "description": "Marketing composite showing the notes list and navigation on three devices.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "40b1465d2e478058"
+    },
+    {
+      "id": "n3x73bpe",
+      "file": "Mobility-hero-image-03.png",
+      "title": "Tablet stock quote with company list",
+      "description": "Master-detail layout with companies and note counts beside a price, range tabs and an intraday line chart.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "c25611ab4a176bb0"
+    },
+    {
+      "id": "jr01sqak",
+      "file": "Mobility-iphone-04.png",
+      "title": "Phone document page thumbnail grid",
+      "description": "Mobile viewer showing a three-column grid of report pages with All and Bookmarked segments.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "35a081ec7c146f07"
+    },
+    {
+      "id": "mmrwa9y9",
+      "file": "Pipeline_Hero_Image-01.png",
+      "title": "Activity timeline of note changes",
+      "description": "Card with a vertical timeline of edits, comments and new notes with relative times and avatars.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Text Field",
+        "Date Picker",
+        "Divider",
+        "Card",
+        "Icon"
+      ],
+      "hash": "359fce827483ab7b"
+    },
+    {
+      "id": "bjnwbz0j",
+      "file": "Product-Hero-Image-09-01.png",
+      "title": "Integration diagram with app plugins",
+      "description": "Marketing graphic of devices running the app, ringed by labelled office plugins, email and API connections.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Table",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "e7ce18e9ae1675af"
+    },
+    {
+      "id": "zqpyb2w1",
+      "file": "RMS-Compliance-Report.png",
+      "title": "Dense compliance analytics dashboard",
+      "description": "Dark filter rail beside a date histogram, ranked bar charts, small pie charts and an Export Notes button.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "bfcca5e624a5eeb1"
+    },
+    {
+      "id": "xqr0bttz",
+      "file": "Screen-Shot-2017-08-02-at-13.44.51.png",
+      "title": "Embedded company one-pager tearsheet",
+      "description": "Tab bar above a financial sheet with price metrics, returns, a 52-week chart and a multi-year income summary.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "0fa6bddc65e45c74"
+    },
+    {
+      "id": "yg8whvjv",
+      "file": "Screen-Shot-2018-11-01-at-15.16.02-768x696.png",
+      "title": "Desktop note editor with quick notes window",
+      "description": "Article-style note in one window and a compact note list window floating over a mountain wallpaper.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "6f250be915ef9d83"
+    },
+    {
+      "id": "qcf91x9n",
+      "file": "Screen-Shot-2018-11-01-at-16.10.12.png",
+      "title": "Meeting note editor with entity tags",
+      "description": "Rich text toolbar above a titled note with company and topic chips, date and people fields and bullets.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Link",
+        "Segmented Control"
+      ],
+      "hash": "aa3bcfbf03abe14f"
+    },
+    {
+      "id": "tv08zemt",
+      "file": "Simulator-Screen-Shot-iPad-Air-2018-11-01-at-14.50.06-768x576.png",
+      "title": "Tablet notes with list and article",
+      "description": "Split view with a note list, selected note in blue and the full article with tags and a bottom action bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "54ee2e87a7b61ff2"
+    },
+    {
+      "id": "fgrwasvr",
+      "file": "Task1.gif",
+      "title": "Company workspace with tasks and activity",
+      "description": "My and team task checklists above a segmented note composition widget and a recent activity feed.",
+      "tags": [
+        "Home",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "13674c644203c27b"
+    },
+    {
+      "id": "5qdmefhg",
+      "file": "Workflow_Allocator-e1528138108172.png",
+      "title": "Notes app composite on tablet and phone",
+      "description": "Marketing mockup showing the editor with chart and notification popover, beside a phone company list.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9ec45f4242a91df5"
+    },
+    {
+      "id": "knc7hmr6",
+      "file": "Workflow_Hero_Image-6-01.png",
+      "title": "PDF preview inside the notes app",
+      "description": "Navigation and note list beside an embedded document viewer showing a financial table with in-cell bars and an Exit Preview button.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Table"
+      ],
+      "hash": "e9986afa4738cc46"
+    },
+    {
+      "id": "4w72rjq9",
+      "file": "chart-component.png",
+      "title": "Investment idea note with charts",
+      "description": "Note with structured fields for stock, lead, side and price target above a dual-line chart and revenue pie.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Table",
+        "Badge"
+      ],
+      "hash": "97b178e782a48172"
+    },
+    {
+      "id": "w9c5zvz9",
+      "file": "outlook_plugin.jpg",
+      "title": "Email upload dialog in Outlook plugin",
+      "description": "Windows upload progress dialog with label autocomplete over an email client with a send-to button in the ribbon.",
+      "tags": [
+        "Upload & Download",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "53e1b3f6f3331232"
+    },
+    {
+      "id": "xfp93vtf",
+      "file": "rms-automation-rule-example-2.png",
+      "title": "Automation rule builder modal",
+      "description": "Rule list with on toggles on the left and an editor with check frequency, if condition, then email action and Save Rule.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "a0dc6ecbf4beb186"
+    },
+    {
+      "id": "t5jsh79r",
+      "file": "rms-dashboard-widget-no-axes.png",
+      "title": "One-pager tearsheet with valuation ratios",
+      "description": "Record tabs above a printable company sheet including returns, stock chart, income summary and valuation multiples.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "fd46775727ac1e00"
+    },
+    {
+      "id": "gkhz8jy5",
+      "file": "webapp_screenshot-2.jpg",
+      "title": "Notes workspace with pipeline funnel",
+      "description": "Browser view with idea stages sidebar, note list and a detail pane holding a status table and funnel chart.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e9fc52c07904d592"
+    }
+  ]
+}

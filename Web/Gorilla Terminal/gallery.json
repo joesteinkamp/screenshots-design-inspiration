@@ -1,0 +1,357 @@
+{
+  "name": "Gorilla Terminal",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Dark Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "Financial Terminal",
+    "Analytics",
+    "Charts"
+  ],
+  "screenshots": [
+    {
+      "id": "0s4ezs4j",
+      "file": "Screenshot 2024-03-27 at 2.55.27 PM.png",
+      "title": "Earnings call transcript with sentiment highlights",
+      "description": "Dark header with quarter picker, search and filters above speaker-labelled text with green highlighted sentences.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "c76ee77f7c191704"
+    },
+    {
+      "id": "dggqe29g",
+      "file": "Screenshot 2024-03-27 at 2.55.48 PM.png",
+      "title": "Stock candlestick chart with news rail",
+      "description": "Dark terminal with report sidebar, price chart with averages, volume and momentum panes, and headlines.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "703608de64e6ff73"
+    },
+    {
+      "id": "1181099c",
+      "file": "Screenshot 2024-03-27 at 2.56.06 PM.png",
+      "title": "Income statement table across fiscal years",
+      "description": "Financials tab with statement sub-tabs, download link and a multi-year line item table.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "429c2bd86299622a"
+    },
+    {
+      "id": "kjyqdxax",
+      "file": "Screenshot 2024-03-27 at 2.56.11 PM.png",
+      "title": "Company news headline list on dark",
+      "description": "News tab listing headlines with timestamps and read more links on a dark background.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "59aac63c321890e0"
+    },
+    {
+      "id": "zmqkpwt2",
+      "file": "Screenshot 2024-03-27 at 2.56.17 PM.png",
+      "title": "Analyst ratings and yearly estimates tables",
+      "description": "Estimates tab with dated buy, hold and sell ratings per firm above a yearly forecast grid.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "8e5b4bd58d613bd9"
+    },
+    {
+      "id": "y0yxqbqy",
+      "file": "Screenshot 2024-03-27 at 2.56.29 PM.png",
+      "title": "Forecast grid above company profile card",
+      "description": "Scrolled estimates view with yearly projections, logo and business summary, and a financial ratios widget.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "67ef0d16b9cb7969"
+    },
+    {
+      "id": "e0sjvhck",
+      "file": "Screenshot 2024-03-27 at 2.56.33 PM.png",
+      "title": "Company profile with financial ratios panel",
+      "description": "Large logo, sector and long business summary in a gradient-edged card beside a dense metrics widget.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Table",
+        "Badge"
+      ],
+      "hash": "a818946987d9334c"
+    },
+    {
+      "id": "re7dwfa5",
+      "file": "Screenshot 2024-03-27 at 2.56.52 PM.png",
+      "title": "Management team card grid",
+      "description": "Management tab with five-column cards of executives and directors, each with role and a web search link.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "495d6d5b2962ab24"
+    },
+    {
+      "id": "ey5vrr39",
+      "file": "Screenshot 2024-03-27 at 2.57.05 PM.png",
+      "title": "Cash flow statement table",
+      "description": "Financials sub-tab listing cash flow line items by fiscal year with a download link.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "1f968446f6c50fb3"
+    },
+    {
+      "id": "jkmxv2dx",
+      "file": "Screenshot 2024-03-27 at 2.57.10 PM.png",
+      "title": "Balance sheet table by year",
+      "description": "Financials sub-tab with assets line items across four fiscal year columns on a dark background.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Table",
+        "Search Bar",
+        "Icon"
+      ],
+      "hash": "0bcb68be65fd6553"
+    },
+    {
+      "id": "ed0zv5vf",
+      "file": "Screenshot 2024-03-27 at 2.58.07 PM.png",
+      "title": "Transcript filtered to positive sentences",
+      "description": "Positive filter active with a remove filters bar and green highlighted lines separated by scroll markers.",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tile",
+        "Divider"
+      ],
+      "hash": "b56ca3844d1c107f"
+    },
+    {
+      "id": "x0ygbjak",
+      "file": "Screenshot 2024-03-27 at 2.58.09 PM.png",
+      "title": "Transcript filtered to negative sentences",
+      "description": "Negative filter active, showing red highlighted statements about headwinds from the earnings call.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Search Bar",
+        "Button",
+        "Accordion",
+        "Divider"
+      ],
+      "hash": "a7add30de6b580ea"
+    },
+    {
+      "id": "kcj1n4mj",
+      "file": "Screenshot 2024-03-27 at 2.58.11 PM.png",
+      "title": "Transcript filtered to sentences with numbers",
+      "description": "Numbers filter selected, listing revenue statements, some highlighted green, between scroll markers.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "4fc8979ccbcf317a"
+    },
+    {
+      "id": "an9bjjd5",
+      "file": "Screenshot 2024-03-27 at 2.58.14 PM.png",
+      "title": "Bulleted summary of an earnings call",
+      "description": "Summary filter selected with a long bulleted recap on white under the dark quarter header.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "a97e816abbf76028"
+    },
+    {
+      "id": "6zsjhtk5",
+      "file": "Screenshot 2024-03-27 at 2.58.47 PM.png",
+      "title": "Supply chain suppliers card grid",
+      "description": "Suppliers and customers toggle above a five-column grid of company names with ticker links.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "3896651f71280802"
+    },
+    {
+      "id": "kee8emzm",
+      "file": "Screenshot 2024-03-27 at 2.59.49 PM.png",
+      "title": "Correlation heatmap with single ticker chip",
+      "description": "Ticker input with one chip and Generate button beside a four-by-four matrix of index, stock and bond symbols.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "37fa31c3ec9944e5"
+    },
+    {
+      "id": "p5424hds",
+      "file": "Screenshot 2024-03-27 at 3.02.25 PM.png",
+      "title": "Correlation matrix for four tech stocks",
+      "description": "Four ticker chips and Generate button beside a labelled heatmap with color scale.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3c839a34e2f5290e"
+    },
+    {
+      "id": "zhvjvp5e",
+      "file": "Screenshot 2024-03-27 at 3.03.47 PM.png",
+      "title": "Advertising industry averages metric cards",
+      "description": "Industry dropdown above a four-column grid of valuation and cost of capital figures.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "6d2852ed7ee42834"
+    },
+    {
+      "id": "te1669f9",
+      "file": "Screenshot 2024-03-27 at 3.04.07 PM.png",
+      "title": "Semiconductor industry averages metric grid",
+      "description": "Industry averages explorer set to semiconductors, with firm count, margins, betas and multiples in a card grid.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "1f46c96fa9e3f6a8"
+    },
+    {
+      "id": "2zqekpfw",
+      "file": "Screenshot 2024-03-27 at 3.04.51 PM.png",
+      "title": "Macroeconomic indicator line charts",
+      "description": "Category tabs and filter dropdowns above a three-column grid of monthly blue line charts.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d4e826622ec689d2"
+    },
+    {
+      "id": "q5hwt4dz",
+      "file": "Screenshot 2024-03-27 at 3.05.24 PM.png",
+      "title": "Short interest screener table",
+      "description": "Formula notes, industry and sector dropdowns, and a table of companies with market cap and short ratios.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Icon"
+      ],
+      "hash": "77d3716ae9ab5d42"
+    },
+    {
+      "id": "z4e5b2th",
+      "file": "Screenshot 2024-03-27 at 3.05.43 PM.png",
+      "title": "Government stock trading disclosures table",
+      "description": "Beta page listing lawmakers' transactions with dates, ticker links, trade type, value range and party.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge"
+      ],
+      "hash": "26708c3ca38cbb1f"
+    }
+  ]
+}

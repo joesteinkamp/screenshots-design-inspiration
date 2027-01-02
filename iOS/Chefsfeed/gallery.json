@@ -1,0 +1,443 @@
+{
+  "name": "Chefsfeed",
+  "category": "Food & Dining",
+  "styles": [
+    "Bold Typography",
+    "Illustrated"
+  ],
+  "tags": [
+    "Onboarding",
+    "Permission Dialog",
+    "Location-based",
+    "Trending Feed",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "jkfdpx51",
+      "file": "20180613_122812000_iOS.png",
+      "title": "Welcome intro with skull and cutlery",
+      "description": "Bright yellow first onboarding page with a skull, knife and fork logo, welcome headline, short description and page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a4bb7b245f4fe26b"
+    },
+    {
+      "id": "yh06de7q",
+      "file": "20180613_122816000_iOS.png",
+      "title": "Location access priming with map drawing",
+      "description": "Yellow onboarding page with an illustrated food map, explanation of why location is needed and a black Got It button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5aeb86e10a5eef45"
+    },
+    {
+      "id": "cnx3046k",
+      "file": "20180613_122822000_iOS.png",
+      "title": "System location prompt over onboarding",
+      "description": "Native location permission alert with while using, always allow and don't allow options over the dimmed yellow page.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "441642c8c77d6c3d"
+    },
+    {
+      "id": "kgj6sr0p",
+      "file": "20180613_122836000_iOS.png",
+      "title": "Notification priming alert over feed",
+      "description": "Custom Never Miss Out alert offering Nah, I'm Good or Yes, Please over a dimmed trending article feed.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "52ae8102a99abc38"
+    },
+    {
+      "id": "6e1jygee",
+      "file": "20180613_122841000_iOS.png",
+      "title": "System notifications permission over feed",
+      "description": "Native alert asking to send notifications with Don't Allow and Allow, over the dimmed trending feed.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2050ddfc6ccf745e"
+    },
+    {
+      "id": "911c6tcf",
+      "file": "20180613_122844000_iOS.png",
+      "title": "Signup coach mark on profile tab",
+      "description": "Dimmed My Stuff screen with a white callout pointing down to the tab, inviting signup to save content.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5581769a369d111a"
+    },
+    {
+      "id": "h7q54bpe",
+      "file": "20180613_122854000_iOS.png",
+      "title": "Trending food article feed",
+      "description": "City header with Trending and hashtag tabs above large photo article cards with share and bookmark and a yellow tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "20e8980d43530bdc"
+    },
+    {
+      "id": "5bssmwqc",
+      "file": "20180613_123637000_iOS.png",
+      "title": "Coach mark explaining bookmark button",
+      "description": "Dimmed feed with a white tip box and line pointing to the highlighted bookmark icon, with Got It.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Tab"
+      ],
+      "hash": "5153b202881419b3"
+    },
+    {
+      "id": "yy0yveef",
+      "file": "20180613_123645000_iOS.png",
+      "title": "Hashtag topic tab article feed",
+      "description": "Feed on the social justice tab with illustration and portrait article cards, headlines, share and bookmark icons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "863c51363351cc6f"
+    },
+    {
+      "id": "mmacse5h",
+      "file": "20180613_123654000_iOS.png",
+      "title": "Trending feed after returning to first tab",
+      "description": "Trending tab selected with bartender guide and book cover articles, a second capture of the main feed at a later time.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "17b9664ea476db36"
+    },
+    {
+      "id": "mcp6g299",
+      "file": "20180613_123700000_iOS.png",
+      "title": "Article opening with loading illustration",
+      "description": "Article view with a Coming right up sushi-rolling illustration above the hero photo, title, subtitle and date.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "64b41d9dc2a0b99f"
+    },
+    {
+      "id": "g40wpewg",
+      "file": "20180613_125156000_iOS.png",
+      "title": "Restaurant hot spots map with cluster",
+      "description": "Map tab with yellow pins, a numbered cluster, current location dot, expand and locate buttons and Map, List, Experts tabs.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Top Navigation Bar",
+        "Tab",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "7ee47b0240066d1e"
+    },
+    {
+      "id": "pptea7a3",
+      "file": "20180613_125208000_iOS.png",
+      "title": "Map pin selected with restaurant card",
+      "description": "Zoomed map with a black selected pin, Redo Search button and a bottom card with photo, distance and address.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Search Bar",
+        "Top Navigation Bar",
+        "Button",
+        "Icon"
+      ],
+      "hash": "49e632d084b598dc"
+    },
+    {
+      "id": "sea5mq3m",
+      "file": "20180613_125214000_iOS.png",
+      "title": "Restaurant detail with map and hours",
+      "description": "Venue page with food photo, name and price level, map snippet, address and weekly opening hours marked closed.",
+      "tags": [
+        "Recipe Detail",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Map Pin"
+      ],
+      "hash": "076d70c710cf008a"
+    },
+    {
+      "id": "f5pay5tv",
+      "file": "20180613_125224000_iOS.png",
+      "title": "Restaurant contacts and dish photos",
+      "description": "Scrolled venue page with hours, phone, website, suggest an edit and a Dishes and Drinks section with a large soup photo.",
+      "tags": [
+        "Recipe Detail",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "8f278ab9a336527c"
+    },
+    {
+      "id": "1t4099cv",
+      "file": "20180613_125230000_iOS.png",
+      "title": "Dish detail with chef recommendation",
+      "description": "Large soup photo, dish name, recommendation count and a quoted review signed by a chef avatar and workplace.",
+      "tags": [
+        "Recipe Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "0d3c1f88651f868a"
+    },
+    {
+      "id": "bq9v5e2a",
+      "file": "20180613_125238000_iOS.png",
+      "title": "Rate the app prompt sheet",
+      "description": "White overlay asking to rate the app, with a large yellow rate button and Not Now.",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "db0343cf93a43dfe"
+    },
+    {
+      "id": "7rewt4nz",
+      "file": "20180613_125246000_iOS.png",
+      "title": "Hot spots list view with dishes",
+      "description": "List tab with restaurant rows showing price, neighbourhood, distance and a dish thumbnail under each.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Avatar",
+        "Photo"
+      ],
+      "hash": "ac504a6318a40903"
+    },
+    {
+      "id": "z6m9dhme",
+      "file": "20180613_125255000_iOS.png",
+      "title": "Local food experts avatar grid",
+      "description": "Experts tab with a two-column grid of circular portraits, each with name, role and venue.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "1c4153ec7bff0c87"
+    },
+    {
+      "id": "8me1r0xq",
+      "file": "20180613_125300000_iOS.png",
+      "title": "Chef expert profile with venues",
+      "description": "Profile with round portrait, role and city, About, Behind the Scenes and At My Venues tabs, bio, venue and accolades.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "7e94078a3c717c1f"
+    },
+    {
+      "id": "0wtfy243",
+      "file": "20180613_125312000_iOS.png",
+      "title": "Expert profile behind the scenes photos",
+      "description": "Expert profile on the Behind the Scenes tab with a large dish photo, caption with emoji and the author avatar.",
+      "tags": [
+        "Recipe Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "204b41227194a275"
+    },
+    {
+      "id": "t5xbz90m",
+      "file": "20180613_125318000_iOS.png",
+      "title": "Expert profile venue drinks tab",
+      "description": "Expert profile on At My Venues with a large beer bottle photo, item name, venue and share and bookmark.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "493e2333b9ab86bf"
+    },
+    {
+      "id": "fw9atd29",
+      "file": "20180613_125327000_iOS.png",
+      "title": "Coach mark introducing features section",
+      "description": "Dimmed Features tab with a white tip box about stories, videos and guides and an OK link.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card"
+      ],
+      "hash": "1453f9544bd69ee2"
+    },
+    {
+      "id": "bzfcz1fg",
+      "file": "20180613_125332000_iOS.png",
+      "title": "Watch tab with sponsored recipe videos",
+      "description": "Features feed on Watch with sponsored video cards, a recipe headline, teaser with linked venue and pairing promo.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "26fc217df24a9c79"
+    },
+    {
+      "id": "gd3640fm",
+      "file": "20180613_125341000_iOS.png",
+      "title": "Read tab article cards",
+      "description": "Features feed on the Read tab with large photo articles, headlines, summaries, share and bookmark.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "31ec1f1e230cc757"
+    },
+    {
+      "id": "chh4t1q9",
+      "file": "20180613_125345000_iOS.png",
+      "title": "Guide tab drink recommendations feed",
+      "description": "Features feed on Guide with wine and cocktail photo cards, headlines, short teasers and bookmark icons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "f8aeab6915151c8b"
+    },
+    {
+      "id": "m13kayn7",
+      "file": "20180613_125351000_iOS.png",
+      "title": "Signed-out My Stuff empty state",
+      "description": "Line illustration of a food board with Save and share your best picks, sign-in explanation and a black Go button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b4eb5eb2e47f9668"
+    },
+    {
+      "id": "349anhfr",
+      "file": "20180613_125354000_iOS.png",
+      "title": "Sign in with Facebook or email",
+      "description": "Sign in screen with a Facebook button, one email field and a disabled Next button above the tab bar.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b56f28ca460cfa9c"
+    },
+    {
+      "id": "zxryc84v",
+      "file": "20180613_125359000_iOS.png",
+      "title": "Settings list with version number",
+      "description": "Settings rows for notifications, becoming an expert, about, terms and feedback, with the app version below.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "d78d932ff55bbba6"
+    }
+  ]
+}

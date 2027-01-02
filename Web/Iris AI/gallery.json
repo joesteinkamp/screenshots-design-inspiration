@@ -1,0 +1,224 @@
+{
+  "name": "Iris AI",
+  "category": "Research & Search",
+  "styles": [
+    "Information-dense",
+    "Technical"
+  ],
+  "tags": [
+    "Dashboard",
+    "Academic",
+    "Research",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "x6pn3dyw",
+      "file": "Ability to bookmark documents.png",
+      "title": "Bookmarks list with one saved document",
+      "description": "Close crop of a research app with dark icon rail, Bookmarks heading, sort and search controls and a single document card.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Button",
+        "Search Bar",
+        "Text Field",
+        "Badge",
+        "Card"
+      ],
+      "hash": "e35c204b11df5523"
+    },
+    {
+      "id": "erh4j08c",
+      "file": "Adding content via Collection input.png",
+      "title": "Import data modal with file dropzone",
+      "description": "Dialog with tabs for document collection, cloud drive and open access, a dashed upload area listing file types and a disabled Next.",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Text Field",
+        "File Upload"
+      ],
+      "hash": "49a4874980abbb19"
+    },
+    {
+      "id": "2ev1jv8f",
+      "file": "RW.png",
+      "title": "Content grid shown in a laptop mockup",
+      "description": "Laptop frame displaying a My Content page of dated dataset cards, an add card tile and a purple tool rail on the right.",
+      "tags": [
+        "Home",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "bc73e59b892dd80d"
+    },
+    {
+      "id": "2arngw7t",
+      "file": "Untitled (1).png",
+      "title": "Word and concept filter panel",
+      "description": "Side drawer over dimmed results with toggles, keyword and concept fields, AND tags marked for inclusion and Reset and Apply.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "430f0d3a68cd63b3"
+    },
+    {
+      "id": "qsasnwkv",
+      "file": "Untitled (2).png",
+      "title": "Context filter panel with relevance slider",
+      "description": "Drawer section to select or create a context filter, with one active filter, a 0 to 100 slider and Delete and Apply.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "34fc33ec42570e36"
+    },
+    {
+      "id": "8j5bj9vn",
+      "file": "Untitled (3).png",
+      "title": "Projects grid with tool side rail",
+      "description": "Dated lavender project cards with checkboxes in a five-column grid, sort and search, Create Project button and right rail of research tools.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Table"
+      ],
+      "hash": "fcab11d82ed8ab69"
+    },
+    {
+      "id": "7aweqd4v",
+      "file": "Untitled.png",
+      "title": "Science chatbot panel beside paper list",
+      "description": "Right drawer with a question and answer thread about the dataset and a message field, next to results showing filter relevance scores.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Button"
+      ],
+      "hash": "ce31999f860801eb"
+    },
+    {
+      "id": "gmwdn1xr",
+      "file": "image (29).png",
+      "title": "Notification dropdown of finished analysis jobs",
+      "description": "Zoomed crop with a dark menu under the bell listing summary and analysis tasks with tool tags, timestamps and completion checks.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "7f533198fb41fcc9"
+    },
+    {
+      "id": "r0y0m717",
+      "file": "image-1.png",
+      "title": "Two context filters with relevance ranges",
+      "description": "Filter drawer with two toggled context filters, each with a dual-handle percentage range slider, Delete and Apply.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Progress Indicator"
+      ],
+      "hash": "9aecf9e229cf676d"
+    },
+    {
+      "id": "6vwrkbn6",
+      "file": "image.png",
+      "title": "Keyword and topic analysis filters",
+      "description": "Panel with toggles for word and topic analysis, one included keyword chip and a topic chip listing its top terms.",
+      "tags": [
+        "Filter & Sort",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "7a6aa853582d5689"
+    },
+    {
+      "id": "rq9w09j0",
+      "file": "pasted image 0 (1).png",
+      "title": "Search space criteria date range modal",
+      "description": "Dialog over the explore start screen with published date and repositories tabs, a year range slider and Apply.",
+      "tags": [
+        "Filter & Sort",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "07f2fa8e9433b3ec"
+    },
+    {
+      "id": "kf7x13sg",
+      "file": "pasted image 0 (2).png",
+      "title": "Editable concept map with term list",
+      "description": "Tree diagram branching from a root into expandable term nodes, with undo and redo, and a side list of the selected node's children.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "9293c7d03aa38c29"
+    },
+    {
+      "id": "nak465wd",
+      "file": "pasted image 0.png",
+      "title": "Data extraction layout dropdown in modal",
+      "description": "Generate Extraction dialog with the data layout select open, table data checked among three options, and a disabled Done button.",
+      "tags": [
+        "Select",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d1d71951179032c8"
+    },
+    {
+      "id": "gtshf8ha",
+      "file": "researcher-workspace-dataset-screenshot-cropped-1024x750.png",
+      "title": "Dataset information panel beside documents",
+      "description": "Detail pane with access type, creation date, artifact icons, name, sources and search criteria next to a truncated paper list.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "db7178fe9555f801"
+    }
+  ]
+}

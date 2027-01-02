@@ -1,0 +1,91 @@
+{
+  "name": "Amazon",
+  "category": "Shopping & Services",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Bold Promotional Cards",
+    "Filters",
+    "Product Grid",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "bqdcnk1k",
+      "file": "Screenshot_20260730-194003.png",
+      "title": "Shopping home with promo banner carousels",
+      "description": "Red-gradient store home with a search bar, colored category chips, premium TV promo tiles, personalized product cards and a bottom icon bar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "60235000ec369bb3"
+    },
+    {
+      "id": "6evyz2s0",
+      "file": "Screenshot_20260730-194010.png",
+      "title": "Account hub with orders and buy again",
+      "description": "You tab with shortcut pills for orders, account and lists, an empty recent orders note, deal cards and a reorder product grid.",
+      "tags": [
+        "Home",
+        "Product Detail",
+        "Cart & Bag",
+        "Button",
+        "Card",
+        "Thumbnail",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7611bfb92cdf1e0f"
+    },
+    {
+      "id": "y154h4zg",
+      "file": "Screenshot_20260730-194037.png",
+      "title": "Cart with subtotal and checkout button",
+      "description": "Shopping cart with tabs, a yellow proceed to checkout button, one selected item with quantity stepper, subscribe toggle and save for later.",
+      "tags": [
+        "Cart & Bag",
+        "Button",
+        "Checkbox",
+        "Rating Control",
+        "Progress Indicator",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "1ed88335514eef85"
+    },
+    {
+      "id": "bxp3chtt",
+      "file": "Screenshot_20260730-194046.png",
+      "title": "Store menu with category accordions",
+      "description": "Menu tab with shortcut pills, a row of square service icons and expandable category rows with thumbnails.",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Drawer"
+      ],
+      "hash": "05342e7dd9c05aad"
+    },
+    {
+      "id": "e2s0wrfb",
+      "file": "Screenshot_20260730-194103.png",
+      "title": "Shopping assistant intro with suggestions",
+      "description": "AI shopping chat opening screen asking to select a profile, with task cards, suggested question chips and an ask input.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0e405e63ed0ffc93"
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "name": "Facebook",
+  "category": "Social & Community",
+  "styles": [],
+  "tags": [
+    "Social Feed",
+    "Dashboard",
+    "Multi-column Layout",
+    "Activity Cards",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "h4g39rsy",
+      "file": "Screen Shot 2020-04-03 at 4.33.19 PM.png",
+      "title": "Search flyout with recent searches",
+      "description": "Panel dropping from the top left search field with one recent query and Edit link, over the Pages discovery grid.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8bb8c77e29c592da"
+    },
+    {
+      "id": "pctjp3fm",
+      "file": "Screen Shot 2020-04-03 at 4.34.34 PM.png",
+      "title": "Search typeahead suggestions list",
+      "description": "Typed query with a list of suggested completions and a final Search for row, over the Pages discovery grid.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Hero Image"
+      ],
+      "hash": "e36c5a24652e2732"
+    },
+    {
+      "id": "7vx5kjca",
+      "file": "Screen Shot 2020-04-03 at 4.41.40 PM.png",
+      "title": "Company page More menu on reviews tab",
+      "description": "Brand page with cover photo, Reviews tab with rating score, and the More tabs dropdown open.",
+      "tags": [
+        "Social Feed",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "899250c4d7141b87"
+    },
+    {
+      "id": "kd2dr3ge",
+      "file": "Screen Shot 2020-04-03 at 4.43.38 PM.png",
+      "title": "Company page overflow actions menu",
+      "description": "Brand page home with a popover listing follow, save, share, suggest edits, block and report.",
+      "tags": [
+        "User / Group Profile",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "b5c78db0fd23f434"
+    },
+    {
+      "id": "4tgpptbz",
+      "file": "Screen Shot 2020-04-03 at 4.50.53 PM.png",
+      "title": "Marketplace browse grid with hovered listing",
+      "description": "Left category rail, info banner and product cards with price, one showing message, save and share icons on hover.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4b221cfa064cc69a"
+    },
+    {
+      "id": "15b8sfn0",
+      "file": "dims.jpeg",
+      "title": "News feed with stories in three columns",
+      "description": "Redesigned home with shortcuts rail, story tiles, add a post field, photo post, groups suggestion and contacts.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4aa37c904eb68b7d"
+    },
+    {
+      "id": "rr7bvtqp",
+      "file": "facebook-switch-to-classic-design.png",
+      "title": "Account menu with dark mode toggle off",
+      "description": "Gaming video page in light theme with the profile dropdown showing preferences, help, dark mode switch and log out.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "b1edf43339ab426f"
+    },
+    {
+      "id": "x05a5tm5",
+      "file": "facebook.-dark-mode.png",
+      "title": "Account menu with dark mode toggle on",
+      "description": "The same gaming page and profile dropdown in dark theme, with the dark mode switch enabled.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "db1258fd12375682"
+    },
+    {
+      "id": "4qkkr603",
+      "file": "new-facebook-design-wide.png",
+      "title": "Page admin view with management sidebar",
+      "description": "Own page with cover art, left admin menu for inbox, insights and publishing tools, and a create post box.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "7e6ff72c0aa912cd"
+    },
+    {
+      "id": "pqky236h",
+      "file": "regular-facebook-design-new.png",
+      "title": "Feed with sponsored post and blurred contacts",
+      "description": "Home layout with shortcut rail, an ad card with image and Learn More, birthdays and pixelated contact list.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "f6117b21720c41d3"
+    },
+    {
+      "id": "h8y965bt",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_27_00.png",
+      "title": "Redesign welcome modal with feature list",
+      "description": "Onboarding dialog over a faded feed with three icon bullets about dark mode, speed and readability, and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f1bfdd2fee078b90"
+    },
+    {
+      "id": "3mx7gf3g",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_27_29.png",
+      "title": "Choose light or dark theme modal",
+      "description": "Dialog with two layout thumbnails for light and dark, light selected, and a Get Started button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Banner",
+        "Card",
+        "Icon"
+      ],
+      "hash": "691220c5d701d870"
+    },
+    {
+      "id": "01nz09t4",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_27_44.png",
+      "title": "Switch to classic view tooltip",
+      "description": "Faded home feed with a small callout under the account menu saying the previous design is still available.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "59b039d139f57329"
+    },
+    {
+      "id": "0tc27vk8",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_28_02.png",
+      "title": "Feed with fundraiser card on top",
+      "description": "Three-column feed opening with a dismissible donation card with progress bar, then the composer and a memory post.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "3474552d5547b867"
+    },
+    {
+      "id": "3a949e44",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_28_28.png",
+      "title": "Home feed with collapsed shortcut list",
+      "description": "Light three-column feed with a See More button under the shortcuts, memory post and sponsored sidebar.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4b336059247a17ad"
+    },
+    {
+      "id": "91n25x9w",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_28_41.png",
+      "title": "Home feed with expanded shortcuts",
+      "description": "Same feed with more left rail entries revealed, including friend lists, memories, games and weather.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "03efe2b094b96817"
+    },
+    {
+      "id": "btqcz2f6",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_28_52.png",
+      "title": "Left rail fully expanded with See Less",
+      "description": "Feed with the shortcut rail scrolled to its end showing app and tool links and a See Less button.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "1258edb7bda7af59"
+    },
+    {
+      "id": "cw31a1j7",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_29_39.png",
+      "title": "Home feed in dark mode",
+      "description": "Three-column feed on a dark theme with expanded shortcuts, composer, memory post and contacts.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "b8b0406f88fe3e1c"
+    },
+    {
+      "id": "bqbvrf1f",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_32_33.png",
+      "title": "Pages discovery with create page card",
+      "description": "Left Pages menu and a masonry of suggested pages with Like buttons, led by an illustrated add your business card.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "0f25fd555fa26e9a"
+    },
+    {
+      "id": "xssdn5v4",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_33_38.png",
+      "title": "Activity log with relocation tooltip",
+      "description": "Faded activity log list with an empty detail pane and a callout saying where privacy checkup now lives.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "fee0cd5b58d363aa"
+    },
+    {
+      "id": "mg8bgg97",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_35_36.png",
+      "title": "Search results with group and event cards",
+      "description": "Filter rail on the left and a centre column of groups with See All, a place card and event rows.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b9c7cafdc92dbbfd"
+    },
+    {
+      "id": "zm103xs4",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_36_20.png",
+      "title": "Place search results with map",
+      "description": "Places filter with location and open now toggles, numbered business cards with photos and a map on the right.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Map Pin",
+        "Divider"
+      ],
+      "hash": "6f04cdf45f103dbc"
+    },
+    {
+      "id": "yxz1gv34",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_37_11.png",
+      "title": "Page chat window open bottom right",
+      "description": "Company page timeline with an empty messenger popup and message composer docked over the posts.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "baa3cd9b26b793cc"
+    },
+    {
+      "id": "kamsm7k9",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_37_21.png",
+      "title": "Company page home with pinned post",
+      "description": "Scrolled brand page with tab bar, About card with map and stats on the left and composer and pinned post.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card"
+      ],
+      "hash": "e2045915821904dc"
+    },
+    {
+      "id": "hz0fttrs",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_37_50.png",
+      "title": "New message popup with recipient chip",
+      "description": "Company page with a small compose window addressed to one person, shown as a removable chip.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "8d665aa66d03e56a"
+    },
+    {
+      "id": "s8bazmkd",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_38_30.png",
+      "title": "Scrolled page with sticky mini header",
+      "description": "Compact header with call and like buttons over photo and video modules and a link post with comments.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "f58774923567bac4"
+    },
+    {
+      "id": "cqxr4dq3",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_38_57.png",
+      "title": "Page photos tab under cover image",
+      "description": "Brand page with large cover and avatar, Photos tab active and the start of an albums row.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Icon",
+        "Photo",
+        "Tab",
+        "Text Field"
+      ],
+      "hash": "d58d67d07613804f"
+    },
+    {
+      "id": "bb1pmg98",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_39_08.png",
+      "title": "Photo albums and all photos grid",
+      "description": "Photos tab scrolled to four album tiles with item counts above a grid of all photos.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5e9bd45910cc5324"
+    },
+    {
+      "id": "50b6ghae",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_40_05.png",
+      "title": "Page About tab with map and contacts",
+      "description": "Single centred card with a location map and icon rows for description, followers, website, phone and category.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Icon",
+        "Map Pin"
+      ],
+      "hash": "44b3696e7bb2582a"
+    },
+    {
+      "id": "ersn98w4",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_43_08.png",
+      "title": "Search within page modal",
+      "description": "Dialog with a search field and empty prompt about finding posts and photos, over a faded company page.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Search Bar",
+        "Text Field",
+        "Tile",
+        "Top Navigation Bar"
+      ],
+      "hash": "a4dc115d213d1fe3"
+    },
+    {
+      "id": "1w2tb71c",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_45_46.png",
+      "title": "In-page post search results",
+      "description": "Filter sidebar with toggles and date pickers beside a column of matching page posts with link previews.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "7f23dea80de7a12d"
+    },
+    {
+      "id": "vsg2n2yp",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_47_00.png",
+      "title": "Groups discovery with category tiles",
+      "description": "Groups rail, a carousel of suggested groups with Join buttons and a row of image category tiles.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "37f7bd2e27ea3530"
+    },
+    {
+      "id": "c32zg5m5",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_48_26.png",
+      "title": "Group categories browser with suggestions",
+      "description": "Left list of category names beside a three-column grid of suggested group cards with dismiss and Join.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "564a44a9ba097687"
+    },
+    {
+      "id": "hh10z75r",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_50_34.png",
+      "title": "Marketplace today's picks grid",
+      "description": "Marketplace home with category rail, notice banner and a five-column grid of priced listings, no hover.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "bbf506dd8e94aa43"
+    },
+    {
+      "id": "z30dsrep",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_53_48.png",
+      "title": "Company page home in dark mode",
+      "description": "Dark theme brand page with About card and map, post composer and pinned post.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Map Pin"
+      ],
+      "hash": "d90900b271d874ab"
+    },
+    {
+      "id": "dvrxhs2b",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_54_06.png",
+      "title": "Page About tab in dark mode",
+      "description": "Dark centred card with map and contact rows under the company header tabs.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Map Pin",
+        "Badge"
+      ],
+      "hash": "559f8daf6d434c3d"
+    },
+    {
+      "id": "mxdbdr9s",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_54_42.png",
+      "title": "In-page search results in dark mode",
+      "description": "Dark filter sidebar with toggles and a column of matching company posts.",
+      "tags": [
+        "Social Feed",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "3fd9dfa1d89d45dd"
+    },
+    {
+      "id": "44kp3pw8",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_56_28.png",
+      "title": "Health information hub in dark mode",
+      "description": "Blue illustrated header with Follow, latest update photo card and a column of health organisations.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "819a2f1c2b800ef2"
+    },
+    {
+      "id": "mwv6wd7z",
+      "file": "screenshot-www.facebook.com-2020.04.03-16_57_04.png",
+      "title": "Health guidance checklist in dark mode",
+      "description": "Scrolled information hub with icon bulleted advice on staying home and stress beside organisations to follow.",
+      "tags": [
+        "Social Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "3f416ce757fd5504"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "name": "OfferUp",
+  "category": "Shopping & Services",
+  "styles": [
+    "Colorful",
+    "Minimalist"
+  ],
+  "tags": [
+    "Card Layout",
+    "Map View"
+  ],
+  "screenshots": [
+    {
+      "id": "hzprz041",
+      "file": "20180511_233210000_iOS.png",
+      "title": "Set location with empty zip field",
+      "description": "Blurred map behind a question, a Get my location button, an empty zip code field and Save location.",
+      "tags": [
+        "Set",
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "58d24b3bc9c930c8"
+    },
+    {
+      "id": "bts65kky",
+      "file": "20180511_233213000_iOS.png",
+      "title": "Turn on location services modal",
+      "description": "App dialog with pin icon asking to enable location, with Not Now and Enable, over the dimmed location screen.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "5bed81417743b86d"
+    },
+    {
+      "id": "gh5awj78",
+      "file": "20180511_233216000_iOS.png",
+      "title": "Location system alert over set location",
+      "description": "System permission dialog for location access above the dimmed search location screen.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7344011333d90af3"
+    },
+    {
+      "id": "d2tsadfe",
+      "file": "20180511_233222000_iOS.png",
+      "title": "Set location with zip and city resolved",
+      "description": "The location screen with a zip code entered and the matching city shown above Save location.",
+      "tags": [
+        "Search",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9d1d62d3da948f69"
+    },
+    {
+      "id": "4cgsr9xm",
+      "file": "20180511_233227000_iOS.png",
+      "title": "Marketplace photo grid with sell tooltip",
+      "description": "Search bar, Meet local and Ship to me tabs, a masonry grid of listing photos and an orange tooltip over the camera tab.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "d8922bc78b740fca"
+    },
+    {
+      "id": "c55mh2ea",
+      "file": "20180511_233253000_iOS.png",
+      "title": "Welcome modal offering shop or sell",
+      "description": "Illustrated popup of houses and pins with a welcome message and two buttons, Shop and Sell, over the listing grid.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "79136bbe8b81a258"
+    },
+    {
+      "id": "8prgw57n",
+      "file": "20180511_233339000_iOS.png",
+      "title": "Listing detail with full photo and price tag",
+      "description": "Large product photo with a green price tag, title, location, seller rating and pinned Ask and Make offer buttons.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Icon"
+      ],
+      "hash": "ca6cf78fb2864b09"
+    },
+    {
+      "id": "mxj4wfr9",
+      "file": "20180511_233345000_iOS.png",
+      "title": "Scrolled listing with approximate location map",
+      "description": "Collapsed header with price, seller rating, category, save, report and share buttons and a circle-area map.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Rating Control"
+      ],
+      "hash": "2a46b3a172dded4a"
+    }
+  ]
+}

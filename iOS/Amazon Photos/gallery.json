@@ -1,0 +1,95 @@
+{
+  "name": "Amazon Photos",
+  "category": "Notes & Documents",
+  "styles": [],
+  "tags": [
+    "Tab Bar Navigation",
+    "Card Layout",
+    "Grid Layout",
+    "Empty State",
+    "Notification Badges",
+    "Sticky Header",
+    "Call to Action",
+    "Grid Gallery",
+    "Banner Notification",
+    "Hero Section"
+  ],
+  "screenshots": [
+    {
+      "id": "gpv5n9ts",
+      "file": "2021-03-11_07-35-52_000.png",
+      "title": "Photo library home with backup progress",
+      "description": "Photos tab with a backup status row, a memory promo carousel, a dated thumbnail grid and badged bottom tabs.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "d0ef3961b57ae7e0"
+    },
+    {
+      "id": "e26hyn3q",
+      "file": "2021-03-11_07-35-54_000.png",
+      "title": "Sharing tab with family vault and groups",
+      "description": "Sharing screen with a family row, Create a new Group and a handwritten-style arrow hint over placeholders.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "5608f7e4f16e0b54"
+    },
+    {
+      "id": "g3sa4gm1",
+      "file": "2021-03-11_07-35-56_000.png",
+      "title": "Albums tab empty state with smart tiles",
+      "description": "Favorites, People and Places tiles above a no-albums message and a Create album button.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "1e4532c9497e7fd5"
+    },
+    {
+      "id": "ep3p18pv",
+      "file": "2021-03-11_07-35-58_000.png",
+      "title": "Memories tab empty state",
+      "description": "Sparkle icon with a heading about reliving memories and text explaining auto-created videos.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c24beaaa1f0de1df"
+    },
+    {
+      "id": "fn4sgnff",
+      "file": "2021-03-11_07-36-02_000.png",
+      "title": "More menu with backup status",
+      "description": "List with upload progress, device and desktop app links, prints, family vault, settings, storage and help.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "d7908a22af40f6c6"
+    }
+  ]
+}

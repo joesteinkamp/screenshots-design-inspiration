@@ -1,0 +1,462 @@
+{
+  "name": "Gusto",
+  "category": "Business Operations",
+  "styles": [
+    "Clean",
+    "Minimalist",
+    "Playful",
+    "Illustrated"
+  ],
+  "tags": [
+    "Dashboard",
+    "HR/Payroll",
+    "Step-by-step Flow"
+  ],
+  "screenshots": [
+    {
+      "id": "mba1assa",
+      "file": "Screen Shot 2019-08-09 at 9.02.18 AM.png",
+      "title": "Payroll hours and earnings entry step",
+      "description": "Four-step payroll wizard with an employee table of hours, additional earnings and gross pay.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Table",
+        "Tab",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "f589ade00640a104"
+    },
+    {
+      "id": "ypyy4y97",
+      "file": "Screen Shot 2019-08-09 at 9.02.24 AM.png",
+      "title": "Payroll time off entry step",
+      "description": "Second payroll step with paid leave, sick and holiday hour inputs per employee and remaining balances.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "211bcb8285b73ddf"
+    },
+    {
+      "id": "5z3mnzb2",
+      "file": "Screen Shot 2019-08-09 at 9.02.29 AM.png",
+      "title": "Preparing payroll preview progress modal",
+      "description": "Dimmed time off step behind a centered dialog reporting the preview at full progress.",
+      "tags": [
+        "Dashboard",
+        "Banner",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "8dcff8ce2a76d4b3"
+    },
+    {
+      "id": "yarrgh42",
+      "file": "Screen Shot 2019-08-09 at 9.02.34 AM.png",
+      "title": "Payroll submitted confirmation with illustration",
+      "description": "Final payroll step with totals, pay date, action buttons, expandable details and a drawing of someone reclining under a palm.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "00f112e8e1d6a4b9"
+    },
+    {
+      "id": "1ss8509r",
+      "file": "Screen Shot 2019-08-09 at 9.02.47 AM.png",
+      "title": "Payroll review table before submitting",
+      "description": "Third step summarizing gross pay, taxes and benefits per employee with a total and submit button.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "5efa38b7ffd0903b"
+    },
+    {
+      "id": "t1a981bb",
+      "file": "desktop-benefits-select-plan-ce043dea34cb9c583b075e3957f1d3641e8475ed7fabffcc7b8c7921b1bb2376.jpg",
+      "title": "Health plan tier comparison with recommendation",
+      "description": "Benefits wizard with an advisor note and four tier cards of coverage figures, one marked recommended.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "ce043dea34cb9c58"
+    },
+    {
+      "id": "vx9sekbm",
+      "file": "org-chart-12446264709af4bd388b8f3dc79b825fe3dd0301ee238883a6d1f1785e394204.jpg",
+      "title": "Org chart with expanded employee card",
+      "description": "People page in org-chart view inside a tablet frame, with left sidebar, zoom and expand controls, and a hover card enlarging one person with a View profile link.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "12446264709af4bd"
+    },
+    {
+      "id": "kwrva3xy",
+      "file": "product-time-tools-ee-141aefc8b28c0eb1e5eef1d4dceef4b8468ec4075794fd955f2a639ab1f43558.jpg",
+      "title": "Employee time off history on web and mobile",
+      "description": "Employee profile on the Time off tab with request list and accrual tracker table, overlapped by a phone showing the same balance history as date and hours rows.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Table",
+        "Button",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "141aefc8b28c0eb1"
+    },
+    {
+      "id": "dkdthe56",
+      "file": "product-time-tools-paid-holiday-ae8443c356de0376952083b1e9105f46f9e78921158cc6a8ef4df2c27f4e453b.jpg",
+      "title": "Add custom holiday dialog over holiday schedule",
+      "description": "Paid holiday policy page listing company holidays, with an overlaid form for a custom holiday's name and date range and a Save button.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Date Picker"
+      ],
+      "hash": "ae8443c356de0376"
+    },
+    {
+      "id": "w4x0ns4q",
+      "file": "product-time-tools-payday-98fc19e8ff4e8556f654fa7a8b98cb339f1829482758294e020eb6da80b36b86.jpg",
+      "title": "Team hours approval with payday email",
+      "description": "Time tracking table of team hours with approval toggles and a Sync hours to payroll button, beside a phone showing a payday email with a paycheck breakdown bar.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "98fc19e8ff4e8556"
+    },
+    {
+      "id": "s0728kam",
+      "file": "product-time-tools-requests-71a0c8329e517c1432d61f7a509c243358ad3c92b381beab46a93804e862ffc8.png",
+      "title": "Payroll deadline reminder emails on mobile",
+      "description": "Two phones side by side showing emails: one asks an employee to edit hours, the other asks a manager to approve team hours, each with one large button.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card",
+        "Avatar"
+      ],
+      "hash": "71a0c8329e517c14"
+    },
+    {
+      "id": "p4p0aqak",
+      "file": "product-time-tools-tracked-hours-391c8e8da25d0e20690433b6c9b27f4a06804153ddded8eace982044f1296d17.jpg",
+      "title": "Timesheet entry with mobile clock-out",
+      "description": "My Hours pay-period timesheet with an inline start and end time editor requiring a note, beside a phone in clocked-in state with a Clock out button and today's hours.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Date Picker"
+      ],
+      "hash": "391c8e8da25d0e20"
+    },
+    {
+      "id": "wxp0p6n7",
+      "file": "product-time-tools-vacation-time-b8865c1903dfa595900e23ceed3f3f401609bc1de7f965924cd9e930c855c799.jpg",
+      "title": "Team timesheets beside approved hours on mobile",
+      "description": "Manager's time tracking table with per-person approval toggles, next to a phone where an employee sees a confirmation that hours are approved and a daily breakdown.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b8865c1903dfa595"
+    },
+    {
+      "id": "4crzsvhr",
+      "file": "run-payroll-happy-and-payday-email-8bd6e5943b0a96710c645ca0dee64550949995f71943ee118498124e38db3407.png",
+      "title": "Run payroll hours review step",
+      "description": "First step of a four-step payroll wizard with a table of hours and extra earnings per employee, in a tablet frame, overlapped by a phone showing a payday email.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "8bd6e5943b0a9671"
+    },
+    {
+      "id": "6ew3qnrf",
+      "file": "screencapture-manage-gusto-2019-11-03-11_25_38.png",
+      "title": "Employee dashboard with last payday summary",
+      "description": "Home page with a left sidebar, a headline announcing the last pay date with paystub button and illustration, an Upcoming column, and three suggested action cards.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "d4548797b5a02244"
+    },
+    {
+      "id": "dyv6ck38",
+      "file": "screencapture-manage-gusto-benefits-2019-11-03-11_30_23.png",
+      "title": "Benefits overview with enrolled plan cards",
+      "description": "Benefits page with medical and dental cards under Health & Life and a 401(k) balance card below, each tagged as managed and linking to details.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Button",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "2c2f9f0a13caa814"
+    },
+    {
+      "id": "8tkckqt7",
+      "file": "screencapture-manage-gusto-details-2019-11-03-11_37_40.png",
+      "title": "Personal details profile with edit links",
+      "description": "Employee profile page with avatar and label-value sections for basics, home address and emergency contact, each editable, under a left sidebar.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "60dc7d3ee3feb6bc"
+    },
+    {
+      "id": "wwgqb810",
+      "file": "screencapture-manage-gusto-documents-2019-11-03-11_38_14.png",
+      "title": "Employee documents table with filing status",
+      "description": "Documents page listing tax and benefits forms in a table of linked name, description and signed or filed status.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d1a708a59aec6b29"
+    },
+    {
+      "id": "vnyvf2ay",
+      "file": "screencapture-manage-gusto-giving-2019-11-03-11_32_53.png",
+      "title": "Charitable giving introduction with illustration",
+      "description": "Giving page pitching paycheck donations with headline, three bullets and a Choose a charity button, next to an illustration of two people.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "eb07bb0ec7f89523"
+    },
+    {
+      "id": "tqz79z76",
+      "file": "screencapture-manage-gusto-help-2019-11-03-11_38_23.png",
+      "title": "Help page with frequently asked questions",
+      "description": "Help page with a short intro about the support team, a bulleted list of question links, and links to the help center and contact.",
+      "tags": [
+        "Help & Support",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Card",
+        "Table"
+      ],
+      "hash": "54c985a6fe671b84"
+    },
+    {
+      "id": "bvhccked",
+      "file": "screencapture-manage-gusto-help-2019-11-03-11_38_36.png",
+      "title": "Help page with account menu open",
+      "description": "FAQ help page with the header account dropdown expanded, offering Account preferences and Sign out.",
+      "tags": [
+        "Help & Support",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Card",
+        "Table"
+      ],
+      "hash": "06d6d30a4270672b"
+    },
+    {
+      "id": "pd9x324y",
+      "file": "screencapture-manage-gusto-paystubs-2019-11-03-11_29_55.png",
+      "title": "Paystubs list with year-to-date sidebar",
+      "description": "Table of paystubs by pay date and check amount with view and download actions, beside a panel of year-to-date totals and a fun fact.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "fff8232c91977253"
+    },
+    {
+      "id": "g2gttksw",
+      "file": "screencapture-manage-gusto-referrals-2019-11-03-11_38_02.png",
+      "title": "Referral page with link and email invites",
+      "description": "Refer and earn page with a copyable referral link, social share buttons, an email invitation field, fine print and a gift illustration.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "92047db2a364fca6"
+    },
+    {
+      "id": "2697hda5",
+      "file": "screencapture-manage-gusto-referrals-2019-11-03-11_39_13.png",
+      "title": "Payday and events calendar side panel",
+      "description": "Month calendar in a slide-over panel above a dimmed page, marking paydays, birthdays, anniversaries and start dates, with a legend below.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Tile",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "845fb1870105ae61"
+    },
+    {
+      "id": "bc628811",
+      "file": "screencapture-manage-gusto-two-factor-setup-done-employee-dashboard-2019-11-03-11_26_58.png",
+      "title": "Two-step verification enabled confirmation",
+      "description": "Success state of security setup with a padlock illustration, a short confirmation message and a Back to Dashboard button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "acc14af896086d2c"
+    },
+    {
+      "id": "ep662t84",
+      "file": "screencapture-manage-gusto-two-factor-setup-select-type-employee-dashboard-2019-11-03-11_25_55.png",
+      "title": "Two-step verification method selection",
+      "description": "Security setup step with two radio options, text message or authentication app, and Continue and Back buttons.",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7517d7f75927d401"
+    },
+    {
+      "id": "00pk5a3k",
+      "file": "screencapture-manage-gusto-two-factor-setup-totp-confirm-device-employee-dashboard-2019-11-03-11_26_07.png",
+      "title": "Authenticator app setup with QR code",
+      "description": "Two-step verification step with numbered instructions, a QR code on the right, a six-digit code field and Confirm and Back buttons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Checkbox",
+        "Link",
+        "Banner"
+      ],
+      "hash": "59da780f8ccb72df"
+    },
+    {
+      "id": "152vv4qr",
+      "file": "send-welcome-email-51aac1d52e3878d5cd67b7f68f721c18cd8eb817a2f239c10ffd373d37695356.jpg",
+      "title": "New hire welcome document checklist on mobile",
+      "description": "Phone screen for sending a new employee documents, with checkboxes for optional handbook and guide, a compliance form list and a send button.",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "51aac1d52e3878d5"
+    },
+    {
+      "id": "mp9d4y15",
+      "file": "welcome-to-the-team-email-a1fc526012542cf51c316086baea0d1065ef6f530835d2835a2b35afcd74a438.jpg",
+      "title": "Account invitation welcome email on mobile",
+      "description": "Email in a phone frame welcoming a new employee, with a waving hand illustration, short setup explanation and a Log in button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "a1fc526012542cf5"
+    }
+  ]
+}

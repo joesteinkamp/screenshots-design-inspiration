@@ -1,0 +1,410 @@
+{
+  "name": "Lemonade",
+  "category": "Personal Finance",
+  "styles": [
+    "Minimalist",
+    "Clean",
+    "Pastel Palette"
+  ],
+  "tags": [
+    "Fintech",
+    "Insurance",
+    "Conversational UI",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "xsdhzd0k",
+      "file": "screenshot-www.lemonade.com-2020.01 (1).png",
+      "title": "Chat-style quote intro with name filled",
+      "description": "Conversational insurance start with an avatar, a large greeting, filled first and last name and an active pink button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "2dc36076b755a344"
+    },
+    {
+      "id": "4j9extwn",
+      "file": "screenshot-www.lemonade.com-2020.01 (1-1).png",
+      "title": "Conversational quote intro with empty names",
+      "description": "Avatar and greeting above blank first and last name fields and a greyed start button.",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2ddfc69fe1e4177c"
+    },
+    {
+      "id": "za0cj8wr",
+      "file": "screenshot-www.lemonade.com-2020.01 (10).png",
+      "title": "Primary residence question, nothing selected",
+      "description": "One-question screen with yes and no radio rows, back chevron and disabled Next.",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b26eb4d336a96511"
+    },
+    {
+      "id": "atm22b7x",
+      "file": "screenshot-www.lemonade.com-2020.01 (11).png",
+      "title": "Primary residence question, yes selected",
+      "description": "The yes row is shaded with a pink radio and the Next button is active.",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1c5f09ea6f61c71e"
+    },
+    {
+      "id": "sv4hs9y4",
+      "file": "screenshot-www.lemonade.com-2020.01 (12).png",
+      "title": "Home size question with empty input",
+      "description": "Single centered square footage field with a focused pink outline and disabled Next.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0c54c82b1b64af06"
+    },
+    {
+      "id": "jba4djx4",
+      "file": "screenshot-www.lemonade.com-2020.01 (13).png",
+      "title": "Home size question filled in",
+      "description": "Square footage value entered and the pink Next button enabled.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "763b4dc9ac92c4ab"
+    },
+    {
+      "id": "76hq3m2g",
+      "file": "screenshot-www.lemonade.com-2020.01 (14).png",
+      "title": "Safety features icon checkboxes, unchecked",
+      "description": "Three tiles for fire alarm, burglar alarm and doorman with line icons and empty checkboxes; Next is already active.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "57016c864d64677d"
+    },
+    {
+      "id": "0wsg6k0b",
+      "file": "screenshot-www.lemonade.com-2020.01 (15).png",
+      "title": "Safety features with two tiles selected",
+      "description": "Fire alarm and doorman tiles checked, their icons filled pink and backgrounds shaded.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6554868d8942d5bd"
+    },
+    {
+      "id": "5rfgzfk4",
+      "file": "screenshot-www.lemonade.com-2020.01 (16).png",
+      "title": "Dog ownership yes or no question",
+      "description": "Centered question with two unselected radio rows and a greyed Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "fddb9306dba3e72e"
+    },
+    {
+      "id": "abszyxmh",
+      "file": "screenshot-www.lemonade.com-2020.01 (17).png",
+      "title": "Dog ownership answered no",
+      "description": "The no option is selected in pink and Next is enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fbf0c82de9d9daeb"
+    },
+    {
+      "id": "jjvv5tbn",
+      "file": "screenshot-www.lemonade.com-2020.01 (18).png",
+      "title": "Mortgage plans question unanswered",
+      "description": "Two-line question about a loan on the property with empty yes and no rows and disabled Next.",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6e35eba31b709580"
+    },
+    {
+      "id": "kam7j2a6",
+      "file": "screenshot-www.lemonade.com-2020.01 (19).png",
+      "title": "Mortgage plans question answered yes",
+      "description": "Yes is selected for the loan question and the Next button turns pink.",
+      "tags": [
+        "Action Option",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "15c54ccf0efad834"
+    },
+    {
+      "id": "fngtz59e",
+      "file": "screenshot-www.lemonade.com-2020.01 (2).png",
+      "title": "Home address step, empty fields",
+      "description": "Greeting by first name with a focused street address input, unit field and disabled Next.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "69fc4f6fb161440d"
+    },
+    {
+      "id": "s18yar4y",
+      "file": "screenshot-www.lemonade.com-2020.01 (20).png",
+      "title": "Past claims question with warning note",
+      "description": "Three unselected radio options for claim history under a notice that inaccurate answers may void the policy.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "53e2caaec645ea65"
+    },
+    {
+      "id": "yn8eg1xr",
+      "file": "screenshot-www.lemonade.com-2020.01 (21).png",
+      "title": "Past claims question answered with no claims",
+      "description": "The first option, meaning no claims, is chosen and Next is active below the warning text.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "bdf63f52bacce8de"
+    },
+    {
+      "id": "141ttvna",
+      "file": "screenshot-www.lemonade.com-2020.01 (22).png",
+      "title": "Quote contact and birth date form",
+      "description": "Empty email field, segmented month, day and year inputs, terms checkbox and disabled Next.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "cf280dba7255b353"
+    },
+    {
+      "id": "68x1gv2d",
+      "file": "screenshot-www.lemonade.com-2020.01 (23).png",
+      "title": "Completed quote details with terms accepted",
+      "description": "Email and date of birth filled, terms box checked in pink and Next enabled.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "cdeeb95251ac8898"
+    },
+    {
+      "id": "wdt5eyxs",
+      "file": "screenshot-www.lemonade.com-2020.01 (24).png",
+      "title": "Quote calculation loading with progress bar",
+      "description": "Waiting screen showing a database connection status, a partial pink bar and a star rating row.",
+      "tags": [
+        "Loading",
+        "Progress Indicator",
+        "Text Field",
+        "Rating Control"
+      ],
+      "hash": "5cf900edf323063b"
+    },
+    {
+      "id": "spqya4rd",
+      "file": "screenshot-www.lemonade.com-2020.01 (25).png",
+      "title": "Insurance quote with monthly price badge",
+      "description": "Quote page with city skyline illustration, a round price badge, start date select, discount and payment buttons.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "ceafc833cafb6adc"
+    },
+    {
+      "id": "ywactjfw",
+      "file": "screenshot-www.lemonade.com-2020.01 (26).png",
+      "title": "Full-length insurance quote page",
+      "description": "Very tall zoomed-out quote with price, coverage amount cards, extra coverage icons, policy toggles and coverage explanations.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "3d7aa193ea922f24"
+    },
+    {
+      "id": "v0nh3yht",
+      "file": "screenshot-www.lemonade.com-2020.01 (27).png",
+      "title": "Policy add-on toggles with prices",
+      "description": "List of optional coverage cards with icons, price or free label and switches, one turned on, and a sticky payment button.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "fbb159746ea1417d"
+    },
+    {
+      "id": "ake7vb4y",
+      "file": "screenshot-www.lemonade.com-2020.01 (2b).png",
+      "title": "Address autocomplete dropdown suggestions",
+      "description": "Partly typed street number with a list of matching addresses, the first highlighted, and a unit field.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "6bbfa0b9240acbee"
+    },
+    {
+      "id": "8b8r91d9",
+      "file": "screenshot-www.lemonade.com-2020.01 (3).png",
+      "title": "Confirmed address with map preview",
+      "description": "Chosen address pinned on a small map above the address and unit inputs, Next enabled.",
+      "tags": [
+        "Signup",
+        "Map Pin",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3c05ca8ad4a076d2"
+    },
+    {
+      "id": "3ef14fj4",
+      "file": "screenshot-www.lemonade.com-2020.01 (4).png",
+      "title": "Rent or own icon cards, unselected",
+      "description": "Two large choice tiles with backpack and briefcase icons and empty radios, Next disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "34b3001c0be1a2d8"
+    },
+    {
+      "id": "tkrnh9z7",
+      "file": "screenshot-www.lemonade.com-2020.01 (5).png",
+      "title": "Rent or own with own selected",
+      "description": "The own tile is shaded, its icon tinted pink and radio filled, with Next active.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Radio Button",
+        "Text Field"
+      ],
+      "hash": "aa4ec29da3f9862c"
+    },
+    {
+      "id": "w1m81qc4",
+      "file": "screenshot-www.lemonade.com-2020.01 (6).png",
+      "title": "Reason for shopping question unanswered",
+      "description": "Three radio rows asking about a new home versus switching insurers, Next disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c46acfa6d8a9cfbd"
+    },
+    {
+      "id": "z64w12np",
+      "file": "screenshot-www.lemonade.com-2020.01 (7).png",
+      "title": "Closing on new home option selected",
+      "description": "The first reason is selected with a pink radio and Next is enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8b53590f24b31c17"
+    },
+    {
+      "id": "3eaz84gd",
+      "file": "screenshot-www.lemonade.com-2020.01 (8).png",
+      "title": "Property type question with three choices",
+      "description": "Condo, co-op and house radio rows, none selected, with greyed Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "d7695203cfc0da6a"
+    },
+    {
+      "id": "vh2t27vz",
+      "file": "screenshot-www.lemonade.com-2020.01 (9).png",
+      "title": "Property type answered as condo",
+      "description": "Condo row highlighted with a pink radio and an active Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "230cd7e2465b107e"
+    }
+  ]
+}

@@ -302,7 +302,8 @@ section {
         }
 
         &.active {
-            background: var(--primary-color);
+            /* --primary-color is just under 4.5:1 with white at this size. */
+            background: var(--primary-hover);
             color: white;
             border-color: var(--primary-color);
         }
@@ -336,10 +337,43 @@ section {
     position: relative;
     grid-column: span 4;
 
-    &:hover .image-tags {
+    /* Keyboard focus only: closing the lightbox with a mouse or a finger puts
+       focus back here, and that shouldn't leave the caption over the shot. */
+    &:has(:focus-visible) .shot-info {
         opacity: 1;
         transform: translateY(0);
+        pointer-events: auto;
     }
+
+    /* Only where hovering is real. A tap also triggers :hover, which made the
+       still-invisible link clickable under the finger, so the tap followed it
+       instead of opening the lightbox (which is where touch reads the caption). */
+    @media (hover: hover) {
+        &:hover .shot-info {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+    }
+}
+
+/* A permanent link (#<id>) lands on its example, which is marked and clears the
+   sticky header. */
+.grid > .media-wrapper,
+.shot-link {
+    scroll-margin-top: 96px;
+}
+
+.grid > .media-wrapper:target {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+/* The linked example shows even when a filter chip would hide it: the chips put
+   .hidden on the wrapper and on the media inside, or mark the grid only-*. */
+.grid .media-wrapper:target,
+.grid .media-wrapper:target > .media {
+    display: block !important;
 }
 
 .media-wrapper .media {
@@ -377,20 +411,139 @@ section {
     display: none;
 }
 
-.image-tags {
+/* Caption overlay. Near-solid so the text keeps AA contrast over a white
+   screenshot; capped to the tile, with the title first so it survives. */
+.shot-info {
     position: absolute;
     bottom: 0;
     left: 0;
     right: 0;
+    max-height: 100%;
+    overflow: hidden;
     padding: var(--spacing-sm);
-    background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    /* Invisible must not mean clickable: a tap there opens the lightbox. */
+    pointer-events: none;
+
+    > * {
+        flex-shrink: 0;
+    }
+}
+
+.shot-link,
+.shot-title {
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.3;
+}
+
+.shot-link {
+    text-decoration: underline;
+
+    &:hover {
+        color: var(--text-primary);
+        text-decoration-thickness: 2px;
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--text-primary);
+        outline-offset: 2px;
+    }
+}
+
+.shot-description {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 0.75rem;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 6;
+    overflow: hidden;
+}
+
+/* Phone tiles are narrow but very tall, so a full 280-character description
+   needs more lines and has room for them. .tablet/.foldable are wide again. */
+.media-wrapper.ios .shot-description,
+.media-wrapper.android .shot-description {
+    -webkit-line-clamp: 12;
+}
+
+.media-wrapper.tablet .shot-description,
+.media-wrapper.foldable .shot-description {
+    -webkit-line-clamp: 6;
+}
+
+.image-tags {
     display: flex;
     flex-wrap: wrap;
     gap: 4px;
-    opacity: 0;
-    transform: translateY(4px);
-    transition: all 0.2s ease;
-    border-radius: 0 0 var(--radius-md) var(--radius-md);
+}
+
+/* Video controls live at the bottom (reduced motion), so the caption moves up. */
+.media-wrapper video[controls] ~ .shot-info {
+    top: 0;
+    bottom: auto;
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* PRODUCT FACETS (Category / Style / Tags) */
+.facets {
+    margin: 0 0 var(--spacing-xl);
+
+    > div {
+        display: flex;
+        gap: var(--spacing-md);
+        align-items: baseline;
+        margin-bottom: var(--spacing-sm);
+    }
+
+    dt {
+        flex: 0 0 5em;
+        font-size: 0.8rem;
+        font-weight: var(--font-weight-semibold);
+    }
+
+    dd {
+        margin: 0;
+        min-width: 0;
+    }
+
+    .tags {
+        margin: 0;
+    }
+}
+
+/* TAG INDEX (/tags/) */
+.tag-index {
+    h2[id],
+    h3[id],
+    .anchor-alias {
+        scroll-margin-top: 96px;
+    }
+
+    h3 small {
+        font-size: 0.8rem;
+        font-weight: var(--font-weight-regular);
+        color: var(--text-secondary);
+    }
 }
 
 .image-tag {
@@ -467,7 +620,8 @@ section {
     justify-content: center;
 }
 
-.gg-element:hover .gg-overlay {
+.gg-element:hover .gg-overlay,
+.gg-element:has(:focus-visible) .gg-overlay {
     opacity: 1;
     transform: translateY(0);
 }
@@ -505,6 +659,24 @@ section {
     /* Foldable inner displays are near-square — one row, like tablets. */
     .foldable {
         grid-row: span 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .grid > .media-wrapper,
+    .gg-element,
+    .gg-overlay,
+    .shot-info,
+    .filters li,
+    #gg-screen .gg-btn {
+        transition: none !important;
+    }
+
+    .grid > .media-wrapper:hover,
+    .gg-element:hover,
+    .gg-overlay,
+    .shot-info {
+        transform: none !important;
     }
 }
 
@@ -550,6 +722,14 @@ footer {
     }
 
     .grid { gap: var(--spacing-md); }
+
+    .grid > .media-wrapper,
+    .shot-link,
+    .tag-index h2[id],
+    .tag-index h3[id],
+    .tag-index .anchor-alias {
+        scroll-margin-top: 150px;
+    }
     
     .channel-item { grid-column: span 12; }
     

@@ -1,0 +1,63 @@
+{
+  "name": "Wolfram Alpha",
+  "category": "Research & Search",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Computational Intelligence",
+    "Search",
+    "Data",
+    "Educational"
+  ],
+  "screenshots": [
+    {
+      "id": "nkk381tb",
+      "file": "screenshot-www.wolframalpha.com-2020.04.01-13_46_10.png",
+      "title": "Computational search home with topic categories",
+      "description": "Centred logo and wide query input with keyboard and upload links, above four color-coded columns of topic tiles for math, science, society and daily life.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Icon"
+      ],
+      "hash": "fef48265b885e61c"
+    },
+    {
+      "id": "4c857857",
+      "file": "screenshot-www.wolframalpha.com-2020.04.01-13_46_40.png",
+      "title": "Stock query results with price charts",
+      "description": "Long full-page answer for a company ticker with stacked data pods: price figures, history chart, return distributions, projections and side ads.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "599f7e2dd563aa8f"
+    },
+    {
+      "id": "w31jtjd4",
+      "file": "screenshot-www.wolframalpha.com-2020.04.01-13_47_01.png",
+      "title": "Company query results with officers and map",
+      "description": "Long full-page answer for a company name with pods for company facts, financials, price history, officers, board members and a location map.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Icon",
+        "Map Pin"
+      ],
+      "hash": "ae5d00b3b2b63437"
+    }
+  ]
+}

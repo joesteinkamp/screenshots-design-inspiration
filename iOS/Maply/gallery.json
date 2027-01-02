@@ -1,0 +1,304 @@
+{
+  "name": "Maply",
+  "category": "Social & Community",
+  "styles": [
+    "Colorful",
+    "Minimalist",
+    "Flat Design"
+  ],
+  "tags": [
+    "Map View"
+  ],
+  "screenshots": [
+    {
+      "id": "83thspee",
+      "file": "20180613_125418000_iOS.png",
+      "title": "Teal welcome with social and email sign-in",
+      "description": "Wordmark and tagline on solid teal, a Facebook login button, email sign-up and sign-in links, skip and terms.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "74f69b2a8cd7f73f"
+    },
+    {
+      "id": "16bxq6xa",
+      "file": "20180613_125422000_iOS.png",
+      "title": "Create profile form with add photo",
+      "description": "Teal sign-up screen with avatar placeholder, underlined username, password and email fields and a Finish button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "2076783d821196d2"
+    },
+    {
+      "id": "trs546qv",
+      "file": "20180613_125434000_iOS.png",
+      "title": "Teal email login with forgot button",
+      "description": "Wordmark above email and password fields with outlined Log In and Forgot buttons and a Cancel link.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "6c87e668a7cd6a21"
+    },
+    {
+      "id": "0xrrakv9",
+      "file": "20180613_125441000_iOS.png",
+      "title": "Map coach mark about finding events",
+      "description": "Dark tutorial card over a world map explaining that each dot is an event, with a mini map image and Got it.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Card",
+        "Icon"
+      ],
+      "hash": "a811d43fdc4f1240"
+    },
+    {
+      "id": "31qf53fj",
+      "file": "20180613_125447000_iOS.png",
+      "title": "Map coach mark about emoji chat",
+      "description": "Dark tutorial card with a smiling emoji explaining messaging people at a place, over the world map.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "a573dc8b4b4f1279"
+    },
+    {
+      "id": "xb0hxd3e",
+      "file": "20180613_125455000_iOS.png",
+      "title": "Location permission alert over map",
+      "description": "System dialog requesting location while using the app above a dimmed map with floating controls.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "01cd9b97c5bafbff"
+    },
+    {
+      "id": "h067gfej",
+      "file": "20180613_125500000_iOS.png",
+      "title": "Neighbourhood map with floating controls",
+      "description": "Full-screen street map with current location, one event pin, Map and List toggle and circular profile, filter and add buttons.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Top Navigation Bar"
+      ],
+      "hash": "fb5f38873846a3fe"
+    },
+    {
+      "id": "9bemdkmj",
+      "file": "20180613_125515000_iOS.png",
+      "title": "Join maps coach mark over list",
+      "description": "Dark tutorial card explaining custom maps for events and tours, covering a list of joinable maps.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7ed8062c721abafe"
+    },
+    {
+      "id": "xhj7pfpt",
+      "file": "20180613_125522000_iOS.png",
+      "title": "Join custom maps list with search",
+      "description": "Search field above rows of community maps with round icons and short descriptions, the current one labelled.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "9399af7acc641792"
+    },
+    {
+      "id": "f0bcfqpq",
+      "file": "20180613_125537000_iOS.png",
+      "title": "City map crowded with event pins",
+      "description": "City-wide map covered in colour-coded category pins, numbered clusters and emoji, with floating action buttons.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Icon",
+        "Badge",
+        "Button",
+        "Search Bar",
+        "Floating Action Button"
+      ],
+      "hash": "1cd0015b64df4d26"
+    },
+    {
+      "id": "ys8za42b",
+      "file": "20180613_130435000_iOS.png",
+      "title": "City event map with event detail sheet",
+      "description": "Full-screen city map crowded with category pins and cluster counts, Map/List toggle on top, and a bottom sheet previewing a selected concert with host avatar and share button.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "ecd6a2f156b7583d"
+    },
+    {
+      "id": "jh4wxwdg",
+      "file": "20180613_130443000_iOS.png",
+      "title": "Expanded event sheet with long description",
+      "description": "Event detail sheet pulled up over most of the map, showing verified host avatar, share button, event title and a long block of description text.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Avatar",
+        "Button"
+      ],
+      "hash": "6ddf8e2f01301440"
+    },
+    {
+      "id": "w0mz0802",
+      "file": "20180613_130451000_iOS.png",
+      "title": "Map user popover with chat and wave",
+      "description": "Popover card over the event map for an anonymous user, showing last-active time and two large buttons for messaging and waving, with filter and add buttons below.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "786900b2d35e673f"
+    },
+    {
+      "id": "tknf4zev",
+      "file": "20180613_130457000_iOS.png",
+      "title": "Sign-in required alert over map",
+      "description": "System alert saying you must be signed in, with Okay and Sign in choices, over a dimmed map and user popover card.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "ef91298fb8e2be9a"
+    },
+    {
+      "id": "3a33ngzr",
+      "file": "20180613_130520000_iOS.png",
+      "title": "Event map with drag benefit preview",
+      "description": "Map with clustered music, donation and party pins above a collapsed bottom sheet previewing a benefit event with host avatar and share button.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "0644cc07f624ed98"
+    },
+    {
+      "id": "0g8cdgcd",
+      "file": "20180613_130527000_iOS.png",
+      "title": "Event sheet footer with check-in buttons",
+      "description": "Bottom of a scrolled event sheet with lineup text, date and time, interested and Check in buttons, directions and flag icons, and a comment field.",
+      "tags": [
+        "Event Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b8d0eaaa454931ab"
+    },
+    {
+      "id": "681r81hc",
+      "file": "20180613_130535000_iOS.png",
+      "title": "Add-content action menu over dimmed map",
+      "description": "Expanded floating action button on the map offering to snap a photo, ask a question about the area or add an event, each with an icon.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "8da89352d9615c2c"
+    },
+    {
+      "id": "zgn71gr1",
+      "file": "20180613_130552000_iOS.png",
+      "title": "Map category filter sheet, default",
+      "description": "Bottom sheet for filtering the map, with a Map Chat switch on and unchecked radio rows for Food, Happy Hour and Music with colored icons.",
+      "tags": [
+        "Map",
+        "Checkbox",
+        "Segmented Control",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "225ba75bfa13ef28"
+    },
+    {
+      "id": "f13vjc8a",
+      "file": "20180613_130600000_iOS.png",
+      "title": "Map category filter with food checked",
+      "description": "Same category filter sheet with Food checked, which reveals a Filter Map button in the sheet header.",
+      "tags": [
+        "Map",
+        "Checkbox",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "8c656b02b2097581"
+    },
+    {
+      "id": "5vwc1bqs",
+      "file": "20180613_130604000_iOS.png",
+      "title": "Signed-out side menu drawer over map",
+      "description": "Left drawer with a Sign in header, links for messages, leaderboard, profile, notifications and settings, and a Sign in button at the bottom.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "7b3df70176baabff"
+    }
+  ]
+}

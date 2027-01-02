@@ -1,0 +1,31 @@
+{
+  "name": "Frontline",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode",
+    "Purple Accents",
+    "Text-led",
+    "Minimalist"
+  ],
+  "tags": [
+    "Modal Dialog",
+    "PIN Entry"
+  ],
+  "screenshots": [
+    {
+      "id": "k9tca062",
+      "file": "20190403_213425000_iOS.png",
+      "title": "Unlock code explainer popup on login",
+      "description": "Purple sign-in screen with a white dialog explaining the district-issued mobile unlock code, with a close button and help link.",
+      "tags": [
+        "Verification",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "777607fed61c9c00"
+    }
+  ]
+}

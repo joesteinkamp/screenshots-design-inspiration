@@ -1,0 +1,501 @@
+{
+  "name": "Glassdoor",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Search",
+    "Social Proof",
+    "Reviews",
+    "Modal Dialog",
+    "Job Board"
+  ],
+  "screenshots": [
+    {
+      "id": "ehebbg31",
+      "file": "Screen Shot 2020-04-03 at 1.20.20 PM.png",
+      "title": "Job search autocomplete with categories",
+      "description": "Signed-in job home with suggestions grouped into companies, job titles and other under the search field.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1cf12d62c5d6bfe0"
+    },
+    {
+      "id": "2pqq85gz",
+      "file": "Screen Shot 2021-05-05 at 2.32.32 PM.png",
+      "title": "Job site landing with social sign-up",
+      "description": "Photo hero with headline, Facebook, Google and email sign-up stacked, a best jobs banner and how it works icons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Banner"
+      ],
+      "hash": "4544f60dda02e9c9"
+    },
+    {
+      "id": "792nc9jm",
+      "file": "Screen Shot 2021-05-05 at 2.32.38 PM.png",
+      "title": "For Employers mega menu open",
+      "description": "Wide dropdown of employer links with titles and short explanations over the sign-up hero.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "9790a7bb92a1f1f0"
+    },
+    {
+      "id": "sqgs41as",
+      "file": "Screen Shot 2021-05-05 at 2.32.49 PM.png",
+      "title": "Jobs nav hover panel with illustration",
+      "description": "Dropdown from the Jobs tab with heading, blurb, start button and an illustration of people and a magnifier.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner"
+      ],
+      "hash": "5610b9b11a2a3c22"
+    },
+    {
+      "id": "en55v4m8",
+      "file": "Screen Shot 2021-05-05 at 2.32.56 PM.png",
+      "title": "Company reviews nav hover panel",
+      "description": "Companies tab dropdown promoting anonymous reviews with star rating illustration and start button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Banner"
+      ],
+      "hash": "59fd8601ea89e7d6"
+    },
+    {
+      "id": "kzj648t1",
+      "file": "Screen Shot 2021-05-05 at 2.32.58 PM.png",
+      "title": "Salaries nav hover panel",
+      "description": "Salaries tab dropdown about comparing pay, with people sitting on stacks illustration and start button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d32f0492dec0e853"
+    },
+    {
+      "id": "g4y6y3m9",
+      "file": "Screen Shot 2021-05-05 at 2.33.02 PM.png",
+      "title": "Interview prep nav hover panel",
+      "description": "Interviews tab dropdown about reading questions ahead, with a handshake illustration and start button over the sign-up hero.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "4fc6851e45d015a6"
+    },
+    {
+      "id": "57bzpp75",
+      "file": "Screen Shot 2021-05-05 at 2.33.10 PM.png",
+      "title": "Sign-up modal with benefit checklist",
+      "description": "Dimmed landing page with a two-column modal: three checked benefits on the left, social and email sign-up on the right.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Toast"
+      ],
+      "hash": "4c98a50024685b2b"
+    },
+    {
+      "id": "r55yn7g9",
+      "file": "Screen Shot 2021-05-05 at 2.34.39 PM.png",
+      "title": "Recommended company cards grid",
+      "description": "Discover tab with an equality data banner, a relocation question card and two-column company cards with ratings and Follow.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e9965fd421bbc7b3"
+    },
+    {
+      "id": "bz00hxf9",
+      "file": "Screen Shot 2021-05-05 at 2.34.51 PM.png",
+      "title": "Company recommendations with one followed",
+      "description": "Recommended companies grid where the first card's button has changed to Following.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "058e842b926d3c88"
+    },
+    {
+      "id": "cm6nesh5",
+      "file": "Screen Shot 2021-05-05 at 2.34.59 PM.png",
+      "title": "Compare two companies landing form",
+      "description": "Illustrated panel with two company name fields separated by VS and a green compare button, popular comparisons below.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "1f764b918618329b"
+    },
+    {
+      "id": "v4wasfm3",
+      "file": "Screen Shot 2021-05-05 at 2.35.04 PM.png",
+      "title": "Popular company comparison pairs grid",
+      "description": "Scrolled grid of paired company tiles with logos and star ratings.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Rating Control",
+        "Text Field"
+      ],
+      "hash": "39c2bb03eab5d8b8"
+    },
+    {
+      "id": "hen0sxe1",
+      "file": "Screen Shot 2021-05-05 at 2.35.13 PM.png",
+      "title": "Side-by-side company comparison ratings",
+      "description": "Comparison page with two company headers and rows of star ratings with explanatory text, marked beta.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bf93e49df93d8d8c"
+    },
+    {
+      "id": "72jrbc3c",
+      "file": "Screen Shot 2021-05-05 at 2.35.32 PM.png",
+      "title": "Comparison pros, cons and featured reviews",
+      "description": "Two-column comparison listing most mentioned pros and cons with icons and a featured review for each employer.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "2107b966e06604f4"
+    },
+    {
+      "id": "8kjfqmtg",
+      "file": "Screen Shot 2021-05-05 at 2.35.36 PM.png",
+      "title": "Comparison job postings in two columns",
+      "description": "Lower comparison section listing recent openings per company with save hearts, under a sticky company header.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "2be0acd57c30257d"
+    },
+    {
+      "id": "5e6xpgpc",
+      "file": "Screen Shot 2021-05-05 at 2.35.44 PM.png",
+      "title": "Suggested companies to follow grid",
+      "description": "Logo cards with Follow links grouped into suggested and popular companies under the follows tab.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Link"
+      ],
+      "hash": "af0c7dffc360b32b"
+    },
+    {
+      "id": "fzn3t4e3",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_19_39.png",
+      "title": "Personalized job home with profile card",
+      "description": "Signed-in dashboard with profile completion sidebar, recommended job cards and a continue searching section.",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "407690f167367d76"
+    },
+    {
+      "id": "jyk9x1m3",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_20_41.png",
+      "title": "Add resume coachmark on company profile",
+      "description": "Company overview page with a popover pointing to the avatar, asking to finish the profile.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "88aba1bc2de81d8d"
+    },
+    {
+      "id": "c93z089s",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_20_49.png",
+      "title": "Company profile overview with locations",
+      "description": "Cover video banner, stat tabs, Follow and Add a Review, an overview facts card and office locations with ratings.",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Grid List"
+      ],
+      "hash": "a6dc54e1092de9b8"
+    },
+    {
+      "id": "60c838gf",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_21_27.png",
+      "title": "Full-length company overview page",
+      "description": "Very tall capture of a company profile with updates, photos, reviews sidebar and footer; text too small to read.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Rating Control",
+        "Table",
+        "Icon"
+      ],
+      "hash": "c40413ac75368196"
+    },
+    {
+      "id": "asesbrcf",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_22_00.png",
+      "title": "Company reviews tab with rating gauges",
+      "description": "Review search with filter chips, sort, overall stars and circular recommend and CEO approval gauges.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "46a4ec496db106e4"
+    },
+    {
+      "id": "xk3xemb0",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_22_41.png",
+      "title": "Review filter dropdowns expanded",
+      "description": "Reviews tab with the filter panel open showing job function, employment type, location and language selects.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "46d5af4ac1dd55c5"
+    },
+    {
+      "id": "bwzw5q1w",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_23_01.png",
+      "title": "Full reviews page with pros and cons",
+      "description": "Tall capture of the reviews tab with gauges, pros and cons summary, review cards and a job title sidebar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9c8761fae09ec3d6"
+    },
+    {
+      "id": "xcc2k0xx",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_23_40.png",
+      "title": "Company job openings list, full page",
+      "description": "Jobs tab with title and location search and a long list of openings with salary estimates and save hearts.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "55b7d2a3f1c239b8"
+    },
+    {
+      "id": "kwvcaakj",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_24_47.png",
+      "title": "Company salaries by job function",
+      "description": "Salaries tab with four function cards of common titles above a long salary table and sidebar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "deda951e8bb49e2b"
+    },
+    {
+      "id": "wjggt8w2",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_25_17.png",
+      "title": "Interview experience charts and questions list",
+      "description": "Interviews tab with experience and source donuts, difficulty score, job chips and a long list of interview reports.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "36889124aa6c741f"
+    },
+    {
+      "id": "a9yjp10m",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_25_57.png",
+      "title": "Company benefits reviews, full page",
+      "description": "Tall benefits tab with an overall rating, a list of benefit comments and grouped benefit categories.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Table"
+      ],
+      "hash": "0e4faf83eabc2849"
+    },
+    {
+      "id": "exbx470y",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_26_25.png",
+      "title": "Company office photos gallery",
+      "description": "Photos tab with a grid of workplace pictures and pagination, beside careers and updates sidebar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "622db833f3963fad"
+    },
+    {
+      "id": "2p3e92wq",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_28_01.png",
+      "title": "Culture tab with employee quote",
+      "description": "Why work with us section on Culture with copy, team headings and portrait photos, stock quote in sidebar.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "a98d5dc2a501d538"
+    },
+    {
+      "id": "zhkaa5d7",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_28_21.png",
+      "title": "Careers tab collapsed with read more",
+      "description": "Why work with us section on Careers with short copy, a quote and photo fading into a Read more link.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Hero Image"
+      ],
+      "hash": "845bc64b90d346b2"
+    },
+    {
+      "id": "28mpdjm4",
+      "file": "screenshot-www.glassdoor.com-2020.04.03-13_28_30.png",
+      "title": "Benefits tab text above review summary",
+      "description": "Why work with us card on Benefits with short paragraphs, followed by rating gauges and a featured review.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Rating Control",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "e33dfb222b8f3c60"
+    }
+  ]
+}

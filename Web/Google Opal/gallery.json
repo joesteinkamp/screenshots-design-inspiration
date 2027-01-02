@@ -1,0 +1,169 @@
+{
+  "name": "Google Opal",
+  "category": "Development & No-code",
+  "styles": [
+    "Light Mode",
+    "Minimalist",
+    "Illustrated"
+  ],
+  "tags": [
+    "AI-first",
+    "No-code",
+    "Workflow Builder",
+    "Node-based Canvas",
+    "Prompt Chaining",
+    "Agent Builder"
+  ],
+  "screenshots": [
+    {
+      "id": "v5skj4t0",
+      "file": "Screenshot 2026-08-26 at 8.52.59 AM.png",
+      "title": "Mini app builder home and gallery",
+      "description": "Headline, a create new tile and a gallery grid of dark illustrated template cards with search.",
+      "tags": [
+        "Home",
+        "Browse & Discover",
+        "Add & Create",
+        "Card",
+        "Grid List",
+        "Thumbnail",
+        "Top Navigation Bar",
+        "Icon",
+        "Logo",
+        "Avatar"
+      ],
+      "hash": "12de3d009521ada4"
+    },
+    {
+      "id": "3pz9j6t9",
+      "file": "Screenshot 2026-08-26 at 8.53.17 AM.png",
+      "title": "Node editor with start tooltip on preview",
+      "description": "Two connected workflow nodes on a canvas, pink app preview pane and a coachmark pointing at Start.",
+      "tags": [
+        "Canvas",
+        "Feature Info",
+        "Coach Marks",
+        "Tooltip",
+        "Card",
+        "Segmented Control",
+        "Toolbar",
+        "Button",
+        "Progress Indicator",
+        "Photo",
+        "Icon"
+      ],
+      "hash": "ac4c421f671fbcfe"
+    },
+    {
+      "id": "4pha6e0c",
+      "file": "Screenshot 2026-08-26 at 8.53.21 AM.png",
+      "title": "Remix to edit coachmark on workflow",
+      "description": "Tooltip under the Remix button explaining the app is run-only until copied, over canvas and preview.",
+      "tags": [
+        "Canvas",
+        "Feature Info",
+        "Coach Marks",
+        "Tooltip",
+        "Card",
+        "Segmented Control",
+        "Button",
+        "Photo",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "b3db6b743e04712d"
+    },
+    {
+      "id": "d7cwj9ym",
+      "file": "Screenshot 2026-08-26 at 8.53.26 AM.png",
+      "title": "Workflow canvas beside live app preview",
+      "description": "Generate and output nodes linked by a dashed line, with a pink start screen in the right panel.",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Segmented Control",
+        "Toolbar",
+        "Tab",
+        "Button",
+        "Photo",
+        "Hero Image",
+        "Progress Indicator"
+      ],
+      "hash": "d1f0b0df22708a93"
+    },
+    {
+      "id": "4bzgx544",
+      "file": "Screenshot 2026-08-26 at 8.53.40 AM.png",
+      "title": "Generated app full-screen start page",
+      "description": "App mode with pink background, isometric city art, title, subtitle and a Start button.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Photo",
+        "Button",
+        "Segmented Control",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "73a2c8159719dc62"
+    },
+    {
+      "id": "ejx9yd6v",
+      "file": "Screenshot 2026-08-26 at 8.53.50 AM.png",
+      "title": "App chat prompt asking for location",
+      "description": "Centered assistant question with a progress bar and a bottom response field with upload, mic and send.",
+      "tags": [
+        "Chat Bot",
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Toolbar"
+      ],
+      "hash": "dd586da658cd45b6"
+    },
+    {
+      "id": "rvy6gn5k",
+      "file": "Screenshot 2026-08-26 at 8.54.12 AM.png",
+      "title": "Thinking state with wavy blob loader",
+      "description": "Pink app screen with a scalloped shape, Thinking label and the current step name.",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Illustration",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "acb475e3131a8507"
+    },
+    {
+      "id": "2qm3s3rb",
+      "file": "Screenshot 2026-08-26 at 8.54.18 AM.png",
+      "title": "Game genre multiple choice question",
+      "description": "Two-column grid of unselected radio cards with Other and Submit buttons.",
+      "tags": [
+        "Action Option",
+        "Radio Button",
+        "Card",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "ab299f92876368f2"
+    },
+    {
+      "id": "rtybjjcs",
+      "file": "Screenshot 2026-08-26 at 8.54.28 AM.png",
+      "title": "Genre question with an option selected",
+      "description": "Game genre radio card grid with survival horror outlined and filled, before pressing Submit.",
+      "tags": [
+        "Action Option",
+        "Radio Button",
+        "Card",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "a83d2b2c8af5bbe1"
+    }
+  ]
+}

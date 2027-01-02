@@ -1,0 +1,403 @@
+{
+  "name": "Sesh",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Minimalist",
+    "Clean"
+  ],
+  "tags": [
+    "Meeting Tools",
+    "Collaboration",
+    "Video Interface",
+    "Productivity"
+  ],
+  "screenshots": [
+    {
+      "id": "5rtkwd10",
+      "file": "Screen Shot 2021-08-08 at 2.53.28 PM.png",
+      "title": "Calendar extension onboarding prompt",
+      "description": "Blue welcome screen with an install extension button, a looping arrow to a calendar event card mockup and a skip link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Dialog",
+        "Coach Marks"
+      ],
+      "hash": "fcf0f8f0b600b3b5"
+    },
+    {
+      "id": "1bcem3p8",
+      "file": "Screen Shot 2021-08-08 at 2.54.06 PM.png",
+      "title": "Home with meeting template tiles and join code",
+      "description": "Split screen: plan a meeting button and join-code box on the left, a grid of meeting type tiles on the right.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ce985da415fa745a"
+    },
+    {
+      "id": "ehnh9w9p",
+      "file": "Screen Shot 2021-08-08 at 2.54.31 PM.png",
+      "title": "Meeting template preview with agenda timeline",
+      "description": "Template picker list, a timed agenda column and details with a meeting name field and Create meeting button.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "7503b9a2ee559bc4"
+    },
+    {
+      "id": "eqbcfe82",
+      "file": "Screen Shot 2021-08-08 at 2.54.49 PM.png",
+      "title": "Unable to create meeting error toast",
+      "description": "Same template screen with a name entered and a popup over the agenda offering details and reload buttons.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Accordion",
+        "Card",
+        "Divider"
+      ],
+      "hash": "2bff9f5aa5589261"
+    },
+    {
+      "id": "njjnp5sj",
+      "file": "Screen Shot 2021-08-08 at 2.55.15 PM.png",
+      "title": "Meeting lobby with templates and invite link",
+      "description": "Agenda template sidebar, invite link card with access code and participants, and an outcomes panel with an empty meeting goal.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "ff8300027b288293"
+    },
+    {
+      "id": "dgxtqnsq",
+      "file": "Screen Shot 2021-08-08 at 2.55.34 PM.png",
+      "title": "Editing the meeting goal in lobby",
+      "description": "Meeting lobby with the goal card in edit mode showing Save and Cancel buttons within the outcomes panel.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "8fa995ff7e17f36c"
+    },
+    {
+      "id": "yvn8b9h6",
+      "file": "Screen Shot 2021-08-08 at 2.56.21 PM.png",
+      "title": "Agenda template preview popover",
+      "description": "Flyout beside the template sidebar listing timed activities with colour bars and a Use this template button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "983da560fa718018"
+    },
+    {
+      "id": "6rk64e1f",
+      "file": "Screen Shot 2021-08-08 at 2.56.29 PM.png",
+      "title": "Lobby with filled agenda and start button",
+      "description": "Timed activity column on the left, invite card in the middle and a meeting goal set in the outcomes panel, with Start button on top.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Text Field"
+      ],
+      "hash": "6d5627e91b30d46c"
+    },
+    {
+      "id": "r69wmewv",
+      "file": "Screen Shot 2021-08-08 at 2.56.33 PM.png",
+      "title": "Edit agenda activity duration and topics",
+      "description": "Centred card with duration pills, a topics text box with formatting hints, update and cancel buttons and a trash icon.",
+      "tags": [
+        "Edit",
+        "Button",
+        "Text Field",
+        "Radio Button"
+      ],
+      "hash": "14a9b279e238bbea"
+    },
+    {
+      "id": "1waqe3dg",
+      "file": "Screen Shot 2021-08-08 at 2.56.47 PM.png",
+      "title": "Participant options menu in meeting lobby",
+      "description": "Small menu beside a participant row offering change name or change emoji, with agenda and outcomes panels around.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "6424cdd1484c39a9"
+    },
+    {
+      "id": "4w3tqt08",
+      "file": "Screen Shot 2021-08-08 at 2.56.53 PM.png",
+      "title": "Live meeting with microphone permission prompt",
+      "description": "Running icebreaker about to start with agenda timer, participant bubble and a popup explaining talk-time tracking to allow the microphone.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bf9a19cd8f8d1ba9"
+    },
+    {
+      "id": "bq2yg89k",
+      "file": "Screen Shot 2021-08-08 at 2.57.15 PM.png",
+      "title": "Live speaking timer with headphones check",
+      "description": "Running meeting with a circular time-left ring around the speaker, finished button and a popup asking whether headphones are on.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "94889e321495dc6a"
+    },
+    {
+      "id": "rxn0dm4f",
+      "file": "Screen Shot 2021-08-08 at 2.57.23 PM.png",
+      "title": "Speaker countdown ring during icebreaker",
+      "description": "Running activity with the question, an I'm finished button, a progress ring around the participant and a floating microphone button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3e1377f71b8fe13d"
+    },
+    {
+      "id": "eeat8j46",
+      "file": "Screen Shot 2021-08-08 at 2.57.37 PM.png",
+      "title": "Icebreaker complete summary message",
+      "description": "Activity view reporting all done and everyone under time, with the question recapped, agenda timeline left and outcomes right.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "332933d67704b4a3"
+    },
+    {
+      "id": "nrv3pxz1",
+      "file": "Screen Shot 2021-08-08 at 2.57.47 PM.png",
+      "title": "Live ground rules activity",
+      "description": "Running meeting showing two rules as bullets, back, add five minutes and next controls, with a timed agenda rail.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Card",
+        "Banner"
+      ],
+      "hash": "4bcadd973905d392"
+    },
+    {
+      "id": "v4v6kt2v",
+      "file": "Screen Shot 2021-08-08 at 2.57.58 PM.png",
+      "title": "Live first presentation activity",
+      "description": "Presentation slot with two bullet instructions and ten minutes left, the earlier items scrolled off the agenda rail.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "769e8e9d0dece878"
+    },
+    {
+      "id": "32b00e96",
+      "file": "Screen Shot 2021-08-08 at 2.58.01 PM.png",
+      "title": "Feedback activity with no notes, mid agenda",
+      "description": "Heading-only feedback step with several activities still queued in the left timeline and an empty space below them.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "750b7e7f7543aeda"
+    },
+    {
+      "id": "f4qwh8fd",
+      "file": "Screen Shot 2021-08-08 at 2.58.05 PM.png",
+      "title": "Live second presentation activity",
+      "description": "Second presentation with bullet instructions and only feedback and wrap-up left in the agenda column.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "1a5595aa5a95ff07"
+    },
+    {
+      "id": "rprdqavw",
+      "file": "Screen Shot 2021-08-08 at 2.58.07 PM.png",
+      "title": "Final feedback step before wrap-up",
+      "description": "Heading-only feedback screen where the agenda shows just this item and the wrap-up remaining.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "3387d60b14fce971"
+    },
+    {
+      "id": "1qxeksrj",
+      "file": "Screen Shot 2021-08-08 at 2.58.09 PM.png",
+      "title": "Wrap-up step with end meeting button",
+      "description": "Last activity with closing bullets and a red end button replacing Next activity above the title.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Divider"
+      ],
+      "hash": "2e84ab82a2c1d4b5"
+    },
+    {
+      "id": "z9zfy085",
+      "file": "Screen Shot 2021-08-08 at 2.58.12 PM.png",
+      "title": "Post-meeting summary with time stats",
+      "description": "Ended meeting view with a repeat meeting button, emailed summary note, total, planned and saved time, talk time and participants.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Tile",
+        "Progress Indicator"
+      ],
+      "hash": "fa81cc1c4e90c5b4"
+    },
+    {
+      "id": "ctxefkzr",
+      "file": "Screen Shot 2021-08-08 at 2.58.26 PM.png",
+      "title": "Meeting settings modal over lobby",
+      "description": "Dialog to edit title, duration with preset pills, goal and invite link, over a dimmed meeting screen.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Radio Button"
+      ],
+      "hash": "5e51b359cfec2177"
+    },
+    {
+      "id": "ey6bv6f9",
+      "file": "Screen Shot 2021-08-08 at 2.58.39 PM.png",
+      "title": "Participants dropdown from header",
+      "description": "Menu under the people count with the host row, invite people and change my name actions, over the meeting lobby.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tab",
+        "Badge",
+        "Card"
+      ],
+      "hash": "db1a12b90a04fbb9"
+    },
+    {
+      "id": "mz9jk60s",
+      "file": "Screen Shot 2021-08-08 at 2.58.56 PM.png",
+      "title": "Add activity type menu",
+      "description": "Popover beside the agenda listing discussion, focus time, vote, icebreaker, rounds and brainstorm with icons and short explanations.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "f5cf111b5691d42a"
+    },
+    {
+      "id": "ardfwm4c",
+      "file": "Screen Shot 2021-08-08 at 2.59.09 PM.png",
+      "title": "New icebreaker form with randomized prompt",
+      "description": "Centred card with a title field, suggested question and Randomize button, duration pills, and add and cancel actions.",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button",
+        "Radio Button"
+      ],
+      "hash": "cdf77246ac8e1b82"
+    }
+  ]
+}

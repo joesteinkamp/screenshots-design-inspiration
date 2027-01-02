@@ -1,0 +1,295 @@
+{
+  "name": "Fellow",
+  "category": "Work & Project Management",
+  "styles": [
+    "Modern"
+  ],
+  "tags": [
+    "Meeting Management",
+    "Collaboration",
+    "Dashboard",
+    "Task List",
+    "Utility"
+  ],
+  "screenshots": [
+    {
+      "id": "dmv70zfx",
+      "file": "Screen Shot 2021-08-08 at 3.05.07 PM.png",
+      "title": "Calendar signup with testimonial panel",
+      "description": "Split page with a customer quote and logos on blue, and Google or Office 365 signup buttons.",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "eb8842b7777d6c34"
+    },
+    {
+      "id": "8h522pet",
+      "file": "Screen Shot 2021-08-08 at 3.05.24 PM.png",
+      "title": "About you onboarding card with toggles",
+      "description": "Centred form with a referral source select and yes or no segmented toggles for managing people and updates.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Radio Button",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c9e3c0d4635aef37"
+    },
+    {
+      "id": "0s815cmz",
+      "file": "Screen Shot 2021-08-08 at 3.05.41 PM.png",
+      "title": "About you form with other source filled",
+      "description": "Same onboarding card with Other chosen, a free text answer and the manager toggle set to yes.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "b3ea9d81241e097c"
+    },
+    {
+      "id": "wphwen8w",
+      "file": "Screen Shot 2021-08-08 at 3.05.46 PM.png",
+      "title": "Meeting type preference cards",
+      "description": "Onboarding choice between two illustrated tiles for team meetings or one-on-one meetings.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "2f22a1dbea677545"
+    },
+    {
+      "id": "jf454d44",
+      "file": "Screen Shot 2021-08-08 at 3.06.24 PM.png",
+      "title": "Add direct reports by email",
+      "description": "Onboarding card ringed with avatars, removable email fields, Add another, and Not now or Add reports buttons.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "3e0b18276a5ff3a0"
+    },
+    {
+      "id": "8tdje7ks",
+      "file": "Screen Shot 2021-08-08 at 3.06.40 PM.png",
+      "title": "Dark meetings agenda with notification banner",
+      "description": "Agenda list by day, an empty pane asking to select a meeting and a desktop notification permission toast.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "6dc27d0699684c5a"
+    },
+    {
+      "id": "jb05yghv",
+      "file": "Screen Shot 2021-08-08 at 3.06.53 PM.png",
+      "title": "Dark home with no meeting selected",
+      "description": "Home sidebar with action items, starred and one-on-one streams beside an illustrated empty pane.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ca087d1f76ae1222"
+    },
+    {
+      "id": "kwkxskqz",
+      "file": "Screen Shot 2021-08-08 at 3.06.58 PM.png",
+      "title": "Starter meeting note with talking points",
+      "description": "Dark meeting stream with a sample note of checklists and headings, share controls and private notes.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "e82e5fdee62b2587"
+    },
+    {
+      "id": "0zhtxjka",
+      "file": "Screen Shot 2021-08-08 at 3.07.14 PM.png",
+      "title": "Meeting action items grouped by status",
+      "description": "Action Items tab with open checklist and collapsed completed and won't do groups, sorted by status.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "45a972f524207a32"
+    },
+    {
+      "id": "7c1yk5vg",
+      "file": "Screen Shot 2021-08-08 at 3.07.19 PM.png",
+      "title": "Meeting feedback tab empty state",
+      "description": "Feedback tab with thumbs rating row, illustration, tip text and Return to stream button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Card"
+      ],
+      "hash": "77e988e427c10b2b"
+    },
+    {
+      "id": "6azps1cf",
+      "file": "Screen Shot 2021-08-08 at 3.07.35 PM.png",
+      "title": "Recurring note with template suggestions",
+      "description": "Agenda list beside a weekly note with template cards, empty sections and a sharing tooltip.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "4e0418af56e98ce4"
+    },
+    {
+      "id": "msq3cp1r",
+      "file": "Screen Shot 2021-08-08 at 3.07.43 PM.png",
+      "title": "Meeting more actions dropdown",
+      "description": "Weekly note with menu open for stream settings, feedback request, merge, export, print and shortcuts.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "1739f8c73695193e"
+    },
+    {
+      "id": "04m3c4gx",
+      "file": "Screen Shot 2021-08-08 at 3.07.50 PM.png",
+      "title": "Feedback inbox empty state with promo",
+      "description": "Feedback folders sidebar with promo card and an illustration of three people prompting a new request.",
+      "tags": [
+        "Feedback",
+        "Avatar",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "a462a551852f4339"
+    },
+    {
+      "id": "mh4c6bkm",
+      "file": "Screen Shot 2021-08-08 at 3.07.58 PM.png",
+      "title": "Feedback upgrade paywall modal",
+      "description": "Dialog marking feedback as a higher plan feature, previewing star ratings, with pricing and booking buttons.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "3ad6ed510e858044"
+    },
+    {
+      "id": "ajg084h9",
+      "file": "Screen Shot 2021-08-08 at 3.08.09 PM.png",
+      "title": "Quick search palette with recents",
+      "description": "Overlay search for people and meetings listing recently visited notes and keyboard hints.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "1aaee922f4f0b58d"
+    },
+    {
+      "id": "8pghggx8",
+      "file": "Screen Shot 2021-08-08 at 3.08.15 PM.png",
+      "title": "Learn checklist help popover",
+      "description": "Help widget listing tutorial sections with progress counts and links, over the feedback inbox.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "44f5ce886df09b0e"
+    },
+    {
+      "id": "7vkb3agg",
+      "file": "Screen Shot 2021-08-08 at 3.08.20 PM.png",
+      "title": "Intro video help popup",
+      "description": "Floating bottom-left card with a sixty-second tutorial preview over the feedback empty state.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Icon"
+      ],
+      "hash": "4c13f1045d14e122"
+    },
+    {
+      "id": "bj6kyj53",
+      "file": "Screen Shot 2021-08-08 at 3.08.39 PM.png",
+      "title": "My action items grouped by timing",
+      "description": "Today, upcoming, inbox, later and completed sections with two starter tasks and a help tooltip.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "edaa44be97206af6"
+    }
+  ]
+}

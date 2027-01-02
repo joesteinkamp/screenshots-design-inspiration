@@ -1,0 +1,335 @@
+{
+  "name": "Preely",
+  "category": "Research & Search",
+  "styles": [
+    "Modern"
+  ],
+  "tags": [
+    "Dashboard",
+    "Sidebar Navigation",
+    "Workspace",
+    "Modal Dialog",
+    "User Testing"
+  ],
+  "screenshots": [
+    {
+      "id": "e67gzgnn",
+      "file": "screenshot-app.preely.com-2020.04.21-07_23_38.png",
+      "title": "Founder welcome modal for testing tool",
+      "description": "Guide dialog with a portrait, welcome note and Show Me button over an empty dimmed workspace.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "aef98156ee0991a3"
+    },
+    {
+      "id": "rrn2q0a5",
+      "file": "screenshot-app.preely.com-2020.04.21-07_23_53.png",
+      "title": "Spotlight tour pointing at Create Test",
+      "description": "Dimmed screen with a circular highlight on the create button, explanation text and Got It.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "6a5e209a3b777a38"
+    },
+    {
+      "id": "zc9t9mtm",
+      "file": "screenshot-app.preely.com-2020.04.21-07_24_03.png",
+      "title": "Empty testing workspace with no tests",
+      "description": "Dashboard with dark icon rail, Create Test and New Workspace actions and an empty message.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5efc104069f2df0c"
+    },
+    {
+      "id": "5f8f8a3e",
+      "file": "screenshot-app.preely.com-2020.04.21-07_24_18.png",
+      "title": "New test modal with phone sizes",
+      "description": "Dialog with name and language fields, device tabs and a grid of smartphone presets.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "18d0fa7b6f099c5b"
+    },
+    {
+      "id": "mm7kdbaj",
+      "file": "screenshot-app.preely.com-2020.04.21-07_24_34.png",
+      "title": "Desktop screen sizes with custom dimensions",
+      "description": "New test dialog on the desktop tab with monitor presets, width and height inputs and disabled create.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Slider",
+        "Button"
+      ],
+      "hash": "b7ea32bb67855951"
+    },
+    {
+      "id": "0xxs0zey",
+      "file": "screenshot-app.preely.com-2020.04.21-07_24_55.png",
+      "title": "Custom screen size ready to create",
+      "description": "Same dialog with a test name typed, new dimensions and the custom size button enabled.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Tile"
+      ],
+      "hash": "9fa8267f25759825"
+    },
+    {
+      "id": "x7cym688",
+      "file": "screenshot-app.preely.com-2020.04.21-07_25_08.png",
+      "title": "Prototype upload options, upload designs",
+      "description": "Empty project card with a vertical list of import sources, a New ribbon and Upload Screens button.",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "8b67dba13620003f"
+    },
+    {
+      "id": "smpp41p5",
+      "file": "screenshot-app.preely.com-2020.04.21-07_25_22.png",
+      "title": "Prototype upload options, sync with Figma",
+      "description": "Same source list with the Figma tab selected and a plugin install link.",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "e6d5b855d1646e6e"
+    },
+    {
+      "id": "s5f7p3q0",
+      "file": "screenshot-app.preely.com-2020.04.21-07_26_54.png",
+      "title": "Connect design tool token page",
+      "description": "Standalone page with instructions, a copyable access token and a dark company footer.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Avatar",
+        "Icon",
+        "Link"
+      ],
+      "hash": "cd1ee5684166e85e"
+    },
+    {
+      "id": "e6nnqtwn",
+      "file": "screenshot-app.preely.com-2020.04.21-07_28_01.png",
+      "title": "Prototype editor with empty tasks panel",
+      "description": "Screen thumbnails at left, selected screen on canvas and a right panel with New Task.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Checkbox",
+        "Date Picker",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "c4b8cc629ae70606"
+    },
+    {
+      "id": "j9md8gte",
+      "file": "screenshot-app.preely.com-2020.04.21-07_28_55.png",
+      "title": "Task tour spotlighting the hotspot button",
+      "description": "Dimmed editor with a circle on Hotspot explaining tasks can span several screens, with Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "4a1f8001542d8ecb"
+    },
+    {
+      "id": "2wwrqgpp",
+      "file": "screenshot-app.preely.com-2020.04.21-07_29_07.png",
+      "title": "Task tour spotlighting the timer button",
+      "description": "Same dimmed editor highlighting Timer to end a task after a delay, with Got It.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "483b2347d88ef24d"
+    },
+    {
+      "id": "91fbq9xg",
+      "file": "screenshot-app.preely.com-2020.04.21-07_29_37.png",
+      "title": "Hotspot properties popover in editor",
+      "description": "Selected hotspot with delete, task, gesture and validation options, and the task's endpoint thumbnail.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "853507ad8db1237d"
+    },
+    {
+      "id": "dh66y1jb",
+      "file": "screenshot-app.preely.com-2020.04.21-07_33_19.png",
+      "title": "Test participant welcome screen preview",
+      "description": "Preview overlay with an invitation message and OK button, and a bottom bar to show hotspots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "e31011e6b82346ed"
+    },
+    {
+      "id": "ma7z1bdj",
+      "file": "screenshot-app.preely.com-2020.04.21-07_33_31.png",
+      "title": "Task instructions with unchecked acknowledgement",
+      "description": "Participant preview showing introduction, task, an empty I understand box and disabled Start.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Banner"
+      ],
+      "hash": "20abe8acf8c59b61"
+    },
+    {
+      "id": "har7hw0f",
+      "file": "screenshot-app.preely.com-2020.04.21-07_33_39.png",
+      "title": "Task instructions acknowledged, Start enabled",
+      "description": "Same task screen with the box checked and a solid Start button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Banner"
+      ],
+      "hash": "4949db05426422bd"
+    },
+    {
+      "id": "dymsx56h",
+      "file": "screenshot-app.preely.com-2020.04.21-07_33_53.png",
+      "title": "Forgot the task reminder tooltip",
+      "description": "Dark preview with a callout under a See the task again button and an acknowledge button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5361e7c7110ad6cd"
+    },
+    {
+      "id": "nhayvs8t",
+      "file": "screenshot-app.preely.com-2020.04.21-07_34_12.png",
+      "title": "Task completed feedback alert",
+      "description": "Alert over the tested screen saying it is time to give feedback, with OK.",
+      "tags": [
+        "Feedback",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1e15e87d1d490c62"
+    },
+    {
+      "id": "6cez5b7a",
+      "file": "screenshot-app.preely.com-2020.04.21-07_34_21.png",
+      "title": "Task feedback modal over prototype",
+      "description": "Centered Feedback dialog with an empty text area and Finish Task button above the dimmed tested screen.",
+      "tags": [
+        "Feedback",
+        "Text Field",
+        "Button",
+        "Dialog"
+      ],
+      "hash": "a0537d048d8f82ad"
+    },
+    {
+      "id": "c9np0he8",
+      "file": "screenshot-app.preely.com-2020.04.21-07_34_41.png",
+      "title": "Participant background details form",
+      "description": "Optional birth year, gender, country and zip rows with a Next button and a Skip link.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c97a0127ff4bd622"
+    },
+    {
+      "id": "hjex592y",
+      "file": "screenshot-app.preely.com-2020.04.21-07_34_52.png",
+      "title": "User panel sign-up invitation",
+      "description": "Text explaining a paid tester panel, unchecked opt-in box, disabled Sign Me Up and No Thanks.",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "dac1ad32dab0a1c8"
+    },
+    {
+      "id": "meht37h1",
+      "file": "screenshot-app.preely.com-2020.04.21-07_35_04.png",
+      "title": "Test completed thank-you screen",
+      "description": "Confirmation message thanking the participant, with an End Test button.",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "19d53ee386e23110"
+    }
+  ]
+}

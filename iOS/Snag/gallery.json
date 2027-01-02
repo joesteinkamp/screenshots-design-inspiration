@@ -1,0 +1,180 @@
+{
+  "name": "Snag",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Minimalist",
+    "Purple Accents",
+    "Text-led"
+  ],
+  "tags": [
+    "Grid Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "3dbrt3sk",
+      "file": "20180627_203552000_iOS.png",
+      "title": "Job search location services primer card",
+      "description": "Faded job search screen with a closable card, map pin graphic, reason text and a Turn On Location Services button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Map Pin",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "8ae2b03575c8587b"
+    },
+    {
+      "id": "cdx98dtj",
+      "file": "20180627_203556000_iOS.png",
+      "title": "Location alert over job search",
+      "description": "The iOS while-using location permission alert over the dimmed job search screen.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "73bb322423e221ff"
+    },
+    {
+      "id": "ytkbnz2t",
+      "file": "20180627_203601000_iOS.png",
+      "title": "Nearby job listings with filter chips",
+      "description": "Job list with a search bar, filter pills, rows showing logo, distance, hours and heart, and a floating Map button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "e34e40bdb4793ee2"
+    },
+    {
+      "id": "a41kkdxs",
+      "file": "20180627_203623000_iOS.png",
+      "title": "Job detail with map header and apply bar",
+      "description": "Listing with a map, title, employer, schedule and description above sticky Save and Apply Now buttons.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "44340ccde6a96585"
+    },
+    {
+      "id": "7wf450tw",
+      "file": "20180627_203632000_iOS.png",
+      "title": "Job description scrolled to industries",
+      "description": "The listing scrolled to franchise notes and a bulleted industry list, with Save and Apply Now pinned.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b2462945c326fe88"
+    },
+    {
+      "id": "vfkwbsxj",
+      "file": "20180627_203642000_iOS.png",
+      "title": "Sign in sheet to save a job",
+      "description": "Purple photo background with Continue with Facebook, Sign up using E-Mail and a sign in link.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "4aba3882a9d41ec5"
+    },
+    {
+      "id": "pfg5ara7",
+      "file": "20180627_203652000_iOS.png",
+      "title": "Job search map with result card",
+      "description": "City map dotted with job pins, filter pills, a floating List button and a job card along the bottom.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "451d47c835baf769"
+    },
+    {
+      "id": "wf4sczzp",
+      "file": "20180627_203703000_iOS.png",
+      "title": "Job filters with sort segments",
+      "description": "Filter screen with date, distance and relevancy segments, a one-click apply toggle and category, industry and company rows.",
+      "tags": [
+        "Filter & Sort",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "61fd11fc0d128fb4"
+    },
+    {
+      "id": "ner8dehq",
+      "file": "20180627_203705000_iOS.png",
+      "title": "Category filter with job counts",
+      "description": "Short list of part-time, teen and full-time options with result counts, and back and Done controls.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c8c4e551f5be5dc1"
+    },
+    {
+      "id": "fqbck245",
+      "file": "20180627_203708000_iOS.png",
+      "title": "Industry filter list with job counts",
+      "description": "Long list of industries, each with the number of matching jobs, under a header with Done.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "13e365f5a6b6110d"
+    },
+    {
+      "id": "7gf22e1f",
+      "file": "20180627_203710000_iOS.png",
+      "title": "Company filter list with job counts",
+      "description": "List of employer names with opening counts for filtering job results.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "17ab129b749412f9"
+    },
+    {
+      "id": "d8dnr9b2",
+      "file": "20180627_203715000_iOS.png",
+      "title": "Job map with results count toast",
+      "description": "Map view with pins and a dark toast stating how many jobs were found and how many are not mapped.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "5a3e273755b843c1"
+    }
+  ]
+}

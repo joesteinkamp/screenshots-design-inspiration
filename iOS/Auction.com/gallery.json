@@ -1,0 +1,363 @@
+{
+  "name": "Auction.com",
+  "category": "Shopping & Services",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Masonry Layout",
+    "Map-Centric Search",
+    "Pin Clustering",
+    "Tab Bar Navigation",
+    "Search Bar",
+    "Modal Dialog",
+    "Property Cards",
+    "Carousel",
+    "Data Grid",
+    "Empty State",
+    "Onboarding",
+    "Sticky Header"
+  ],
+  "screenshots": [
+    {
+      "id": "apa3hmb0",
+      "file": "20190609_040237000_iOS.png",
+      "title": "Location permission prompt over property map",
+      "description": "System alert asking for location while using the app, over a dimmed world map with search, filter row and five bottom tabs.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "7d57b0ef442847d4"
+    },
+    {
+      "id": "zjvydksm",
+      "file": "20190609_040240000_iOS.png",
+      "title": "Notification permission prompt during property search",
+      "description": "System alert requesting push notifications over a dimmed map that shows a searching status bar and current location query.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "68fd35cf3abbd45f"
+    },
+    {
+      "id": "syf70j1b",
+      "file": "20190609_040244000_iOS.png",
+      "title": "Property map with clustered auction pins",
+      "description": "City map of listings with green numbered clusters and house pins, a results count bar, Filters, Save Search and List controls.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Divider",
+        "Search Bar",
+        "Button",
+        "Icon"
+      ],
+      "hash": "846a5f64b3f1793e"
+    },
+    {
+      "id": "gds62rf2",
+      "file": "20190609_040255000_iOS.png",
+      "title": "Map listing preview card without photo",
+      "description": "Clustered property map with a bottom swipeable card showing a no photo placeholder, status badge, favorite star and auction date.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "2329e3c82244d130"
+    },
+    {
+      "id": "aw24s2v8",
+      "file": "20190609_040259000_iOS.png",
+      "title": "Map listing preview card with photo",
+      "description": "Bottom card over the property map with a building photo, For Sale badge, starting bid, bed and bath details and a pager count.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "a3034222f60e985a"
+    },
+    {
+      "id": "hz38p1fa",
+      "file": "20190609_040308000_iOS.png",
+      "title": "Auction property page with register bar",
+      "description": "Listing detail with sale type, auction dates, photo carousel and key stats, plus a sticky starting bid and Register to Bid bar.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Photo"
+      ],
+      "hash": "29d6351f57218300"
+    },
+    {
+      "id": "9k9jwhbg",
+      "file": "20190609_040320000_iOS.png",
+      "title": "Listing actions and agent contact rows",
+      "description": "Scrolled property page with map, directions and flyover buttons, agent email and call, commission, cash-only and premium notes.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c39abf22fb8ff4eb"
+    },
+    {
+      "id": "j8ah4jwy",
+      "file": "20190609_040329000_iOS.png",
+      "title": "Property details specification table",
+      "description": "Scrolled listing showing a note and label-value rows for type, beds, year built and lot size above the sticky bid bar.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "572b37afe0408e4f"
+    },
+    {
+      "id": "n5efkyq3",
+      "file": "20190609_040337000_iOS.png",
+      "title": "Listing section rows and open house contacts",
+      "description": "Lower property page with documents, transaction and description rows with chevrons, round email and call buttons and help text.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "464e8182c284194a"
+    },
+    {
+      "id": "2hp8hx9g",
+      "file": "20190609_040357000_iOS.png",
+      "title": "Logged-out dashboard tab sign-in prompt",
+      "description": "Empty state with a single message asking to log in to see the dashboard and a Log In / Sign Up button.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4177e058358933da"
+    },
+    {
+      "id": "09bv8vj3",
+      "file": "20190609_040400000_iOS.png",
+      "title": "Logged-out favorites empty state",
+      "description": "Favorites tab asking the user to log in, with a centered blue sign up button and bottom navigation.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f2ef50ef23750d50"
+    },
+    {
+      "id": "dvt7ja7k",
+      "file": "20190609_040406000_iOS.png",
+      "title": "Foreclosure feature intro carousel page",
+      "description": "First onboarding slide with a phone illustration showing a gavel, introduction copy, page dots and a close button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "49a5487590b27be3"
+    },
+    {
+      "id": "ntrwf4t6",
+      "file": "20190609_040410000_iOS.png",
+      "title": "Find auctions onboarding slide",
+      "description": "Second intro slide with an illustrated phone listing auctions on green, a short explanation and page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4fe84527ed98366b"
+    },
+    {
+      "id": "s68sz4c5",
+      "file": "20190609_040413000_iOS.png",
+      "title": "Live property status onboarding slide",
+      "description": "Third intro slide illustrating colored property status badges in a phone, with copy about real-time updates.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "d23c74719392eeb2"
+    },
+    {
+      "id": "5a0t8znq",
+      "file": "20190609_040419000_iOS.png",
+      "title": "Always-allow background location permission prompt",
+      "description": "System alert asking for location even when the app is closed, over a dimmed list of upcoming county auctions.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8e17d2c19244904a"
+    },
+    {
+      "id": "texh4yry",
+      "file": "20190609_040426000_iOS.png",
+      "title": "Upcoming foreclosure auctions by date",
+      "description": "County and date filters above a dated agenda of auction venues with directions and property count icons, including a no auctions today row.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Date Picker"
+      ],
+      "hash": "89b08ed898cee6dd"
+    },
+    {
+      "id": "vansd8pb",
+      "file": "20190609_040437000_iOS.png",
+      "title": "Auction venue details and requirements",
+      "description": "Venue page with address, directions, property count, auction type and time, what to bring and a call button for support.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "8d48d48c2f9612e2"
+    },
+    {
+      "id": "86wqz4fs",
+      "file": "20190609_040455000_iOS.png",
+      "title": "Auction property list with status tags",
+      "description": "Searchable list of lots with colored pending, canceled and postponed number blocks, status filter buttons and view toggles.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Tile",
+        "Table"
+      ],
+      "hash": "6c3fd11af73b4be1"
+    },
+    {
+      "id": "a532tx30",
+      "file": "20190609_040508000_iOS.png",
+      "title": "Foreclosure listing with value estimates",
+      "description": "Property page with live event banner, photo, stats and estimated resale value, credit bid and debt rows with an explain link.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "76375fe56ae8f9eb"
+    },
+    {
+      "id": "avyp02cp",
+      "file": "20190609_040521000_iOS.png",
+      "title": "Auction terminology explainer page",
+      "description": "Text page defining estimated resale value, credit bid and debt under bold headings, with a back arrow.",
+      "tags": [
+        "Feature Info",
+        "Text Field"
+      ],
+      "hash": "9ead0504fd35c7b9"
+    },
+    {
+      "id": "m4q5fazd",
+      "file": "20190609_040534000_iOS.png",
+      "title": "Foreclosure occupancy warnings and specs",
+      "description": "Scrolled listing with map buttons including street view, do-not-disturb and cash-only notices, then property detail rows.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "8cb56b19b25d9927"
+    },
+    {
+      "id": "3hq12ca0",
+      "file": "20190609_040546000_iOS.png",
+      "title": "Foreclosure case numbers and sale terms",
+      "description": "Detail table with case file, debt and parcel numbers, followed by deposit rules and the auction time.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "f6d0c3924c79ec6a"
+    },
+    {
+      "id": "890kn4j1",
+      "file": "20190609_040551000_iOS.png",
+      "title": "Auction time, location and contacts section",
+      "description": "Listing section with linked sale date and venue, a third-party sale button, document rows and round call buttons.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "491f943a99bd216e"
+    },
+    {
+      "id": "dj66fyhs",
+      "file": "20190609_040554000_iOS.png",
+      "title": "Listing disclaimer and bidder contacts",
+      "description": "Bottom of a property page with hosted-sale banner, rows with chevrons, two phone contacts and a long disclaimer.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "2b39280d7cda8fed"
+    },
+    {
+      "id": "92w2v69a",
+      "file": "20190609_040626000_iOS.png",
+      "title": "Directions map app chooser sheet",
+      "description": "Action sheet offering two map apps or Cancel over a dimmed foreclosure property page.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b4d568b3cab4e546"
+    }
+  ]
+}

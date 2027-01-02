@@ -1,0 +1,465 @@
+{
+  "name": "Dovetail",
+  "category": "Research & Search",
+  "styles": [],
+  "tags": [
+    "Research Repository",
+    "Categorization",
+    "Sidebar Navigation",
+    "Document Editor",
+    "Workspace"
+  ],
+  "screenshots": [
+    {
+      "id": "gj5ykwdk",
+      "file": "Screen Shot 2021-09-20 at 9.40.00 AM.png",
+      "title": "Research projects grouped by category",
+      "description": "Projects page with a left sidebar and folder cards listing projects with icons and dates, plus new project and new category rows.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "c3a1b49766a7e817"
+    },
+    {
+      "id": "yvges4bd",
+      "file": "Screen Shot 2021-09-20 at 9.40.10 AM.png",
+      "title": "New project modal with template cards",
+      "description": "Dialog offering a blank project or coloured templates for inquiry, interview, persona and usability work, with a manage templates link.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "525d69b8803c4984"
+    },
+    {
+      "id": "bsm58r4h",
+      "file": "Screen Shot 2021-09-20 at 9.40.23 AM.png",
+      "title": "Project icon and colour picker popover",
+      "description": "Readme editor with a popover grid of illustrated icons, large preview and colour swatches above template text.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Icon",
+        "Badge",
+        "Table"
+      ],
+      "hash": "ec9aacc1f9818920"
+    },
+    {
+      "id": "p886e4ac",
+      "file": "Screen Shot 2021-09-20 at 9.40.31 AM.png",
+      "title": "Project readme with suggested sections",
+      "description": "Rich text readme with icon, title and placeholder Goals, Hypotheses and plan headings under a formatting toolbar.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "bf2dfc2a066b27df"
+    },
+    {
+      "id": "ppb600xq",
+      "file": "Screen Shot 2021-09-20 at 9.40.39 AM.png",
+      "title": "Readme with participant schedule table",
+      "description": "Scrolled research readme showing background, requirement bullets and a table of participants, roles, interviewer and completion.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Table",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "d1c98264a7904b7a"
+    },
+    {
+      "id": "07msktxg",
+      "file": "Screen Shot 2021-09-20 at 9.40.48 AM.png",
+      "title": "Research data board with coloured columns",
+      "description": "Kanban-style board of data sources such as observations, survey responses and interviews, each a tinted column of note cards.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Divider",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "20f8948fe1e29b1d"
+    },
+    {
+      "id": "1p4fexs8",
+      "file": "Screen Shot 2021-09-20 at 9.40.58 AM.png",
+      "title": "Import data source chooser",
+      "description": "Full-screen overlay with two large options: create notes from a spreadsheet or connect apps through an automation service.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Card"
+      ],
+      "hash": "83428a62ff78fcb2"
+    },
+    {
+      "id": "m6r85v1k",
+      "file": "Screen Shot 2021-09-20 at 9.41.06 AM.png",
+      "title": "CSV import column mapping",
+      "description": "Map columns step with a preview table, type dropdowns with one column chosen as title, a sentiment analysis checkbox and import button.",
+      "tags": [
+        "Map",
+        "Accordion",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button",
+        "Tile"
+      ],
+      "hash": "ffc4928dc5b14314"
+    },
+    {
+      "id": "ve22gx5f",
+      "file": "Screen Shot 2021-09-20 at 9.41.15 AM.png",
+      "title": "Integration quick start template gallery",
+      "description": "Three-column grid of automation cards for email, ticket, form and spreadsheet sources, each with a Get started button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Grid List"
+      ],
+      "hash": "1cfcf55fc9f8ab29"
+    },
+    {
+      "id": "742yq965",
+      "file": "Screen Shot 2021-09-20 at 9.41.24 AM.png",
+      "title": "New note modal during file upload",
+      "description": "Untitled note in an overlay with a tips banner, custom field rows, a dark video placeholder and an upload in progress toast.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Banner",
+        "Card",
+        "Divider"
+      ],
+      "hash": "819af6fd65459b24"
+    },
+    {
+      "id": "q7k0ptqk",
+      "file": "Screen Shot 2021-09-20 at 9.41.32 AM.png",
+      "title": "Uploaded interview video with transcribe prompt",
+      "description": "Note page with a video embed, a Transcribe this file banner with Begin button and chips for adding media or tables.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker"
+      ],
+      "hash": "f249918ca4513ce6"
+    },
+    {
+      "id": "42wb9902",
+      "file": "Screen Shot 2021-09-20 at 9.41.42 AM.png",
+      "title": "Interview video with generated transcript",
+      "description": "Note with the video on top, a highlight hint box and a timestamped transcript split by numbered speakers.",
+      "tags": [
+        "Video Player",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker"
+      ],
+      "hash": "3094d4ac9623eb47"
+    },
+    {
+      "id": "1k99f3gb",
+      "file": "Screen Shot 2021-09-20 at 9.41.54 AM.png",
+      "title": "Rename transcript speaker popover",
+      "description": "Transcript with a small popover to rename a speaker or change speaker, with a highlighted word in the text.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Editable Text"
+      ],
+      "hash": "0df052f75540aaab"
+    },
+    {
+      "id": "6kcpfzkm",
+      "file": "Screen Shot 2021-09-20 at 9.42.12 AM.png",
+      "title": "Add custom field with type menu",
+      "description": "Interview note with field list and a popover naming a new field, its type submenu listing boolean, date, number and URL.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "92fc28e13b98a608"
+    },
+    {
+      "id": "50tc3zk2",
+      "file": "Screen Shot 2021-09-20 at 9.42.22 AM.png",
+      "title": "Create a tag from highlighted transcript",
+      "description": "Yellow-highlighted passage with an inline tag search offering to create a new tag, and a floating video preview.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "f011bab96b627762"
+    },
+    {
+      "id": "wgafjvgy",
+      "file": "Screen Shot 2021-09-20 at 9.42.29 AM.png",
+      "title": "Tagged transcript with margin labels",
+      "description": "Highlighted transcript passage with green tag chips and counts in the right margin and a floating video player.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f1f6c54c86056180"
+    },
+    {
+      "id": "qd3vqfty",
+      "file": "Screen Shot 2021-09-20 at 9.42.37 AM.png",
+      "title": "Tag board with one ungrouped column",
+      "description": "Tags page with a single column of coloured tag chips showing highlight counts and a New group placeholder.",
+      "tags": [
+        "Kanban Board",
+        "Tile",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ba20246f042a2935"
+    },
+    {
+      "id": "xp8bwy9h",
+      "file": "Screen Shot 2021-09-20 at 9.42.46 AM.png",
+      "title": "Tag group colour and actions menu",
+      "description": "Two tag groups, one tinted pink, with a column menu showing colour swatches, collapse, sort, move and delete.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "e475a38dd50df4ae"
+    },
+    {
+      "id": "96cr0jv5",
+      "file": "Screen Shot 2021-09-20 at 9.42.55 AM.png",
+      "title": "Tag detail modal with video highlights",
+      "description": "Overlay showing a tag chip, description, comment field and highlight cards with video thumbnails, filter and sort.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Color Picker"
+      ],
+      "hash": "9ad0585bc87445c5"
+    },
+    {
+      "id": "0x1ew1en",
+      "file": "Screen Shot 2021-09-20 at 9.43.07 AM.png",
+      "title": "Tag highlight cards with playing clip",
+      "description": "Scrolled tag modal with video cards, transcript excerpts with pink highlighted quotes and one clip showing player controls.",
+      "tags": [
+        "Home",
+        "Avatar"
+      ],
+      "hash": "6915120ccd1c0f3e"
+    },
+    {
+      "id": "qmzq3qnh",
+      "file": "Screen Shot 2021-09-20 at 9.43.16 AM.png",
+      "title": "Highlight count bar chart with tag filters",
+      "description": "Horizontal bar chart of tags coloured by group, with a right panel of grouped checkboxes and counts.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Accordion",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "09988e3f436b0ff3"
+    },
+    {
+      "id": "hvnpmgvh",
+      "file": "Screen Shot 2021-09-20 at 9.43.26 AM.png",
+      "title": "Highlight count donut chart by group",
+      "description": "Two-ring donut chart with labelled tag segments and a filter panel with some groups collapsed.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "481f39acd5259be5"
+    },
+    {
+      "id": "4dgpwybe",
+      "file": "Screen Shot 2021-09-20 at 9.43.34 AM.png",
+      "title": "Highlight count radar plot",
+      "description": "Purple radar chart across tag axes with chart, metric and download controls and grouped checkbox filters.",
+      "tags": [
+        "Dashboard",
+        "Radio Button",
+        "Segmented Control",
+        "Table",
+        "Tile"
+      ],
+      "hash": "f1c12fca6926de63"
+    },
+    {
+      "id": "y0260rac",
+      "file": "Screen Shot 2021-09-20 at 9.43.50 AM.png",
+      "title": "Highlights table with two filters",
+      "description": "Table of quote, video clip, tags and participant with a filter popover combining a tag condition and segment text.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "5ee0304c9d20fbda"
+    },
+    {
+      "id": "y9hr1vz5",
+      "file": "Screen Shot 2021-09-20 at 9.43.58 AM.png",
+      "title": "Insights gallery with published and drafts",
+      "description": "Card grid of research findings with cover photos, dates and draft labels, tabs and a new insight card.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b36fd5bf46d8d3d5"
+    },
+    {
+      "id": "nw5gzb52",
+      "file": "Screen Shot 2021-09-20 at 9.44.19 AM.png",
+      "title": "Published insight article with evidence",
+      "description": "Long-form insight with a wide cover photo, headline, summary paragraph and an Evidence section, with a published toggle.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "dca4670399ec5a1b"
+    },
+    {
+      "id": "gtssfd87",
+      "file": "analysis-hero.mp4",
+      "title": "Transcript tagging with floating video",
+      "description": "Top navigation above a note editor with multicolour highlighted paragraphs, tag chips in the margin and a picture-in-picture speaker.",
+      "tags": [],
+      "hash": "63f6e04a9df60ea2"
+    },
+    {
+      "id": "f5xhepxn",
+      "file": "charts.mp4",
+      "title": "Radar plot with chart type menu",
+      "description": "Orange radar chart with an open menu switching between bar, pie, treemap and radar for tags or tag groups.",
+      "tags": [],
+      "hash": "a2b5d3061640b633"
+    },
+    {
+      "id": "c689n5ps",
+      "file": "highlight-table.mp4",
+      "title": "Highlights table with bulk selection bar",
+      "description": "Quote table with video thumbnails, tags and participants, an orange bar for two selected rows and a floating video.",
+      "tags": [],
+      "hash": "301fcd62bfc44d17"
+    },
+    {
+      "id": "8tggzk0c",
+      "file": "people.mp4",
+      "title": "Participant profile record modal",
+      "description": "Person detail overlay with circular photo, fields for country, consent, usage and persona, and an empty references section.",
+      "tags": [],
+      "hash": "591d0b16c30e2ebf"
+    },
+    {
+      "id": "36q9ee1j",
+      "file": "story-add-search.mp4",
+      "title": "Search results with add to story menu",
+      "description": "Global search showing video quote cards with matched words bold, and a popover to pick or create a story.",
+      "tags": [],
+      "hash": "d14973c285f47b4d"
+    },
+    {
+      "id": "n1pwqgme",
+      "file": "story-comment-like.mp4",
+      "title": "Research story with comment thread",
+      "description": "Canvas of a summary block and quote video cards under a headline, with an open comment popover and collaborator avatars.",
+      "tags": [],
+      "hash": "9ebbe08bd5227678"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "name": "Superagent",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "AI Agent",
+    "Research",
+    "Financial Analysis",
+    "Workflow Automation",
+    "Intelligence",
+    "Report Generation"
+  ],
+  "screenshots": [
+    {
+      "id": "mqdqkccd",
+      "file": "Screenshot 2026-01-28 at 2.29.50 PM.png",
+      "title": "Optional promo code step on sign-up",
+      "description": "Small card on deep blue with a promo code field, Next and Skip buttons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d81ff5ef22cb483f"
+    },
+    {
+      "id": "2za8a50w",
+      "file": "Screenshot 2026-01-28 at 2.29.58 PM.png",
+      "title": "Personalize experience form with company details",
+      "description": "Card on blue asking company name, industry and job title, with Submit and Skip.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "ed3fc8a875cd3e38"
+    },
+    {
+      "id": "ctv9hmnh",
+      "file": "Screenshot 2026-01-28 at 2.30.26 PM.png",
+      "title": "Assignment prompt home loading suggestions",
+      "description": "Centred question with a prompt box, four output format cards and a spinner while suggestions are personalized.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Card",
+        "Loading Indicator"
+      ],
+      "hash": "f14dc1d097cb2790"
+    },
+    {
+      "id": "v3c7sbp4",
+      "file": "Screenshot 2026-01-28 at 2.30.46 PM.png",
+      "title": "Output format menu on prompt box",
+      "description": "Dropdown from the settings icon listing report, slides, document and website, above suggested task cards.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "6ebb49090788f339"
+    },
+    {
+      "id": "nffwhvb8",
+      "file": "Screenshot 2026-01-28 at 2.30.52 PM.png",
+      "title": "Report quality submenu with two levels",
+      "description": "Nested flyout offering enhanced or standard beside the format menu.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "3c87fd884b331891"
+    },
+    {
+      "id": "ekj997pj",
+      "file": "Screenshot 2026-01-28 at 2.31.25 PM.png",
+      "title": "Filled research prompt ready to run",
+      "description": "Typed multi-line request with a removable report chip and an enabled Run button, suggestions below.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Card"
+      ],
+      "hash": "3781025de3c37679"
+    },
+    {
+      "id": "1ktvvxkq",
+      "file": "Screenshot 2026-01-28 at 2.31.58 PM.png",
+      "title": "Research plan overview during planning stage",
+      "description": "Chat column with progress stages beside numbered cards explaining task breakdown and subagent deployment.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Banner",
+        "Avatar",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "768dc923dec8af12"
+    },
+    {
+      "id": "23nz5ywa",
+      "file": "Screenshot 2026-01-28 at 2.32.01 PM.png",
+      "title": "Plan overview with deliver findings step",
+      "description": "Same explainer with a third card for delivering the report and the animation showing a verifying state.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "6ff856e6d9421794"
+    },
+    {
+      "id": "kr5hf4fg",
+      "file": "Screenshot 2026-01-28 at 2.32.57 PM.png",
+      "title": "Parallel subagents searching with live feed",
+      "description": "Three columns: chat stages, numbered colour-coded agent cards with progress bars, and one agent's feed and checklist.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Segmented Control",
+        "Table"
+      ],
+      "hash": "b53d996c6eb6ee6e"
+    },
+    {
+      "id": "12gmbvds",
+      "file": "Screenshot 2026-01-28 at 2.33.21 PM.png",
+      "title": "Subagent list with several completed",
+      "description": "Agent cards mixing completed and reflecting states, with the first agent's search log open at right.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Button",
+        "Divider"
+      ],
+      "hash": "33462cf4e5e8f455"
+    },
+    {
+      "id": "r2ayd8kf",
+      "file": "Screenshot 2026-01-28 at 2.33.27 PM.png",
+      "title": "Completed subagent detail with search log",
+      "description": "A finished agent selected, showing its completed web searches and checklist while others wrap up.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "c84f42af78a58707"
+    },
+    {
+      "id": "0v8r9219",
+      "file": "Screenshot 2026-01-28 at 2.38.14 PM.png",
+      "title": "Report drafting beside completed subagents",
+      "description": "Report text streaming in the left column, all visible agent cards completed and one agent's detail on the right.",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Divider"
+      ],
+      "hash": "521bec7c2a501cd1"
+    },
+    {
+      "id": "02p7xmwv",
+      "file": "Screenshot 2026-01-28 at 2.41.48 PM.png",
+      "title": "Finished research report in chat",
+      "description": "Centred long-form report with executive summary, headings and inline citation numbers above a follow-up composer.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "e25f5337e2e98624"
+    },
+    {
+      "id": "7wgbdfse",
+      "file": "Screenshot 2026-01-28 at 2.41.57 PM.png",
+      "title": "Chat info modal listing report sources",
+      "description": "Dialog with sources, files and activity tabs, filter counts and numbered data source rows over the dimmed report.",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Table",
+        "Search Bar"
+      ],
+      "hash": "c55f81d1de7f5c40"
+    },
+    {
+      "id": "s0p7q535",
+      "file": "Screenshot 2026-01-28 at 2.42.07 PM.png",
+      "title": "Report conclusion with expanded task sidebar",
+      "description": "End of the report with sources and activity links, and a left sidebar listing the task and account.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "ecdbca9093a5e00b"
+    },
+    {
+      "id": "8erg0r12",
+      "file": "SuperAgent_NewUser_Flow.mp4",
+      "title": "Marketing page with research feature cards",
+      "description": "Browser view of a landing page with an embedded report preview, two-tone headline and three feature cards.",
+      "tags": [],
+      "hash": "e74450d3dcf75e85"
+    }
+  ]
+}

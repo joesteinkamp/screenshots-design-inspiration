@@ -1,0 +1,186 @@
+{
+  "name": "ChatGPT",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Minimalist",
+    "Modern"
+  ],
+  "tags": [
+    "Conversational AI",
+    "Sidebar Navigation",
+    "Chat Interface",
+    "Workspace"
+  ],
+  "screenshots": [
+    {
+      "id": "zfxa9g2a",
+      "file": "Screenshot 2024-04-01 at 9.18.51 AM.png",
+      "title": "Company strategy comparison chat answer",
+      "description": "Chat with left history sidebar, a user comparison question and a long structured reply with numbered headings and bullets.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "783acaecdc731a33"
+    },
+    {
+      "id": "pm82wx09",
+      "file": "Screenshot 2024-04-01 at 9.19.06 AM.png",
+      "title": "Middle of long comparison with section headings",
+      "description": "Chat response scrolled midway, showing manufacturing and technology sections with nested bullets and a scroll-to-bottom arrow.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4b003d6996ccc586"
+    },
+    {
+      "id": "sp491601",
+      "file": "Screenshot 2024-04-01 at 9.19.10 AM.png",
+      "title": "End of comparison answer with conclusion",
+      "description": "Final sections of a long chat reply with a concluding paragraph and read aloud, copy and regenerate icons above the composer.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "6c7b4c92b0b477de"
+    },
+    {
+      "id": "3z2q37j4",
+      "file": "Screenshot 2024-04-01 at 9.21.14 AM.png",
+      "title": "Comparison table generated in chat",
+      "description": "Chat reply containing a three-column table contrasting two companies by aspect, followed by a summary sentence.",
+      "tags": [
+        "Home",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "819a9defdf34f4fe"
+    },
+    {
+      "id": "9d5p505m",
+      "file": "Screenshot 2026-07-10 at 9.30.57 PM.png",
+      "title": "Desktop app welcome screen streaming greeting",
+      "description": "Dark desktop window with a personal greeting and text fading in, colourful blurred light streaks behind it.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "e9955f35cf377114"
+    },
+    {
+      "id": "gx3713n3",
+      "file": "Screenshot 2026-07-10 at 9.31.00 PM.png",
+      "title": "Onboarding role selection with radio grid",
+      "description": "Dark onboarding screen asking to confirm the user's role in a three-column radio grid, with a personalised tasks checkbox and Continue.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Radio Button",
+        "Checkbox",
+        "Page Control",
+        "Tab",
+        "Progress Indicator"
+      ],
+      "hash": "72d7bce2c501fc21"
+    },
+    {
+      "id": "7s4zke2k",
+      "file": "Screenshot 2026-07-10 at 9.31.05 PM.png",
+      "title": "Onboarding reply streaming after role choice",
+      "description": "Dark conversational onboarding with the chosen role shown as a chat bubble, a response typing in, Skip link and step dashes.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ba08142a59fc9d9c"
+    },
+    {
+      "id": "03dsmv2y",
+      "file": "Screenshot 2026-07-10 at 9.31.09 PM.png",
+      "title": "Onboarding starter task cards",
+      "description": "Dark conversational onboarding offering four starter task cards with app icons, such as leaving a note or making a chart.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "054e1131d6f451ff"
+    },
+    {
+      "id": "dn0dcfe5",
+      "file": "Screenshot 2026-07-10 at 9.31.35 PM.png",
+      "title": "Desktop folder access permission request",
+      "description": "Onboarding chat asking for folder access, with an inline permission card offering Not now and Allow access buttons.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Dialog",
+        "Drawer",
+        "Tooltip"
+      ],
+      "hash": "252d882b1728826a"
+    },
+    {
+      "id": "h2xnyjkh",
+      "file": "Screenshot 2026-07-10 at 9.31.45 PM.png",
+      "title": "Starter task sent, awaiting reply",
+      "description": "Dark onboarding with the selected task card highlighted and its message sent, the area below still empty.",
+      "tags": [
+        "Action Option",
+        "Button"
+      ],
+      "hash": "06ac00afc8f67ecf"
+    },
+    {
+      "id": "7s23gmjg",
+      "file": "Screenshot 2026-07-10 at 9.32.27 PM.png",
+      "title": "New model announcement modal on work home",
+      "description": "Dark desktop app with a popup introducing a new model with gradient art and a try button, over the home screen and setup checklist.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Multi-Column Layout",
+        "Button",
+        "Rating Control",
+        "Dialog"
+      ],
+      "hash": "568291e600636f15"
+    },
+    {
+      "id": "jpcej8dk",
+      "file": "Screenshot 2026-07-10 at 9.32.37 PM.png",
+      "title": "Agent work home with suggested task cards",
+      "description": "Dark desktop app with sidebar and setup checklist, a centred what-to-work-on prompt, four suggestion cards and a composer.",
+      "tags": [
+        "Home",
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "a04b729e24e575e9"
+    }
+  ]
+}

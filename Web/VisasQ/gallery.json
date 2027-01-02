@@ -1,0 +1,487 @@
+{
+  "name": "VisasQ",
+  "category": "Expert Networks",
+  "styles": [
+    "Professional"
+  ],
+  "tags": [
+    "Knowledge Sharing",
+    "Marketplace"
+  ],
+  "screenshots": [
+    {
+      "id": "6bwa7d42",
+      "file": "Screen Shot 2021-12-16 at 7.48.43 PM.png",
+      "title": "Sign up with social or email",
+      "description": "Registration page split into a LinkedIn apply card and an email signup card with consent checkboxes and a contact footer.",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "1bd014fd56159811"
+    },
+    {
+      "id": "g9kytcx5",
+      "file": "Screen Shot 2021-12-16 at 7.48.51 PM.png",
+      "title": "LinkedIn authorization consent screen",
+      "description": "Third-party access screen listing the email and profile data requested, with Cancel and Allow buttons.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Toast"
+      ],
+      "hash": "2813705abfee6845"
+    },
+    {
+      "id": "z7ctgv68",
+      "file": "Screen Shot 2021-12-16 at 7.49.07 PM.png",
+      "title": "Profile step of advisor registration",
+      "description": "Three-step form with name, password, phone, country, time zone and language fields, and a Next button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "458bb6f0a1ffc991"
+    },
+    {
+      "id": "8xyxrxmd",
+      "file": "Screen Shot 2021-12-16 at 7.49.49 PM.png",
+      "title": "Language proficiency dropdown in profile form",
+      "description": "Filled profile step with a native select menu open listing proficiency levels.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "49499c37d9219202"
+    },
+    {
+      "id": "mxfzvydg",
+      "file": "Screen Shot 2021-12-16 at 7.49.57 PM.png",
+      "title": "Second language row with validation highlight",
+      "description": "Profile form with an added language row whose empty selects are outlined red, each row removable.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "b440fdf78f3acb01"
+    },
+    {
+      "id": "v0q1r0ev",
+      "file": "Screen Shot 2021-12-16 at 7.50.09 PM.png",
+      "title": "Blank work history registration step",
+      "description": "Second step with company, title, date range selects, present checkbox, add history and profile URL fields.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button",
+        "Link"
+      ],
+      "hash": "57e9610652a34c8d"
+    },
+    {
+      "id": "nv680dxa",
+      "file": "Screen Shot 2021-12-16 at 7.50.43 PM.png",
+      "title": "Completed current role in work history",
+      "description": "Work history step filled in with Present ticked, hiding the end date fields.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "93c9d0358143dc93"
+    },
+    {
+      "id": "qb79fhec",
+      "file": "Screen Shot 2021-12-16 at 7.50.50 PM.png",
+      "title": "Hourly rate registration step",
+      "description": "Final step with an explanation of payment, a dollar rate field and a red Register button.",
+      "tags": [
+        "Signup",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3cf6f9d1c9b15996"
+    },
+    {
+      "id": "hsdbazf6",
+      "file": "Screen Shot 2021-12-16 at 7.50.58 PM.png",
+      "title": "Profile summary with training required banner",
+      "description": "Account home with a red alert to take advisor training, a label-value profile card and a referral section.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "82e9c81d59e14663"
+    },
+    {
+      "id": "zyn8gt1h",
+      "file": "Screen Shot 2021-12-16 at 7.51.05 PM.png",
+      "title": "Profile summary and refer a colleague",
+      "description": "Scrolled account home showing the profile card, Edit profile, a referral panel and the contact footer.",
+      "tags": [
+        "My Account & Profile",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "cd5f06c022170cdc"
+    },
+    {
+      "id": "0nxkrgjy",
+      "file": "Screen Shot 2021-12-16 at 7.51.12 PM.png",
+      "title": "Registration thank you with referral link",
+      "description": "Confirmation banner above a referral card with a reward note, copyable invite link and back to home.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "ceef4cdfb5c38264"
+    },
+    {
+      "id": "b82zc5xq",
+      "file": "Screen Shot 2021-12-16 at 7.51.20 PM.png",
+      "title": "Advisor training introduction card",
+      "description": "Single card explaining a short required compliance course with a Start button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "54eb08c50375b433"
+    },
+    {
+      "id": "ftmyaadg",
+      "file": "Screen Shot 2021-12-16 at 7.51.23 PM.png",
+      "title": "Training page 1: shareable expertise",
+      "description": "Course card with progress bar defining the expertise that may be shared, with examples, Back and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e5e52f3672855d7a"
+    },
+    {
+      "id": "hd5qe8fw",
+      "file": "Screen Shot 2021-12-16 at 7.51.26 PM.png",
+      "title": "Training page 2: prohibited information",
+      "description": "Text card about confidential information that must not be shared, with bulleted examples.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c5aba3d1b8439ebe"
+    },
+    {
+      "id": "40seggv5",
+      "file": "Screen Shot 2021-12-16 at 7.51.33 PM.png",
+      "title": "Training page 3: insider information",
+      "description": "Course card defining unreleased material facts with a list of categories.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "965f8007bb6235a7"
+    },
+    {
+      "id": "m76376g9",
+      "file": "Screen Shot 2021-12-16 at 7.51.39 PM.png",
+      "title": "Case study on web marketing advice",
+      "description": "Question and answer card in a training course, answered yes with an explanation and caveats.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4d3cd4f734d85251"
+    },
+    {
+      "id": "mvn3fd32",
+      "file": "Screen Shot 2021-12-16 at 7.51.46 PM.png",
+      "title": "Case study on competitor opinions",
+      "description": "Training scenario about discussing a competitor from public sources, with the answer below.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e1e4b33686acd8c4"
+    },
+    {
+      "id": "176qtyyq",
+      "file": "Screen Shot 2021-12-16 at 7.51.56 PM.png",
+      "title": "Case study on stock-moving rumors",
+      "description": "Training scenario about sharing a merger rumor, answered no with reasoning.",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5d065bfcae820e69"
+    },
+    {
+      "id": "sqjbfm7r",
+      "file": "Screen Shot 2021-12-16 at 7.52.03 PM.png",
+      "title": "Training rule on competitor client requests",
+      "description": "Card seven of the course forbidding requests from competitors, with two example cases.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "24c0293aad236eb9"
+    },
+    {
+      "id": "7cnxc3t6",
+      "file": "Screen Shot 2021-12-16 at 7.52.10 PM.png",
+      "title": "Training rule on harming your employer",
+      "description": "Course card about conflicts that disadvantage an employer, with two examples.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f987a7f94753bb88"
+    },
+    {
+      "id": "w0bm7wsa",
+      "file": "Screen Shot 2021-12-16 at 7.52.17 PM.png",
+      "title": "Training rule on licensed professional services",
+      "description": "Card on legally restricted services with acceptable and unacceptable examples.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "56c4014c4050c030"
+    },
+    {
+      "id": "8n5msxna",
+      "file": "Screen Shot 2021-12-16 at 7.52.26 PM.png",
+      "title": "Training rule banning investment advice",
+      "description": "Short course card saying advisors may not recommend buying or selling financial instruments.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a4c80dec7723cb26"
+    },
+    {
+      "id": "d0np69fa",
+      "file": "Screen Shot 2021-12-16 at 7.52.33 PM.png",
+      "title": "Training page on client confidentiality duties",
+      "description": "Dense card listing obligations to protect requester information, with a liability note.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "15a980458128ad5e"
+    },
+    {
+      "id": "p1v8emvn",
+      "file": "Screen Shot 2021-12-16 at 7.52.39 PM.png",
+      "title": "Case study on disclosing interview contents",
+      "description": "Training scenario about telling a friend about a client interview, answered no.",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "42ba2ba43b137744"
+    },
+    {
+      "id": "h20kkz7p",
+      "file": "Screen Shot 2021-12-16 at 7.52.46 PM.png",
+      "title": "Training page on third party rights",
+      "description": "Course card about copyright ownership of deliverables, progress bar nearly full.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "38e53f518b06e33c"
+    },
+    {
+      "id": "a0trjqa9",
+      "file": "Screen Shot 2021-12-16 at 7.52.54 PM.png",
+      "title": "Final training page on registration bans",
+      "description": "Last card listing who may not register, with Back and I understood buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "efec0062f4f83e4b"
+    },
+    {
+      "id": "c9cmp5pf",
+      "file": "Screen Shot 2021-12-16 at 7.53.01 PM.png",
+      "title": "Employee rules branching choice",
+      "description": "Card asking current employees to continue with Next and others to End, with a red note.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "889492f62f684e10"
+    },
+    {
+      "id": "d03mmkx2",
+      "file": "Screen Shot 2021-12-16 at 7.53.07 PM.png",
+      "title": "Special rules acknowledgment notice",
+      "description": "Brief card explaining why rules for employed advisors matter, with a single Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "4073688a52f410cb"
+    },
+    {
+      "id": "5zzsxwqn",
+      "file": "Screen Shot 2021-12-16 at 7.53.14 PM.png",
+      "title": "Government guideline excerpt for side work",
+      "description": "Long quoted regulatory text on concurrent employment inside a training card with Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "f9dac38b37d67ac0"
+    },
+    {
+      "id": "vq19pm9y",
+      "file": "Screen Shot 2021-12-16 at 7.53.20 PM.png",
+      "title": "Agreement 1: no competitive relationship",
+      "description": "Numbered pledge with an unchecked box and a disabled I agree button.",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Page Control",
+        "Banner"
+      ],
+      "hash": "411a2b445fb15606"
+    },
+    {
+      "id": "bkzsr0zm",
+      "file": "Screen Shot 2021-12-16 at 7.53.27 PM.png",
+      "title": "Agreement 2: confidentiality duties, unchecked",
+      "description": "Second pledge card about confidentiality with an empty checkbox and disabled agree button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "ce15074493c87f7a"
+    },
+    {
+      "id": "s65jfv6s",
+      "file": "Screen Shot 2021-12-16 at 7.53.33 PM.png",
+      "title": "Agreement 3: no conflict of interest",
+      "description": "Pledge card with the checkbox ticked and I agree enabled.",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "db3a4a8f21137803"
+    },
+    {
+      "id": "faqkx5f0",
+      "file": "Screen Shot 2021-12-16 at 7.53.39 PM.png",
+      "title": "Agreement 4: protect employer reputation",
+      "description": "Checked pledge not to discredit the employer, with Back and I agree.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a40a8646ada777e2"
+    },
+    {
+      "id": "8nqc7bnx",
+      "file": "Screen Shot 2021-12-16 at 7.53.46 PM.png",
+      "title": "Agreement 5: no excessive working hours",
+      "description": "Checked pledge about total working hours, progress bar at five of six.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "ebff02a55ae52816"
+    },
+    {
+      "id": "ykwadyby",
+      "file": "Screen Shot 2021-12-16 at 7.53.52 PM.png",
+      "title": "Agreement 6: employer rules confirmation",
+      "description": "Last pledge with an unchecked box confirming permission and legality, agree disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "6f82612cba0590c9"
+    },
+    {
+      "id": "mb5wgsb7",
+      "file": "Screen Shot 2021-12-16 at 7.53.59 PM.png",
+      "title": "Compliance training completed screen",
+      "description": "Completion card with a terms link, contact line and Back to home button.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c5e2c8a871c35efc"
+    }
+  ]
+}

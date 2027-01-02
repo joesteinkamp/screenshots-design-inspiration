@@ -1,0 +1,104 @@
+{
+  "name": "Instapage",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Clean",
+    "Minimalist"
+  ],
+  "tags": [
+    "Onboarding",
+    "Sign-up Flow",
+    "Grid Layout",
+    "Marketing"
+  ],
+  "screenshots": [
+    {
+      "id": "rfnzhmcd",
+      "file": "5c0972c43ae945ea21da6c46_Demio - Step 5-p-1080.png",
+      "title": "Onboarding modal to invite team or build",
+      "description": "Dialog over a dimmed template gallery offering two illustrated choices, Invite my team or Create my page.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Dialog"
+      ],
+      "hash": "c491fd781c2cfd76"
+    },
+    {
+      "id": "01zcgzr8",
+      "file": "5c0972ec6e75a0392446439b_Instapage - Step 1-p-1080.png",
+      "title": "Trial signup with testimonial portrait panel",
+      "description": "Split screen with a large customer photo and quote at left and a filled signup card with Google option and Next at right.",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "fc9e057f3c9e07c0"
+    },
+    {
+      "id": "geq0hpw1",
+      "file": "5c0972ef3ae945d021da6c65_Instapage - Step 2-p-1080.png",
+      "title": "Trial signup company details step",
+      "description": "Second signup card with company, role, size, industry and ad budget dropdowns and a Finish button, beside the testimonial photo.",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "79ad248e4ae28df9"
+    },
+    {
+      "id": "99edbypb",
+      "file": "5c0972f3179c1ca0b40fdcfc_Instapage - Step 3-p-1080.png",
+      "title": "Privacy compliance summary with consent checkboxes",
+      "description": "Signup step showing a GDPR explanation with bullets, two checked consent boxes and a Sign Up button beside the testimonial panel.",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "7b01d1349b8e1d90"
+    },
+    {
+      "id": "e45e939h",
+      "file": "5c0972f66e75a032334643a0_Instapage - Step 4-p-1080.png",
+      "title": "Welcome modal asking primary goal",
+      "description": "Dialog over a dimmed gallery with a welcome banner, five radio options for the main goal and a Let's go button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "e2d89d040a3461c7"
+    },
+    {
+      "id": "b32mwakt",
+      "file": "5c0972fb973d4d31cbabc839_Instapage - Step 6-p-1080.png",
+      "title": "Landing page template gallery with category filters",
+      "description": "Three-column grid of page template thumbnails starting with a blank page, checkbox category filters, trial countdown and Upgrade button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "51f617ede77df48b"
+    }
+  ]
+}

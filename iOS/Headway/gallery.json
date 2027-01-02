@@ -1,0 +1,850 @@
+{
+  "name": "Headway",
+  "category": "Learning & Education",
+  "styles": [
+    "Illustrated",
+    "Blue Accents"
+  ],
+  "tags": [
+    "Onboarding",
+    "Rounded Buttons"
+  ],
+  "screenshots": [
+    {
+      "id": "07sqds5v",
+      "file": "IMG_8488.png",
+      "title": "Splash screen with spinner on blue",
+      "description": "Solid blue launch screen with the ladder icon, wordmark and loading spinner.",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Logo",
+        "Text Field"
+      ],
+      "hash": "ba796850b55b9ed5"
+    },
+    {
+      "id": "6hc3gcwv",
+      "file": "IMG_8489.png",
+      "title": "Notification pre-permission card",
+      "description": "Dimmed onboarding behind a card with a hand-and-coffee illustration, Allow Notifications button and Not now.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "ab87158838c04210"
+    },
+    {
+      "id": "574spt8a",
+      "file": "IMG_8490.png",
+      "title": "System notification alert over reading question",
+      "description": "iOS notification prompt on the dimmed onboarding question about weeks per book.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "804bc7f2fff45e69"
+    },
+    {
+      "id": "9ntvm4n1",
+      "file": "IMG_8491.png",
+      "title": "Provocative onboarding question on reading speed",
+      "description": "Illustration of a frustrated reader, a question with highlighted phrase, login link and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "33bb5d826e8c332c"
+    },
+    {
+      "id": "axcmzg8m",
+      "file": "IMG_8492.png",
+      "title": "Daily reading time wheel picker",
+      "description": "Onboarding question with a vertical minute picker and Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Slider",
+        "Button"
+      ],
+      "hash": "de2163328597d785"
+    },
+    {
+      "id": "cnzkt58x",
+      "file": "IMG_8493.png",
+      "title": "Weekly book goal slider",
+      "description": "Question with a winking character praising the goal, a large number and a slider.",
+      "tags": [
+        "Goal & Task",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c9816cb0873c7e6a"
+    },
+    {
+      "id": "1kzajycj",
+      "file": "IMG_8494.png",
+      "title": "Goal checklist with emoji, none chosen",
+      "description": "Card list of personal goals with emoji and empty circle selectors above Continue.",
+      "tags": [
+        "Goal & Task",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "ab822777969fb214"
+    },
+    {
+      "id": "keb1rksh",
+      "file": "IMG_8495.png",
+      "title": "Goal checklist with one selected",
+      "description": "Same goal cards with the first tinted and ticked.",
+      "tags": [
+        "Goal & Task",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "eefb7f32b360c522"
+    },
+    {
+      "id": "ctaqa307",
+      "file": "IMG_8496.png",
+      "title": "Value slide about 15-minute book summaries",
+      "description": "Illustration of an orange squeezed into a glass with a headline about bite-sized books and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fbfc8553e0f17cb5"
+    },
+    {
+      "id": "w42b1qzh",
+      "file": "IMG_8497.png",
+      "title": "Personalising loader with progress ring",
+      "description": "Large blue ring around a message that suitable books are being picked.",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "448a1b7be1449b90"
+    },
+    {
+      "id": "aq59rg19",
+      "file": "IMG_8498.png",
+      "title": "Personalised plan chart of reading growth",
+      "description": "Headline about finishing more books above a line chart from now to week four, and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8b09fc6a813b4d2d"
+    },
+    {
+      "id": "spf0mcyc",
+      "file": "IMG_8499.png",
+      "title": "Login options with Google and Apple",
+      "description": "Centred logo and prompt with two social buttons, an email link and a Later chip.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "97c12cad35abfcb0"
+    },
+    {
+      "id": "bt9smwzy",
+      "file": "IMG_8500.png",
+      "title": "Sign in with Apple explainer sheet",
+      "description": "Dark system sheet listing ease, privacy and hidden email benefits with Continue.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "5683f681c95561fd"
+    },
+    {
+      "id": "m03m4t7r",
+      "file": "IMG_8501.png",
+      "title": "Apple account sheet, email choice unset",
+      "description": "System sheet for creating an account with name and share or hide email radios, Continue disabled.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "9d8d332335d9ac1a"
+    },
+    {
+      "id": "y3b6c7d9",
+      "file": "IMG_8502.png",
+      "title": "Apple account sheet with hide email chosen",
+      "description": "The same sheet with the hide email radio ticked and Continue enabled.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "c0152d27a30a9fde"
+    },
+    {
+      "id": "atn4d97b",
+      "file": "IMG_8503.png",
+      "title": "Yearly trial paywall with location chips",
+      "description": "Illustration of a commuter, learn-anywhere headline with place tags, price terms, subscribe button and legal links.",
+      "tags": [
+        "Feature Info",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "caa659b04b08946c"
+    },
+    {
+      "id": "nhry5nej",
+      "file": "IMG_8504.png",
+      "title": "Free daily read locked gift popup",
+      "description": "Yellow card over the dimmed Discover page showing a strapped book to tap and unlock.",
+      "tags": [
+        "Browse & Discover",
+        "Illustration",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "6822d817fc902957"
+    },
+    {
+      "id": "h9znm7yx",
+      "file": "IMG_8505.png",
+      "title": "Unlocked daily read with listen or read",
+      "description": "Yellow popup revealing a book cover with countdown timer and split Listen and Read button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "10bdf52807a6d2a5"
+    },
+    {
+      "id": "b7erm9aa",
+      "file": "IMG_8506.png",
+      "title": "App rating prompt over book summary",
+      "description": "Star rating dialog with Not Now on the dimmed summary reader.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7c53faa5b5c09d5e"
+    },
+    {
+      "id": "rxbtrb6x",
+      "file": "IMG_8507.png",
+      "title": "Book summary reader first chapter",
+      "description": "Serif summary text under a title bar with contents and settings icons and floating play, audio and text toggles.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "db5f96c78922eb84"
+    },
+    {
+      "id": "kat8kx2y",
+      "file": "IMG_8508.png",
+      "title": "Audio player for first summary chapter",
+      "description": "Large book cover, chapter count and title, scrubber, speed, skip controls and audio or text switch.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Card",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "682255b7fa1176e3"
+    },
+    {
+      "id": "gzsxp254",
+      "file": "IMG_8509.png",
+      "title": "Audio player on second chapter",
+      "description": "Same player advanced to chapter two, with the previous-track button now active.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Icon"
+      ],
+      "hash": "1cfcc28c2010aae8"
+    },
+    {
+      "id": "gq1jdpxw",
+      "file": "IMG_8510.png",
+      "title": "Summary reader while audio plays",
+      "description": "Chapter two text with a floating pause button and audio and text toggles over it.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3cf2e4b22200199b"
+    },
+    {
+      "id": "64s094nb",
+      "file": "IMG_8511.png",
+      "title": "Summary insight callout and chapter pager",
+      "description": "Reader with a lightning-marked highlighted insight, share and save icons and previous or next chapter controls.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3b38f6c65005f5b6"
+    },
+    {
+      "id": "7krsd63f",
+      "file": "IMG_8512.png",
+      "title": "Summary chapter three with key insight",
+      "description": "Immersive reading view with heading, body text and a marked takeaway, toolbar hidden.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4f209e3c1a58f1dc"
+    },
+    {
+      "id": "291q972q",
+      "file": "IMG_8513.png",
+      "title": "Reader display settings sheet, light",
+      "description": "Bottom sheet with two theme swatches and text size steppers over the dimmed text.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7a032738bf449fae"
+    },
+    {
+      "id": "1cdvrzz4",
+      "file": "IMG_8514.png",
+      "title": "Reader display settings sheet, dark",
+      "description": "The same sheet with the dark swatch selected and the page text shown on charcoal.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "954020a0a5aa62fd"
+    },
+    {
+      "id": "6cpbf50x",
+      "file": "IMG_8515.png",
+      "title": "Chapter list sheet with current highlighted",
+      "description": "Numbered chapter list under Chapters and Insights tabs, the third row filled blue.",
+      "tags": [
+        "Class & Lesson Detail",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "b8a53e860a76973b"
+    },
+    {
+      "id": "t3yt9nya",
+      "file": "IMG_8516.png",
+      "title": "Key insights list sheet",
+      "description": "Insights tab listing takeaways with chapter labels, share and save icons.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "0ea6965d25017ed0"
+    },
+    {
+      "id": "gvtx72mq",
+      "file": "IMG_8517.png",
+      "title": "Text selection menu in summary reader",
+      "description": "Highlighted passage with handles and a popup offering Highlight, Look Up and Share.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fbb2295720b96e0d"
+    },
+    {
+      "id": "cfzga017",
+      "file": "IMG_8518.png",
+      "title": "Saved highlight shown in summary text",
+      "description": "Summary reader with a passage marked in pale cyan, title bar icons and floating play, audio and text controls.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "0af2917a12c49e1b"
+    },
+    {
+      "id": "s8m95fwd",
+      "file": "IMG_8519.png",
+      "title": "Insight added to repetition toast",
+      "description": "Insights list with one card icon ticked blue and a toast confirming it was added to spaced repetition.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "690d202dad88a1db"
+    },
+    {
+      "id": "qkwgbh44",
+      "file": "IMG_8520.png",
+      "title": "Discover home with free daily read",
+      "description": "Story-style book circles, a yellow countdown card for the free read, a Today for you shelf and a tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "62c4add1d8c3d182"
+    },
+    {
+      "id": "0dbm3yam",
+      "file": "IMG_8521.png",
+      "title": "Full-screen insight story card",
+      "description": "Mauve story slide with segment bars, a large takeaway quote, book title, share icons and a Summary link.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "22c906acebeecad2"
+    },
+    {
+      "id": "hds21z2g",
+      "file": "IMG_8522.png",
+      "title": "Book detail with locked listen and read",
+      "description": "Book cover, title and author, share, download and bookmark icons, split locked buttons and insight cards.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0aadc8b2f4d0d2bd"
+    },
+    {
+      "id": "0k189s05",
+      "file": "IMG_8523.png",
+      "title": "Book detail insights and description",
+      "description": "Scrolled book page with swipeable insight cards, a category chip and long description under pinned buttons.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "cda84aa48356bad1"
+    },
+    {
+      "id": "t96jbxqr",
+      "file": "IMG_8524.png",
+      "title": "Expanded insight card on book detail",
+      "description": "One olive insight card grown to full text with Show less, above the category and description.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "f3e82e0072041df0"
+    },
+    {
+      "id": "k285xgrf",
+      "file": "IMG_8525.png",
+      "title": "Book detail with bookmark saved",
+      "description": "Book page with the bookmark icon filled blue, locked Listen and Read and insights below.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "0f93c9a9f8486aa6"
+    },
+    {
+      "id": "zsmkea71",
+      "file": "IMG_8526.png",
+      "title": "Discover categories and new releases",
+      "description": "Scrolled discover feed with locked book covers, two rows of icon category chips and a new releases shelf.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Button",
+        "Divider"
+      ],
+      "hash": "ef78faa68c00ea9d"
+    },
+    {
+      "id": "e4kf4189",
+      "file": "IMG_8527.png",
+      "title": "Discover collections banners",
+      "description": "Feed section with locked book covers and large illustrated collection cards side by side.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "a7b9e70d78127c43"
+    },
+    {
+      "id": "ffzn5wt3",
+      "file": "IMG_8528.png",
+      "title": "Collection grid of locked books",
+      "description": "Collection page showing a two-column grid of illustrated covers with lock icons and authors.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "062e0123dede8ec0"
+    },
+    {
+      "id": "h9kyecgf",
+      "file": "IMG_8529.png",
+      "title": "Library books tab with continue and next",
+      "description": "Library with Books and Highlights tabs, a book in progress with download and menu icons, and one queued.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "45c10d23fabde7f9"
+    },
+    {
+      "id": "apc9870p",
+      "file": "IMG_8530.png",
+      "title": "Library highlights tab grouped by book",
+      "description": "Highlights tab with a single book row and its highlight count.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Button",
+        "Tab"
+      ],
+      "hash": "1dc00170035fcd79"
+    },
+    {
+      "id": "md1t8cqx",
+      "file": "IMG_8531.png",
+      "title": "Highlight quotes for one book",
+      "description": "Card with chapter label, quoted passage and overflow menu on an otherwise empty page.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar",
+        "Tab"
+      ],
+      "hash": "9527599923551abc"
+    },
+    {
+      "id": "8196jwx6",
+      "file": "IMG_8532.png",
+      "title": "Highlight actions bottom sheet",
+      "description": "Dimmed highlight page with a sheet showing the quote and Share and Delete.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Toast"
+      ],
+      "hash": "ab76a496e7a199d0"
+    },
+    {
+      "id": "dz40qn97",
+      "file": "IMG_8535.png",
+      "title": "Profile daily goal ring and streak",
+      "description": "Me tab with a progress ring of minutes against goal, Adjust Goal, weekday circles and streak text.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Progress Indicator",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "8076dd66da9b4205"
+    },
+    {
+      "id": "13ctg2me",
+      "file": "IMG_8536.png",
+      "title": "Profile locked reading stats and upgrade",
+      "description": "Scrolled Me tab with goal ring, a locked reading stats card and Unlock Full Access button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "919a38f871a5cd41"
+    },
+    {
+      "id": "r87e1s06",
+      "file": "IMG_8537.png",
+      "title": "Spaced repetition flashcard review",
+      "description": "Full-screen insight card with delete and share, asking whether it is remembered, with No and Yes buttons.",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Toast"
+      ],
+      "hash": "851dd6425760c42e"
+    },
+    {
+      "id": "bg0fenwa",
+      "file": "IMG_8538.png",
+      "title": "Leave review confirmation dialog",
+      "description": "Encouraging dialog over the flashcard saying progress is saved, with Leave and Continue.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "8a47bcb652f1c156"
+    },
+    {
+      "id": "hwge4cvw",
+      "file": "IMG_8539.png",
+      "title": "Look up to save words tip",
+      "description": "Dimmed repetition tab behind a tip card illustrating highlight and Look Up, with Got it.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "9300c3327dd7a8f5"
+    },
+    {
+      "id": "43d4phy4",
+      "file": "IMG_8540.png",
+      "title": "Half-price yearly offer sheet",
+      "description": "Paywall with a large discount figure, leaping character illustration, yearly price, Continue and legal links.",
+      "tags": [
+        "Promotions & Rewards",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e83b041322f5c72c"
+    },
+    {
+      "id": "twjcyh5j",
+      "file": "IMG_8541.png",
+      "title": "Forgetting curve explainer slide",
+      "description": "Carousel popup with a hand-drawn chart of memory fading over time.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "338d6906bd3adb41"
+    },
+    {
+      "id": "gvkdyg31",
+      "file": "IMG_8542.png",
+      "title": "Spaced review memory curve slide",
+      "description": "Carousel popup with a sawtooth chart showing repeats keeping memory strong.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "91c2ce8d993b5af4"
+    },
+    {
+      "id": "ywb56y9g",
+      "file": "IMG_8543.png",
+      "title": "Card level one explainer slide",
+      "description": "Popup showing a smiling card character dropping into the first of seven numbered slots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "500819a108406959"
+    },
+    {
+      "id": "6tp7d96y",
+      "file": "IMG_8544.png",
+      "title": "Level up on correct recall slide",
+      "description": "Popup with ticks and arrows hopping a card along seven levels.",
+      "tags": [
+        "Quiz",
+        "Card",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "e64cc49780449e46"
+    },
+    {
+      "id": "zsrtfcev",
+      "file": "IMG_8545.png",
+      "title": "Wrong answer resets level slide",
+      "description": "Popup with a surprised card and a red arrow sending it from level seven back to one.",
+      "tags": [
+        "Quiz",
+        "Card",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "c9a37a291f406715"
+    },
+    {
+      "id": "ee4gy95p",
+      "file": "IMG_8546.png",
+      "title": "Review interval schedule slide",
+      "description": "Last carousel popup with a curve labelled levels one to three and the days between reviews.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "809f3a4ef1e02b72"
+    },
+    {
+      "id": "gc868tyc",
+      "file": "IMG_8547.png",
+      "title": "Daily goal minute picker sheet",
+      "description": "Bottom wheel picker with Done over the dimmed goal ring.",
+      "tags": [
+        "Goal & Task",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "cc7fae1af5e06eaf"
+    },
+    {
+      "id": "jgn0n0jw",
+      "file": "IMG_8548.png",
+      "title": "Info menu with legal and log out",
+      "description": "Plain list with privacy, terms and log out showing a relay email, and version number.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "bee68d70c947e81b"
+    },
+    {
+      "id": "tswjxfp5",
+      "file": "RPReplay_Final1593054084.mp4",
+      "title": "Highlights tab while screen recording",
+      "description": "Video still of the library highlights list with one book row and a red recording time pill in the status bar.",
+      "tags": [],
+      "hash": "84d4a80e5f1ddf7b"
+    }
+  ]
+}

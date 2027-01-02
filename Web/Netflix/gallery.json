@@ -1,0 +1,373 @@
+{
+  "name": "Netflix",
+  "category": "Entertainment",
+  "styles": [
+    "Dark Mode",
+    "Image-heavy",
+    "High Contrast"
+  ],
+  "tags": [
+    "Grid Layout",
+    "Consumer-focused",
+    "Hero Section"
+  ],
+  "screenshots": [
+    {
+      "id": "43xxjf4r",
+      "file": "Screen Shot 2021-05-12 at 1.54.11 PM.png",
+      "title": "Profile chooser on black background",
+      "description": "Who's watching screen with three avatar tiles, an add profile button and manage profiles.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "eeef43b8aa198c8e"
+    },
+    {
+      "id": "8wzxjedd",
+      "file": "Screen Shot 2021-05-12 at 1.54.22 PM.png",
+      "title": "Themed collection takeover modal",
+      "description": "Large gradient promo with cast imagery, title logos and buttons to view the collection or continue home.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "8a1b3628da7aaa1f"
+    },
+    {
+      "id": "ychdp1wv",
+      "file": "Screen Shot 2021-05-12 at 1.54.26 PM.png",
+      "title": "Streaming home with tall originals row",
+      "description": "Dark home page with a row of tall posters, top ten badges, trending thumbnails and my list.",
+      "tags": [
+        "Home",
+        "Card",
+        "Hero Image",
+        "Banner",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "76be0d1ecc8c19ff"
+    },
+    {
+      "id": "dm4pv1vv",
+      "file": "Screen Shot 2021-05-12 at 1.54.36 PM.png",
+      "title": "TV shows page with featured hero",
+      "description": "Full-bleed series artwork with ranking, synopsis, Play and More Info, genre filter and a poster row.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "de2142e49fd72c7c"
+    },
+    {
+      "id": "v5y1fzfv",
+      "file": "Screen Shot 2021-05-12 at 1.54.44 PM.png",
+      "title": "TV shows grid view",
+      "description": "Six-column grid of show thumbnails with genre dropdown, layout toggle and sort selector.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8f6951e4e0a6aea6"
+    },
+    {
+      "id": "n5kd5j5q",
+      "file": "Screen Shot 2021-05-12 at 1.54.48 PM.png",
+      "title": "Sort order dropdown on show grid",
+      "description": "Same grid with the sort menu open listing suggestions, release year and alphabetical orders.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Carousel",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "66b517c77ea1bd58"
+    },
+    {
+      "id": "yx6p6ms5",
+      "file": "Screen Shot 2021-05-12 at 1.54.57 PM.png",
+      "title": "Scrolled TV shows page with category rows",
+      "description": "Dark page showing genre header above rows of originals, trending, my list and rewatch thumbnails.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Carousel",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d9969b362ee59712"
+    },
+    {
+      "id": "wk1s8r86",
+      "file": "Screen Shot 2021-05-12 at 1.55.42 PM.png",
+      "title": "Genres mega menu over featured show",
+      "description": "Three-column genre dropdown open on the TV shows page above a full-bleed hero and poster row.",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "173fe15ca23b845e"
+    },
+    {
+      "id": "1gff4p8e",
+      "file": "Screen Shot 2021-05-12 at 1.55.52 PM.png",
+      "title": "Movies page with pixel art hero",
+      "description": "Dark movies section with a large promoted film, Play and More Info, genre filter and rows below.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "0e7bac4fc3d59e2f"
+    },
+    {
+      "id": "z9t6mdhr",
+      "file": "Screen Shot 2021-05-12 at 1.55.59 PM.png",
+      "title": "New and popular page with ranked row",
+      "description": "Top ten row with oversized outlined numerals above rows of upcoming and new titles, dark.",
+      "tags": [
+        "Home",
+        "Card",
+        "Carousel",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "fff91196bc71df1b"
+    },
+    {
+      "id": "7rmgvgxe",
+      "file": "Screen Shot 2021-05-12 at 1.58.13 PM.png",
+      "title": "Saved titles grid",
+      "description": "My List page showing a six-column grid of landscape thumbnails on black.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "af0848e558274acf"
+    },
+    {
+      "id": "3kvg6nx7",
+      "file": "Screen Shot 2021-05-12 at 1.58.30 PM.png",
+      "title": "Notification dropdown over saved titles",
+      "description": "Bell menu open with thumbnail rows of new arrivals and reminders over the dark My List grid.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Carousel",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "48094f52a670cf09"
+    },
+    {
+      "id": "ncnfhdak",
+      "file": "Screen Shot 2021-05-12 at 1.58.36 PM.png",
+      "title": "Referral page with share link",
+      "description": "Invite friends screen with copy link field, social share buttons and a three-step how it works row.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "1bf260027b369a32"
+    },
+    {
+      "id": "rq9dhk7w",
+      "file": "Screen Shot 2021-05-12 at 1.58.45 PM.png",
+      "title": "Profile switcher menu on home",
+      "description": "Avatar dropdown listing other profiles, manage profiles, account, help and sign out over poster rows.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Avatar",
+        "Tab"
+      ],
+      "hash": "859edf859ead8273"
+    },
+    {
+      "id": "c0ahh2ef",
+      "file": "Screen Shot 2021-05-12 at 1.59.12 PM.png",
+      "title": "Account settings page with billing sections",
+      "description": "Light two-column page with membership, plan, settings links and profile parental control rows.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "ecc14ccd85f76bda"
+    },
+    {
+      "id": "6yfamf2f",
+      "file": "Screen Shot 2021-05-12 at 1.59.39 PM.png",
+      "title": "Video player with playback controls",
+      "description": "Black loading frame with logo, scrubber, skip buttons, episode title and control icons.",
+      "tags": [
+        "Video Player",
+        "Icon",
+        "Progress Indicator",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "b8d01a567c8b8048"
+    },
+    {
+      "id": "e1828rgn",
+      "file": "Screen Shot 2021-05-12 at 1.59.52 PM.png",
+      "title": "Report a playback problem dialog",
+      "description": "Modal with checkboxes for labelling, video, sound, subtitle and buffering problems over the dimmed player.",
+      "tags": [
+        "Feedback",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "94623e54a786507a"
+    },
+    {
+      "id": "b3xc0abt",
+      "file": "Screen Shot 2021-05-12 at 1.59.57 PM.png",
+      "title": "Next episode preview popover in player",
+      "description": "Card above the controls with thumbnail, episode number, title and synopsis.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Progress Indicator",
+        "Tab",
+        "Text Field"
+      ],
+      "hash": "fa8ed7079e3c54b7"
+    },
+    {
+      "id": "8ydnzgey",
+      "file": "Screen Shot 2021-05-12 at 2.00.00 PM.png",
+      "title": "Episode list popover in player",
+      "description": "Panel listing the season's episodes, the first expanded with thumbnail, synopsis and progress bar.",
+      "tags": [
+        "TV Show & Movie Detail",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "83f6e7313b3424db"
+    },
+    {
+      "id": "xsnkr941",
+      "file": "Screen Shot 2021-05-12 at 2.00.04 PM.png",
+      "title": "Audio and subtitle selection menu",
+      "description": "Two-column popover over the player listing audio languages and subtitle options with checkmarks.",
+      "tags": [
+        "Audio & Video Recorder",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "863ef3a8819449ec"
+    },
+    {
+      "id": "fyqvc79s",
+      "file": "Screen Shot 2021-05-12 at 2.00.06 PM.png",
+      "title": "Playback speed slider in player",
+      "description": "Popover with five speed stops from half to one and a half times, normal selected.",
+      "tags": [
+        "Video Player",
+        "Button",
+        "Slider",
+        "Icon",
+        "Text Field",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "0b182b39396e005e"
+    },
+    {
+      "id": "yvjcqp4v",
+      "file": "Screen Shot 2021-05-12 at 3.48.16 PM.png",
+      "title": "Professional profile with mutual employer highlight",
+      "description": "LinkedIn profile page with banner, headline, message button, highlights card and suggestion sidebar.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "aea3f8e2278442fd"
+    },
+    {
+      "id": "x7t9dnwt",
+      "file": "Screen Shot 2021-05-12 at 3.48.35 PM.png",
+      "title": "Professional profile with experience and ads",
+      "description": "LinkedIn profile page with banner, activity and experience cards and promoted and also-viewed sidebar.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "df447c54d0c916d2"
+    }
+  ]
+}

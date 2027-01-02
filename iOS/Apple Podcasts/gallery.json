@@ -1,0 +1,49 @@
+{
+  "name": "Apple Podcasts",
+  "category": "Entertainment",
+  "styles": [
+    "Icon-rich",
+    "Apple Native"
+  ],
+  "tags": [
+    "Onboarding",
+    "List View",
+    "Tab Bar Navigation",
+    "Mini Player",
+    "Card Layout",
+    "Welcome Screen",
+    "Call to Action",
+    "Feed"
+  ],
+  "screenshots": [
+    {
+      "id": "0q8m3b36",
+      "file": "20180721_025941000_iOS.png",
+      "title": "Podcasts first-launch welcome screen",
+      "description": "Welcome page with three icon-and-text feature rows, a data privacy note with link and a purple Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "109f732c08269bcf"
+    },
+    {
+      "id": "wnme79sd",
+      "file": "20181113_144627000_iOS.png",
+      "title": "Listen Now episode list with mini player",
+      "description": "Podcast home listing shows with artwork, dates and episode counts, a notification bell, a mini player and four tabs.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "7bcccffc1ac2e96f"
+    }
+  ]
+}

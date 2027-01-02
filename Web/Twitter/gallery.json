@@ -1,0 +1,714 @@
+{
+  "name": "Twitter",
+  "category": "Social & Community",
+  "styles": [
+    "Minimalist",
+    "Light Mode"
+  ],
+  "tags": [
+    "Social Media",
+    "Feed",
+    "Microblogging",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "7hsntgbh",
+      "file": "Screen Shot 2019-11-04 at 7.27.48 AM.png",
+      "title": "Home timeline in dark mode",
+      "description": "Three-column social feed in dark mode with left navigation, compose box, posts with an embedded music player and trends.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "47b52aecf7331d2b"
+    },
+    {
+      "id": "d0kjsf5g",
+      "file": "Screen Shot 2019-11-04 at 7.28.16 AM.png",
+      "title": "Explore page with featured story hero",
+      "description": "Dark mode discovery page with category tabs, a large celebrity news image, trending topics and follow suggestions.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "21653ded18cf5c6d"
+    },
+    {
+      "id": "fndg9bpn",
+      "file": "Screen Shot 2019-11-04 at 7.28.53 AM.png",
+      "title": "Notifications tab with activity items",
+      "description": "Dark mode notification feed with All and Mentions tabs, follow and like items and a feedback thank-you banner.",
+      "tags": [
+        "Notifications",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "43c300db07ab61f1"
+    },
+    {
+      "id": "a3xy3ghz",
+      "file": "Screen Shot 2019-11-04 at 7.30.47 AM.png",
+      "title": "Direct messages with no conversation selected",
+      "description": "Dark mode inbox with a conversation list and an empty right pane offering a New message button.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "ba7103a301c92c52"
+    },
+    {
+      "id": "z1cjajak",
+      "file": "Screen Shot 2019-11-04 at 7.31.03 AM.png",
+      "title": "New message recipient picker modal",
+      "description": "Dark dialog with a people search, suggested contacts with follow status and a disabled Next button.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "5b4fcaead28d6631"
+    },
+    {
+      "id": "vg1g189b",
+      "file": "Screen Shot 2019-11-04 at 7.31.20 AM.png",
+      "title": "Recipient selected in new message modal",
+      "description": "Dark recipient picker with one person added as a chip and ticked in the list, Next now enabled.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e28449add1d14bb9"
+    },
+    {
+      "id": "0g0940pm",
+      "file": "Screen Shot 2019-11-04 at 7.31.42 AM.png",
+      "title": "Direct message thread with shared post",
+      "description": "Dark two-pane messaging view showing an embedded post with photo, a short reply bubble and the composer.",
+      "tags": [
+        "Social Feed",
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "6bcf4bb8b63bc34f"
+    },
+    {
+      "id": "8gjnhq44",
+      "file": "Screen Shot 2019-11-04 at 7.31.55 AM.png",
+      "title": "Conversation info settings panel",
+      "description": "Dark message view with a details pane: follow state, mute toggle, block, report and leave conversation.",
+      "tags": [
+        "Social Feed",
+        "Notifications",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "d68b35ee3989b0d2"
+    },
+    {
+      "id": "k4r0wdqp",
+      "file": "Screen Shot 2019-11-04 at 7.32.12 AM.png",
+      "title": "Bookmarks list of saved posts",
+      "description": "Dark mode saved posts column of text threads with reply, repost and like counts beside trends.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "10ae9cdbfffe90ef"
+    },
+    {
+      "id": "88nbhh18",
+      "file": "Screen Shot 2019-11-04 at 7.32.41 AM.png",
+      "title": "Clear all bookmarks menu",
+      "description": "Saved posts page with the overflow menu open showing a single red option to clear everything.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "116cae159aa5a343"
+    },
+    {
+      "id": "b9b885eg",
+      "file": "Screen Shot 2019-11-04 at 7.32.58 AM.png",
+      "title": "Lists page, owned tab",
+      "description": "Dark mode index of the user's own lists with lock icons, descriptions and member and subscriber counts.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Tile",
+        "Avatar"
+      ],
+      "hash": "32a264cd1097d894"
+    },
+    {
+      "id": "v0hqvnwx",
+      "file": "Screen Shot 2019-11-04 at 7.33.07 AM.png",
+      "title": "Lists page, subscribed tab",
+      "description": "Subscribed tab with three followed lists, each with creator, description and counts, in dark mode.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Badge",
+        "Card"
+      ],
+      "hash": "d7addf600dea789f"
+    },
+    {
+      "id": "cc08amp7",
+      "file": "Screen Shot 2019-11-04 at 7.33.43 AM.png",
+      "title": "Lists page, member tab",
+      "description": "Dark list of other people's lists the user belongs to, with large member counts.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "86f2d28997e197aa"
+    },
+    {
+      "id": "dyz2n7bq",
+      "file": "Screen Shot 2019-11-04 at 7.33.56 AM.png",
+      "title": "List timeline with link preview card",
+      "description": "Single list view with Tweets, Members and Subscribers tabs and posts including an article card with photo.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "965f85cea204667e"
+    },
+    {
+      "id": "697jh9r5",
+      "file": "Screen Shot 2019-11-04 at 7.34.07 AM.png",
+      "title": "List members with remove buttons",
+      "description": "Members tab of a list showing accounts with bios and a red Remove button on each row, dark mode.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "7f8f05fb26095668"
+    },
+    {
+      "id": "cyk13sy7",
+      "file": "Screen Shot 2019-11-04 at 7.34.17 AM.png",
+      "title": "List subscribers with follow buttons",
+      "description": "Subscribers tab showing two accounts with short bios and Follow buttons above empty space.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "8c2c6cf1c729af42"
+    },
+    {
+      "id": "jh8wfvd6",
+      "file": "Screen Shot 2019-11-04 at 7.35.17 AM.png",
+      "title": "Own profile page with cover photo",
+      "description": "Dark profile with banner, avatar, bio, location, follower counts, Edit profile button, tabs and reposts.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card"
+      ],
+      "hash": "cefb0ef7b53b88a2"
+    },
+    {
+      "id": "6y9fex1t",
+      "file": "Screen Shot 2019-11-04 at 7.35.30 AM.png",
+      "title": "Edit profile modal with photo controls",
+      "description": "Dark dialog to change banner and avatar, with name, bio and location fields showing character counts and Save.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Avatar",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "fa07dac89c28d3a1"
+    },
+    {
+      "id": "akbr220j",
+      "file": "Screen Shot 2019-11-04 at 7.35.47 AM.png",
+      "title": "Account overflow menu on profile page",
+      "description": "Left flyout menu with promotion, ads, analytics, settings, help, display and log out, beside a dark mode profile.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "f78a5330dd0fe13f"
+    },
+    {
+      "id": "9dbv3rty",
+      "file": "Screen Shot 2019-11-04 at 7.36.07 AM.png",
+      "title": "Search dropdown with recent and saved",
+      "description": "Focused search box in dark mode listing recent queries with remove icons and saved searches with delete icons.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "916f3889b9a8eb56"
+    },
+    {
+      "id": "f9ygdce4",
+      "file": "Screen Shot 2019-11-04 at 7.36.22 AM.png",
+      "title": "Search typeahead for misspelled query",
+      "description": "Dark home timeline with the search field typed and a dropdown offering to search the term or go to that handle.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "0de8cc66fbaed90f"
+    },
+    {
+      "id": "bhpqrf54",
+      "file": "Screen Shot 2019-11-04 at 7.36.46 AM.png",
+      "title": "Search results top tab with filters",
+      "description": "Dark results column with Top, Latest, People, Photos and Videos tabs and a people and location filter panel.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e96fb842f9bdb9fb"
+    },
+    {
+      "id": "9xhsgb5h",
+      "file": "Screen Shot 2019-11-04 at 7.36.59 AM.png",
+      "title": "Search results latest tab",
+      "description": "Latest tab of query results with posts carrying large photos, search filters on the right, dark mode.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "0e1c1e179531fa79"
+    },
+    {
+      "id": "2em9w0v1",
+      "file": "Screen Shot 2019-11-04 at 7.37.12 AM.png",
+      "title": "Empty people search results",
+      "description": "People tab showing a No results message for the query, with filters and trends still in the right column.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9ac2fc1c7551aba6"
+    },
+    {
+      "id": "amfm2nsy",
+      "file": "Screen Shot 2019-11-04 at 7.37.22 AM.png",
+      "title": "Search results photos tab",
+      "description": "Photos tab listing posts with large images matching the query, beside search filters in dark mode.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "f531f985f6c3ff35"
+    },
+    {
+      "id": "vwt7yh7y",
+      "file": "Screen Shot 2019-11-04 at 7.41.47 AM.png",
+      "title": "Advanced search modal, words fields",
+      "description": "Dark dialog with fields for all words, exact phrase, any, none and hashtags, each with an example, and language.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "bce6dd90bca70562"
+    },
+    {
+      "id": "106rvhkf",
+      "file": "Screen Shot 2019-11-04 at 7.41.59 AM.png",
+      "title": "Advanced search modal, accounts and dates",
+      "description": "Scrolled advanced search form with from, to and mentioning account fields and month, day and year selectors.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Date Picker",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "5509a0c866f34afe"
+    },
+    {
+      "id": "6zqgwh19",
+      "file": "Screen Shot 2020-07-24 at 7.44.06 AM.png",
+      "title": "Home timeline with promoted posts, light",
+      "description": "Light three-column feed with compose box, link card and promoted video posts, news panel and a docked Messages bar.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "9f549a8a138cdf40"
+    },
+    {
+      "id": "sxcgxvz8",
+      "file": "Screen Shot 2021-05-21 at 10.00.09 PM.png",
+      "title": "Home timeline in black theme",
+      "description": "Lights-out dark feed with compose box, large image posts, what's happening panel and follow suggestions.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Carousel",
+        "Checkbox",
+        "Color Picker"
+      ],
+      "hash": "d6db2c8a2f4c8c71"
+    },
+    {
+      "id": "532b88q2",
+      "file": "Screen Shot 2021-05-21 at 9.49.05 PM.png",
+      "title": "Logged-out landing with sign up and login",
+      "description": "Split screen with a collage artwork and bird logo on the left and a headline with Sign up and Log in buttons on black.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Logo",
+        "Icon"
+      ],
+      "hash": "5f6a21f260a93bf0"
+    },
+    {
+      "id": "0y78kjc3",
+      "file": "Screen Shot 2021-05-21 at 9.49.09 PM.png",
+      "title": "Blank create account modal",
+      "description": "Sign-up dialog with empty name and phone fields, a use email link, date of birth selectors and disabled Next.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "8182b335b3d47e71"
+    },
+    {
+      "id": "xhsxy86s",
+      "file": "Screen Shot 2021-05-21 at 9.50.41 PM.png",
+      "title": "Filled create account form with email",
+      "description": "Sign-up dialog completed with name, email and date of birth, Next enabled.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "3a97f4082e1a15f1"
+    },
+    {
+      "id": "sqq1z987",
+      "file": "Screen Shot 2021-05-21 at 9.51.03 PM.png",
+      "title": "Tracking consent step in sign-up",
+      "description": "Customize your experience dialog with one pre-checked option to track content views across the web.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Link",
+        "Banner"
+      ],
+      "hash": "2a15546a424f7121"
+    },
+    {
+      "id": "frcwtq7e",
+      "file": "Screen Shot 2021-05-21 at 9.53.18 PM.png",
+      "title": "Review details and sign up step",
+      "description": "Step three of five summarising name, email and birth date with terms text and a full-width Sign up button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "bb93590b0aca6047"
+    },
+    {
+      "id": "bdnx9mdf",
+      "file": "Screen Shot 2021-05-21 at 9.53.45 PM.png",
+      "title": "Email verification code entry step",
+      "description": "Dialog asking for the code sent by email, with a single input, resend link and disabled Next.",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast"
+      ],
+      "hash": "e71105a4edf9c4f1"
+    },
+    {
+      "id": "k40jhn5n",
+      "file": "Screen Shot 2021-05-21 at 9.54.26 PM.png",
+      "title": "Verification code email in inbox",
+      "description": "Webmail view of an account confirmation email with a large numeric code and expiry note, light mode.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3c0f8a6b4e0ed639"
+    },
+    {
+      "id": "ap8xvzrt",
+      "file": "Screen Shot 2021-05-21 at 9.55.10 PM.png",
+      "title": "Add phone number step",
+      "description": "Sign-up dialog with country code select, phone field, a checked discoverability option and an Options link.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "ccdb62f335da95f8"
+    },
+    {
+      "id": "4ckk390e",
+      "file": "Screen Shot 2021-05-21 at 9.56.46 PM.png",
+      "title": "Confirm phone number dialog",
+      "description": "Small Verify phone alert with Edit and OK over the dimmed phone entry step.",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field",
+        "Dialog",
+        "Checkbox"
+      ],
+      "hash": "0962efe0a881bfe6"
+    },
+    {
+      "id": "phaey9xg",
+      "file": "Screen Shot 2021-05-21 at 9.58.18 PM.png",
+      "title": "Create password sign-up step",
+      "description": "Dialog with a single password field, length hint, reveal link and disabled Next.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5d568691fa74298f"
+    },
+    {
+      "id": "zanbkks5",
+      "file": "Screen Shot 2021-05-21 at 9.58.46 PM.png",
+      "title": "Profile picture upload onboarding step",
+      "description": "Dialog with a circular avatar placeholder and camera icon, and Skip for now.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "410e6b924bd4b9fd"
+    },
+    {
+      "id": "t8253sdm",
+      "file": "Screen Shot 2021-05-21 at 9.58.51 PM.png",
+      "title": "Write your bio onboarding step",
+      "description": "Dialog with a bio text area counting to 160 characters and a Skip for now link.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "2d4c994931d2709d"
+    },
+    {
+      "id": "qsp8mhfb",
+      "file": "Screen Shot 2021-05-21 at 9.58.54 PM.png",
+      "title": "Interest topics selection onboarding",
+      "description": "Scrollable dialog with a search field and topic pills grouped by sports, gaming and business.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Search Bar",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Badge",
+        "Card"
+      ],
+      "hash": "c3d207043c6fee5e"
+    },
+    {
+      "id": "p51c14pv",
+      "file": "Screen Shot 2021-05-21 at 9.59.16 PM.png",
+      "title": "Interest pills selected, Next enabled",
+      "description": "Interest picker dialog with three topic pills highlighted blue and an active Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "3946ad80871a3756"
+    },
+    {
+      "id": "343ghcge",
+      "file": "Screen Shot 2021-05-21 at 9.59.26 PM.png",
+      "title": "Suggested accounts to follow step",
+      "description": "Onboarding dialog listing popular accounts with bios and Follow buttons, with Next at top.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5b38f2e0b8eff1fb"
+    },
+    {
+      "id": "kbmg4bb4",
+      "file": "Screen Shot 2021-05-21 at 9.59.42 PM.png",
+      "title": "One suggested account followed",
+      "description": "Same follow suggestion dialog with one row switched to Following and the top button reading Follow 1.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0242e6e8a17a035a"
+    },
+    {
+      "id": "yjn3pmzc",
+      "file": "Screen Shot 2021-05-21 at 9.59.48 PM.png",
+      "title": "Turn on notifications prompt",
+      "description": "Final onboarding dialog with a bell icon, Allow notifications button and Skip for now link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9b4c4fe3fc5d62a3"
+    }
+  ]
+}

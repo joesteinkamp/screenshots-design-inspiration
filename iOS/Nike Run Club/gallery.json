@@ -1,0 +1,761 @@
+{
+  "name": "Nike Run Club",
+  "category": "Health & Fitness",
+  "styles": [
+    "Image-heavy",
+    "Dark Mode",
+    "High Contrast",
+    "Bold Typography"
+  ],
+  "tags": [
+    "Card Overlay"
+  ],
+  "screenshots": [
+    {
+      "id": "jqc4t2wh",
+      "file": "IMG_1689.PNG",
+      "title": "Black launch screen with run club logo",
+      "description": "Splash screen with a centered white brand mark and run club initials, version number faint below.",
+      "tags": [
+        "Home",
+        "Logo",
+        "Text Field"
+      ],
+      "hash": "4012866cb66c32b7"
+    },
+    {
+      "id": "ts00k71m",
+      "file": "IMG_1690.PNG",
+      "title": "Photo splash screen with runner",
+      "description": "Full-bleed photo of a runner holding a shirt aloft with the club logo overlaid.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "50eaa3ba0d0b54a6"
+    },
+    {
+      "id": "pgvbjc15",
+      "file": "IMG_1691.PNG",
+      "title": "Run club intro, join or log in",
+      "description": "First of four carousel pages with logo, welcome text, page dots and split Join Now and Login buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d328de53d8c4b328"
+    },
+    {
+      "id": "t1fwr5ze",
+      "file": "IMG_1692.PNG",
+      "title": "Intro carousel page on run metrics",
+      "description": "Carousel slide with a route map card showing distance, time and pace, and copy about tracking stats.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "a297adea00f93860"
+    },
+    {
+      "id": "xzjxy2t5",
+      "file": "IMG_1693.PNG",
+      "title": "Intro carousel page on coaching",
+      "description": "Carousel slide with a photo of athletes on a track and copy about adaptive coaching, join and login below.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "33f0f0ae73004bf4"
+    },
+    {
+      "id": "ja72mhy0",
+      "file": "IMG_1694.PNG",
+      "title": "Intro carousel page on music",
+      "description": "Last carousel slide with a photo of runners from behind and copy about matching playlists.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "3d25949dbb468948"
+    },
+    {
+      "id": "zn55bmbw",
+      "file": "IMG_1695.PNG",
+      "title": "Brand account sign-in form",
+      "description": "White sheet with email and password fields, forgot password link, consent text, black Sign In button and join link.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "aff767437933bef3"
+    },
+    {
+      "id": "w3y66txd",
+      "file": "IMG_1696.PNG",
+      "title": "Become a member registration form",
+      "description": "Long signup sheet with email, password, name, birth date and country fields, checked email opt-in and Join Us.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "db7527279ba7c87b"
+    },
+    {
+      "id": "0dbkts21",
+      "file": "IMG_1697.PNG",
+      "title": "Reset password by email form",
+      "description": "Sheet with instructions, a filled email field, black Reset button and a link back to log in.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "dc0d5424bea49c25"
+    },
+    {
+      "id": "8n0g0hn2",
+      "file": "IMG_1698.PNG",
+      "title": "Welcome confirmation with avatar upload",
+      "description": "Dark photo screen with an empty avatar and plus badge, a welcome message and Get Started button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "def0eb66c69de8c7"
+    },
+    {
+      "id": "aab9dgg4",
+      "file": "IMG_1699.PNG",
+      "title": "Apple Health sync priming screen",
+      "description": "Darkened photo screen with a heart icon explaining health data syncing, Allow Access button and Skip.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "79450aa895ab8a90"
+    },
+    {
+      "id": "0e75gz1a",
+      "file": "IMG_1700.PNG",
+      "title": "Health access toggles all off",
+      "description": "iOS Health Access sheet listing write and read categories with switches off and Allow disabled.",
+      "tags": [
+        "Permission",
+        "Checkbox",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "d9702a6cca58a3a6"
+    },
+    {
+      "id": "rz4c58sd",
+      "file": "IMG_1701.PNG",
+      "title": "Health access with all categories on",
+      "description": "The Health Access sheet after turning all categories on, switches green and Allow enabled.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Switch",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fc943af16a0c8ecb"
+    },
+    {
+      "id": "t9vrk5wc",
+      "file": "IMG_1702.PNG",
+      "title": "Height and weight with default checkbox",
+      "description": "Tell us about yourself step with dimmed default height and weight fields, Use default checked and Next button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "b3a8d9da57e15386"
+    },
+    {
+      "id": "1j2wnats",
+      "file": "IMG_1703.PNG",
+      "title": "Guided runs coach mark on run tab",
+      "description": "Dimmed run screen with a highlighted first guided run card and a tooltip explaining audio guidance.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e4775c70c0819b5e"
+    },
+    {
+      "id": "6rvf5ypv",
+      "file": "IMG_1704.PNG",
+      "title": "Guided runs browse with artwork cards",
+      "description": "Run tab on Guided Runs with a large illustrated run carousel and a starter collection below.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "47f31c04d1fc73e2"
+    },
+    {
+      "id": "z77h7n92",
+      "file": "IMG_1705.PNG",
+      "title": "Feed with product announcement card",
+      "description": "Home feed with a What's New section and a large running shoe promotion on yellow.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5f542d78fadaa75e"
+    },
+    {
+      "id": "av6b7re1",
+      "file": "IMG_1706.PNG",
+      "title": "Empty activity tab with mascot",
+      "description": "Activity screen before any runs, with a cartoon character, explanation and a black Go For a Run button.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "a4ac5cc5fa5187c0"
+    },
+    {
+      "id": "ykh9a1fk",
+      "file": "IMG_1707.PNG",
+      "title": "Create challenge coach mark on club",
+      "description": "Dimmed Club challenges tab with a tooltip above the Create a Goal button explaining custom challenges.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0f196785131ed4a8"
+    },
+    {
+      "id": "eb7gtz52",
+      "file": "IMG_1708.PNG",
+      "title": "Club challenges with featured distance event",
+      "description": "Challenges tab with a blue and yellow hero banner and runner count, Create a Goal button and joinable weekly challenge.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8e43f0d50cf66d46"
+    },
+    {
+      "id": "nq13af7a",
+      "file": "IMG_1709.PNG",
+      "title": "Monthly and weekly distance challenge list",
+      "description": "Scrolled challenges tab with the banner clipped, Create a Goal button and three badge rows with targets and days left.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "95c1190eb6614a68"
+    },
+    {
+      "id": "sxvaefkr",
+      "file": "IMG_1710.PNG",
+      "title": "Running shop welcome with new releases",
+      "description": "Shop tab with a dark welcome panel and Got It button above a sideways New Releases row showing a running shoe.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Button",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "6ec04ff13c85b9a3"
+    },
+    {
+      "id": "ewkakchj",
+      "file": "IMG_1711.PNG",
+      "title": "Running shop welcome, repeat capture",
+      "description": "A second, visually identical capture of the shop tab with its dark welcome panel and new release shoes.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Button",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "6ec04ff13c85b9a3"
+    },
+    {
+      "id": "d1q9a9qx",
+      "file": "IMG_1712.PNG",
+      "title": "Member profile with shortcuts and rewards",
+      "description": "Profile overlay with avatar, Edit Profile, icon shortcuts for shoes, pass, events and settings, rewards row and Add Friends.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "e8ce23c82e893770"
+    },
+    {
+      "id": "0fp4a4wk",
+      "file": "IMG_1713.PNG",
+      "title": "Member rewards with paged offer cards",
+      "description": "Rewards screen with large stacked photo cards, a member shop offer on top and a one-of-two page counter.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Carousel",
+        "Hero Image",
+        "Photo"
+      ],
+      "hash": "aca22e02b62a2f36"
+    },
+    {
+      "id": "g471tyvk",
+      "file": "IMG_1714.PNG",
+      "title": "App settings list with account rows",
+      "description": "Settings list grouped into profile and units, run settings and partners, then notification, visibility and friend options.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "67ab76862c4bc5f6"
+    },
+    {
+      "id": "ba0pct9e",
+      "file": "IMG_1715.PNG",
+      "title": "Empty shopping bag with shop button",
+      "description": "Bag sheet with a circled bag icon, empty message and a black Shop Now button at the bottom.",
+      "tags": [
+        "Empty State",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "13a35d2802e36948"
+    },
+    {
+      "id": "wbmr30v1",
+      "file": "IMG_1716.PNG",
+      "title": "Notification alert over inbox",
+      "description": "iOS notification permission alert shown over the dimmed, empty inbox.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ec361971265c4ad1"
+    },
+    {
+      "id": "04e88gxq",
+      "file": "IMG_1717.PNG",
+      "title": "Empty inbox with no messages",
+      "description": "Inbox sheet stating there are no messages yet and that brand messages and notifications will appear there.",
+      "tags": [
+        "Empty State",
+        "Text Field"
+      ],
+      "hash": "65a24302d58fb444"
+    },
+    {
+      "id": "ezyntgq2",
+      "file": "IMG_1718.PNG",
+      "title": "Mindset article promoting training app",
+      "description": "Article sheet on visualization with body text, an illustration below and a floating button to try the training app.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Hero Image"
+      ],
+      "hash": "a05cf6eaa4647339"
+    },
+    {
+      "id": "a906g8tn",
+      "file": "IMG_1719.PNG",
+      "title": "Cross-promo for training club app",
+      "description": "Article end with a photo and app icon, Take It Further copy and a black Try NTC Today button.",
+      "tags": [
+        "Feature Info",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "77de3dde76fee78a"
+    },
+    {
+      "id": "x4918t9y",
+      "file": "IMG_1720.PNG",
+      "title": "Start run screen with map and goal",
+      "description": "Run tab with a guided run card, faded map, large yellow Start button, settings and music buttons and Set a Goal.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Icon",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "89548974167682c4"
+    },
+    {
+      "id": "tcw01ebb",
+      "file": "IMG_1721.PNG",
+      "title": "Goal type picker bottom sheet",
+      "description": "Bottom sheet offering Distance, Time or Speed goals over the dimmed run screen.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Slider"
+      ],
+      "hash": "839eaf2a5320b71f"
+    },
+    {
+      "id": "prz6phfp",
+      "file": "IMG_1722.PNG",
+      "title": "Run screen with distance goal set",
+      "description": "Large editable mileage target above the map and Start button, goal pill now reading Distance.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Map Pin",
+        "Badge",
+        "Tab"
+      ],
+      "hash": "5c1a9b94eba3879e"
+    },
+    {
+      "id": "7nv2vd9a",
+      "file": "IMG_1723.PNG",
+      "title": "Motion data access priming sheet",
+      "description": "Sheet with an activity icon explaining why motion and fitness data is needed, with Next and Dismiss.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "60a651fe79bf13f4"
+    },
+    {
+      "id": "9jtc1zrg",
+      "file": "IMG_1724.PNG",
+      "title": "Motion and fitness permission alert",
+      "description": "iOS alert requesting motion and fitness activity over the dimmed run screen.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "7961a4e2dabdda12"
+    },
+    {
+      "id": "m3jq6vp4",
+      "file": "IMG_1725.PNG",
+      "title": "Location permission alert before first run",
+      "description": "iOS location alert with a precise map preview and once, while using or don't allow choices.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Dialog"
+      ],
+      "hash": "bbe49eb4ecebe7ef"
+    },
+    {
+      "id": "1hm8vpjj",
+      "file": "IMG_1726.PNG",
+      "title": "Run screen centered on current location",
+      "description": "Start run screen with a street-level map and blue location dot behind the distance target.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Badge",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "601dcd652058fbca"
+    },
+    {
+      "id": "wze1z67m",
+      "file": "IMG_1727.PNG",
+      "title": "Shoe tagging feature introduction",
+      "description": "Full-screen shoe photo with a heading on tracking mileage per pair, Get Started button and close.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "433ce0beae3ed5ca"
+    },
+    {
+      "id": "90rq57k7",
+      "file": "IMG_1728.PNG",
+      "title": "Select shoes sheet with add tile",
+      "description": "Bottom sheet to choose shoes for the run, containing only an Add Shoes tile.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "3f6ddf082102748b"
+    },
+    {
+      "id": "8memk5qx",
+      "file": "IMG_1729.PNG",
+      "title": "Active run screen in yellow",
+      "description": "Live run with time, BPM and pace across the top, huge distance, pause button, page dots and Connect Music.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "8df833bf1bab0616"
+    },
+    {
+      "id": "dgvwytxa",
+      "file": "IMG_1730.PNG",
+      "title": "In-run controls panel",
+      "description": "Swipeable controls page with map and camera rows, auto-pause and audio feedback on, lock screen off, and elapsed time pill.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "b44cec670f83bed7"
+    },
+    {
+      "id": "g0e383jr",
+      "file": "IMG_1731.PNG",
+      "title": "Empty splits table during run",
+      "description": "Splits page with mile, pace and change column headers, no rows yet, and a pill to return.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "ad6a8af13c3bb454"
+    },
+    {
+      "id": "374f53xk",
+      "file": "IMG_1732.PNG",
+      "title": "Choose music service screen",
+      "description": "Black screen with a large heading and two white buttons for Apple Music and Spotify.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d850713cdae83117"
+    },
+    {
+      "id": "nf5rbq9g",
+      "file": "IMG_1733.PNG",
+      "title": "Open Spotify confirmation alert",
+      "description": "iOS alert asking to open Spotify, over the dimmed music service chooser.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "f08bb84fa3f1c64d"
+    },
+    {
+      "id": "274e8ce2",
+      "file": "IMG_1734.PNG",
+      "title": "Paused run with map and stats",
+      "description": "Map in the top half, six run metrics in a grid, black stop and yellow resume buttons.",
+      "tags": [
+        "Home",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Floating Action Button",
+        "Divider"
+      ],
+      "hash": "5cebe779b32f5eac"
+    },
+    {
+      "id": "3afqvjmq",
+      "file": "IMG_1735.PNG",
+      "title": "Hold to end run tooltip",
+      "description": "Paused run screen with a toast over the map instructing to hold the stop button to finish.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "2997bea3f91091da"
+    },
+    {
+      "id": "12wdyfck",
+      "file": "IMG_1736.PNG",
+      "title": "Save run for later coach mark",
+      "description": "Tooltip pointing at the bookmark icon over a dimmed guided run page with photo and Start button.",
+      "tags": [
+        "Action Option",
+        "Dialog",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "278444252a76b6d6"
+    },
+    {
+      "id": "ckgdzsjq",
+      "file": "IMG_1737.PNG",
+      "title": "Guided run detail with suggested music",
+      "description": "Guided run page with photo, blue section for overview and run details, and a playlist toggle.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "332ff670354961c9"
+    },
+    {
+      "id": "qmh6az6y",
+      "file": "IMG_1738.PNG",
+      "title": "Guided run coach bio and removal",
+      "description": "Lower guided run page with details, playlist switch, coach biography and a Remove Run button.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "e232bec662841416"
+    },
+    {
+      "id": "04vy6mph",
+      "file": "IMG_1739.PNG",
+      "title": "Run settings as icon grid",
+      "description": "Settings sheet with grouped tiles for indoor or outdoor, audio feedback, countdown, orientation, display and devices.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Checkbox",
+        "Radio Button",
+        "Slider"
+      ],
+      "hash": "c6965d7cc9a6c37b"
+    },
+    {
+      "id": "kr93scsc",
+      "file": "IMG_1740.PNG",
+      "title": "Watch setup permission checklist",
+      "description": "Setup sheet listing location, motion, notifications and health access, each with a green check, and Done.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "29b37332ec075236"
+    },
+    {
+      "id": "pdf26nzv",
+      "file": "IMG_1741.PNG",
+      "title": "Timed run screen in dark mode",
+      "description": "Black live run view with a large elapsed time, progress line, pause button and Connect Music.",
+      "tags": [
+        "Timer & Clock",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "042ac796529e249a"
+    },
+    {
+      "id": "xt11v9f2",
+      "file": "IMG_1742.PNG",
+      "title": "Guided runs library links and stories",
+      "description": "Scrolled guided runs tab with rows for saved, recent, downloaded and all runs above athlete story cards.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Divider",
+        "Card",
+        "Icon"
+      ],
+      "hash": "eaf766e2fa253c0a"
+    }
+  ]
+}

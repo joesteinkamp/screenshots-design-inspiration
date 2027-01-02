@@ -1,0 +1,154 @@
+{
+  "name": "Scholarcy",
+  "category": "Research & Search",
+  "styles": [
+    "Text-led",
+    "Clean"
+  ],
+  "tags": [
+    "AI Summary",
+    "Document Processing",
+    "Dashboard",
+    "Educational"
+  ],
+  "screenshots": [
+    {
+      "id": "42py82jq",
+      "file": "Screenshot 2024-03-27 at 9.32.37 PM.png",
+      "title": "Profile details form after sign-up",
+      "description": "Purple sidebar app asking new users for name, role and affiliation, with a prefilled email, newsletter checkbox and Submit button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "51941c52eeaec7e9"
+    },
+    {
+      "id": "98yd5jj5",
+      "file": "Screenshot 2024-03-27 at 9.32.46 PM.png",
+      "title": "Article summarizer with generated flashcard",
+      "description": "File drop zone above a paper summary showing title, a highlighted snapshot with a tweet button, authors, results and Save to library.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "bb042eda3701bafc"
+    },
+    {
+      "id": "m0wb3r21",
+      "file": "Screenshot 2024-03-27 at 9.35.06 PM.png",
+      "title": "Import documents modal with file drop zone",
+      "description": "Dialog with upload or URL tabs, a drop area, accepted format chips, an Import button and a collapsed Settings section.",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "b05699e1bdc80859"
+    },
+    {
+      "id": "kvkeyz2a",
+      "file": "Screenshot 2024-03-27 at 9.35.30 PM.png",
+      "title": "Import modal with summary settings expanded",
+      "description": "Import dialog with settings open: highlight count, summary length and toggles for sections, third person, figures and tables.",
+      "tags": [
+        "Import & Export",
+        "Button",
+        "Text Field",
+        "Slider",
+        "Checkbox",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "55487a71bece9b5b"
+    },
+    {
+      "id": "9c2bb13d",
+      "file": "Screenshot 2024-03-27 at 9.36.10 PM.png",
+      "title": "Document import progress overlay",
+      "description": "Faded import dialog with an animated loader and a message counting documents imported out of the total.",
+      "tags": [
+        "Upload & Download",
+        "Button",
+        "File Upload",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "0a244400ddd683cb"
+    },
+    {
+      "id": "x0p4jd8t",
+      "file": "Screenshot 2024-03-27 at 9.36.32 PM.png",
+      "title": "Summarized report with explore section chips",
+      "description": "Summary flashcard of a company research report with snapshot, authors, results and chips linking to key concepts, highlights and abstract.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Tab"
+      ],
+      "hash": "f4b828451f1af28c"
+    },
+    {
+      "id": "53sz7xc4",
+      "file": "Screenshot 2024-03-27 at 9.40.21 PM.png",
+      "title": "Key concepts and highlighted abstract panels",
+      "description": "Collapsible summary sections showing view toggles, concept tags, an abstract with coloured text highlights and the start of a synopsis.",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge"
+      ],
+      "hash": "a4185fd33a74f40d"
+    },
+    {
+      "id": "wtdm6adv",
+      "file": "Screenshot 2024-03-27 at 9.40.53 PM.png",
+      "title": "Synopsis and bulleted highlights panels",
+      "description": "Summary view with an expanded synopsis, an Enhance button and source citation, followed by a bulleted highlights panel with linked terms.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "e14588f52c08dfbd"
+    },
+    {
+      "id": "me8q8rdb",
+      "file": "Screenshot 2024-03-27 at 9.41.03 PM.png",
+      "title": "Highlights list and summary key points",
+      "description": "Collapsible panels of bulleted highlights with blue linked entities, then a summary section headed Key points with an Enhance button.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "ea5d483a71614e6f"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Elicit",
+  "category": "Research & Search",
+  "styles": [
+    "Information-dense",
+    "Clean Typography"
+  ],
+  "tags": [
+    "AI Research",
+    "Search Interface",
+    "Dashboard"
+  ],
+  "screenshots": [
+    {
+      "id": "htan9t6d",
+      "file": "Screenshot 2024-03-27 at 4.39.11 PM.png",
+      "title": "Post-signup optional survey intro",
+      "description": "Three-step progress header above an embedded questionnaire welcome screen with a Start button and time estimate.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d90eabb194039cff"
+    },
+    {
+      "id": "33c686f3",
+      "file": "Screenshot 2024-03-27 at 4.39.56 PM.png",
+      "title": "Research question start page with examples",
+      "description": "Centred tabbed input for finding papers, extracting from PDFs or listing concepts, with three example question chips.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "dd80c36103143ff3"
+    },
+    {
+      "id": "qanya2bs",
+      "file": "Screenshot 2024-03-27 at 4.40.46 PM.png",
+      "title": "Paper search summary with cited answer",
+      "description": "Results page with search progress steps, a synthesised paragraph with citations, and a papers table with a column panel.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Search Bar"
+      ],
+      "hash": "bf88ccd3e835e6f0"
+    },
+    {
+      "id": "yr721wzf",
+      "file": "Screenshot 2024-03-27 at 4.41.08 PM.png",
+      "title": "Add table column popover on paper results",
+      "description": "Dropdown to search or create extraction columns, listing findings, methodology and limitations over the results table.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "1d209660cece8d1f"
+    },
+    {
+      "id": "znqs9tab",
+      "file": "Screenshot 2024-03-27 at 4.41.34 PM.png",
+      "title": "Paper comparison table with extracted columns",
+      "description": "Wide table of studies with summary, outcome measured and population columns, warning icons on some cells.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "3335f721c5dc71d0"
+    }
+  ]
+}

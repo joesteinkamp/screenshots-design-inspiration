@@ -1,0 +1,62 @@
+{
+  "name": "Baremetrics",
+  "category": "Analytics & Data",
+  "styles": [
+    "Information-dense",
+    "Clean"
+  ],
+  "tags": [
+    "Dashboard",
+    "Colorful Charts",
+    "Analytics"
+  ],
+  "screenshots": [
+    {
+      "id": "6f6qpbhx",
+      "file": "hero_homepage_control-center.png",
+      "title": "Revenue metrics control center dashboard",
+      "description": "Grid of metric cards with sparklines and change percentages, plus a breakdown list and live activity stream.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Badge",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "2691c6fe63018281"
+    },
+    {
+      "id": "840degbh",
+      "file": "homepage-features_cancellation-insights.png",
+      "title": "Cancellation reasons analytics",
+      "description": "Stacked reason bar with legend, per-reason cost cards and a stacked area chart comparing reasons over weeks.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "e716597c623a09ba"
+    },
+    {
+      "id": "m218fywy",
+      "file": "homepage-features_recover.png",
+      "title": "Failed payment recovery dashboard with tooltip",
+      "description": "Lifetime recovery stats, a twelve-month stacked bar chart with a hover tooltip and a table of active recoveries.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Button"
+      ],
+      "hash": "0317b0e650451bbf"
+    }
+  ]
+}

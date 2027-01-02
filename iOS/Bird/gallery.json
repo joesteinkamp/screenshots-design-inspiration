@@ -1,0 +1,221 @@
+{
+  "name": "Bird",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Illustrated",
+    "Flat Design"
+  ],
+  "tags": [
+    "Map View",
+    "Onboarding",
+    "Transportation",
+    "Step-by-step Flow",
+    "Circular Buttons",
+    "Accessibility"
+  ],
+  "screenshots": [
+    {
+      "id": "zjay3v36",
+      "file": "20180806_013827000_iOS.png",
+      "title": "Nearby scooters map with ride button",
+      "description": "Rideshare map home with a How to Ride banner, current location radius and a large round Ride button.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "6169ba0e2ea9b4b3"
+    },
+    {
+      "id": "ngqkbbry",
+      "file": "20180806_013830000_iOS.png",
+      "title": "Scooter tutorial: find and unlock",
+      "description": "First how-to slide with an illustrated phone map and Ride button, instruction text, page dots and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "555a69b85ea3bf52"
+    },
+    {
+      "id": "rbt7hr0x",
+      "file": "20180806_013833000_iOS.png",
+      "title": "Scooter tutorial: helmet safety",
+      "description": "How-to slide with an illustration of a rider in a helmet, advice to bring one, page dots and Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "42eb59e5da68597a"
+    },
+    {
+      "id": "k72takgp",
+      "file": "20180806_013842000_iOS.png",
+      "title": "Scooter tutorial: kick start and throttle",
+      "description": "Slide with a close-up illustration of the rear wheel and kickstand, explaining how to start riding.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3de1d7ccd927ad38"
+    },
+    {
+      "id": "efz8v039",
+      "file": "20180806_013847000_iOS.png",
+      "title": "Scooter tutorial: foot placement diagram",
+      "description": "Top-down scooter illustration with footprints on the deck and a one-line instruction to keep both feet on.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a391fa076db709ef"
+    },
+    {
+      "id": "svpa4f86",
+      "file": "20180806_013851000_iOS.png",
+      "title": "Bike lane guidance with parked car",
+      "description": "Where to Ride slide with an isometric rider marked with a green check in the lane beside one red car.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "69e46040bcf2d9bf"
+    },
+    {
+      "id": "zbaab5v5",
+      "file": "20180806_013900000_iOS.png",
+      "title": "Where to ride animation mid-pan",
+      "description": "Transitional frame of the where to ride illustration showing mostly a street lamp, with a rider half off the left edge.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "056e9648f6386ce9"
+    },
+    {
+      "id": "bbpesbqp",
+      "file": "20180806_013902000_iOS.png",
+      "title": "Bike lane guidance amid traffic",
+      "description": "Where to Ride slide with the checked rider in a marked lane between two red vehicles.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "777179d8c5ca296f"
+    },
+    {
+      "id": "b5edjk71",
+      "file": "20180806_013910000_iOS.png",
+      "title": "Sidewalk riding warned against with pedestrian",
+      "description": "Where to Ride slide with a red cross above a rider on the pavement near an elderly pedestrian and a bench.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "d719a9841bd0d98d"
+    },
+    {
+      "id": "qb9eh1ar",
+      "file": "20180806_013929000_iOS.png",
+      "title": "Scooter tutorial: hand brake",
+      "description": "Slide with a handlebar brake lever close-up in a circle and text saying which hand slows the scooter.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4dadcc446cfbb308"
+    },
+    {
+      "id": "3rbe9krm",
+      "file": "20180806_013937000_iOS.png",
+      "title": "Correct scooter parking by bike rack",
+      "description": "Parking slide with an isometric street scene and a green check over a scooter left beside a rack.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9d707769692071cd"
+    },
+    {
+      "id": "88mf4496",
+      "file": "20180806_013944000_iOS.png",
+      "title": "Incorrect scooter parking on pathway",
+      "description": "Parking slide with a red cross over a scooter blocking the walkway in an isometric street scene.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9d615b72234f530c"
+    },
+    {
+      "id": "h18s4xhp",
+      "file": "20180806_013952000_iOS.png",
+      "title": "Scooter tutorial: ending the ride",
+      "description": "Slide with the kickstand and rear wheel close-up, explaining to end the ride with a button in the app.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "652928307d23bc34"
+    },
+    {
+      "id": "0cgdjgc7",
+      "file": "20180806_014005000_iOS.png",
+      "title": "Local riding regulations bullet list",
+      "description": "Final tutorial page listing prohibited behaviors in plain bullets on purple, with page dots and a Close button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "04173472d8540b91"
+    },
+    {
+      "id": "brce68fy",
+      "file": "20180807_140721000_iOS.png",
+      "title": "How to start overlay during active ride",
+      "description": "Dismissible tutorial card with a rider illustration, five page dots and Next, over a dimmed ride in progress screen.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "6affbf80ac52c4b9"
+    }
+  ]
+}

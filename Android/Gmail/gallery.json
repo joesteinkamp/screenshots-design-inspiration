@@ -1,0 +1,241 @@
+{
+  "name": "Gmail",
+  "category": "Communication",
+  "styles": [
+    "Material Design",
+    "Warm Palette"
+  ],
+  "tags": [
+    "Email Client",
+    "Inbox List",
+    "Smart Summary Card",
+    "Compose Button"
+  ],
+  "screenshots": [
+    {
+      "id": "zjqe32cn",
+      "file": "Screenshot_20260730-174117.png",
+      "title": "Inbox with delivery tracking card",
+      "description": "Email inbox with an ask search bar, a happening soon card for a delivered order, message rows with action chips and a Compose button.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4fb1f6c981378120"
+    },
+    {
+      "id": "nrxsvbx0",
+      "file": "Screenshot_20260730-174125.png",
+      "title": "Email reply with help me write hint",
+      "description": "Reply composer with from, recipient and subject, a swipe to write prompt, keyboard and a floating screenshot toolbar.",
+      "tags": [
+        "Emails & Messages",
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Keyboard Key"
+      ],
+      "hash": "f6312e3462a3f25f"
+    },
+    {
+      "id": "tkhpcde2",
+      "file": "Screenshot_20260730-174129.png",
+      "title": "AI writing prompt box in email reply",
+      "description": "Help me write panel with an empty instruction field and disabled Create button above the keyboard and screenshot toolbar.",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Keyboard Key",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "88cdcd1903308fdb"
+    },
+    {
+      "id": "1c0vj1g5",
+      "file": "Screenshot_20260730-174136.png",
+      "title": "Mail folders navigation drawer",
+      "description": "Side drawer with all inboxes, inbox, AI inbox, labels and system folders with counts, over the dimmed inbox.",
+      "tags": [
+        "Invite & Refer Friends",
+        "Action Option",
+        "Button"
+      ],
+      "hash": "df6722776f4971b0"
+    },
+    {
+      "id": "7ge8z2zn",
+      "file": "Screenshot_20260730-194601.png",
+      "title": "Open newsletter email with reply buttons",
+      "description": "Message view with sender, unsubscribe link, announcement body with button, and reply, reply all and forward actions.",
+      "tags": [
+        "Emails & Messages",
+        "Home",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "974d6e6be87e424c"
+    },
+    {
+      "id": "f3d6wqsv",
+      "file": "Screenshot_20260730-194608.png",
+      "title": "AI assistant sheet suggesting email summary",
+      "description": "Bottom sheet over an open email asking how it can help, with a summarize suggestion and prompt field.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "73a9dac90d85b848"
+    },
+    {
+      "id": "8b3s3vcy",
+      "file": "Screenshot_20260730-194613.png",
+      "title": "AI email summary with insert button",
+      "description": "Assistant sheet showing a bulleted summary of the message with thumbs, copy and Insert controls and a prompt field.",
+      "tags": [
+        "Emails & Messages",
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b496e3d3374c91e4"
+    },
+    {
+      "id": "2be0961w",
+      "file": "Screenshot_20260730-194630.png",
+      "title": "Help me refine options for draft",
+      "description": "Reply with inserted bullets above a panel of polish, formalize, elaborate, shorten and write a reply buttons.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "e5e09cc6cd9408be"
+    },
+    {
+      "id": "nmhqtn7q",
+      "file": "Screenshot_20260730-194637.png",
+      "title": "Formalized draft suggestion with replace",
+      "description": "Refinement panel previewing a formal letter version of the bullets, with tone chips, feedback thumbs, retry and Replace.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "82cdd0bbc3bdc528"
+    },
+    {
+      "id": "e7bjr0vv",
+      "file": "Screenshot_20260803-071722.png",
+      "title": "Foldable inbox with empty reading pane",
+      "description": "Two-pane mail view with rail, message list and a select a conversation placeholder showing stacked envelopes.",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "foldable",
+      "hash": "dacad6d3500de65f"
+    },
+    {
+      "id": "vsh2ta7v",
+      "file": "Screenshot_20260803-071747.png",
+      "title": "Two-pane inbox with newsletter open",
+      "description": "Large-screen mail with the message list and selected row on the left and a newsletter with photo and reply buttons on the right.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Thumbnail",
+        "Text Field",
+        "Card",
+        "Tab"
+      ],
+      "form_factor": "foldable",
+      "hash": "bb6777b072ff965f"
+    },
+    {
+      "id": "j3ey8yd5",
+      "file": "Screenshot_20260803-071802.png",
+      "title": "Wide email reply with formatting bar",
+      "description": "Large-screen reply composer with recipient chip, writing hint, text formatting toolbar and compact right-side keyboard.",
+      "tags": [
+        "Emails & Messages",
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Keyboard Key",
+        "Tab",
+        "Page Control"
+      ],
+      "form_factor": "foldable",
+      "hash": "d982aee4563e81db"
+    },
+    {
+      "id": "qnr9v5bj",
+      "file": "Screenshot_20260803-071818.png",
+      "title": "Wide AI writing prompt in reply",
+      "description": "Large-screen help me write panel with an empty feedback field and disabled Create button above the side keyboard.",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Tab",
+        "Page Control",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "13d5ee4a2d79ba8a"
+    },
+    {
+      "id": "8y8nhned",
+      "file": "Screenshot_20260803-071916.png",
+      "title": "Folder drawer over two-pane mail",
+      "description": "Large-screen navigation drawer with labels and folder counts over the dimmed list and empty reading pane.",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Tile",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "0de5813aa04abe58"
+    },
+    {
+      "id": "9xjqnvq9",
+      "file": "Screenshot_20260803-071936.png",
+      "title": "AI inbox with to-dos and topic summaries",
+      "description": "Beta inbox view greeting the user, with no remaining to-dos and grouped topic cards summarising unread mail.",
+      "tags": [
+        "Home",
+        "Emails & Messages",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Card",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "be0ccaaea3f64264"
+    }
+  ]
+}

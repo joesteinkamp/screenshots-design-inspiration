@@ -1,0 +1,339 @@
+{
+  "name": "Slack",
+  "category": "Communication",
+  "styles": [
+    "Dark Mode",
+    "Modern"
+  ],
+  "tags": [
+    "Messaging",
+    "Sidebar Navigation",
+    "Collaboration"
+  ],
+  "screenshots": [
+    {
+      "id": "qt4dxq8r",
+      "file": "Screen Shot 2021-01-05 at 2.09.05 PM.png",
+      "title": "Jobs channel scrolled to older posts",
+      "description": "Chat workspace with a dark purple sidebar, job messages grouped under date pills, reactions and a Latest messages jump button.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "43e896c48728af27"
+    },
+    {
+      "id": "kzy3nk0q",
+      "file": "Screen Shot 2021-01-05 at 2.09.10 PM.png",
+      "title": "Channel with link preview and hover actions",
+      "description": "Jobs channel showing an unfurled job listing and a highlighted message with its reaction toolbar above the composer.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Badge",
+        "Card"
+      ],
+      "hash": "c3206c6e27616e29"
+    },
+    {
+      "id": "mdj20ed3",
+      "file": "Screen Shot 2021-01-05 at 2.09.16 PM.png",
+      "title": "Channel browser listing all channels",
+      "description": "Dismissible intro banner, search field, sort and filter controls, and rows of channels with joined state and member counts.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "04963d83d4040bd4"
+    },
+    {
+      "id": "36b4dztx",
+      "file": "Screen Shot 2021-01-05 at 2.09.29 PM.png",
+      "title": "Channel browser with Join button on hover",
+      "description": "Same channel list with an unjoined row highlighted and a green Join button revealed at its right.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "5b0626f40b36dd3d"
+    },
+    {
+      "id": "aaq1krfz",
+      "file": "Screen Shot 2021-01-05 at 2.09.33 PM.png",
+      "title": "Channel preview before joining",
+      "description": "Public channel messages with thread replies shown read-only, ending in a footer with Join Channel and See More Details buttons.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "cc2fba35c32804d9"
+    },
+    {
+      "id": "wmvbx4k9",
+      "file": "Screen Shot 2021-01-05 at 2.09.39 PM.png",
+      "title": "Help bot direct message welcome",
+      "description": "Direct message with a built-in bot: large greeting, usage tips and help link, then a notice about an archived channel.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5e7e19da9cecd8d2"
+    },
+    {
+      "id": "391myw3h",
+      "file": "Screen Shot 2021-01-05 at 2.09.44 PM.png",
+      "title": "Shortcuts menu above message composer",
+      "description": "Popover with a shortcut search field, tip card and suggested actions such as reminders, snippets and status, over a bot conversation.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "8229d8846ea35121"
+    },
+    {
+      "id": "cxz6bxqt",
+      "file": "Screen Shot 2021-01-05 at 2.09.59 PM.png",
+      "title": "Request invitations modal dialog",
+      "description": "Dialog over a dimmed workspace with email and reason fields, a directory import link and a disabled Send Request button.",
+      "tags": [
+        "Invite Teammates",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6ba7b0225c579f70"
+    },
+    {
+      "id": "agnncr39",
+      "file": "Screen Shot 2021-01-05 at 2.10.03 PM.png",
+      "title": "Installed and recommended apps page",
+      "description": "Apps view with search, dismissible upsell banner and browse button, three-column installed app cards and recommendations with Add buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5a6f2b64105ceed9"
+    },
+    {
+      "id": "a3xx78cf",
+      "file": "Screen Shot 2021-01-05 at 2.10.13 PM.png",
+      "title": "People directory as photo card grid",
+      "description": "Member directory with search, sort and filter, Invite People button and rows of square avatar cards with status and titles.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Card",
+        "Search Bar",
+        "Side Navigation",
+        "Text Field"
+      ],
+      "hash": "81f22816cc263009"
+    },
+    {
+      "id": "fh29z3ve",
+      "file": "Screen Shot 2021-01-05 at 2.10.24 PM.png",
+      "title": "Empty state for saved items",
+      "description": "Blank main pane with a bookmark icon, headline and short explanation about saving messages and files for later.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "ffb6ab44faf472dc"
+    },
+    {
+      "id": "skz6b0jg",
+      "file": "Screen Shot 2021-01-05 at 2.10.26 PM.png",
+      "title": "Empty state for mentions and reactions",
+      "description": "Centred at-sign icon and message saying new activity will appear here, with filter icons in the header.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "d06c89c19e309c04"
+    },
+    {
+      "id": "f680sm67",
+      "file": "Screen Shot 2021-01-05 at 2.10.30 PM.png",
+      "title": "Empty state for threads inbox",
+      "description": "Seedling icon, headline about tending threads, explanation and a Learn about threads link in an otherwise blank pane.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "769505e57fc87d8b"
+    },
+    {
+      "id": "yhr2jzkt",
+      "file": "Screen Shot 2021-01-05 at 2.10.41 PM.png",
+      "title": "Channel with thread side panel open",
+      "description": "Message list beside a right-hand thread with two replies, reactions, reply composer and an also send to channel checkbox.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "214a5f946cdf64e3"
+    },
+    {
+      "id": "jb34h6zg",
+      "file": "Screen Shot 2021-01-05 at 2.10.55 PM.png",
+      "title": "Channel members list modal",
+      "description": "Dialog with member count, add people link, search field and avatar rows with presence dots over a dimmed channel.",
+      "tags": [
+        "Invite Teammates",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "e18bd60b0bfa03ce"
+    },
+    {
+      "id": "zmfhtn84",
+      "file": "Screen Shot 2021-01-05 at 2.11.04 PM.png",
+      "title": "Channel details panel with About expanded",
+      "description": "Introductions channel with a right panel of add, find and call actions, topic and description fields and collapsed sections.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "5f22e0fa6e8cf1ed"
+    },
+    {
+      "id": "pnp6qb0z",
+      "file": "Screen Shot 2021-01-05 at 2.11.15 PM.png",
+      "title": "Channel details panel showing pinned messages",
+      "description": "Jobs channel with the details sidebar's Pinned section open, listing two pinned message cards with reaction counts.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Badge",
+        "Card"
+      ],
+      "hash": "57022ec02a0fc21d"
+    },
+    {
+      "id": "zw031e3y",
+      "file": "Screen Shot 2021-01-05 at 2.11.25 PM.png",
+      "title": "Channel details panel showing shared files",
+      "description": "Jobs channel with the Files section expanded into rows of thumbnails, filenames and upload dates.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Card",
+        "Divider"
+      ],
+      "hash": "c9603c4e8d8e5b2b"
+    },
+    {
+      "id": "fmn4ashg",
+      "file": "Screen Shot 2021-01-05 at 2.11.32 PM.png",
+      "title": "Search overlay with recent searches",
+      "description": "Dropdown search over a chat channel with chips for messages, files, channels and people, and a list of recent queries.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "73af8d64a9af3039"
+    },
+    {
+      "id": "gr0kykz7",
+      "file": "Screen Shot 2021-01-05 at 2.11.38 PM.png",
+      "title": "Search results with highlighted matches and filters",
+      "description": "Overlay with result tabs and counts, message cards highlighting the query, and a right filter column for people, channels and dates.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "47032951058259fd"
+    },
+    {
+      "id": "v237swdq",
+      "file": "Screen Shot 2021-01-05 at 2.11.52 PM.png",
+      "title": "Keyboard shortcuts side panel",
+      "description": "Right panel listing basic and navigation shortcuts with key caps, beside a channel with a hovered message toolbar.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Card",
+        "Divider"
+      ],
+      "hash": "73f90b226b684bfb"
+    }
+  ]
+}

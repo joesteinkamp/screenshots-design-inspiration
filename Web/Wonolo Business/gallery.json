@@ -1,0 +1,1155 @@
+{
+  "name": "Wonolo Business",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Retro"
+  ],
+  "tags": [
+    "Gig Economy",
+    "Business Dashboard",
+    "Management"
+  ],
+  "screenshots": [
+    {
+      "id": "8mb2hdxd",
+      "file": "Screen Shot 2017-12-05 at 10.07.30 AM.png",
+      "title": "Business sign-up form with testimonials",
+      "description": "Account creation page with a yellow column of customer quotes and photos beside a stacked form, consent checkboxes and Google sign-in.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Link",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "bb69fe64c1c2b3eb"
+    },
+    {
+      "id": "73cfwsty",
+      "file": "Screen Shot 2017-12-05 at 10.09.41 AM.png",
+      "title": "Complete your profile questionnaire modal",
+      "description": "Yellow-headed modal with five empty dropdown questions and a Save button over a washed-out jobs dashboard.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "2927b0193088bf1e"
+    },
+    {
+      "id": "9y7gfpj2",
+      "file": "Screen Shot 2017-12-05 at 10.09.53 AM.png",
+      "title": "Job categories dropdown in profile modal",
+      "description": "Profile questionnaire with the first select open, listing job categories from administrative to washing and cleaning.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "96b13815809a4e4c"
+    },
+    {
+      "id": "gq0j43m1",
+      "file": "Screen Shot 2017-12-05 at 10.10.23 AM.png",
+      "title": "Temp staff headcount dropdown",
+      "description": "Profile questionnaire with one answer filled and the second select open on headcount ranges.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0903bd3c0b0580fe"
+    },
+    {
+      "id": "h0v5w3tw",
+      "file": "Screen Shot 2017-12-05 at 10.10.35 AM.png",
+      "title": "Business sector dropdown opening downward",
+      "description": "Profile questionnaire with two answers filled and a very long industry list open below the third question.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Select"
+      ],
+      "hash": "73d0a97a847d0860"
+    },
+    {
+      "id": "agyxy11t",
+      "file": "Screen Shot 2017-12-05 at 10.10.45 AM.png",
+      "title": "Sector list with an industry highlighted",
+      "description": "Full-height industry dropdown running over the profile modal, with retail highlighted under the cursor.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Progress Indicator"
+      ],
+      "hash": "65c0fcabd7aaddbf"
+    },
+    {
+      "id": "xhzp9w0r",
+      "file": "Screen Shot 2017-12-05 at 10.11.51 AM.png",
+      "title": "Business problem dropdown in profile modal",
+      "description": "Profile questionnaire with three answers filled and the fourth select open on hiring goals such as quality, short notice and saving money.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "58ffc18b8a697185"
+    },
+    {
+      "id": "z447f11x",
+      "file": "Screen Shot 2017-12-05 at 10.12.19 AM.png",
+      "title": "Profile questionnaire, four of five answered",
+      "description": "Profile modal with four selects filled, the fourth focused, and only the internal workforce question left blank.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e0ee1ceca097ec20"
+    },
+    {
+      "id": "jmaxyc1d",
+      "file": "Screen Shot 2017-12-05 at 10.12.29 AM.png",
+      "title": "Yes or no dropdown on last question",
+      "description": "Profile questionnaire with the fifth select open offering yes, no or I don't know.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Page Control"
+      ],
+      "hash": "25582fc6a6e8d48e"
+    },
+    {
+      "id": "2z7jgxhb",
+      "file": "Screen Shot 2017-12-05 at 10.12.40 AM.png",
+      "title": "Completed profile questionnaire ready to save",
+      "description": "Profile modal with all five dropdowns answered and the green Save button below.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "87fe68069490280d"
+    },
+    {
+      "id": "9bsme00d",
+      "file": "Screen Shot 2017-12-05 at 10.13.05 AM.png",
+      "title": "Product tour spotlight on jobs menu",
+      "description": "Darkened empty jobs list with a numbered spotlight on the Jobs nav item, an arrow note, Next link and Close intro.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "85344b3a319b483e"
+    },
+    {
+      "id": "sfg54ard",
+      "file": "Screen Shot 2017-12-05 at 10.13.15 AM.png",
+      "title": "Product tour spotlight on notifications",
+      "description": "Second coach mark highlighting the top-right Notifications link over the dimmed dashboard with explanation text.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "8828e0ebc7063a8b"
+    },
+    {
+      "id": "tcyg1fy5",
+      "file": "Screen Shot 2017-12-05 at 10.13.29 AM.png",
+      "title": "Product tour spotlight on support link",
+      "description": "Third coach mark pointing to the FAQ link in the footer, over the dimmed empty jobs list.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "12992e55377fdb63"
+    },
+    {
+      "id": "tkv2frfg",
+      "file": "Screen Shot 2017-12-05 at 10.13.39 AM.png",
+      "title": "Product tour prompt to post first job",
+      "description": "Fourth coach mark spotlighting the New Job button and asking the user to click it to get started.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "9fb7f509da10cbc7"
+    },
+    {
+      "id": "dva8r7a5",
+      "file": "Screen Shot 2017-12-05 at 10.13.57 AM.png",
+      "title": "Empty jobs list with payment warning",
+      "description": "Jobs table with no results, list, day and week toggles, date and keyword search, and a red banner asking to add a payment method.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "dd4f85dd1e662ed7"
+    },
+    {
+      "id": "1vhwt1pw",
+      "file": "Screen Shot 2017-12-05 at 10.14.37 AM.png",
+      "title": "Blank new job posting form",
+      "description": "Long form with template select and What, Where and When sections for job name, category, tasks, requirements and address, beside a left nav.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button",
+        "Banner",
+        "Page Control"
+      ],
+      "hash": "32f0d5434332826a"
+    },
+    {
+      "id": "5yat3p4p",
+      "file": "Screen Shot 2017-12-05 at 10.14.47 AM.png",
+      "title": "New job form schedule and pay section",
+      "description": "Scrolled empty posting form with venue fields, start time, duration, pay input with fee breakdown and Post Job, Cancel and draft actions.",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Slider",
+        "Button",
+        "Tab"
+      ],
+      "hash": "405055e4a9eaf11e"
+    },
+    {
+      "id": "ex1sy5ej",
+      "file": "Screen Shot 2017-12-05 at 10.14.59 AM.png",
+      "title": "Job template dropdown open on new job",
+      "description": "New job form with the template select expanded, listing roles such as delivery driver, merchandiser and banquet server.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "7e87263be787cae0"
+    },
+    {
+      "id": "kwx11jbx",
+      "file": "Screen Shot 2017-12-05 at 10.16.58 AM.png",
+      "title": "Job form prefilled from delivery template",
+      "description": "New job form populated with a delivery category, task bullets, removable requirement rows, arrival instructions and placeholder venue.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "File Upload"
+      ],
+      "hash": "284e3128c74b6dbd"
+    },
+    {
+      "id": "g96n87c9",
+      "file": "Screen Shot 2017-12-05 at 10.17.19 AM.png",
+      "title": "Job category dropdown on prefilled form",
+      "description": "Template-filled job form with the category select open over the fields and Delivery highlighted.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "cbec4af58debb9bb"
+    },
+    {
+      "id": "f6pbrjk6",
+      "file": "Screen Shot 2017-12-05 at 10.17.54 AM.png",
+      "title": "Maximum job requirements limit message",
+      "description": "Filled job form with a job name, two empty extra requirement rows and a note that only five requirements are allowed.",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "5beff6cf1a13f088"
+    },
+    {
+      "id": "fs7etbwb",
+      "file": "Screen Shot 2017-12-05 at 10.20.36 AM.png",
+      "title": "Multi-day job schedule with daily table",
+      "description": "Job form with multiple days checked, repeat and pay per day controls, a table of daily shifts and a locked premium option.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Slider",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "ce304cfe877a1f89"
+    },
+    {
+      "id": "axsa53b5",
+      "file": "Screen Shot 2017-12-05 at 10.20.44 AM.png",
+      "title": "Duration hours dropdown for multi-day job",
+      "description": "Multi-day scheduling section with the hours select open, listing zero to twenty-three.",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "b1448667e56c0642"
+    },
+    {
+      "id": "raf8ana0",
+      "file": "Screen Shot 2017-12-05 at 10.20.51 AM.png",
+      "title": "Duration minutes dropdown for multi-day job",
+      "description": "Multi-day scheduling section with the minutes select open in five-minute steps.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Checkbox",
+        "Date Picker"
+      ],
+      "hash": "43b20f6a1d46c368"
+    },
+    {
+      "id": "a9ffskgz",
+      "file": "Screen Shot 2017-12-05 at 10.21.06 AM.png",
+      "title": "Premium feature tooltip on job form",
+      "description": "Hover tooltip explaining that requesting the same worker every day needs a premium plan, below the shift table.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "4472fb0c6f672dd4"
+    },
+    {
+      "id": "cb490vxw",
+      "file": "Screen Shot 2017-12-05 at 10.22.43 AM.png",
+      "title": "Start time date and time picker",
+      "description": "Job form with a popover holding a month calendar and hour, minute and PM steppers for the start time.",
+      "tags": [
+        "News Feed",
+        "Calendar",
+        "Date Picker",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "b8af52f796d0b74b"
+    },
+    {
+      "id": "ppadsvzm",
+      "file": "Screen Shot 2017-12-05 at 10.23.31 AM.png",
+      "title": "Date picker with hour selection grid",
+      "description": "Start time popover showing the month calendar beside a twelve-cell grid for choosing the hour.",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "34dd320fbe428e43"
+    },
+    {
+      "id": "6v1kddka",
+      "file": "Screen Shot 2017-12-05 at 10.23.42 AM.png",
+      "title": "Date picker with minute selection grid",
+      "description": "Start time popover showing the calendar beside a grid of five-minute increments.",
+      "tags": [
+        "News Feed",
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Checkbox",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "5b5dfd965c98d1da"
+    },
+    {
+      "id": "kc65ewtk",
+      "file": "Screen Shot 2017-12-05 at 10.23.56 AM.png",
+      "title": "Start time picker set to noon",
+      "description": "Date and time popover with steppers updated to twelve o'clock, reflected in the start time field.",
+      "tags": [
+        "News Feed",
+        "Date Picker",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "17571ce00ec15611"
+    },
+    {
+      "id": "ahrf4zj6",
+      "file": "Screen Shot 2017-12-05 at 10.25.03 AM.png",
+      "title": "Duration hours dropdown for single shift",
+      "description": "Single-day job form with start time set and a long estimated duration hours list open over the pay section.",
+      "tags": [
+        "News Feed",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "833856d8155b2f82"
+    },
+    {
+      "id": "zyq607f8",
+      "file": "Screen Shot 2017-12-05 at 10.25.13 AM.png",
+      "title": "Duration minutes dropdown beside pay fields",
+      "description": "Single-shift job form with hours set and the minutes select open in five-minute steps above the empty pay breakdown.",
+      "tags": [
+        "News Feed",
+        "Dropdown Menu",
+        "Text Field",
+        "Date Picker",
+        "Slider",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "bfb8088e560f81d7"
+    },
+    {
+      "id": "yp63azm8",
+      "file": "Screen Shot 2017-12-05 at 10.26.01 AM.png",
+      "title": "Pay entry rated good chance of filling",
+      "description": "Job form pay section with fee breakdown and a three-bar fill advisor all green, noting a high chance the job is filled.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Date Picker",
+        "Slider",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "e5d32af923bfde58"
+    },
+    {
+      "id": "x4e6tdfx",
+      "file": "Screen Shot 2017-12-05 at 10.26.14 AM.png",
+      "title": "Pay entry rated medium, below average",
+      "description": "Fill advisor showing two yellow bars and a note that pay is under the local average for this work category.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Page Control"
+      ],
+      "hash": "c4b6bcc060195a85"
+    },
+    {
+      "id": "tjk993ge",
+      "file": "Screen Shot 2017-12-05 at 10.26.30 AM.png",
+      "title": "Low pay warning below minimum wage",
+      "description": "Fill advisor with one red bar and a notice that the entered pay is less than the local minimum wage.",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Page Control"
+      ],
+      "hash": "e96c00399f8e9638"
+    },
+    {
+      "id": "w9s9z3nf",
+      "file": "Screen Shot 2017-12-05 at 10.26.41 AM.png",
+      "title": "Low pay with lower performers included",
+      "description": "Same red low-pay warning with the include lower performing workers checkbox now ticked.",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "File Upload"
+      ],
+      "hash": "5b73d318a9c846a3"
+    },
+    {
+      "id": "01hscjrf",
+      "file": "Screen Shot 2017-12-05 at 10.27.12 AM.png",
+      "title": "Draft job list with recommendation survey",
+      "description": "Jobs table showing one saved draft with row actions, a payment warning banner and a zero-to-ten likelihood to recommend bar at the bottom.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Side Navigation"
+      ],
+      "hash": "36ddd81d22b29ce0"
+    },
+    {
+      "id": "whccyb9k",
+      "file": "Screen Shot 2017-12-05 at 10.27.53 AM.png",
+      "title": "Draft job row with details icon hovered",
+      "description": "Jobs list with one draft shift and the first row action enlarged with a Details label, under a red payment warning.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "70881c8470d9d02b"
+    },
+    {
+      "id": "shrsvxc7",
+      "file": "Screen Shot 2017-12-05 at 10.28.01 AM.png",
+      "title": "Draft job row with edit icon hovered",
+      "description": "Single-row jobs table with the pencil action highlighted and labelled Edit.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "e360a04d721cfc0a"
+    },
+    {
+      "id": "bwvtkxs9",
+      "file": "Screen Shot 2017-12-05 at 10.28.10 AM.png",
+      "title": "Draft job row with copy icon hovered",
+      "description": "Single-row jobs table with the plus action highlighted and labelled Copy.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "89fc9a414fb43aef"
+    },
+    {
+      "id": "1cmtra1n",
+      "file": "Screen Shot 2017-12-05 at 10.28.47 AM.png",
+      "title": "Draft job detail with progress tracker",
+      "description": "Job page with Edit Job button, a five-stage progress bar sitting at draft, and a key-value table of the job's details and pay.",
+      "tags": [
+        "Home",
+        "Edit",
+        "Progress",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Page Control"
+      ],
+      "hash": "6e1f3e9820f51ce9"
+    },
+    {
+      "id": "d9k43ep8",
+      "file": "Screen Shot 2017-12-05 at 10.29.03 AM.png",
+      "title": "Job detail, save as template tooltip",
+      "description": "Draft job detail page with the first panel icon hovered, labelled Save as Template.",
+      "tags": [
+        "Home",
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Page Control"
+      ],
+      "hash": "7767fb6030d1b8fb"
+    },
+    {
+      "id": "y0q756x0",
+      "file": "Screen Shot 2017-12-05 at 10.29.11 AM.png",
+      "title": "Job detail, copy icon tooltip",
+      "description": "Draft job detail page with the plus icon in the details panel hovered and labelled Copy.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Page Control"
+      ],
+      "hash": "5e589ef1b2c03317"
+    },
+    {
+      "id": "qjh82prg",
+      "file": "Screen Shot 2017-12-05 at 10.29.17 AM.png",
+      "title": "Job detail, add to calendar tooltip",
+      "description": "Draft job detail page with the calendar icon in the details panel header hovered and labelled Calendar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f862b60599de37a3"
+    },
+    {
+      "id": "f05wrec1",
+      "file": "Screen Shot 2017-12-05 at 10.29.34 AM.png",
+      "title": "Calendar event editor prefilled with shift",
+      "description": "Google Calendar new event form carrying over the job name, time, address and task description, with notification settings and a guests panel.",
+      "tags": [
+        "Event Detail",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "720ed9b8b35a872d"
+    },
+    {
+      "id": "v03vcndt",
+      "file": "Screen Shot 2017-12-05 at 10.39.08 AM.png",
+      "title": "Job templates table",
+      "description": "List of five starter templates with creator, times used, last used and icons to start a job, edit or delete, one row shaded.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Table",
+        "Icon",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "b3ec7f7cccbae653"
+    },
+    {
+      "id": "hcfeefmg",
+      "file": "Screen Shot 2017-12-05 at 10.39.22 AM.png",
+      "title": "Job templates with new job tooltip",
+      "description": "Templates table with the plus icon on the first row hovered and labelled New Job.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Table",
+        "Icon",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "5dad0db03b465ddf"
+    },
+    {
+      "id": "t505cf4b",
+      "file": "Screen Shot 2017-12-05 at 10.39.30 AM.png",
+      "title": "Job templates with edit tooltip",
+      "description": "Templates table with the pencil icon on the first row hovered and labelled Edit.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon"
+      ],
+      "hash": "dfcd021dd1f92c1a"
+    },
+    {
+      "id": "n2xw9cew",
+      "file": "Screen Shot 2017-12-05 at 10.39.41 AM.png",
+      "title": "Job templates with delete tooltip",
+      "description": "Templates table with the cross icon on the first row hovered and labelled Delete.",
+      "tags": [
+        "Account Setup",
+        "Table",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "a536df2a5d31890c"
+    },
+    {
+      "id": "vha2b8et",
+      "file": "Screen Shot 2017-12-05 at 10.39.56 AM.png",
+      "title": "Edit job template form, top",
+      "description": "Template editor with name, base template and category selects, task bullets, removable requirements, arrival notes and location fields.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "4a91fbc4e7e7f37f"
+    },
+    {
+      "id": "j0pysvna",
+      "file": "Screen Shot 2017-12-05 at 10.40.02 AM.png",
+      "title": "Edit job template pay and save",
+      "description": "Lower part of the template editor with start time, duration, empty pay breakdown and Save Template and Cancel buttons.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text",
+        "Page Control"
+      ],
+      "hash": "27f2a0e83e6320ba"
+    },
+    {
+      "id": "zbbw34hv",
+      "file": "Screen Shot 2017-12-05 at 10.40.40 AM.png",
+      "title": "Empty message inbox",
+      "description": "Messages page showing only sender, message and time column headers with no rows, below a payment warning.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Banner"
+      ],
+      "hash": "b7947a6506c5c917"
+    },
+    {
+      "id": "jgkmany5",
+      "file": "Screen Shot 2017-12-05 at 10.40.55 AM.png",
+      "title": "Add payment method chooser modal",
+      "description": "Small modal offering a new bank account or a new credit or debit card, over a washed-out page.",
+      "tags": [
+        "Payment Method",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "8eb125fb7e5f6cd8"
+    },
+    {
+      "id": "xggzymvy",
+      "file": "Screen Shot 2017-12-05 at 10.41.14 AM.png",
+      "title": "Payment modal with bank connect explainer",
+      "description": "Payment modal with the bank option expanded, explaining account linking through Plaid with a connect button above the card option.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "860e2a4386b757e5"
+    },
+    {
+      "id": "bmpnfecc",
+      "file": "Screen Shot 2017-12-05 at 10.41.28 AM.png",
+      "title": "Select your bank link widget",
+      "description": "Bank picker dialog with a search field and a two-column grid of bank logos on a grey overlay.",
+      "tags": [
+        "Payment Method",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Icon"
+      ],
+      "hash": "ce47d05f4fc5fcce"
+    },
+    {
+      "id": "ppt7a5dj",
+      "file": "Screen Shot 2017-12-05 at 10.41.37 AM.png",
+      "title": "Bank login credentials dialog",
+      "description": "Green bank-branded panel with username and password fields, Submit and reset password, over a grey backdrop.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "563de36f1994d1d3"
+    },
+    {
+      "id": "dpedc6rp",
+      "file": "Screen Shot 2017-12-05 at 10.41.48 AM.png",
+      "title": "Add credit card form modal",
+      "description": "Card entry modal with accepted card logos, name, number, expiry, security code, billing address, default checkbox and Save Card.",
+      "tags": [
+        "Payment Method",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button",
+        "Slider",
+        "Dialog"
+      ],
+      "hash": "652f64767e8c108c"
+    },
+    {
+      "id": "b5bdw1wk",
+      "file": "Screen Shot 2017-12-05 at 10.42.18 AM.png",
+      "title": "Empty worker list with explainer tip",
+      "description": "Workforce page with a yellow-outlined tip, all, active and blocked tabs, name search and no rows.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Banner",
+        "Tab"
+      ],
+      "hash": "10857c4e05794c17"
+    },
+    {
+      "id": "3ah22je4",
+      "file": "Screen Shot 2017-12-05 at 10.42.26 AM.png",
+      "title": "Empty worker list after dismissing tip",
+      "description": "Worker list with the same filter tabs and search but no tip box, with an empty table.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "eab51a9efca6672e"
+    },
+    {
+      "id": "nqtcrc3v",
+      "file": "Screen Shot 2017-12-05 at 10.43.10 AM.png",
+      "title": "Premium gate for custom worker teams",
+      "description": "Dimmed Teams page with a yellow callout saying creating teams is a paid premium feature and giving a sales contact.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "78f9eafd14b83723"
+    },
+    {
+      "id": "qvxny056",
+      "file": "Screen Shot 2017-12-05 at 10.43.27 AM.png",
+      "title": "Premium gate over usage report",
+      "description": "Usage report with filters and an empty chart, dimmed behind a yellow upsell card for usage insights.",
+      "tags": [
+        "Dashboard",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "eeb9c3c98dfccca6"
+    },
+    {
+      "id": "b7trpmrp",
+      "file": "Screen Shot 2017-12-05 at 10.43.39 AM.png",
+      "title": "Empty transactions report with spend total",
+      "description": "Transactions page with add payment method button, monthly spend figure, date and keyword search, export menu and column headers only.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Banner"
+      ],
+      "hash": "d4a90267e5b61fd1"
+    },
+    {
+      "id": "162vq3g8",
+      "file": "Screen Shot 2017-12-05 at 10.43.52 AM.png",
+      "title": "Empty time and attendance report",
+      "description": "Timesheet report with group by job, date range, search and export controls above sortable headers with no rows.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Table",
+        "Icon"
+      ],
+      "hash": "aa09bbb0503474f6"
+    },
+    {
+      "id": "qt7mkjqv",
+      "file": "Screen Shot 2017-12-05 at 10.44.02 AM.png",
+      "title": "My info profile with no payment methods",
+      "description": "Account page with user name, company and email at top, an Add Payment Method button and an empty methods table.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "e610adfeba68cfca"
+    },
+    {
+      "id": "w02yeh4t",
+      "file": "Screen Shot 2017-12-05 at 10.44.12 AM.png",
+      "title": "Company settings with requestors table",
+      "description": "Company page with contact info cards on the left and a requestors table with New Requestor, Export and Import buttons.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "231cad85d2c96670"
+    },
+    {
+      "id": "2zkew5s2",
+      "file": "Screen Shot 2017-12-05 at 10.45.29 AM.png",
+      "title": "New requestor account form",
+      "description": "Form for adding a user with name, email, role and payment selects, three image uploads and Create Requestor.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "File Upload"
+      ],
+      "hash": "0ca5e536efb8d230"
+    },
+    {
+      "id": "k6b4911f",
+      "file": "Screen Shot 2017-12-05 at 10.45.45 AM.png",
+      "title": "Requestor role explanation tooltip",
+      "description": "New requestor form with a help tooltip defining admin, manager and read only permissions.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Checkbox",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "7b56e29da3d93991"
+    },
+    {
+      "id": "mzf2jgpf",
+      "file": "Screen Shot 2017-12-05 at 10.45.54 AM.png",
+      "title": "Requestor role dropdown open",
+      "description": "New requestor form with the role select expanded showing three permission levels and their descriptions.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "42999ac31833e6c4"
+    },
+    {
+      "id": "mg9ffex2",
+      "file": "Screen Shot 2017-12-05 at 10.46.04 AM.png",
+      "title": "Requestor payment method dropdown open",
+      "description": "New requestor form with the payment method select open, offering to require a separate payment method.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "File Upload",
+        "Avatar"
+      ],
+      "hash": "0c9dbd3caf0614c7"
+    },
+    {
+      "id": "0df2wzkj",
+      "file": "Screen Shot 2017-12-05 at 10.46.33 AM.png",
+      "title": "Notification preferences checkbox matrix",
+      "description": "Settings table of job events against in-app, email and text columns, with a red warning about an unverified phone number.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Table",
+        "Toast"
+      ],
+      "hash": "45a6a63c6fbbb308"
+    },
+    {
+      "id": "ct5gc8yw",
+      "file": "Screen Shot 2017-12-05 at 10.46.46 AM.png",
+      "title": "Edit requestor profile with password change",
+      "description": "Prefilled profile form with payment method, logo, workplace and avatar uploads, and new password fields.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "File Upload",
+        "Avatar"
+      ],
+      "hash": "c88b259d189bee52"
+    },
+    {
+      "id": "whkhrrfj",
+      "file": "Screen Shot 2017-12-05 at 10.48.08 AM.png",
+      "title": "Home dashboard with setup progress cards",
+      "description": "Two-column cards for tips, support, referral code, profile and company completion bars and billing information.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Accordion",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "c24b357c023c0d68"
+    },
+    {
+      "id": "x6mf9qta",
+      "file": "Screen Shot 2017-12-05 at 10.48.16 AM.png",
+      "title": "Notifications dropdown with none yet",
+      "description": "Home dashboard with the top-right notifications menu open, showing an empty message and a settings link.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "098c8159de77ae69"
+    },
+    {
+      "id": "5xcw1x9f",
+      "file": "Screen Shot 2017-12-05 at 11.19.38 AM.png",
+      "title": "Edit company contacts and details form",
+      "description": "Form with primary contact, billing contact and company information fields, several marked as needing updates, plus logo uploads.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Checkbox",
+        "File Upload",
+        "Progress Indicator"
+      ],
+      "hash": "4d0c2f96ac353bac"
+    },
+    {
+      "id": "4xn20vjq",
+      "file": "Wonolo - Ordering Flow.png",
+      "title": "Contact sheet of job posting screens",
+      "description": "A strip of nine tiny thumbnails of forms and tables in a row, too small to read, not a single screen.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Text Field",
+        "Date Picker",
+        "Slider",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "bbbbc5e74b94e5ee"
+    }
+  ]
+}

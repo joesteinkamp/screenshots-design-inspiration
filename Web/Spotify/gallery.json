@@ -1,0 +1,337 @@
+{
+  "name": "Spotify",
+  "category": "Entertainment",
+  "styles": [
+    "Dark Mode",
+    "Gradients"
+  ],
+  "tags": [
+    "Music",
+    "Media Player",
+    "Desktop App",
+    "Playlist"
+  ],
+  "screenshots": [
+    {
+      "id": "x0b32yj0",
+      "file": "Screen Shot 2021-03-10 at 9.36.49 PM.png",
+      "title": "Music home with greeting and recently played, dark",
+      "description": "Streaming web player with sidebar playlists, six shortcut tiles, a recently played card row and bottom playback bar.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e5af456bd397a996"
+    },
+    {
+      "id": "xv8cqrf4",
+      "file": "Screen Shot 2021-03-10 at 9.37.17 PM.png",
+      "title": "Campaign and new music card rows",
+      "description": "Home feed scrolled to a themed awareness shelf of artists and podcasts above a new music playlist shelf.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c97f33f01f16d347"
+    },
+    {
+      "id": "0s8e5n7e",
+      "file": "Screen Shot 2021-03-10 at 9.37.22 PM.png",
+      "title": "Recommendations and best of artists shelves",
+      "description": "Dark home feed with two five-card rows: playlists based on recent listening and artist compilations.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "34e077f29278524e"
+    },
+    {
+      "id": "5xcs5rr1",
+      "file": "Screen Shot 2021-03-10 at 9.37.28 PM.png",
+      "title": "Jump back in and popular charts shelves",
+      "description": "Home feed rows of previously played playlists and current chart playlists, with the player bar below.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f7af5db259a01ec4"
+    },
+    {
+      "id": "679t9ynm",
+      "file": "Screen Shot 2021-03-10 at 9.37.35 PM.png",
+      "title": "Daily mixes and recommended tracks shelves",
+      "description": "Home feed with recommended album cards and a personalised row of five numbered daily mix covers.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "05956eea0eb30266"
+    },
+    {
+      "id": "q3qy6fgt",
+      "file": "Screen Shot 2021-03-10 at 9.38.04 PM.png",
+      "title": "Search page with recent and top genres",
+      "description": "Search field in the header, a removable recent search card and large coloured genre tiles with a scroll arrow.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Card",
+        "Tile",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0409522b893306e2"
+    },
+    {
+      "id": "2mgg91pr",
+      "file": "Screen Shot 2021-03-10 at 9.38.11 PM.png",
+      "title": "Browse all category tile grid",
+      "description": "Search page scrolled to rows of solid-colour category tiles with tilted cover art, header search field and player bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "49a7d9bef95b520f"
+    },
+    {
+      "id": "jexjzzsv",
+      "file": "Screen Shot 2021-03-10 at 9.38.31 PM.png",
+      "title": "Search results with top result and songs",
+      "description": "Query results showing a large artist top result card, a short song list with durations and a featuring card row.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "f91d289657bebb20"
+    },
+    {
+      "id": "dxbkt12s",
+      "file": "Screen Shot 2021-03-10 at 9.38.39 PM.png",
+      "title": "Artist page with hero photo and popular tracks",
+      "description": "Wide orchestra banner with artist name and listener count, play and follow controls, and a numbered top tracks list.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card",
+        "Slider"
+      ],
+      "hash": "c4918f0313597fac"
+    },
+    {
+      "id": "0wtz9yp0",
+      "file": "Screen Shot 2021-03-10 at 9.38.54 PM.png",
+      "title": "Artist discography and featuring shelves",
+      "description": "Scrolled artist page with a sticky name header and play button, album cards and playlists featuring the artist.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9663cb4bc3f81199"
+    },
+    {
+      "id": "y4gg7a8m",
+      "file": "Screen Shot 2021-03-10 at 9.39.01 PM.png",
+      "title": "Artist albums grid",
+      "description": "Full albums listing as a five-column grid of cover cards with release years, sidebar and player bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Grid List",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "cc29059f5001ca92"
+    },
+    {
+      "id": "f4c58z86",
+      "file": "Screen Shot 2021-03-10 at 9.39.45 PM.png",
+      "title": "Album page with numbered tracklist",
+      "description": "Blue gradient header with cover, large title and track count, play and like controls above the track table.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "0f3fa1aaa5848b75"
+    },
+    {
+      "id": "vq4rv13y",
+      "file": "Screen Shot 2021-03-10 at 9.40.52 PM.png",
+      "title": "Play queue with now playing and next up",
+      "description": "Queue view listing the current track highlighted green and numbered upcoming songs with albums and durations.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "2f5df394c167fb0f"
+    },
+    {
+      "id": "fyp8zw7r",
+      "file": "Screen Shot 2021-03-10 at 9.41.15 PM.png",
+      "title": "Connect to a device popup over queue",
+      "description": "Small panel above the player bar showing the browser as current output and a cast option, with the queue behind.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "469fbe15495055de"
+    },
+    {
+      "id": "c44s3d29",
+      "file": "Screen Shot 2021-03-10 at 9.41.36 PM.png",
+      "title": "User profile header with top artists",
+      "description": "Profile with circular photo, large name, playlist and follower counts, and a row of circular artist cards.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e80024ffd37b2c3d"
+    },
+    {
+      "id": "zt0qn4dt",
+      "file": "Screen Shot 2021-03-10 at 9.41.44 PM.png",
+      "title": "Profile top tracks and public playlists",
+      "description": "Scrolled profile showing a short private top tracks list above five public playlist cards.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "1e102237e2bd7a57"
+    },
+    {
+      "id": "s6ns1wss",
+      "file": "Screen Shot 2021-03-10 at 9.41.59 PM.png",
+      "title": "Library playlists tab with liked songs",
+      "description": "Tabbed library with a large gradient liked songs card and a grid of playlist covers.",
+      "tags": [
+        "Home",
+        "Playlists",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "63e2db7ddc5658bb"
+    },
+    {
+      "id": "47cd38k7",
+      "file": "Screen Shot 2021-03-10 at 9.42.04 PM.png",
+      "title": "Library podcasts tab grid",
+      "description": "Podcasts tab with two rows of show artwork cards, one hovered with a green play button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Badge",
+        "Button",
+        "Search Bar",
+        "Avatar"
+      ],
+      "hash": "15e4f3b8086bb332"
+    },
+    {
+      "id": "m7vd6xzv",
+      "file": "Screen Shot 2021-03-10 at 9.42.08 PM.png",
+      "title": "Library artists tab with circular avatars",
+      "description": "Artists tab as a five-column grid of round artist images with names.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "93d5e29e4f3eff8d"
+    },
+    {
+      "id": "s18ta3h6",
+      "file": "Screen Shot 2021-03-10 at 9.42.10 PM.png",
+      "title": "Library saved albums grid",
+      "description": "Albums tab with square cover cards, titles and artists in five columns.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "29f1a74057c14d90"
+    }
+  ]
+}

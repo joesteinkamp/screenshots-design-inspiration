@@ -1,0 +1,366 @@
+{
+  "name": "NVivo",
+  "category": "Research & Search",
+  "styles": [
+    "Retro",
+    "Information-dense"
+  ],
+  "tags": [
+    "Tabbed Navigation",
+    "Ribbon Menus",
+    "Multi-pane Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "p0j3p9g3",
+      "file": "Ask-questions-of-your-data-PRO_370px-x-300px_1.png",
+      "title": "Word frequency results table",
+      "description": "Close-up table of words with length and count sorted by count, one row highlighted.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "548ef29e95ee3291"
+    },
+    {
+      "id": "kftemyzp",
+      "file": "Easy-to-learn-and-use-ALTERNATIVE-PRO_370px-x-300px.png",
+      "title": "Ribbon toolbar and case attribute view",
+      "description": "Close-up of a desktop ribbon with properties and memo buttons above one participant's attribute values.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Table",
+        "Icon"
+      ],
+      "hash": "8850c969c6c523c4"
+    },
+    {
+      "id": "f945766b",
+      "file": "Enhance-your-mixed-methods-analysis-PRO_370px-x-300px.png",
+      "title": "Sentiment by age and gender crosstab",
+      "description": "Matrix of sentiment rows against age and gender columns, cells shaded green by count.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3e9da2fcf2179c9a"
+    },
+    {
+      "id": "fb958v64",
+      "file": "Keep-everything-in-one-place-and-Store-Organize-PRO_370px-x-300px_1.png",
+      "title": "Quick access navigation tree close-up",
+      "description": "Sidebar with files, memos, nodes and collapsible data, codes, cases and notes groups beside a person list.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Checkbox",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a6d08271a8dfe5fc"
+    },
+    {
+      "id": "ysb4kczs",
+      "file": "Screen Shot 2019-10-08 at 10.00.32 AM.png",
+      "title": "Code list with no item open",
+      "description": "Desktop research app with navigation tree, three codes in a list and an empty detail pane.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "0bf18cff1af45cd1"
+    },
+    {
+      "id": "fvzwrr93",
+      "file": "Screen Shot 2019-10-08 at 10.01.05 AM.png",
+      "title": "Coded references reading pane",
+      "description": "Three-pane layout with source tree, hierarchical codes with counts and quoted interview passages with coverage.",
+      "tags": [
+        "Browse & Discover",
+        "Note Detail",
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "7c13bfb0a1a9f36e"
+    },
+    {
+      "id": "d8h05427",
+      "file": "Screen Shot 2019-10-08 at 10.01.47 AM.png",
+      "title": "Desktop app welcome and project launcher",
+      "description": "Split start window with dark version and help panel at left, and new or sample project options beside an empty recent list.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Icon"
+      ],
+      "hash": "587f8e49a8eafce1"
+    },
+    {
+      "id": "8fbnems9",
+      "file": "Screen Shot 2019-10-08 at 10.02.38 AM.png",
+      "title": "Multiple interview files selected",
+      "description": "Source list with several files highlighted, navigation tree at left and an empty detail pane.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Tree",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8adf9ecb448557df"
+    },
+    {
+      "id": "40748mq9",
+      "file": "Screen Shot 2019-10-08 at 10.03.38 AM.png",
+      "title": "Node properties popover for new code",
+      "description": "Naming a code with description, colour and location fields, beside the open interview transcript.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "2235811e34941a5f"
+    },
+    {
+      "id": "s1r4xbd5",
+      "file": "Screen Shot 2019-10-08 at 10.03.59 AM.png",
+      "title": "Drag highlighted quote onto a code",
+      "description": "Selected transcript passage being dragged to a code in the list, shown with a plus cursor.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bcbfde58bac62530"
+    },
+    {
+      "id": "b4a2kwg9",
+      "file": "Screen Shot 2019-10-08 at 10.04.11 AM.png",
+      "title": "Transcript with coding stripe after coding",
+      "description": "Highlighted passage with a coloured stripe in the margin labelled with its code, codes listed at left.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "01c47bfa6fe72418"
+    },
+    {
+      "id": "716525jt",
+      "file": "Screen Shot 2019-10-08 at 10.04.51 AM.png",
+      "title": "Code-at search popup for selection",
+      "description": "Popover for finding or creating a node or case for the highlighted text, with recent codes.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "7fb0e6b06f83ac78"
+    },
+    {
+      "id": "3f9zpw2j",
+      "file": "Screen Shot 2019-10-08 at 10.05.25 AM.png",
+      "title": "Coded at new code confirmation",
+      "description": "Brief dark tooltip confirms coding, with two margin stripes beside the highlighted interview text.",
+      "tags": [
+        "Home",
+        "Note Detail",
+        "Accordion",
+        "Text Field",
+        "Card",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3706234378f813ef"
+    },
+    {
+      "id": "ky39pjs3",
+      "file": "Screen Shot 2019-10-08 at 10.06.01 AM.png",
+      "title": "Video interview with waveform and transcript",
+      "description": "Media view with code tree, video player, audio waveform and timestamped transcript rows by speaker.",
+      "tags": [
+        "Browse & Discover",
+        "Tree",
+        "Card",
+        "Segmented Control",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ea7f144cece43408"
+    },
+    {
+      "id": "w4yv5rtq",
+      "file": "Screen Shot 2019-10-08 at 10.07.54 AM.png",
+      "title": "Code context menu for reorganising",
+      "description": "Right-click menu on a child code with move to top level, merge, delete and memo options.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "8a7db3ea2a68115a"
+    },
+    {
+      "id": "5nvr7mxg",
+      "file": "Screen Shot 2019-10-08 at 9.59.48 AM.png",
+      "title": "Reference excerpts with coverage percentages",
+      "description": "Close-up of a coded source showing two quoted passages, each headed by its share of the document.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "a5f542541c7c1a2f"
+    },
+    {
+      "id": "rker9nwk",
+      "file": "VIsualize-your-research-PRO_370px-x-300px_1.png",
+      "title": "Interview word cloud visualisation",
+      "description": "Blue and orange word cloud sized by frequency on a white panel.",
+      "tags": [
+        "Misc",
+        "Text Field"
+      ],
+      "hash": "c46e56118029e9ed"
+    },
+    {
+      "id": "anqmgmkp",
+      "file": "mac-cn-keyconcept-classifynodes.png",
+      "title": "Case classification setup instructions",
+      "description": "Annotated diagram of three panels: attributes list, participant cases with menu and a classification sheet.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "de193524b98b35a9"
+    },
+    {
+      "id": "myzppv6x",
+      "file": "mac-cn-keyconcept-classifysources.png",
+      "title": "File classification setup instructions",
+      "description": "Annotated steps classifying files as newspaper articles and filling reporter and year values.",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Icon"
+      ],
+      "hash": "0862f5eb79afde59"
+    },
+    {
+      "id": "z7n7qfdv",
+      "file": "mac-cn-keyconcept-coding.png",
+      "title": "Annotated guide to coding a paragraph",
+      "description": "Tutorial graphic with an arrow from highlighted text to a code, and callouts on coding stripes.",
+      "tags": [
+        "Note Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "ea239293abc94585"
+    },
+    {
+      "id": "wawpnr40",
+      "file": "mac-cn-keyconcepts-nodes.png",
+      "title": "Annotated guide to reviewing coded references",
+      "description": "Callouts around a code's reference view showing highlighted excerpts and margin stripes to refine themes.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "eb8c55a34ef9f90a"
+    },
+    {
+      "id": "d78acasq",
+      "file": "mac-cn-queries-case (1).png",
+      "title": "Explore diagram, chart and matrix overview",
+      "description": "Help graphic stacking a radial diagram, bar chart and colour-coded matrix, each with an explanation.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "a4fb8874c0a46082"
+    },
+    {
+      "id": "mtf91ddn",
+      "file": "mac-cn-queries-case (2).png",
+      "title": "Visualisation options explainer sheet",
+      "description": "Three rows pairing thumbnails of a node network, coding bar chart and heat matrix with short instructions.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "a4fb8874c0a46082"
+    },
+    {
+      "id": "3kyanrq2",
+      "file": "mac-cn-queries-case.png",
+      "title": "Analysing one source three ways",
+      "description": "Instructional page illustrating explore diagram, chart and matrix coding query for one participant's interview.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "a4fb8874c0a46082"
+    }
+  ]
+}

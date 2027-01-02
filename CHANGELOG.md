@@ -3,6 +3,20 @@
 Decisions behind AI-made changes to this repo — what changed, what prompted it,
 why this approach, and what was considered and rejected.
 
+## 2027-01-01 — One record per product, with permanent example IDs (Claude)
+
+- **What:** Replaced `tags.json` and page frontmatter with one `gallery.json`
+  per product. Added IDs, titles and descriptions for 9,688 examples, separated
+  category from style, added `/api/library.json`, and added paging and ID lookup
+  to the MCP server.
+- **Original ask:** Six improvements drawn from studying `21ar/open-ui`.
+- **Why this approach:** One editable source prevents drift. IDs are stored,
+  with a file hash to carry them through renames. `products.json` keeps its
+  shape so existing clients still work.
+- **Rejected:** IDs recalculated from file paths, because renames would break
+  links; removing the 10-image cap from `products.json`, because older clients
+  rely on it.
+
 ## 2026-10-12 — Prepared the Manus gallery (Claude)
 
 - **What:** Added `Web/Manus/index.html` and `tags.json`, a web MP4 of the

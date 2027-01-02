@@ -1,0 +1,137 @@
+{
+  "name": "Slack",
+  "category": "Communication",
+  "styles": [
+    "Illustrated",
+    "Colorful",
+    "Light Mode"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "qaqk2g6f",
+      "file": "20181212_043126000_iOS.png",
+      "title": "Team chat intro carousel on searchable messages",
+      "description": "First of four onboarding pages with message bubble illustrations, page dots, a green Get Started button and Sign in.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "aff58f7f826002d9"
+    },
+    {
+      "id": "8vnpas83",
+      "file": "20181212_043130000_iOS.png",
+      "title": "Carousel page explaining project channels",
+      "description": "Onboarding page with a phone illustration of a marketing channel, page dots, Get Started and Sign in.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "03827bc7527c6954"
+    },
+    {
+      "id": "afnx8jc2",
+      "file": "20181212_043132000_iOS.png",
+      "title": "Carousel page on files and tool integrations",
+      "description": "Onboarding page with stacked cards for a social feed, a shared chart image and a calendar, above Get Started.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Card",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "938bb9fc01fdd85a"
+    },
+    {
+      "id": "xdgztmqj",
+      "file": "20181212_043135000_iOS.png",
+      "title": "Final carousel page on easy account setup",
+      "description": "Onboarding page with an avatar and green check illustration, text about creating a workspace, Get Started and Sign in.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Coach Marks"
+      ],
+      "hash": "4e7d7b0037f60228"
+    },
+    {
+      "id": "vcv5t7fd",
+      "file": "20181212_043138000_iOS.png",
+      "title": "Magic sign-in link offer on purple",
+      "description": "Closable full-screen prompt with an envelope and wand illustration, an Email me a magic link button and manual sign in.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "abd273eaa28acc1d"
+    },
+    {
+      "id": "sr25setk",
+      "file": "20181212_043143000_iOS.png",
+      "title": "Workspace URL entry for sign in",
+      "description": "Borderless single field for a workspace address with a help link, disabled Next and keyboard open.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "c0d6446af248eece"
+    },
+    {
+      "id": "y840yexw",
+      "file": "20181212_043158000_iOS.png",
+      "title": "Email address entry for sign up",
+      "description": "Borderless email field with a note about a confirmation message, close icon, disabled Next and keyboard.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "76abcc8f098db3c7"
+    },
+    {
+      "id": "hra1yspb",
+      "file": "20181212_043210000_iOS.png",
+      "title": "Workspace sign in with Google or guest",
+      "description": "Workspace domain and heading with a blue Sign In with Google button, a guest account button and an owner link.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "51b2bde8d850d76a"
+    },
+    {
+      "id": "zvjarqs3",
+      "file": "20181212_043218000_iOS.png",
+      "title": "System prompt before Google workspace sign in",
+      "description": "iOS alert asking to use google.com to sign in, with Cancel and Continue, over the dimmed sign in screen.",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3efbd5f355a10a92"
+    }
+  ]
+}

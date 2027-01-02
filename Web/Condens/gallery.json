@@ -1,0 +1,767 @@
+{
+  "name": "Condens",
+  "category": "Research & Search",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Collaboration",
+    "Minimalist Sidebar",
+    "Note-taking/Document Interface",
+    "Multimedia/Video Integration"
+  ],
+  "screenshots": [
+    {
+      "id": "jv0w2f6j",
+      "file": "2c1652e-1080.png",
+      "title": "Interview video player with synced transcript",
+      "description": "Large participant video above playback controls and waveform, followed by speaker-labelled transcript turns with a yellow highlighted passage.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "676bb59d91a2d971"
+    },
+    {
+      "id": "w5fqpxc5",
+      "file": "2ec4c80-1080.png",
+      "title": "Publish conclusion dialog with share link",
+      "description": "Zoomed dialog with a view link and Copy link button, toggles for participant names and tags, Preview, Cancel and Publish.",
+      "tags": [
+        "Publish",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Switch"
+      ],
+      "hash": "6d2db008494c0823"
+    },
+    {
+      "id": "gkeqv0yd",
+      "file": "accessible_research.mp4",
+      "title": "Stakeholder repository login form",
+      "description": "Sparse sign-in page with logo header, email and password fields, a reset password link and a text Login button.",
+      "tags": [],
+      "hash": "06b3e8dd18a6df77"
+    },
+    {
+      "id": "73x5cm7d",
+      "file": "apply-template.png",
+      "title": "Blank session with template prompt",
+      "description": "New untitled session showing information fields and an empty notes box, cursor on the link to apply a template.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3227c5c17d82e1c3"
+    },
+    {
+      "id": "f3f3wamn",
+      "file": "bulk-editing-tags.mp4",
+      "title": "Multi-selected highlight cards in synthesis",
+      "description": "Grid of quote and video cards all checked, with a top bar counting selections and offering copy, tag and download.",
+      "tags": [],
+      "hash": "218e9efd2496ba35"
+    },
+    {
+      "id": "9qfv31yc",
+      "file": "clustering.mp4",
+      "title": "Filtered highlights beside conclusion document",
+      "description": "Quote cards filtered by age and tag in the middle, with a conclusion panel of video and quote cluster on the right.",
+      "tags": [],
+      "hash": "42bf4d90d5175e04"
+    },
+    {
+      "id": "bj1tqfm5",
+      "file": "collab-note-taking.png",
+      "title": "Collaborative note taking with live cursor",
+      "description": "Session notes with a colleague's named cursor and avatar tooltip, a highlighted sentence and its tag in the margin.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "a8b923812398b73f"
+    },
+    {
+      "id": "b3yccwn5",
+      "file": "creating-highlight-reel.mp4",
+      "title": "Video highlight grid with insight panel",
+      "description": "Recording with a three-column grid of clipped video highlights and coloured tag dots, next to an insight cluster of clips.",
+      "tags": [],
+      "hash": "272844da3eac3e93"
+    },
+    {
+      "id": "efttd73g",
+      "file": "delete_session.mp4",
+      "title": "Prototype test session beside insight cluster",
+      "description": "Split view with a phone usage video, clip thumbnails and notes on the left and an insight with four video cards at right.",
+      "tags": [],
+      "hash": "c8c7972deb08c1b7"
+    },
+    {
+      "id": "9pmz6987",
+      "file": "download-as-csv-1.png",
+      "title": "Export highlights tooltip on synthesis page",
+      "description": "Dimmed synthesis board spotlighting the download icon with a tooltip about exporting highlights to a spreadsheet file.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "d862b42cbf572164"
+    },
+    {
+      "id": "6emha95e",
+      "file": "download-conclusion-as-pdf.png",
+      "title": "Print option in conclusion overflow menu",
+      "description": "Dimmed report page with a spotlit menu offering spellcheck and resolved comments toggles and Print.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e951e6d7c37765a2"
+    },
+    {
+      "id": "aj0p2547",
+      "file": "download-files.png",
+      "title": "Participant file context menu with download",
+      "description": "Participant page with an uploaded PDF and a popup menu for download, rename and delete.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Checkbox"
+      ],
+      "hash": "95f038f7aed558a2"
+    },
+    {
+      "id": "t8a6q5h7",
+      "file": "download-highlight-reel.png",
+      "title": "Download highlight reel tooltip on cluster",
+      "description": "Conclusion document with a bulleted list and a cluster of three video quote cards, cursor on the reel download icon.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "db46925fe3d70971"
+    },
+    {
+      "id": "0d47vmtg",
+      "file": "drag-a-group-of-highlights.mp4",
+      "title": "Dragging selected quotes into conclusion",
+      "description": "Synthesis cards grouped by persona with eight selected, beside an empty report document with a cover photo.",
+      "tags": [],
+      "hash": "cfd47133fef92632"
+    },
+    {
+      "id": "krm43q53",
+      "file": "drag-and-drop.mp4",
+      "title": "Transcript highlights with report side panel",
+      "description": "Transcript with coloured highlighted passages on the left and a conclusion document receiving a section heading on the right.",
+      "tags": [],
+      "hash": "da73b5ad5980f3a4"
+    },
+    {
+      "id": "sk6wxtgw",
+      "file": "drag-cluster-to-presentation.mp4",
+      "title": "Quote cluster pasted into presentation slide",
+      "description": "Slide editor with thumbnail rail and a slide titled about over tourism holding a selected image of quote cards.",
+      "tags": [],
+      "hash": "f5db167a7c7e6697"
+    },
+    {
+      "id": "ekp9fk0n",
+      "file": "edit_media_highlight.mp4",
+      "title": "Screen recording timeline with clip cards",
+      "description": "Usability session video of a flight booking site with waveform and a row of tagged clips, one hovered for editing.",
+      "tags": [],
+      "hash": "ea12032713c3b6f8"
+    },
+    {
+      "id": "w31drxzg",
+      "file": "export.mp4",
+      "title": "Issue highlights grouped by device",
+      "description": "Synthesis board filtered to issues, sorted by device, with video and quote cards under a platform heading.",
+      "tags": [],
+      "hash": "f59c0bf8f27ad5ba"
+    },
+    {
+      "id": "zan9tswy",
+      "file": "filtering-global-tag-highlights-with-project-information.png",
+      "title": "Tag page filtered by product and country",
+      "description": "Feature request tag view with two filter chips and identical quote cards grouped under sub-tags.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Segmented Control",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "c1814eb1dc3488e1"
+    },
+    {
+      "id": "a4mhasvh",
+      "file": "formatting_text.mp4",
+      "title": "Report finding with video evidence cards",
+      "description": "Zoomed document section with a heading, bulleted traveler types and three video quote cards in a cluster.",
+      "tags": [],
+      "hash": "7f789d675654d8bc"
+    },
+    {
+      "id": "bsqhrsy5",
+      "file": "global-segmentation.mp4",
+      "title": "Highlight filter and sort menu",
+      "description": "Tag group page with tag chips and an open panel listing participant fields to filter by and sort options.",
+      "tags": [],
+      "hash": "b54605a6b424bd0e"
+    },
+    {
+      "id": "86hz2tgx",
+      "file": "image-19.png",
+      "title": "Single tag page with video highlights",
+      "description": "Tag detail with editable description, filter bar and a grid of screen recording clips with captions.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "946edef33093317a"
+    },
+    {
+      "id": "48hxnqx0",
+      "file": "image-20.png",
+      "title": "Tag board with tag actions menu",
+      "description": "Project tags arranged in coloured group columns, with a context menu for details, moving to another group or deleting.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Tile",
+        "Text Field"
+      ],
+      "hash": "41b6534699c063f5"
+    },
+    {
+      "id": "7hqqvx7g",
+      "file": "image-22.png",
+      "title": "Published conclusion settings with unpublish",
+      "description": "Publish settings dialog for a live report showing an unpublish link, share URL, three toggles and Publish Changes.",
+      "tags": [
+        "Publish",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "ae18052aedf7c577"
+    },
+    {
+      "id": "z9hcrw1f",
+      "file": "invite-collaborators-1.png",
+      "title": "Invite users item spotlighted in sidebar",
+      "description": "Dimmed projects list grouped by status with the sidebar's invite users entry highlighted.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "117c69a978d51344"
+    },
+    {
+      "id": "xpdppjq0",
+      "file": "invite_researchers.mp4",
+      "title": "Add researchers to project dialog",
+      "description": "Popup listing researchers with checkmarks and an email field to invite someone new, over project details.",
+      "tags": [],
+      "hash": "e459d850cd8802e1"
+    },
+    {
+      "id": "t8gac0df",
+      "file": "media-highlights-1.mp4",
+      "title": "Creating a clip from the video timeline",
+      "description": "Session video with a selected waveform range and a popover for start, end, description, tags and Create Highlight.",
+      "tags": [],
+      "hash": "e9daa6cf0db2181f"
+    },
+    {
+      "id": "10dp2bf5",
+      "file": "merging-tags.mp4",
+      "title": "Merge selected tags dialog",
+      "description": "Modal over the tag board to choose which existing tag to merge into or name a new one.",
+      "tags": [],
+      "hash": "21c24c9d05ba9ef0"
+    },
+    {
+      "id": "e16zhgje",
+      "file": "multi-workspaces.png",
+      "title": "User administration with workspace dropdown",
+      "description": "Settings tab listing administrators and researchers with seat count, and an open workspace assignment menu.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Table"
+      ],
+      "hash": "5a658a667800a0e4"
+    },
+    {
+      "id": "xgdm37pk",
+      "file": "multiple-conclusions.mp4",
+      "title": "Second conclusion document in a project",
+      "description": "New summary report with placeholder guidance and a list of two conclusions with an add button.",
+      "tags": [],
+      "hash": "7a550bf3066f9094"
+    },
+    {
+      "id": "169n5a6g",
+      "file": "new-helparticle-multipleworkspaces.mp4",
+      "title": "Create new workspace dialog",
+      "description": "Modal with a workspace name field and a created confirmation tick over the dimmed projects list.",
+      "tags": [],
+      "hash": "0247438221e8b612"
+    },
+    {
+      "id": "2kmszys0",
+      "file": "new-participant.png",
+      "title": "Participant profile popover in interview",
+      "description": "Card with photo and editable fields such as email, age and persona floating over a session transcript.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "08b9aa94311b9643"
+    },
+    {
+      "id": "8x39sxm6",
+      "file": "participant-database.png",
+      "title": "Participants directory table",
+      "description": "Sortable table of participants with avatars, age, country, email, consent date, persona and traveller type.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Search Bar"
+      ],
+      "hash": "2f030545b3c93f90"
+    },
+    {
+      "id": "2mm9wz6e",
+      "file": "participant-field.png",
+      "title": "New participant card with placeholder avatar",
+      "description": "Create participant popover with several filled fields, empty add rows and a Create Participant button over a video.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "81091b6a691e1ad9"
+    },
+    {
+      "id": "ph6x47d8",
+      "file": "participant-information-field.mp4",
+      "title": "Create information field with first category",
+      "description": "Modal to define a custom participant field, with an arrow and two-step hint for adding the first category.",
+      "tags": [],
+      "hash": "f5e46ac73d681586"
+    },
+    {
+      "id": "evat79pc",
+      "file": "pasting-text.mp4",
+      "title": "Participant page with information fields",
+      "description": "Participant record with date, age and style chips and an empty notes area inviting a template.",
+      "tags": [],
+      "hash": "42c33b453d0f608c"
+    },
+    {
+      "id": "6mr6mpw0",
+      "file": "play-back-from-word.png",
+      "title": "Full interview transcript with player bar",
+      "description": "Transcript of alternating speaker turns with timestamps under a compact video thumbnail and audio waveform.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "ba0db68a0bd104bb"
+    },
+    {
+      "id": "d1cjbkqw",
+      "file": "project-export.png",
+      "title": "Export project from overflow menu",
+      "description": "Dimmed project details with a spotlit menu of comment and tag toggles, Export Project and Delete Project.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "9d94400e37c0cc03"
+    },
+    {
+      "id": "20rmm9py",
+      "file": "project-information.png",
+      "title": "Project details page with cover photo",
+      "description": "Project record with status, dates and method chips, a large road trip image and research goal text.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "20342c95ddcd683c"
+    },
+    {
+      "id": "9wg60zge",
+      "file": "replace-all.mp4",
+      "title": "Find and replace in interview transcript",
+      "description": "Floating toolbar over transcript text with a replacement field and replace all count, the match highlighted.",
+      "tags": [],
+      "hash": "84d14b3e49b2152a"
+    },
+    {
+      "id": "2ag2k0tq",
+      "file": "search-on-files.mp4",
+      "title": "Search within an empty conclusion",
+      "description": "New conclusion document with an in-page search box showing one match and a Publish changes button.",
+      "tags": [],
+      "hash": "9b7fe256ce25c061"
+    },
+    {
+      "id": "qm96n967",
+      "file": "session-fields.png",
+      "title": "Create session field with browser options",
+      "description": "Modal defining a category field with three browser values, edit and delete icons and Create Field.",
+      "tags": [
+        "Add & Create",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "023060da5e38b221"
+    },
+    {
+      "id": "qdwa2x7a",
+      "file": "session-overview.png",
+      "title": "Sessions table grouped by device",
+      "description": "Session list with title, participant, date and researcher columns, split into device groups.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "9dea15079e09ac75"
+    },
+    {
+      "id": "yrafchwf",
+      "file": "session-template.png",
+      "title": "Interview guide template editor",
+      "description": "Template tab with a session title placeholder, information fields and numbered interview questions.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "b067e989add84f88"
+    },
+    {
+      "id": "hbddv7e5",
+      "file": "share_media.mp4",
+      "title": "Participant clips beside test findings",
+      "description": "Participant record with uploaded video and highlight cards next to a findings document with a four-clip cluster.",
+      "tags": [],
+      "hash": "0312a5d07f220a46"
+    },
+    {
+      "id": "r2wf4nzj",
+      "file": "shared-conclusion.mp4",
+      "title": "First-time publish settings dialog",
+      "description": "Publish dialog for an unpublished report with link, password and name toggles and a Publish button.",
+      "tags": [],
+      "hash": "9dfd409efb97b1a9"
+    },
+    {
+      "id": "a4ec0a1j",
+      "file": "sharing-findings-link.mp4",
+      "title": "Published toast during animated transition",
+      "description": "Faded video frame with overlapping report pages and a confirmation toast offering to open in a new tab.",
+      "tags": [],
+      "hash": "999a872b410396cf"
+    },
+    {
+      "id": "9pzqr4gb",
+      "file": "shortcut_tooltip.png",
+      "title": "Add comment tooltip on formatting toolbar",
+      "description": "Extreme close-up of a text selection toolbar with list, bold, comment and tag icons and a keyboard shortcut tooltip.",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tooltip",
+        "Tab",
+        "Segmented Control"
+      ],
+      "hash": "4de4b9f8ae7cc2c9"
+    },
+    {
+      "id": "e4jp6p0h",
+      "file": "stakeholder-repository.mp4",
+      "title": "Repository project filter and sort panel",
+      "description": "Research repository list with an open panel of filter fields and sort options, one product filter applied.",
+      "tags": [],
+      "hash": "efed79908347bd40"
+    },
+    {
+      "id": "9hnh1jke",
+      "file": "stakeholder_repo_search.mp4",
+      "title": "Repository search with date range filter",
+      "description": "Project list filtered by a keyword highlighted in titles, with a start date input in the filter bar.",
+      "tags": [],
+      "hash": "2e1e316b5045b2f5"
+    },
+    {
+      "id": "jj67174c",
+      "file": "start-a-project-1.png",
+      "title": "Active project navigation spotlighted",
+      "description": "Dimmed project details page with the sidebar block for sessions, synthesis and conclusion highlighted.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "c240878c9d741ea7"
+    },
+    {
+      "id": "3ab471hn",
+      "file": "starting-a-transcription.mp4",
+      "title": "Automated transcription setup dialog",
+      "description": "Modal choosing language and number of speakers with a beta notice, over a participant page preparing an upload.",
+      "tags": [],
+      "hash": "03ecb9c1651ccfe4"
+    },
+    {
+      "id": "fjq0w5nz",
+      "file": "switchingworkspaces.png",
+      "title": "Workspace switcher with create button",
+      "description": "Open workspace dropdown listing four workspaces and Create workspace, with the projects list dimmed.",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "93628d769100fb8f"
+    },
+    {
+      "id": "znzde8y7",
+      "file": "synthesis.png",
+      "title": "Synthesis filtered by two tags",
+      "description": "Quote and photo cards grouped by persona, filtered with an either-or pair of tags.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "c992307f762c3e69"
+    },
+    {
+      "id": "0farjdk0",
+      "file": "tagging-dialogue-auto-pop-up.mp4",
+      "title": "Tag picker with open automatically toggle",
+      "description": "Highlighted transcript passage with a formatting toolbar and a side panel of numbered tag suggestions and a pin tooltip.",
+      "tags": [],
+      "hash": "76031801432f827d"
+    },
+    {
+      "id": "0sp2tyjn",
+      "file": "tagging-images.png",
+      "title": "Tagging a photo in session notes",
+      "description": "Notes with an embedded image framed in yellow and a tag picker drilled into a pain points group.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "667ada8923924436"
+    },
+    {
+      "id": "2bjb2j0d",
+      "file": "tagging-in-condens.mp4",
+      "title": "New tag created confirmation bar",
+      "description": "Transcript selection with tag picker at right and a bottom bar confirming the new tag, with edit and colour controls.",
+      "tags": [],
+      "hash": "dcfcb3f6fc89acd5"
+    },
+    {
+      "id": "z7jkebxv",
+      "file": "tags-on-text.mp4",
+      "title": "Suggested tags for highlighted note",
+      "description": "Participant notes with one sentence highlighted and a tag panel showing one applied and three numbered suggestions.",
+      "tags": [],
+      "hash": "3104edd9a2fa1b5a"
+    },
+    {
+      "id": "bk0thyy3",
+      "file": "transcription_collaboration.mp4",
+      "title": "Commenting on transcript with a mention",
+      "description": "Highlighted passage with a comment box mentioning a colleague and an add comment shortcut tooltip.",
+      "tags": [],
+      "hash": "0871254509358cf8"
+    },
+    {
+      "id": "7yf43wks",
+      "file": "transcription_hero_video_desktop.mp4",
+      "title": "Play from this position in transcript",
+      "description": "Transcript with a tooltip on a timestamp to jump the recording, player bar with video thumbnail on top.",
+      "tags": [],
+      "hash": "da177a845d8e3e63"
+    },
+    {
+      "id": "bdybn38f",
+      "file": "transcription_share.mp4",
+      "title": "Blank white video frame with cursor",
+      "description": "Empty white still containing only a mouse pointer near the bottom; no interface is visible.",
+      "tags": [],
+      "hash": "46804155ddb1dff2"
+    },
+    {
+      "id": "fm68qq29",
+      "file": "turning-project-tag-to-global-tag.mp4",
+      "title": "Tag groups board for a project",
+      "description": "Colour-coded columns of tags with usage counts, create tag links and an add group tile.",
+      "tags": [],
+      "hash": "ec6c33ec8319d135"
+    },
+    {
+      "id": "v7hndgmg",
+      "file": "upload-recording-1.png",
+      "title": "Drag and drop upload of recording",
+      "description": "Session page with a dashed drop zone and a video file being dragged onto it.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "File Upload",
+        "Card",
+        "Divider"
+      ],
+      "hash": "225287cf40a41c70"
+    },
+    {
+      "id": "5bhzjy61",
+      "file": "uploading-files.mp4",
+      "title": "Participant page with hovered template link",
+      "description": "Participant record with filled chips and empty notes, the pointer over apply template and a URL in the status bar.",
+      "tags": [],
+      "hash": "1b359313fb5e28fd"
+    },
+    {
+      "id": "0zcjswfr",
+      "file": "website_hero_video_desktop.mp4",
+      "title": "Dragging a quote into test report",
+      "description": "Tagged session notes with an image on the left while a highlight card is dragged onto a report on the right.",
+      "tags": [],
+      "hash": "f1b6be53522a1930"
+    },
+    {
+      "id": "f08jwske",
+      "file": "working-with-global-tags.mp4",
+      "title": "Tag group page with filter menu",
+      "description": "Issues group with three red tags and an open filter panel of categories and sort buttons over highlights.",
+      "tags": [],
+      "hash": "16857230312c38d5"
+    },
+    {
+      "id": "hpn8wast",
+      "file": "working-with-the-transcript.mp4",
+      "title": "Transcript playback with floating video",
+      "description": "Transcript with a tagged highlight playing in sync, and a picture-in-picture video in the lower right.",
+      "tags": [],
+      "hash": "2409ef6509dd3735"
+    },
+    {
+      "id": "s7xtnek7",
+      "file": "zoom-integration_helparticle.mp4",
+      "title": "Researcher profile settings tab",
+      "description": "Settings card with avatar photo, editable name and job title, email, linked meeting account and password reset.",
+      "tags": [],
+      "hash": "646c231e3a9127ba"
+    }
+  ]
+}

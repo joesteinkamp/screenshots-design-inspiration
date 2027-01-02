@@ -1,0 +1,565 @@
+{
+  "name": "Nook",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Text-led"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "hh1be1jf",
+      "file": "IMG_6890.png",
+      "title": "Welcome carousel build library, train photo",
+      "description": "Full-bleed photo of a person reading on a phone with logo, Build Your Library copy, page dots, Get Started and terms.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "00ac429e4d02facd"
+    },
+    {
+      "id": "9mbwhpcz",
+      "file": "IMG_6891.png",
+      "title": "Welcome carousel build library, warm-lit photo",
+      "description": "The same library message over a warm-lit profile photo, second of five dots, above a white Get Started button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Hero Image",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f44ff2d788d151fa"
+    },
+    {
+      "id": "4jeth8jr",
+      "file": "IMG_6892.png",
+      "title": "Welcome carousel personalised picks",
+      "description": "Full-bleed photo slide about bookseller recommendations, third page dot, Get Started and legal links.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ba18c8db1ae2432e"
+    },
+    {
+      "id": "exkvtysn",
+      "file": "IMG_6893.png",
+      "title": "Welcome carousel adjustable reading light",
+      "description": "Slide with a photo of a child reading, explaining colour and brightness control, with dots and Get Started.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Hero Image",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4923ae4e3a614eb2"
+    },
+    {
+      "id": "jp2wdcya",
+      "file": "IMG_6894.png",
+      "title": "Welcome carousel shared family reading",
+      "description": "Final slide with a close-up of a pointing hand, describing family profiles, above Get Started and terms.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5a12c1af21c49ff3"
+    },
+    {
+      "id": "pdvc0phb",
+      "file": "IMG_6895.png",
+      "title": "Bookstore sign-in with social options",
+      "description": "Closable white form with logo, email and password, forgot link, Sign In, Google and Facebook buttons and account help.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "58ce776e6c97605e"
+    },
+    {
+      "id": "p5pbt4qv",
+      "file": "IMG_6896.png",
+      "title": "What's new release notes panel",
+      "description": "Bordered card over a repeating book-outline pattern listing changes in centred paragraphs with a Continue button.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "12c94e6c04228835"
+    },
+    {
+      "id": "h4eehcbe",
+      "file": "IMG_6897.png",
+      "title": "Redesign welcome modal with tour offer",
+      "description": "Dialog with line-art bookshelves, welcome message, Let's Go button and Not Now over a dimmed library.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "58610534e5ceb68f"
+    },
+    {
+      "id": "90ny7bxw",
+      "file": "IMG_6898.png",
+      "title": "Tour tip about bottom navigation",
+      "description": "Wireframe illustration of a book grid with highlighted tab bar, caption, five dots and Dismiss.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "db716f98df57283a"
+    },
+    {
+      "id": "gtekfm9d",
+      "file": "IMG_6899.png",
+      "title": "Tour tip about library top tabs",
+      "description": "Schematic library with a touch indicator on the middle tab, short instruction above, dots and Dismiss.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0984c4f45b1d2bca"
+    },
+    {
+      "id": "nzkfkp8b",
+      "file": "IMG_6900.png",
+      "title": "Tour tip about filtering and sorting",
+      "description": "Wireframe library with the sort and filter bar highlighted, explanatory text, dots and Dismiss.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Button"
+      ],
+      "hash": "2fa72418b9844979"
+    },
+    {
+      "id": "nap275bf",
+      "file": "IMG_6901.png",
+      "title": "Tour tip about switching library layout",
+      "description": "Wireframe grid with the view toggle circled, explaining cover versus detail view, with page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Coach Marks",
+        "Tab"
+      ],
+      "hash": "036afc83f519a634"
+    },
+    {
+      "id": "3z4awvb2",
+      "file": "IMG_6902.png",
+      "title": "Tour final card with book illustration",
+      "description": "Closing tip with line-art books and sparkles, pointer to FAQs, Got It link, last dot and Dismiss.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4b5379caa925af93"
+    },
+    {
+      "id": "b0n9st09",
+      "file": "IMG_6903.png",
+      "title": "Library grid with sort filter tooltip",
+      "description": "Cover grid with New ribbons under Recent, All Titles and Shelves tabs, and a teal tooltip pointing at the type filter.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "76d2d1bd1a987d87"
+    },
+    {
+      "id": "08dkjce6",
+      "file": "IMG_6904.png",
+      "title": "Library grid with settings menu tooltip",
+      "description": "The same cover grid with a teal tooltip pointing at the overflow menu for library settings and the archive.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5e7a3abd667ab64a"
+    },
+    {
+      "id": "v1aptcrr",
+      "file": "IMG_6905.png",
+      "title": "Library detail list view",
+      "description": "Rows of thumbnail, title and author with New ribbons, a sort bar with grid toggle and five-item bottom navigation.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "23b5ea116ec3e3e8"
+    },
+    {
+      "id": "cajsxfye",
+      "file": "IMG_6906.png",
+      "title": "Reader gesture hint for next page",
+      "description": "Translucent instruction panel with a swiping hand icon over a dimmed book cover page.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Icon",
+        "Illustration",
+        "Banner"
+      ],
+      "hash": "808e2f77109c284e"
+    },
+    {
+      "id": "a5zbzezx",
+      "file": "IMG_6907.png",
+      "title": "Reader gesture hint for previous page",
+      "description": "Same overlay with the swipe arrow reversed, explaining going back, over the dimmed title page.",
+      "tags": [
+        "Browse & Discover",
+        "Icon",
+        "Text Field",
+        "Illustration",
+        "Button"
+      ],
+      "hash": "350a2589ecdf9f48"
+    },
+    {
+      "id": "nna65fry",
+      "file": "IMG_6908.png",
+      "title": "Reader gesture hint for settings tap zone",
+      "description": "Tall translucent centre strip with a tapping hand showing where to tap to open reader settings.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "8a4308829fe7a1a5"
+    },
+    {
+      "id": "de6skrh7",
+      "file": "IMG_6909.png",
+      "title": "Ebook reader with toolbar and scrubber",
+      "description": "Book cover page with a top bar for contents, fonts, brightness and more, and a page slider at the bottom.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "fb41adf5ec950418"
+    },
+    {
+      "id": "tg1etmtm",
+      "file": "IMG_6910.png",
+      "title": "Table of contents with segmented tabs",
+      "description": "Contents, Bookmarks and Annotations switcher above a nested, collapsible chapter list with page numbers.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "72feabb0b0da7f5e"
+    },
+    {
+      "id": "e8tnyt97",
+      "file": "IMG_6911.png",
+      "title": "Reader font options popover",
+      "description": "Popover with text size buttons, font picker, margin previews and two dismissible blue tips over the book.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Slider",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "f6a3e89144a4a5a7"
+    },
+    {
+      "id": "k7n66f1s",
+      "file": "IMG_6912.png",
+      "title": "Reader brightness and themes popover",
+      "description": "Popover with a brightness slider, circular colour theme swatches and a tip about creating a custom theme.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Slider",
+        "Text Field",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "a15865a92cdfd140"
+    },
+    {
+      "id": "5q6k0jbs",
+      "file": "IMG_6913.png",
+      "title": "Reader more actions sheet",
+      "description": "Bottom action sheet with bookmark, find, go to page, details, settings, share and Cancel over the dimmed page.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "dae13d69af69ec0b"
+    },
+    {
+      "id": "34nf2nmh",
+      "file": "IMG_6914.png",
+      "title": "Page scrubbing with page number bubble",
+      "description": "Large-type title page with the slider dragged forward and a grey bubble showing the target page.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Slider"
+      ],
+      "hash": "3b721a9304085303"
+    },
+    {
+      "id": "xz65v7xh",
+      "file": "IMG_6915.png",
+      "title": "Library cover grid with bookmarked book",
+      "description": "Four covers in a grid, the opened one wearing a blue bookmark flag and the others marked New.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "8babe6777ca87b49"
+    },
+    {
+      "id": "yyt8wj6f",
+      "file": "IMG_6916.png",
+      "title": "Library list with reading progress bar",
+      "description": "Detail rows where the first book shows a partly filled green progress bar, others marked New.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "61016bb062de3a79"
+    },
+    {
+      "id": "37jmr3na",
+      "file": "IMG_6917.png",
+      "title": "Book details with rating prompt loading",
+      "description": "Blurred cover header, publishing metadata, a Read it star rating band, spinner and empty editorial reviews.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Loading Indicator",
+        "Divider"
+      ],
+      "hash": "b2cd941d5e0e162d"
+    },
+    {
+      "id": "rnv5bzdf",
+      "file": "IMG_6918.png",
+      "title": "Book management action sheet",
+      "description": "Sheet offering share, mark unread, move to cloud, archive and a red permanently delete over book details.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e1b8033af93b52eb"
+    },
+    {
+      "id": "n4r7cjj6",
+      "file": "IMG_6919.png",
+      "title": "Library list with missing book tip",
+      "description": "List view with a completed date on the first book and a closable bottom tip about swiping down to refresh.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "2a6f6e88e634759c"
+    },
+    {
+      "id": "4qh1h2e9",
+      "file": "IMG_6920.png",
+      "title": "Library list showing completed book",
+      "description": "Detail list where the first title reads completed with its date, with no overlay, above bottom navigation.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "688bc79c17b0d836"
+    },
+    {
+      "id": "smaaf779",
+      "file": "IMG_6921.png",
+      "title": "Notification priming modal over bookstore",
+      "description": "Dialog with a book badge illustration pitching offer and release alerts, with OK and Not Now buttons.",
+      "tags": [
+        "Notifications",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "a4bfce2f0d531a9e"
+    },
+    {
+      "id": "20phv652",
+      "file": "IMG_6922.png",
+      "title": "Notification permission alert over bookstore",
+      "description": "Dark system dialog for notifications over the dimmed bestseller carousel and category buttons.",
+      "tags": [
+        "Notifications",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "14d959c46687f4ba"
+    },
+    {
+      "id": "yrbqwh5q",
+      "file": "IMG_6923.png",
+      "title": "Bookstore home with bestsellers and categories",
+      "description": "For You and Categories tabs, a three-cover bestseller carousel with arrows and a two-column grid of category buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "80a290c3b57f3781"
+    },
+    {
+      "id": "tsvx46wy",
+      "file": "IMG_6924.png",
+      "title": "Store book page with free sample",
+      "description": "Book product page with wishlist link, Free Sample button, price line, star rating and truncated overview.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "0896b4c106c22faf"
+    },
+    {
+      "id": "xsrqpd9r",
+      "file": "IMG_6925.png",
+      "title": "Daily excerpts intro modal",
+      "description": "Card with a stack of books and glasses drawing explaining daily picks and serial reads, with Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e85b4784ad9b2d72"
+    },
+    {
+      "id": "9e7r85qf",
+      "file": "IMG_6926.png",
+      "title": "Daily picks excerpt feed",
+      "description": "Two tabs over a list of books, each with cover, genre, title, opening lines and a Read Excerpt link.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "bd9d87873e36c8eb"
+    },
+    {
+      "id": "rp1cfvwp",
+      "file": "IMG_6927.png",
+      "title": "Book excerpt reading page",
+      "description": "Cover and title block at top followed by long body text, with back and share in the header.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "71d299e1a84fcd99"
+    },
+    {
+      "id": "v0m4r1f3",
+      "file": "IMG_6928.png",
+      "title": "Reader profile account with settings tooltip",
+      "description": "Avatar with edit pencil, profile, account and owner rows, Sign Out button and a teal tooltip on the gear.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "047c3f4aaa07af69"
+    }
+  ]
+}

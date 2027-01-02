@@ -1,0 +1,322 @@
+{
+  "name": "Aiera",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Dashboard",
+    "Dark Sidebar",
+    "Financial Charts",
+    "Card Layout",
+    "B2B"
+  ],
+  "screenshots": [
+    {
+      "id": "4s04ntvn",
+      "file": "Screen Shot 2020-10-19 at 2.00.34 PM (1).png",
+      "title": "Market monitoring dashboard with news columns",
+      "description": "Dark-framed home dashboard with a monitor sidebar and columns of top news, corporate activity, today's events and event news, each topped by a trend sparkline.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Segmented Control"
+      ],
+      "hash": "6b09732d1dbf969f"
+    },
+    {
+      "id": "k94vtcjt",
+      "file": "Screen Shot 2020-10-19 at 2.00.34 PM.png",
+      "title": "News columns dashboard, duplicate capture",
+      "description": "Same home monitor layout as the neighbouring capture: sidebar of saved monitors and scrollable news and event columns with sparklines and highlighted keywords.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar"
+      ],
+      "hash": "6b09732d1dbf969f"
+    },
+    {
+      "id": "6svb6b5d",
+      "file": "Screen Shot 2020-11-10 at 10.31.29 AM.png",
+      "title": "Live event streaming first-run instructions",
+      "description": "Dark empty state with a list of live and upcoming calls with toggles, and a welcome card with an arrow explaining three steps to start streaming.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "6e4553522a8f3cd2"
+    },
+    {
+      "id": "3rs8xxsg",
+      "file": "Screen Shot 2020-11-10 at 10.35.46 AM.png",
+      "title": "Multiple earnings calls streaming side by side",
+      "description": "Event list with toggles beside three live transcript columns, each with a price chart and play button, annotated with red arrows.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e9141bbb076098e2"
+    },
+    {
+      "id": "fnr7cz4h",
+      "file": "Screen Shot 2020-11-10 at 10.36.58 AM.png",
+      "title": "Live call detail panel with key mentions",
+      "description": "Slide-over for one earnings call with price movement chart, transcript with highlighted terms, audio bar, keyword monitor field and mention sentiment list.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "fd05b5c440447185"
+    },
+    {
+      "id": "a3b8kt6b",
+      "file": "Screen Shot 2020-11-10 at 10.39.43 AM.png",
+      "title": "Monitor gallery modal with column preview",
+      "description": "Gallery dialog with categorized monitor list on the left and a live preview of news columns with an Add Monitor button, already added.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d1322ef4b0d11939"
+    },
+    {
+      "id": "an0g43pa",
+      "file": "Screen Shot 2020-11-10 at 10.40.43 AM.png",
+      "title": "Gallery preview with Add Monitor highlighted",
+      "description": "Monitor gallery showing a guidance changes template with column previews and a red arrow pointing to the Add Monitor button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "7c3f5a9aae1bb5c5"
+    },
+    {
+      "id": "9wa7s25n",
+      "file": "Screen Shot 2020-11-10 at 10.42.31 AM.png",
+      "title": "Add filter menu on guidance monitor",
+      "description": "Monitor columns with the filter dropdown open listing date range, equity, sector and watchlist, annotated with arrows.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "39cfb70ee70d2ae2"
+    },
+    {
+      "id": "1de4hajs",
+      "file": "Screen Shot 2020-11-16 at 6.40.56 PM.png",
+      "title": "Company page with events, filings and news",
+      "description": "Single-company view with collapsed sidebar, price in the header and columns for upcoming events, corporate activity, transcripts, filings and news.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "196a3d1a59fb2a5b"
+    },
+    {
+      "id": "1126hvfa",
+      "file": "Screen Shot 2020-11-17 at 2.51.21 PM.png",
+      "title": "Events monitor with live and upcoming columns",
+      "description": "Events page with columns for earnings guidance, live, upcoming and recent events, with play buttons and price reactions, and an arrow to the sidebar item.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "319f97e0d9117344"
+    },
+    {
+      "id": "k2nfjnzg",
+      "file": "Screen Shot 2020-11-17 at 3.11.44 PM (1).png",
+      "title": "News item detail slide-over with related events",
+      "description": "Clicked guidance story opens a right panel with headline, summary and related events, linked by red arrows from the column card.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "0a50539398160bd4"
+    },
+    {
+      "id": "4s2d2ets",
+      "file": "Screen Shot 2020-11-17 at 3.11.44 PM.png",
+      "title": "Guidance story side panel, repeat capture",
+      "description": "Events columns with a white article panel on the right showing headline, tags, body and a related earnings call, marked with arrows.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "0a50539398160bd4"
+    },
+    {
+      "id": "9ce63m5x",
+      "file": "Screen Shot 2020-11-17 at 3.23.22 PM.png",
+      "title": "Live conference panel opened from event list",
+      "description": "Events view with a live call panel showing price chart, transcript, audio player and key mentions, with arrows pointing at play buttons and search.",
+      "tags": [
+        "Browse & Discover",
+        "Home",
+        "Video Player",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "hash": "b6a7ba8762678f2b"
+    },
+    {
+      "id": "asvr4ks8",
+      "file": "Screen Shot 2020-11-17 at 6.07.13 PM.png",
+      "title": "Earnings call page with annotated features",
+      "description": "Call detail with differentials section, price chart, transcript, audio controls and key mention sentiment, with arrows pointing at search tools.",
+      "tags": [
+        "News Feed",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Table"
+      ],
+      "hash": "dfb6f10f50476567"
+    },
+    {
+      "id": "gyhztn3q",
+      "file": "Screen Shot 2020-11-17 at 6.12.53 PM.png",
+      "title": "Transcript with local keyword monitor highlights",
+      "description": "Call transcript with the monitored term highlighted in yellow, a local monitor counter with delete icon and key mentions on the right.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "a914278b96d7ce13"
+    },
+    {
+      "id": "pm4vggc0",
+      "file": "Screen Shot 2020-11-17 at 6.19.06 PM.png",
+      "title": "Expanded financial differentials table on call",
+      "description": "Earnings call view with variance and year-over-year growth tables and mention counts by event date, beside monitors and sentiment.",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "aba23d0c8f760ad1"
+    },
+    {
+      "id": "y1pr5bd4",
+      "file": "Screen-Shot-2020-09-27-at-4.55.18-PM.jpg",
+      "title": "Dark mode thesis monitor on tablet",
+      "description": "Dark sidebar with grouped monitors and two columns of self-driving news and upcoming automaker events, with highlighted terms.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "1793340c842fc003"
+    },
+    {
+      "id": "4xj3av83",
+      "file": "mceclip0.png",
+      "title": "Home dashboard with industry monitor sidebar",
+      "description": "Home view with sidebar groups for industry monitors and company deep dives, beside five columns of news, activity, events and dashboard summary.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0e8e95c2520e3ea7"
+    },
+    {
+      "id": "nsvh19sp",
+      "file": "mceclip6.png",
+      "title": "Dashboard columns with summary stream list",
+      "description": "Cropped dashboard without sidebar: top news, corporate activity, today's live events and event news columns, plus a dashboard summary list of monitors.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "962633bc279b7fe5"
+    }
+  ]
+}

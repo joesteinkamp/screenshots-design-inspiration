@@ -1,0 +1,935 @@
+{
+  "name": "BlueCrew",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Illustrated"
+  ],
+  "tags": [
+    "Onboarding",
+    "Notification Permission",
+    "Calendar",
+    "Forms",
+    "Sign In",
+    "Carousel"
+  ],
+  "screenshots": [
+    {
+      "id": "g0vntp9q",
+      "file": "20180118_212319000_iOS.png",
+      "title": "Notification alert over staffing app intro",
+      "description": "iOS notification dialog on a dimmed intro slide with sign in and sign up buttons, letterboxed in black.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "59f1be98b990a550"
+    },
+    {
+      "id": "ssn4hj21",
+      "file": "20180118_212323000_iOS.png",
+      "title": "Job app intro slide on choosing jobs",
+      "description": "Logo splash with a caption card, three page dots and outlined Sign In and Sign Up buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "569449486b83c3e0"
+    },
+    {
+      "id": "b2k6w3fy",
+      "file": "20180118_212326000_iOS.png",
+      "title": "Intro slide about working on your schedule",
+      "description": "Calendar illustration with circled days above a caption card and sign in and sign up buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "157ab2290f9186fd"
+    },
+    {
+      "id": "rcj3372g",
+      "file": "20180118_212329000_iOS.png",
+      "title": "Intro slide about fast sign up",
+      "description": "Phone form illustration with a caption about skipping paperwork, third dot active.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f4f91a95e6f3959a"
+    },
+    {
+      "id": "5wkpr4nb",
+      "file": "20180118_212421000_iOS.png",
+      "title": "Worker sign up form, empty",
+      "description": "Logo mark above email, phone, zip and password fields, a disabled continue button and manager sign up link.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "882690ce4b012037"
+    },
+    {
+      "id": "8ybjcrhr",
+      "file": "20180118_212759000_iOS.png",
+      "title": "Worker sign up form filled with keyboard",
+      "description": "Completed sign up fields with masked passwords and the symbol keyboard open.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "a18bfea1a7a228f4"
+    },
+    {
+      "id": "wr3w0wyn",
+      "file": "20180118_212807000_iOS.png",
+      "title": "SMS code dialog, empty",
+      "description": "Verification Code popup with disabled Continue over the dimmed form, above a number pad.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "8ea79d967bbc5ec0"
+    },
+    {
+      "id": "tpk631dz",
+      "file": "20180118_212823000_iOS.png",
+      "title": "SMS code dialog with digits entered",
+      "description": "Verification popup showing a four-digit entry with Cancel and an enabled Continue.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "0d14eefc98d68ada"
+    },
+    {
+      "id": "r7ab9yvt",
+      "file": "20180118_212827000_iOS.png",
+      "title": "Four-step profile wizard, name step",
+      "description": "Logo, numbered progress stepper and empty first, last and referral code fields with disabled Continue.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "d5903fcf15dd0910"
+    },
+    {
+      "id": "pafqff58",
+      "file": "20180118_212836000_iOS.png",
+      "title": "Name step filled with keyboard",
+      "description": "First step of the stepper with names entered and keyboard suggestions showing.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "004993d913439487"
+    },
+    {
+      "id": "pv0werhx",
+      "file": "20180118_212841000_iOS.png",
+      "title": "Work preference questions, unanswered",
+      "description": "Step two with radio choices for hours and company count and a work history box.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Checkbox"
+      ],
+      "hash": "9ac2683a169d48fc"
+    },
+    {
+      "id": "7ej5mxbn",
+      "file": "20180118_212855000_iOS.png",
+      "title": "Work preference radios selected",
+      "description": "Same step with part-time and multiple companies chosen.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "e099328fb468a602"
+    },
+    {
+      "id": "43kjgz4j",
+      "file": "20180118_212901000_iOS.png",
+      "title": "Work history and referral source step",
+      "description": "Scrolled step two with an example about-you text, a source selector and disabled Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "4d2c9615fef5ccb2"
+    },
+    {
+      "id": "tjdrwdme",
+      "file": "20180118_212954000_iOS.png",
+      "title": "Response alert over jobs calendar",
+      "description": "Small OK dialog titled Response over the dimmed My Jobs calendar.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ffdae6764b9d6adf"
+    },
+    {
+      "id": "f6zs47nn",
+      "file": "20180118_213016000_iOS.png",
+      "title": "My jobs calendar with no application",
+      "description": "Month calendar with today circled, an empty message linking to complete the application and three tabs.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1dac8c86a36508ea"
+    },
+    {
+      "id": "whav6dka",
+      "file": "20180118_213023000_iOS.png",
+      "title": "Worker profile with points level",
+      "description": "Profile header with avatar logo, points level card, Refer a Friend button and name and email fields.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Tab"
+      ],
+      "hash": "0d97f4c1568174bb"
+    },
+    {
+      "id": "7tn6eb77",
+      "file": "20180118_213029000_iOS.png",
+      "title": "Profile fields scrolled to address and bio",
+      "description": "Profile form with names, email, phone, address and an empty bio box.",
+      "tags": [
+        "My Account & Profile",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "86a7d5edb1df3857"
+    },
+    {
+      "id": "kazs26ae",
+      "file": "20180118_213036000_iOS.png",
+      "title": "Profile settings action sheet with log out",
+      "description": "Bottom sheet with Log Out, Contact Us, Frequently Asked Questions and Cancel.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Tab",
+        "Segmented Control"
+      ],
+      "hash": "f75981c7097a700a"
+    },
+    {
+      "id": "z7rxsp83",
+      "file": "20180118_213052000_iOS.png",
+      "title": "Job application intro with video",
+      "description": "Embedded video of team members, notes on length and reapplying, and a start button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "373bc7b05adc55b3"
+    },
+    {
+      "id": "zqe9nk9t",
+      "file": "20180118_213100000_iOS.png",
+      "title": "Application question on app-based work",
+      "description": "One-question-per-screen form with Yes and No options, progress bar at zero and up and down arrows.",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Progress Indicator"
+      ],
+      "hash": "07ab37dcb0bb9d35"
+    },
+    {
+      "id": "6vm80f5r",
+      "file": "20180118_213105000_iOS.png",
+      "title": "Application question on staffing agencies",
+      "description": "Second yes or no question with a progress bar and navigation arrows.",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "8adf7aad7389014a"
+    },
+    {
+      "id": "edw3yhhd",
+      "file": "20180118_213110000_iOS.png",
+      "title": "Open-text question about goals, empty",
+      "description": "Conversational form question with a dashed answer box showing a keyboard icon.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Progress Indicator",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "b0a83f10a0172496"
+    },
+    {
+      "id": "gna9vs8m",
+      "file": "20180118_213124000_iOS.png",
+      "title": "Goals answer being typed",
+      "description": "Answer typed in the dashed box with an Ok button and keyboard open.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "794cf7857659a222"
+    },
+    {
+      "id": "4xbz8yrk",
+      "file": "20180118_213129000_iOS.png",
+      "title": "Application question about a work mistake",
+      "description": "Behavioral question with an empty dashed text area and progress footer.",
+      "tags": [
+        "Feedback",
+        "Text Field",
+        "Progress Indicator",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "19998e79cd865284"
+    },
+    {
+      "id": "773a24e9",
+      "file": "20180118_213310000_iOS.png",
+      "title": "Application question about personal issues",
+      "description": "Question on handling a personal issue with an empty answer box and progress bar.",
+      "tags": [
+        "Feedback",
+        "Text Field",
+        "Progress Indicator",
+        "Keyboard Key",
+        "Button",
+        "Divider"
+      ],
+      "hash": "ce6d9dc0cd886633"
+    },
+    {
+      "id": "mn4zj5y8",
+      "file": "20180118_213320000_iOS.png",
+      "title": "Work history question asking company name",
+      "description": "Multi-part job history prompt with an example hint and empty answer box.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Keyboard Key",
+        "Progress Indicator"
+      ],
+      "hash": "812de01f40702a30"
+    },
+    {
+      "id": "c50c040g",
+      "file": "20180118_213358000_iOS.png",
+      "title": "Job start date answer field",
+      "description": "Sub-question on start date with a chosen date in a dashed box and calendar icon.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Progress Indicator",
+        "Button"
+      ],
+      "hash": "154e7edd7ad9052d"
+    },
+    {
+      "id": "pa3jgwfj",
+      "file": "20180118_213401000_iOS.png",
+      "title": "Start date wheel picker in application",
+      "description": "iOS date scroll wheel with Clear and Done below the start date question.",
+      "tags": [
+        "Date & Time",
+        "Date Picker",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ff5865d38fafd7c8"
+    },
+    {
+      "id": "8s09jhqe",
+      "file": "20180118_213406000_iOS.png",
+      "title": "Job duration multiple choice",
+      "description": "Lettered options from three months to over two years under the sticky parent question.",
+      "tags": [
+        "Quiz",
+        "Radio Button",
+        "Text Field",
+        "Progress Indicator",
+        "Button"
+      ],
+      "hash": "57833aa2d7e9c02a"
+    },
+    {
+      "id": "6y35aeqc",
+      "file": "20180118_213411000_iOS.png",
+      "title": "Work type multi-select with submit",
+      "description": "Lettered checklist of job types with a Submit button at the bottom.",
+      "tags": [
+        "Quiz",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "4407dc860bf1d7de"
+    },
+    {
+      "id": "xk117seb",
+      "file": "20180118_213423000_iOS.png",
+      "title": "Work type options with two checked",
+      "description": "Lettered multi-select with pick and pack and forklift ticked, an Other text option and an OK button.",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "ed74205373e59cd3"
+    },
+    {
+      "id": "edwbd7et",
+      "file": "20180118_213428000_iOS.png",
+      "title": "Manager name question, empty",
+      "description": "Reference question with a note about checks and an empty answer box.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Progress Indicator",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "2e4402ab6742eef5"
+    },
+    {
+      "id": "6pjhg85b",
+      "file": "20180118_213439000_iOS.png",
+      "title": "Previous employer question",
+      "description": "Follow-up asking which company came before, with an example and empty answer box.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "7507c118dea5be1e"
+    },
+    {
+      "id": "11zpk2c4",
+      "file": "20180118_213453000_iOS.png",
+      "title": "Second job start date, placeholder",
+      "description": "Start date sub-question with an empty date format placeholder and calendar icon.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Progress Indicator"
+      ],
+      "hash": "a3ce72ddd1c34390"
+    },
+    {
+      "id": "trngt6h8",
+      "file": "20180118_213505000_iOS.png",
+      "title": "Second job start date filled",
+      "description": "Start date question with a selected date in the box, progress at three quarters.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Progress Indicator",
+        "Button"
+      ],
+      "hash": "0bb304a0f0741498"
+    },
+    {
+      "id": "qs9pjkqd",
+      "file": "20180118_213516000_iOS.png",
+      "title": "Second job work types, none selected",
+      "description": "Unchecked lettered list of job types starting with delivery, with Submit below.",
+      "tags": [
+        "Quiz",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Checkbox"
+      ],
+      "hash": "da9b909c053a5ee1"
+    },
+    {
+      "id": "jwnjnfn5",
+      "file": "20180118_213635000_iOS.png",
+      "title": "Second job work types, three selected",
+      "description": "Same list with general labor, forklift and assembly ticked.",
+      "tags": [
+        "Action Option",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Select"
+      ],
+      "hash": "ed7d5cadcb7127c6"
+    },
+    {
+      "id": "dzzbmhzj",
+      "file": "20180118_213654000_iOS.png",
+      "title": "Second manager name answered",
+      "description": "Reference name question with an answer typed in the dashed box, nearly complete.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Keyboard Key",
+        "Progress Indicator",
+        "Checkbox"
+      ],
+      "hash": "adb2e13ef7968f1c"
+    },
+    {
+      "id": "1mav60je",
+      "file": "20180118_213704000_iOS.png",
+      "title": "Add another job yes or no",
+      "description": "Question asking whether to add more work history, with Yes and No options.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "d515a89e7650bc36"
+    },
+    {
+      "id": "pks6q34h",
+      "file": "20180118_213708000_iOS.png",
+      "title": "Application complete, ready to submit",
+      "description": "Faded last answer with No ticked, a large Submit button and progress at one hundred percent.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Progress Indicator",
+        "Tab"
+      ],
+      "hash": "c19eac6686ea3879"
+    },
+    {
+      "id": "39bhq9e4",
+      "file": "20180118_213736000_iOS.png",
+      "title": "Job application submitted thank you screen",
+      "description": "Full-screen sheet with a close button, a team group photo, a paragraph confirming the application is under review and a Build your profile button.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "0bbaf21a98d5e11b"
+    },
+    {
+      "id": "7gg05wve",
+      "file": "20180118_213826000_iOS.png",
+      "title": "Location permission pre-prompt on clock-in map",
+      "description": "Clock In & Out screen dimmed behind a small custom box asking permission to get the current location, with an Allow button and bottom tabs.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Dialog",
+        "Map Pin"
+      ],
+      "hash": "b1be9619dd8404e1"
+    },
+    {
+      "id": "72jnd8v0",
+      "file": "20180118_213829000_iOS.png",
+      "title": "System location access alert on clock-in",
+      "description": "Native alert asking to allow location while using the app to confirm being on the job site, over the dimmed clock-in map with Don't Allow and Allow.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "d288b2ecc08ffa26"
+    },
+    {
+      "id": "sm9csx8t",
+      "file": "20180118_213833000_iOS.png",
+      "title": "Clock in and out map screen",
+      "description": "Large current time and date above a street map with a location dot, Clock In enabled and Clock Out disabled buttons, and three bottom tabs.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "40397a03b4d8c1a4"
+    },
+    {
+      "id": "vmpbpjfw",
+      "file": "20180118_213917000_iOS.png",
+      "title": "Empty chat list with create group link",
+      "description": "Chats screen showing a no conversations yet message, a Create Group link, a compose icon and Chats and Profile tabs.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "15c64c1fb7663897"
+    },
+    {
+      "id": "vk6g97d6",
+      "file": "20180118_213920000_iOS.png",
+      "title": "Create group chat name entry",
+      "description": "Group creation step with a group avatar placeholder, a group name field, Next in the header and the keyboard open.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c801fa546c8ed4ee"
+    },
+    {
+      "id": "stt3mbkf",
+      "file": "20180118_213940000_iOS.png",
+      "title": "Contact picker with radio selection list",
+      "description": "Contacts screen with a search field and alphabetical rows, each with a radio circle, initials or photo avatar and name, plus Done in the header.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Card",
+        "Divider"
+      ],
+      "hash": "7d7924694891c650"
+    },
+    {
+      "id": "6kx71gwh",
+      "file": "20180118_214127000_iOS.png",
+      "title": "Contact picker with mixed photo avatars",
+      "description": "Another view of the contact selection list, with photo and initials avatars, radio circles, a search field and a Done button.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "60526859aa0f4d0e"
+    },
+    {
+      "id": "gy7wgpc9",
+      "file": "20180118_214148000_iOS.png",
+      "title": "Clocked out confirmation alert over map",
+      "description": "Alert explaining the clock-out request will be checked manually, with an OK button, over a dimmed map and last clock-out time.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "52abe3631249b906"
+    },
+    {
+      "id": "m03abevt",
+      "file": "20180118_214746000_iOS.png",
+      "title": "Referral source wheel picker on work history",
+      "description": "Signup form with a work history text box and how did you hear question, with a wheel picker of referral sources open below a Next bar.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "c76c29e04ba3c5bf"
+    },
+    {
+      "id": "4x80wzhe",
+      "file": "20180118_214812000_iOS.png",
+      "title": "Signup step two work history form",
+      "description": "Four-step signup with a numbered progress bar on step two, a work history text area, a referral source field and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "3b6928be811de85e"
+    },
+    {
+      "id": "x447smms",
+      "file": "20180118_214817000_iOS.png",
+      "title": "Signup step three profile photo upload",
+      "description": "Step three of four under the logo and progress bar, with a circular placeholder picture and Change and Skip buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Progress Indicator",
+        "Coach Marks"
+      ],
+      "hash": "850e47384a6ad5c5"
+    },
+    {
+      "id": "vy3db4rt",
+      "file": "20180118_214826000_iOS.png",
+      "title": "Blank final signup step with progress bar",
+      "description": "Step four of four showing only the logo, completed progress bar and close button, with the rest of the sheet empty.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Page Control",
+        "Button",
+        "Logo"
+      ],
+      "hash": "8b6fedaadb6b18b3"
+    },
+    {
+      "id": "6jq5ajbq",
+      "file": "20180118_214841000_iOS.png",
+      "title": "Quit signup confirmation dialog",
+      "description": "Are You Sure dialog warning that login is needed to continue signup later, with No and Yes buttons over the dimmed final step.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "d3c557b19a8f39a1"
+    },
+    {
+      "id": "z1agyb7c",
+      "file": "20180118_214851000_iOS.png",
+      "title": "Manager signup form with empty fields",
+      "description": "Logo above stacked email, phone, zip code and password fields, a disabled continue button and links to worker signup and sign in.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "538c5058a198fb29"
+    },
+    {
+      "id": "034ayr1h",
+      "file": "20180118_215005000_iOS.png",
+      "title": "Duplicate phone number error on signup",
+      "description": "Error alert saying the phone number already exists and suggesting email login or support, with an OK button over the filled signup form.",
+      "tags": [
+        "Error",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "cc57701800ee4bb9"
+    },
+    {
+      "id": "9ctwbkhc",
+      "file": "392x696bb-1.jpg",
+      "title": "Store promo for worker profile and points",
+      "description": "Marketing image with a headline above a phone mockup showing a profile with photo, points progress, refer a friend button and name fields.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9cc2ddef19aa0f2c"
+    },
+    {
+      "id": "ndhxb7gf",
+      "file": "392x696bb-2.jpg",
+      "title": "Store promo for job schedule calendar",
+      "description": "Marketing image with a headline over a phone showing My Jobs with a month calendar and dated list of accepted jobs.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Card",
+        "Divider"
+      ],
+      "hash": "9f11897d08fdff3a"
+    },
+    {
+      "id": "57ddjvb4",
+      "file": "392x696bb-3.jpg",
+      "title": "Store promo for logging work hours",
+      "description": "Marketing image with a Log Your Work Hours headline above a phone showing the clock in and out map screen.",
+      "tags": [
+        "Home",
+        "Map Pin",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a8564a8ce4e02e8a"
+    },
+    {
+      "id": "x63vgdrd",
+      "file": "392x696bb.jpg",
+      "title": "Store promo for recommended job card",
+      "description": "Marketing image with a headline over a phone showing a job card with map, role, star rating, pay, working days, description and location.",
+      "tags": [
+        "Browse & Discover",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "9ecb7094bdc97e46"
+    },
+    {
+      "id": "v186hx0s",
+      "file": "unnamed-1.png",
+      "title": "Job offer card with accept disabled",
+      "description": "Android recommended job card with map, employer, pay, weekday circles, interview requirement, Reject and greyed Accept, plus page dots.",
+      "tags": [
+        "Browse & Discover",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "2f83c0ab89fa51e8"
+    },
+    {
+      "id": "323cr0ck",
+      "file": "unnamed-2.png",
+      "title": "Job offer card with accept enabled",
+      "description": "Android recommended job card for a moving role, all weekdays highlighted, a phone screen note, active Accept button and fourth page dot.",
+      "tags": [
+        "Browse & Discover",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "bc2f8f1372d36a42"
+    },
+    {
+      "id": "1pbp04g0",
+      "file": "unnamed-3.png",
+      "title": "Monthly schedule with booked shifts list",
+      "description": "Android screen with a two-week date picker header and a list of daily shift blocks showing employer, hours and distance.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "9453c8b6342d7d09"
+    },
+    {
+      "id": "bdr4pgg3",
+      "file": "unnamed-4.png",
+      "title": "Booked job detail with directions button",
+      "description": "Android job detail with header map, floating car button, employer logo, date, distance, meeting instructions, supervisor and request day off link.",
+      "tags": [
+        "Event Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "68af45ecf03d4590"
+    },
+    {
+      "id": "g6hsqz09",
+      "file": "unnamed-5.png",
+      "title": "Navigation drawer over job schedule",
+      "description": "Android side drawer with a profile photo header and links for account, schedule, live support, missed clock-in, bug report and policies.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "061a7c83c0b5e95d"
+    },
+    {
+      "id": "4mk8yr6m",
+      "file": "unnamed.png",
+      "title": "Schedule with no work and recommended jobs",
+      "description": "Android calendar header with job count badges, a no work scheduled today card and a card listing four recommended jobs with Earn Money.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "6c89521b3f0a714f"
+    }
+  ]
+}

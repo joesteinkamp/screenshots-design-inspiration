@@ -1,0 +1,336 @@
+{
+  "name": "Reddit",
+  "category": "Social & Community",
+  "styles": [
+    "Icon-rich",
+    "Minimalist"
+  ],
+  "tags": [
+    "Feed",
+    "Card Layout",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "djw5z93b",
+      "file": "20181222_144256000_iOS.png",
+      "title": "Notification alert over community onboarding",
+      "description": "The iOS notification permission alert over a dimmed onboarding illustration of orbiting communities with Login, Sign Up and Skip for now.",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9eec002a8a3bae27"
+    },
+    {
+      "id": "e8cd34ty",
+      "file": "20181222_144304000_iOS.png",
+      "title": "Launch screen with orbiting mascot and login",
+      "description": "Welcome screen with a large wordmark, a mascot circled by coloured dots on orbit rings, Login and Sign Up buttons and Skip for now.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Logo"
+      ],
+      "hash": "5aba8ec1a268ba5b"
+    },
+    {
+      "id": "71g8zhrd",
+      "file": "20181222_144313000_iOS.png",
+      "title": "Log in form with keyboard open",
+      "description": "Login sheet with a logo, username and password fields, eye toggle, disabled Log In button sitting above the keyboard.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Keyboard Key"
+      ],
+      "hash": "8cd07abb2343aaf3"
+    },
+    {
+      "id": "8e0hsce6",
+      "file": "20181222_144426000_iOS.png",
+      "title": "Home feed of best posts",
+      "description": "Home tab with search and News, Home, Popular tabs, card posts with votes, comments and share, and a five-icon bottom bar.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d4da13e7de27c2eb"
+    },
+    {
+      "id": "2jbs8b81",
+      "file": "20181222_144430000_iOS.png",
+      "title": "Popular feed with subscribe tooltip",
+      "description": "Popular tab of hot posts by location with a blue tooltip pointing at a Subscribe button, over a large image post.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "e9264f6d0fdc262b"
+    },
+    {
+      "id": "kb2bwdjf",
+      "file": "20181222_144434000_iOS.png",
+      "title": "News tab with topic filter chips",
+      "description": "Dated news feed with category chips, headline cards with large photos and a blue Personalize your news button above the tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "cac98c3bc3075d49"
+    },
+    {
+      "id": "r0befw11",
+      "file": "20181222_144440000_iOS.png",
+      "title": "Communities list with A-Z index",
+      "description": "Subscriptions screen with Browse, Popular and All shortcuts, a Multis section of custom feeds and an alphabet index down the right.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Segmented Control"
+      ],
+      "hash": "e9474646836ee44a"
+    },
+    {
+      "id": "9jh7hv8k",
+      "file": "20181222_144444000_iOS.png",
+      "title": "Create post type picker sheet",
+      "description": "Dimmed communities list with a blue bottom panel offering Link, Image, Video and Text post types and a close button.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "9dbad825fea33baf"
+    },
+    {
+      "id": "eddsh3cn",
+      "file": "20181222_144447000_iOS.png",
+      "title": "New text post composer",
+      "description": "Composer with close and Post actions, a community selector, title and optional body fields, and the keyboard open.",
+      "tags": [
+        "Post Detail",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "2f84f97a451f58cb"
+    },
+    {
+      "id": "srqj5as8",
+      "file": "20181222_144502000_iOS.png",
+      "title": "Chat rooms tab with recommended rooms",
+      "description": "Chat screen with Rooms and Direct tabs, a note that no rooms are joined yet, and recommended rooms with member counts and View Room links.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ca41e45e1cba5a8d"
+    },
+    {
+      "id": "8vxpwag3",
+      "file": "20181222_144507000_iOS.png",
+      "title": "Direct chats empty state",
+      "description": "Chat screen on the Direct tab with a mascot illustration, a note that chats will appear here and a blue Start Chatting button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Illustration",
+        "Banner"
+      ],
+      "hash": "ba322cf998684b29"
+    },
+    {
+      "id": "gnk4k0d4",
+      "file": "20181222_144529000_iOS.png",
+      "title": "Inbox activity notifications list",
+      "description": "Inbox Activity tab with an All Activity filter, a trending item in dark text and older comment replies greyed as read.",
+      "tags": [
+        "Social Feed",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "c67c5f8cfec346fb"
+    },
+    {
+      "id": "haxmdx6x",
+      "file": "20181222_144841000_iOS.png",
+      "title": "Text post with comments, purple header",
+      "description": "Post detail in a community-coloured purple bar, long text body, vote and share row, sorted comments and a pinned Add a comment field.",
+      "tags": [
+        "Social Feed",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "8c0430fa6696413f"
+    },
+    {
+      "id": "6t2pntzs",
+      "file": "20181222_144858000_iOS.png",
+      "title": "Link post with image and threaded comments",
+      "description": "Post detail with a red header, sports headline, photo linking to a news site, nested comments and a jump-to-next button.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "c4b363de54cfe44e"
+    },
+    {
+      "id": "y2dpgpdh",
+      "file": "IMG_4223.PNG.png",
+      "title": "Dark home feed with promoted post",
+      "description": "Dark mode Home tab with a text post showing awards above a promoted post with a large purple graphic.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "0465613bec439221"
+    },
+    {
+      "id": "pm379nmb",
+      "file": "IMG_4224.PNG.png",
+      "title": "Popular feed with trending today cards",
+      "description": "Dark mode Popular tab with a Trending Today row of image tiles above hot posts with awards, vote counts and a Join button.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "5266bbcb69576163"
+    },
+    {
+      "id": "x4cmhkdv",
+      "file": "IMG_4225.PNG.png",
+      "title": "Dark news tab with category chips",
+      "description": "Dark mode news feed headed by the date, topic filter chips and large-image story cards with awards and comment counts.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "191d757dcabae21b"
+    },
+    {
+      "id": "gvcffyv7",
+      "file": "IMG_4226.PNG.png",
+      "title": "Post detail under full-width photo header",
+      "description": "Dark post page with a photo filling the top behind back and bookmark icons, long text body and an Add a comment bar.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d5e85e77db458bc8"
+    },
+    {
+      "id": "74313pxx",
+      "file": "IMG_4227.PNG.png",
+      "title": "Pinned moderator comment in thread",
+      "description": "Dark post scrolled to comments, with a collapsed community header, a pinned automated moderator note with numbered rules and a reply below.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3df0a5a4f577cf62"
+    },
+    {
+      "id": "h0fgy6yt",
+      "file": "IMG_4228.PNG.png",
+      "title": "Comment actions bottom sheet",
+      "description": "Dark action sheet over a dimmed thread listing share, copy text, report, block user, hide, crosspost, share to chat, award details and Close.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "8a6483bcc436acb1"
+    },
+    {
+      "id": "5esgyvva",
+      "file": "IMG_4229.PNG.png",
+      "title": "Communities tab with recently visited cards",
+      "description": "Dark communities screen with Communities and Custom Feeds tabs, horizontal cards of recent communities, browse shortcuts and My Communities.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "20e18f4d628e4f2a"
+    }
+  ]
+}

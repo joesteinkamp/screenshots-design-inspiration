@@ -119,7 +119,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "*/index.html" "*/tags.json"
+          # git add fails on a pathspec that matches nothing. Tracked files
+          # count as a match, so deleting the last tags.json is staged too.
+          for spec in "*/index.html" "*/gallery.json" "*/tags.json"; do
+            if [ -n "$(git ls-files --cached --others --exclude-standard -- "$spec")" ]; then
+              git add -A -- "$spec"
+            fi
+          done
           if git diff --cached --quiet; then
             echo "No new tags produced; nothing to commit."
             exit 0

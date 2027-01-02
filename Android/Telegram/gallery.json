@@ -1,0 +1,80 @@
+{
+  "name": "Telegram",
+  "category": "Communication",
+  "styles": [
+    "Blue Accents"
+  ],
+  "tags": [
+    "Messaging",
+    "Conversation List",
+    "Gradient Avatars",
+    "Promotional Banner",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "s485tq77",
+      "file": "Screenshot_20260730-193827.png",
+      "title": "Chat list with unread badge",
+      "description": "Messaging home with search, a birthday prompt card, conversation rows with initial avatars, floating compose buttons and bottom tabs.",
+      "tags": [
+        "Home",
+        "Button",
+        "Avatar",
+        "Text Field"
+      ],
+      "hash": "497df42b97caeef9"
+    },
+    {
+      "id": "j0p3qqn6",
+      "file": "Screenshot_20260730-193835.png",
+      "title": "Chat list with stories row",
+      "description": "Messaging home with a story circle strip above search, the birthday prompt and conversations, with no unread badges.",
+      "tags": [
+        "Home",
+        "Button",
+        "Avatar",
+        "Text Field"
+      ],
+      "hash": "7c30ddf50424dfad"
+    },
+    {
+      "id": "8t0dpkk1",
+      "file": "Screenshot_20260730-193838.png",
+      "title": "Bot chat with scheduled prompt messages",
+      "description": "Conversation with a bot over a patterned wallpaper, long date-separated reminder messages and a Menu button beside the input.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "50afd1728dae3029"
+    },
+    {
+      "id": "bc5ejnz6",
+      "file": "Screenshot_20260730-193845.png",
+      "title": "Bot command menu open in chat",
+      "description": "Sheet above the input listing slash commands for help, new session, stop and status.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5f61b4dc3b4d7dfb"
+    },
+    {
+      "id": "n3g8mybz",
+      "file": "Screenshot_20260730-193853.png",
+      "title": "Chat options menu with block action",
+      "description": "Popover in a bot chat with mute, search, share contact, clear history, help, report and delete and block.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "953d93456f51a575"
+    }
+  ]
+}

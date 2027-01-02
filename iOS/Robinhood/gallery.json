@@ -1,0 +1,604 @@
+{
+  "name": "Robinhood",
+  "category": "Investing & Markets",
+  "styles": [
+    "Dark Mode",
+    "Colorful",
+    "Green Accents",
+    "Illustrated",
+    "Minimalist"
+  ],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "5rvjdzww",
+      "file": "20180415_160701000_iOS.png",
+      "title": "Options trading intro: free trades slide",
+      "description": "Dark slide with a green ship illustration, free options trading copy, Learn More link, page dots and sign-up button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f98ffbc5f0ed466d"
+    },
+    {
+      "id": "rq4pd63f",
+      "file": "20180415_160705000_iOS.png",
+      "title": "Options explainer tab on free trading",
+      "description": "Dark long-form article with swipeable section tabs, answering whether trading is free in headed paragraphs.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cbd6c763053edcc8"
+    },
+    {
+      "id": "2febvwky",
+      "file": "20180415_160709000_iOS.png",
+      "title": "Options explainer tab on what options are",
+      "description": "Dark article under Choose Your Strategy defining options contracts, followed by a strategies graphic.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "7bc40be07cd7e798"
+    },
+    {
+      "id": "758g218s",
+      "file": "20180415_160713000_iOS.png",
+      "title": "Options explainer tab on how they work",
+      "description": "Dark article under Unlock More Potential listing outlook, time frame and price questions.",
+      "tags": [
+        "Feature Info",
+        "Text Field"
+      ],
+      "hash": "d974bef7f9e5a83f"
+    },
+    {
+      "id": "as3rzwex",
+      "file": "20180415_160718000_iOS.png",
+      "title": "Options trading intro: strategy slide",
+      "description": "Dark slide with green chess pieces, choose-your-strategy text, Learn More, second page dot and sign-up button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e60a8a1b0b88f4bc"
+    },
+    {
+      "id": "pf0hjrna",
+      "file": "20180415_160721000_iOS.png",
+      "title": "Options trading intro: potential slide",
+      "description": "Dark slide with a glowing treasure chest, text about bigger positions, third page dot and sign-up button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "90639fa2457c2b43"
+    },
+    {
+      "id": "nrtg9cv5",
+      "file": "20180415_160724000_iOS.png",
+      "title": "Options eligibility questionnaire intro",
+      "description": "Dark screen with a bank icon explaining a few legally required questions, with a Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "38b66c3e7f28fda2"
+    },
+    {
+      "id": "68kygaw7",
+      "file": "20180415_160726000_iOS.png",
+      "title": "Eligibility question on giving investment advice",
+      "description": "Single yes-or-no question about advising as part of a job, with No highlighted as the filled button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "089907e434d70ef7"
+    },
+    {
+      "id": "dhgbbfzk",
+      "file": "20180415_160728000_iOS.png",
+      "title": "Eligibility question on regulator registration",
+      "description": "Single question asking about registration with a financial regulator, with a filled No button and a Yes link.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "6c28b5dbe1753e57"
+    },
+    {
+      "id": "9cywvvd9",
+      "file": "20180415_160733000_iOS.png",
+      "title": "Confirm personal info is current",
+      "description": "Passport illustration asking if job or finances changed, with an It's Up To Date button and a link to view information.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "d40be9e94b40dedb"
+    },
+    {
+      "id": "9s627941",
+      "file": "20180415_160738000_iOS.png",
+      "title": "Options trading experience question",
+      "description": "Dark screen asking years of options experience with three chevron rows and a note that none is acceptable.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "64dcb1d7a3b387cf"
+    },
+    {
+      "id": "zs81qt0r",
+      "file": "20180415_160742000_iOS.png",
+      "title": "Options agreement with Review button",
+      "description": "Review your application screen of dense dim legal text with a green Review button pinned at the bottom.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6423cd88b975f2c0"
+    },
+    {
+      "id": "csdk83nk",
+      "file": "20180415_160745000_iOS.png",
+      "title": "Agreement end with submit application",
+      "description": "Bottom of the legal agreement with numbered attestations, consent note and a Submit Application button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2c2fd1869d7397c4"
+    },
+    {
+      "id": "cjfs9d14",
+      "file": "20180415_160751000_iOS.png",
+      "title": "Account suitability check progress list",
+      "description": "Options Checklist screen with three steps: one ticked, one spinning and one still dimmed.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Loading Indicator",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "36b888ea9d390089"
+    },
+    {
+      "id": "r1r47pee",
+      "file": "20180415_160757000_iOS.png",
+      "title": "Options approval with confetti and banner",
+      "description": "Congratulations screen with confetti, ticked list of approved trade types, Continue, and an in-app welcome notification at the top.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "db18de37b1139105"
+    },
+    {
+      "id": "t6d07p6v",
+      "file": "20181205_193103000_iOS.png",
+      "title": "Deep link page launching the app",
+      "description": "Mobile browser page saying the app is launching and must be installed, above a faint phone illustration.",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Icon",
+        "Avatar",
+        "Banner",
+        "Text Field"
+      ],
+      "hash": "f6081a912a88636b"
+    },
+    {
+      "id": "kj3t9djk",
+      "file": "20181213_203643000_iOS.png",
+      "title": "Cash account intro: earn interest slide",
+      "description": "White carousel slide with a raccoon on a rocket, bank rate comparison bars, earnings copy, page dots and Get Early Access.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "79d1fc109496343d"
+    },
+    {
+      "id": "twkyxd5a",
+      "file": "20181213_203648000_iOS.png",
+      "title": "Cash account intro: free ATMs slide",
+      "description": "White carousel slide with an ATM and map illustration, a free ATMs headline, page dots and Get Early Access.",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "5b4001b23e03e7e2"
+    },
+    {
+      "id": "2kxct29r",
+      "file": "20181215_171320000_iOS.png",
+      "title": "Scratch card stock reward reveal",
+      "description": "Dark reward screen with a large brown scratch card bearing a question mark, Scrub to reveal text and Skip.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "71376bd1fcf1356c"
+    },
+    {
+      "id": "svq5hgab",
+      "file": "20181215_220415000_iOS.png",
+      "title": "Dark stock page with stats and news",
+      "description": "Stock detail with a two-column key statistics table, news items with thumbnails and a sticky volume and Trade bar.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "b6650504c888b5f9"
+    },
+    {
+      "id": "5xay6mrq",
+      "file": "20181215_220428000_iOS.png",
+      "title": "Dark earnings section and also bought",
+      "description": "Stock page scrolled to an empty earnings chart with expected report date and People Also Bought cards, above Trade.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "f2270f3ee2d297e1"
+    },
+    {
+      "id": "6zs2gctg",
+      "file": "20181215_220458000_iOS.png",
+      "title": "Analyst ratings and earnings dots, dark",
+      "description": "Stock page with a buy percentage circle and bars, then a declining quarterly earnings dot chart.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "c6225886034a073d"
+    },
+    {
+      "id": "z3ern8k3",
+      "file": "20181226_143816000_iOS.png",
+      "title": "Portfolio value with chart and upgrade card",
+      "description": "White investing home with total value, day change, sparse line chart, range selector and a premium deposit promo card.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "84b6d5476c3a0427"
+    },
+    {
+      "id": "cb8ns1d8",
+      "file": "20181226_143829000_iOS.png",
+      "title": "Holdings list with sparklines",
+      "description": "Portfolio scrolled to a crypto row and stock rows with share counts, mini charts and coloured price pills.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "8c94a87a2be7e8e9"
+    },
+    {
+      "id": "px0xtzc1",
+      "file": "20181226_143833000_iOS.png",
+      "title": "Stock price chart with range selector",
+      "description": "Stock page with company name, price, day change, line chart with time ranges and a Trade button.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "9e3ba1493ae87885"
+    },
+    {
+      "id": "tey43gg3",
+      "file": "20181226_143837000_iOS.png",
+      "title": "Stock position summary and key stats",
+      "description": "Stock page showing shares, equity, average cost, returns and a two-column statistics table above Trade.",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4618a096aef58bda"
+    },
+    {
+      "id": "gbq6j1gd",
+      "file": "20181226_143841000_iOS.png",
+      "title": "Analyst ratings with quoted research card",
+      "description": "Buy and hold percentage bars above swipeable analyst commentary cards and the start of an earnings chart.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "066ed7ed18211d6c"
+    },
+    {
+      "id": "6cnynbbb",
+      "file": "20181226_143844000_iOS.png",
+      "title": "Quarterly earnings dot chart",
+      "description": "Stock page with expected versus actual earnings per share dots, next report date and related company cards.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "3f42448b507e7c15"
+    },
+    {
+      "id": "ezgpdhns",
+      "file": "20181226_143847000_iOS.png",
+      "title": "Also bought cards and category tags",
+      "description": "Stock page section of related company cards and pill tags with counts for collections it appears in.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Badge"
+      ],
+      "hash": "6634f981a5ddca57"
+    },
+    {
+      "id": "abez6xkw",
+      "file": "20181226_143856000_iOS.png",
+      "title": "Dividend history and company facts",
+      "description": "Stock page with dividend payment rows, a company description and fields for chief executive, headquarters, founding and staff.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "393d56067ca0c2fe"
+    },
+    {
+      "id": "vppm7n0z",
+      "file": "20181226_143902000_iOS.png",
+      "title": "Trade action menu expanded",
+      "description": "Faded stock page with stacked Trade Options, Sell and Buy buttons and a close button in the lower right.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "77def7a03a8abcd1"
+    },
+    {
+      "id": "3es55xt3",
+      "file": "20181226_143919000_iOS.png",
+      "title": "Market buy order keypad",
+      "description": "Order entry with shares, market price and estimated cost rows, Order Types link and a large numeric keypad.",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Slider"
+      ],
+      "hash": "157ec46a180a4136"
+    },
+    {
+      "id": "f962nzg8",
+      "file": "20181226_143926000_iOS.png",
+      "title": "Order type selection list",
+      "description": "Sheet listing Market, Limit, Stop Loss and Stop Limit rows with chevrons and a close button.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "697637da0183ab43"
+    },
+    {
+      "id": "qht26q41",
+      "file": "IMG_1325.PNG.png",
+      "title": "Level II order book depth chart",
+      "description": "Best bid and ask over a green and orange depth chart, then a table of bid and ask sizes and prices.",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "c7540ed0de197995"
+    },
+    {
+      "id": "d0enwyv4",
+      "file": "IMG_1326.PNG.png",
+      "title": "Stock news list with related tickers",
+      "description": "Stock page with statistics rows and news headlines from publishers, each with ticker changes and some thumbnails.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d181272b94bc504d"
+    },
+    {
+      "id": "d0yr0r1k",
+      "file": "IMG_1327.PNG.png",
+      "title": "Analyst ratings and premium research report",
+      "description": "Rating bars, a bull case card and a research report teaser with a premium badge and star rating.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Card"
+      ],
+      "hash": "9323f15ce03161a5"
+    },
+    {
+      "id": "r93xnjh8",
+      "file": "IMG_1328.PNG.png",
+      "title": "Bull case full text bottom sheet",
+      "description": "Sheet over the dimmed ratings showing the full analyst bull argument with a Dismiss button.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4897ea879b341705"
+    },
+    {
+      "id": "se73fy4j",
+      "file": "IMG_1329.PNG.png",
+      "title": "Research report with collapsible sections",
+      "description": "Report screen with title, author, download icon and expandable rows for thesis, fair value, moat, risk and stewardship.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "db2bf9187f90ce22"
+    },
+    {
+      "id": "46pb04jv",
+      "file": "IMG_1330.PNG.png",
+      "title": "Earnings chart, related lists and owners",
+      "description": "Expected and actual earnings dots above related list chips and a People Also Own heading.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "9697a3f4eb932bea"
+    },
+    {
+      "id": "veft3qj1",
+      "file": "IMG_1331.PNG.png",
+      "title": "Margin requirements and order history",
+      "description": "Stock page section listing margin percentages and buying power, then dated buy and sell history rows.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "0c857806dc6cca8c"
+    },
+    {
+      "id": "mz6m6jjw",
+      "file": "IMG_1332.PNG.png",
+      "title": "Past trades and company about section",
+      "description": "Bottom of a stock page with trade history, company description, key facts and risk disclosure above Trade.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "01bd7a01b81a44eb"
+    },
+    {
+      "id": "ajrzyt4f",
+      "file": "IMG_1333.PNG.png",
+      "title": "Browse tab with popular list chips",
+      "description": "Browse screen with company search, rows of icon chips for popular lists and a news story with a large photo.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "cea3aa58602f62bb"
+    },
+    {
+      "id": "aw8s108v",
+      "file": "IMG_1334.PNG.png",
+      "title": "Top movers cards and market news",
+      "description": "Browse screen with a horizontal Top Movers card row and news headlines with ticker price changes.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "bac1ff28ace41f15"
+    }
+  ]
+}

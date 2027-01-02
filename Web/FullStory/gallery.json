@@ -1,0 +1,205 @@
+{
+  "name": "FullStory",
+  "category": "Analytics & Data",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Onboarding",
+    "Transactional Email",
+    "Forms",
+    "Document Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "gmgekk65",
+      "file": "Screen Shot 2021-05-04 at 4.13.42 PM.png",
+      "title": "Sign-up form with required field error",
+      "description": "Centered free account form with name, company and phone fields, and a red outlined email field with a required message.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "948d699e4ee57d4c"
+    },
+    {
+      "id": "59rgshqj",
+      "file": "Screen Shot 2021-05-04 at 4.13.55 PM.png",
+      "title": "Welcome email with account activation button",
+      "description": "Message view with sender and subject header, logo, welcome headline, a pink activate button and company footer.",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6ca2471b0f808da7"
+    },
+    {
+      "id": "2a3wnpep",
+      "file": "Screen Shot 2021-05-04 at 4.14.05 PM.png",
+      "title": "Finish account creation with password field",
+      "description": "Centered welcome back form with a Google sign-in button, prefilled email, empty password and Create Account button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Checkbox"
+      ],
+      "hash": "25be48b25f204410"
+    },
+    {
+      "id": "cwg4dp13",
+      "file": "Screen Shot 2021-05-04 at 4.14.20 PM.png",
+      "title": "Password requirements error on account creation",
+      "description": "Account form with the password field highlighted red and a message listing length, digit and letter case rules.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Toast"
+      ],
+      "hash": "dfabf5d26a94efdb"
+    },
+    {
+      "id": "st3hvgkg",
+      "file": "Screen Shot 2021-05-04 at 4.15.02 PM.png",
+      "title": "Terms acceptance with disabled agree button",
+      "description": "Terms and conditions text in a centered column with a pinned footer holding an unchecked consent box and greyed button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "f0866c5477e937ae"
+    },
+    {
+      "id": "ca9bxn94",
+      "file": "Screen Shot 2021-05-04 at 4.15.06 PM.png",
+      "title": "Terms acceptance checked and ready",
+      "description": "Terms page with the consent box ticked in the pinned footer, enabling the blue agree and accept button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "78c792b5baf901eb"
+    },
+    {
+      "id": "m6kj8mnh",
+      "file": "Screen Shot 2021-05-04 at 4.15.21 PM.png",
+      "title": "Onboarding profile step with role choices",
+      "description": "Three-step header above name fields and a two-column grid of job role option cards with icons, none selected.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "b5ab24956e32b789"
+    },
+    {
+      "id": "xbrbx7xr",
+      "file": "Screen Shot 2021-05-04 at 4.15.28 PM.png",
+      "title": "Role card selected in profile step",
+      "description": "Profile onboarding step with one role card outlined and checked before the Set Up Account button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "11b09c97e45bb87d"
+    },
+    {
+      "id": "cermc8bt",
+      "file": "Screen Shot 2021-05-04 at 4.15.36 PM.png",
+      "title": "Company details onboarding step",
+      "description": "Second step of three with company name field, size and business type selects, Continue button and Previous link.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "6a7829077e4c0970"
+    },
+    {
+      "id": "2z3h5cwy",
+      "file": "Screen Shot 2021-05-04 at 4.15.40 PM.png",
+      "title": "Company size dropdown open in onboarding",
+      "description": "Account setup step with the native size menu open listing employee count ranges over the form.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "68c12d49be50faf5"
+    },
+    {
+      "id": "06prb01m",
+      "file": "Screen Shot 2021-05-04 at 4.15.44 PM.png",
+      "title": "Business type dropdown open in onboarding",
+      "description": "Account setup step with size chosen and the native company type menu listing business categories.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "f2ec8da0c08096af"
+    },
+    {
+      "id": "2w36s89h",
+      "file": "Screen Shot 2021-05-04 at 4.15.53 PM.png",
+      "title": "Tracking snippet install step with copy",
+      "description": "Final onboarding step with a code block and Copy link, an option to send it to a teammate, and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "e0fd1d6050eef2af"
+    },
+    {
+      "id": "fwk103zn",
+      "file": "Screen Shot 2021-05-04 at 4.15.58 PM.png",
+      "title": "Privacy notice before entering product",
+      "description": "Interstitial with an illustration of a masked form field, explanation of excluding sensitive elements and a continue button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Banner"
+      ],
+      "hash": "597f207e96301c29"
+    },
+    {
+      "id": "v0bekjhb",
+      "file": "Screen Shot 2021-05-04 at 4.16.02 PM.png",
+      "title": "Segments home empty state with snippet",
+      "description": "Product home with top nav and segment sidebar, main area prompting snippet installation with code block and privacy note.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Search Bar",
+        "Badge",
+        "Card"
+      ],
+      "hash": "3062f9daba77975e"
+    }
+  ]
+}

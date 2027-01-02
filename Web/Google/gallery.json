@@ -1,0 +1,263 @@
+{
+  "name": "Google",
+  "category": "Research & Search",
+  "styles": [
+    "Minimalist",
+    "Clean"
+  ],
+  "tags": [
+    "Search",
+    "Data-driven",
+    "Iconic"
+  ],
+  "screenshots": [
+    {
+      "id": "qzk61b6p",
+      "file": "Screen Shot 2019-08-21 at 1.18.07 PM.png",
+      "title": "Stock comparison cards in carousel",
+      "description": "Close-up of three quote cards with price, percentage change arrows, Compare buttons and previous and next arrows.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "85d1ed097da4be89"
+    },
+    {
+      "id": "803ng3w1",
+      "file": "screencapture-google-finance-2019-08-21-13_17_26.png",
+      "title": "Finance search market summary page",
+      "description": "Zoomed-out market overview with watchlist and news lists with thumbnails, and index and currency tables on the right.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "556c635632e2277d"
+    },
+    {
+      "id": "zx1h5xt9",
+      "file": "screencapture-google-search-2019-08-21-13_17_38.png",
+      "title": "Stock quote page with chart and news",
+      "description": "Full-length finance result for one company: price chart, related companies, news, quarterly figures and market lists.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "83249a390353d590"
+    },
+    {
+      "id": "9dhm5xqd",
+      "file": "screencapture-google-search-2019-08-21-13_18_41.png",
+      "title": "Company financials tab in search",
+      "description": "Finance result with a company description box and a quarterly financials table with year-over-year arrows.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "4b1c146732c7a207"
+    },
+    {
+      "id": "3zec94z7",
+      "file": "screenshot-www.google.com-2020.04.01-13_22_15.png",
+      "title": "Search homepage with illustrated doodle",
+      "description": "Minimal home with an illustrated logo, search field, two buttons and header and footer links.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Banner",
+        "Text Field"
+      ],
+      "hash": "f1ca9ef18b1c8312"
+    },
+    {
+      "id": "8vddqtre",
+      "file": "screenshot-www.google.com-2020.04.01-13_22_51.png",
+      "title": "Company search results with knowledge panel",
+      "description": "Full-length results page with site links, questions, social posts, videos, logo rows and a side info panel.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Search Bar",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "a205e9c9d5ea546d"
+    },
+    {
+      "id": "0brgtya9",
+      "file": "screenshot-www.google.com-2020.04.01-13_26_52.png",
+      "title": "News tab results as story cards",
+      "description": "Search news vertical with bordered cards showing source, headline, snippet, age and a square thumbnail.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Hero Image",
+        "Divider"
+      ],
+      "hash": "63dba12022e4a2cb"
+    },
+    {
+      "id": "500p9p38",
+      "file": "screenshot-www.google.com-2020.04.01-13_29_51.png",
+      "title": "Video search results with thumbnails",
+      "description": "Videos tab list with blue titles, green addresses, thumbnail durations and snippets.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Page Control",
+        "Card",
+        "Text Field",
+        "Link",
+        "Avatar"
+      ],
+      "hash": "37d709a5809d32d9"
+    },
+    {
+      "id": "fs75xxzh",
+      "file": "screenshot-www.google.com-2020.04.01-13_30_12.png",
+      "title": "Image results with filter chips",
+      "description": "Images tab with a row of related-term chips and a masonry grid of software screenshots and logos with captions.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Gallery",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "aa1f5dae9e854291"
+    },
+    {
+      "id": "zk9bf899",
+      "file": "screenshot-www.google.com-2020.04.01-13_32_53.png",
+      "title": "Book search results with covers",
+      "description": "Books tab with filter dropdowns, one web result and two book entries with cover art and edition buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge"
+      ],
+      "hash": "6edd58e8148e36f1"
+    },
+    {
+      "id": "jz7wmm6k",
+      "file": "screenshot-www.google.com-2020.04.01-13_33_09.png",
+      "title": "Shopping results with saved items coachmark",
+      "description": "Large blue circular onboarding tip over the shopping tab, pointing at a bookmark, beside price and seller filters.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Card",
+        "Divider"
+      ],
+      "hash": "0851a27057ef3281"
+    },
+    {
+      "id": "f3460kq8",
+      "file": "screenshot-www.google.com-2020.04.01-13_33_21.png",
+      "title": "Shopping results with collection bar",
+      "description": "Shopping tab with a loading placeholder strip for a saved collection, filter sidebar and product cards.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Slider",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "ffe6637bbd6b118f"
+    },
+    {
+      "id": "a5arvb6v",
+      "file": "screenshot-www.google.com-2020.04.01-13_33_54.png",
+      "title": "No finance results empty state",
+      "description": "Finance tab message that the query matched nothing, with a web results link and three search suggestions.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "caea720328d7e1d9"
+    },
+    {
+      "id": "95j7x26s",
+      "file": "screenshot-www.google.com-2020.04.01-13_35_13.png",
+      "title": "Stock overview page with falling chart",
+      "description": "Full-length finance result with red intraday price chart, key stats, related cards, quarterly figures and markets.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "1e4e54810a0174bb"
+    },
+    {
+      "id": "wkxwdhpy",
+      "file": "screenshot-www.google.com-2020.04.01-13_36_12.png",
+      "title": "Compare tab with related stocks list",
+      "description": "Finance compare view with a custom stock search and lists of related stocks and indexes with add buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Card"
+      ],
+      "hash": "a1dedc271439b045"
+    },
+    {
+      "id": "sj09gcj6",
+      "file": "screenshot-www.google.com-2020.04.01-13_36_46.png",
+      "title": "Ticker search with chart and company panel",
+      "description": "Web results led by a market summary chart with range tabs, beside a knowledge panel with logo and profiles.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "d556f48bc2551b71"
+    }
+  ]
+}

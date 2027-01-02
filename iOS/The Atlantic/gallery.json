@@ -1,0 +1,416 @@
+{
+  "name": "The Atlantic",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Text-led",
+    "Serif Typography",
+    "Editorial",
+    "High Contrast"
+  ],
+  "tags": [
+    "Minimalist List"
+  ],
+  "screenshots": [
+    {
+      "id": "32jzx0sy",
+      "file": "IMG_0873.PNG",
+      "title": "News app welcome with Get Started button",
+      "description": "Dark welcome screen with app icon, large serif greeting, short intro paragraph and a full-width Get Started button near the bottom.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "59fbe7adb1b8452f"
+    },
+    {
+      "id": "gmc64060",
+      "file": "IMG_0874.PNG",
+      "title": "Daily briefing home with handwritten greeting",
+      "description": "Today tab in dark mode with a script evening greeting, summary line and an Editor's Picks module with a collage illustration.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar",
+        "Tab"
+      ],
+      "hash": "69adb45986d09d9a"
+    },
+    {
+      "id": "a5qk6h8v",
+      "file": "IMG_0875.PNG",
+      "title": "Editor's pick story card with read time",
+      "description": "Dark Today feed showing a serif headline and dek, reading time, share and unfilled bookmark icons, above the next story image.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Tab"
+      ],
+      "hash": "5794702493f55e08"
+    },
+    {
+      "id": "1qhh01zc",
+      "file": "IMG_0876.PNG",
+      "title": "Bookmark saved prompt with Go to Saved, dark",
+      "description": "Story card with a filled red bookmark and a bottom banner explaining the Saved tab, with Dismiss and Go to Saved buttons.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5ac99382062adfc9"
+    },
+    {
+      "id": "dk23r6cc",
+      "file": "IMG_0877.PNG",
+      "title": "Bookmark saved prompt with Go to Saved, light",
+      "description": "Light story card with the bookmark filled red and a banner pointing to the Saved tab, offering Dismiss and Go to Saved.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "5200290de11879f6"
+    },
+    {
+      "id": "ksy08pwp",
+      "file": "IMG_0878.PNG",
+      "title": "Saved articles list with one story, light",
+      "description": "Saved tab with an Edit link and one article row with thumbnail, headline, author, read time, share and filled bookmark.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Button"
+      ],
+      "hash": "ee1016b9ec124a32"
+    },
+    {
+      "id": "sxkjph0e",
+      "file": "IMG_0879.PNG",
+      "title": "What to Watch film review module, light",
+      "description": "Today feed section with a section header, large film still, photo credit and serif review blurb on a pale tinted background.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "7b02ea8e7b7e8e56"
+    },
+    {
+      "id": "r4c6wy5p",
+      "file": "IMG_0880.PNG",
+      "title": "Subscription paywall with two plans, light",
+      "description": "Modal with Cancel, serif subscribe headline, monthly and yearly plan boxes with the yearly one checked, trial button and sign-in links.",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "5de8f994b9af4c78"
+    },
+    {
+      "id": "xqvy4z8d",
+      "file": "IMG_0881.PNG",
+      "title": "Subscription paywall with two plans, dark",
+      "description": "Dark modal offering monthly or yearly plans, yearly preselected with a savings label, above Start Free Trial, sign in and restore links.",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "cc923ccb2c9809c7"
+    },
+    {
+      "id": "9mg95345",
+      "file": "IMG_0882.PNG",
+      "title": "What to Watch film review module, dark",
+      "description": "Dark Today feed with a crosswords button above a section header, large film still and serif review text.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "ecd10bf2248ae80c"
+    },
+    {
+      "id": "c5t9c8fc",
+      "file": "IMG_0883.PNG",
+      "title": "Latest articles list with read times, dark",
+      "description": "Latest tab listing stories with square thumbnails, serif headlines, bylines, red read times and share and bookmark icons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "c382f8ca66ba3949"
+    },
+    {
+      "id": "z2262ktz",
+      "file": "IMG_0884.PNG",
+      "title": "Latest articles list with read times, light",
+      "description": "White Latest tab of article rows with thumbnail, headline, byline, reading time and per-row share and save actions.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "ef50d9bba16ad2fc"
+    },
+    {
+      "id": "19xmwtmr",
+      "file": "IMG_0885.PNG",
+      "title": "Sections topic list with chevrons, light",
+      "description": "Sections tab as a plain list of topics such as Popular, Magazine, Politics and Science, each with a chevron.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "caa7da3dc34ed091"
+    },
+    {
+      "id": "jtcme0b9",
+      "file": "IMG_0886.PNG",
+      "title": "Sections topic list with chevrons, dark",
+      "description": "Dark Sections tab listing editorial topics in full-width rows with chevrons, above the bottom tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "f532cb8875729dd7"
+    },
+    {
+      "id": "xj8yshgs",
+      "file": "IMG_0887.PNG",
+      "title": "Magazine issue cover grid, dark",
+      "description": "Back-issue archive as a two-column grid of magazine covers labeled by month, with a Filter link and back to Sections.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5032230b41a861eb"
+    },
+    {
+      "id": "7xbvtmcd",
+      "file": "IMG_0888.PNG",
+      "title": "Magazine issue cover grid, light",
+      "description": "White two-column grid of past magazine covers with month labels and a Filter link beside the Magazine heading.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "8fa9d4e4a52a5a3e"
+    },
+    {
+      "id": "fs4j6jtc",
+      "file": "IMG_0889.PNG",
+      "title": "Magazine filter by download and year, light",
+      "description": "Filter list with checkmarked All Issues and All Years options, a Downloaded row and individual year rows.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "41f2f0d284091788"
+    },
+    {
+      "id": "cswvjgrf",
+      "file": "IMG_0890.PNG",
+      "title": "Magazine filter by download and year, dark",
+      "description": "Dark filter screen with issue availability and year options, checkmarks marking the current selections.",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Text Field",
+        "Segmented Control",
+        "Button",
+        "Divider"
+      ],
+      "hash": "cb2cd3e7e506f473"
+    },
+    {
+      "id": "r8hkxx99",
+      "file": "IMG_0891.PNG",
+      "title": "Magazine issue page with cover story, dark",
+      "description": "Issue detail with large date heading, cloud download icon, full-width cover illustration and the cover story headline and excerpt.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "90dcf1ad08847e81"
+    },
+    {
+      "id": "fpdcs3t6",
+      "file": "IMG_0892.PNG",
+      "title": "Magazine issue page with cover story, light",
+      "description": "White issue view with month heading, download icon, collage cover art and an On the Cover story teaser.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "030f7e1de2de768f"
+    },
+    {
+      "id": "2qx820s9",
+      "file": "IMG_0893.PNG",
+      "title": "Subscribe alert when downloading an issue",
+      "description": "Alert with a single OK button over a dimmed magazine issue page, saying a subscription is needed to download and read issues.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7ba0ce38b09bba64"
+    },
+    {
+      "id": "qbeqf0wz",
+      "file": "IMG_0894.PNG",
+      "title": "Saved articles list with one story, dark",
+      "description": "Dark Saved tab with Edit link and a single bookmarked article row showing thumbnail, headline, byline and read time.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Divider",
+        "Button"
+      ],
+      "hash": "a3c21e3737df2b66"
+    },
+    {
+      "id": "qbpsfhqa",
+      "file": "IMG_0895.PNG",
+      "title": "Settings with subscribe banner, dark",
+      "description": "Top of Settings with a subscription pitch and Subscribe button, rows for sign in, restore and print linking, then accessibility text style.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d68053b6e267f13f"
+    },
+    {
+      "id": "4bys3v0m",
+      "file": "IMG_0896.PNG",
+      "title": "Settings notifications, downloads and help, dark",
+      "description": "Scrolled dark settings with a notification toggle, download storage sizes, auto download toggle and help and privacy rows.",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "05a4f49a6ee49a20"
+    },
+    {
+      "id": "qjcmar5j",
+      "file": "IMG_0897.PNG",
+      "title": "Settings with subscribe banner, light",
+      "description": "White Settings screen led by a subscribe message and dark button, above account rows and a Text Style accessibility row.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8da32531e477b537"
+    },
+    {
+      "id": "g2ev15h3",
+      "file": "IMG_0898.PNG",
+      "title": "Settings notifications, downloads and help, light",
+      "description": "Scrolled settings list with story notification switch, storage used by downloads, auto download switch and support links.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Switch"
+      ],
+      "hash": "1f8505983c3ee873"
+    },
+    {
+      "id": "8s4gr94h",
+      "file": "IMG_0899.PNG",
+      "title": "Text style and size settings, light",
+      "description": "Text Styles screen with a dyslexic-friendly font toggle, system size toggle, a disabled size slider and a serif preview paragraph.",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "02e8e65cf2dcef5e"
+    },
+    {
+      "id": "hr1w6ve9",
+      "file": "IMG_0900.PNG",
+      "title": "Text style and size settings, dark",
+      "description": "Dark Text Styles screen with font and system size switches, a stepped size slider and a live sample paragraph.",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Slider"
+      ],
+      "hash": "2e48404cfb197b13"
+    }
+  ]
+}

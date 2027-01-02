@@ -1,0 +1,248 @@
+{
+  "name": "Sprout Social",
+  "category": "Marketing & CRM",
+  "styles": [],
+  "tags": [
+    "Social Media",
+    "Dashboard",
+    "Analytics",
+    "Calendar",
+    "Publishing",
+    "Reports"
+  ],
+  "screenshots": [
+    {
+      "id": "a2sjfz49",
+      "file": "5c0973597fe1667919312f2a_SproutSocial - Step 1-p-1080.png",
+      "title": "Create account step with customer quotes",
+      "description": "Four-step signup card with name, email and password fields, trial end date and consent checkboxes, testimonials at right.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Date Picker",
+        "Accordion",
+        "Link"
+      ],
+      "hash": "bf15dfd3fc8eb265"
+    },
+    {
+      "id": "8fwch00n",
+      "file": "5c09735f19c6a55104bc22a1_SproutSocial - Step 2-p-1080.png",
+      "title": "Attach social profile onboarding modal",
+      "description": "Step two dialog over a blurred dashboard with a single blue button to connect a social account.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "794f316b0c6ad329"
+    },
+    {
+      "id": "xhe2f20e",
+      "file": "5c0973636e75a03bbd4644ab_SproutSocial - Step 3-p-1080.png",
+      "title": "Organization details onboarding form",
+      "description": "Step three modal asking organization name, size, agency status, country, time zone and language, with a Next button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "3b1fd305d7c78d78"
+    },
+    {
+      "id": "3nptq30r",
+      "file": "5c0973673ae945077fda6cad_SproutSocial - Step 4-p-1080.png",
+      "title": "Primary interest selection cards",
+      "description": "Final onboarding modal with three icon cards for engaging, publishing and reporting, and a Get Started button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Card"
+      ],
+      "hash": "a924d3e9a55df169"
+    },
+    {
+      "id": "er1grx7w",
+      "file": "PI_Analytics_Instagram_Business_Profiles_Report@2x.png",
+      "title": "Profile performance report with growth chart",
+      "description": "Analytics report with report navigation, date range and export, three headline metrics and a follower gain and loss area chart.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f814105ea32b4637"
+    },
+    {
+      "id": "5q8fep2p",
+      "file": "PI_Engagement_Contact_Instagram_History@2x.png",
+      "title": "Customer interaction history timeline",
+      "description": "Contact view listing a person's posts and comments with action icons, beside a profile card with lists and contact info.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "544564b9eb6a12f7"
+    },
+    {
+      "id": "0ch6rawj",
+      "file": "PI_Engagement_Smart_Inbox_Brand_Keywords_Instagram_Filter-1.png",
+      "title": "Social inbox of tagged posts with photos",
+      "description": "All messages stream with source, type and tag filters, date and export controls, and post cards with images and reply actions.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "68509f4e622ba805"
+    },
+    {
+      "id": "269ayevg",
+      "file": "PI_Listening_Competitive_Analysis_Performance_2000w.png",
+      "title": "Competitor listening dashboard with share of voice",
+      "description": "Topic performance page with a donut of total volume, metric tiles with comparison bars and a right filter column.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Carousel",
+        "Divider",
+        "Grid List",
+        "Progress Indicator"
+      ],
+      "hash": "e7622b7d584f8b0e"
+    },
+    {
+      "id": "7jv5vbyx",
+      "file": "PI_Publishing_Calendar_Week_Compose_Instagram@2x.png",
+      "title": "New post composer drawer over calendar",
+      "description": "Right-side compose panel with account, caption, attached image, draft toggle and send timing, over a weekly content calendar.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "4881833c7ffa6547"
+    },
+    {
+      "id": "ech29kb0",
+      "file": "PI_Publishing_Calendar_Week_View@2x-1.png",
+      "title": "Weekly publishing calendar with post cards",
+      "description": "Seven-column week view with a post volume dot chart, scheduled post cards with thumbnails and an Add Note button hovered.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Tile",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "91341fa2c806f5a1"
+    },
+    {
+      "id": "ty9m9cp0",
+      "file": "PI_all_features_collage@2x.png",
+      "title": "Review management feed with floating callouts",
+      "description": "Marketing composite of a reviews inbox with star ratings, overlaid with an enlarged mention card and a product link card.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "513bcb818faaf76d"
+    },
+    {
+      "id": "6de4vvcj",
+      "file": "Sprout_Social_vs_Hootsuite_-_1_-_SS_Dashboard.width-800.png",
+      "title": "Dashboard with tasks, publishing and engagement chart",
+      "description": "Home with to-do and today's publishing tiles, a daily engagement area chart, account contact card and a trial-ending header.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "8a65dcdc118ede69"
+    },
+    {
+      "id": "q48mebm5",
+      "file": "sprout-social-PI_Analytics_Instagram_Business_Profiles_Report@2x-1024x623.png",
+      "title": "Audience growth report without compose icons",
+      "description": "Profile report with headline impressions, engagements and clicks, a two-sided follower area chart and an audience metrics table.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ff7dd8d5d2e1aa30"
+    },
+    {
+      "id": "sjtvb4q4",
+      "file": "sprout-social-PI_Engagement_Smart_Inbox_Collision_Detection@2x-1024x623.png",
+      "title": "Smart inbox with team activity tags",
+      "description": "Message stream showing who is typing or completed an item, with a right filter rail of profiles, message types and a progress sparkline.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Badge"
+      ],
+      "hash": "2517af0f56e975d3"
+    },
+    {
+      "id": "y67pj4my",
+      "file": "sprout-social-PI_Listening_Demo_Age_Gender_Device@2x-1024x623.png",
+      "title": "Audience demographics with age bars and donuts",
+      "description": "Listening topic demographics tab with age bar chart, gender donut and device breakdown donuts.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "f4e0cab80208357d"
+    }
+  ]
+}

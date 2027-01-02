@@ -1,0 +1,113 @@
+{
+  "name": "Demio",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Minimalist",
+    "Colorful",
+    "Modern"
+  ],
+  "tags": [
+    "Marketing Landing Page",
+    "SaaS Branding"
+  ],
+  "screenshots": [
+    {
+      "id": "h5pwqtc2",
+      "file": "5c0972b4179c1ce2120fdc4b_Demio - Step 1-p-1080.png",
+      "title": "Free trial signup with testimonial panel",
+      "description": "Gradient landing page with a card holding name, email and password fields beside a customer quote and review rating, customer logos below and a social proof toast.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "da5d7d380f029db4"
+    },
+    {
+      "id": "a513y62n",
+      "file": "5c0972bbe4eab15badaa2440_Demio - Step 3-p-1080.png",
+      "title": "Onboarding industry question with open dropdown",
+      "description": "Account-ready survey modal over a dimmed events page, with the industry select expanded to a list of options.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c474e3a4ced6aa9b"
+    },
+    {
+      "id": "8nzbxx0t",
+      "file": "5c0972be973d4d2023abbad8_Demio - Step 2-p-1080.png",
+      "title": "Onboarding company revenue question",
+      "description": "First of five survey steps in a modal over a dimmed dashboard, offering annual revenue ranges as a two-by-two grid of outlined buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "aaadd2edb83eec33"
+    },
+    {
+      "id": "gzt391hq",
+      "file": "5c0972c1a482feedfdb18097_Demio - Step 4-p-1080.png",
+      "title": "Onboarding webinar frequency question",
+      "description": "Third survey step in a modal, with six outlined tiles for how often webinars will run, from just once to quarterly.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "eee00077ce34fe98"
+    },
+    {
+      "id": "nnfvfpk9",
+      "file": "5c0972c72862dd042845c2f8_Demio - Step 6-p-1080.png",
+      "title": "Referral source question with selected tile",
+      "description": "Fourth survey step asking how the user heard about the product, with one tile filled as selected and an Other text field with Submit.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "181141ed739c4f52"
+    },
+    {
+      "id": "re22ggzc",
+      "file": "5c0972cc19c6a52c87bc2256_Demio - Step 7-p-1080.png",
+      "title": "Multi-select webinar goals question",
+      "description": "Final survey step in a modal, asking for all applicable webinar goals through six outlined tiles such as lead generation and reducing churn.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "a2f1d704bd15d0fa"
+    },
+    {
+      "id": "51n2j1b2",
+      "file": "5c0972d02862dd6f4e45c2fc_Demio - Step 8.png",
+      "title": "Webinar events list during free trial",
+      "description": "My Events page with a trial-days banner, tabs for upcoming, past and automated sessions, and one live webinar card with registrations and Try It Out button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "92cdb7cec241f648"
+    }
+  ]
+}

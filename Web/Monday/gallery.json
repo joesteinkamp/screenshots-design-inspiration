@@ -1,0 +1,700 @@
+{
+  "name": "Monday",
+  "category": "Work & Project Management",
+  "styles": [
+    "Modern",
+    "Information-dense"
+  ],
+  "tags": [
+    "Dashboard",
+    "Collaboration",
+    "SaaS",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "8nnf3a9n",
+      "file": "Screen Shot 2021-03-11 at 12.28.27 PM.png",
+      "title": "Account setup modal, terms unchecked",
+      "description": "Profile details dialog with name filled, empty account name and unchecked terms, illustrated side panel, over a dimmed board.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "d088e2b8fecd7b48"
+    },
+    {
+      "id": "w5r56c16",
+      "file": "Screen Shot 2021-03-11 at 12.28.38 PM.png",
+      "title": "Account setup modal completed",
+      "description": "Same dialog with account name entered and the terms checkbox ticked before Continue.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Avatar",
+        "Illustration"
+      ],
+      "hash": "24c9e56c0d482a91"
+    },
+    {
+      "id": "jw8psf4f",
+      "file": "Screen Shot 2021-03-11 at 12.28.41 PM.png",
+      "title": "Fill-in-the-blank onboarding purpose dropdown",
+      "description": "Sentence-style question with a menu choosing work, personal or school, over a dimmed board.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "21f45bd0cba8eb89"
+    },
+    {
+      "id": "m4kp9rf0",
+      "file": "Screen Shot 2021-03-11 at 12.28.50 PM.png",
+      "title": "Sentence onboarding role dropdown",
+      "description": "Purpose filled as work and the role list open with owner, leader, member and freelancer options.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "953251cfb71db83a"
+    },
+    {
+      "id": "7rs9qgyw",
+      "file": "Screen Shot 2021-03-11 at 12.28.56 PM.png",
+      "title": "Sentence onboarding team multi-select",
+      "description": "Searchable checkbox dropdown for choosing teams, nothing ticked yet, with Done.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Search Bar",
+        "Checkbox"
+      ],
+      "hash": "bceb4f5d1d503c4e"
+    },
+    {
+      "id": "q7c93ghd",
+      "file": "Screen Shot 2021-03-11 at 12.29.13 PM.png",
+      "title": "Team selected in onboarding checklist",
+      "description": "Software Development ticked in the dropdown and written into the sentence.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "725ae6e3ab0734c0"
+    },
+    {
+      "id": "e3jf6yg5",
+      "file": "Screen Shot 2021-03-11 at 12.29.25 PM.png",
+      "title": "Completed role and team size sentence",
+      "description": "Filled sentence with purpose, role, team and member count underlined, and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "d160f823f058948c"
+    },
+    {
+      "id": "1bkhepwj",
+      "file": "Screen Shot 2021-03-11 at 12.29.30 PM.png",
+      "title": "Company size dropdown in onboarding",
+      "description": "Second sentence question with a list of headcount ranges open.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "eee21b1da2313c3b"
+    },
+    {
+      "id": "y1k365g6",
+      "file": "Screen Shot 2021-03-11 at 12.29.33 PM.png",
+      "title": "Industry dropdown in onboarding sentence",
+      "description": "Company size filled and an industry list open below the blank.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fcfff41e3ffda5e3"
+    },
+    {
+      "id": "9fkdahdb",
+      "file": "Screen Shot 2021-03-11 at 12.29.36 PM.png",
+      "title": "Choose what to manage checklist",
+      "description": "Searchable multi-select of work types such as bug tracking and design tasks, none ticked.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "51cde805f2a7f679"
+    },
+    {
+      "id": "t9d4qbem",
+      "file": "Screen Shot 2021-03-11 at 12.29.55 PM.png",
+      "title": "One management goal ticked",
+      "description": "Design Tasks checked in the dropdown and shown inline in the onboarding sentence.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "b8abb95367a67503"
+    },
+    {
+      "id": "an8t672c",
+      "file": "Screen Shot 2021-03-11 at 12.30.01 PM.png",
+      "title": "Several management goals ticked",
+      "description": "Three items checked, so the sentence now reads multiple things.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "7eeda6a1dda66adb"
+    },
+    {
+      "id": "t32tja99",
+      "file": "Screen Shot 2021-03-11 at 12.30.06 PM.png",
+      "title": "Completed company details sentence",
+      "description": "Finished sentence with size, industry and multiple things, dropdown closed, ready to continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "d040c0b1de7ddebe"
+    },
+    {
+      "id": "25y1csmc",
+      "file": "Screen Shot 2021-03-11 at 12.30.44 PM.png",
+      "title": "Invite teammates onboarding step",
+      "description": "Dialog with email field, role selector, add another, skip link and invite button beside an illustration.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Toast",
+        "Avatar",
+        "Illustration"
+      ],
+      "hash": "6e8eef096a0fe0a4"
+    },
+    {
+      "id": "yq7fed43",
+      "file": "Screen Shot 2021-03-11 at 12.30.50 PM.png",
+      "title": "Template center recommended first template",
+      "description": "Large modal with category sidebar, choose your first template banner and thumbnail cards with integration icons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "e563981f9ce0b953"
+    },
+    {
+      "id": "zcwbgepr",
+      "file": "Screen Shot 2021-03-11 at 12.31.37 PM.png",
+      "title": "Template center design category grid",
+      "description": "Design category selected, showing six template cards in three columns.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Segmented Control",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "432ef27bcda43b18"
+    },
+    {
+      "id": "n0mcnyfb",
+      "file": "Screen Shot 2021-03-11 at 12.31.44 PM.png",
+      "title": "Template detail with preview and integrations",
+      "description": "Template page with description, app icons, board preview with thumbnails and Use Template button.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "694cfe6bbd3c74a3"
+    },
+    {
+      "id": "ja938anp",
+      "file": "Screen Shot 2021-03-11 at 12.31.49 PM.png",
+      "title": "Setting up automations loading screen",
+      "description": "Nearly blank modal with three coloured blocks animating and a short status line.",
+      "tags": [
+        "Loading",
+        "Progress Indicator",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "396463143865a957"
+    },
+    {
+      "id": "zh5t8rt5",
+      "file": "Screen Shot 2021-03-11 at 12.32.03 PM.png",
+      "title": "Coachmark to name the board",
+      "description": "Board dimmed with its title spotlit and a blue tooltip explaining what a board can be, with Next.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "68f5dba342ccc2f0"
+    },
+    {
+      "id": "c4yy99x6",
+      "file": "Screen Shot 2021-03-11 at 12.32.07 PM.png",
+      "title": "Coachmark to name groups",
+      "description": "Second tour step highlighting the first group heading, with Back and Next in the blue tooltip.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Toast"
+      ],
+      "hash": "9fecbdcb752cd49d"
+    },
+    {
+      "id": "zvp089eb",
+      "file": "Screen Shot 2021-03-11 at 12.32.11 PM.png",
+      "title": "Coachmark to add first item",
+      "description": "Final tour step spotlighting the add row under a group, with Back and Done.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "4e7596cd10f4c159"
+    },
+    {
+      "id": "qzqsnm57",
+      "file": "Screen Shot 2021-03-11 at 12.32.14 PM.png",
+      "title": "Learning center video popover on board",
+      "description": "Help popup with video thumbnail and Learn more at lower left, plus a start conversation tooltip on a task.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "7fea360c396bcd9b"
+    },
+    {
+      "id": "thq22xqd",
+      "file": "Screen Shot 2021-03-11 at 12.32.40 PM.png",
+      "title": "Item deleted toast with undo",
+      "description": "Grouped task table with a green success banner and countdown Undo button, priority column header hovered.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Divider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "39c4fa734360687f"
+    },
+    {
+      "id": "3wqfmp6g",
+      "file": "Screen Shot 2021-03-11 at 12.32.43 PM.png",
+      "title": "Task table with item name tooltip",
+      "description": "Status and priority board with a dark tooltip over the hovered first row inviting a click to read about the template.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "6052528cf92e3521"
+    },
+    {
+      "id": "cacnc9ew",
+      "file": "Screen Shot 2021-03-11 at 12.32.50 PM.png",
+      "title": "Item updates side panel beside board",
+      "description": "Slide-in panel with update box and a welcome post with preview, like and reply, next to the undimmed task table.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Card"
+      ],
+      "hash": "59185737de0a4fd4"
+    },
+    {
+      "id": "yn9hw20n",
+      "file": "Screen Shot 2021-03-11 at 12.32.56 PM.png",
+      "title": "Item updates drawer with dimmed board",
+      "description": "Same updates panel open on the right with the board behind greyed out.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3c31f39ad089ea64"
+    },
+    {
+      "id": "jkqzdxw5",
+      "file": "Screen Shot 2021-03-11 at 12.33.07 PM.png",
+      "title": "Item activity log tab",
+      "description": "Side panel on Activity Log with filter and person controls and a single board creation entry.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "546eaa733e3f7ca2"
+    },
+    {
+      "id": "6devrerr",
+      "file": "Screen Shot 2021-03-11 at 12.33.11 PM.png",
+      "title": "Item actions overflow menu",
+      "description": "Three-dot menu in the item panel with subscribers, email, export, copy link, archive and delete.",
+      "tags": [
+        "Kanban Board",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "53203027e5ca6063"
+    },
+    {
+      "id": "f62s7gdr",
+      "file": "Screen Shot 2021-03-11 at 12.33.20 PM.png",
+      "title": "Bulk action bar with multi-select tip",
+      "description": "One row checked, a bottom toolbar of duplicate, export, archive and delete, and a blue tip about updating many items.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Toast",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "44a396de09ba19d3"
+    },
+    {
+      "id": "6df3mz8a",
+      "file": "Screen Shot 2021-03-11 at 12.33.31 PM.png",
+      "title": "Three rows selected with action bar",
+      "description": "Task table with three checked items and the floating bulk actions toolbar.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Button",
+        "Divider",
+        "Text Field"
+      ],
+      "hash": "eb33a114587e944d"
+    },
+    {
+      "id": "yhm91z4y",
+      "file": "Screen Shot 2021-03-11 at 12.33.34 PM.png",
+      "title": "Four rows selected across groups",
+      "description": "Checked items in two groups, counter showing four in the bulk bar, and a hovered priority cell.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Button",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "d19e21ca38575330"
+    },
+    {
+      "id": "jnc06p53",
+      "file": "Screen Shot 2021-03-11 at 12.34.02 PM.png",
+      "title": "More views dropdown on board",
+      "description": "View menu with search and timeline, kanban, workload and progress options while rows remain selected.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Status Dot",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5f43a19481a5bca9"
+    },
+    {
+      "id": "mcs98m84",
+      "file": "Screen Shot 2021-03-11 at 12.34.09 PM.png",
+      "title": "Active board automations list",
+      "description": "Modal tab listing three sentence-style rules with on toggles and an add new automation button.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Toast"
+      ],
+      "hash": "61b4ad3fed5b6785"
+    },
+    {
+      "id": "5m7qp3by",
+      "file": "Screen Shot 2021-03-11 at 12.34.16 PM.png",
+      "title": "Automation center with custom builder card",
+      "description": "Category sidebar, search, a featured custom automation panel and basic recipe cards with Add to board.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Card",
+        "Segmented Control"
+      ],
+      "hash": "cf5430356c5f4bbb"
+    },
+    {
+      "id": "g8g49v2c",
+      "file": "Screen Shot 2021-03-11 at 12.34.35 PM.png",
+      "title": "Notification automation recipes grid",
+      "description": "Notifications category selected, showing three columns of sentence recipes.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "551b9d2b45351256"
+    },
+    {
+      "id": "1kmc7hgm",
+      "file": "Screen Shot 2021-03-11 at 12.34.48 PM.png",
+      "title": "Automation actions usage meter",
+      "description": "Account usage tab with zero actions used progress bar, plan allowance, date range and upgrade button.",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "63f2bbd6a6ebc78d"
+    },
+    {
+      "id": "5v5ar3ep",
+      "file": "Screen Shot 2021-03-11 at 12.35.01 PM.png",
+      "title": "Notifications popover over task board",
+      "description": "Dropdown with All, Unread, mentioned and assigned tabs, a chat integration banner and one welcome message.",
+      "tags": [
+        "Home",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider",
+        "Table",
+        "Toast"
+      ],
+      "hash": "6dfae2169e395f8f"
+    },
+    {
+      "id": "qxganqbe",
+      "file": "Screen Shot 2021-03-11 at 12.35.09 PM.png",
+      "title": "Inbox with welcome update and profile checklist",
+      "description": "Update feed with long welcome post, a complete your profile checklist, view options and board filter.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "462fecd33fc1f5ef"
+    },
+    {
+      "id": "dg2a6293",
+      "file": "Screen Shot 2021-03-11 at 12.35.25 PM.png",
+      "title": "My week view with no assignments",
+      "description": "Weekly agenda with empty greeting, collapsed time buckets and a settings panel for date type and hidden boards.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "fd4b9e1ffa1f1b0a"
+    },
+    {
+      "id": "k92ramem",
+      "file": "Screen Shot 2021-03-11 at 12.35.33 PM.png",
+      "title": "Dark search everything start page",
+      "description": "Large search field, filter tabs and columns for tags, related items, saved and recent searches and shortcut tip.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "bd04d36ae1a3621f"
+    },
+    {
+      "id": "v3e6gb6v",
+      "file": "Screen Shot 2021-03-11 at 12.35.39 PM.png",
+      "title": "Quick search palette over search page",
+      "description": "Overlay with input and recent board and workspace, dimming the dark search page.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "861256fc6b347e23"
+    },
+    {
+      "id": "ph58rct6",
+      "file": "Screen Shot 2021-03-11 at 12.35.55 PM.png",
+      "title": "Cross-board search results with highlights",
+      "description": "Typing a query shows matching rows grouped by week in a table card with matched descriptions highlighted.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "99862e66216b71e9"
+    },
+    {
+      "id": "shzra068",
+      "file": "Screen Shot 2021-03-11 at 12.36.08 PM.png",
+      "title": "Search date range slider, no results",
+      "description": "Timeline filter with month scale and draggable range above a no results message.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Slider",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "70a80e6fae02dc62"
+    },
+    {
+      "id": "nr6g8qxm",
+      "file": "Screen Shot 2021-03-11 at 12.36.41 PM.png",
+      "title": "Workspace overflow menu open",
+      "description": "Dropdown from the sidebar to add, browse, pin, sort or collapse workspaces, over the task board.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "46b25573100a9941"
+    },
+    {
+      "id": "6jst4gke",
+      "file": "Screen Shot 2021-03-11 at 12.36.48 PM.png",
+      "title": "Quick search palette over board",
+      "description": "Keyboard shortcut search overlay listing recent board and workspace above the dimmed table.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7c8cbf560810dcae"
+    }
+  ]
+}

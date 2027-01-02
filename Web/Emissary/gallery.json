@@ -1,0 +1,60 @@
+{
+  "name": "Emissary",
+  "category": "Expert Networks",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Business Onboarding",
+    "Forms",
+    "Dashboard",
+    "Branding"
+  ],
+  "screenshots": [
+    {
+      "id": "n4csvzh5",
+      "file": "Screen Shot 2021-12-16 at 4.07.30 PM.png",
+      "title": "Webcast registration form for advisor onboarding",
+      "description": "Large company logo above first name, last name and email fields, a Register button and already-registered link.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "429a0f731e009d37"
+    },
+    {
+      "id": "0v0k0kbd",
+      "file": "Screen Shot 2021-12-16 at 4.09.34 PM.png",
+      "title": "Webinar console with video and resources",
+      "description": "Tiled webcast layout with presenter video, slide, agenda, host card, resource links, terms acceptance and question box.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "ca6ea00cb98e3b63"
+    },
+    {
+      "id": "zmka3ahv",
+      "file": "Screen Shot 2021-12-16 at 4.10.15 PM.png",
+      "title": "Onboarding thank-you page with related reading",
+      "description": "Navy hero with photo explaining next steps, followed by three article cards with Read More links.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5e5338dcab355223"
+    }
+  ]
+}

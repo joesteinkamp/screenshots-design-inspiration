@@ -1,0 +1,509 @@
+{
+  "name": "Craft",
+  "category": "Notes & Documents",
+  "styles": [
+    "Minimalist",
+    "Clean",
+    "Apple Native"
+  ],
+  "tags": [
+    "Document Editor",
+    "Block-based Interface",
+    "Multi-column Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "m9z0schx",
+      "file": "Screen Shot 2021-04-18 at 8.53.05 AM.png",
+      "title": "All documents grid with use case cards",
+      "description": "Notes app home with two document thumbnails and a dismissible row of audience cards, sidebar on the left.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "94511ce2ffdd4224"
+    },
+    {
+      "id": "7awmzy55",
+      "file": "Screen Shot 2021-04-18 at 8.53.10 AM.png",
+      "title": "Getting started document with linked cards",
+      "description": "Rich document with intro text and rows of colour-tinted subpage cards for adding, styling and organising content.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Card",
+        "Icon"
+      ],
+      "hash": "91629513c7bab81b"
+    },
+    {
+      "id": "j55ckfw0",
+      "file": "Screen Shot 2021-04-18 at 8.53.16 AM.png",
+      "title": "Text shortcuts help document with sidebar",
+      "description": "Document page listing typing shortcuts with highlighted terms, breadcrumb, sidebar and a faint right tool rail.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "cbe95785b006329c"
+    },
+    {
+      "id": "23zg46sb",
+      "file": "Screen Shot 2021-04-18 at 8.53.19 AM.png",
+      "title": "Document view with sidebar collapsed",
+      "description": "Same shortcuts page with the left sidebar hidden, leaving centred text and the right icon rail.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "e7f5bc7314cbe704"
+    },
+    {
+      "id": "hkk0vpfb",
+      "file": "Screen Shot 2021-04-18 at 8.53.25 AM.png",
+      "title": "Insert panel docked with sidebar hidden",
+      "description": "Document beside a right inspector offering drag to insert, snippet types, line styles and file upload.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e8074ccec324689c"
+    },
+    {
+      "id": "tvb45zej",
+      "file": "Screen Shot 2021-04-18 at 8.53.29 AM.png",
+      "title": "Insert panel with sidebar and document",
+      "description": "Three-column layout with navigation, document text and the docked insert inspector.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Tab"
+      ],
+      "hash": "305f43132c6b0041"
+    },
+    {
+      "id": "585ccev0",
+      "file": "Screen Shot 2021-04-18 at 8.53.36 AM.png",
+      "title": "Insert tool tooltip on icon rail",
+      "description": "Document with a hover tooltip labelling the plus button at the top of the floating tool rail.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "15878f50e246b572"
+    },
+    {
+      "id": "f960ve9r",
+      "file": "Screen Shot 2021-04-18 at 8.53.39 AM.png",
+      "title": "Style tool tooltip on icon rail",
+      "description": "Hover state on the text style button in the right rail showing a Style tooltip.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "5d8ec91b710b67da"
+    },
+    {
+      "id": "h049kptw",
+      "file": "Screen Shot 2021-04-18 at 8.53.41 AM.png",
+      "title": "Page style tooltip on icon rail",
+      "description": "Hover state on the third rail icon with a Page Style tooltip beside a text document.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar"
+      ],
+      "hash": "2402999b637005a2"
+    },
+    {
+      "id": "qqskacmk",
+      "file": "Screen Shot 2021-04-18 at 8.53.43 AM.png",
+      "title": "Page info tooltip on icon rail",
+      "description": "Hover state on the information icon with a Page Info tooltip.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Table",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "71da73d6a9743973"
+    },
+    {
+      "id": "nyhn0fte",
+      "file": "Screen Shot 2021-04-18 at 8.53.45 AM.png",
+      "title": "Actions tooltip on icon rail",
+      "description": "Hover state on the command key icon labelled Actions.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "83f172ac528eb501"
+    },
+    {
+      "id": "fbx7wnd0",
+      "file": "Screen Shot 2021-04-18 at 8.53.48 AM.png",
+      "title": "Share and publish tooltip on icon rail",
+      "description": "Hover state on the export icon at the bottom of the rail labelled Share & Publish.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "54a2ece482434b6d"
+    },
+    {
+      "id": "tzpj7afs",
+      "file": "Screen Shot 2021-04-18 at 9.00.48 AM.png",
+      "title": "Focused paragraph block with open arrow",
+      "description": "One paragraph tinted light blue as the active block, with an arrow button at its right and faded tool rail.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Icon"
+      ],
+      "hash": "37349262c6e0d614"
+    },
+    {
+      "id": "qnnqnxah",
+      "file": "Screen Shot 2021-04-18 at 9.00.51 AM.png",
+      "title": "Add content tooltip on a block",
+      "description": "Selected paragraph with drag handle and hovered arrow button labelled Add Content.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "003fc0decdf9e742"
+    },
+    {
+      "id": "fy6vjtz9",
+      "file": "Screen Shot 2021-04-18 at 9.01.09 AM.png",
+      "title": "Typing inside a nested block page",
+      "description": "Paragraph opened as its own page with the block text as heading and a new line being typed beneath.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "a6a8814921ad0125"
+    },
+    {
+      "id": "qf002x8c",
+      "file": "Screen Shot 2021-04-18 at 9.01.20 AM.png",
+      "title": "Nested content preview under a block",
+      "description": "Main document where a paragraph now shows a small grey preview line of its child content.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Table",
+        "Tab"
+      ],
+      "hash": "271c556988ecc440"
+    },
+    {
+      "id": "svakb6wk",
+      "file": "Screen Shot 2021-04-18 at 9.01.44 AM.png",
+      "title": "Second-level nested page with breadcrumbs",
+      "description": "Deeply nested page with a long breadcrumb trail, a heading and one line of text.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7eb50245e8972766"
+    },
+    {
+      "id": "fg54pvb7",
+      "file": "Screen Shot 2021-04-18 at 9.01.58 AM.png",
+      "title": "Nested page linked as a small card",
+      "description": "Parent block page listing its child as a thumbnail link with title and preview text.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "4263472917c1158d"
+    },
+    {
+      "id": "yxmd512e",
+      "file": "Screen Shot 2021-04-18 at 9.02.08 AM.png",
+      "title": "Floating format toolbar on selected text",
+      "description": "Selected paragraph with a popup toolbar for highlight, bold, italic, code, link and mention.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Icon",
+        "Table"
+      ],
+      "hash": "5b8134de3e3b3a19"
+    },
+    {
+      "id": "rrscy2kg",
+      "file": "Screen Shot 2021-04-18 at 9.02.12 AM.png",
+      "title": "Highlight shortcut tooltip on format toolbar",
+      "description": "Text selection toolbar with the marker icon hovered and a tooltip showing its keyboard shortcut.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "4180bb5102eae358"
+    },
+    {
+      "id": "h3n8emgc",
+      "file": "Screen Shot 2021-04-18 at 9.02.15 AM.png",
+      "title": "Highlight colour swatch picker",
+      "description": "Row of pastel and gradient circles floating above the selected paragraph.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "5d5ad19383d925bc"
+    },
+    {
+      "id": "5tehqc6b",
+      "file": "Screen Shot 2021-04-18 at 9.02.21 AM.png",
+      "title": "Paragraph after applying yellow highlight",
+      "description": "Document with one paragraph highlighted yellow and the cursor at its end.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Link"
+      ],
+      "hash": "652eb3c77e998f56"
+    },
+    {
+      "id": "6a49f5bj",
+      "file": "Screen Shot 2021-04-18 at 9.02.56 AM.png",
+      "title": "Block style panel with colours and fonts",
+      "description": "Right popover with heading levels, page or card grouping, formatting buttons, decorations, colour dots and font choices.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Color Picker",
+        "Segmented Control",
+        "Icon",
+        "Table"
+      ],
+      "hash": "230b2522b30a8f3f"
+    },
+    {
+      "id": "z457hgws",
+      "file": "Screen Shot 2021-04-18 at 9.02.59 AM.png",
+      "title": "Page style settings popover",
+      "description": "Popover with default font, cover, title and author toggles, block spacing and page width options.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Segmented Control"
+      ],
+      "hash": "1baf2679b80e2be5"
+    },
+    {
+      "id": "dn7jzrgy",
+      "file": "Screen Shot 2021-04-18 at 9.03.01 AM.png",
+      "title": "Page info popover with properties and stats",
+      "description": "Popover listing created and updated times, activity, backups, delete, location, spelling and a Pro upsell.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "e999c7690732388e"
+    },
+    {
+      "id": "4vx3cr6m",
+      "file": "Screen Shot 2021-04-18 at 9.03.03 AM.png",
+      "title": "Block actions menu with shortcuts",
+      "description": "Popover of find, comment, group, move, copy and delete commands with keyboard shortcuts.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Combobox",
+        "Date Picker"
+      ],
+      "hash": "cb0a7242f9bab3ba"
+    },
+    {
+      "id": "md2ga07f",
+      "file": "Screen Shot 2021-04-18 at 9.03.05 AM.png",
+      "title": "Share and export popover",
+      "description": "Popover with a secret link toggle, export formats and greyed-out send-to apps.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Dropdown Menu"
+      ],
+      "hash": "e588fb2bc5621838"
+    },
+    {
+      "id": "xr23e7ej",
+      "file": "Screen Shot 2021-04-18 at 9.03.10 AM.png",
+      "title": "Empty comments drawer for a block",
+      "description": "Right slide-over quoting the highlighted paragraph, showing no comments and an input, page dimmed.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "676581319962900b"
+    },
+    {
+      "id": "pye2jcza",
+      "file": "Screen Shot 2021-04-18 at 9.03.21 AM.png",
+      "title": "Writing a first comment in drawer",
+      "description": "Comments panel with typed text, active send button and a hint about return keys.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Table"
+      ],
+      "hash": "aa0972eb904d9326"
+    },
+    {
+      "id": "nmkhc6hv",
+      "file": "Screen Shot 2021-04-18 at 9.03.28 AM.png",
+      "title": "Posted comment with inline counter",
+      "description": "Drawer listing one comment with hide and delete icons, and a comment count chip under the paragraph.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "a54450af853a50a1"
+    },
+    {
+      "id": "kc6mwvrh",
+      "file": "Screen Shot 2021-04-18 at 9.03.35 AM.png",
+      "title": "Hide comments tooltip in drawer",
+      "description": "Comments panel with the eye icon hovered and a Hide Comments tooltip.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "49a885e541437e11"
+    },
+    {
+      "id": "fn4xs4vy",
+      "file": "Screen Shot 2021-04-18 at 9.03.38 AM.png",
+      "title": "Comments hidden confirmation toast",
+      "description": "Top toast confirming comments are hidden, the eye toggle highlighted blue and the inline counter gone.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "1b2f9032bc8c9e0f"
+    },
+    {
+      "id": "3hfz9ybb",
+      "file": "Screen Shot 2021-04-18 at 9.03.51 AM.png",
+      "title": "Document with comment chip after closing",
+      "description": "Full page view again, the highlighted paragraph showing a one comment marker beneath.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "32498a87eb9edbfb"
+    }
+  ]
+}

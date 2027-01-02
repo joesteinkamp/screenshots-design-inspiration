@@ -1,0 +1,751 @@
+{
+  "name": "Arbolus",
+  "category": "Expert Networks",
+  "styles": [
+    "Clean",
+    "Light Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "SaaS",
+    "Grid Layout",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "apt8mw9m",
+      "file": "646f8779318f49709f282f9b_web elementos-05-p-800.png",
+      "title": "Video answers to a screening question",
+      "description": "Question detail with a project sidebar, filter and sort controls and stacked response cards pairing a video thumbnail with a transcript excerpt and respondent.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "82f293c2a16c6de2"
+    },
+    {
+      "id": "hx2kx01n",
+      "file": "646f8926c76212af94a62e2d_web elementos_7-p-800.png",
+      "title": "Expert availability drawer with time slots",
+      "description": "Right-side profile panel over a dimmed expert table, with tabs on Availability and a two-column grid of bookable call slots, one selected.",
+      "tags": [
+        "Dashboard",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Tab"
+      ],
+      "hash": "de98cec7953da950"
+    },
+    {
+      "id": "p0dh6mmk",
+      "file": "6477143a7f21e99693b066a1_web elementos-13-p-800.png",
+      "title": "Generated summary with supporting quotes",
+      "description": "Project summary page with regenerate and download PDF buttons, a collapsible question holding a written synthesis and attributed expert quotes.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2ff802b5bbd1df5f"
+    },
+    {
+      "id": "hmrpcbt2",
+      "file": "64a3d5c8a59722730d7439cc_web elementos-05-p-800.png",
+      "title": "Expert network dashboard with availabilities",
+      "description": "Dashboard with three shortcut cards, a dismissible what's new feed and upcoming expert slots with Book links.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "59facd71f84108f8"
+    },
+    {
+      "id": "2mnzkdk8",
+      "file": "64a526710ea54f4e088e9fc6_imagen principal_web-p-800.png",
+      "title": "Expert responses layered over project chat",
+      "description": "Two overlapping windows: one expert's video answer and checkbox answers in front, a project chat thread partly hidden behind.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "8a5c7cf31e622364"
+    },
+    {
+      "id": "11chq8tx",
+      "file": "64b0162b14967696d4b7a6de_web elementos-16.png",
+      "title": "New project form with two-step sidebar",
+      "description": "Project creation page with a step list on the left and fields for name, rich text brief, timezone, expert count, contact and phone.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Page Control",
+        "Accordion"
+      ],
+      "hash": "6521e81f109ac32d"
+    },
+    {
+      "id": "d41mjd80",
+      "file": "64b0169a45d27412fe543291_web elementos-15.png",
+      "title": "Expert call schedule in three day columns",
+      "description": "Project schedule view with status filter pills and date paging, showing expert cards with approval state and time slots to book under each day.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "2c360d5d48b65b63"
+    },
+    {
+      "id": "32bteax2",
+      "file": "6500fcfa42260463f4c943a3_Summary-2-(1)_100 (1).gif",
+      "title": "Beta summary of selection criteria with quotes",
+      "description": "Summary tab marked new, with a question, example answers, a written synthesis and supporting quotes with external-link icons, plus Download PDF.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Table",
+        "Button"
+      ],
+      "hash": "511d56f3415f58fd"
+    },
+    {
+      "id": "tbn2fnhr",
+      "file": "Screen Shot 2021-12-16 at 2.37.55 PM.png",
+      "title": "Sign-up account type chooser with testimonial",
+      "description": "Split screen with three account type cards on the left and a dark panel with a photo, customer quote and logo shapes on the right.",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "80613fb0c5996f3d"
+    },
+    {
+      "id": "dryrcyk5",
+      "file": "Screen Shot 2021-12-16 at 2.38.15 PM.png",
+      "title": "Terms acceptance step in expert sign-up",
+      "description": "Centred column with a yellow progress banner, four 'I understand' statements with policy links and an Accept and Proceed button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b071ed5c0c4be787"
+    },
+    {
+      "id": "x8t3c2s1",
+      "file": "Screen Shot 2021-12-16 at 2.38.23 PM.png",
+      "title": "Empty create account form with password rules",
+      "description": "Expert sign-up form with email, password checklist, phone with country flag and name fields; the create button is disabled.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "614c075da442c308"
+    },
+    {
+      "id": "jfpebrad",
+      "file": "Screen Shot 2021-12-16 at 2.45.37 PM.png",
+      "title": "Completed create account form, rules met",
+      "description": "Same sign-up form filled in, with the password checklist turned green and the Create Account button enabled.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "0fe16d168446f876"
+    },
+    {
+      "id": "12vy29z8",
+      "file": "Screen Shot 2021-12-16 at 2.45.55 PM.png",
+      "title": "Endorsement request form with notification prompt",
+      "description": "Account created banner above three name and email pairs and a Request Endorsements button, with a browser permission popup for notifications.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "25d183d48a48baf0"
+    },
+    {
+      "id": "1kd2e16y",
+      "file": "Screen Shot 2021-12-16 at 2.46.12 PM.png",
+      "title": "Onboarding next steps with profile button",
+      "description": "Centred success banner, a numbered three-step explanation and a Complete My Profile button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a59e968fb075716f"
+    },
+    {
+      "id": "7rpk6qda",
+      "file": "Screen Shot 2021-12-16 at 2.46.21 PM.png",
+      "title": "Profile experience tab with background editor",
+      "description": "Settings page with navy sidebar, avatar placeholder, section tabs on Experience and an empty rich text field for career background.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Tab",
+        "Button",
+        "Divider"
+      ],
+      "hash": "36f966ce3f48e166"
+    },
+    {
+      "id": "gvmgrc0s",
+      "file": "Screen Shot 2021-12-16 at 2.46.52 PM.png",
+      "title": "Profile details tab with contact fields",
+      "description": "Details tab with prefilled name, job title, locked email and phone number, and an empty optional profile URL field.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "0aef4d1f4cd33e9a"
+    },
+    {
+      "id": "q683ynra",
+      "file": "Screen Shot 2021-12-16 at 2.46.55 PM.png",
+      "title": "Profile about section with seniority select",
+      "description": "Scrolled profile form with an introduction editor, quick facts and fun fact inputs, a seniority dropdown and a disabled Save Details button.",
+      "tags": [
+        "My Account & Profile",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "28e14ae210688e22"
+    },
+    {
+      "id": "gf9zxktg",
+      "file": "Screen Shot 2021-12-16 at 2.47.00 PM.png",
+      "title": "Experience tab top with empty background field",
+      "description": "Avatar, name and tab bar above an unfilled background editor, with the locations question just entering view at the bottom.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "dc2c45db25e87d74"
+    },
+    {
+      "id": "ah1ceqzp",
+      "file": "Screen Shot 2021-12-16 at 2.47.02 PM.png",
+      "title": "Add locations, industries and companies",
+      "description": "Lower half of the experience form with three questions, each with an Add pill button, and a disabled Update Background button.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "084b4f01398c789a"
+    },
+    {
+      "id": "v3nzj1v9",
+      "file": "Screen Shot 2021-12-16 at 2.47.05 PM.png",
+      "title": "Empty work history tab",
+      "description": "Career tab with a History heading, an Add position link and a disabled Update Work History button.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Tab",
+        "Text Field",
+        "Side Navigation",
+        "Icon"
+      ],
+      "hash": "7eb532f0a2604fc7"
+    },
+    {
+      "id": "9w2g0k90",
+      "file": "Screen Shot 2021-12-16 at 2.47.09 PM.png",
+      "title": "Work history position entry form",
+      "description": "Career tab with one position's start and end dates, title, company, country and an optional rich text role description.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tab"
+      ],
+      "hash": "9c6d8479d416464e"
+    },
+    {
+      "id": "84ffg0px",
+      "file": "Screen Shot 2021-12-16 at 2.47.13 PM.png",
+      "title": "Empty insights tab with how-to card",
+      "description": "Insights tab with a dismissible card explaining how to build a Q&A list, an Add insight link and a disabled save button.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "093bd5e36d6a002c"
+    },
+    {
+      "id": "vbdxvyjv",
+      "file": "Screen Shot 2021-12-16 at 2.47.16 PM.png",
+      "title": "Adding a question and answer insight",
+      "description": "Insights tab with the help card above a first insight's question input and rich text answer box.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "270d6e48969f6b9f"
+    },
+    {
+      "id": "knq1fhga",
+      "file": "Screen Shot 2021-12-16 at 2.47.18 PM.png",
+      "title": "Change password tab with requirements checklist",
+      "description": "Password tab with current, new and confirm fields with visibility toggles and a greyed checklist of password rules.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "e84f3e88b5940fcd"
+    },
+    {
+      "id": "npgb645t",
+      "file": "Screen Shot 2021-12-16 at 2.47.21 PM.png",
+      "title": "Email notification settings with explainer",
+      "description": "Notifications tab with a dismissible how-it-works card and on toggles for messages, shared documents and referrals.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "2690f3cf72b4e511"
+    },
+    {
+      "id": "2pv19zw9",
+      "file": "Screen Shot 2021-12-16 at 2.47.23 PM.png",
+      "title": "Notification toggles with save button",
+      "description": "Scrolled notifications tab showing all four email toggles switched on above a disabled Save Notifications button.",
+      "tags": [
+        "Settings & Preferences",
+        "Tab",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "035b4d16e7a19f52"
+    },
+    {
+      "id": "h825feq2",
+      "file": "Screen Shot 2021-12-16 at 2.47.28 PM.png",
+      "title": "Client network empty state",
+      "description": "Network page with search and A to Z sort above a centred logo illustration and a message that there are no clients yet.",
+      "tags": [
+        "Browse & Discover",
+        "Side Navigation",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Loading Indicator"
+      ],
+      "hash": "3cba146b170bfc38"
+    },
+    {
+      "id": "q1ab7ryy",
+      "file": "Screen Shot 2021-12-16 at 2.47.31 PM.png",
+      "title": "Inbox getting-started tasks",
+      "description": "Inbox with a category column and a list of four pinned onboarding to-dos, each with a round mark-done button.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Badge"
+      ],
+      "hash": "1a9ca11a9bc74990"
+    },
+    {
+      "id": "kdrsf1xc",
+      "file": "Screen Shot 2021-12-16 at 2.47.56 PM.png",
+      "title": "New expert profile with contact card",
+      "description": "Sparse profile page with an initials avatar card and an admin card showing email and phone, plus an Edit details button.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "87332fa7e4f5c2f7"
+    },
+    {
+      "id": "he3cfthk",
+      "file": "Screen Shot 2021-12-16 at 2.48.00 PM.png",
+      "title": "Projects empty state with illustration",
+      "description": "Projects page with search and date sort above an illustration and a note that no projects have been assigned yet.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Loading Indicator"
+      ],
+      "hash": "8e5d7b38bc8f407f"
+    },
+    {
+      "id": "cyx4hny3",
+      "file": "Screen Shot 2021-12-16 at 2.53.39 PM.png",
+      "title": "Company account contact form",
+      "description": "Centred form with a yellow banner explaining company setup, then company, name, email, phone and message fields.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "b5996d4bf3518001"
+    },
+    {
+      "id": "avhrdnb2",
+      "file": "add-experts.jpeg",
+      "title": "Add experts side panel on project home",
+      "description": "Project overview with a slide-in panel offering a copyable invite link or a network search to add experts.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "88b1e33fc0b7ebd0"
+    },
+    {
+      "id": "yahf4c71",
+      "file": "chat_.gif",
+      "title": "Project home with empty calls and transcripts",
+      "description": "Dashboard with a video insights promo, four action tiles and empty states for upcoming calls, availability and call transcripts.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "70cdebce420573fa"
+    },
+    {
+      "id": "sfmjq15h",
+      "file": "compliance.jpeg",
+      "title": "Compliance questionnaire with review overlay",
+      "description": "Second step of an expert application with yes, no and N/A toggles, overlapped by an inset of the approval review screen.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "80a4de9d91a7c55f"
+    },
+    {
+      "id": "ckdqkag5",
+      "file": "earnings.jpeg",
+      "title": "Earnings dashboard with pie distribution",
+      "description": "Expert earnings page with total, transferred and pending income, a pie chart by activity type and a list of earnings by project.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Badge",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a36f18d0008805ce"
+    },
+    {
+      "id": "97a5ezge",
+      "file": "network.jpeg",
+      "title": "Network grid of expert cards",
+      "description": "Searchable, sortable grid of people cards with photo, country flag, role and message and add buttons, plus an Invite button.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "953bc0fbc52e528d"
+    },
+    {
+      "id": "y2skhddd",
+      "file": "nps.png",
+      "title": "Net promoter score question results",
+      "description": "Survey question view with a 0 to 10 distribution chart split into detractors, passives and promoters, with expert counts linked.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "0906b01c958c32ce"
+    },
+    {
+      "id": "qfhs7a45",
+      "file": "profile-insights.jpeg",
+      "title": "Insights tab on an expert account",
+      "description": "Account page with photo, section tabs, a dismissible card defining insights and an Add Insight link.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Tab",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "eee1d81db8760385"
+    },
+    {
+      "id": "vh3ys7yk",
+      "file": "profile.jpeg",
+      "title": "Expert public profile with testimonial",
+      "description": "Profile with a summary card, introduction, hourly fee and badges, a carousel endorsement quote and work history.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card",
+        "Icon"
+      ],
+      "hash": "c1be976a6a9303cc"
+    },
+    {
+      "id": "766fjga3",
+      "file": "project-brief.jpeg",
+      "title": "Project brief with apply toggle",
+      "description": "New project invitation showing a long text brief, requirements and how to apply, with a Brief and Apply segmented control.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "cda9e0377908e008"
+    },
+    {
+      "id": "8damrmax",
+      "file": "project-chat-2.jpeg",
+      "title": "Project workspace chat with team",
+      "description": "Three-column chat with navigation, a conversation list and messages including an event card and a PDF attachment.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card",
+        "Toast"
+      ],
+      "hash": "5d7aeb3ed20b8744"
+    },
+    {
+      "id": "s3fwmg9t",
+      "file": "project-chat-invite.jpeg",
+      "title": "Project invitation card over workspace chat",
+      "description": "Workspace chat partly covered by a congratulations panel announcing a project invitation with a login button.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "1edac350f6aceb3d"
+    },
+    {
+      "id": "m702atk3",
+      "file": "project-chat.jpeg",
+      "title": "Direct messages with individual experts",
+      "description": "Project workspace with a long list of experts and unread badges, beside a one-to-one chat with an event and document attachment.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "e343ddca0e72defb"
+    },
+    {
+      "id": "rhxfmnvs",
+      "file": "project-home.jpeg",
+      "title": "Project home with welcome and expert funnel",
+      "description": "Project page with a dismissible greeting and guides, candidate and approval counts, and workspace, calendar and notes cards.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "61c4d79001bae41c"
+    },
+    {
+      "id": "j1w2ebxz",
+      "file": "project-notification.jpeg",
+      "title": "Project home with new candidates banner",
+      "description": "Project page headed by a purple banner to review new candidates, above workspace, calendar and notes cards and spend, team and brief tiles.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "492f019112d66a92"
+    },
+    {
+      "id": "y3qvnvr1",
+      "file": "project-spend.jpeg",
+      "title": "Project spend summary by expert",
+      "description": "Spend page with summary, history and invoices tabs, total and hourly cost figures, a pie chart and a per-expert spend list.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Tile"
+      ],
+      "hash": "a10924b5bd1635cf"
+    },
+    {
+      "id": "pc7a596h",
+      "file": "projects.jpeg",
+      "title": "Project list with draft and active statuses",
+      "description": "Searchable, sortable list of projects with status badges, row shortcut icons and a Complete button on the draft.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "952a25facac16ff6"
+    },
+    {
+      "id": "qc378pb1",
+      "file": "upadate_1.gif",
+      "title": "Project dashboard with canopy cards",
+      "description": "Project page with three question panel cards, an angle dropdown, review, book, chat and follow-up tiles and call lists.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Card",
+        "Tab",
+        "Text Field",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "4cb1047e55c999a6"
+    }
+  ]
+}

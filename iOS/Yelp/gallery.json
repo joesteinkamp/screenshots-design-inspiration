@@ -1,0 +1,175 @@
+{
+  "name": "Yelp",
+  "category": "Food & Dining",
+  "styles": [
+    "Image-heavy",
+    "Colorful",
+    "Information-dense"
+  ],
+  "tags": [
+    "Card Layout",
+    "Search",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "pftk160j",
+      "file": "20180420_224402000_iOS.png",
+      "title": "Restaurant page for a poke spot",
+      "description": "Business page with photo header, rating, categories, open hours, photo and check-in actions, map and market location.",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Rating Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "05638633e3d1a4b1"
+    },
+    {
+      "id": "ffd5bt50",
+      "file": "20180420_224440000_iOS.png",
+      "title": "Pizza restaurant page opening soon",
+      "description": "Listing with dish photo, star rating, opens in minutes notice, map, call and directions.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Rating Control",
+        "Button",
+        "Map Pin",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "60dfbdda972770f5"
+    },
+    {
+      "id": "zt8jqk1n",
+      "file": "20180420_224514000_iOS.png",
+      "title": "Malaysian restaurant listing with map",
+      "description": "Business page for Azalina's with food photo, reviews, open status, map, call and directions.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Rating Control",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "2811027d1fa0b09e"
+    },
+    {
+      "id": "ne9p73jk",
+      "file": "20180420_224544000_iOS.png",
+      "title": "Vietnamese sandwich shop listing",
+      "description": "Business page with a sandwich photo, thousands of reviews, price level, map and contact buttons.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Rating Control",
+        "Button",
+        "Map Pin",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "12236377f3ea7148"
+    },
+    {
+      "id": "0a49h1n8",
+      "file": "20180420_224635000_iOS.png",
+      "title": "Rotisserie restaurant listing with directions",
+      "description": "Listing with food photo, rating, categories, map and a Get Directions row without a call button.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Map Pin",
+        "Divider"
+      ],
+      "hash": "26e841b4cf382580"
+    },
+    {
+      "id": "heez69xn",
+      "file": "20180420_224652000_iOS.png",
+      "title": "Restaurant page with reservation time slots",
+      "description": "Listing with a reservations block showing party size, date and selectable time buttons.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Tab",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "cdda946d1eea6791"
+    },
+    {
+      "id": "06nms8zs",
+      "file": "20180420_224730000_iOS.png",
+      "title": "Wine and cheese shop listing",
+      "description": "Five-star business page with a sandwich photo, map, call and directions.",
+      "tags": [
+        "Product Detail",
+        "Photo",
+        "Rating Control",
+        "Button",
+        "Map Pin",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "35174fb11ae7a551"
+    },
+    {
+      "id": "3g91s3km",
+      "file": "20180420_224805000_iOS.png",
+      "title": "Restaurant page with takeout ordering",
+      "description": "Listing with delivery fee, minimum order, time estimate and an Order Takeout or Delivery button.",
+      "tags": [
+        "Product Detail",
+        "Hero Image",
+        "Rating Control",
+        "Button",
+        "Text Field",
+        "Map Pin"
+      ],
+      "hash": "7394b16a3e31318b"
+    },
+    {
+      "id": "n0j4v8w9",
+      "file": "20180420_230200000_iOS.png",
+      "title": "Fine dining listing opening in an hour",
+      "description": "Business page with plated dish photo, high price level, later opening time, map and call.",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a78a48832a76c126"
+    },
+    {
+      "id": "0pxtj07q",
+      "file": "20181107_000005000_iOS.png",
+      "title": "User profile with review suggestions",
+      "description": "Red header, placeholder avatar, write review and photo actions, notifications row and places awaiting a review.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Rating Control",
+        "Card"
+      ],
+      "hash": "1eda5c1f43a3778c"
+    }
+  ]
+}

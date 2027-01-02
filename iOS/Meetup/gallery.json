@@ -1,0 +1,193 @@
+{
+  "name": "Meetup",
+  "category": "Social & Community",
+  "styles": [
+    "Light Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Card Layout",
+    "Social Login"
+  ],
+  "screenshots": [
+    {
+      "id": "8ddj8yty",
+      "file": "20180721_031620000_iOS.png",
+      "title": "Welcome screen with photo background",
+      "description": "Full-bleed photo with confetti dots and a large tagline, over a white Sign Up button and a Log In text link.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "416dbf2a900811ab"
+    },
+    {
+      "id": "jg6etahe",
+      "file": "20180721_031623000_iOS.png",
+      "title": "Login with social buttons and email",
+      "description": "Login form with Facebook and Google buttons, an OR divider, empty email and password fields, disabled Log in button and terms text.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Checkbox"
+      ],
+      "hash": "7d669d8290a39178"
+    },
+    {
+      "id": "jr4xd02t",
+      "file": "20180721_031717000_iOS.png",
+      "title": "Stacked notification and save password prompts",
+      "description": "Dimmed home screen with an iOS notification permission alert above an iCloud Keychain sheet offering to save the password.",
+      "tags": [
+        "Settings & Preferences",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "245744f69d6da0ae"
+    },
+    {
+      "id": "pbt20ecj",
+      "file": "20180721_031738000_iOS.png",
+      "title": "Save password to keychain sheet",
+      "description": "iOS bottom sheet offering Save Password or Not Now, over a dimmed home screen with group tiles and an app rating card.",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "ae9029d30bcdecbd"
+    },
+    {
+      "id": "2qwj72yt",
+      "file": "20180721_031742000_iOS.png",
+      "title": "Home with your groups and rating prompt",
+      "description": "Home screen with a horizontal row of group tiles, an inline enjoying-the-app question with two buttons, and calendar tabs with a suggestions toggle.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "3071a2afe0fac0b1"
+    },
+    {
+      "id": "dd52y2fx",
+      "file": "20180721_031750000_iOS.png",
+      "title": "Event calendar list grouped by date",
+      "description": "Calendar section with All, Going, Saved and Past tabs, a suggested events toggle, and events under date headers with attendee avatars and star.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9e83b0916ee51054"
+    },
+    {
+      "id": "0mbzc83q",
+      "file": "20180721_031825000_iOS.png",
+      "title": "Event detail with RSVP buttons",
+      "description": "Event page showing group header, title, yes and no circle buttons, date, venue and host rows, attendee avatars and the description start.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "7ab838f9c3c313ea"
+    },
+    {
+      "id": "7pyavg7a",
+      "file": "20180721_031835000_iOS.png",
+      "title": "Event detail map, photos and comments",
+      "description": "Lower event page with truncated description and Read more, a venue map, Add photos button, public comment field and see-all link.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Map Pin",
+        "Divider"
+      ],
+      "hash": "7f91e6d261b82f15"
+    },
+    {
+      "id": "3gg3tg3w",
+      "file": "20180721_031838000_iOS.png",
+      "title": "Expanded event description long text",
+      "description": "Event page scrolled into the full multi-paragraph description after Read more, with star and share actions in the header.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "dc6de2c801c365a3"
+    },
+    {
+      "id": "9dsmj7x2",
+      "file": "20180721_031945000_iOS.png",
+      "title": "Notifications about new groups and events",
+      "description": "Short notification list with square thumbnails, bold group names and relative times, above a tab bar with Notifications active.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Badge",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "21dfe826841eaba1"
+    },
+    {
+      "id": "6r508vq8",
+      "file": "20180721_031950000_iOS.png",
+      "title": "Explore events by city and timeframe",
+      "description": "Explore tab with search field, current city and Change link, a tinted photo, and a grid of Today, Tomorrow, weekend, next week and all buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile",
+        "Search Bar",
+        "Banner"
+      ],
+      "hash": "7661496caee19766"
+    },
+    {
+      "id": "48rvbwav",
+      "file": "20180721_031954000_iOS.png",
+      "title": "Filtered event results for next week",
+      "description": "Event list with red filter dropdown chips for date and time, a Recommended sort row, and entries with group, venue and attendee count.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "8717681e9de93b0f"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "name": "ResearchGate",
+  "category": "Social & Community",
+  "styles": [
+    "Teal Accents",
+    "Minimalist"
+  ],
+  "tags": [
+    "Forms",
+    "Tab Bar Navigation",
+    "Modal Dialog"
+  ],
+  "screenshots": [
+    {
+      "id": "8t3ayq1n",
+      "file": "IMG_7005.png",
+      "title": "Research network login with social options",
+      "description": "Login screen with an aurora header and tagline, email and password fields, forgot password, a teal Log in button, LinkedIn and Facebook icons and sign up link.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "ce7cbb0bb7ccaf8d"
+    },
+    {
+      "id": "nagjj0mh",
+      "file": "IMG_7006.png",
+      "title": "Sign-up step for institution details",
+      "description": "In-app web sign-up form asking for institution, department and position, with a disabled Continue button and skip link.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7c369134e9db7098"
+    },
+    {
+      "id": "9kxt2z8q",
+      "file": "IMG_7007.png",
+      "title": "Researcher account registration form",
+      "description": "Web sign-up form with a member count headline, name, institution email and password fields, terms checkbox and Continue.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "847a2960d970b4b3"
+    },
+    {
+      "id": "f7bmrzgy",
+      "file": "IMG_7008.png",
+      "title": "Notification permission alert over home",
+      "description": "The iOS notification permission alert over a dimmed home screen with search bar and four-tab bar.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a1ea17536577a944"
+    },
+    {
+      "id": "ybtjrha6",
+      "file": "IMG_7009.png",
+      "title": "Blank home feed with search bar",
+      "description": "Home tab showing only a teal search header with a bookmark button, an empty grey body and the tab bar.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Top Navigation Bar",
+        "Tab",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "29cd8911e4375611"
+    },
+    {
+      "id": "hdp7eerf",
+      "file": "IMG_7010.png",
+      "title": "Followed items empty state",
+      "description": "Saved list screen with a document-plus illustration, explanation that nothing is followed yet and a blue Start following button.",
+      "tags": [
+        "Empty State",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d7d8ea44f3bda11d"
+    },
+    {
+      "id": "wt6j8a5w",
+      "file": "IMG_7011.png",
+      "title": "Notifications empty state",
+      "description": "Notifications tab with a megaphone line drawing and a message that there are none.",
+      "tags": [
+        "Empty State",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "792699e918cf9cfe"
+    },
+    {
+      "id": "801m3er7",
+      "file": "IMG_7012.png",
+      "title": "Empty message inbox",
+      "description": "Messages tab with an envelope illustration, empty inbox heading, Write message button and a compose icon in the header.",
+      "tags": [
+        "Empty State",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Tab",
+        "Avatar"
+      ],
+      "hash": "c4e037f44067f60c"
+    },
+    {
+      "id": "htzf0wsv",
+      "file": "IMG_7013.png",
+      "title": "New researcher profile with affiliation",
+      "description": "Profile tab with name, a blue add-photo circle, settings gear and an affiliation card showing university, location and logo.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "5590b23b8641d3b4"
+    },
+    {
+      "id": "y9tfnnag",
+      "file": "IMG_7014.jpg",
+      "title": "Search screen on people tab",
+      "description": "Search with People, Publications and Questions tabs, People selected, showing only a section heading and blank space.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "5da3715e6f9ac9e9"
+    },
+    {
+      "id": "0m3dqzr1",
+      "file": "IMG_7015.png",
+      "title": "Publication search before typing",
+      "description": "Publications search tab with an empty field and a prompt to start typing.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Tab",
+        "Button",
+        "Icon"
+      ],
+      "hash": "663736b0e5bee567"
+    },
+    {
+      "id": "5cg7nrva",
+      "file": "IMG_7017.png",
+      "title": "Question search before typing",
+      "description": "Questions search tab with an empty field and a prompt to start typing.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Tab",
+        "Button",
+        "Icon"
+      ],
+      "hash": "70e20866e2c97318"
+    },
+    {
+      "id": "2w7g0k7y",
+      "file": "IMG_7018.png",
+      "title": "Question search results while typing",
+      "description": "Partial query with matching questions listed with type tags, dates and read counts above the open keyboard.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Tab"
+      ],
+      "hash": "df9d863353b7e197"
+    },
+    {
+      "id": "wmh9y2nq",
+      "file": "IMG_7019.png",
+      "title": "Publication search results with full-text tags",
+      "description": "Query results for papers and presentations with type and full-text badges, author avatars and reads, keyboard open.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "5ec7abfd5205fe18"
+    },
+    {
+      "id": "fj3wn6ey",
+      "file": "IMG_7020.png",
+      "title": "Article page with stats and abstract",
+      "description": "Publication detail with title, authors, Follow, Recommend and Share actions, research interest, recommendation and read stats, then the abstract.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "dba5ef36f24752c9"
+    },
+    {
+      "id": "1wnnc19d",
+      "file": "IMG_7021.png",
+      "title": "Article page after following it",
+      "description": "The same publication page with the Follow bookmark filled in, above stats, abstract and a comment bar.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "968ddb5b58b9d874"
+    },
+    {
+      "id": "147ghfs6",
+      "file": "IMG_7022.png",
+      "title": "Article page followed and recommended",
+      "description": "Publication page with both the bookmark and recommend arrow filled and the recommendation count raised to two.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7830d5c2bb7ca1e9"
+    },
+    {
+      "id": "r2ebx2m9",
+      "file": "IMG_7023.png",
+      "title": "Article abstract scrolled with sticky header",
+      "description": "Long abstract text under a condensed title header with View full-text, above an Add comment field.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "8a6d133f205753c7"
+    },
+    {
+      "id": "xfagsbm1",
+      "file": "IMG_7024.png",
+      "title": "Full-text file card and reference links",
+      "description": "End of the abstract, a PDF card with thumbnail and read link, then Similar research and References rows.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Card",
+        "Divider"
+      ],
+      "hash": "15b5b6de9a1a3079"
+    },
+    {
+      "id": "r9trzrnk",
+      "file": "IMG_7025.png",
+      "title": "In-app PDF viewer for a paper",
+      "description": "Document viewer showing paper pages as thumbnails-sized sheets, with a share button and an uploader credit at the bottom.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "74c0c99d0a0eaa7f"
+    },
+    {
+      "id": "dscvyaa1",
+      "file": "IMG_7026.png",
+      "title": "Similar research list with figure previews",
+      "description": "Related publications list with preprint and article tags, authors, actions and a row of figure thumbnails.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bb7934bbb3d902a4"
+    },
+    {
+      "id": "2yhq6myx",
+      "file": "IMG_7027.png",
+      "title": "Organisation profile with follow button",
+      "description": "Profile with logo, a blue Follow button, affiliation details and a lab section with head and member avatars.",
+      "tags": [
+        "User / Group Profile",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "02efaed2f9816cf4"
+    },
+    {
+      "id": "mm0skfte",
+      "file": "IMG_7028.png",
+      "title": "Followed profile with send message",
+      "description": "The same profile after following, now showing Send message and a greyed Following button.",
+      "tags": [
+        "User / Group Profile",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "adb2e58dcd18ab63"
+    },
+    {
+      "id": "1nnxr4dp",
+      "file": "IMG_7029.png",
+      "title": "Profile network stats and current project",
+      "description": "Profile scrolled to follower and following counts, reads, project count and a current project card with View all link.",
+      "tags": [
+        "My Account & Profile",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "958c6d8cac906ecd"
+    }
+  ]
+}

@@ -1,0 +1,1001 @@
+{
+  "name": "Deputy Business",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Blue Accents",
+    "Illustrated"
+  ],
+  "tags": [
+    "Onboarding",
+    "Calendar",
+    "List View",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "kkam7dcd",
+      "file": "20180212_035706000_iOS.png",
+      "title": "Onboarding carousel: build schedules quickly",
+      "description": "First of five intro pages with an illustration of shifts dropping into a phone, page dots, Sign Up, Log In and Try Demo.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ae3669e63cc82188"
+    },
+    {
+      "id": "sdbgk2m0",
+      "file": "20180212_035709000_iOS.png",
+      "title": "Onboarding carousel: automatic staff alerts",
+      "description": "Second intro page showing envelopes flying into a phone, explaining email and push notices, above sign-up buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2652f21ca869dc3e"
+    },
+    {
+      "id": "81yjsdvr",
+      "file": "20180212_035712000_iOS.png",
+      "title": "Onboarding carousel: employee self-service",
+      "description": "Third intro page with two people swapping a shift card, describing availability, leave and swaps.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a9a69b5ddcfea2ea"
+    },
+    {
+      "id": "26jyca6j",
+      "file": "20180212_035716000_iOS.png",
+      "title": "Onboarding carousel: schedule to sales",
+      "description": "Fourth intro page with a tablet bar chart and weather clouds about staffing to expected demand.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "59dd2da867198ef1"
+    },
+    {
+      "id": "1pz1b1b9",
+      "file": "20180212_035720000_iOS.png",
+      "title": "Onboarding carousel: free setup and support",
+      "description": "Final intro page with a headset agent illustration offering setup help, with Sign Up, Log In and Try Demo.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0b665fd90a782b35"
+    },
+    {
+      "id": "deaaebza",
+      "file": "20180212_035729000_iOS.png",
+      "title": "Demo environment setup progress checklist",
+      "description": "Loading screen listing setup steps with ticks, the first two complete and the rest greyed.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "ccb27b24e4d1865d"
+    },
+    {
+      "id": "vbch4536",
+      "file": "20180212_035745000_iOS.png",
+      "title": "Notification alert over first schedule view",
+      "description": "Dimmed day schedule with the system request to send notifications, Don't Allow and Allow.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c76ba5958b850154"
+    },
+    {
+      "id": "3v0078cn",
+      "file": "20180212_035750000_iOS.png",
+      "title": "Day schedule grouped by shift status",
+      "description": "Date strip above open, late, on shift and scheduled groups with avatars, status dots and times, publish and add icons.",
+      "tags": [
+        "Schedule",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Date Picker"
+      ],
+      "hash": "588497da73b706b0"
+    },
+    {
+      "id": "5j03gt4b",
+      "file": "20180212_035806000_iOS.png",
+      "title": "Location selector with checked site",
+      "description": "Select Location list offering all locations or one site, which is highlighted with a tick.",
+      "tags": [
+        "Select",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "e044bc6e54664619"
+    },
+    {
+      "id": "32j1gkhc",
+      "file": "20180212_035811000_iOS.png",
+      "title": "Publish week with no unpublished shifts",
+      "description": "Publish screen with a publish options row and an empty message suggesting All Shifts, with Refresh.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f281f7fe9fa84657"
+    },
+    {
+      "id": "qb05g7z9",
+      "file": "20180212_035821000_iOS.png",
+      "title": "Schedule actions sheet: add, copy, import",
+      "description": "Action sheet over the day schedule for adding timesheets or shifts, copying, importing, templates and auto fill.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "078ab0edda3b1981"
+    },
+    {
+      "id": "rgzpkhfa",
+      "file": "20180212_035830000_iOS.png",
+      "title": "Blank new timesheet form",
+      "description": "Timesheet form with employee, date, area, location, start, finish and break fields, total time zero and Approve.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9fdb1bad5cf5db8b"
+    },
+    {
+      "id": "t4nbrztw",
+      "file": "20180212_035834000_iOS.png",
+      "title": "Employee picker with photos and index",
+      "description": "Searchable list of staff with avatars and an A to Z index, opened from the timesheet.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Search Bar",
+        "Tile"
+      ],
+      "hash": "e48fa698a94cc8dd"
+    },
+    {
+      "id": "1qgpf5e3",
+      "file": "20180212_035837000_iOS.png",
+      "title": "Timesheet with employee selected",
+      "description": "Timesheet form showing the chosen employee's avatar, date set and the other fields still empty.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9dd29f67902d14eb"
+    },
+    {
+      "id": "9gykwnhq",
+      "file": "20180212_035842000_iOS.png",
+      "title": "Location access alert for clocking shifts",
+      "description": "Dimmed timesheet with a system alert asking for location to start or end shifts and breaks.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "465416479f284f90"
+    },
+    {
+      "id": "4en88fn7",
+      "file": "20180212_035848000_iOS.png",
+      "title": "Timesheet start time wheel picker",
+      "description": "Start Time field highlighted with Reset, Done and an inline hour, minute and AM or PM wheel, with distance warning.",
+      "tags": [
+        "Timer & Clock",
+        "Time Picker",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "c0fbd307bcb359d3"
+    },
+    {
+      "id": "77at4pk1",
+      "file": "20180212_035901000_iOS.png",
+      "title": "Timesheet finish time wheel picker",
+      "description": "Finish Time field highlighted after the start is set, with the inline time wheel below.",
+      "tags": [
+        "Timer & Clock",
+        "Time Picker",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "345cf0125d01ffa0"
+    },
+    {
+      "id": "3bhy9m3j",
+      "file": "20180212_035908000_iOS.png",
+      "title": "Completed timesheet with six hour total",
+      "description": "Timesheet with employee, area, location, start and finish times and a calculated total, ready to Approve.",
+      "tags": [
+        "Schedule",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f87f7a812ec3ddde"
+    },
+    {
+      "id": "vf85rhtq",
+      "file": "20180212_035911000_iOS.png",
+      "title": "Journal entry with hashtags for employee",
+      "description": "Journal Details form showing the employee, an empty journal field, a hashtags row and Save.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "014cf60e1f166632"
+    },
+    {
+      "id": "1x7ty28d",
+      "file": "20180212_035921000_iOS.png",
+      "title": "Future end time timesheet error alert",
+      "description": "Dimmed filled timesheet with an alert saying it could not be saved because the end time is in the future.",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e8fa5aac7f7f528e"
+    },
+    {
+      "id": "y1h6yc9f",
+      "file": "20180212_035933000_iOS.png",
+      "title": "Day schedule with approved timesheet section",
+      "description": "Schedule list that now includes a Timesheets group with an approved unscheduled entry below the scheduled shifts.",
+      "tags": [
+        "Schedule",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "55b028527469a7c9"
+    },
+    {
+      "id": "v377y2wy",
+      "file": "20180212_035956000_iOS.png",
+      "title": "New open shift form",
+      "description": "Shift form defaulting to an empty employee, with date, area, location, times, total and comment, plus Add.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Time Picker",
+        "Segmented Control"
+      ],
+      "hash": "6e78c8050a700231"
+    },
+    {
+      "id": "b2kpfrpb",
+      "file": "20180212_040002000_iOS.png",
+      "title": "Copy shifts between dates by area",
+      "description": "From and To date fields above selectable areas with shift counts and staff avatars, and Copy in the bar.",
+      "tags": [
+        "Action Option",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "31f49142447273c0"
+    },
+    {
+      "id": "cqhn3v4r",
+      "file": "20180212_040017000_iOS.png",
+      "title": "Import shifts with empty source date",
+      "description": "Import screen with From and To dates and a message that no shifts exist on the chosen day.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0f5ec32b3b7278b0"
+    },
+    {
+      "id": "tgz8fsvd",
+      "file": "20180212_040024000_iOS.png",
+      "title": "Daily schedule templates empty state",
+      "description": "Load template screen on the Daily segment saying there are no templates, with Refresh and Load.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ae56220f69413ee8"
+    },
+    {
+      "id": "s9bkre0q",
+      "file": "20180212_040028000_iOS.png",
+      "title": "Weekly schedule templates empty state",
+      "description": "Load template screen switched to Weekly, showing the calendar week and an empty templates message.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "d0c18b9f6fd05ce3"
+    },
+    {
+      "id": "h60s6c6m",
+      "file": "20180212_040049000_iOS.png",
+      "title": "Open shift details with delete button",
+      "description": "Shift form with a pink Open banner, times, meal break, total hours and a red Delete Shift button.",
+      "tags": [
+        "Schedule",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "6a97c00f13c88ed5"
+    },
+    {
+      "id": "smz2b4wx",
+      "file": "20180212_040103000_iOS.png",
+      "title": "Late employee profile with find replacement",
+      "description": "Staff profile flagged late, with pink Find Replacement and green Start Shift, message, task and contact tiles and record links.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "1f914d8f5acf64e6"
+    },
+    {
+      "id": "eyjjmmp8",
+      "file": "20180212_040107000_iOS.png",
+      "title": "Edit employee profile contact fields",
+      "description": "Form with profile photo, first and last name, email and mobile fields, Cancel and Save.",
+      "tags": [
+        "My Account & Profile",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "03f2f3c5a1501175"
+    },
+    {
+      "id": "qxt21qr4",
+      "file": "20180212_040122000_iOS.png",
+      "title": "Find replacement with recommended staff",
+      "description": "Invitation message, shift summary and a list of suggested colleagues with radio circles and Send.",
+      "tags": [
+        "Action Option",
+        "Avatar",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "bf823eb8fc7737b6"
+    },
+    {
+      "id": "zt9r74st",
+      "file": "20180212_040130000_iOS.png",
+      "title": "Confirm sending replacement invitation",
+      "description": "Action sheet over the replacement list stating one person is selected, with Send and Cancel.",
+      "tags": [
+        "Confirmation",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "0fc9d1ce5fc614d2"
+    },
+    {
+      "id": "bvfmp7ek",
+      "file": "20180212_040137000_iOS.png",
+      "title": "Employee profile while finding replacement",
+      "description": "Profile with a pink status dot and finding replacement text, action buttons, quick contacts and record links.",
+      "tags": [
+        "Schedule",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "84b5376a270b8b98"
+    },
+    {
+      "id": "1j7z3hkx",
+      "file": "20180212_040145000_iOS.png",
+      "title": "Shift start transition with overlapping buttons",
+      "description": "Profile just after starting a shift, with Start Break and End Shift buttons partly hidden behind contact tiles mid-animation.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "4864f9abd586ab6c"
+    },
+    {
+      "id": "26kyj0p5",
+      "file": "20180212_040153000_iOS.png",
+      "title": "New post with confirmation required toggle",
+      "description": "Composer addressed to one employee, with a recipient confirmation switch and Attach Photos above the tab bar.",
+      "tags": [
+        "Post Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Icon",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "5ae24293099458cd"
+    },
+    {
+      "id": "t7kw0mzz",
+      "file": "20180212_040210000_iOS.png",
+      "title": "News feed with confirmation-required post",
+      "description": "All Posts list with red and blue edge bars marking a post needing confirmation and a direct message.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "d003e8d3f9b1843e"
+    },
+    {
+      "id": "b393ztm1",
+      "file": "20180212_040224000_iOS.png",
+      "title": "People directory with live shift status",
+      "description": "Searchable staff list showing started, late or scheduled times, status dots and an alphabetical index.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card",
+        "Search Bar"
+      ],
+      "hash": "bfdf80e229d8fa3c"
+    },
+    {
+      "id": "ehqm06j6",
+      "file": "20180212_040228000_iOS.png",
+      "title": "On-shift employee with break and end",
+      "description": "Profile showing the shift started, yellow Start Break and red End Shift buttons, quick actions and record links.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "0dce565a192d7c15"
+    },
+    {
+      "id": "tnsx4r3k",
+      "file": "20180212_040359000_iOS.png",
+      "title": "Employee timesheet history with statuses",
+      "description": "List of three dated timesheets labelled in progress, pending and approved, with an add button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "d7b68dd2a75b9f93"
+    },
+    {
+      "id": "z9h1t3gd",
+      "file": "20180212_040403000_iOS.png",
+      "title": "In-progress timesheet with discard button",
+      "description": "Timesheet with a yellow In Progress banner, start time only and a red Discard Timesheet button.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9148c186121d930e"
+    },
+    {
+      "id": "h5bxtdw5",
+      "file": "20180212_040408000_iOS.png",
+      "title": "Missing end time alert on approval",
+      "description": "Dimmed in-progress timesheet with an alert asking for an end time.",
+      "tags": [
+        "Action Option",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "696c93ade11f0c7a"
+    },
+    {
+      "id": "h1hkzvgd",
+      "file": "20180212_040444000_iOS.png",
+      "title": "Task categories: mine and assigned",
+      "description": "Tasks tab with My Tasks and Assigned Tasks rows marked by grey and blue dots.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "a4c2a2466784d2d5"
+    },
+    {
+      "id": "813e3sgq",
+      "file": "20180212_040447000_iOS.png",
+      "title": "My tasks checklist with starter tasks",
+      "description": "List of four onboarding tasks with checkboxes, creator and age, logo avatars and an add button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "11a59b067a1f76c0"
+    },
+    {
+      "id": "jnttrc55",
+      "file": "20180212_040452000_iOS.png",
+      "title": "Empty assigned tasks screen",
+      "description": "Assigned Tasks view with a message that none have been assigned, a Refresh link and an add button.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "102dadcdf83e7460"
+    },
+    {
+      "id": "c0h59s1g",
+      "file": "20180212_040459000_iOS.png",
+      "title": "Task detail with creator",
+      "description": "Read view of a task showing title, created date, empty due date and notes, and the creator row.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Tab"
+      ],
+      "hash": "ef6c1b624a9b283b"
+    },
+    {
+      "id": "btv3b054",
+      "file": "20180212_040513000_iOS.png",
+      "title": "Blank new task form with keyboard",
+      "description": "Task title, due date, assignee and notes fields with a character counter, Clear and Done bar and keyboard.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "a88edeb8c502e986"
+    },
+    {
+      "id": "es097eb9",
+      "file": "20180212_040517000_iOS.png",
+      "title": "Task due date wheel picker",
+      "description": "New task with a typed title and an inline month, day and year wheel under the highlighted due date.",
+      "tags": [
+        "Goal & Task",
+        "Date Picker",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "13ee0dc7b87d3522"
+    },
+    {
+      "id": "0epk5nyp",
+      "file": "20180212_040528000_iOS.png",
+      "title": "Filled new task with assignee",
+      "description": "Task form with title being edited, due date and assignee set, notes empty and keyboard open.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Tab",
+        "Date Picker",
+        "Avatar"
+      ],
+      "hash": "a0397b119f0f5482"
+    },
+    {
+      "id": "pf47153k",
+      "file": "20180212_040541000_iOS.png",
+      "title": "Me tab while on shift",
+      "description": "Profile hub with clock icon, yellow Start Break and red End Shift buttons and rows for shifts, time off and settings.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "6b378ddf336bde2e"
+    },
+    {
+      "id": "vh9w0yzp",
+      "file": "20180212_040557000_iOS.png",
+      "title": "Choose business list with one option",
+      "description": "Selection screen with a single business row highlighted and ticked, and Cancel.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "b506ae5f2f5bc8dd"
+    },
+    {
+      "id": "4ycx7zve",
+      "file": "20180212_040634000_iOS.png",
+      "title": "Start screen: set up business or join team",
+      "description": "Logo and scheduling tagline with blue business setup, grey join team and outlined log in buttons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "548e670be2ce5663"
+    },
+    {
+      "id": "bywxeps2",
+      "file": "20180220_004001000_iOS.png",
+      "title": "Business or team choice before sign-up",
+      "description": "Logo and tagline above Set Up Your Business, Join Your Team and a log in button, the opening screen of a signup session.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2f44e26293f17288"
+    },
+    {
+      "id": "51xdn6x4",
+      "file": "20180220_004009000_iOS.png",
+      "title": "Business sign-up with social or email",
+      "description": "Sign Up form with Facebook and Google buttons and name and email fields.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d73fa1e73eecf8bc"
+    },
+    {
+      "id": "nw9p6rh6",
+      "file": "20180220_004019000_iOS.png",
+      "title": "Sign-up typing name with keyboard",
+      "description": "Scrolled sign-up with the name filled, email empty and the keyboard showing Next.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "7c68a8974f3970dc"
+    },
+    {
+      "id": "varvs0et",
+      "file": "20180220_004032000_iOS.png",
+      "title": "Sign-up email entered, ready to submit",
+      "description": "Both sign-up fields filled with the email keyboard and a Go key.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "06070fb211d34717"
+    },
+    {
+      "id": "dkxbgc0j",
+      "file": "20180220_004035000_iOS.png",
+      "title": "Terms and conditions accept dialog",
+      "description": "Dimmed sign-up with a centred modal linking the terms and offering Accept or Decline.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "dc47380f68c382bb"
+    },
+    {
+      "id": "jtmrxhtr",
+      "file": "20180220_004040000_iOS.png",
+      "title": "Find your workplace nearby results",
+      "description": "Search field over a list of nearby businesses with pin icons and addresses, attributed to Google.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "1c1f1d0f6427dd25"
+    },
+    {
+      "id": "ds2p23ns",
+      "file": "20180220_004151000_iOS.png",
+      "title": "Workplace confirmation card with photo",
+      "description": "Popup over search results with a building photo, business details and a Yes, This Is My Workplace button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "58025688353c119a"
+    },
+    {
+      "id": "mj8hhvx5",
+      "file": "20180220_004200000_iOS.png",
+      "title": "Creating business account, progress starting",
+      "description": "Loading screen with the business name, a barely filled progress bar and a handwritten-style payroll tip.",
+      "tags": [
+        "Signup",
+        "Loading Indicator",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "f6c91757e8e8522c"
+    },
+    {
+      "id": "x8aty3xq",
+      "file": "20180220_004206000_iOS.png",
+      "title": "Creating account halfway with template tip",
+      "description": "Account creation progress about halfway, with a tip about scheduling from templates.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Loading Indicator",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "526723e6c19fcbfe"
+    },
+    {
+      "id": "5q58m38k",
+      "file": "20180220_004210000_iOS.png",
+      "title": "Account creation with security claim",
+      "description": "Progress bar mostly filled above a handwritten-style line about being ranked first for security.",
+      "tags": [
+        "Signup",
+        "Loading Indicator",
+        "Text Field"
+      ],
+      "hash": "5029b13c45935eef"
+    },
+    {
+      "id": "ntftdsq0",
+      "file": "20180220_004214000_iOS.png",
+      "title": "Account creation progress complete",
+      "description": "Full progress bar with the business name and the templates tip just before the next screen.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Loading Indicator",
+        "Banner"
+      ],
+      "hash": "bdc2ab3098380587"
+    },
+    {
+      "id": "fm7t7wr0",
+      "file": "20180220_004218000_iOS.png",
+      "title": "Done-for-you schedule setup offer",
+      "description": "Welcome page with gear illustration, Upload Your Schedule button, a skip option and a chat link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fa8f9978dfdaec59"
+    },
+    {
+      "id": "9ehwbwvh",
+      "file": "20180220_004237000_iOS.png",
+      "title": "Upload schedule with support chat bubble",
+      "description": "Upload instructions with button and empty photo slot, and a support person's chat message popping up below.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "acc133415211a9fd"
+    },
+    {
+      "id": "2284ss00",
+      "file": "20180220_004246000_iOS.png",
+      "title": "Schedule photo source action sheet",
+      "description": "Dimmed upload screen with Take Photo, Choose Existing Photo and Cancel.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Dialog",
+        "Icon"
+      ],
+      "hash": "306b36630d0fa67e"
+    },
+    {
+      "id": "f4ndgaxv",
+      "file": "20180220_004343000_iOS.png",
+      "title": "Camera access primer dialog",
+      "description": "Custom modal with camera icon explaining access is for schedule photos, with Enable and Not Now.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Toast"
+      ],
+      "hash": "2a743c517c8749af"
+    },
+    {
+      "id": "9aw1mz3c",
+      "file": "20180220_004346000_iOS.png",
+      "title": "System camera permission alert",
+      "description": "Dimmed upload screen with the system dialog requesting camera access.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "311ab37aacc96e08"
+    },
+    {
+      "id": "s3zj49yw",
+      "file": "20180220_004450000_iOS.png",
+      "title": "Camera viewfinder capturing spreadsheet",
+      "description": "Photo capture view aimed at an on-screen staff spreadsheet, with shutter, flip camera and Cancel.",
+      "tags": [
+        "Other Content",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Photo"
+      ],
+      "hash": "7f22e75c7db0671a"
+    },
+    {
+      "id": "fv3vp74n",
+      "file": "20180220_004456000_iOS.png",
+      "title": "Review captured spreadsheet photo",
+      "description": "Black review screen showing the shot of a spreadsheet with Retake and Use Photo.",
+      "tags": [
+        "Other Content",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7b624839ada4965f"
+    },
+    {
+      "id": "jpma2q11",
+      "file": "20180220_004502000_iOS.png",
+      "title": "Schedule photo uploading with spinner",
+      "description": "Thumbnail with an orange progress ring and remove button beside an empty slot.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "691257d051d45020"
+    },
+    {
+      "id": "3qhdys3q",
+      "file": "20180220_004513000_iOS.png",
+      "title": "Schedule photo attached and ready",
+      "description": "Uploaded thumbnail with remove button next to a dashed slot, with Send in the bar.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "de73098475b57433"
+    },
+    {
+      "id": "k38z9f9e",
+      "file": "20180220_004522000_iOS.png",
+      "title": "Schedule uploaded success with thumbs up",
+      "description": "Success page with a thumbs up illustration, follow-up promise and a link to explore the app.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "daced051765a4dad"
+    },
+    {
+      "id": "hb4t29pz",
+      "file": "20180220_004540000_iOS.png",
+      "title": "New account empty schedule with add hint",
+      "description": "Schedule tab with date strip and no shifts, prompting to tap plus to add one.",
+      "tags": [
+        "Schedule",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5587b069eda2d07a"
+    }
+  ]
+}

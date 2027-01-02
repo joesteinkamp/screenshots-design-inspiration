@@ -1,0 +1,207 @@
+{
+  "name": "Cecilia",
+  "category": "Business Operations",
+  "styles": [
+    "Dark Mode",
+    "Information-dense"
+  ],
+  "tags": [
+    "SaaS Dashboard",
+    "Analytics",
+    "AI-powered Transcription/Chat",
+    "Grid Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "nrvdve85",
+      "file": "6494b76339e80a926b0f3b1c_request.png",
+      "title": "Tilted mockup of a jobs data table",
+      "description": "Small perspective rendering of a table page with sidebar, filter bar and coloured status badges on a mostly white canvas.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Pagination"
+      ],
+      "hash": "9fa8e2687e11d7d1"
+    },
+    {
+      "id": "qw68ef4z",
+      "file": "656f8196ba75593cc5dce721_Cecilia-Review-show-description-_-narrative.png",
+      "title": "AI document review panel beside email list",
+      "description": "E-discovery results table with AI tag decisions and a reasoning popover, next to a side panel showing review progress and tag toggles.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "9828205c95c2264f"
+    },
+    {
+      "id": "xggqnhw3",
+      "file": "656f81a8ab604768aa8b5e04_Cecilia-depo-summary-page-line-1.png",
+      "title": "Deposition viewer with AI page-line summaries",
+      "description": "Dark-framed viewer with witness video and overview at left, transcript pages in the middle and expandable topic summaries at right.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Page Control",
+        "Search Bar"
+      ],
+      "hash": "8108f24a1af6f656"
+    },
+    {
+      "id": "cdgjyam3",
+      "file": "65a6aeb04553490b31424640_Screenshot-2023-06-06-at-4-1-p-800.png",
+      "title": "Transcript highlight with tags and notes popover",
+      "description": "Deposition viewer with a highlighted passage, a floating card of applied tags and threaded notes, and a tag tally list beside the video.",
+      "tags": [
+        "Video Player",
+        "Chat Bot",
+        "Media Editor",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "aa20f9ab628e94a7"
+    },
+    {
+      "id": "362558cr",
+      "file": "65a6aeb0541e2f2347c599e1_Pace Settings-p-800.png",
+      "title": "Review pace metrics with burndown chart",
+      "description": "Metrics tab with team and reviewer pace figures, a document burndown area chart with projected line and a completion date settings popover.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Carousel",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "370fab10b7b33527"
+    },
+    {
+      "id": "gkc07jfz",
+      "file": "65a6aeb07fcefe733519e43f_Analytics-p-800.png",
+      "title": "Legal matters analytics card dashboard",
+      "description": "Grid of widgets with donut charts, a notices line chart, a custodian area chart with tooltip, top custodians list and coloured type tiles.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "f51e38a3b1a724fc"
+    },
+    {
+      "id": "4mkrg8qt",
+      "file": "65a6aeb0cb1f525a6f91da85_Dashboard-p-800.png",
+      "title": "Repository system overview dashboard",
+      "description": "Dashboard with four metric tiles over donut, bar and line chart cards, including a multicolour status bar chart, and a dark icon rail.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Badge",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "0b0c70e5cd0ccf26"
+    },
+    {
+      "id": "9frdndsn",
+      "file": "65a6aeb14553490b31424681_Screenshot-2023-06-06-at-4-p-800.png",
+      "title": "Depositions list with witness work product",
+      "description": "Table of depositions with witness photos, helpfulness meters, alignment and page details, edit history and tag counts per row.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Avatar",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "c59e58583e3f30b9"
+    },
+    {
+      "id": "qpqnyrbc",
+      "file": "65a6aeb1c63d9f3e247ae089_Cecilia Hero-p-800.png",
+      "title": "AI assistant chat beside corpus analytics",
+      "description": "Filter sidebar, date histogram and topic bars in the centre, and a right chat panel answering a question with source links.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5e3ed1ec8e8842d0"
+    },
+    {
+      "id": "q5ay58bp",
+      "file": "65a6d9f2a06393bd5ecb4bb9_homepage-hero-section-p-1080.png",
+      "title": "Desktop monitor mockup of document search",
+      "description": "Marketing graphic of a computer monitor showing a filtered document results table, set over teal circle and coral square shapes.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Accordion",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "7aec676c2a08f28a"
+    },
+    {
+      "id": "xxy4q3x9",
+      "file": "65a6e9f20346460086619a0a_Screenshot-2023-06-06-at-4.54-1-p-800.png",
+      "title": "Transcript search beside deposition exhibit",
+      "description": "Split viewer with in-transcript search matches highlighted, tag cards in the margin and an exhibit notice document open on the right.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "09a3882743ef6c36"
+    },
+    {
+      "id": "rqtewdyg",
+      "file": "65a6ea2a302a470af329771b_Frame-1920-1-p-800.png",
+      "title": "Collected chat messages review by custodian",
+      "description": "Three-pane view with a custodian list, conversation list and message thread showing edited and deleted text highlighted, with an Export button.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "8066e1cc992780f9"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Sana AI",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Clean",
+    "Modern"
+  ],
+  "tags": [
+    "AI-first",
+    "Enterprise SaaS",
+    "Dashboard",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "fjdsvrb0",
+      "file": "Screenshot 2024-11-29 at 9.42.29 AM.png",
+      "title": "Meeting recording preferences with calendar preview",
+      "description": "Onboarding step with radio options for which meetings to record and who gets summaries, beside a demo day calendar of meetings to be joined.",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "6478853073843333"
+    },
+    {
+      "id": "yzm4manr",
+      "file": "Screenshot 2024-11-29 at 9.42.35 AM.png",
+      "title": "Name the meeting assistant with live preview",
+      "description": "Onboarding step with name and profile image fields, Back and Continue buttons, and a preview card of how the assistant appears in meetings.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "0144782dd3bb9e94"
+    },
+    {
+      "id": "pbmy3px4",
+      "file": "Screenshot 2024-11-29 at 9.42.43 AM.png",
+      "title": "Connect knowledge sources, none connected",
+      "description": "Onboarding step with four integration cards for drive, notes, SharePoint and wiki sources, a disabled Continue button and a skip link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "44deb1ac5d01ddae"
+    },
+    {
+      "id": "ymf1s4d5",
+      "file": "Screenshot 2024-11-29 at 9.42.58 AM.png",
+      "title": "Connect knowledge sources, one syncing",
+      "description": "Same four integration cards with the first marked connected and syncing, and the primary button changed to Complete.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "221053cb08382e60"
+    },
+    {
+      "id": "y68sbb08",
+      "file": "Screenshot 2024-11-29 at 9.43.06 AM.png",
+      "title": "Upgrade plan modal with three pricing tiers",
+      "description": "Overlay comparing Free, Team and Enterprise columns with an annual savings toggle, feature checklists and a button per plan.",
+      "tags": [
+        "Pricing",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button"
+      ],
+      "hash": "af2b5695e8b6fce4"
+    },
+    {
+      "id": "sz4851v2",
+      "file": "Screenshot 2024-11-29 at 9.43.16 AM.png",
+      "title": "AI assistant home with suggested task cards",
+      "description": "Workspace start page with left sidebar, assistant tabs, cards for meeting summaries and demo tasks, a knowledge search panel and a prompt composer.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "a598937da7e5aa72"
+    },
+    {
+      "id": "935xbfw4",
+      "file": "Screenshot 2024-11-30 at 9.46.41 AM.png",
+      "title": "Integration ready email with suggested questions",
+      "description": "Email in an inbox view announcing a finished file sync, followed by sample questions drawn from documents, each with an ask button.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "03a5075af91d263f"
+    }
+  ]
+}

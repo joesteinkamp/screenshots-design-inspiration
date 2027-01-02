@@ -1,0 +1,645 @@
+{
+  "name": "Shiftgig",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Material Design",
+    "Flat Design",
+    "Blue Accents",
+    "Mixed Light & Dark"
+  ],
+  "tags": [
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "hva54av4",
+      "file": "Android_Screenshot_20180320-124014.png",
+      "title": "Grouped shift notifications in the shade",
+      "description": "Android notification shade with a collapsed group of available shift alerts and a Clear All action over the home screen.",
+      "tags": [
+        "Home",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "7dac2ce30ed7f1ee"
+    },
+    {
+      "id": "22d1vwgr",
+      "file": "Android_Screenshot_20180320-124029.png",
+      "title": "Expanded shift notification group",
+      "description": "Notification shade with the shift alerts expanded into separate cards, each with role and date.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "bf9bb77ec4b91f63"
+    },
+    {
+      "id": "rjj888ys",
+      "file": "Android_Screenshot_20190516-095806.png",
+      "title": "Welcome slide of shift work onboarding",
+      "description": "First carousel slide with a phone mockup on green, welcome copy, Skip, page dots and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f7e89fb8d51a7028"
+    },
+    {
+      "id": "231rsn6z",
+      "file": "Android_Screenshot_20190516-095810.png",
+      "title": "Onboarding slide on browsing shift marketplace",
+      "description": "Second slide with a shift calendar mockup on orange, copy about weekly pay, Skip and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6146b9be77b4cd38"
+    },
+    {
+      "id": "g9hra3w4",
+      "file": "Android_Screenshot_20190516-095813.png",
+      "title": "Onboarding slide on event venue shifts",
+      "description": "Final slide with a shift detail map mockup on blue, copy on venue types, Skip and Done.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "894f8217a2f25022"
+    },
+    {
+      "id": "rjgbmkdt",
+      "file": "Android_Screenshot_20190516-095817.png",
+      "title": "Photo splash screen with log in button",
+      "description": "Launch screen with a dark street photo, logo, large tagline, full-width log in button and version number.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4d6cbaff82892cf3"
+    },
+    {
+      "id": "ft8530xs",
+      "file": "Android_Screenshot_20190516-095822.png",
+      "title": "Email and password log in form",
+      "description": "Log in screen with two underlined fields, a disabled button and a forgot password link.",
+      "tags": [
+        "Login",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "189708d69454be27"
+    },
+    {
+      "id": "811s3rbm",
+      "file": "Android_Screenshot_20190516-095825.png",
+      "title": "Forgot password email entry",
+      "description": "Password reset screen with instructions, an email field in focus and a disabled reset button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "224415c1595c428f"
+    },
+    {
+      "id": "hmcqx718",
+      "file": "Android_Screenshot_20190516-111111.png",
+      "title": "Feature intro for clocking in by location",
+      "description": "Single-card explainer with a phone, map pin and stopwatch illustration on purple and a Got It button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b6c53946d5157722"
+    },
+    {
+      "id": "7s09c1z3",
+      "file": "Android_Screenshot_20190516-111115.png",
+      "title": "Location permission priming screen",
+      "description": "Plain screen with a pin icon explaining location is needed to clock in, with allow permission button and Cancel.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "85a05de91de6b5f8"
+    },
+    {
+      "id": "weyvg2gd",
+      "file": "Android_Screenshot_20190516-111119.png",
+      "title": "System location permission over priming screen",
+      "description": "Android Allow or Deny dialog for device location on top of the dimmed share your location explainer.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "06dcc0b55b73810c"
+    },
+    {
+      "id": "wbzqqs85",
+      "file": "Android_Screenshot_20190516-111131.png",
+      "title": "Home shift card with clock in button",
+      "description": "Today's shift card with role, pay, hours, meeting location and onsite contact, a large Clock In button and a decline link.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f334128ee51ed132"
+    },
+    {
+      "id": "gjtqfafs",
+      "file": "Android_Screenshot_20190516-111305.png",
+      "title": "Find shifts week strip with claimed shift",
+      "description": "Week calendar header with highlighted days over a claimed shift row marked with a green check, and bottom tabs.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tile",
+        "Tab",
+        "Date Picker"
+      ],
+      "hash": "9e8e059d30452b45"
+    },
+    {
+      "id": "3c2scjt0",
+      "file": "Android_Screenshot_20190516-111310.png",
+      "title": "Available shifts list under week calendar",
+      "description": "Find shifts view with a selected day and rows showing employer, role, hours, total pay and distance.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile"
+      ],
+      "hash": "8916d65e80ec38d3"
+    },
+    {
+      "id": "gg85n5jq",
+      "file": "Android_Screenshot_20190516-111316.png",
+      "title": "Unavailable shifts with get notified header",
+      "description": "Scrolled shift list under the week strip with a section of currently unavailable shifts offering notification.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile",
+        "Tab"
+      ],
+      "hash": "e43c823926db6dd5"
+    },
+    {
+      "id": "dbda6s62",
+      "file": "Android_Screenshot_20190516-111321.png",
+      "title": "Month calendar above unavailable shifts",
+      "description": "Full month grid with green claimed days and dots for open days, above the unavailable shifts section.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tile",
+        "Text Field",
+        "Badge",
+        "Card"
+      ],
+      "hash": "36dfa83b6f73f6f8"
+    },
+    {
+      "id": "14v7y02p",
+      "file": "Android_Screenshot_20190516-111326.png",
+      "title": "Month calendar above available shifts",
+      "description": "Month grid with claimed days circled and a selected date, above the available shifts list.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tab",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "eead8b64eb4d2b18"
+    },
+    {
+      "id": "hsjdfkr9",
+      "file": "Android_Screenshot_20190516-111334.png",
+      "title": "Empty upcoming shifts message",
+      "description": "Upcoming tab with only a bold message that there are no upcoming shifts and blank space.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "e43b1b4d00d74776"
+    },
+    {
+      "id": "959bvzyj",
+      "file": "Android_Screenshot_20190516-111342.png",
+      "title": "Worker profile with shift stats cards",
+      "description": "Scrolled profile with contact details, drop counts and cards for past shifts, estimated earnings and skills.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "253f558189a678b2"
+    },
+    {
+      "id": "7btfs8ez",
+      "file": "Android_Screenshot_20190516-111526.png",
+      "title": "Shift detail with pay and map",
+      "description": "Shift page with date, employer, total pay, distance and hours, an embedded map with pin, directions link and description.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Map Pin",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "845871029eb1e328"
+    },
+    {
+      "id": "7cewbf0d",
+      "file": "Android_Screenshot_20190516-111535.png",
+      "title": "Shift detail description and instructions",
+      "description": "Scrolled sections for description, parking, meeting location, onsite contact and the start of requirements.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "2514953a42d11b14"
+    },
+    {
+      "id": "gnt56nc6",
+      "file": "Android_Screenshot_20190516-111540.png",
+      "title": "Shift requirements unchecked, claim disabled",
+      "description": "Shift detail with uniform and equipment checkboxes empty and a greyed Claim Shift button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "91da7921f2e0c688"
+    },
+    {
+      "id": "tr1fmge4",
+      "file": "Android_Screenshot_20190516-111555.png",
+      "title": "Shift requirements checked, claim enabled",
+      "description": "Both requirement boxes ticked with green text and a green Claim Shift button.",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fd67e15bb95032e4"
+    },
+    {
+      "id": "sc9x0tqz",
+      "file": "Android_Screenshot_20190516-111607.png",
+      "title": "Shift detail with pay breakdown expanded",
+      "description": "Pay details open showing hourly rate, expected total and estimated payday above the map.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Map Pin"
+      ],
+      "hash": "29e458f2e7429b18"
+    },
+    {
+      "id": "xcky37vd",
+      "file": "Android_Screenshot_20190516-111613.png",
+      "title": "Full-screen map of shift location",
+      "description": "Large street map with a red pin and nearby places, above a panel naming the employer and role.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a3845c4658b433a6"
+    },
+    {
+      "id": "x5c095xd",
+      "file": "Android_Screenshot_20190516-111627.png",
+      "title": "Network error with try again",
+      "description": "Shift detail error state with an exclamation circle, connection message and outlined Try Again button.",
+      "tags": [
+        "Error",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fc1a45f4cf55d08c"
+    },
+    {
+      "id": "x2zwsssj",
+      "file": "Android_Screenshot_20190516-111719.png",
+      "title": "Claimed multi-day shift with banner",
+      "description": "Shift detail with a green you're working this shift banner, view all dates link, total pay, map and directions.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0d9d4fdba4116375"
+    },
+    {
+      "id": "qmwpmf7e",
+      "file": "Android_Screenshot_20190516-111725.png",
+      "title": "Multi-day shift series dates list",
+      "description": "Notice card about a series above rows for each shift date with hours, address and pay.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5c96590e023a8a10"
+    },
+    {
+      "id": "q7q0fqq5",
+      "file": "Android_Screenshot_20190516-111855.png",
+      "title": "Server unreachable overlay on upcoming shifts",
+      "description": "Upcoming tab with a large warning triangle, connection message and Retry button over the empty state.",
+      "tags": [
+        "Error",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "b4806a5c1c7571fe"
+    },
+    {
+      "id": "2a9rzyrv",
+      "file": "Android_Screenshot_20190516-112039.png",
+      "title": "Confirm start time clock-in dialog",
+      "description": "Dialog showing the start time with Edit, Cancel and Confirm actions over the dimmed shift card.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "43e6261321e301ca"
+    },
+    {
+      "id": "rs1khtgk",
+      "file": "Android_Screenshot_20190516-112050.png",
+      "title": "Clock face picker for start time",
+      "description": "Android analog time picker with green header and AM selected, over the dimmed shift screen.",
+      "tags": [
+        "Timer & Clock",
+        "Time Picker",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "648b6975b7fa8f93"
+    },
+    {
+      "id": "58atk0b7",
+      "file": "Android_Screenshot_20190516-112056.png",
+      "title": "Clocking in progress dialog",
+      "description": "Spinner dialog asking to wait while clocking in, over the dimmed shift card.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Loading Indicator"
+      ],
+      "hash": "1b090b5c81e06795"
+    },
+    {
+      "id": "vk941xhq",
+      "file": "Android_Screenshot_20190516-112111.png",
+      "title": "Home card in clocked-in state",
+      "description": "Shift card with a clocked in check and time and a Clock Out button, followed by recommended shifts.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "63dd5cbc3d1160cc"
+    },
+    {
+      "id": "vyjv2gv7",
+      "file": "Android_Screenshot_20190516-112122.png",
+      "title": "Recommended shifts card list on home",
+      "description": "Explanatory heading above stacked shift cards with date, role, employer, pay and hours.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "04a6e55d38f5ac4b"
+    },
+    {
+      "id": "m1vk61r7",
+      "file": "Android_Screenshot_20190516-112150.png",
+      "title": "Timecard options for a missed shift",
+      "description": "Timecard screen with speech bubble art, shift summary, details link and rows for sent home or did not work.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3e61618e568e64c5"
+    },
+    {
+      "id": "z7khj0nn",
+      "file": "Android_Screenshot_20190516-112158.png",
+      "title": "Client approval yes or no question",
+      "description": "Timecard step asking if the client approved skipping the shift, with red No and green Yes buttons at the bottom.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "6225169a35becbea"
+    },
+    {
+      "id": "ak8f474z",
+      "file": "Android_Screenshot_20190516-112202.png",
+      "title": "Timecard explanation text field with keyboard",
+      "description": "Free-text field with a 500-character counter, send icon and keyboard open.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "6f02a1214bace53f"
+    },
+    {
+      "id": "m8556mbn",
+      "file": "Android_Screenshot_20190516-112215.png",
+      "title": "Timecard submission confirmation",
+      "description": "Confirmation screen saying everything has been received, with a full-width Close button.",
+      "tags": [
+        "Confirmation",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "af03815d3e6ab0af"
+    },
+    {
+      "id": "2c1gqx94",
+      "file": "Android_Screenshot_20190516-112227.png",
+      "title": "Confirm end time clock-out dialog",
+      "description": "Dialog showing the end time with Edit, Cancel and Confirm over the dimmed home screen.",
+      "tags": [
+        "Action Option",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "842a062ba2e14026"
+    },
+    {
+      "id": "558w00vq",
+      "file": "Android_Screenshot_20190516-112230.png",
+      "title": "Break start time prompt",
+      "description": "Dialog asking when the break began, with a link for not taking one and edit, cancel and confirm actions.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2055794e20e584f2"
+    },
+    {
+      "id": "myp82wxr",
+      "file": "Android_Screenshot_20190516-112239.png",
+      "title": "Clock face picker for break start",
+      "description": "Analog time picker labelled break start time, stacked over the dimmed dialog and shift card.",
+      "tags": [
+        "Timer & Clock",
+        "Time Picker",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "69af7da85081f677"
+    },
+    {
+      "id": "cgm61sf1",
+      "file": "Android_Screenshot_20190516-112244.png",
+      "title": "Confirm no break taken dialog",
+      "description": "Are you sure dialog layered over the break time prompt, with Cancel and Confirm.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "dce0b905c6b69ff5"
+    },
+    {
+      "id": "9qze9wvv",
+      "file": "Android_Screenshot_20190516-112248.png",
+      "title": "Clocking out progress dialog",
+      "description": "Spinner dialog asking to wait while clocking out, over the clocked-in shift card.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Toast"
+      ],
+      "hash": "81126f5f9393dbe3"
+    },
+    {
+      "id": "42b31kfg",
+      "file": "Android_Screenshot_20190516-112254.png",
+      "title": "Shift rating with empty stars",
+      "description": "Feedback screen asking to rate the shift with five grey stars and a Submit button.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5ee1b1dbcf8f9591"
+    },
+    {
+      "id": "0qex5rr9",
+      "file": "Android_Screenshot_20190516-112257.png",
+      "title": "Five-star shift rating with comment box",
+      "description": "All stars filled, revealing a tell us more text box above Submit.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6d1d25954bdd98cb"
+    },
+    {
+      "id": "ccm755hy",
+      "file": "Android_Screenshot_20190516-112311.png",
+      "title": "Submitting feedback progress dialog",
+      "description": "Loading dialog over the dimmed five-star feedback form.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Dialog",
+        "Loading Indicator"
+      ],
+      "hash": "ccf0c188b5b028f2"
+    },
+    {
+      "id": "mcb5sa9r",
+      "file": "Android_Screenshot_20190516-112318.png",
+      "title": "Home card showing time entered",
+      "description": "Completed shift card with a check, time entered and hours, above recommended shifts and bottom tabs.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "439fe6658bfa8ba8"
+    }
+  ]
+}

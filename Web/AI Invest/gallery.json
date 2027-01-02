@@ -1,0 +1,61 @@
+{
+  "name": "AI Invest",
+  "category": "Investing & Markets",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Clean Typography"
+  ],
+  "tags": [
+    "AI",
+    "Chat Interface",
+    "Finance"
+  ],
+  "screenshots": [
+    {
+      "id": "g6dzc1cw",
+      "file": "Screenshot 2024-03-27 at 4.25.59 PM.png",
+      "title": "Stock screener results ranked by PE ratio",
+      "description": "Natural-language screener page with a criteria chip, metric tabs, a paginated results table of ten stocks with valuation columns, a download button and a delayed-data banner.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Pagination",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "4b34f188f4abd960"
+    },
+    {
+      "id": "96n2656b",
+      "file": "Screenshot 2024-03-27 at 4.26.58 PM.png",
+      "title": "Dark AI stock search hero with suggestions",
+      "description": "Dark landing page with a large headline typing itself, an ask box expanded into a dropdown of recent and suggested stock queries, and rows of example prompt chips.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "c30661e2924c33b5"
+    },
+    {
+      "id": "k2w4qqwc",
+      "file": "Screenshot 2024-03-27 at 4.28.22 PM.png",
+      "title": "Stock screener results by weekly trading volume",
+      "description": "Screener results for a high-volume query: one criteria chip, metric tabs and a ten-row table with price, percent change and weekly volume columns, with pagination.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Pagination",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ada45fd76fe9e840"
+    }
+  ]
+}

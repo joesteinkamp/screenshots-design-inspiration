@@ -1,0 +1,435 @@
+{
+  "name": "Comixology",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Teal Accents"
+  ],
+  "tags": [
+    "Amazon Sign-in",
+    "Carousel",
+    "Comic Reader",
+    "Library View",
+    "Grid Layout",
+    "Subscription Paywall"
+  ],
+  "screenshots": [
+    {
+      "id": "rdfd6b3w",
+      "file": "IMG_6958.png",
+      "title": "Sign in with Amazon or native account",
+      "description": "Green login screen with logo tagline, two sign-in buttons split by an or divider and a new user note.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f63f8b93a8577718"
+    },
+    {
+      "id": "p7fz0zb1",
+      "file": "IMG_6959.png",
+      "title": "Amazon permission consent in web view",
+      "description": "In-app browser asking to allow access to the user's profile name and email, with an Allow button and Cancel.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "243a17983c4b6f46"
+    },
+    {
+      "id": "3fmffmym",
+      "file": "IMG_6960.png",
+      "title": "Unlimited free preview welcome overlay",
+      "description": "Dark overlay announcing seven free days of unlimited reading with an OK button and terms link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5df59e723cb6f316"
+    },
+    {
+      "id": "grrsnjs8",
+      "file": "IMG_6962.png",
+      "title": "Comics discover home with featured banner",
+      "description": "Discover tab with a carousel banner, page dots and horizontal cover rows with See All, above four tabs.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "d9619ae97abf0a39"
+    },
+    {
+      "id": "jawkvz23",
+      "file": "IMG_6963.png",
+      "title": "Comic book details with borrow button",
+      "description": "Book page with cover, rating, age and HD tags, Borrow and Wish List buttons, credits and summary.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "235f6dd99b7471b1"
+    },
+    {
+      "id": "t47f012f",
+      "file": "IMG_6964.png",
+      "title": "Added to wish list alert",
+      "description": "Alert confirming the item joined the wish list, with Dismiss, over book details with the button now ticked.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "85dec4f84e874962"
+    },
+    {
+      "id": "ad1w2b3t",
+      "file": "IMG_6965.png",
+      "title": "Subscription catalogue list with borrow buttons",
+      "description": "Vertical list of comic covers with titles, star ratings, Borrow buttons and age and HD tags.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "a419858da1e9ba3c"
+    },
+    {
+      "id": "e9p4yz15",
+      "file": "IMG_6966.png",
+      "title": "Comic search initial state with keyboard",
+      "description": "Empty search with a magnifier icon, a hint to try a title, publisher or creator, and keyboard open.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Keyboard Key",
+        "Text Field",
+        "Loading Indicator"
+      ],
+      "hash": "316c1135235ceb07"
+    },
+    {
+      "id": "8dgcvq5a",
+      "file": "IMG_6967.png",
+      "title": "Comic search results by category",
+      "description": "Results with tabs for novels, series and issues, showing top matches with covers, ratings and Wish List buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "7150b7b0994a9324"
+    },
+    {
+      "id": "rj8cakhm",
+      "file": "IMG_6968.png",
+      "title": "Comic series page with volume list",
+      "description": "Series header with cover and book count, synopsis and a numbered list of volumes with Borrow buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "915ea8c3cde4eb93"
+    },
+    {
+      "id": "45ztpbqf",
+      "file": "IMG_6969.png",
+      "title": "Smart lists coach overlay with hand gesture",
+      "description": "Dimmed tutorial introducing smart lists, showing a sample hold menu and tap and hold instruction.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "00258ac568c23fb1"
+    },
+    {
+      "id": "929ee7bj",
+      "file": "IMG_6970.png",
+      "title": "Smart lists with wish list and recommendations",
+      "description": "Library tab with cloud switch, Wish List and Recommended cover rows with See All links.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "f6e024f515c066ea"
+    },
+    {
+      "id": "vq9yd9vw",
+      "file": "IMG_6971.png",
+      "title": "Cover long-press action sheet",
+      "description": "Action sheet with Add to Wish List, Book Details and Cancel over the dimmed smart lists.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "af52d7d1d506c069"
+    },
+    {
+      "id": "mftcbr5h",
+      "file": "IMG_6972.png",
+      "title": "Borrowed book details with read button",
+      "description": "Book page showing Read and a ticked Wish List button, with a badge on the Smart Lists tab.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b841e0e93bafe288"
+    },
+    {
+      "id": "gwnq38es",
+      "file": "IMG_6973.png",
+      "title": "Reader gesture tutorial for guided view",
+      "description": "Black overlay with hand icons showing previous, next and double tap to enter or exit guided view.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "df6ead52c98b71d7"
+    },
+    {
+      "id": "d0h1jrm0",
+      "file": "IMG_6974.png",
+      "title": "Reader title page on black",
+      "description": "Full-screen comic page showing only a publisher originals presents logo on black.",
+      "tags": [
+        "Home",
+        "Logo",
+        "Text Field"
+      ],
+      "hash": "8f09056139522c9d"
+    },
+    {
+      "id": "173fwnfc",
+      "file": "IMG_6975.png",
+      "title": "Comic reader page with toolbar",
+      "description": "Comic panel with lettered dialogue, a page counter and Close at top and reader tool icons below.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Progress Indicator"
+      ],
+      "hash": "1453c20037556a7b"
+    },
+    {
+      "id": "fce4dta6",
+      "file": "IMG_6976.png",
+      "title": "Page thumbnail grid in reader",
+      "description": "Pages overlay with a three-column grid of numbered page thumbnails and the current page highlighted.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Carousel",
+        "Divider",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "6c18fd16c6c452c7"
+    },
+    {
+      "id": "r2kn52v1",
+      "file": "IMG_6977.png",
+      "title": "End of book rating and return",
+      "description": "Black end panel with tap-to-rate stars, share icon and Return Book and Smart Lists buttons.",
+      "tags": [
+        "Article Detail",
+        "Rating Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "520eb71f73be0dcc"
+    },
+    {
+      "id": "g9wmnvpd",
+      "file": "IMG_6978.png",
+      "title": "Smart lists with downloads and borrows",
+      "description": "Library tab listing recently downloaded, unlimited borrows and wish list sections with cover thumbnails.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "fef6dc9a00305cf8"
+    },
+    {
+      "id": "t35gakfj",
+      "file": "IMG_6979.png",
+      "title": "Smart lists with reading progress bars",
+      "description": "Library tab with In Progress, Recently Downloaded and borrows rows, covers showing partial green progress bars.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "f7989bbee343e6d7"
+    },
+    {
+      "id": "e5paj4h9",
+      "file": "IMG_6980.png",
+      "title": "Book credits and press quotes page",
+      "description": "Black credits sheet with Close, book title, summary and a series of attributed review quotes.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "a06a903a668463c0"
+    },
+    {
+      "id": "xaws7p6p",
+      "file": "IMG_6981.png",
+      "title": "Full comic page in reader",
+      "description": "Full-screen comic page of small panels and a wide bottom panel, centred on black with no controls.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "4581d1ec53613098"
+    },
+    {
+      "id": "223bx5sv",
+      "file": "IMG_6982.png",
+      "title": "Reader settings with guided view options",
+      "description": "Settings list with fit to width and guided view switches, transition speed slider and letterboxing choices.",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Slider",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "4a861f50290ef199"
+    },
+    {
+      "id": "7xdz4s92",
+      "file": "IMG_6983.png",
+      "title": "Reader settings scrolled to page toggles",
+      "description": "Lower reader settings with animation slider, letterboxing radio list and switches for page display and auto rotate.",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Checkbox",
+        "Slider"
+      ],
+      "hash": "4aef6f2639c3d12a"
+    },
+    {
+      "id": "h92pw795",
+      "file": "IMG_6984.png",
+      "title": "Coach overlay for library sort options",
+      "description": "Dimmed tutorial pointing to the sort drop-down and showing a sample tap and hold menu with a hand icon.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "1361215757c5985e"
+    },
+    {
+      "id": "g77vb5e6",
+      "file": "IMG_6985.png",
+      "title": "My books grid with filter controls",
+      "description": "Library with list toggle, Books or Series segmented control, Refine, title filter and one cover with progress bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "da07db440052b658"
+    },
+    {
+      "id": "fg33thyr",
+      "file": "IMG_6986.png",
+      "title": "Book options long-press sheet",
+      "description": "Action sheet to remove from phone, return, mark unread, edit wish list, view details or select, over the library.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b6a8ab46d3eaf9b0"
+    },
+    {
+      "id": "0ex058kc",
+      "file": "IMG_6987.png",
+      "title": "Quick links menu list",
+      "description": "Dark list of links for free comics, settings, feedback, app info and tips under a back header.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "f294ee7f941e8faf"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "name": "Washington Post",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Text-led",
+    "Blue Accents"
+  ],
+  "tags": [
+    "Card Layout",
+    "Minimalist Navigation",
+    "Social Integration"
+  ],
+  "screenshots": [
+    {
+      "id": "yvhj80jm",
+      "file": "IMG_8320.png",
+      "title": "What's new page introducing Discover",
+      "description": "Black onboarding page with a compass icon zoomed on a phone graphic, text about the new section and Continue.",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ab333c78fd549724"
+    },
+    {
+      "id": "tgga02nf",
+      "file": "IMG_8321.png",
+      "title": "What's new page on moved navigation menu",
+      "description": "Onboarding page magnifying a menu icon at the top of a phone graphic, with navigation notes and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "84098202d5f2f8ba"
+    },
+    {
+      "id": "2athmkx5",
+      "file": "IMG_8322.png",
+      "title": "What's new page on saving stories",
+      "description": "Onboarding page highlighting a plus icon, text about subscriber reading lists, Subscribe and Start Reading.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6bf10e0dce3d3c48"
+    },
+    {
+      "id": "tpdqvyfg",
+      "file": "IMG_8323.png",
+      "title": "Top stories preview with subscribe banner",
+      "description": "Dark newspaper home with section tabs, a preview notice, protest headline with large photo and five-tab bar.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "3fb7b39a57ebb6c3"
+    },
+    {
+      "id": "151340js",
+      "file": "IMG_8324.png",
+      "title": "Live updates timeline on top stories",
+      "description": "Dark feed with a red Live Updates label, headline and timestamped bullet entries above another story.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "4d78045651640d95"
+    },
+    {
+      "id": "ehv55d19",
+      "file": "IMG_8325.png",
+      "title": "Full-bleed photo Discover feed",
+      "description": "Stacked edge-to-edge news photos with large serif headlines overlaid, under a Discover title.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "62677b146f853b2b"
+    },
+    {
+      "id": "0saxaek6",
+      "file": "IMG_8326.png",
+      "title": "Breaking news alerts soft ask",
+      "description": "Centred card with a blue bell, benefit text, Sign up for alerts button and No thanks over a dimmed screen.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "dbecfc4e83456b42"
+    },
+    {
+      "id": "335jtcxt",
+      "file": "IMG_8327.png",
+      "title": "Empty alerts with customize link",
+      "description": "Alerts tab saying there are no new alerts, with an underlined link to alert settings.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bf72e75288bbd585"
+    },
+    {
+      "id": "jc56rg7m",
+      "file": "IMG_8328.png",
+      "title": "Empty reading list",
+      "description": "My Post tab with a My Reading List header and a No Saved Stories message about tapping plus.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "346800cd75f038ef"
+    },
+    {
+      "id": "6vhtbbvb",
+      "file": "IMG_8329.png",
+      "title": "Print edition browser with font size tooltip",
+      "description": "Newspaper page thumbnails in a horizontal row with a downloaded check and a blue coach mark pointing to settings.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "6fa8eba7e90c9e49"
+    },
+    {
+      "id": "z2shfz58",
+      "file": "IMG_8330.png",
+      "title": "Settings with text size slider preview",
+      "description": "Dark settings sheet with account rows, subscription status, system text size toggle, slider and sample quote.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Switch",
+        "Slider"
+      ],
+      "hash": "9122880aa20efe2c"
+    },
+    {
+      "id": "pcy4pn1z",
+      "file": "IMG_8331.png",
+      "title": "Newspaper front page replica reader",
+      "description": "Full print front page shown in a viewer with Back and a page number selector.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "2eb8d8a17a3562bc"
+    },
+    {
+      "id": "yt1r4mth",
+      "file": "IMG_8332.png",
+      "title": "Opinions section headline list",
+      "description": "Dark section tab listing opinion headlines with bylines separated by dividers.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b42245e662dcdf00"
+    },
+    {
+      "id": "75h1kvp1",
+      "file": "IMG_8333.png",
+      "title": "Opinion article card with save and share",
+      "description": "Article shown as a swipeable card with Done, plus and share icons, headline, byline and serif body.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "eefa41996d2361a0"
+    },
+    {
+      "id": "rhczp4d1",
+      "file": "IMG_8334.png",
+      "title": "Opinion article scrolled with inline links",
+      "description": "The same article expanded to full width and scrolled into body text with blue links.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "8137d600e139e9c2"
+    },
+    {
+      "id": "x94f981r",
+      "file": "IMG_8336.png",
+      "title": "Light mode article body text",
+      "description": "Scrolled news article showing only serif paragraphs and an underlined related story link, with no visible controls.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "667778c1b1a54ea8"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Enter the room",
+  "category": "Entertainment",
+  "styles": [
+    "Image-heavy",
+    "Dark Mode"
+  ],
+  "tags": [
+    "AR Experience",
+    "Minimalist Overlays",
+    "Permission Dialog"
+  ],
+  "screenshots": [
+    {
+      "id": "57fhn0v7",
+      "file": "20180623_024509000_iOS.png",
+      "title": "Camera access prompt for AR tracking",
+      "description": "System permission alert on a blank grey screen asking for camera access, with Don't Allow and OK.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "aecd47f8817845dc"
+    },
+    {
+      "id": "1vy3gqm0",
+      "file": "20180623_024516000_iOS.png",
+      "title": "AR experience intro with sponsor logo",
+      "description": "Title screen over a 3D doll and music box, with the experience logo, the presenting humanitarian organisation and a round next arrow.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Logo",
+        "Photo",
+        "Hero Image"
+      ],
+      "hash": "99b1dae8c8827400"
+    },
+    {
+      "id": "y75q6evc",
+      "file": "20180623_024521000_iOS.png",
+      "title": "Space and lighting instructions before AR",
+      "description": "Setup step with a lightbulb-on-floor icon telling the user to have room to walk and good light, above a round next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Illustration"
+      ],
+      "hash": "5834719ea668f90a"
+    },
+    {
+      "id": "bh3s62p8",
+      "file": "20180623_024614000_iOS.png",
+      "title": "AR child's bedroom facing the window",
+      "description": "Immersive 3D scene without visible controls: red curtains, wooden floor with toys and a red dotted rug.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Photo"
+      ],
+      "hash": "7f9c5a80f3505f5e"
+    },
+    {
+      "id": "svee42qb",
+      "file": "20180623_024620000_iOS.png",
+      "title": "AR child's bedroom showing the bed",
+      "description": "Immersive 3D view of a bed with yellow cover, teddy bear, slippers and a panda poster, with no on-screen controls.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Photo"
+      ],
+      "hash": "9b2f4e38c501ca65"
+    }
+  ]
+}

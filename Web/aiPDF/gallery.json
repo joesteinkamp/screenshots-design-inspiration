@@ -1,0 +1,40 @@
+{
+  "name": "aiPDF",
+  "category": "Research & Search",
+  "styles": [],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "gczdt0et",
+      "file": "Screenshot 2024-03-28 at 4.11.04 PM.png",
+      "title": "Document chat with generated summary",
+      "description": "Split view with an equity research PDF on the left and an AI summary and question input on the right.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "816a059fbc965a8a"
+    },
+    {
+      "id": "sq2msfm5",
+      "file": "Screenshot 2024-03-28 at 4.12.06 PM.png",
+      "title": "Document chat answering a question",
+      "description": "PDF viewer beside a chat where a question about success factors gets a headed, bulleted answer.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "585d24df076f229a"
+    }
+  ]
+}

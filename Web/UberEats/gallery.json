@@ -1,0 +1,221 @@
+{
+  "name": "UberEats",
+  "category": "Food & Dining",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Food Delivery",
+    "Marketplace",
+    "Card Layout",
+    "Grid Layout",
+    "Mobile-first"
+  ],
+  "screenshots": [
+    {
+      "id": "ttpajg4h",
+      "file": "Screen Shot 2021-08-11 at 9.19.50 AM.png",
+      "title": "Business and courier promos with city map",
+      "description": "Food delivery landing section with three illustrated calls to action above a map of cities with pins.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Illustration",
+        "Map Pin",
+        "Text Field"
+      ],
+      "hash": "ef4edbb922771b78"
+    },
+    {
+      "id": "n27sj3v8",
+      "file": "Screen Shot 2021-08-11 at 9.19.57 AM.png",
+      "title": "Cities map with alphabetical city list",
+      "description": "Map of delivery pins with one city highlighted, followed by a four-column list of city links.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "437d7110d54a74ce"
+    },
+    {
+      "id": "b72krj00",
+      "file": "Screen Shot 2021-08-11 at 9.20.11 AM.png",
+      "title": "City food delivery landing with hero",
+      "description": "Illustrated food banner with address field and Find Food, then breadcrumbs, intro text and category cards.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Hero Image",
+        "Grid List"
+      ],
+      "hash": "38ea247393bcb6d9"
+    },
+    {
+      "id": "14a6fg5h",
+      "file": "Screen Shot 2021-08-11 at 9.20.21 AM.png",
+      "title": "Food category grid on city page",
+      "description": "City delivery page with two rows of illustrated cuisine tiles and the start of a local favourites section.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Button",
+        "Divider"
+      ],
+      "hash": "11a2e9a88268c746"
+    },
+    {
+      "id": "p5x71yjq",
+      "file": "Screen Shot 2021-08-11 at 9.20.40 AM.png",
+      "title": "Restaurant carousels by collection",
+      "description": "Rows of restaurant photo cards with offers, ratings and delivery times for national, exclusive and fast picks.",
+      "tags": [
+        "Shop & Storefront",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Rating Control",
+        "Divider"
+      ],
+      "hash": "0321e2dd22a88b90"
+    },
+    {
+      "id": "hq3jcwx6",
+      "file": "Screen Shot 2021-08-11 at 9.22.20 AM.png",
+      "title": "Restaurant menu page too far to deliver",
+      "description": "Burger restaurant page with a dimmed hero warning about distance, menu category tabs and priced item cards.",
+      "tags": [
+        "Shop & Storefront",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "117ee2c486a8a978"
+    },
+    {
+      "id": "493wptga",
+      "file": "Screen Shot 2021-08-11 at 9.22.27 AM.png",
+      "title": "Menu section grid with sticky category tabs",
+      "description": "Breakfast meals shown as three columns of item cards with prices and photos under a pinned category bar and cart.",
+      "tags": [
+        "Shop & Storefront",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Grid List"
+      ],
+      "hash": "b0475789326cee4a"
+    },
+    {
+      "id": "yvza92r9",
+      "file": "Screen Shot 2021-08-11 at 9.23.13 AM.png",
+      "title": "Meal detail modal with drink selection",
+      "description": "Item dialog with a large food photo, required drink choice, customize link, quantity stepper and add to order button.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "a029585722441ad2"
+    },
+    {
+      "id": "wgaazdbw",
+      "file": "Screen Shot 2021-08-11 at 9.23.21 AM.png",
+      "title": "Meal options with ingredient quantity steppers",
+      "description": "Scrolled item modal with drink radio options and plus and minus controls for each included ingredient.",
+      "tags": [
+        "Order Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "c5b401acea7cb543"
+    },
+    {
+      "id": "gzbvd7hf",
+      "file": "Screen Shot 2021-08-11 at 9.23.26 AM.png",
+      "title": "Ingredient maxed with updated price",
+      "description": "Item modal with one topping raised to five, its plus button disabled and the add button total increased.",
+      "tags": [
+        "Order Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider"
+      ],
+      "hash": "1351396f260cdbc0"
+    },
+    {
+      "id": "hg2eb3ve",
+      "file": "Screen Shot 2021-08-11 at 9.23.35 AM.png",
+      "title": "Cart popover over restaurant menu",
+      "description": "Floating cart panel with one item and modifiers and a checkout button, the added menu card outlined with a count.",
+      "tags": [
+        "Shop & Storefront",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "5eca14617ce278b9"
+    },
+    {
+      "id": "7dj28e1e",
+      "file": "Screen Shot 2021-08-11 at 9.23.50 AM.png",
+      "title": "Delivery checkout with map and summary",
+      "description": "Two-column checkout with route map, address, delivery time and payment on the left and totals, tip chips and Place order.",
+      "tags": [
+        "Checkout",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Progress Indicator"
+      ],
+      "hash": "8e924a831ba47f40"
+    },
+    {
+      "id": "755sqfrs",
+      "file": "Screen Shot 2021-08-11 at 9.23.59 AM.png",
+      "title": "Checkout scrolled to order items",
+      "description": "Lower checkout view showing delivery, payment, promo code and the item list beside the order total and tip.",
+      "tags": [
+        "Order Confirmation",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button"
+      ],
+      "hash": "ed640280e43b4ed9"
+    }
+  ]
+}

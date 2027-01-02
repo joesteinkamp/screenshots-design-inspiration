@@ -1,0 +1,519 @@
+{
+  "name": "Bloomberg",
+  "category": "News & Reading",
+  "styles": [
+    "Text-led"
+  ],
+  "tags": [
+    "News Feed",
+    "Permission Dialog",
+    "Subscription Paywall",
+    "Financial Data",
+    "Article View",
+    "Tab Bar Navigation",
+    "Multimedia"
+  ],
+  "screenshots": [
+    {
+      "id": "4ympahzk",
+      "file": "IMG_6930.png",
+      "title": "Bluetooth permission alert on blank screen",
+      "description": "Dark-styled iOS dialog asking to use Bluetooth to find casting devices over a grey screen.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "861d015d56b0dc48"
+    },
+    {
+      "id": "f85zcs5v",
+      "file": "IMG_6931.png",
+      "title": "Notification alert over subscription offer",
+      "description": "Notification permission dialog on top of a dimmed digital subscription welcome page with sign in.",
+      "tags": [
+        "Notifications",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b6548ad8358475f0"
+    },
+    {
+      "id": "hyq18jh0",
+      "file": "IMG_6932.png",
+      "title": "News home with lead photo story",
+      "description": "Full-bleed photo under the masthead, headline with bullet points, a bulletin section and five-icon tab bar.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "a6dfcf3462d0cde5"
+    },
+    {
+      "id": "kezzdkek",
+      "file": "IMG_6933.png",
+      "title": "News bulletin with fresh stories refresh",
+      "description": "Bulletin thumbnails and summaries followed by a round refresh button announcing new stories and Top News.",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "c65a6ecef24b6d7d"
+    },
+    {
+      "id": "nq03mrcq",
+      "file": "IMG_6934.png",
+      "title": "Top news section with story grid",
+      "description": "Large photo lead followed by two-column headlines and a thumbnail story, with save and listen icons.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "2103bc00dbcbbd74"
+    },
+    {
+      "id": "x98mfyyk",
+      "file": "IMG_6935.png",
+      "title": "Live TV and radio block in feed",
+      "description": "Black Live section with a video player and radio waveform, below an ad and above a For You heading.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Carousel",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "a71c04f43d9a9588"
+    },
+    {
+      "id": "jkk9q8cx",
+      "file": "IMG_6936.png",
+      "title": "Article view with free article counter",
+      "description": "Story with headline, byline, photo, caption, key points and a bottom banner on remaining free articles.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Divider"
+      ],
+      "hash": "de24d505e77ce058"
+    },
+    {
+      "id": "cff6cz8y",
+      "file": "IMG_6937.png",
+      "title": "Article saved to bookmarks",
+      "description": "Same article view with the bookmark icon filled in the top bar.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Divider"
+      ],
+      "hash": "eaab6d095294fc19"
+    },
+    {
+      "id": "gphk97b1",
+      "file": "IMG_6938.png",
+      "title": "Markets overview with news and quotes",
+      "description": "Markets tab with sub-tabs and rows pairing a ticker's price change with a related headline.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "4b3d6341b5d5cb48"
+    },
+    {
+      "id": "bw0p51d7",
+      "file": "IMG_6939.png",
+      "title": "Favorite indices and commodities tables",
+      "description": "Sortable tables of index and commodity values with green and red percent change.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "39b6c4fc7456f9f9"
+    },
+    {
+      "id": "35fkeabb",
+      "file": "IMG_6940.png",
+      "title": "Commodities and currencies tables",
+      "description": "Scrolled markets overview with commodity and currency cross rows and View all link.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "f9336628bb8dddb9"
+    },
+    {
+      "id": "fx26vz5e",
+      "file": "IMG_6941.png",
+      "title": "Watchlist with register to create prompt",
+      "description": "Featured stocks table with add symbol, add lots and edit buttons and a blue register banner.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "9853f40044cc4396"
+    },
+    {
+      "id": "0xvyk68w",
+      "file": "IMG_6942.png",
+      "title": "Sign in or create account sheet",
+      "description": "Black and outlined buttons for email sign in and sign up, social options and a Bloomberg Anywhere clients box.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "de4c1003bb31106e"
+    },
+    {
+      "id": "pvps4ydh",
+      "file": "IMG_6943.png",
+      "title": "Index quote page with price chart",
+      "description": "Quote with large price, key stats grid, range selector, line chart and an advertisement block.",
+      "tags": [
+        "News Feed",
+        "Text Field"
+      ],
+      "hash": "ba185ad649cc1fed"
+    },
+    {
+      "id": "2nd322x9",
+      "file": "IMG_6944.png",
+      "title": "Media video tab with live TV",
+      "description": "Video and Audio tabs, a live television player, schedule link and trending video list on black.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "53e34de2b9e0ae8c"
+    },
+    {
+      "id": "8yywzysv",
+      "file": "IMG_6945.png",
+      "title": "Media audio tab with live radio",
+      "description": "Audio tab with a waveform player for live radio and trending podcast rows with durations.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "952ed53888198a14"
+    },
+    {
+      "id": "ncxgzzpn",
+      "file": "IMG_6946.png",
+      "title": "TV shows directory A to Z",
+      "description": "Shows list with TV, Series, Podcasts and Radio tabs, each row a colored tile and description.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "a937621de41f4790"
+    },
+    {
+      "id": "nhyzzrxc",
+      "file": "IMG_6947.png",
+      "title": "Section menu with saved and settings",
+      "description": "Full-screen menu listing news and market sections, with Saved, Settings and search in the header.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "535fe6461764a473"
+    },
+    {
+      "id": "69knbwe6",
+      "file": "IMG_6948.png",
+      "title": "Saved articles list",
+      "description": "Saved screen with one story row, thumbnail and headline, and an Edit button.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "42b9249500492524"
+    },
+    {
+      "id": "24afp0be",
+      "file": "IMG_6949.png",
+      "title": "Today edition with morning briefing",
+      "description": "The Economist app's dark mode Today tab with a briefing row, large analysis photo story and four bottom tabs.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "hash": "7d9357682cd2ea89"
+    },
+    {
+      "id": "vbmgm8kw",
+      "file": "IMG_6950.png",
+      "title": "Article paywall sheet with two plans",
+      "description": "The Economist subscription sheet over the dimmed Today tab with two blue price buttons and device mockups.",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Card",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "8e1b0d2107bd7797"
+    },
+    {
+      "id": "dmjyec5m",
+      "file": "IMG_6951.png",
+      "title": "Weekly issue cover with audio options",
+      "description": "The Economist Weekly tab with the issue cover, Stream and Download audio buttons and previous editions.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "1ab0928c8731ba25"
+    },
+    {
+      "id": "84n1etn2",
+      "file": "IMG_6952.png",
+      "title": "News settings with dark mode toggle",
+      "description": "The Economist dark settings list with login, dark mode switch, text size, downloads and legal rows.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field"
+      ],
+      "hash": "d8f63bce703b5bef"
+    },
+    {
+      "id": "9ajv4j8a",
+      "file": "IMG_8338.png",
+      "title": "Subscription plans with notification alert",
+      "description": "Notification dialog over a dimmed unlimited subscription offer with plan radios and Subscribe Now.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "d06b086f7266f654"
+    },
+    {
+      "id": "6wd9n35m",
+      "file": "IMG_8339.png",
+      "title": "News home with daily catch-up story",
+      "description": "Photo lead with a what you need to know headline, bullets, Get Caught Up link and Top News.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Top Navigation Bar"
+      ],
+      "hash": "29862028208bdf94"
+    },
+    {
+      "id": "m36khsjg",
+      "file": "IMG_8340.png",
+      "title": "Newsletter article with email sign-up",
+      "description": "In-app web article with masthead, byline, an email subscription box and opening text.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "050bd871fe448846"
+    },
+    {
+      "id": "gbtjpmtx",
+      "file": "IMG_8341.png",
+      "title": "Web article body with linked text",
+      "description": "Scrolled newsletter text with subheadings and underlined links in an in-app browser with share.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f4d588599fe73f0e"
+    },
+    {
+      "id": "rgqvbw04",
+      "file": "IMG_8342.png",
+      "title": "Market news list with ticker moves",
+      "description": "Markets overview rows showing ticker, price change and headline with colored edge bars.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "551f1f0b20d2b921"
+    },
+    {
+      "id": "47p0fp6p",
+      "file": "IMG_8343.png",
+      "title": "Indices tab with stock pick ad",
+      "description": "Indices table with an All Regions control above a large sponsored image.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "965716fc1d16e0e1"
+    },
+    {
+      "id": "05fs5kwm",
+      "file": "IMG_8344.png",
+      "title": "Featured watchlist with register banner, later date",
+      "description": "Watchlist table of symbols, prices and percent changes with a register to create banner.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "ac023d46c21fcae3"
+    },
+    {
+      "id": "fdk69zqn",
+      "file": "IMG_8345.png",
+      "title": "Live TV tab with upcoming guest schedule",
+      "description": "Video player for a live show with timed segment list, schedule link and a trending video below.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "91bb65c287fd14ad"
+    },
+    {
+      "id": "77ne9kx5",
+      "file": "IMG_8346.png",
+      "title": "Section menu with magazine group",
+      "description": "Navigation menu with news sections, a magazine group for Businessweek and markets links.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "28cd1eb0a0bb2783"
+    },
+    {
+      "id": "v6f8gk4y",
+      "file": "IMG_8347.png",
+      "title": "Technology section photo story feed",
+      "description": "Section page with large photos, headlines, listen, share and save actions.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "62d2dc93fbb1e292"
+    },
+    {
+      "id": "jtg0ht2q",
+      "file": "IMG_8348.png",
+      "title": "Article with listen button, no free reads",
+      "description": "Story view with Listen and Subscribe controls and a banner saying zero free articles remain.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Divider"
+      ],
+      "hash": "56a3f3f27e522873"
+    }
+  ]
+}

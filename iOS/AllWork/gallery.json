@@ -1,0 +1,173 @@
+{
+  "name": "AllWork",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Grid Layout",
+    "Mobile Mockups",
+    "Card Layout",
+    "Tab Bar Navigation",
+    "Map Integration",
+    "Timeline",
+    "List View",
+    "Status Badges",
+    "Call to Action",
+    "Pill Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "4174fwhf",
+      "file": "690x0w-1.png",
+      "title": "Shift offer with accept and decline",
+      "description": "Shift Details with brand logo, date and pay, stacked Accept and Decline buttons, shift notes and a map.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Divider"
+      ],
+      "hash": "97f41031d7f25737"
+    },
+    {
+      "id": "b2d5hfhk",
+      "file": "690x0w-2.png",
+      "title": "Shift schedule timeline by date",
+      "description": "Schedule list with a date rail, shift cards showing time, store and pay, and a View timesheet link.",
+      "tags": [
+        "Schedule",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "c5b22e0fb05fd9ab"
+    },
+    {
+      "id": "eab11y20",
+      "file": "690x0w-3.png",
+      "title": "Active shift with clock-out fields",
+      "description": "Accepted shift showing time in, time out and total sales fields, Add Photo and Add Note, and End Shift.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Divider",
+        "Map Pin",
+        "Toast"
+      ],
+      "hash": "952fb725619436ab"
+    },
+    {
+      "id": "f7z240hq",
+      "file": "690x0w-4.png",
+      "title": "Weekly timesheet with expanded shift",
+      "description": "Timesheet Details with Submit in the header, an expanded shift with times, sales and photos, and a collapsed one.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "36d0e47369979f56"
+    },
+    {
+      "id": "j18csqra",
+      "file": "690x0w.png",
+      "title": "Booking requests needing response",
+      "description": "List of shift requests with date, time, pay and orange Needs Response badges, and bottom tabs.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "6bf2a49eba8e4fbe"
+    },
+    {
+      "id": "1ktgd4q0",
+      "file": "unnamed-1.jpg",
+      "title": "Android timesheet with photos and note",
+      "description": "Android timesheet showing time in, sales, attached photos and a written note, with Submit and View Booking Request.",
+      "tags": [
+        "Other Content",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Slider",
+        "Tab"
+      ],
+      "hash": "125dcf6541112ff9"
+    },
+    {
+      "id": "fyb1kd1e",
+      "file": "unnamed-1.png",
+      "title": "Android schedule highlighting today",
+      "description": "Android schedule timeline with today's date circled in blue, shift cards by week and timesheet links.",
+      "tags": [
+        "Schedule",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "6edcb5b8df7cf204"
+    },
+    {
+      "id": "hqe2cyef",
+      "file": "unnamed-2.png",
+      "title": "Android active shift with End Shift",
+      "description": "Android shift screen marked accepted, with time and sales inputs, photo and note actions and End Shift.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Divider",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "ff438a30fe91fe7d"
+    },
+    {
+      "id": "3x0ypjc1",
+      "file": "unnamed.jpg",
+      "title": "Android shift offer with map",
+      "description": "Android shift details with Accept and Decline, shift notes, work type and an embedded map.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Map Pin"
+      ],
+      "hash": "7a2bab99d97fd46c"
+    },
+    {
+      "id": "bjb05nnn",
+      "file": "unnamed.png",
+      "title": "Android booking requests list",
+      "description": "Android list of upcoming shift requests with pay, store and Needs Response tags, plus bottom navigation.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "47d9d0ea6bc79717"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Giga",
+  "category": "Research & Search",
+  "styles": [
+    "Dark Mode",
+    "Information-dense",
+    "Minimalist",
+    "Modern"
+  ],
+  "tags": [
+    "Research"
+  ],
+  "screenshots": [
+    {
+      "id": "d8w231m3",
+      "file": "Screenshot 2024-03-28 at 4.42.40 PM.png",
+      "title": "AI answer search with sources and summary",
+      "description": "Dark results page with sort and community filters on the left, source cards for discussion threads and a collapsed bulleted summary box.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "58b90955052f8e06"
+    },
+    {
+      "id": "4x3ph6kq",
+      "file": "Screenshot 2024-03-28 at 4.42.44 PM.png",
+      "title": "Expanded AI summary with feedback buttons",
+      "description": "Full summary with citation links and See less, helpful and share buttons, and a promo for a browser extension below.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "e5461cdb7acb4af8"
+    },
+    {
+      "id": "1wa9bm4f",
+      "file": "Screenshot 2024-03-28 at 4.42.52 PM.png",
+      "title": "Source threads with per-post summary toggle",
+      "description": "List of discussion cards where one has summarizing switched on and shows bullets, with upvotes and a See replies bar.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "819e1e98d9258d70"
+    },
+    {
+      "id": "c5c328bb",
+      "file": "Screenshot 2024-03-28 at 4.42.57 PM.png",
+      "title": "Unsummarized source thread cards list",
+      "description": "Dark thread cards with original post text, link and thumbnail, summarize toggles off and reply bars, link address at bottom left.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d5799d2717c7512f"
+    },
+    {
+      "id": "tf40cpbe",
+      "file": "Screenshot 2024-03-28 at 4.43.13 PM.png",
+      "title": "Long post summary with original text below",
+      "description": "Summarized thread with truncated bullet list and Show more, followed by the original post and replies button.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "12215990cd3c0022"
+    },
+    {
+      "id": "n82fads2",
+      "file": "Screenshot 2024-03-28 at 4.43.40 PM.png",
+      "title": "Summarized link post with source domain",
+      "description": "Thread card with summary bullets turned on and an original post section containing only an external link.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "9162e9b6375fc9c1"
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "name": "Segment",
+  "category": "Analytics & Data",
+  "styles": [
+    "Technical"
+  ],
+  "tags": [
+    "Data Platform",
+    "Enterprise",
+    "Dashboard",
+    "Complex Configuration",
+    "Table View"
+  ],
+  "screenshots": [
+    {
+      "id": "0gc2qx5f",
+      "file": "Screen Shot 2019-08-23 at 9.41.18 AM.png",
+      "title": "Connect BI tool partner grid",
+      "description": "Data warehouse Connect tab with a category filter on the left and a grid of analytics partner logo cards, one hovered with View details.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "dd5032a14b7b7b37"
+    },
+    {
+      "id": "k32wkx4v",
+      "file": "Screen Shot 2019-08-23 at 9.43.34 AM.png",
+      "title": "Destination switcher popover from breadcrumb",
+      "description": "Zoomed view of a Select Destination dropdown with a filter field and checked current item, beside the settings subnav and icon rail.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "38c40fd37203bc71"
+    },
+    {
+      "id": "0ggv42sz",
+      "file": "screencapture-app-segment-tegus-inc-destinations-2019-08-23-09_40_21.png",
+      "title": "Destinations list grouped by category",
+      "description": "Search, view filter and Add Destination button above tables of warehouses and analytics tools showing enabled or disabled status and sources.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Search Bar",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "928f6f91b45f7006"
+    },
+    {
+      "id": "yh29wwf8",
+      "file": "screencapture-app-segment-tegus-inc-destinations-catalog-2019-08-23-09_43_52.png",
+      "title": "Integration catalog with featured and recommended tools",
+      "description": "Long catalog page with a category sidebar, featured partner banners and rows of logo cards grouped by analytics, advertising and CRM.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "ccd84617d7100817"
+    },
+    {
+      "id": "xvv5fx26",
+      "file": "screencapture-app-segment-tegus-inc-destinations-catalog-2019-08-23-09_44_03.png",
+      "title": "Warehouse catalog grid with category sidebar",
+      "description": "Catalog Warehouses tab listing database logo cards with a sort menu, filter field and a long list of integration categories.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Tab",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "2345af01d4f5c5d2"
+    },
+    {
+      "id": "r6wdjfga",
+      "file": "screencapture-app-segment-tegus-inc-destinations-catalog-optimizely-2019-08-23-09_44_23.png",
+      "title": "Integration detail page with configure button",
+      "description": "Catalog entry for an experimentation tool with feature bullets, screenshot thumbnails, how it works, supported source types and configure buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "8be82dc1ee965021"
+    },
+    {
+      "id": "7pyz9n73",
+      "file": "screencapture-app-segment-tegus-inc-home-2019-08-23-09_38_50.png",
+      "title": "Workspace setup checklist with usage chart",
+      "description": "Home page with an expandable onboarding checklist, one step open with a warning and enable button, above a tracked users line chart and counts.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "4125ad6b46e4ceca"
+    },
+    {
+      "id": "q54c9xmr",
+      "file": "screencapture-app-segment-tegus-inc-integration-health-2019-08-23-09_44_49.png",
+      "title": "Integration health page with no errors",
+      "description": "Centred Failing Integrations card listing sources, warehouses and destinations, each at zero errors, with a link to notification settings.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "379ddc0e4d87b5ed"
+    },
+    {
+      "id": "5xsk1px9",
+      "file": "screencapture-app-segment-tegus-inc-overview-2019-08-23-09_39_44.png",
+      "title": "Connections overview linking sources to destinations",
+      "description": "Two columns of sources and destinations joined by curved lines, with add buttons and a prompt to enable a second destination.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "4a127b6475c054f1"
+    },
+    {
+      "id": "1nt2pbqp",
+      "file": "screencapture-app-segment-tegus-inc-personas-explorer-2019-08-23-09_44_37.png",
+      "title": "Product upsell card with request demo button",
+      "description": "Promo card for a customer personas add-on with headline, intro video thumbnail, Request Demo button and a profile illustration.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "d00014e9984d3950"
+    },
+    {
+      "id": "sdkgzjd4",
+      "file": "screencapture-app-segment-tegus-inc-settings-audit-settings-2019-08-23-09_45_05.png",
+      "title": "Plan-gated audit forwarding upgrade page",
+      "description": "Settings page saying the feature needs a higher plan, with a Contact Us card and a three-column summary of upgrade benefits.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Link",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "9a3244ba0a0bf999"
+    },
+    {
+      "id": "rt2qvyfm",
+      "file": "screencapture-app-segment-tegus-inc-settings-insights-2019-08-23-09_46_32.png",
+      "title": "Usage over time stacked bar chart",
+      "description": "Settings insights card with stacked daily user bars, a cumulative line, month selector and CSV download link.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Grid List",
+        "Table",
+        "Tab"
+      ],
+      "hash": "52cf3d88fe7f6294"
+    },
+    {
+      "id": "qcwzc34q",
+      "file": "screencapture-app-segment-tegus-inc-settings-notifications-2019-08-23-09_45_23.png",
+      "title": "Notification settings with activity toggles",
+      "description": "Stacked cards for delivery alerts, tabbed activity toggles by source, destination and warehouse, and email or in-app checkboxes.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Switch",
+        "Button"
+      ],
+      "hash": "c54e97a75f387cbc"
+    },
+    {
+      "id": "gg96ryd9",
+      "file": "screencapture-app-segment-tegus-inc-settings-plans-2019-08-23-09_46_45.png",
+      "title": "Billing plans with current plan and options",
+      "description": "Settings Plans page showing the current plan with next bill date, then rows to downgrade, switch to annual or contact sales.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile",
+        "Table",
+        "Accordion"
+      ],
+      "hash": "dd328d16a28a7f4c"
+    },
+    {
+      "id": "dprz0nzn",
+      "file": "screencapture-app-segment-tegus-inc-settings-usage-2019-08-23-09_46_16.png",
+      "title": "Monthly usage meter with plan sidebar",
+      "description": "Usage card with a progress bar and user breakdown, a billing period select, and side cards for the plan, credits and annual billing.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Table",
+        "Badge"
+      ],
+      "hash": "d943ecd856699ea1"
+    },
+    {
+      "id": "sdsxgabx",
+      "file": "screencapture-app-segment-tegus-inc-sources-2019-08-23-09_40_02.png",
+      "title": "Sources list with environment labels announcement",
+      "description": "Website and server source tables with status and destinations, search and filters, plus a corner popup about labelling environments.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Search Bar",
+        "Table",
+        "Toast"
+      ],
+      "hash": "317c86c04ddcbfc4"
+    },
+    {
+      "id": "rw1qvqnw",
+      "file": "screencapture-app-segment-tegus-inc-sources-catalog-2019-08-23-09_43_39.png",
+      "title": "Full-length catalog of integrations by category",
+      "description": "Extremely tall, tiny capture of a category sidebar and many grouped rows of integration logo cards.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "2fbd8a6d6f219f5c"
+    },
+    {
+      "id": "06gswr1r",
+      "file": "screencapture-app-segment-tegus-inc-sources-javascript-schema-page-2019-08-23-09_47_16.png",
+      "title": "Event schema with volume chart and properties",
+      "description": "Source Schema tab with event type list, a daily volume bar chart with range pills and a table of properties, last seen and type.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "32c6844e8b675f39"
+    },
+    {
+      "id": "gb8xy8m5",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-connect-2019-08-23-09_40_57.png",
+      "title": "Analytics partner logo grid for warehouse",
+      "description": "Connect tab with a Business Intelligence filter and two rows of partner cards, none hovered.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "7d0ce6e412dbb7c3"
+    },
+    {
+      "id": "np87twtn",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-connect-2019-08-23-09_41_49.png",
+      "title": "Notifications dropdown with product updates",
+      "description": "Bell menu open at top right showing two feature announcements with dates and a settings gear, over the partner card grid.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f705afe2d3671008"
+    },
+    {
+      "id": "5mnz2ghs",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-connect-mode-2019-08-23-09_41_59.png",
+      "title": "Partner detail slide-over panel",
+      "description": "Right drawer over a dimmed partner grid with logo, Get it button, related links, trial availability, description and best-use checklist.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "67065eb359743519"
+    },
+    {
+      "id": "ck2ag3md",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-overview-2019-08-23-09_40_33.png",
+      "title": "Warehouse overview table of sync status",
+      "description": "Destination overview with a searchable table of schemas showing last and next sync times and completion status.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "2344a1e8db86eca9"
+    },
+    {
+      "id": "e7y1f3ve",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-settings-2019-08-23-09_42_10.png",
+      "title": "Warehouse basic settings with sync toggle",
+      "description": "Settings tab with side subnav and a form for nickname, an enable syncing switch, Save Warehouse button and a remove link.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Accordion"
+      ],
+      "hash": "414dcf49e92794b7"
+    },
+    {
+      "id": "arftyjws",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-settings-connection-2019-08-23-09_43_16.png",
+      "title": "Database connection credentials form",
+      "description": "Connection settings card with host, port, database, user and password fields and a Save and Connect button, beside a settings subnav.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "13fa33e9778e5ed3"
+    },
+    {
+      "id": "4z1n7mb1",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-settings-sync-2019-08-23-09_42_24.png",
+      "title": "Selective sync source picker",
+      "description": "Settings card with a warning banner and a two-pane list of sources with checkboxes and counts, Save Changes disabled.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "083c03a1d6a97f8f"
+    },
+    {
+      "id": "qf1f4rjj",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-settings-sync-schedule-2019-08-23-09_42_34.png",
+      "title": "Advanced sync schedule toggle, off",
+      "description": "Sync Schedule settings card explaining automatic syncs, with a single switch to enable a custom schedule turned off.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Switch",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "b93d13e013b18e3e"
+    },
+    {
+      "id": "vpe3p4a4",
+      "file": "screencapture-app-segment-tegus-inc-warehouses-ZqwFdSMe1n-sync-LucrWoCnZI-2019-08-23-09_40_43.png",
+      "title": "Long sync history table of successful runs",
+      "description": "Tall, tiny capture of a sync history log with a source selector and many rows with green success badges, times and counts.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "72e94ec0c180f3fd"
+    }
+  ]
+}

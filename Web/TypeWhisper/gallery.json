@@ -1,0 +1,132 @@
+{
+  "name": "TypeWhisper",
+  "category": "Utilities & System",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Settings",
+    "Speech-to-text",
+    "Dictation",
+    "Plugins & Integrations",
+    "Sidebar Navigation",
+    "Developer Tool"
+  ],
+  "screenshots": [
+    {
+      "id": "50jaw0j1",
+      "file": "Screenshot 2026-07-10 at 10.25.21 PM.png",
+      "title": "Voice typing setup welcome step",
+      "description": "Dark macOS setup window with a five-step progress bar, app icon, three feature rows and Continue.",
+      "tags": [
+        "Account Setup",
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Progress Indicator"
+      ],
+      "hash": "29711a59f0c0d18c"
+    },
+    {
+      "id": "8zs2n5gr",
+      "file": "Screenshot 2026-07-10 at 10.25.28 PM.png",
+      "title": "Setup permissions with accessibility pending",
+      "description": "Permission rows with microphone granted and accessibility needing access with a Grant Access button.",
+      "tags": [
+        "Account Setup",
+        "Permission",
+        "Dark Mode",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Dialog",
+        "Progress Indicator",
+        "Tab"
+      ],
+      "hash": "d722e03082fba730"
+    },
+    {
+      "id": "fvzmm4wv",
+      "file": "Screenshot 2026-07-10 at 10.25.44 PM.png",
+      "title": "Setup permissions both granted",
+      "description": "Permissions step of a dark Mac wizard where microphone and accessibility both show green Granted badges.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Checkbox",
+        "Progress Indicator",
+        "Tab",
+        "Page Control",
+        "Drawer"
+      ],
+      "hash": "35668b71c0d9efcd"
+    },
+    {
+      "id": "dy82qwya",
+      "file": "Screenshot 2026-07-10 at 10.26.28 PM.png",
+      "title": "Dictation hotkey mode selection step",
+      "description": "Radio cards for hybrid, push-to-talk and toggle modes with key binding buttons, toggle selected.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Multi-Column Layout",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Slider",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "9c1494323845e336"
+    },
+    {
+      "id": "ed1agnza",
+      "file": "Screenshot 2026-07-10 at 10.26.39 PM.png",
+      "title": "Speech engine selection setup step",
+      "description": "Engine cards for local speech models with Install, Selected and Optional states under a ready banner.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Multi-Column Layout",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Rating Control",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "212da7f30b9c2ad8"
+    },
+    {
+      "id": "qf0y23g8",
+      "file": "Screenshot 2026-07-10 at 10.27.28 PM.png",
+      "title": "Try dictation final setup step",
+      "description": "Last wizard step with the hotkey shown, an empty text box to dictate into and Complete Setup.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7e547bd03dac0c14"
+    },
+    {
+      "id": "8rkemdsq",
+      "file": "Screenshot 2026-07-10 at 10.28.42 PM.png",
+      "title": "Plugin settings with model download progress",
+      "description": "Dark Mac settings window with sidebar, installed and discover tabs, two plugin rows, one downloading, and a promo card.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Progress Indicator",
+        "Tab",
+        "Tree"
+      ],
+      "hash": "f56d9404d695033b"
+    }
+  ]
+}

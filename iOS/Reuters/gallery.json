@@ -1,0 +1,197 @@
+{
+  "name": "Reuters",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Text-led"
+  ],
+  "tags": [
+    "Card Layout",
+    "Grid Gallery"
+  ],
+  "screenshots": [
+    {
+      "id": "2pe7hmxn",
+      "file": "IMG_8379.png",
+      "title": "News app splash with photo background",
+      "description": "Full-bleed news photo behind a logo, the line Your world, your news and a faint Get Started link.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0d71b2aa71a16f4d"
+    },
+    {
+      "id": "4932cd2g",
+      "file": "IMG_8380.png",
+      "title": "News edition country picker",
+      "description": "Black onboarding screen listing countries for the edition, United States checked in orange, above a Continue button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "6e89578d92a52186"
+    },
+    {
+      "id": "a352pwba",
+      "file": "IMG_8381.png",
+      "title": "Topic follow cards during news onboarding",
+      "description": "Black screen asking which news to see, with a two-column grid of photo topic cards already marked Following.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "94bb8355479c0410"
+    },
+    {
+      "id": "2s785zaw",
+      "file": "IMG_8382.png",
+      "title": "Topic picker scrolled with Build My Feed",
+      "description": "Further topic cards with mixed Follow and Following buttons and a floating orange Build My Feed button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "397207ef64606c70"
+    },
+    {
+      "id": "cj0enwq3",
+      "file": "IMG_8383.png",
+      "title": "Notification alert over news home",
+      "description": "The iOS notification permission alert over a dimmed headline feed with top section tabs.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "44ce95aae55a470c"
+    },
+    {
+      "id": "gw4vfq6x",
+      "file": "IMG_8384.png",
+      "title": "News home with lead story and bullets",
+      "description": "Home tab with section tabs, a morning headlines label, large photo, headline, serif summary and bulleted related links.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1293f43278463f4d"
+    },
+    {
+      "id": "yame6dqj",
+      "file": "IMG_8385.png",
+      "title": "Article list with thumbnails and save",
+      "description": "Scrolled news feed of headlines with side thumbnails, timestamps, share and bookmark icons.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "f5e2b52b1ea80e22"
+    },
+    {
+      "id": "h2qvbc3j",
+      "file": "IMG_8386.png",
+      "title": "News video tab while loading",
+      "description": "TV tab with a black player showing a loading spinner above a timed list of video segments.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "7f292dc59509f9a6"
+    },
+    {
+      "id": "nfcse30w",
+      "file": "IMG_8387.png",
+      "title": "News video player with segment playlist",
+      "description": "Video tab with a ready player, play button, caption and fullscreen icons and timeline over a list of clips with durations.",
+      "tags": [
+        "Video Player",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "cb381d7cfc5b86e1"
+    },
+    {
+      "id": "myaatfx7",
+      "file": "IMG_8388.png",
+      "title": "Market watchlist of indexes and stocks",
+      "description": "Markets screen with asset class tabs, symbol search and a Following list of tickers with prices and change, plus Edit.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d9579cfd5e3dac31"
+    },
+    {
+      "id": "73fhqy2d",
+      "file": "IMG_8389.png",
+      "title": "News search before a query",
+      "description": "Search tab with an empty field and centred hint about searching topics and videos.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Tab",
+        "Button"
+      ],
+      "hash": "4c0c322de3bafe0d"
+    },
+    {
+      "id": "y29h8w4m",
+      "file": "IMG_8390.png",
+      "title": "News search results with category tabs",
+      "description": "Results for a company name with News, Feeds, Markets, Videos and Pictures tabs and long-summary story cards.",
+      "tags": [
+        "News Feed",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Card",
+        "Divider"
+      ],
+      "hash": "37570fc624c7e442"
+    }
+  ]
+}

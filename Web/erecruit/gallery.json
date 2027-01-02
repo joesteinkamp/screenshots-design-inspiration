@@ -1,0 +1,759 @@
+{
+  "name": "erecruit",
+  "category": "Jobs & Workforce",
+  "styles": [],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "0p9gczwx",
+      "file": "Screen Shot 2018-03-05 at 10.12.00 AM(1).png",
+      "title": "Staffing software hero with desktop mockup",
+      "description": "Marketing banner with a configuration tools headline on the left and an angled desktop showing a dashboard.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "b29c4ec69515942e"
+    },
+    {
+      "id": "b8sksmyx",
+      "file": "Screen Shot 2018-03-05 at 10.12.00 AM.png",
+      "title": "Staffing software hero, repeat capture",
+      "description": "Same as the preceding banner: configuration tools headline beside an angled desktop showing a dashboard.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "b29c4ec69515942e"
+    },
+    {
+      "id": "twttbak3",
+      "file": "Screen Shot 2018-03-05 at 10.12.09 AM(1).png",
+      "title": "Front office intro with four feature icons",
+      "description": "Centred heading and paragraph above circular icons for configuration, sales, recruiting and analytics.",
+      "tags": [
+        "Home",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "d79522c165e1e96a"
+    },
+    {
+      "id": "zypsaep3",
+      "file": "Screen Shot 2018-03-05 at 10.12.09 AM.png",
+      "title": "Front office feature icons, repeat capture",
+      "description": "Same as the preceding section: heading, paragraph and icons for configuration, sales, recruiting and analytics.",
+      "tags": [
+        "Home",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "d79522c165e1e96a"
+    },
+    {
+      "id": "f6tkf4ez",
+      "file": "Screen Shot 2018-03-05 at 10.12.18 AM(1).png",
+      "title": "Configuration section with tablet in hands",
+      "description": "Centred marketing copy above two hands holding a tablet that shows a workflow editing form.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Table"
+      ],
+      "hash": "a6f40b9156e1207d"
+    },
+    {
+      "id": "2xtbyz1t",
+      "file": "Screen Shot 2018-03-05 at 10.12.18 AM.png",
+      "title": "Tablet configuration section, repeat capture",
+      "description": "Same as the preceding section: copy above two hands holding a tablet with a workflow editing form.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "a6f40b9156e1207d"
+    },
+    {
+      "id": "nhj7pjqy",
+      "file": "Screen Shot 2018-03-05 at 10.12.32 AM(1).png",
+      "title": "User control feature section in columns",
+      "description": "Large headline beside data, layouts and workflow blurbs, each separated by a blue gradient rule.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "c9080f8fcc4e62fe"
+    },
+    {
+      "id": "dwmepz0m",
+      "file": "Screen Shot 2018-03-05 at 10.12.32 AM.png",
+      "title": "User control columns, repeat capture",
+      "description": "Same as the preceding section: large headline beside data, layouts and workflow blurbs with blue rules.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "c9080f8fcc4e62fe"
+    },
+    {
+      "id": "yphebp1d",
+      "file": "Screen Shot 2018-03-05 at 10.12.45 AM(1).png",
+      "title": "API and integration capabilities section",
+      "description": "Stacked-layers icon above three white text cards and a dark callout about adding custom code.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "acc654ee3686f80f"
+    },
+    {
+      "id": "4xjxe682",
+      "file": "Screen Shot 2018-03-05 at 10.12.45 AM.png",
+      "title": "API capabilities section, repeat capture",
+      "description": "Same as the preceding section: layers icon, three white text cards and a dark custom code callout.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "acc654ee3686f80f"
+    },
+    {
+      "id": "cy064p5n",
+      "file": "Screen Shot 2018-03-05 at 10.13.52 AM(1).png",
+      "title": "Sales CRM section with desktop mockup",
+      "description": "Centred headline and paragraph above a monitor displaying a dense candidate search results grid.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "46708690fba17634"
+    },
+    {
+      "id": "vd925atp",
+      "file": "Screen Shot 2018-03-05 at 10.13.52 AM.png",
+      "title": "Sales CRM desktop section, repeat capture",
+      "description": "Same as the preceding section: headline above a monitor with a dense candidate search results grid.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Table"
+      ],
+      "hash": "46708690fba17634"
+    },
+    {
+      "id": "nxn7386b",
+      "file": "Screen Shot 2018-03-05 at 10.14.38 AM(1).png",
+      "title": "Sales feature grid with line icons",
+      "description": "Five-column grid of icon, title and short text for alerts, integration, dashboards, job orders and more.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "3a1500329e93328f"
+    },
+    {
+      "id": "k3a9wzzc",
+      "file": "Screen Shot 2018-03-05 at 10.14.38 AM.png",
+      "title": "Sales feature icon grid, repeat capture",
+      "description": "Same as the preceding section: five-column grid of line icons, titles and short feature text.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "3a1500329e93328f"
+    },
+    {
+      "id": "hk8vz2ns",
+      "file": "Screen Shot 2018-03-05 at 10.15.38 AM(1).png",
+      "title": "Recruiting section with laptop and phone",
+      "description": "Marketing copy above a laptop showing a candidate grid and a phone with an onboarding checklist.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "e9dc3fc23eba09c4"
+    },
+    {
+      "id": "ehnbp6ca",
+      "file": "Screen Shot 2018-03-05 at 10.15.38 AM.png",
+      "title": "Laptop and phone recruiting, repeat capture",
+      "description": "Same as the preceding section: recruiting copy above a laptop candidate grid and a phone checklist.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e9dc3fc23eba09c4"
+    },
+    {
+      "id": "hy4e6vga",
+      "file": "Screen Shot 2018-03-05 at 10.16.04 AM(1).png",
+      "title": "Recruiting feature table of bordered cells",
+      "description": "Five-column bordered grid of text-only features such as resume parsing, semantic matching and search.",
+      "tags": [
+        "Feature Info",
+        "Table",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "a6352f502db95906"
+    },
+    {
+      "id": "5j1b95gr",
+      "file": "Screen Shot 2018-03-05 at 10.16.04 AM.png",
+      "title": "Bordered feature table, repeat capture",
+      "description": "Same as the preceding section: five-column bordered grid of text-only recruiting features.",
+      "tags": [
+        "Feature Info",
+        "Table",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "a6352f502db95906"
+    },
+    {
+      "id": "zdfsaje8",
+      "file": "Screen Shot 2018-03-05 at 10.16.13 AM(1).png",
+      "title": "Analytics section with laptop rate report",
+      "description": "Headline and paragraph above a laptop showing a grouped rate table with a trend line chart.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "5417f90cdfbd5179"
+    },
+    {
+      "id": "d28ba4hc",
+      "file": "Screen Shot 2018-03-05 at 10.16.13 AM.png",
+      "title": "Analytics rate report, repeat capture",
+      "description": "Same as the preceding section: copy above a laptop with a grouped rate table and trend chart.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "5417f90cdfbd5179"
+    },
+    {
+      "id": "x5t8r04d",
+      "file": "Screen Shot 2018-03-05 at 10.16.47 AM(1).png",
+      "title": "Dynamic reporting section with report list",
+      "description": "Intro text above an angled desktop mockup beside a bulleted list of commonly used reports.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "29610da5b8bf0ac0"
+    },
+    {
+      "id": "5yk99g4r",
+      "file": "Screen Shot 2018-03-05 at 10.16.47 AM.png",
+      "title": "Dynamic reporting section, repeat capture",
+      "description": "Same as the preceding section: intro text, angled desktop mockup and bulleted list of reports.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "29610da5b8bf0ac0"
+    },
+    {
+      "id": "3r46248n",
+      "file": "Screen Shot 2018-03-05 at 10.17.35 AM.png",
+      "title": "Middle office hero with laptop mockup",
+      "description": "Banner with an efficiency headline on the left and a laptop showing a pipeline list with green rows.",
+      "tags": [
+        "Home",
+        "Table",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "3d63838c59870118"
+    },
+    {
+      "id": "aycr1apa",
+      "file": "Screen Shot 2018-03-05 at 10.17.43 AM.png",
+      "title": "Middle office intro with four feature icons",
+      "description": "Centred heading and paragraph above circular icons for configuration, time and expense, invoicing and analytics.",
+      "tags": [
+        "Home",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Banner",
+        "Card"
+      ],
+      "hash": "deb796840e1742b4"
+    },
+    {
+      "id": "met3j522",
+      "file": "Screen Shot 2018-03-05 at 10.17.52 AM.png",
+      "title": "Configuration feature section with hand on tablet",
+      "description": "Centred marketing section with an eyebrow label, headline and paragraph above a photo of a finger tapping a workflow editing form on a white tablet.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "6c05ace80b1f5a77"
+    },
+    {
+      "id": "614bqms4",
+      "file": "Screen Shot 2018-03-05 at 10.21.36 AM.png",
+      "title": "Time and expense features icon grid",
+      "description": "Marketing section with a centred heading and intro over a three-by-three grid of outline icons, each with a short feature name and description.",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "336ad9a59581cc8a"
+    },
+    {
+      "id": "9an9pp0r",
+      "file": "Screen Shot 2018-03-05 at 10.21.46 AM.png",
+      "title": "Self-service portals section with device mockups",
+      "description": "Feature section with a centred intro, a tablet time-entry form overlapped by a phone signature screen, and feature lists flanking the devices on both sides.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "53d6350d0cbebbd6"
+    },
+    {
+      "id": "600ryepc",
+      "file": "Screen Shot 2018-03-05 at 10.22.10 AM.png",
+      "title": "Invoicing feature section with sample invoices",
+      "description": "Marketing section with headline and paragraph, layered printed invoice pages in the middle, and three columns of billing features below.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "8353a1efbc313f16"
+    },
+    {
+      "id": "d8v6q7je",
+      "file": "Screen Shot 2018-03-05 at 10.22.28 AM.png",
+      "title": "Payroll feature section with angled tablet",
+      "description": "Marketing section with a centred payroll headline, a tilted tablet showing a pay and bill dashboard, and three columns of short feature blurbs.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Table"
+      ],
+      "hash": "a9eff2810501d558"
+    },
+    {
+      "id": "c96v3mnc",
+      "file": "Screen Shot 2018-03-05 at 10.22.42 AM.png",
+      "title": "Commissions section with laptop and feature cards",
+      "description": "Grey marketing section headlined about replacing spreadsheets, with a laptop showing a commission plan screen above three white feature cards.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a09f710e49234367"
+    },
+    {
+      "id": "c93zptdg",
+      "file": "Screen Shot 2018-03-05 at 10.22.53 AM.png",
+      "title": "Analytics section with rate trend report laptop",
+      "description": "Centred analytics headline and paragraph above a laptop mockup showing a grouped rate table and a multi-line trend chart.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "ece20f307ec2ea21"
+    },
+    {
+      "id": "1s2mcj13",
+      "file": "Screen Shot 2018-03-05 at 10.23.11 AM.png",
+      "title": "Dynamic reporting section with report list",
+      "description": "Marketing section with centred intro, a desktop monitor showing a data grid on the left, and a bulleted list of available reports on the right.",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "2439648bf153096f"
+    },
+    {
+      "id": "rrj0ssjq",
+      "file": "Screen Shot 2018-03-05 at 10.24.49 AM.png",
+      "title": "Vendor management hero with receivables report",
+      "description": "Product page hero under a top navigation bar, with a left-aligned headline and a monitor showing an accounts receivable table grouped by company.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "c1fdf069b913af18"
+    },
+    {
+      "id": "ct627sy2",
+      "file": "Screen Shot 2018-03-05 at 10.26.43 AM.png",
+      "title": "Vendor spend section with pie chart tablet",
+      "description": "High-volume vendor management section with centred copy above a floating tilted tablet showing a spend table and pie chart.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "c5bebf32349a6781"
+    },
+    {
+      "id": "e0ez3nf4",
+      "file": "Screen Shot 2018-03-05 at 10.27.04 AM.png",
+      "title": "Vendor management section with timesheet search screen",
+      "description": "Centred marketing copy above a desktop monitor, keyboard and mouse, the screen showing a timesheet search table with coloured status pills and a side menu.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table of Contents"
+      ],
+      "hash": "b6a62690ef69e76a"
+    },
+    {
+      "id": "cg3ywvpg",
+      "file": "Screen Shot 2018-03-05 at 9.44.27 AM.png",
+      "title": "Staffing software homepage hero with demo button",
+      "description": "Landing page hero with top navigation, a left-side headline and Schedule a demo button, and a photo of a person holding a tablet on the right.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Hero Image",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fc04e542ffc2a4de"
+    },
+    {
+      "id": "bfn5k1j0",
+      "file": "Screen Shot 2018-03-05 at 9.44.43 AM.png",
+      "title": "Product family selector with enterprise software feature",
+      "description": "Homepage section with four product logo buttons labelled by firm type, then enterprise staffing copy with a blue checklist beside an angled desktop monitor.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "33a319c327b215ac"
+    },
+    {
+      "id": "n1g5vaz4",
+      "file": "Screen Shot 2018-03-05 at 9.44.56 AM.png",
+      "title": "Fast-growing firm product section with laptop",
+      "description": "Homepage block promoting Adapt recruitment software: a cropped laptop showing a revenue versus target bar chart, with copy and a red checklist on the right.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b509c702e8eed22c"
+    },
+    {
+      "id": "asd1essv",
+      "file": "Screen Shot 2018-03-05 at 9.45.09 AM.png",
+      "title": "Temporary workforce app section with hand-held phone",
+      "description": "Homepage block for TempBuddy with copy, pink checklist, Learn more and Watch video links, above a photo of a hand holding a phone with a circular gauge.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4aea9022137fb4cb"
+    },
+    {
+      "id": "xjnh9pvb",
+      "file": "Screen Shot 2018-03-05 at 9.45.22 AM.png",
+      "title": "Onboarding product section with angled tablet",
+      "description": "Homepage block for eStaff365 with a tilted tablet on the left and onboarding copy, green checklist and video link on the right.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "925167d9c9741ac0"
+    },
+    {
+      "id": "x9dmdh76",
+      "file": "Screen Shot 2018-03-05 at 9.45.32 AM.png",
+      "title": "Four solution cards by staffing firm type",
+      "description": "Homepage section with a two-by-two grid of photo cards, each with an audience label, headline and outlined Learn more button, above customer logos.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "f4384a8fe5e49bcb"
+    },
+    {
+      "id": "3kxqprsp",
+      "file": "Screen Shot 2018-03-05 at 9.45.45 AM.png",
+      "title": "Customer logos, usage stats and site footer",
+      "description": "Bottom of a homepage with a logo grid beside customer, user and country counts, a Schedule a demo call-to-action band and a five-column link footer.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Table"
+      ],
+      "hash": "457460c182bceada"
+    },
+    {
+      "id": "pnpedzrx",
+      "file": "Screen Shot 2018-03-05 at 9.57.36 AM(1).png",
+      "title": "Enterprise product page hero with photo",
+      "description": "Full-width photo of a person on a phone at a desk with a laptop, white headline on the left, then a section tab bar with demo button and a customer logo row.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Hero Image",
+        "Icon",
+        "Logo",
+        "Photo"
+      ],
+      "hash": "72d682fd4857e7d4"
+    },
+    {
+      "id": "39091fhp",
+      "file": "Screen Shot 2018-03-05 at 9.57.36 AM.png",
+      "title": "Enterprise product page hero, repeat capture",
+      "description": "Same enterprise staffing hero as the neighbouring capture: desk photo with white headline, anchor tabs, Schedule a demo button and customer logos.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Hero Image",
+        "Icon",
+        "Logo",
+        "Photo"
+      ],
+      "hash": "72d682fd4857e7d4"
+    },
+    {
+      "id": "p4n53mgj",
+      "file": "Screen Shot 2018-03-05 at 9.58.38 AM(1).png",
+      "title": "Module overview with three product icons",
+      "description": "Sticky section tabs and demo button over customer logos, an overview paragraph, three module icons in a row and an enterprise software heading.",
+      "tags": [
+        "Home",
+        "Logo",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "50cc1e31573b05b0"
+    },
+    {
+      "id": "jtebfbzg",
+      "file": "Screen Shot 2018-03-05 at 9.58.38 AM.png",
+      "title": "Module overview with three icons, repeat capture",
+      "description": "Same overview as the neighbouring capture: anchor tabs, logo strip, intro text and front office, middle office and vendor management icons.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Banner",
+        "Logo"
+      ],
+      "hash": "faaf4beffebc9166"
+    },
+    {
+      "id": "qx1vhg2p",
+      "file": "Screen Shot 2018-03-05 at 9.58.53 AM(1).png",
+      "title": "Front office section with dashboard on monitor",
+      "description": "Two-column feature section with headline, paragraph and Learn more link on the left and an angled desktop monitor showing a dashboard with bar chart.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c618401981a13e21"
+    },
+    {
+      "id": "yg5xs1qb",
+      "file": "Screen Shot 2018-03-05 at 9.58.53 AM.png",
+      "title": "Front office dashboard section, repeat capture",
+      "description": "Same front office block as the neighbouring capture: configuration headline and link beside a monitor with KPI tiles, report table and charts.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "c618401981a13e21"
+    },
+    {
+      "id": "6dj15fsc",
+      "file": "Screen Shot 2018-03-05 at 9.58.59 AM(1).png",
+      "title": "Middle office section with pipeline on laptop",
+      "description": "Two-column feature section with an angled laptop showing a staged opportunities table with green rows, and efficiency copy with a Learn more link on the right.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b9016adb06d7e181"
+    },
+    {
+      "id": "8nva12t8",
+      "file": "Screen Shot 2018-03-05 at 9.58.59 AM.png",
+      "title": "Middle office pipeline section, repeat capture",
+      "description": "Same middle office block as the neighbouring capture: laptop with grouped table on the left, headline, paragraph and Learn more link on the right.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b9016adb06d7e181"
+    },
+    {
+      "id": "grw1chmg",
+      "file": "Screen Shot 2018-03-05 at 9.59.08 AM(1).png",
+      "title": "Vendor system section with receivables monitor",
+      "description": "Two-column feature section with vendor management copy and Learn more link on the left and a monitor showing an accounts receivable table on the right.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "b93a1cd62fc6084b"
+    },
+    {
+      "id": "qp82qzt0",
+      "file": "Screen Shot 2018-03-05 at 9.59.08 AM.png",
+      "title": "Vendor system monitor section, repeat capture",
+      "description": "Same vendor management block as the neighbouring capture: client expectations headline beside a standing monitor with grouped financial rows.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "b93a1cd62fc6084b"
+    }
+  ]
+}

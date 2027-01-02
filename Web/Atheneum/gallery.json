@@ -1,0 +1,280 @@
+{
+  "name": "Atheneum",
+  "category": "Expert Networks",
+  "styles": [
+    "Muted Palette"
+  ],
+  "tags": [
+    "Enterprise SaaS",
+    "Multi-step Forms",
+    "Dashboard",
+    "Modal Dialog",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "45v8vd1q",
+      "file": "Screen Shot 2021-12-16 at 7.09.41 PM.png",
+      "title": "Split-screen sign up form with cookie bar",
+      "description": "Registration form beside a tree logo panel, with title, name, email, password strength meter and confirm fields above a cookie banner.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Banner"
+      ],
+      "hash": "1ff2f51f1c2e52c9"
+    },
+    {
+      "id": "mdj4g4nv",
+      "file": "Screen Shot 2021-12-16 at 7.10.40 PM.png",
+      "title": "Registration success, check your email",
+      "description": "Split screen with a short message asking to follow the confirmation link and a back to login link.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "81465daf117f1a38"
+    },
+    {
+      "id": "kknk8zem",
+      "file": "Screen Shot 2021-12-16 at 7.10.54 PM.png",
+      "title": "Email address confirmation message",
+      "description": "Email in a webmail client with a registration completion link, team signature, social icons and legal footer.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0f970ed8ea7c365a"
+    },
+    {
+      "id": "jmpv3wtj",
+      "file": "Screen Shot 2021-12-16 at 7.11.05 PM.png",
+      "title": "Email confirmed success page",
+      "description": "Split screen saying the address is confirmed and sign-in is possible, with a back to login link and cookie bar.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Link",
+        "Banner"
+      ],
+      "hash": "e377fe5b34af60fb"
+    },
+    {
+      "id": "y0c79x11",
+      "file": "Screen Shot 2021-12-16 at 7.11.17 PM.png",
+      "title": "Sign expert agreement onboarding step",
+      "description": "Two-step stepper with a scrollable agreement, language picker, training links and I agree and Disagree buttons beside welcome text.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "d8abb42af785eab3"
+    },
+    {
+      "id": "kw4dssqq",
+      "file": "Screen Shot 2021-12-16 at 7.11.31 PM.png",
+      "title": "Training video lightbox over dashboard",
+      "description": "Dimmed app behind a video player showing a title slide about expert consultations, with a close button.",
+      "tags": [
+        "Video Player",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner",
+        "Progress Indicator"
+      ],
+      "hash": "5ad481ef1dc4ccaf"
+    },
+    {
+      "id": "x4qc05ps",
+      "file": "Screen Shot 2021-12-16 at 7.12.38 PM.png",
+      "title": "Compliance training quiz slide in lightbox",
+      "description": "Dimmed app behind a slide that gives the previous answer and asks a yes or no insider information question.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Divider"
+      ],
+      "hash": "3773e2b151b34a3b"
+    },
+    {
+      "id": "27wr9hab",
+      "file": "Screen Shot 2021-12-16 at 7.12.48 PM.png",
+      "title": "Check profile step with experience form",
+      "description": "Second onboarding step with contact email and phone, a latest role form with dates and a current checkbox, and Confirm.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Date Picker",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "a83582b6486fbeec"
+    },
+    {
+      "id": "d9af0x6m",
+      "file": "Screen Shot 2021-12-16 at 7.13.43 PM.png",
+      "title": "Profile check with multiple experiences",
+      "description": "Same step with numbered experience tabs, plus delete and add experience controls under the role description.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Date Picker",
+        "Checkbox",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "5739a7a54e5c0b97"
+    },
+    {
+      "id": "cdg2vgw7",
+      "file": "Screen Shot 2021-12-16 at 7.13.50 PM.png",
+      "title": "Welcome toast over empty consultations",
+      "description": "Consultations page with zero scheduled, invitations and pending sections and a green success toast thanking for signing.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "7de8f440df3f1be2"
+    },
+    {
+      "id": "hccrayx7",
+      "file": "Screen Shot 2021-12-16 at 7.13.57 PM.png",
+      "title": "Consultations dashboard with zero counts",
+      "description": "Three stacked sections for scheduled consultations, invitations and pending applications, each with an empty message.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7f2ae09505a37b38"
+    },
+    {
+      "id": "v691c4t1",
+      "file": "Screen Shot 2021-12-16 at 7.14.07 PM.png",
+      "title": "Empty consultation and payment history",
+      "description": "Past consultations and additional payments headings, each saying there are no records yet.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "119f49e9701a676d"
+    },
+    {
+      "id": "5yznwv0d",
+      "file": "Screen Shot 2021-12-16 at 7.14.14 PM.png",
+      "title": "Missing payment details empty state",
+      "description": "Centred wallet icon with a question mark, an explanation and an Add payment details button.",
+      "tags": [
+        "Payment Method",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "3597218bab0e4246"
+    },
+    {
+      "id": "45gsz0d7",
+      "file": "Screen Shot 2021-12-16 at 7.14.22 PM.png",
+      "title": "Edit payment details two-column drawer",
+      "description": "Overlay form with address fields on the left and bank transfer fields on the right, with save and cancel buttons.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "add714946dc1a286"
+    },
+    {
+      "id": "td05c9z5",
+      "file": "Screen Shot 2021-12-16 at 7.14.28 PM.png",
+      "title": "Payment service type dropdown open",
+      "description": "Payment details form with the service type select expanded to show private or business options.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Page Control"
+      ],
+      "hash": "a95eb466e1f1e584"
+    },
+    {
+      "id": "23npsfyj",
+      "file": "Screen Shot 2021-12-16 at 7.14.35 PM.png",
+      "title": "Transfer method dropdown with donation options",
+      "description": "Payment form with the transfer method list open, offering direct transfer, PayPal and two donation choices.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "65f51b30e85989a4"
+    },
+    {
+      "id": "anqvb7ka",
+      "file": "Screen Shot 2021-12-16 at 7.14.50 PM.png",
+      "title": "Expert profile with empty industry experience",
+      "description": "Profile page with avatar, personal information list, compliance download and an industry experience column that is blank.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "69fe4fa08c7cb846"
+    },
+    {
+      "id": "9s2dm2kh",
+      "file": "Screen Shot 2021-12-16 at 7.15.01 PM.png",
+      "title": "Contact us form in expert portal",
+      "description": "Simple form with subject and message fields and a Send button beside an icon rail.",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "dc0a713ca6211845"
+    }
+  ]
+}

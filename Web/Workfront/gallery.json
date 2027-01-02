@@ -1,0 +1,379 @@
+{
+  "name": "Workfront",
+  "category": "Work & Project Management",
+  "styles": [],
+  "tags": [
+    "Project Management",
+    "Workflow",
+    "Enterprise",
+    "Collaboration",
+    "Marketing"
+  ],
+  "screenshots": [
+    {
+      "id": "78fjsy8y",
+      "file": "20_align_roll-up-page.jpeg",
+      "title": "Company objectives list with progress",
+      "description": "OKR page with scope tabs, objective rows showing owner, progress bar and draft or active status, and a right filter panel.",
+      "tags": [
+        "Goal & Task",
+        "Table",
+        "Progress Indicator",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "81d789654a28627f"
+    },
+    {
+      "id": "cx6jnxdb",
+      "file": "20_products_workfront_0 (1).jpeg",
+      "title": "Project task list with detail drawer",
+      "description": "Task table with assignees, dates and percent-complete bars, a selected row and a side panel for posting an update.",
+      "tags": [
+        "Kanban Board",
+        "Table",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Tile"
+      ],
+      "hash": "c77fc508fd09edde"
+    },
+    {
+      "id": "ssaphpn3",
+      "file": "20_scenario-planner_highlight-conflicting-resources_0.jpeg",
+      "title": "Roadmap Gantt with resource conflicts",
+      "description": "Timeline of campaigns with bars in blue or red, a pulled-out initiative list with budget and headcount, and warning icons.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "aa3d17b1ae07a1c3"
+    },
+    {
+      "id": "w7pycqjm",
+      "file": "20_solutions_agency_section-1.jpeg",
+      "title": "Portfolio optimization scoring table",
+      "description": "Project selection table with checkboxes, value, cost, risk and ROI, with enlarged summary totals for budget and return.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "81ac48873ec58f57"
+    },
+    {
+      "id": "bc6axg5p",
+      "file": "20_solutions_agency_section-3.jpeg",
+      "title": "Document proofing with threaded comments",
+      "description": "Dark proof viewer showing a loan flyer, a comment column and an enlarged callout composing a feedback note on page one.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider"
+      ],
+      "hash": "fc6e4cd01ae4a408"
+    },
+    {
+      "id": "j658n4hg",
+      "file": "20_solutions_it_section-1.jpeg",
+      "title": "IT request bubble chart dashboard",
+      "description": "Dashboard of scored work requests with a benefit versus hours bubble chart, shown enlarged, a bar chart and a table.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "a65e92701838c1f8"
+    },
+    {
+      "id": "gk1f7y1s",
+      "file": "20_solutions_it_section-2.jpeg",
+      "title": "Agile board with burndown chart",
+      "description": "Project page with status stats, a burndown area chart and story columns, plus enlarged cards marked one hundred percent.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "08df277af602d231"
+    },
+    {
+      "id": "rk74mx3h",
+      "file": "20_solutions_it_section-3_0.jpeg",
+      "title": "Portfolio health table and alignment chart",
+      "description": "IT portfolio dashboard with grouped projects and red, yellow, green indicators, stacked alignment bars and an enlarged excerpt.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "5c332ca31920ccf3"
+    },
+    {
+      "id": "wj3pebfp",
+      "file": "20_solutions_marketing_section-1.png",
+      "title": "Project template task table",
+      "description": "Marketing template with nested tasks, roles, durations and predecessors, a left section menu and an enlarged column excerpt.",
+      "tags": [
+        "Goal & Task",
+        "Table",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "b6a9361735a71301"
+    },
+    {
+      "id": "hsekzv3n",
+      "file": "20_solutions_marketing_section-3.png",
+      "title": "In-flight projects condition dashboard",
+      "description": "Dashboard with risk status columns, monthly condition bars, a project table and an overlaid card of percent-complete bars.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "058bd4fc4c1796dc"
+    },
+    {
+      "id": "84cgr903",
+      "file": "20_solutions_ps_section-1-v2.jpeg",
+      "title": "Image proofing with approval comments",
+      "description": "Asset review screen with thumbnail rail, large photo, approval status in the header and an enlarged approved comment card.",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "922843a99f358e28"
+    },
+    {
+      "id": "3e2m2gjv",
+      "file": "20_solutions_ps_section-2-v2.jpeg",
+      "title": "Resource planner capacity table",
+      "description": "Per-person monthly grid of available, planned and actual hours with utilization percentages and an enlarged April excerpt.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "ebab28b56ada614e"
+    },
+    {
+      "id": "jj2aeprt",
+      "file": "20_solutions_ps_section-3-v2.jpeg",
+      "title": "Software rollout portfolio optimization",
+      "description": "Scored project table for an implementation portfolio with budget summary strip, alignment meter and enlarged cost, risk and ROI totals.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "3da17165abaeb1eb"
+    },
+    {
+      "id": "4d82fvsm",
+      "file": "21_products_roll-up_hero (1).jpeg",
+      "title": "Campaign dashboard on desktop monitor",
+      "description": "Photo mockup of a desktop computer and keyboard displaying a campaign summary table above two blue bar charts.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field"
+      ],
+      "hash": "9a0ad71938753ca5"
+    },
+    {
+      "id": "8yhdn33x",
+      "file": "DOTCOM-43927-Workfront-UpdateScreenshots-Agency.jpeg",
+      "title": "Workload balancer with enlarged task bars",
+      "description": "Resource timeline with per-person allocation graphs and green project bars, with the assigned project rows magnified.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "4d45bb57eb2ceec6"
+    },
+    {
+      "id": "f9fzxgtw",
+      "file": "DOTCOM-43927-Workfront-UpdateScreenshots-Homepage_2.jpeg",
+      "title": "Team workload timeline with member zoom",
+      "description": "Team page workload view with task bars by day and an enlarged card of three people's capacity graphs.",
+      "tags": [
+        "Kanban Board",
+        "Avatar",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "eedd3b028b9977b6"
+    },
+    {
+      "id": "ssgqhdj5",
+      "file": "Enterprise_Deliver Image_final.png",
+      "title": "Task list with side panel and percent bars",
+      "description": "Project tasks table with many assignees, a task detail drawer with an update, and an overlaid percent-complete card.",
+      "tags": [
+        "Kanban Board",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "b0c7db9ecc61c44d"
+    },
+    {
+      "id": "xeh665sh",
+      "file": "Enterprise_Execute Image_final_0.png",
+      "title": "Story-row kanban board with task zoom",
+      "description": "Agile board with parent stories as rows and New, In Progress and Complete columns, plus an enlarged task card.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Accordion",
+        "Button",
+        "Tile"
+      ],
+      "hash": "e0229137987bd7df"
+    },
+    {
+      "id": "26z71e95",
+      "file": "Enterprise_Review Image_final.png",
+      "title": "Banner proofing with markup and comment",
+      "description": "Dark proofing viewer on an advertising banner with annotation tools and an enlarged comment box pointing at marked text.",
+      "tags": [
+        "Comments",
+        "Button",
+        "Text Field",
+        "Dialog",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1f5603928d46c062"
+    },
+    {
+      "id": "erhp03f0",
+      "file": "Enterprise_Strategy Image_final_2.png",
+      "title": "Campaign milestone stage tracker",
+      "description": "Dashboard table of projects across color-coded phases with task status, dates and progress, plus two phase columns enlarged.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Badge"
+      ],
+      "hash": "da8ebb861c8ce75a"
+    },
+    {
+      "id": "6gx4svk4",
+      "file": "PD 1.jpeg",
+      "title": "Customer experience portfolio scoring",
+      "description": "Portfolio optimization table of marketing and software projects with selection checkboxes and an enlarged strip of cost and ROI totals.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "81ac48873ec58f57"
+    },
+    {
+      "id": "dzqnxv81",
+      "file": "PD 2.jpeg",
+      "title": "Template Gantt chart with dependencies",
+      "description": "Product development template with a task list and pink Gantt bars linked by arrows, plus a magnified two-day view.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "d6e727f096b2398e"
+    },
+    {
+      "id": "t0z0j1sq",
+      "file": "PD 3.jpeg",
+      "title": "Product stage gate milestone board",
+      "description": "Table of products across analysis, design, develop, test and deploy columns with status markers and three enlarged stage cells.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "8a140edfce11d587"
+    }
+  ]
+}

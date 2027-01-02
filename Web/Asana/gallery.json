@@ -1,0 +1,708 @@
+{
+  "name": "Asana",
+  "category": "Work & Project Management",
+  "styles": [
+    "Modern"
+  ],
+  "tags": [
+    "Project Management",
+    "Dark Sidebar",
+    "Multi-column Layout",
+    "Task List",
+    "Color-coded Labels"
+  ],
+  "screenshots": [
+    {
+      "id": "5y3jg9bn",
+      "file": "17f7d4.png",
+      "title": "Global search dropdown with grouped results",
+      "description": "Home page with an open search menu listing tasks, projects, teams and advanced search, with numbered purple annotation markers.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0ecc84d955a96de0"
+    },
+    {
+      "id": "9m2h0my6",
+      "file": "309101.png",
+      "title": "Team overview with description and project tiles",
+      "description": "Team page with description and member list beside a grid of coloured project icons; annotation markers point to the team and Messages tab.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "dfb82704ee42d875"
+    },
+    {
+      "id": "5e7pp212",
+      "file": "3e4fc7.png",
+      "title": "Task detail pane with numbered toolbar actions",
+      "description": "Project list split with an open task showing assignee, date, custom fields and comment box; markers number the header actions.",
+      "tags": [
+        "Home",
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "1b42b1d7bda45de7"
+    },
+    {
+      "id": "kw43yay8",
+      "file": "69d465.png",
+      "title": "List view with custom field columns",
+      "description": "Project spreadsheet-style list with assignee, date, coloured tag and hours columns, section sums and outlined section headings.",
+      "tags": [
+        "Goal & Task",
+        "Accordion",
+        "Table",
+        "Badge",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "fcad80a89f8e18e8"
+    },
+    {
+      "id": "01med5d2",
+      "file": "Screen Shot 2021-10-11 at 8.16.42 AM.png",
+      "title": "Onboarding full name step",
+      "description": "Account setup welcome with a single name field, Continue button and geometric side art, captured in a browser on a desktop.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "40c5dc80fd3a2e13"
+    },
+    {
+      "id": "pw1wt732",
+      "file": "Screen Shot 2021-10-11 at 8.16.45 AM.png",
+      "title": "Onboarding question on team adoption",
+      "description": "Setup step asking for the main goal, with two illustrated choice cards and a disabled Continue button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "adcdecae5569d25d"
+    },
+    {
+      "id": "ndeyhe0a",
+      "file": "Screen Shot 2021-10-11 at 8.16.52 AM.png",
+      "title": "Onboarding work type dropdown",
+      "description": "Setup step with a back arrow, a single select for the kind of work and a disabled Continue button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "ed28ad4d8a8a4ee0"
+    },
+    {
+      "id": "9qnxb9we",
+      "file": "Screen Shot 2021-10-11 at 8.16.55 AM.png",
+      "title": "Onboarding main objective choice cards",
+      "description": "Four option cards for project, personal task, portfolio or goal management, with Continue disabled and a not sure link.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion"
+      ],
+      "hash": "569874f0a45d7f9a"
+    },
+    {
+      "id": "z5b0tae6",
+      "file": "Screen Shot 2021-10-11 at 8.17.06 AM.png",
+      "title": "First project name step with button hover",
+      "description": "Split setup screen with an empty project name field beside a skeleton list preview; the Continue button is in a darker hover shade.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Table"
+      ],
+      "hash": "9dc88507d4530d4e"
+    },
+    {
+      "id": "d5e7c6cs",
+      "file": "Screen Shot 2021-10-11 at 8.17.12 AM.png",
+      "title": "First project name step, empty field",
+      "description": "Project setup with an unfilled name input and placeholder example next to a skeleton task table preview.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "96f455d527360c53"
+    },
+    {
+      "id": "pda9cbcr",
+      "file": "Screen Shot 2021-10-11 at 8.17.20 AM.png",
+      "title": "Project name typed into live preview",
+      "description": "The entered project name appears as the title of the preview list while its task rows remain placeholders.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Table"
+      ],
+      "hash": "aeef7113666b5666"
+    },
+    {
+      "id": "p9777zn1",
+      "file": "Screen Shot 2021-10-11 at 8.17.30 AM.png",
+      "title": "Adding first tasks with live preview",
+      "description": "Setup step listing three typed tasks, which appear in the preview table with avatars and due dates.",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Table",
+        "Tab",
+        "Accordion"
+      ],
+      "hash": "741bd9887b85c143"
+    },
+    {
+      "id": "nrranqg0",
+      "file": "Screen Shot 2021-10-11 at 8.17.33 AM.png",
+      "title": "Grouping tasks into sections during setup",
+      "description": "Step with To do, Doing and Done section inputs and a preview list organised under those headings.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Tab"
+      ],
+      "hash": "1dbf88b1ab4d190d"
+    },
+    {
+      "id": "zeybv417",
+      "file": "Screen Shot 2021-10-11 at 8.17.35 AM.png",
+      "title": "Choose project layout during setup",
+      "description": "Four layout cards for list, board, timeline and calendar with List selected, beside a preview with priority and status pills.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Tab"
+      ],
+      "hash": "277098ff3d4557f4"
+    },
+    {
+      "id": "d99q74kd",
+      "file": "Screen Shot 2021-10-11 at 8.18.png",
+      "title": "Search suggestions over dark mode project",
+      "description": "Dark project list with an open search menu showing teams and people matching a typed letter, and a trial banner.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "6fd045005ed14ac7"
+    },
+    {
+      "id": "mk2s9bxn",
+      "file": "Screen Shot 2021-10-11 at 8.20-1.png",
+      "title": "Search results table in dark mode",
+      "description": "Results page listing three tasks with due date and project pill columns, plus refine and save search links.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Table"
+      ],
+      "hash": "95b6728fea8271a1"
+    },
+    {
+      "id": "8nexpfk9",
+      "file": "Screen Shot 2021-10-11 at 8.20.png",
+      "title": "Advanced search panel with add filter menu",
+      "description": "Dark home page behind an advanced search form with tabs, assignee chip, attachment options and an open filter submenu.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "e2c28de354b9e437"
+    },
+    {
+      "id": "nmnse125",
+      "file": "ecdf34.png",
+      "title": "Mark task complete tooltip and button",
+      "description": "Task list and detail pane where the row checkmark shows a tooltip and the Mark Complete button is outlined and numbered.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Avatar"
+      ],
+      "hash": "f816bd222d36070f"
+    },
+    {
+      "id": "wxq4h906",
+      "file": "image 54.png",
+      "title": "Search field suggestions with report shortcuts",
+      "description": "Project files empty state behind a wide search dropdown listing created, assigned and completed task reports plus Advanced Search.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c59d2e446cc1cc51"
+    },
+    {
+      "id": "jc81hdsr",
+      "file": "image 55.png",
+      "title": "Advanced search form over files empty state",
+      "description": "Advanced search popover with All, Tasks and Conversations tabs, assignee, project and collaborator fields, completion toggles and due date.",
+      "tags": [
+        "Filter & Sort",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "ca917df25ea0b1d0"
+    },
+    {
+      "id": "v9hb39we",
+      "file": "old_Screen Shot 2020-04-09 at 9.06.04 PM.png",
+      "title": "Project task list with hovered row",
+      "description": "Spreadsheet-style list of three tasks with assignee and due date columns, the first row highlighted with a drag handle.",
+      "tags": [
+        "Home",
+        "Dashboard",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Side Navigation"
+      ],
+      "hash": "f9dc0964d505bcf0"
+    },
+    {
+      "id": "q8yfyf8k",
+      "file": "old_Screen Shot 2020-04-09 at 9.08.43 PM.png",
+      "title": "Narrow search dropdown over attachments card",
+      "description": "Search menu with three saved reports and an Advanced Search link, overlapping the project attachments empty card further right.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c59d2e446cc1cc51"
+    },
+    {
+      "id": "538m2372",
+      "file": "old_Screen Shot 2020-04-09 at 9.08.48 PM.png",
+      "title": "Advanced search filters with default Any values",
+      "description": "Floating filter panel opened mid-width, with attachments and completion set to Any, an Add filter link and Cancel and Search buttons.",
+      "tags": [
+        "Filter & Sort",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "ca917df25ea0b1d0"
+    },
+    {
+      "id": "qeb8pvt4",
+      "file": "old_Screen Shot 2020-04-09 at 9.09.12 PM.png",
+      "title": "Created tasks report table",
+      "description": "Seven search results in a table with assignee, due date, project pills and tags, including subtasks labelled with their parent.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "b7b4476f2915a36c"
+    },
+    {
+      "id": "za45bv4f",
+      "file": "old_Screen Shot 2020-04-09 at 9.09.22 PM.png",
+      "title": "Portfolios upsell with captioned video",
+      "description": "Locked Portfolios page with a headline, animated product preview with a caption, short explanation and a Try for free button.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "caff733df0d8c07d"
+    },
+    {
+      "id": "esrez39a",
+      "file": "old_Screen Shot 2020-04-09 at 9.09.26 PM.png",
+      "title": "Inbox empty state with filter coachmark",
+      "description": "Caught-up inbox illustration with a purple tooltip pointing at the inbox filter tabs and a Got it link.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "6a83e4ffb22249fd"
+    },
+    {
+      "id": "9rphkmk5",
+      "file": "old_Screen Shot 2020-04-09 at 9.09.33 PM.png",
+      "title": "Inbox all caught up empty state",
+      "description": "Inbox activity tab with filter tabs and a centred illustration of dancing figures saying there are no new updates.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "3cdcd5530995b743"
+    },
+    {
+      "id": "jb4v6qcw",
+      "file": "old_Screen Shot 2020-04-09 at 9.09.37 PM.png",
+      "title": "My tasks grouped by timeframe",
+      "description": "Personal task list with Recently assigned, Today, Upcoming and Later sections and an Add Task button.",
+      "tags": [
+        "Home",
+        "My Account & Profile",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "af4334c57e1e78b2"
+    },
+    {
+      "id": "89a8caec",
+      "file": "old_Screen Shot 2020-04-09 at 9.09.40 PM.png",
+      "title": "Home with no tasks due soon",
+      "description": "Home page with an empty tasks-due section and recent projects showing one project tile and a dashed New Project tile.",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "86b7832479a0c362"
+    },
+    {
+      "id": "eyj7qaxf",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_04_11.png",
+      "title": "Coachmark for custom project icon",
+      "description": "Task list with a purple tooltip under the project icon suggesting a custom icon and colour.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion",
+        "Tile",
+        "Badge"
+      ],
+      "hash": "af0614afdbc2887a"
+    },
+    {
+      "id": "n38rv5d4",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_04_24.png",
+      "title": "Plain project list with three tasks",
+      "description": "List view with collapsed subtask arrows, assignee chips, an empty new row and an Add section link.",
+      "tags": [
+        "Home",
+        "Dashboard",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "2e87d93499b804b3"
+    },
+    {
+      "id": "mx9yc41t",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_05_35.png",
+      "title": "Expanded task showing nested subtasks",
+      "description": "List view with the first task opened to three indented subtasks and its row outlined as selected.",
+      "tags": [
+        "Home",
+        "Dashboard",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "ba06eb5c661ed1d7"
+    },
+    {
+      "id": "3ej1dbe4",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_06_20.png",
+      "title": "Quick filters menu in list view",
+      "description": "Open Filter dropdown offering my tasks, due this week, due next week and a custom filter.",
+      "tags": [
+        "Home",
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "ef08098e0ac7aaad"
+    },
+    {
+      "id": "anfhpdkm",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_06_29.png",
+      "title": "Sort menu with within-sections toggle",
+      "description": "Open Sort dropdown listing none, due date, assignee, likes and alphabetical, with a toggle switched on.",
+      "tags": [
+        "Home",
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "7341dd43421108a4"
+    },
+    {
+      "id": "fmqvpkd9",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_06_40.png",
+      "title": "Rules paywall modal with automation example",
+      "description": "Dimmed task list behind a modal explaining a paid rules feature with a trigger-to-assignee diagram and an upgrade button.",
+      "tags": [
+        "Feature Info",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3fdf347aa0e2fe09"
+    },
+    {
+      "id": "3dwmcas9",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_06_50.png",
+      "title": "Fields menu with column toggles",
+      "description": "Open Fields dropdown with draggable assignee, due date, projects and tags switches and an Add field option.",
+      "tags": [
+        "Home",
+        "Dashboard",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Table"
+      ],
+      "hash": "31a57f7db967a245"
+    },
+    {
+      "id": "sfxj6xyn",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_07_03.png",
+      "title": "Board view with single unnamed column",
+      "description": "Kanban board with one no-section column of task cards showing assignee initials and subtask counts, and an Add column link.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "3dadbac7cb158692"
+    },
+    {
+      "id": "e5a6yhwr",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_07_14.png",
+      "title": "Timeline view upsell",
+      "description": "Locked Timeline tab with a captioned product preview video, a short pitch and a Try for free button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Banner",
+        "Card",
+        "Icon"
+      ],
+      "hash": "7a8099799b0231f2"
+    },
+    {
+      "id": "69rh72sx",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_07_26.png",
+      "title": "Empty monthly project calendar",
+      "description": "Calendar tab showing a month grid with no tasks, today marked, and colour and weekend controls in the toolbar.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Tab",
+        "Text Field",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3876e3e718054bfe"
+    },
+    {
+      "id": "b9shrfdz",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_07_36.png",
+      "title": "Project progress with status update composer",
+      "description": "Progress tab with an empty status update editor, a locked insights upgrade card, activity and an about sidebar.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tab",
+        "Badge",
+        "Card"
+      ],
+      "hash": "80b5233b5e0c7269"
+    },
+    {
+      "id": "kt295dvc",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_07_48.png",
+      "title": "Forms feature promo with illustration",
+      "description": "Forms tab showing a headline, illustration of two people at a form, explanation and a Try for free button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c85298c4137a464e"
+    },
+    {
+      "id": "kn66j8md",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_07_57.png",
+      "title": "More tabs menu over forms promo",
+      "description": "The More overflow tab is open offering Conversations and Files, above the forms feature pitch.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Illustration",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "9c1f4443bd4e7243"
+    },
+    {
+      "id": "g0aw0r5f",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_08_06.png",
+      "title": "Project conversations empty state",
+      "description": "New conversation composer above a card inviting the first project discussion and giving a post-by-email address.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Tab"
+      ],
+      "hash": "9998cb0ef6f38da9"
+    },
+    {
+      "id": "dtyv6sxd",
+      "file": "old_screenshot-app.asana.com-2020.04.09-21_08_20.png",
+      "title": "Project files empty state",
+      "description": "Single card with a folder and paperclip illustration saying attachments from tasks and conversations will appear here.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0788fd9a0b7f7a9c"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "name": "Station",
+  "category": "Utilities & System",
+  "styles": [],
+  "tags": [
+    "Browser",
+    "Workstation",
+    "Unified Workspace",
+    "Sidebar Navigation",
+    "App Manager",
+    "Productivity"
+  ],
+  "screenshots": [
+    {
+      "id": "8bf2daqc",
+      "file": "Screen Shot 2021-01-20 at 8.20.10 AM.png",
+      "title": "Welcome tour popup over search launcher",
+      "description": "First of eight coachmarks with a greeting and illustration, over a dark spotlight-style search window with app icons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b00e7dc256b1bf1c"
+    },
+    {
+      "id": "288e8y6k",
+      "file": "Screen Shot 2021-01-20 at 8.20.19 AM.png",
+      "title": "Tour step highlighting recent history list",
+      "description": "Second coachmark pointing at the outlined list of open and recently visited pages in the dark launcher.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b4ae9b6ff5358b89"
+    },
+    {
+      "id": "s5yyaxh5",
+      "file": "Screen Shot 2021-01-20 at 8.20.27 AM.png",
+      "title": "Tour step highlighting the app icon bar",
+      "description": "Coachmark below the outlined row of connected app icons explaining where apps are centralised.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Dialog",
+        "Avatar"
+      ],
+      "hash": "d65c7ff05928b42e"
+    },
+    {
+      "id": "jdmg7emj",
+      "file": "Screen Shot 2021-01-20 at 8.20.37 AM.png",
+      "title": "Tour prompt to click an app icon",
+      "description": "Short fourth step tooltip pointing at one outlined app icon, with no Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "6f6b3415e6b12b5c"
+    },
+    {
+      "id": "az8d44np",
+      "file": "Screen Shot 2021-01-20 at 8.20.43 AM.png",
+      "title": "Tour step on most visited pages",
+      "description": "Launcher filtered to one app with an outlined most visited and recent list, explained by a side coachmark.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "77b76bee15601d33"
+    },
+    {
+      "id": "hkkm5vhx",
+      "file": "Screen Shot 2021-01-20 at 8.20.55 AM.png",
+      "title": "Tour step pointing at settings gear",
+      "description": "Coachmark under the outlined gear icon explaining how to edit apps and settings, with the list dimmed.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "faa241faf3e9e35c"
+    },
+    {
+      "id": "b9e4xk64",
+      "file": "Screen Shot 2021-01-20 at 8.20.59 AM.png",
+      "title": "Tour prompt to return to home tab",
+      "description": "Seventh tooltip attached to the outlined home grid icon while a single app's list shows behind.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "9d28ec4a27460fe3"
+    },
+    {
+      "id": "fmhhe64c",
+      "file": "Screen Shot 2021-01-20 at 8.21.04 AM.png",
+      "title": "Final tour step inviting a search",
+      "description": "Last coachmark under the outlined search field suggesting a search, with a Done button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Search Bar",
+        "Button",
+        "Toast",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "33344ed372f7d170"
+    },
+    {
+      "id": "npszr850",
+      "file": "Screen Shot 2021-01-20 at 8.21.16 AM.png",
+      "title": "Launcher search results across apps",
+      "description": "Dark search window with a typed query and a results list mixing sheets, web pages and boards, above a connect apps banner.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "0f5b1abd595f3855"
+    }
+  ]
+}

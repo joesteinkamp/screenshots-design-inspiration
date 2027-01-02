@@ -1,0 +1,463 @@
+{
+  "name": "Feedly",
+  "category": "News & Reading",
+  "styles": [
+    "Minimalist",
+    "Text-led",
+    "Information-dense"
+  ],
+  "tags": [
+    "Content Aggregation",
+    "Reader View",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "enq8ra68",
+      "file": "Screen Shot 2021-05-05 at 10.22.54 AM.png",
+      "title": "News reader Today view, favorites tab",
+      "description": "Feed sidebar with folders and counts beside a magazine list of articles with thumbnails and summaries.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "541df9c0e5a0d0d4"
+    },
+    {
+      "id": "z89z2qq9",
+      "file": "Screen Shot 2021-05-05 at 10.22.58 AM.png",
+      "title": "Explore tab with trending tech stories",
+      "description": "Today page switched to Explore, listing trending articles with topic links and source times.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "83be78b447a97872"
+    },
+    {
+      "id": "00tsabgd",
+      "file": "Screen Shot 2021-05-05 at 10.23.02 AM.png",
+      "title": "Read later icon tooltip on article",
+      "description": "Hovered article row showing quick action icons with the bookmark tooltip.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "24085fccfae14713"
+    },
+    {
+      "id": "t4cd4vfb",
+      "file": "Screen Shot 2021-05-05 at 10.23.04 AM.png",
+      "title": "Save to board icon tooltip",
+      "description": "Article hover actions with the star icon highlighted and its tooltip shown.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "4142f3c6032e251a"
+    },
+    {
+      "id": "vfbzf6gz",
+      "file": "Screen Shot 2021-05-05 at 10.23.06 AM.png",
+      "title": "Mark as read tooltip on article",
+      "description": "Article hover actions with the checkmark highlighted and labelled by a dark tooltip.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "dca6bfa3d81f2197"
+    },
+    {
+      "id": "aarw9hdh",
+      "file": "Screen Shot 2021-05-05 at 10.23.09 AM.png",
+      "title": "Mark read and hide tooltip",
+      "description": "Article hover actions with the close icon highlighted and its hide tooltip.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f01af6e4e94d5a79"
+    },
+    {
+      "id": "jqcy5m0s",
+      "file": "Screen Shot 2021-05-05 at 10.23.17 AM.png",
+      "title": "Layout view switcher radio menu",
+      "description": "Dropdown offering title only, magazine, cards and article views, magazine selected, above the story list.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "39f5b7aef2bb4f67"
+    },
+    {
+      "id": "2g5tt6fv",
+      "file": "Screen Shot 2021-05-05 at 10.23.23 AM.png",
+      "title": "Title-only compact headline list view",
+      "description": "Dense one-line rows with source, popularity count and headline, grouped by trending topic.",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "517a219b830eb028"
+    },
+    {
+      "id": "zfyw524h",
+      "file": "Screen Shot 2021-05-05 at 10.23.55 AM.png",
+      "title": "Cards view with image grid",
+      "description": "Trending stories as a three-column grid of picture cards with headlines and excerpts, one image missing.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "17469cac1d45f5a3"
+    },
+    {
+      "id": "11vynd5a",
+      "file": "Screen Shot 2021-05-05 at 10.24.09 AM.png",
+      "title": "Article view with inline full story",
+      "description": "Expanded article card with headline, sharing and save toolbar and a large photo.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "a43ef5f19b762341"
+    },
+    {
+      "id": "t0rw2ve5",
+      "file": "Screen Shot 2021-05-05 at 10.24.24 AM.png",
+      "title": "Source index in multiple columns",
+      "description": "Directory of feeds grouped by folder, then fully read and unreachable sources in four columns.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Button",
+        "Icon"
+      ],
+      "hash": "bb1ea892e6745ff6"
+    },
+    {
+      "id": "ndeqvktj",
+      "file": "Screen Shot 2021-05-05 at 10.24.28 AM.png",
+      "title": "Read later board of saved articles",
+      "description": "Saved list with Add Article button, sharing icons and greyed article summaries with thumbnails.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5d2941acb0cc4d60"
+    },
+    {
+      "id": "db890mb5",
+      "file": "Screen Shot 2021-05-05 at 10.24.33 AM.png",
+      "title": "AI assistant introduction and upsell",
+      "description": "Explainer with a robot diagram filtering many sources into priorities, and get now and demo buttons.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "2ee78ebea48afbfa"
+    },
+    {
+      "id": "d5gn65w3",
+      "file": "Screen Shot 2021-05-05 at 10.24.49 AM.png",
+      "title": "All feeds list with recommendations column",
+      "description": "Most popular and today articles with one row hovered, and suggested feeds on the right.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "d0ae5ef7eda52285"
+    },
+    {
+      "id": "ye858dfw",
+      "file": "Screen Shot 2021-05-05 at 10.24.57 AM.png",
+      "title": "Discover sources with topic cards",
+      "description": "Source type tabs, search field, four colourful featured topic tiles and industry cards.",
+      "tags": [
+        "News Feed",
+        "Search Bar",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "681154d3e071eb10"
+    },
+    {
+      "id": "3a1pwd00",
+      "file": "Screen Shot 2021-05-05 at 10.25.03 AM.png",
+      "title": "Power search with filters and operator tips",
+      "description": "Search box with scope select, date and sort filters and example queries explaining operators.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "3b059d999e5dbd45"
+    },
+    {
+      "id": "2jgnrpsq",
+      "file": "Screen Shot 2021-05-05 at 10.25.11 AM.png",
+      "title": "Keyword alert setup with syntax examples",
+      "description": "Keyword Alerts tab with search, site and language selects and sample search expressions.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Search Bar",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "24e7d98b59d8c005"
+    },
+    {
+      "id": "6pa7yqds",
+      "file": "Screen Shot 2021-05-05 at 10.25.13 AM.png",
+      "title": "Twitter feeds integration empty state",
+      "description": "Centred illustration and text offering to follow timelines and hashtags, with connect and tutorial buttons.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Link"
+      ],
+      "hash": "73b86b7044e0bbf2"
+    },
+    {
+      "id": "x6vv1r6w",
+      "file": "Screen Shot 2021-05-05 at 10.25.17 AM.png",
+      "title": "Reddit feeds connect empty state",
+      "description": "Robot illustration, short explanation and a Connect to Reddit button under the source tabs.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "6731e0e5d6a1e120"
+    },
+    {
+      "id": "vkfxktgx",
+      "file": "Screen Shot 2021-05-05 at 10.25.19 AM.png",
+      "title": "Newsletter feature upgrade popover",
+      "description": "Faded newsletter tab with a card inviting the user to upgrade to receive newsletters.",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "adcdfbe2004d7e10"
+    },
+    {
+      "id": "c8t8vqrt",
+      "file": "Screen Shot 2021-05-05 at 10.25.24 AM.png",
+      "title": "Four-tier pricing comparison",
+      "description": "Pro, highlighted Pro+ with savings ribbon, Business and Enterprise cards with prices, buttons and feature bullets.",
+      "tags": [
+        "Pricing",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion",
+        "Card",
+        "Table"
+      ],
+      "hash": "11cbd434b3dfe20b"
+    },
+    {
+      "id": "4wcex1mn",
+      "file": "Screen Shot 2021-05-05 at 10.25.34 AM.png",
+      "title": "Empty board with save instructions",
+      "description": "Board page with a large star icon, explanation of saving articles and a Learn More button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "560845b145b985ef"
+    },
+    {
+      "id": "75jkp5kn",
+      "file": "Screen Shot 2021-05-05 at 10.25.41 AM.png",
+      "title": "Create new board slide-over form",
+      "description": "Panel with title, description, public toggle, create and cancel buttons and a tips box.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "6172b892ddf80bcb"
+    },
+    {
+      "id": "7ew1hj65",
+      "file": "Screen Shot 2021-05-05 at 10.25.47 AM.png",
+      "title": "Product updates feed with suggestions",
+      "description": "Dated list of feature announcements with thumbnails and a column of feeds you might like.",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0e88999e4ed4c6fa"
+    },
+    {
+      "id": "4m8kbmf6",
+      "file": "Screen Shot 2021-05-05 at 10.25.53 AM.png",
+      "title": "Product updates feed in dark mode",
+      "description": "Dark reader theme listing dated feature announcements with thumbnails beside the feed sidebar and suggested feeds.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "bb93a660d7db03fb"
+    },
+    {
+      "id": "0a2tck0t",
+      "file": "Screen Shot 2021-05-05 at 10.26.18 AM.png",
+      "title": "Integrations slide-over with connect buttons",
+      "description": "Panel listing file storage and note-taking services, each with a short description and green connect button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "0744baedc489da7f"
+    },
+    {
+      "id": "y8bz99v5",
+      "file": "Screen Shot 2021-05-05 at 10.26.32 AM.png",
+      "title": "Recently read article history list",
+      "description": "History page of greyed, already-read articles with thumbnails and summaries next to the feed sidebar.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "cf0343b81b724fc2"
+    },
+    {
+      "id": "8z6xp85b",
+      "file": "Screen Shot 2021-05-05 at 10.26.46 AM.png",
+      "title": "Source preview panel with follow button",
+      "description": "Slide-over describing an author's blog with follower count, Follow button and dated recent posts.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "f905514dff049bc6"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "name": "Seeking Alpha",
+  "category": "Investing & Markets",
+  "styles": [
+    "Light Mode",
+    "Information-dense"
+  ],
+  "tags": [
+    "List View",
+    "Tab Bar Navigation",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "93d9s2nn",
+      "file": "IMG_8391.png",
+      "title": "Portfolio alert pre-permission dialog",
+      "description": "Dialog with Not now and Allow asking to enable stock news notifications, over a dimmed portfolio setup screen.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "ee4b98790f3ed110"
+    },
+    {
+      "id": "jkh6ssqg",
+      "file": "IMG_8392.png",
+      "title": "Portfolio tab registration gate",
+      "description": "Portfolio tab inviting you to set up tracking, with a blue Register Now button and a sign in link.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a4cdb58cc48fca59"
+    },
+    {
+      "id": "qssjrp54",
+      "file": "IMG_8393.png",
+      "title": "Trending news with index ticker strip",
+      "description": "Trending tab with index quotes scrolling across the top, numbered headlines and a sponsored premium row.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "746707aeb6899fe5"
+    },
+    {
+      "id": "qy0xtzg3",
+      "file": "IMG_8394.png",
+      "title": "Stock ratings screener presets",
+      "description": "Top Stocks tab with a Create New Screen button, an empty saved list and preset screens with result counts.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "94ac7b6850e87ab1"
+    },
+    {
+      "id": "tvpnf9ty",
+      "file": "IMG_8395.png",
+      "title": "Market news feed with sponsored row",
+      "description": "News tab with an All Market News dropdown and timestamped headlines with ticker symbols and one promotion.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "fe9bf09a6341d628"
+    },
+    {
+      "id": "y07r5xmm",
+      "file": "IMG_8396.png",
+      "title": "News category selection sheet",
+      "description": "Bottom list for choosing a news category such as top, IPO, dividend, economy or crypto, under a dimmed header.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "b8bd9495de380119"
+    },
+    {
+      "id": "37zhnxdq",
+      "file": "IMG_8397.png",
+      "title": "Finance navigation drawer open",
+      "description": "Dark side menu with sign in, trending, portfolio, people, a premium product and most used section links.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "d15bfc93f7b7133f"
+    },
+    {
+      "id": "fkz5sh50",
+      "file": "IMG_8398.png",
+      "title": "Empty symbol and keyword search",
+      "description": "Search field for symbols, authors and keywords with Cancel above a blank white screen.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Top Navigation Bar"
+      ],
+      "hash": "51a9ad4a862ae172"
+    },
+    {
+      "id": "fn62220y",
+      "file": "IMG_8399.png",
+      "title": "Dividend news article with bullets",
+      "description": "Article with category, headline, byline, bulleted facts with links, share icon and a premium upsell.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "24f310f66a57a4c0"
+    },
+    {
+      "id": "0sft7v5d",
+      "file": "IMG_8400.png",
+      "title": "Long analysis article body text",
+      "description": "Scrolled article showing paragraphs with quoted sources, inline links and a bold subheading.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "5089ba36dc1c4914"
+    }
+  ]
+}

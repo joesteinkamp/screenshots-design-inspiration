@@ -1,0 +1,84 @@
+{
+  "name": "Eventbrite",
+  "category": "Entertainment",
+  "styles": [
+    "Minimalist",
+    "Bold Typography",
+    "Warm Palette"
+  ],
+  "tags": [
+    "Onboarding",
+    "List View",
+    "iOS Integration"
+  ],
+  "screenshots": [
+    {
+      "id": "33xz99gb",
+      "file": "20180608_232329000_iOS.png",
+      "title": "Location onboarding with city illustration",
+      "description": "White first-run screen asking where you go out, with a line-art city, a gradient Pick a city button and a use-current-location link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "12e32d6e172f6b28"
+    },
+    {
+      "id": "jspc6ej6",
+      "file": "20180608_232332000_iOS.png",
+      "title": "City picker with popular locations list",
+      "description": "Search-style Where field with a current-location row and a list of popular cities with their state or country.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9cdd5de107d7d4a6"
+    },
+    {
+      "id": "ry9fjwsw",
+      "file": "20180608_232337000_iOS.png",
+      "title": "Location permission alert over city picker",
+      "description": "Dimmed popular-cities list behind the iOS prompt asking to use location while in the app, with Don't Allow and Allow.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "832215e4da98934f"
+    },
+    {
+      "id": "tmaynaqz",
+      "file": "20180608_232343000_iOS.png",
+      "title": "Saved password chooser over login screen",
+      "description": "System dialog to pick a saved credential, over a dimmed email login form with Skip for now and the keyboard open.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "ec6b787dea5539df"
+    },
+    {
+      "id": "skt9hwa9",
+      "file": "20180608_232350000_iOS.png",
+      "title": "City event home with top picks",
+      "description": "Gradient header naming the city above large event image cards with share and heart buttons, date and venue, and a four-icon tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Divider"
+      ],
+      "hash": "ff14cac45c353676"
+    }
+  ]
+}

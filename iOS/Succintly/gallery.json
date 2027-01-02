@@ -1,0 +1,208 @@
+{
+  "name": "Succintly",
+  "category": "News & Reading",
+  "styles": [
+    "Minimalist",
+    "Light Mode"
+  ],
+  "tags": [
+    "Onboarding Tutorial",
+    "Step-by-step Flow",
+    "Centered Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "ezmans5k",
+      "file": "IMG_8614.png",
+      "title": "Extension setup tutorial, tap share",
+      "description": "First of eight tutorial pages with a phone mockup of a web article, instructions, Skip, page dots and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "025fdc86071f70e4"
+    },
+    {
+      "id": "rxk0rbsj",
+      "file": "IMG_8615.png",
+      "title": "Extension setup tutorial, tap More",
+      "description": "Tutorial page showing the share sheet in a phone mockup with the instruction to tap More.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Dialog",
+        "Tab"
+      ],
+      "hash": "e411e29340b6b021"
+    },
+    {
+      "id": "yexfhz0p",
+      "file": "IMG_8616.png",
+      "title": "Extension setup tutorial, enable toggle",
+      "description": "Tutorial page showing the share activities list with toggles to switch the extension on.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Tab"
+      ],
+      "hash": "2a5c6e33b6f6860e"
+    },
+    {
+      "id": "45zs4t7n",
+      "file": "IMG_8617.png",
+      "title": "Tutorial on opening a summary from share",
+      "description": "Tutorial page with the extension icon in the share sheet and text about reading an article summary.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Toast",
+        "Tab"
+      ],
+      "hash": "67c78ae4e480dc8f"
+    },
+    {
+      "id": "rpqqmvs8",
+      "file": "IMG_8618.png",
+      "title": "Tutorial on listening or saving a summary",
+      "description": "Tutorial page showing a summary popup over an article with Listen and Read it later.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c07d344f6e6aeade"
+    },
+    {
+      "id": "ap3gck24",
+      "file": "IMG_8619.png",
+      "title": "Tutorial on the saved articles list",
+      "description": "Tutorial page with a mockup of saved article cards and text about opening the app.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "912c4b72149c951b"
+    },
+    {
+      "id": "3c10pf5a",
+      "file": "IMG_8620.png",
+      "title": "Tutorial on long press article options",
+      "description": "Tutorial page showing an action sheet with add to favorites, remove and cancel over the saved list.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9626f075cf2b908c"
+    },
+    {
+      "id": "en8hcz2t",
+      "file": "IMG_8621.png",
+      "title": "Final tutorial page with checkmark",
+      "description": "Closing thank-you page with the saved list mockup, last page dot and a check icon in place of Next.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "72467cea8ce8fc8d"
+    },
+    {
+      "id": "dnqgkvct",
+      "file": "IMG_8622.png",
+      "title": "Empty saved articles with radar icon",
+      "description": "Saved and Favorites tabs over a faint radar illustration and the words Nothing here yet.",
+      "tags": [
+        "Empty State",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "688dc3195330d104"
+    },
+    {
+      "id": "h8qrhfq9",
+      "file": "IMG_8623.png",
+      "title": "Article summary popup in dark browser",
+      "description": "Share extension card over a news site showing headline, short summary, Close, Listen and Read it later.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "622e3ca90524423b"
+    },
+    {
+      "id": "j43wf7yt",
+      "file": "IMG_8624.png",
+      "title": "Saved list with one summarized article",
+      "description": "Saved tab holding a single card with thumbnail, headline, time and excerpt.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "1e6010428b91faf8"
+    },
+    {
+      "id": "c8tws3x1",
+      "file": "IMG_8625.png",
+      "title": "Article summary reader with listen button",
+      "description": "Reading view with back, headphone and bookmark icons, headline, photo, source link and summary paragraphs.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "561b4bed2121d270"
+    },
+    {
+      "id": "apfx2sg6",
+      "file": "IMG_8626.png",
+      "title": "Summary reader during audio playback",
+      "description": "The same reader scrolled slightly, with a pause icon replacing the headphones while reading aloud.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Divider"
+      ],
+      "hash": "7062d7c8c700adc0"
+    },
+    {
+      "id": "f4rav22j",
+      "file": "IMG_8627.png",
+      "title": "Favorites tab with one bookmarked article",
+      "description": "Favorites segment showing the article card with a small bookmark mark next to its time.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "67ccb4973336df6a"
+    }
+  ]
+}

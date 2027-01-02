@@ -1,0 +1,157 @@
+{
+  "name": "proSapient",
+  "category": "Expert Networks",
+  "styles": [],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "8vs2qhmy",
+      "file": "Screen Shot 2021-12-16 at 9.07.35 PM.png",
+      "title": "Live projects list with per-project metrics",
+      "description": "Expert network dashboard with a purple top bar and stacked project cards showing prospects, experts, upcoming calls and current bill, plus a messaging tab.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table"
+      ],
+      "hash": "4278f6e72677e5bd"
+    },
+    {
+      "id": "ddgzv9xq",
+      "file": "Screen Shot 2021-12-16 at 9.07.46 PM.png",
+      "title": "Autobooking setup step one, connect calendar",
+      "description": "Two-step configuration page with a card asking to connect an Outlook account and a privacy notice card to the right.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Divider"
+      ],
+      "hash": "d78f8ecb7caa82a9"
+    },
+    {
+      "id": "gh3c58ev",
+      "file": "Screen Shot 2021-12-16 at 9.08.04 PM.png",
+      "title": "Autobooking scheduling preferences form",
+      "description": "Second setup step with dropdowns for notice period, booking window, call hours and lunch break, a Save preferences button and a calendar connected toast.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Dropdown Menu",
+        "Time Picker",
+        "Button",
+        "Banner"
+      ],
+      "hash": "5ce4d2af3032b2d1"
+    },
+    {
+      "id": "j8t6bdsp",
+      "file": "Screen Shot 2021-12-16 at 9.08.22 PM.png",
+      "title": "Saved autobooking settings with connected calendar",
+      "description": "Autobooking page listing the connected calendar with a Remove link and read-only booking preferences with an Update link, beside a privacy notice.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Slider",
+        "Dropdown Menu"
+      ],
+      "hash": "1281fa40a63e71c5"
+    },
+    {
+      "id": "r3yssbb2",
+      "file": "Screen Shot 2021-12-16 at 9.08.35 PM.png",
+      "title": "Project list showing next scheduled call",
+      "description": "Live project cards scrolled down, the last one highlighted with a next call date and non-zero prospect, expert, call and billing figures.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "2482a8b23c62bd02"
+    },
+    {
+      "id": "25hrpbbw",
+      "file": "Screen Shot 2021-12-16 at 9.08.50 PM.png",
+      "title": "Project experts tab with candidate bio",
+      "description": "Project page with stage tabs, an expert profile card offering Schedule Call and Long-term engagement, and a right column with sourcing counts and upcoming calls.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile",
+        "Card"
+      ],
+      "hash": "78e32dfa267fd9c3"
+    },
+    {
+      "id": "ankzmap8",
+      "file": "Screen Shot 2021-12-16 at 9.09.05 PM.png",
+      "title": "Expert card with schedule call button",
+      "description": "Scrolled experts list showing one profile grouped under an angle, with bio, action buttons with Schedule Call pressed, and an explanatory side note.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "a2cf982dcde49c0a"
+    },
+    {
+      "id": "rzxqdb96",
+      "file": "Screen Shot 2021-12-16 at 9.09.16 PM.png",
+      "title": "Schedule call modal with three booking methods",
+      "description": "Full-screen overlay with three option cards: Autobook, highlighted as recommended, Provide Availability and Request Availability.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "94ecc300f0bfedb0"
+    },
+    {
+      "id": "zw09ga31",
+      "file": "Screen Shot 2021-12-16 at 9.09.30 PM.png",
+      "title": "Choose call participants and duration",
+      "description": "Autobooking step with a checklist of colleagues, some without connected calendars, duration chips, a privacy notice, expert timezone and Autobook a call button.",
+      "tags": [
+        "Call",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "e69c45c76e487947"
+    },
+    {
+      "id": "7t75th9z",
+      "file": "Screen Shot 2021-12-16 at 9.09.58 PM.png",
+      "title": "Call pending compliance review with toast",
+      "description": "Call detail page with an In Review banner and Cancel the Call button, expert bio, a participants column and a sent-to-compliance confirmation toast.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "6e8c341c001fda56"
+    }
+  ]
+}

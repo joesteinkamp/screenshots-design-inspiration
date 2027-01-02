@@ -1,0 +1,207 @@
+{
+  "name": "Pinterest",
+  "category": "Social & Community",
+  "styles": [
+    "Image-heavy"
+  ],
+  "tags": [
+    "Grid Layout",
+    "Social Media",
+    "Masonry Layout",
+    "Discovery-driven",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "8hnwm9qq",
+      "file": "Screen Shot 2021-05-10 at 9.44.11 AM.png",
+      "title": "Search autocomplete with accounts and spotlight",
+      "description": "Dropdown under a partly typed query showing a shopping spotlight row, suggested terms and profile matches.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "d1f00ab0e81349c0"
+    },
+    {
+      "id": "3nq3dwjk",
+      "file": "Screen Shot 2021-05-10 at 9.44.18 AM.png",
+      "title": "Shop tab with priced product pins",
+      "description": "Search results in Shop view with a shop by rooms column, price tags on photos and a Filters button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Hero Image",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "8e34191a1c394d61"
+    },
+    {
+      "id": "880678ks",
+      "file": "Screen Shot 2021-05-10 at 9.44.27 AM.png",
+      "title": "Interior search with style category tiles",
+      "description": "Explore results with a row of named style cards and an explore all styles tile above a masonry photo grid.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1a3c434809933e61"
+    },
+    {
+      "id": "md074nzp",
+      "file": "Screen Shot 2021-05-10 at 9.44.31 AM.png",
+      "title": "Explore styles grid of decor categories",
+      "description": "Full page of labeled photo tiles for interior design styles in five columns.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "60012310e448f234"
+    },
+    {
+      "id": "37jpf0bd",
+      "file": "Screen Shot 2021-05-10 at 9.45.21 AM.png",
+      "title": "Search panel with recent and trending topics",
+      "description": "Expanded search overlay with recent query chips, shopping spotlight cards, ideas for you and popular tiles.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "9d0ef3fa0255a15c"
+    },
+    {
+      "id": "57ect6c2",
+      "file": "Screen Shot 2021-05-10 at 9.45.32 AM.png",
+      "title": "Search panel scrolled to category suggestions",
+      "description": "Lower part of the search overlay with tile rows for popular, fashion, home decor and food topics.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "258dd9606aee58d9"
+    },
+    {
+      "id": "s7xzstbb",
+      "file": "Screen Shot 2021-05-10 at 9.45.49 AM.png",
+      "title": "Recipe pin detail with ingredients",
+      "description": "Large photo card beside title, rating, creator follow row, grouped ingredient list, photos and comments tabs and Save.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Photo"
+      ],
+      "hash": "577c2d64bb258a93"
+    },
+    {
+      "id": "g47dj2yk",
+      "file": "Screen Shot 2021-05-10 at 9.46.03 AM.png",
+      "title": "Pin detail with user photos and related",
+      "description": "Scrolled pin showing tried-it photo thumbnails, Add photo, who saved it and a More like this grid.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "46e2524e339b22bd"
+    },
+    {
+      "id": "pt9a77qa",
+      "file": "Screen Shot 2021-05-10 at 9.46.27 AM.png",
+      "title": "Updates notification panel over home feed",
+      "description": "Bell opens a right popover of save activity and idea suggestions with image collages over the masonry feed.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "c66442af6d43049c"
+    },
+    {
+      "id": "rk88vkjp",
+      "file": "Screen Shot 2021-05-10 at 9.46.30 AM.png",
+      "title": "Inbox panel with suggested contacts",
+      "description": "Messages popover with a recent chat, name search field and a list of suggested people over the home feed.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5829381b9e86fd08"
+    },
+    {
+      "id": "jdx3949d",
+      "file": "Screen Shot 2021-05-10 at 9.46.39 AM.png",
+      "title": "Profile page with board cover grid",
+      "description": "Centered avatar, bio and follower counts above two rows of board covers, several marked private.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Divider"
+      ],
+      "hash": "4c42c48b811b9315"
+    },
+    {
+      "id": "6asznt6v",
+      "file": "Screen Shot 2021-05-10 at 9.46.54 AM.png",
+      "title": "Today editorial page with feature cards",
+      "description": "Dated headline above a few large story cards with gradient illustrations and curated picks.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "517d92667b9ecc57"
+    }
+  ]
+}

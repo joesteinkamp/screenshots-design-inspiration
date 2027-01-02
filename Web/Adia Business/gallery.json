@@ -1,0 +1,1296 @@
+{
+  "name": "Adia Business",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Light Mode",
+    "Professional",
+    "Green Accents"
+  ],
+  "tags": [
+    "Multi-step Onboarding",
+    "Forms"
+  ],
+  "screenshots": [
+    {
+      "id": "hjvj5f7k",
+      "file": "Screen Shot 2018-02-09 at 6.36.12 PM.png",
+      "title": "Employer signup country selection, nothing chosen",
+      "description": "Four-step account signup with a radio list of countries, a disabled Next button and a numbered step list on the right.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Radio Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "7b56eeec7c446e32"
+    },
+    {
+      "id": "n6pt5jzx",
+      "file": "Screen Shot 2018-02-09 at 6.36.27 PM.png",
+      "title": "Employer signup with country selected",
+      "description": "Signup country step with one option checked and the Next button enabled, beside the numbered step list.",
+      "tags": [
+        "Account Setup",
+        "Radio Button",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "47244247a6d4ebdc"
+    },
+    {
+      "id": "w5b92rgz",
+      "file": "Screen Shot 2018-02-09 at 6.36.37 PM.png",
+      "title": "Empty company details signup step",
+      "description": "Second signup step with blank company name, trading name, tax number and an add business vertical button, with step tracker on the right.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "3ab81a45ea5960b1"
+    },
+    {
+      "id": "mt9p7msc",
+      "file": "Screen Shot 2018-02-09 at 6.39.05 PM.png",
+      "title": "Company details step being filled in",
+      "description": "Company and trading name fields filled, the second one focused with a green underline, before any business vertical is added.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "a1ab25b458a52d97"
+    },
+    {
+      "id": "zma74d4s",
+      "file": "Screen Shot 2018-02-09 at 6.40.47 PM.png",
+      "title": "Business vertical dropdown during signup",
+      "description": "Dropdown of unchecked industry options opened from the add vertical button on the company details step.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Radio Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "6cd87cd68da75ec9"
+    },
+    {
+      "id": "3qcmjxdw",
+      "file": "Screen Shot 2018-02-09 at 6.41.10 PM.png",
+      "title": "Multi-select verticals with removable chips",
+      "description": "Industry dropdown with two options checked, mirrored as green removable chips under the field on the company details step.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "b9ed265aa536be78"
+    },
+    {
+      "id": "cp45b343",
+      "file": "Screen Shot 2018-02-09 at 6.41.20 PM.png",
+      "title": "Completed company details with vertical chips",
+      "description": "Company details step filled with names and two selected vertical chips, dropdown closed, ready for Next.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "1d2a9a5791bb0510"
+    },
+    {
+      "id": "1t2bp2j7",
+      "file": "Screen Shot 2018-02-09 at 6.41.29 PM.png",
+      "title": "Empty billing address signup step",
+      "description": "Third signup step with street, building, city, state and zip fields and a locked country value, three steps highlighted.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "da8b77a81e76572b"
+    },
+    {
+      "id": "zwjbavyw",
+      "file": "Screen Shot 2018-02-09 at 6.41.44 PM.png",
+      "title": "Address autocomplete suggestion on billing step",
+      "description": "Billing address form with a street being typed and a map-powered suggestion dropdown below the field.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "1978422a2bcd63ef"
+    },
+    {
+      "id": "58gtevsg",
+      "file": "Screen Shot 2018-02-09 at 6.41.52 PM.png",
+      "title": "Billing address autofilled from suggestion",
+      "description": "Billing step with street, city, state and zip all populated after picking a suggestion, above the Next button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "96212d92c6b9cf89"
+    },
+    {
+      "id": "f64w58w1",
+      "file": "Screen Shot 2018-02-09 at 6.42.20 PM.png",
+      "title": "Empty user details registration step",
+      "description": "Final signup step with name, email, mobile number with dial code and password fields, terms notice and Register button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "2e11b91b2549404a"
+    },
+    {
+      "id": "e1rvypn6",
+      "file": "Screen Shot 2018-02-09 at 6.43.23 PM.png",
+      "title": "Country dial code dropdown in registration",
+      "description": "User details step with a scrollable list of countries and dialing codes open under the mobile number field.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ab4bc5e172a5e61e"
+    },
+    {
+      "id": "5fkcm9ra",
+      "file": "Screen Shot 2018-02-09 at 6.43.53 PM.png",
+      "title": "Entering mobile number before password",
+      "description": "User details step with name, email and phone filled, the phone field focused and password fields still empty.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "0aa39bbcd525f3e2"
+    },
+    {
+      "id": "7z8w7xrw",
+      "file": "Screen Shot 2018-02-09 at 6.44.48 PM.png",
+      "title": "Completed registration form with masked password",
+      "description": "User details step fully filled, including two masked password entries, ready to register.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Checkbox",
+        "Page Control"
+      ],
+      "hash": "9f26f6fcb8af3bec"
+    },
+    {
+      "id": "gy0p4fzh",
+      "file": "Screen Shot 2018-02-09 at 6.45.08 PM.png",
+      "title": "New employer dashboard with zero counts",
+      "description": "First dashboard with a verification prompt, four counter tiles at zero, an empty active orders panel, a Request Staff button and a date and tips rail.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "9d510bf9890d7ce0"
+    },
+    {
+      "id": "z75gbd0t",
+      "file": "Screen Shot 2018-02-09 at 6.45.26 PM.png",
+      "title": "Navigation drawer open over dashboard",
+      "description": "Dark slide-out menu with request staff, orders, chat, shift monitor, profile, settings and logout items over a faded dashboard.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "e78110f361150324"
+    },
+    {
+      "id": "1zvtkyrg",
+      "file": "Screen Shot 2018-02-09 at 6.45.41 PM.png",
+      "title": "Company profile tab with tax ID prompt",
+      "description": "Two-column profile form: read-only company and billing details with a tax number prompt, and description and vertical chips with Save on the right.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Accordion"
+      ],
+      "hash": "2239960fec78d17f"
+    },
+    {
+      "id": "cm14wrr9",
+      "file": "Screen Shot 2018-02-09 at 6.46.15 PM.png",
+      "title": "Read-only account holder details tab",
+      "description": "Profile tab listing name, email and mobile of the master account holder, with an amber notice to contact support for changes.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "4c514f0f4d4255b4"
+    },
+    {
+      "id": "8mnczzeq",
+      "file": "Screen Shot 2018-02-09 at 6.46.28 PM.png",
+      "title": "Company profile venue tab with one address",
+      "description": "Venue tab showing a single address row in a white card, with the date and tips rail on the right.",
+      "tags": [
+        "Home",
+        "Tab",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "81743fcda11850a8"
+    },
+    {
+      "id": "tqk9za0w",
+      "file": "Screen Shot 2018-02-09 at 6.47.21 PM.png",
+      "title": "Empty chat state before any hires",
+      "description": "Chat page with a speech bubble icon, a note that messaging unlocks after hiring and a Back to Dashboard button.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "81af2f020b3f2eb2"
+    },
+    {
+      "id": "czdhqb1c",
+      "file": "Screen Shot 2018-02-09 at 6.48.00 PM.png",
+      "title": "Staff request modal, first step empty",
+      "description": "Two-step request dialog over the planner with assignment name focused, location and additional information fields, Cancel and Next.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "e06e38a01ba4e2d4"
+    },
+    {
+      "id": "3qrkckka",
+      "file": "Screen Shot 2018-02-09 at 6.48.56 PM.png",
+      "title": "Info tooltip on staff request title field",
+      "description": "Request staff dialog with a small tooltip above the info icon explaining to give the request a descriptive title.",
+      "tags": [
+        "Action Option",
+        "Text Field",
+        "Button",
+        "Tooltip"
+      ],
+      "hash": "84a9991b44b55c21"
+    },
+    {
+      "id": "j3gp9dpj",
+      "file": "Screen Shot 2018-02-09 at 6.49.44 PM.png",
+      "title": "Staff request with order number entered",
+      "description": "First request step with the assignment name filled with digits, location and notes still empty.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "6081c58cd7e9b5ed"
+    },
+    {
+      "id": "ked2x968",
+      "file": "Screen Shot 2018-02-09 at 6.49.52 PM.png",
+      "title": "Add venue location form inside modal",
+      "description": "Dialog with back arrow collecting venue name, street, state, city and zip, with a link to reuse the billing address.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "a237614e556e0760"
+    },
+    {
+      "id": "shc4zcf9",
+      "file": "Screen Shot 2018-02-09 at 6.51.02 PM.png",
+      "title": "Venue street autocomplete in location modal",
+      "description": "Add venue dialog with the venue name filled and an address suggestion dropdown under the street field being typed.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "31c17ea32826e521"
+    },
+    {
+      "id": "hq69h99p",
+      "file": "Screen Shot 2018-02-09 at 6.51.20 PM.png",
+      "title": "Venue location form autofilled and ready",
+      "description": "Add venue dialog with name, street, state, city and zip populated and a locked country, ready for Next.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "14dc9c6a059b84eb"
+    },
+    {
+      "id": "1ena70mp",
+      "file": "Screen Shot 2018-02-09 at 6.52.50 PM.png",
+      "title": "Map pin confirmation for venue location",
+      "description": "Modal asking whether the pin is correct, with an interactive street map, a note that candidates will see it, Cancel and Confirm.",
+      "tags": [
+        "Confirmation",
+        "Map Pin",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b7c4a529a47b449f"
+    },
+    {
+      "id": "j1qhdd0n",
+      "file": "Screen Shot 2018-02-09 at 6.53.01 PM.png",
+      "title": "Staff request with saved venue selected",
+      "description": "First request step with order number and a venue chosen in the location dropdown, plus an add new location link.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "510ebfa644889250"
+    },
+    {
+      "id": "1g6bbvst",
+      "file": "Screen Shot 2018-02-09 at 6.53.31 PM.png",
+      "title": "Staff request with arrival instructions typed",
+      "description": "First request step fully filled, the additional information field focused with a note about which entrance to use.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "c8ef821f50b7e10f"
+    },
+    {
+      "id": "shehg3pw",
+      "file": "Screen Shot 2018-02-09 at 6.54.22 PM.png",
+      "title": "Role picker cards with quantity steppers",
+      "description": "Modal asking which roles are needed, with an expanded catering category of four illustrated role cards, each with minus and plus counters at zero.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "1e40d05ae877a5cc"
+    },
+    {
+      "id": "2r15vkr6",
+      "file": "Screen Shot 2018-02-09 at 6.55.09 PM.png",
+      "title": "Role picker with categories, nothing selected",
+      "description": "Role selection dialog with collapsible categories, four catering roles at zero, an add vertical link and Cancel and Add buttons.",
+      "tags": [
+        "Add & Create",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "0533579722322df4"
+    },
+    {
+      "id": "2ft1av43",
+      "file": "Screen Shot 2018-02-09 at 6.55.23 PM.png",
+      "title": "Role information modal with experience levels",
+      "description": "Scrollable dialog with a catering role description and four experience levels from none to pro, dismissed with OK.",
+      "tags": [
+        "Feature Info",
+        "Accordion",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fb4237a65f765ed9"
+    },
+    {
+      "id": "4zzrx118",
+      "file": "Screen Shot 2018-02-09 at 6.55.32 PM.png",
+      "title": "Bartender role description and experience levels",
+      "description": "Role information dialog for bar work, with duties paragraph and none, rookie, skilled and pro experience definitions.",
+      "tags": [
+        "Confirmation",
+        "Accordion",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e9a6ae25caddb4bf"
+    },
+    {
+      "id": "2jaf3ca3",
+      "file": "Screen Shot 2018-02-09 at 6.55.40 PM.png",
+      "title": "Cook role information dialog",
+      "description": "Role information dialog for a cook, with kitchen duties and safety text above four experience level definitions.",
+      "tags": [
+        "Feature Info",
+        "Accordion",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2c3e25e44b16175e"
+    },
+    {
+      "id": "zw4pc0xf",
+      "file": "Screen Shot 2018-02-09 at 6.55.47 PM.png",
+      "title": "Kitchen assistant role information dialog",
+      "description": "Role information dialog for a kitchen assistant, describing cleaning and food preparation duties above four experience levels.",
+      "tags": [
+        "Confirmation",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cf36afa59b21d310"
+    },
+    {
+      "id": "bax8q0zt",
+      "file": "Screen Shot 2018-02-09 at 6.56.13 PM.png",
+      "title": "Role picker with two bartenders selected",
+      "description": "Role dialog with one card highlighted green and its counter at two, and a selected roles count beside the Add button.",
+      "tags": [
+        "Select",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Slider",
+        "Tile",
+        "Toast"
+      ],
+      "hash": "810e0dc9f7f76dd6"
+    },
+    {
+      "id": "e0fn50aa",
+      "file": "Screen Shot 2018-02-09 at 6.56.49 PM.png",
+      "title": "Hospitality roles expanded in picker",
+      "description": "Role dialog with the hospitality category open, showing waiter, receptionist, housekeeping and dishwasher cards, with two roles already selected.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "c21b60da061f206b"
+    },
+    {
+      "id": "kbt7xcyq",
+      "file": "Screen Shot 2018-02-09 at 6.57.13 PM.png",
+      "title": "Role picker with editable vertical chips",
+      "description": "Role dialog scrolled to show removable industry chips under the edit verticals prompt, with one role card selected.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "868ce127c5cd60d3"
+    },
+    {
+      "id": "zysej011",
+      "file": "Screen Shot 2018-02-09 at 6.57.23 PM.png",
+      "title": "Vertical checklist dropdown inside role picker",
+      "description": "Role dialog with a dropdown of industry checkboxes opened from the add vertical button, two of them ticked.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "c868e05f33663850"
+    },
+    {
+      "id": "mgbaz6jr",
+      "file": "Screen Shot 2018-02-09 at 6.58.15 PM.png",
+      "title": "Assignment planner with role awaiting dates",
+      "description": "Planner with role tabs, a bartender group card with headcount stepper and Add dates button, and an order summary rail with zero estimated cost and Place Order.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Divider",
+        "Table"
+      ],
+      "hash": "52fb3e7a9dad3bc9"
+    },
+    {
+      "id": "8486q7zh",
+      "file": "Screen Shot 2018-02-09 at 6.58.53 PM.png",
+      "title": "Date range picker with all weekdays included",
+      "description": "Two-month calendar dialog in range mode with every weekday toggle on, no dates chosen and an apply to similar roles switch.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "d2bd89dbccfe343d"
+    },
+    {
+      "id": "qdqewgy4",
+      "file": "Screen Shot 2018-02-09 at 6.59.20 PM.png",
+      "title": "Date range tooltip in shift calendar",
+      "description": "Two-month date picker with range mode unchecked and a tooltip explaining to pick start and end dates for shifts spanning a period.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "96774431cdbcc87c"
+    },
+    {
+      "id": "g2d9x76g",
+      "file": "Screen Shot 2018-02-09 at 7.02.14 PM.png",
+      "title": "Date range picker limited to weekends",
+      "description": "Range mode calendar with only Friday, Saturday and Sunday toggles on and no dates yet selected.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "d851c415a5e5a5b9"
+    },
+    {
+      "id": "6nchgs3f",
+      "file": "Screen Shot 2018-02-09 at 7.02.28 PM.png",
+      "title": "Multiple weekend dates selected in calendar",
+      "description": "Two-month picker with weekend dates filled green, removable range chips below and a count of selected dates by Confirm.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Toast"
+      ],
+      "hash": "e6e02c1bfaebc781"
+    },
+    {
+      "id": "12kjf6k5",
+      "file": "Screen Shot 2018-02-09 at 7.03.25 PM.png",
+      "title": "Selected dates applied to similar roles",
+      "description": "Calendar dialog with weekend ranges chosen and the apply to similar roles switch turned on.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "957411d037618022"
+    },
+    {
+      "id": "4f98h85j",
+      "file": "Screen Shot 2018-02-09 at 7.03.35 PM.png",
+      "title": "Shift editor with zero-length default shift",
+      "description": "Shift dialog with start, end and break dropdowns both at midnight, a red time chip, apply-to-all switches and a disabled Next.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Slider",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "44f2b5420666938f"
+    },
+    {
+      "id": "895s5yfd",
+      "file": "Screen Shot 2018-02-09 at 7.04.55 PM.png",
+      "title": "Shift editor error for past start time",
+      "description": "Shift dialog with a start time chosen and a red message saying the start cannot be before the current time.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Slider",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "c4349b10c9782e14"
+    },
+    {
+      "id": "aky4qypp",
+      "file": "Screen Shot 2018-02-09 at 7.05.08 PM.png",
+      "title": "Past-time error with shift end set",
+      "description": "Shift dialog with both start and end times picked, still showing the red past start error and a disabled Next button.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Slider",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "4e1eac9077a065c2"
+    },
+    {
+      "id": "92pxze9j",
+      "file": "Screen Shot 2018-02-09 at 7.06.18 PM.png",
+      "title": "Second shift added to the same date",
+      "description": "Shift dialog on shift two with two red time chips, a past start error, an apply multiple shifts switch and zero total hours.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Slider",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "f173e0787cf866b2"
+    },
+    {
+      "id": "c3xf4cyh",
+      "file": "Screen Shot 2018-02-09 at 7.06.56 PM.png",
+      "title": "Shift editor with side calendar of dates",
+      "description": "Two shifts on one date in the shift dialog, with a month calendar panel open to the left showing selected days in green.",
+      "tags": [
+        "Calendar",
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Time Picker",
+        "Slider",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "3a26c8390477f3d5"
+    },
+    {
+      "id": "qkt318y1",
+      "file": "Screen Shot 2018-02-09 at 7.07.21 PM.png",
+      "title": "Confirm deleting last shift on a date",
+      "description": "Yes or no prompt warning that removing the final shift also removes the date, stacked over the shift dialog and calendar.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Checkbox"
+      ],
+      "hash": "ebe72a4cf53ee264"
+    },
+    {
+      "id": "80wp0wkc",
+      "file": "Screen Shot 2018-02-09 at 7.07.37 PM.png",
+      "title": "Tooltip prompting next date to add shift",
+      "description": "Calendar panel with a bubble saying to add a shift on a highlighted day, beside a valid shift with a green time chip and duration.",
+      "tags": [
+        "Calendar",
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Time Picker",
+        "Text Field",
+        "Checkbox",
+        "Slider"
+      ],
+      "hash": "9ed8bfb84b4107fd"
+    },
+    {
+      "id": "5sqp8hya",
+      "file": "Screen Shot 2018-02-09 at 7.08.16 PM.png",
+      "title": "Confirm applying shift to all dates",
+      "description": "Small yes or no dialog asking whether to add the shift to every selected date, over a dimmed shift editor and calendar.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker"
+      ],
+      "hash": "3e01f3de2f64a46f"
+    },
+    {
+      "id": "055es45f",
+      "file": "Screen Shot 2018-02-09 at 7.08.25 PM.png",
+      "title": "Shift applied to all dates, ready to finish",
+      "description": "Shift dialog with apply to all switched on, calendar days badged as filled and the button changed to Done.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Time Picker",
+        "Segmented Control",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "e2a677761dc041d7"
+    },
+    {
+      "id": "8yqc5qbc",
+      "file": "Screen Shot 2018-02-09 at 7.08.37 PM.png",
+      "title": "Planner with shift times filled by weekend",
+      "description": "Role card listing weekend date blocks, each with the same shift time in green, and an order summary still showing zero cost.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Date Picker",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "b2bc9015d7f75cf6"
+    },
+    {
+      "id": "rcfbaw8r",
+      "file": "Screen Shot 2018-02-09 at 7.08.55 PM.png",
+      "title": "Job details modal, experience and languages empty",
+      "description": "Two-column dialog with an experience level dropdown, disabled hourly rate slider and a list of unchecked languages, step one of two.",
+      "tags": [
+        "Settings & Preferences",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Checkbox"
+      ],
+      "hash": "adf5f4c272a77db0"
+    },
+    {
+      "id": "865986qs",
+      "file": "Screen Shot 2018-02-09 at 7.09.05 PM.png",
+      "title": "Language proficiency dropdown in job details",
+      "description": "One language checked with a proficiency menu open offering beginner through fluent, beside the disabled wage slider.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Slider",
+        "Toast"
+      ],
+      "hash": "3b408392275c0ca8"
+    },
+    {
+      "id": "y2jh9tbt",
+      "file": "Screen Shot 2018-02-09 at 7.09.20 PM.png",
+      "title": "Required experience level dropdown open",
+      "description": "Job details dialog with the experience menu listing none, rookie, skilled and pro, and one language set to fluent.",
+      "tags": [
+        "Settings & Preferences",
+        "Radio Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "062052de2d337cc5"
+    },
+    {
+      "id": "r8rz4p51",
+      "file": "Screen Shot 2018-02-09 at 7.09.35 PM.png",
+      "title": "Pro experience with suggested hourly rate",
+      "description": "Job details filled with the top experience level, a wage slider moved up to match and one fluent language.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Switch"
+      ],
+      "hash": "dcf0346d03da1d20"
+    },
+    {
+      "id": "rnbb1vr9",
+      "file": "Screen Shot 2018-02-09 at 7.09.43 PM.png",
+      "title": "Hourly rate adjusted for skilled experience",
+      "description": "Job details dialog with the skilled level selected and the rate slider near its low end.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Checkbox",
+        "Slider"
+      ],
+      "hash": "6d0f0ea3dd2ad966"
+    },
+    {
+      "id": "hhd409rq",
+      "file": "Screen Shot 2018-02-09 at 7.09.51 PM.png",
+      "title": "Hourly rate for rookie experience level",
+      "description": "Job details dialog with rookie selected, a lower suggested wage on the slider and one checked language.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Checkbox",
+        "Slider"
+      ],
+      "hash": "acba35a2e88c8e60"
+    },
+    {
+      "id": "gxma31jy",
+      "file": "Screen Shot 2018-02-09 at 7.10.03 PM.png",
+      "title": "Hourly rate with no experience required",
+      "description": "Job details dialog with experience set to none and the lowest wage on the slider.",
+      "tags": [
+        "Settings & Preferences",
+        "Radio Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Slider"
+      ],
+      "hash": "7c154736ea8100ad"
+    },
+    {
+      "id": "j94dq12y",
+      "file": "Screen Shot 2018-02-09 at 7.10.16 PM.png",
+      "title": "Suggested and minimum wage tooltip",
+      "description": "Info tooltip over the hourly rate field explaining the suggested wage for the chosen experience and the legal minimum.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "07e484afa975ba45"
+    },
+    {
+      "id": "8yw122nt",
+      "file": "Screen Shot 2018-02-09 at 7.10.34 PM.png",
+      "title": "Job tasks and dress code step empty",
+      "description": "Second job details step with task and dress code text fields, character counters, an image upload dropzone and Save.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "File Upload",
+        "Slider",
+        "Toast"
+      ],
+      "hash": "b4596ab08682e109"
+    },
+    {
+      "id": "vyvaw1e7",
+      "file": "Screen Shot 2018-02-09 at 7.10.49 PM.png",
+      "title": "Help tooltip for job tasks field",
+      "description": "Tooltip advising what to tell candidates about duties and skills, over the tasks and dress code step.",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "File Upload",
+        "Slider",
+        "Tab"
+      ],
+      "hash": "2682674e676f87d1"
+    },
+    {
+      "id": "ccvbyt3a",
+      "file": "Screen Shot 2018-02-09 at 7.11.34 PM.png",
+      "title": "Dress code tooltip with tasks entered",
+      "description": "Tasks field filled and a tooltip explaining what to say about shift clothing and provided uniforms.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Slider",
+        "Toast"
+      ],
+      "hash": "97e3c5202be82cdf"
+    },
+    {
+      "id": "p6crggmn",
+      "file": "Screen Shot 2018-02-09 at 7.12.24 PM.png",
+      "title": "Typing dress code before image upload",
+      "description": "Tasks and dress code step with both fields filled, the dress code focused and the upload area still empty.",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Slider",
+        "File Upload",
+        "Toast"
+      ],
+      "hash": "579f8e19b99f1913"
+    },
+    {
+      "id": "v4zw0y1d",
+      "file": "Screen Shot 2018-02-09 at 7.13.39 PM.png",
+      "title": "Dress code photo uploaded over open drawer",
+      "description": "Job details dialog showing an uploaded outfit thumbnail with delete icon, while the dark navigation drawer is open at left.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "0ede1e715cef0a1d"
+    },
+    {
+      "id": "advfk585",
+      "file": "Screen Shot 2018-02-09 at 7.14.29 PM.png",
+      "title": "Completed planner with estimated hiring cost",
+      "description": "Highlighted role card with dated shift blocks and hourly rate, and an order summary showing the estimated total and Place Order.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Table",
+        "Badge",
+        "Card"
+      ],
+      "hash": "3196530c05a34d74"
+    },
+    {
+      "id": "1qm2mff0",
+      "file": "Screen Shot 2018-02-09 at 7.14.55 PM.png",
+      "title": "Estimated hiring cost breakdown modal",
+      "description": "Dialog listing the requested role, hours and rate, with a multiplier, promo code field, total and Continue Order.",
+      "tags": [
+        "Order Confirmation",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "40b3acd9fb9c6b13"
+    },
+    {
+      "id": "qr1525ms",
+      "file": "Screen Shot 2018-02-09 at 7.15.10 PM.png",
+      "title": "Venue manager name prompt before ordering",
+      "description": "Small popover asking for the venue manager's name with Cancel and Confirm, floating over the order summary rail.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Table",
+        "Accordion",
+        "Badge",
+        "Card"
+      ],
+      "hash": "1d200d6e24080b40"
+    },
+    {
+      "id": "jzas5qwv",
+      "file": "Screen Shot 2018-02-09 at 7.15.31 PM.png",
+      "title": "Copy role menu with three options",
+      "description": "Role card dropdown offering to copy the role alone, with details, or with details and shifts, on the assignment planner.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Badge",
+        "Card"
+      ],
+      "hash": "6d9dda2793c83631"
+    },
+    {
+      "id": "97h58jat",
+      "file": "Screen Shot 2018-02-09 at 7.15.42 PM.png",
+      "title": "Delete dates mode on role shift blocks",
+      "description": "Planner in date removal mode, each date block showing a close cross and a Done link on the role card.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Badge",
+        "Table"
+      ],
+      "hash": "e6cfa4d2de8e4c16"
+    },
+    {
+      "id": "6nv9n43d",
+      "file": "Screen Shot 2018-02-09 at 7.16.30 PM.png",
+      "title": "Delete role tooltip on trash icon",
+      "description": "Planner with a single date block and a tooltip over the role card's trash icon, order cost reduced.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Table",
+        "Icon"
+      ],
+      "hash": "e6e9be63e88eb8e2"
+    },
+    {
+      "id": "w37svvak",
+      "file": "Screen Shot 2018-02-09 at 7.16.57 PM.png",
+      "title": "Editing a single role's weekend dates",
+      "description": "Date picker for one role with weekend toggles, three consecutive days selected and one range chip.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Dialog"
+      ],
+      "hash": "44e284386d91891f"
+    },
+    {
+      "id": "qhsw1tr1",
+      "file": "Screen Shot 2018-02-09 at 7.18.00 PM.png",
+      "title": "Single date selected for one role",
+      "description": "Date picker with range mode off, one day highlighted and a single date chip above Confirm.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "36be12f9ea8ef689"
+    },
+    {
+      "id": "atmbz1q9",
+      "file": "Screen Shot 2018-02-09 at 7.18.46 PM.png",
+      "title": "Order summary review before placing order",
+      "description": "Dialog with the requested role line item, multiplier, promo code field, total and a Place Order button.",
+      "tags": [
+        "Order Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8467babfa7d7035c"
+    },
+    {
+      "id": "jejd6qn2",
+      "file": "Screen Shot 2018-02-09 at 7.19.44 PM.png",
+      "title": "Order pending account verification dialog",
+      "description": "Confirmation with hourglass explaining the order waits for verification, an add tax number box and a count of candidates to be notified.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c0a95b7930ce3628"
+    },
+    {
+      "id": "3cncq84g",
+      "file": "Screen Shot 2018-02-09 at 7.20.00 PM.png",
+      "title": "Employer dashboard with one active order",
+      "description": "Dashboard with verification banner, four zero counters and an active order row showing a percentage ring, dates and View Order, beside a date and tips rail.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "bc3cd4e7f4587a43"
+    },
+    {
+      "id": "kwrywzr0",
+      "file": "Screen Shot 2018-02-09 at 7.20.10 PM.png",
+      "title": "Open orders list awaiting hiring",
+      "description": "Orders page with open, active and complete tabs and a highlighted row showing cost, hiring progress bar and View Order button.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "55919300332c5f7e"
+    },
+    {
+      "id": "z9b6f6z5",
+      "file": "UK-registration.png",
+      "title": "Three-step employer registration with personal details",
+      "description": "Account form with name, business email, mobile and masked password fields and a Register button, beside a three-step progress list.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "cdad80a4d1272933"
+    },
+    {
+      "id": "tj3vs3kq",
+      "file": "approve-timesheets-900.jpg",
+      "title": "Timesheet approval list grouped by event",
+      "description": "Timesheets with day tabs, an approval count banner and event cards listing staff photos, planned shift, check-in and out times and Approve buttons.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f0da8dbbe5d24317"
+    },
+    {
+      "id": "80v7gpwd",
+      "file": "feedback-900.jpg",
+      "title": "Rate and favorite employees modal",
+      "description": "Post-shift dialog with an overall star rating and rows of staff, each with stars and a heart toggle, and a Submit Feedback button.",
+      "tags": [
+        "Feedback",
+        "Avatar",
+        "Rating Control",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "00448f6da4a44987"
+    },
+    {
+      "id": "py4kjznq",
+      "file": "hire-candidates-900.jpg",
+      "title": "Candidate hiring grid with view toggle",
+      "description": "Cards of candidates with photos, star ratings, Reject and Hire buttons and profile links, a grid view tooltip and an order details rail.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Button",
+        "Rating Control",
+        "Card",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "ce69b6467e43b228"
+    },
+    {
+      "id": "t66f8bmp",
+      "file": "order-confirmation-e1493316561978-900.jpg",
+      "title": "Order placed confirmation with next steps",
+      "description": "Success modal showing stacked candidate avatars, the number notified and a three-step timeline of what happens next, over a faded planner.",
+      "tags": [
+        "Order Confirmation",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "84af58bfaa94a695"
+    },
+    {
+      "id": "xc773349",
+      "file": "select-roles-e1493316503552-900.jpg",
+      "title": "Role picker with previously selected roles",
+      "description": "Dialog with recent role cards and quantity steppers, one highlighted with three, above collapsed industry categories and Next.",
+      "tags": [
+        "Add & Create",
+        "Stepper",
+        "Button",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "e30510beccf0ff27"
+    },
+    {
+      "id": "pdawjbb1",
+      "file": "shift-planning-e1493316531691-900.jpg",
+      "title": "Shift date picker avoiding weekend days",
+      "description": "Two-month calendar modal with checkboxes to avoid Saturdays or Sundays, three consecutive dates selected and shown as removable chips.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "a7540cfcfdf91a12"
+    }
+  ]
+}

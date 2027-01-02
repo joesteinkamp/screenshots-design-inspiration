@@ -1,0 +1,101 @@
+{
+  "name": "Clay",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "High Contrast"
+  ],
+  "tags": [
+    "Command Palette",
+    "CRM/Knowledge Base",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "xnjdp0r0",
+      "file": "Screen Shot 2022-10-29 at 10.03.11 PM.png",
+      "title": "Dark home feed with relationship overview",
+      "description": "Desktop contacts app with sidebar, welcome posts including account connection icons, and a right column of counts.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Checkbox",
+        "Divider",
+        "Dropdown Menu"
+      ],
+      "hash": "b80beb68545610cd"
+    },
+    {
+      "id": "x83n7rvy",
+      "file": "Screen Shot 2022-10-29 at 9.48.10 PM.png",
+      "title": "Coach mark explaining contact groups",
+      "description": "Dark spotlight tour tooltip with gradient fill pointing at the Groups section, step five of seven.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "7b81a7c3dd74ed0f"
+    },
+    {
+      "id": "cbbv4vwc",
+      "file": "Screen Shot 2022-10-29 at 9.48.22 PM.png",
+      "title": "Coach mark explaining adding people",
+      "description": "Tour tooltip above the New Person button listing reminders, notes and quick add, with a Continue pill.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "e282c811c405b2ec"
+    },
+    {
+      "id": "g69apy2q",
+      "file": "Screen Shot 2022-10-29 at 9.48.36 PM.png",
+      "title": "Command palette introduction in product tour",
+      "description": "Final tour tooltip pointing at the command key button, with a faded command palette of actions behind it.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "362ec10cbe1eaca6"
+    },
+    {
+      "id": "2ghm5gw3",
+      "file": "Screen Shot 2022-10-29 at 9.48.49 PM.png",
+      "title": "Network building screen with full flower",
+      "description": "Dark loading screen with a welcome message and a large animated rosette of overlapping translucent petals in full bloom.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e2c573d5e1e172f4"
+    },
+    {
+      "id": "7yr1wyg0",
+      "file": "Screen Shot 2022-10-29 at 9.49.00 PM.png",
+      "title": "Network building screen, petals separating",
+      "description": "Same dark loading screen at a smaller animation frame, with eight distinct coloured petals around a central ring.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "4dc8cfffb0b43a3a"
+    }
+  ]
+}

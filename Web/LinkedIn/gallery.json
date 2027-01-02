@@ -1,0 +1,172 @@
+{
+  "name": "LinkedIn",
+  "category": "Social & Community",
+  "styles": [
+    "Information-dense",
+    "Professional"
+  ],
+  "tags": [
+    "Enterprise SaaS",
+    "Feed",
+    "List & Detail"
+  ],
+  "screenshots": [
+    {
+      "id": "mmghny2h",
+      "file": "Screen Shot 2020-04-03 at 1.46.03 PM.png",
+      "title": "Search category dropdown on company results",
+      "description": "Open filter menu with all, people, jobs, content, schools and groups over a list of companies with Follow buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "26b8d893127dc6a5"
+    },
+    {
+      "id": "7yqdpf2p",
+      "file": "Screen Shot 2020-04-03 at 1.47.23 PM.png",
+      "title": "Search typeahead with companies and people",
+      "description": "Autocomplete panel listing company, group and member matches over a dimmed results page.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a013c23fae87ef44"
+    },
+    {
+      "id": "ba4wf1k1",
+      "file": "screenshot-www.linkedin.com-2020.04.03-13_45_47.png",
+      "title": "Company search results list",
+      "description": "Rows of company logos, industries, sizes and Follow buttons, with a promoted ad column and messaging bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3cc17321f16825d8"
+    },
+    {
+      "id": "0zd4y6gt",
+      "file": "screenshot-www.linkedin.com-2020.04.03-13_47_07.png",
+      "title": "Group search results with descriptions",
+      "description": "List of professional groups with logos, member counts and two-line summaries beside promoted ads.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "30babbc0fcaed045"
+    },
+    {
+      "id": "y6avya22",
+      "file": "screenshot-www.linkedin.com-2020.04.03-13_47_42.png",
+      "title": "Company page home feed, zoomed out",
+      "description": "Banner and company header above a tab rail, post feed with a large blue graphic, and highlights and similar pages column.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card"
+      ],
+      "hash": "aceb26d55d8accd0"
+    },
+    {
+      "id": "9y2vqxx4",
+      "file": "screenshot-www.linkedin.com-2020.04.03-13_48_30.png",
+      "title": "Company page About tab, zoomed out",
+      "description": "Overview text, company facts and a location map below the banner, with a feedback question box at top.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Map Pin",
+        "Table",
+        "Icon"
+      ],
+      "hash": "b02dab03defd68e4"
+    },
+    {
+      "id": "xgvdn870",
+      "file": "screenshot-www.linkedin.com-2020.04.03-13_50_13.png",
+      "title": "Company page Jobs tab",
+      "description": "Hiring prompt, keyword job search and three recently posted job cards under the company banner.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "65b00fa3642aab8e"
+    },
+    {
+      "id": "73qx06w4",
+      "file": "screenshot-www.linkedin.com-2020.04.03-13_50_24.png",
+      "title": "Company People tab with employee insights",
+      "description": "Employee count and search above bar charts for where staff live and studied, with a show more control.",
+      "tags": [
+        "User / Group Profile",
+        "Badge",
+        "Card",
+        "Divider",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "0e479d119aa954a1"
+    },
+    {
+      "id": "4jchmc08",
+      "file": "screenshot-www.linkedin.com-2020.04.03-13_50_51.png",
+      "title": "Employee insights filtered by school",
+      "description": "People tab with one university filter chip applied, a reduced count and updated location and education bars.",
+      "tags": [
+        "User / Group Profile",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider",
+        "Table"
+      ],
+      "hash": "35ee95a0e8adb210"
+    },
+    {
+      "id": "28xe8ph5",
+      "file": "screenshot-www.linkedin.com-2020.04.03-13_51_35.png",
+      "title": "Company Ads tab with no ads",
+      "description": "Ads section with explanatory note and a message-in-a-bottle illustration inside an otherwise empty card.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5745d16daad84d98"
+    }
+  ]
+}

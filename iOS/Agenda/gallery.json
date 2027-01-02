@@ -1,0 +1,926 @@
+{
+  "name": "Agenda",
+  "category": "Notes & Documents",
+  "styles": [
+    "Dark Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Masonry Layout",
+    "Sticky Header",
+    "Filters",
+    "Responsive Grid",
+    "Card Layout",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "abgb5ttw",
+      "file": "20180613_122227000_iOS.png",
+      "title": "Intro animation about apps tracking events",
+      "description": "Landscape onboarding frame with illustrated pencil-shaped mountains over a faded day timeline of appointments, a headline about events and Skip.",
+      "tags": [
+        "Event Detail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Icon",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "43e6bf087f850b4e"
+    },
+    {
+      "id": "r5xcwdpm",
+      "file": "20180613_122239000_iOS.png",
+      "title": "Intro animation about apps with notes",
+      "description": "Landscape onboarding frame with a night sky, moon and pencil mountains, a headline about notes and a Skip link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c5ed50c08887da42"
+    },
+    {
+      "id": "2fqbwj25",
+      "file": "20180613_122301000_iOS.png",
+      "title": "Welcome screen with tagline, light",
+      "description": "Landscape welcome page with pencil mountain logo, a short statement of the note-taking concept and a Continue link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "3e7243e3ae0160e1"
+    },
+    {
+      "id": "rrnm62b9",
+      "file": "20180613_122308000_iOS.png",
+      "title": "Tutorial step explaining the projects sidebar",
+      "description": "Landscape tutorial with a phone mockup showing the project sidebar, a caption on the right, Skip Tutorial and a next arrow.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "1291527c28d020d6"
+    },
+    {
+      "id": "7hx9391m",
+      "file": "20180613_122320000_iOS.png",
+      "title": "Tutorial step showing notes for a project",
+      "description": "Tutorial with a phone mockup of a project's note and add button, a Notes caption and back and next arrows.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "05302c0641bb69ef"
+    },
+    {
+      "id": "qtj58cg0",
+      "file": "20180613_122330000_iOS.png",
+      "title": "Tutorial magnifying the assign date button",
+      "description": "Tutorial step with a circular zoom on the calendar button of a note and a caption about giving notes dates.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "422d0fb758d17816"
+    },
+    {
+      "id": "2anaytrd",
+      "file": "20180613_122335000_iOS.png",
+      "title": "Tutorial magnifying the orange flag dot",
+      "description": "Tutorial step with a circular zoom on the orange dot beside a note title and a caption about flagging notes.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "05222bba0d296ba4"
+    },
+    {
+      "id": "ws4wtq15",
+      "file": "20180613_122341000_iOS.png",
+      "title": "Tutorial step on flagged notes overview",
+      "description": "Tutorial mockup with the sidebar's On the Agenda item highlighted over a dimmed note, with caption and arrows.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "2622b0353c8f16f0"
+    },
+    {
+      "id": "fspbphfb",
+      "file": "20180613_122350000_iOS.png",
+      "title": "Tutorial step on related calendar pane",
+      "description": "Tutorial mockup of a side pane listing dated calendar events and recently edited notes, explained by a caption.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "597dedbcaec47a79"
+    },
+    {
+      "id": "aq5s6qx5",
+      "file": "20180613_122358000_iOS.png",
+      "title": "Prompt to keep or discard sample projects",
+      "description": "Landscape end-of-tour screen asking whether to keep the sample projects, with Discard Samples and Keep Samples text buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c89baea438ebd1bd"
+    },
+    {
+      "id": "q7twfksz",
+      "file": "20180613_122408000_iOS.png",
+      "title": "Empty overview getting started, landscape",
+      "description": "Landscape empty state with title bar, getting started text and a pencil mountain illustration.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "641688e82f13f833"
+    },
+    {
+      "id": "bfk2p937",
+      "file": "20180613_122420000_iOS.png",
+      "title": "Empty overview getting started, portrait",
+      "description": "Empty On the Agenda screen with instructions to create a project, an orange plus button and mountain illustration.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Icon",
+        "Illustration",
+        "Button"
+      ],
+      "hash": "07b2a910f7996f41"
+    },
+    {
+      "id": "zvqq7cah",
+      "file": "20180613_122436000_iOS.png",
+      "title": "Project sidebar with overview and samples",
+      "description": "Slide-out sidebar listing agenda, today and search, then sample projects, with an upgrade chip and bottom controls.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Divider"
+      ],
+      "hash": "5efba8b6858f046e"
+    },
+    {
+      "id": "h50f5a9t",
+      "file": "20180613_122500000_iOS.png",
+      "title": "Project notes with lists and code log",
+      "description": "Single-column project view stacking notes with circle markers: an intro, a bug list and a dated programming log.",
+      "tags": [
+        "Goal & Task",
+        "Accordion",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Divider"
+      ],
+      "hash": "aadfe82f39567585"
+    },
+    {
+      "id": "x1qhgd13",
+      "file": "20180613_122537000_iOS.png",
+      "title": "Note marker action sheet",
+      "description": "Sheet over a dimmed project offering Mark as On the Agenda, Mark as Done and a premium Unpin from Top, each explained.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "14fce048c3a4cdff"
+    },
+    {
+      "id": "age3rc7p",
+      "file": "20180613_122602000_iOS.png",
+      "title": "Assign date calendar before calendar access",
+      "description": "Month picker with a highlighted day, Cancel and Save, and a lower panel inviting connection to the calendar.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Date Picker"
+      ],
+      "hash": "8f11afff8bd24c59"
+    },
+    {
+      "id": "tqy5zabp",
+      "file": "20180613_122605000_iOS.png",
+      "title": "Calendar access permission alert",
+      "description": "iOS dialog requesting calendar access over the dimmed assign date screen.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a728319c52e0dadb"
+    },
+    {
+      "id": "kcw1a345",
+      "file": "20180613_122611000_iOS.png",
+      "title": "Assign date with events available to link",
+      "description": "Month calendar above a list of today's events that can be linked to the note, with an add button.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "159956375412a8bb"
+    },
+    {
+      "id": "yrhnf7yp",
+      "file": "20180613_122616000_iOS.png",
+      "title": "Calendar event linked to note",
+      "description": "Month calendar with the first event highlighted and marked with a link icon under Linked to Calendar Event.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Accordion",
+        "Card",
+        "Divider"
+      ],
+      "hash": "b812eb2d37452f1d"
+    },
+    {
+      "id": "nkz7g6zw",
+      "file": "20180613_122622000_iOS.png",
+      "title": "Day events pane beside project notes",
+      "description": "Right-hand pane listing a day's timed calendar events with date arrows, over the faded project notes.",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "51da0a27b082da29"
+    },
+    {
+      "id": "20yx3aeg",
+      "file": "20180613_122640000_iOS.png",
+      "title": "Note options menu with delete",
+      "description": "Bottom menu over a dated note with Collapse, Copy As, Move to, Share, Print and Delete Note.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "813de80a41e5a299"
+    },
+    {
+      "id": "xp7w81yv",
+      "file": "20180613_122701000_iOS.png",
+      "title": "New untitled note with keyboard",
+      "description": "Freshly added note with its title selected, empty body and the keyboard open below.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Icon",
+        "Tab",
+        "Search Bar"
+      ],
+      "hash": "82e4d2a4efd57d0f"
+    },
+    {
+      "id": "shv86hmz",
+      "file": "20180613_122741000_iOS.png",
+      "title": "New project or category sheet",
+      "description": "Bottom sheet over the sidebar offering New Project or New Category with a sentence explaining each.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ca9a113fbfa46f13"
+    },
+    {
+      "id": "b5ekmmv6",
+      "file": "IMG_0127.png",
+      "title": "Intro animation about plans for today",
+      "description": "Full-screen illustrated intro with floating to-do items and a sun around text about apps knowing today's plans.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Checkbox"
+      ],
+      "form_factor": "tablet",
+      "hash": "176032e037a6a651"
+    },
+    {
+      "id": "hsddz942",
+      "file": "IMG_0128.png",
+      "title": "Intro animation about knowing the past",
+      "description": "Dusk-toned intro with a dashed timeline of dots dated months ago around text about the past, and Skip.",
+      "tags": [
+        "Feature Info",
+        "Illustration",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "4fae6617af839f95"
+    },
+    {
+      "id": "crha0s03",
+      "file": "IMG_0129.png",
+      "title": "Intro animation about what comes next",
+      "description": "Intro frame extending the dashed timeline to a Today cross, with text saying other apps miss what's next.",
+      "tags": [
+        "Feature Info",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "da1aad8b0aeb8c2d"
+    },
+    {
+      "id": "0pz8s1a9",
+      "file": "IMG_0130.png",
+      "title": "Tablet intro animation about tracking events",
+      "description": "Tall onboarding frame with a faded day timeline, calendar date icon, sun and pencil mountains behind a headline about events.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "0adccca0d4686c02"
+    },
+    {
+      "id": "gevc4tv8",
+      "file": "IMG_0131.png",
+      "title": "Tablet intro animation about keeping notes",
+      "description": "Night-toned onboarding frame with handwritten-style note snippets and a moon above pencil mountains, with headline and Skip.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "6878c5a898ff277e"
+    },
+    {
+      "id": "ez5m8bwj",
+      "file": "IMG_0132.png",
+      "title": "Introducing screen with logo on black",
+      "description": "Dark intro frame with an Introducing headline, pencil mountain logo over faint large shapes and a Skip link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "9920a1517077386a"
+    },
+    {
+      "id": "9t05es2s",
+      "file": "IMG_0133.png",
+      "title": "Welcome screen with tagline, dark",
+      "description": "Black welcome page with logo, a short date-focused note taking description and a Continue link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "0142728edc59d7d1"
+    },
+    {
+      "id": "ws3gq93m",
+      "file": "IMG_0134.png",
+      "title": "Get started prompt on black",
+      "description": "Minimal dark tablet screen asking what is on your agenda, with a single Get Started text button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "form_factor": "tablet",
+      "hash": "9ea0599c3a527549"
+    },
+    {
+      "id": "0863yjbd",
+      "file": "IMG_0135.png",
+      "title": "Tablet empty overview getting started",
+      "description": "Dark mode On the Agenda empty state with search and add buttons, instructions and a mountain illustration.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "form_factor": "tablet",
+      "hash": "08801883c6c35b02"
+    },
+    {
+      "id": "758aw182",
+      "file": "IMG_0136.png",
+      "title": "Add note popover with no projects",
+      "description": "Popover under the plus button asking which project to add a note to, offering only New Project, in dark mode.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "form_factor": "tablet",
+      "hash": "b4bff80e739e9102"
+    },
+    {
+      "id": "npx4b6hq",
+      "file": "IMG_0137.png",
+      "title": "Naming a new project with keyboard",
+      "description": "Dark split view with sidebar and an untitled project being named, its first empty note and the tablet keyboard.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Text Field",
+        "Keyboard Key",
+        "Card",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "70242c4a18cc9423"
+    },
+    {
+      "id": "xkv59tg5",
+      "file": "IMG_0138.png",
+      "title": "Named project in sidebar with first note",
+      "description": "Dark two-pane view with overview and project list on the left and one empty untitled note on the right.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "ae1ef2b5915b64a1"
+    },
+    {
+      "id": "qw6vsw64",
+      "file": "IMG_0139.png",
+      "title": "Single empty note card selected",
+      "description": "Full-width dark project view with an empty note card showing calendar and gear icons.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Search Bar",
+        "Avatar"
+      ],
+      "form_factor": "tablet",
+      "hash": "13994d2b7de0de4c"
+    },
+    {
+      "id": "e95qx8wk",
+      "file": "IMG_0140.png",
+      "title": "Project with one written note",
+      "description": "Dark note card holding a title and one line of text, with calendar and settings icons.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Search Bar",
+        "Floating Action Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "4e71fcb0bcbb36cb"
+    },
+    {
+      "id": "9fa64avw",
+      "file": "IMG_0141.png",
+      "title": "Adding a second note with keyboard",
+      "description": "New empty note card above an existing note in dark mode, with the keyboard and suggestions open.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "fcf54eb0d693728b"
+    },
+    {
+      "id": "aqk14bp7",
+      "file": "IMG_0142.png",
+      "title": "Note settings popover with actions",
+      "description": "Popover from the gear icon listing copy, attach, move, share, print, Siri, info and move to bin.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "94f2ac42a5bdc542"
+    },
+    {
+      "id": "r3fe1b72",
+      "file": "IMG_0143.png",
+      "title": "Assign date popover with calendar connect",
+      "description": "Dark popover with a month grid on the left and a calendar events panel asking to connect, with Assign Date.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Banner"
+      ],
+      "form_factor": "tablet",
+      "hash": "ea9d90aa031aa91d"
+    },
+    {
+      "id": "rs8r1pdv",
+      "file": "IMG_0144.png",
+      "title": "Date presets menu over calendar",
+      "description": "Nested popover of presets such as Today, Tomorrow, This Week and Next 10 Days over the assign date calendar.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "ab462b1a08c08fa8"
+    },
+    {
+      "id": "1yjjejdm",
+      "file": "IMG_0145.png",
+      "title": "Sidebar open beside project notes",
+      "description": "Dark tablet split view with overview items and one project in the sidebar and two notes alongside.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "0862737a8fa099cb"
+    },
+    {
+      "id": "38z8mdg2",
+      "file": "IMG_0146.png",
+      "title": "Navigation popover from Projects title",
+      "description": "Popover under the header listing agenda, today, search, bin and projects over the dimmed notes.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "e1b9fde4b1c28f26"
+    },
+    {
+      "id": "4egvnbqp",
+      "file": "IMG_0147.png",
+      "title": "Flagged notes overview with one dated note",
+      "description": "Dark overview listing a single flagged note with its text and a Today label, with large empty space below.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "2e6e80d6ac96ca38"
+    },
+    {
+      "id": "kadfygbp",
+      "file": "IMG_0148.png",
+      "title": "Assigning a future date to a note",
+      "description": "Dark calendar popover with a later day selected and labelled by weekday, beside the calendar connect panel.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Toast"
+      ],
+      "form_factor": "tablet",
+      "hash": "cabe8eb10cf85f23"
+    },
+    {
+      "id": "yn7mc1yr",
+      "file": "IMG_0149.png",
+      "title": "Search all prompt with day range filter",
+      "description": "Dark search screen with calendar and circle filter icons, search field, instructions, mountains and keyboard.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Keyboard Key",
+        "Avatar",
+        "Icon",
+        "Illustration"
+      ],
+      "form_factor": "tablet",
+      "hash": "c67fc4fde91093ae"
+    },
+    {
+      "id": "4w6yyptj",
+      "file": "IMG_0150.png",
+      "title": "Date range filter popover with presets",
+      "description": "Search All calendar popover with a month grid and a preset column from Today to Next Month, plus Done, in dark mode.",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Dropdown Menu",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "54238b74145bcc5b"
+    },
+    {
+      "id": "1qt0a2p0",
+      "file": "IMG_0151.png",
+      "title": "Week range highlighted in date filter",
+      "description": "Filter popover with a full week selected as an orange band, presets, and Clear and Filter buttons.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "a50c898a345798d8"
+    },
+    {
+      "id": "1h8ac8n0",
+      "file": "IMG_0152.png",
+      "title": "Search results filtered to a week",
+      "description": "Dark search results with date range in the header, a premium Save Search as Overview link and two dated notes.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Search Bar",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "897505fee521b641"
+    },
+    {
+      "id": "xtqj9ff8",
+      "file": "IMG_0153.png",
+      "title": "Save searches premium upsell modal",
+      "description": "Modal over the sidebar explaining saved searches with an illustration, Perhaps Later and Get this Feature.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "form_factor": "tablet",
+      "hash": "57e9412a137036ec"
+    },
+    {
+      "id": "6dgqk33x",
+      "file": "IMG_0154.png",
+      "title": "New project or category popover",
+      "description": "Popover from the sidebar plus button offering New Project or New Category, each with an explanation.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "105c0447eeec79e1"
+    },
+    {
+      "id": "709nzwk5",
+      "file": "IMG_0155.png",
+      "title": "Create category dialog with color choices",
+      "description": "Dark dialog with a category name field, a grid of bookmark color swatches and Create Category, above the keyboard.",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Color Picker",
+        "Button",
+        "Keyboard Key",
+        "Dialog"
+      ],
+      "form_factor": "tablet",
+      "hash": "d0f03c8447135612"
+    },
+    {
+      "id": "782pr61k",
+      "file": "IMG_0156.png",
+      "title": "Project renaming with no matching notes",
+      "description": "Sidebar with a new category and project name being edited, beside an empty date-filtered search state.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "d45575161fcbdf6a"
+    },
+    {
+      "id": "9gz7f8pz",
+      "file": "IMG_0157.png",
+      "title": "Project context menu in sidebar",
+      "description": "Popover beside a project listing rename, copy, share, print, Siri, premium archive, info and move to bin.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "9d77354f5b4b3839"
+    },
+    {
+      "id": "a0704cw9",
+      "file": "IMG_0158.png",
+      "title": "Category context menu with descriptions",
+      "description": "Popover for a sidebar category offering new project, edit, premium subcategory and delete, each explained.",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "3add74a09ca3c8f2"
+    },
+    {
+      "id": "5x693t48",
+      "file": "IMG_0159.png",
+      "title": "Three-column view with timeline pane",
+      "description": "Dark sidebar, agenda overview and a right timeline pane with calendar connect prompt, recently edited and related notes.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "565800051cfb4d28"
+    },
+    {
+      "id": "mws04jfg",
+      "file": "IMG_0160.png",
+      "title": "Preferences modal with appearance and sliders",
+      "description": "Settings dialog with appearance, accent color swatches, toggles, sync, calendar options and text size sliders.",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Slider",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "0d01d3f42088d3e9"
+    },
+    {
+      "id": "dnv5bqj4",
+      "file": "IMG_0161.png",
+      "title": "Appearance theme picker popover",
+      "description": "Preferences dialog with a popover of System, Light, Dark and premium Black themes, each described.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "form_factor": "tablet",
+      "hash": "a18d59e4f4e4c14a"
+    },
+    {
+      "id": "pavahjjz",
+      "file": "IMG_0162.png",
+      "title": "Preferences account sign-up and premium",
+      "description": "Scrolled preferences showing Sign in with Apple, email and password fields, newsletter option and a Get All Features button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "form_factor": "tablet",
+      "hash": "e97d7ca41e421309"
+    },
+    {
+      "id": "nt4akjrv",
+      "file": "IMG_0163.png",
+      "title": "In-app community forum categories",
+      "description": "Light web view of a discussion forum with a category list on the left and latest topics with avatars on the right.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "38af5d7b1dff079d"
+    }
+  ]
+}

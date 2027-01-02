@@ -1,0 +1,255 @@
+{
+  "name": "Pipefy",
+  "category": "Business Operations",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Workflow Management",
+    "Kanban",
+    "Dashboard",
+    "Forms",
+    "Collaboration"
+  ],
+  "screenshots": [
+    {
+      "id": "am6am2bg",
+      "file": "admin-control.png",
+      "title": "Team members list with role menu",
+      "description": "Cropped member table on a pale canvas with an invite button and a change role popover.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "681c205fdf619fb6"
+    },
+    {
+      "id": "1ezd7xe0",
+      "file": "conditional-logic-1.png",
+      "title": "Conditional logic rule builder",
+      "description": "Two stacked panels: an if rule with field, operator and value plus AND and OR, then an action to show another field.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "9e0132a157067dbd"
+    },
+    {
+      "id": "aw1exxnm",
+      "file": "cta-footer.jpg",
+      "title": "Marketing collage of kanban and request form",
+      "description": "Workflow board with columns, floating cards, a new request form and cut-out portraits of people.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "d7f8317132a03d97"
+    },
+    {
+      "id": "kj3ymzmd",
+      "file": "database-1.png",
+      "title": "Records table with column chooser open",
+      "description": "Equipment database table with search and Create record, and a checkbox menu toggling visible columns.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Date Picker"
+      ],
+      "hash": "eeb1288183512632"
+    },
+    {
+      "id": "9178hx9h",
+      "file": "email-inbox.png",
+      "title": "Email-to-card inbox settings",
+      "description": "Settings card with an enabled checkbox, generated inbox address and field mapping dropdowns for sender details.",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "c9c62d2dd277fa2a"
+    },
+    {
+      "id": "w5deyysq",
+      "file": "feature-header-mobile-app.png",
+      "title": "Mobile card screens in angled mockup",
+      "description": "Tilted phones on a blue background, the main one showing a request form with labels and a PDF attachment.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3bb4b5dfdc23cfd6"
+    },
+    {
+      "id": "eprfcgn3",
+      "file": "features-admin-control.png",
+      "title": "Change role dropdown, close-up",
+      "description": "Enlarged team list with admin and member selectors and a menu describing each role, current one checked.",
+      "tags": [
+        "Account Setup",
+        "Dropdown Menu",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "db7c285f2c9182c4"
+    },
+    {
+      "id": "rdva1q17",
+      "file": "features-automations-image1.png",
+      "title": "Automation trigger with conditions builder",
+      "description": "Illustrated card-created trigger with a process picker and layered condition rows joined by AND and OR.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "048a1a8b14719753"
+    },
+    {
+      "id": "fs287rrq",
+      "file": "features-automations-image3.png",
+      "title": "Trigger and action connected across boards",
+      "description": "Two stacked cards linked by a line: when a card is created in one board, create a card in another.",
+      "tags": [
+        "Kanban Board",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tile"
+      ],
+      "hash": "629b00c3b919d803"
+    },
+    {
+      "id": "sc34w314",
+      "file": "features-automations-imagehero-3.jpg",
+      "title": "New automation event and action picker",
+      "description": "Two side-by-side lists of trigger events and actions with icons and examples, inside a framed app window.",
+      "tags": [
+        "News Feed",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "d4f90aeb8a353d38"
+    },
+    {
+      "id": "az7frtsg",
+      "file": "features-connections-image2.png",
+      "title": "Board connections list with add button",
+      "description": "Enlarged panel with Add new connection and two numbered approval connections with overflow menus, joined by lines.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "2ed697ed05bc04d8"
+    },
+    {
+      "id": "7sfdy254",
+      "file": "features-connections-imagehero.jpg",
+      "title": "Kanban card with linked records popover",
+      "description": "Faded sales board with one highlighted card connected to a panel listing related pipes and view all links.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5f2bb4b938dddd4c"
+    },
+    {
+      "id": "knb50sxs",
+      "file": "features-database.png",
+      "title": "Employee database table",
+      "description": "Full-width records table with contact, department, ID and date columns, result count and Create record.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "917486bdae7ed69f"
+    },
+    {
+      "id": "70dm5s77",
+      "file": "features-emailtemplates-imagehero.jpg",
+      "title": "Email template editor with preview",
+      "description": "Settings tab with create template button and overlapping form and rendered confirmation email with illustration.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Icon"
+      ],
+      "hash": "21e2978b590fde0a"
+    },
+    {
+      "id": "drf9xbzt",
+      "file": "features-header-image-mobile-app-2.png",
+      "title": "Mobile card phase history accordion",
+      "description": "Phone frame showing a card's header tabs and expandable start form answers and next phase.",
+      "tags": [
+        "Goal & Task",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Progress Indicator"
+      ],
+      "hash": "6aaecd0ef144d9b4"
+    },
+    {
+      "id": "t9tw2nhb",
+      "file": "field-conditionals.png",
+      "title": "Field conditionals setup modal",
+      "description": "Dialog with scenario name, if rule, true and false action sections, Cancel and Save on a dark backdrop.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "951f0bf138f056c3"
+    }
+  ]
+}

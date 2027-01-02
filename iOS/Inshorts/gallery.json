@@ -1,0 +1,247 @@
+{
+  "name": "Inshorts",
+  "category": "News & Reading",
+  "styles": [
+    "Image-heavy",
+    "Minimalist",
+    "Material Design"
+  ],
+  "tags": [
+    "News Feed"
+  ],
+  "screenshots": [
+    {
+      "id": "sdcf64n8",
+      "file": "IMG_8549.png",
+      "title": "Language selection with swipe up to continue",
+      "description": "Onboarding card with a translated-documents illustration, English and Hindi rows with English checked, a note about settings and a Swipe up prompt.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "314515faf8297eee"
+    },
+    {
+      "id": "wvv51ran",
+      "file": "IMG_8550.png",
+      "title": "Less is more intro with sign in",
+      "description": "Onboarding slide illustrating long text condensed into short cards, with the headline Less is more, a Skip link and a Sign In pill button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a5b48bca0bd0cf5a"
+    },
+    {
+      "id": "012r32x3",
+      "file": "IMG_8551.png",
+      "title": "Notification permission alert over news story",
+      "description": "System permission dialog on top of a dimmed news card with photo, headline and summary, with an unread-stories toast above the share and bookmark bar.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "83555c8a3a87c7b6"
+    },
+    {
+      "id": "jgd2qrp7",
+      "file": "IMG_8552.png",
+      "title": "Share or report bug action sheet",
+      "description": "Action sheet prompting whether something interesting was found, with Share, Report Bug and Cancel, over a dimmed news story.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider",
+        "Toast"
+      ],
+      "hash": "47ca0c9883bde688"
+    },
+    {
+      "id": "hn48vdxc",
+      "file": "IMG_8553.png",
+      "title": "Coach mark explaining relevance color",
+      "description": "News card with a spotlight on the red relevance circle in the bottom bar and a white tooltip explaining that tapping it changes topic relevance.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "95960a59a648751f"
+    },
+    {
+      "id": "wx1zwmc9",
+      "file": "IMG_8554.png",
+      "title": "Topic relevance picker for coronavirus news",
+      "description": "Bottom sheet over a news story with green, yellow and red circles for all, major or no stories; first of three paged topics, Coronavirus.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "5b232701f5defd5b"
+    },
+    {
+      "id": "zpqt77qc",
+      "file": "IMG_8555.png",
+      "title": "Topic relevance picker for Bollywood news",
+      "description": "Bottom sheet with three colored relevance circles for the Bollywood topic, second page of a three-dot pager, over a dimmed story.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "200872075dc29b23"
+    },
+    {
+      "id": "g3qp58v9",
+      "file": "IMG_8556.png",
+      "title": "Topic relevance picker for crime news",
+      "description": "Bottom sheet with three colored relevance circles for the Crime topic, third page of a three-dot pager, over a dimmed story.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Badge"
+      ],
+      "hash": "4cdcb560a3c45eb2"
+    },
+    {
+      "id": "gzjvfsb7",
+      "file": "IMG_8557.png",
+      "title": "Relevance picker with major stories selected",
+      "description": "Coronavirus relevance sheet with the yellow circle ringed as selected and text confirming only major stories will be sent.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "f5f3f75f2f595206"
+    },
+    {
+      "id": "1j3xt1rh",
+      "file": "IMG_8558.png",
+      "title": "Coach mark to bookmark by tapping title",
+      "description": "Darkened news story with a large tap indicator on the headline and a small tooltip saying to tap the title to bookmark.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "f4f32e34e5e86ef0"
+    },
+    {
+      "id": "hgngae7p",
+      "file": "IMG_8559.png",
+      "title": "News card with bookmarked confirmation toast",
+      "description": "Full news story with photo, blue headline and summary, a toast confirming the bookmark, a filled bookmark icon and yellow relevance circle.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "661f066f5d659d91"
+    },
+    {
+      "id": "5g1g7s2g",
+      "file": "IMG_8560.png",
+      "title": "Discover page with categories and topic tiles",
+      "description": "Discover tab with search field, a poll banner, a horizontal row of category icons and a three-column grid of illustrated suggested topic cards.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Icon",
+        "Tile",
+        "Badge",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "add94ff29cd8b1e8"
+    },
+    {
+      "id": "42abe1wb",
+      "file": "IMG_8561.png",
+      "title": "All news story with refresh success toast",
+      "description": "News card with an embedded tweet image, headline, summary, a Refreshed Successfully toast and a bottom strip linking to related background.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "7727c882f288c54a"
+    },
+    {
+      "id": "bp1hz582",
+      "file": "IMG_8562.png",
+      "title": "Full-screen door-to-door safety promo card",
+      "description": "Blue full-screen Uber safety promotion with shield icon, headline, swipe left hint, Learn more button and page dots, shown within the news app.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "677b93acf586c3ff"
+    },
+    {
+      "id": "h1mk3dzf",
+      "file": "IMG_8563.png",
+      "title": "Safety promo slide about ride disinfection",
+      "description": "Second blue Uber promo slide on disinfection and face coverings, with a phone mockup, a View More Tips button and page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Button"
+      ],
+      "hash": "5eb65d6d145a2063"
+    },
+    {
+      "id": "nbqr2ctv",
+      "file": "IMG_8564.png",
+      "title": "Coach mark for swiping to search and categories",
+      "description": "Darkened news story with chevron arrows and a bottom white tip explaining a swipe from the left opens search, categories and settings.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2543891c744aa526"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "name": "Flow",
+  "category": "Design & Creative",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Card Overlay",
+    "Artistic",
+    "Step-by-step Flow",
+    "Sketching"
+  ],
+  "screenshots": [
+    {
+      "id": "zqp12fk0",
+      "file": "IMG_0164.png",
+      "title": "Sketchbook intro card with design award",
+      "description": "Tablet onboarding modal over a dimmed canvas: a device photo with an award laurel, one line on the infinite sketchbook, next arrow and step dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "form_factor": "tablet",
+      "hash": "b62689f9c3233f99"
+    },
+    {
+      "id": "ffq89kkw",
+      "file": "IMG_0165.png",
+      "title": "Intro card about simple powerful tools",
+      "description": "Second onboarding modal with a photo of a marker palette on tablet and phone, a caption and arrow with progress dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "3288fcd047e648cc"
+    },
+    {
+      "id": "km18my3f",
+      "file": "IMG_0166.png",
+      "title": "Intro card about realistic pens",
+      "description": "Third onboarding modal showing a charcoal portrait drawing on a tablet with stylus, and text about focusing on ideas.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "e277fb911361ed9a"
+    },
+    {
+      "id": "m4sp7dvm",
+      "file": "IMG_0167.png",
+      "title": "Intro card about custom colour tools",
+      "description": "Onboarding modal with a close-up of a pen and colour slider, promoting a large library of named colours.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "e7aa33aeb661c115"
+    },
+    {
+      "id": "6ybq115c",
+      "file": "IMG_0168.png",
+      "title": "Intro card about the infinite page",
+      "description": "Fifth onboarding modal with a photo of handwritten colourful notes on a tablet and a swipe-to-expand caption.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "form_factor": "tablet",
+      "hash": "6b891d5bb8617a38"
+    },
+    {
+      "id": "xvaa83xd",
+      "file": "IMG_0169.png",
+      "title": "Yearly subscription paywall modal with free trial",
+      "description": "Last intro card over doodle artwork with yearly price, cancel note, a black 14-day trial button and Sign In and Restore links.",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "b5f17b5125ebe674"
+    },
+    {
+      "id": "ctm6ycaf",
+      "file": "IMG_0170.png",
+      "title": "Drawing canvas with pen tray and video tip",
+      "description": "Tablet canvas with a colour strip on the left, marker tray on the right, top toolbar and a tooltip pointing to demo videos.",
+      "tags": [
+        "Canvas",
+        "Color Picker",
+        "Floating Action Button",
+        "Icon",
+        "Avatar",
+        "Illustration",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "45eaa56f5525efd0"
+    },
+    {
+      "id": "nxz91f4q",
+      "file": "IMG_0171.png",
+      "title": "Help sidebar listing how-to demo videos",
+      "description": "Right panel open beside the canvas with a video preview and grouped tutorial links for navigation, pens, moving strokes and colour.",
+      "tags": [
+        "Canvas",
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Combobox",
+        "Date Picker",
+        "Editable Text"
+      ],
+      "form_factor": "tablet",
+      "hash": "86145f1df224bd97"
+    },
+    {
+      "id": "t6fb2ymx",
+      "file": "IMG_0172.png",
+      "title": "Main menu revealed behind shifted canvas",
+      "description": "Canvas slid left to show a black menu with the logo and Preferences, Help, About and Account links.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "form_factor": "tablet",
+      "hash": "c7d426e2f6773b41"
+    },
+    {
+      "id": "15s0zk51",
+      "file": "IMG_0173.png",
+      "title": "Stylus and finger gesture settings popover",
+      "description": "Black popover from the toolbar with checklists for stylus double-tap action and finger behaviour, over the canvas.",
+      "tags": [
+        "Code Editor",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Color Picker",
+        "Slider"
+      ],
+      "form_factor": "tablet",
+      "hash": "37a612fa68274077"
+    },
+    {
+      "id": "p2tdmv4n",
+      "file": "IMG_0174.png",
+      "title": "Distraction-free canvas with interface hidden",
+      "description": "Full-screen drawing page with the tool panels gone, leaving only the hand-drawn logo and a small circle at the top.",
+      "tags": [
+        "Home",
+        "Logo",
+        "Text Field",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "9312d6ca1fadd4fd"
+    },
+    {
+      "id": "0gq31vw3",
+      "file": "IMG_0175.png",
+      "title": "Paper style and background colour popover",
+      "description": "Popover with blank, dot, grid, lined and isometric paper thumbnails, a spacing control and paper colour circles.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Color Picker",
+        "Slider",
+        "Tile",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "eabde0825b506a59"
+    },
+    {
+      "id": "ghy1pcpy",
+      "file": "IMG_0176.png",
+      "title": "Document library on black beside open page",
+      "description": "Notebook list with a welcome document thumbnail, view timestamps and a new-page tile, the current canvas peeking at right.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Progress Indicator",
+        "Coach Marks"
+      ],
+      "form_factor": "tablet",
+      "hash": "faf972c637b8a127"
+    }
+  ]
+}

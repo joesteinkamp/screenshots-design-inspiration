@@ -1,0 +1,127 @@
+{
+  "name": "Google Finance",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Clean"
+  ],
+  "tags": [
+    "Dashboard",
+    "Chart-centric",
+    "Finance",
+    "Multi-column Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "eg5nkxq4",
+      "file": "Screen Shot 2021-05-13 at 1.31.03 PM.png",
+      "title": "Market overview with watchlist movers",
+      "description": "Market index chips, a big search pill, a table of top movers, news list and an earnings calendar card.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "70927ed3ed7e88c6"
+    },
+    {
+      "id": "59bd50xx",
+      "file": "Screen Shot 2021-05-13 at 1.31.06 PM.png",
+      "title": "Navigation drawer with watchlists and active stocks",
+      "description": "Left drawer listing home, watchlists and most active tickers with changes, slid over the market overview page.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5de518d3fe04952b"
+    },
+    {
+      "id": "506hd9w0",
+      "file": "Screen Shot 2021-05-13 at 1.40.07 PM.png",
+      "title": "Stock detail page with intraday chart",
+      "description": "Quote header with tags and Follow, a green price chart with range tabs, compare chips, news and key stats.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "3accc8f6e42825a3"
+    },
+    {
+      "id": "vwdg6a7s",
+      "file": "Screen Shot 2021-05-13 at 1.40.12 PM.png",
+      "title": "Stock news list with key stats",
+      "description": "Scrolled quote page with headlines and thumbnails on the left, statistics and an about card on the right.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "70f003d7fa36789f"
+    },
+    {
+      "id": "2k2rvaxx",
+      "file": "Screen Shot 2021-05-13 at 1.40.18 PM.png",
+      "title": "Quarterly financial performance chart and table",
+      "description": "Revenue and net income bars by quarter above a year-over-year table and a related stocks carousel.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "c49013e319eba2c2"
+    },
+    {
+      "id": "geaj86v9",
+      "file": "Screen Shot 2021-05-13 at 1.40.44 PM.png",
+      "title": "Added to watchlist confirmation popover",
+      "description": "Quote page where the button reads Following and a small added to watchlist message drops below it.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "64ee278b94b8d0df"
+    },
+    {
+      "id": "y80ps3n3",
+      "file": "Screen Shot 2021-05-13 at 1.40.49 PM.png",
+      "title": "Watchlist selection menu under Following",
+      "description": "Dropdown from the Following button with a checked watchlist and a New watchlist option over the chart.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "285efbbe2f42b287"
+    }
+  ]
+}

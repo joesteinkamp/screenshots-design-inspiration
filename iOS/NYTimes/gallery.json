@@ -1,0 +1,262 @@
+{
+  "name": "NYTimes",
+  "category": "News & Reading",
+  "styles": [
+    "Minimalist",
+    "Serif Typography",
+    "Monochrome",
+    "High Contrast"
+  ],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "n6kg6s0a",
+      "file": "IMG_0855.PNG",
+      "title": "News paywall welcome with subscribe options",
+      "description": "Opening screen with newspaper masthead, newsroom statistics, Subscribe and Log in buttons and a Not now link.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b2921481254f2bf9"
+    },
+    {
+      "id": "acxvwanr",
+      "file": "IMG_0856.PNG",
+      "title": "Choose notification topics, step one",
+      "description": "Onboarding step with toggle rows for news alert categories, the first three on, Save and continue and Not now.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "6b95a9cc3375032c"
+    },
+    {
+      "id": "7xwb34t9",
+      "file": "IMG_0857.PNG",
+      "title": "Notification topics list scrolled to sports",
+      "description": "The topic toggle step scrolled down to reveal the sports option, with two toggles visible as on.",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "c4f105725a511021"
+    },
+    {
+      "id": "wnh9x815",
+      "file": "IMG_0858.PNG",
+      "title": "Notification alert during topic selection",
+      "description": "iOS notification permission alert over the dimmed step one topic list.",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "54c3b745c4829a15"
+    },
+    {
+      "id": "6sah5dzp",
+      "file": "IMG_0859.PNG",
+      "title": "Create account benefits, step two",
+      "description": "Onboarding step listing four icon benefits of an account, with Create a free account and continue without one.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "deef765a7d9babaa"
+    },
+    {
+      "id": "yeqfkxfg",
+      "file": "IMG_0860.PNG",
+      "title": "Support journalism subscription pitch",
+      "description": "Photo carousel with caption above a subscription appeal, See subscription options button and continue without link.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c467f0797e861baf"
+    },
+    {
+      "id": "4hjv3a8c",
+      "file": "IMG_0861.PNG",
+      "title": "Newspaper today front page feed",
+      "description": "Today tab with masthead, large serif headline with bullets, a second story with photo and three bottom tabs.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Hero Image"
+      ],
+      "hash": "44b76040c7a85d7f"
+    },
+    {
+      "id": "qz8earx9",
+      "file": "IMG_0862.PNG",
+      "title": "News article with related series bar",
+      "description": "Article with subscribe, comment count, save and share in the header, a series link strip, serif headline, photo and subscribe footer.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Hero Image",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "6796ad1d46a1b1b5"
+    },
+    {
+      "id": "ak5nbeqz",
+      "file": "IMG_0863.PNG",
+      "title": "Article comments, all filter selected",
+      "description": "Comment thread with All, NYT Picks and Readers' Picks segments, each comment with location, time, flag, recommend and reply.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "18a4443ec604a574"
+    },
+    {
+      "id": "np70ajxc",
+      "file": "IMG_0864.PNG",
+      "title": "Article comments filtered to editor picks",
+      "description": "Comment list with the editor picks segment selected and a gold badge on each chosen comment.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "9599af6ec831e152"
+    },
+    {
+      "id": "v6xq0pc6",
+      "file": "IMG_0865.PNG",
+      "title": "News app login with social options",
+      "description": "Login sheet with terms line, Google, Facebook and Apple buttons, email and password fields, disabled Log In and account creation row.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Checkbox"
+      ],
+      "hash": "f355f02a4569b8ef"
+    },
+    {
+      "id": "5rgr3bx1",
+      "file": "IMG_0866.PNG",
+      "title": "Today feed with read story greyed",
+      "description": "Scrolled front page where an already opened article is shown in grey beneath an analysis headline, with three bottom tabs.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Photo",
+        "Icon"
+      ],
+      "hash": "3b54af4b87da8a62"
+    },
+    {
+      "id": "gafnysj0",
+      "file": "IMG_0867.PNG",
+      "title": "Coronavirus tracker module in news feed",
+      "description": "Embedded data module with case and death changes, county search, a vaccination map with bars and links to other trackers.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Map Pin"
+      ],
+      "hash": "675418a954c14992"
+    },
+    {
+      "id": "k3xy8xd4",
+      "file": "IMG_0868.PNG",
+      "title": "For You recommendations with profile carousel",
+      "description": "For You tab with an evening shortlist story and a sideways row of portrait feature cards, settings gear in header.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5fdb443a3aa7a2c8"
+    },
+    {
+      "id": "24n4dq10",
+      "file": "IMG_0869.PNG",
+      "title": "Related section stories after article",
+      "description": "End-of-article More in Business list with a large lead photo, thumbnail rows and a labelled paid post.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "a0797ce7695f4110"
+    },
+    {
+      "id": "ew37kmq6",
+      "file": "IMG_0870.PNG",
+      "title": "Collapsed explainer box inside article",
+      "description": "Article body with a boxed bulleted explainer faded at the bottom with a See More control, comment and save icons above.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "778e5829d124a12c"
+    },
+    {
+      "id": "9wpx2b2q",
+      "file": "IMG_0871.PNG",
+      "title": "Expanded explainer box with collapse control",
+      "description": "The in-article explainer fully open with all bullets and a Collapse control, over a dark subscribe footer bar.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4fbc7169941717fa"
+    },
+    {
+      "id": "epqqxyf4",
+      "file": "IMG_0872.PNG",
+      "title": "Subscription plan paywall with tabs",
+      "description": "Paywall with Basic and All Access tabs, included and crossed-out benefits, and monthly and discounted yearly price buttons.",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "723dca70f7bf9560"
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "name": "Bookly",
+  "category": "News & Reading",
+  "styles": [
+    "Illustrated",
+    "Dark Mode"
+  ],
+  "tags": [
+    "Onboarding",
+    "Progress Tracking",
+    "Gamification",
+    "Statistics",
+    "Carousel",
+    "Reading Assistant"
+  ],
+  "screenshots": [
+    {
+      "id": "vza4jhg9",
+      "file": "IMG_6726.png",
+      "title": "Onboarding welcome with stacked books",
+      "description": "Dark intro carousel page one with a speech-bubble illustration of books, a short pitch and page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "2b9f8db490fb48eb"
+    },
+    {
+      "id": "5kb6zmpd",
+      "file": "IMG_6727.png",
+      "title": "Onboarding page about real time tracking",
+      "description": "Dark carousel page with a magnifying glass over a line chart, text on tracking reading as a daily workout and page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "ba6d2787754f0c9c"
+    },
+    {
+      "id": "3fspvnbj",
+      "file": "IMG_6728.png",
+      "title": "Onboarding page introducing reading assistant",
+      "description": "Dark carousel page illustrating a blue mascot in a lab coat at a desk with books, describing goals and suggestions.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6c2e804d797cda47"
+    },
+    {
+      "id": "an0f2zzq",
+      "file": "IMG_6729.png",
+      "title": "Onboarding page about stats and achievements",
+      "description": "Dark carousel page with a trophy ringed by small award icons and text about unlocking achievements, with page dots.",
+      "tags": [
+        "Feature Info",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "af4b5a32df9643f7"
+    },
+    {
+      "id": "9kjvr775",
+      "file": "IMG_6730.png",
+      "title": "Onboarding page about reading infographics",
+      "description": "Dark carousel page with a report sheet of charts and faded reading numbers, describing shareable infographics.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c12a96731f7f3f44"
+    },
+    {
+      "id": "gvaknna5",
+      "file": "IMG_6731.png",
+      "title": "Onboarding thank you with start button",
+      "description": "Last carousel page with a large heart in a speech bubble, a thank you line, a Great, let's start button and page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fc54b1bef39ea647"
+    },
+    {
+      "id": "bxspsd8j",
+      "file": "IMG_6732.png",
+      "title": "Holiday sale subscription paywall",
+      "description": "Green festive paywall with falling snowflakes, feature list, a discounted yearly price card with Get Pro button, restore link and renewal terms.",
+      "tags": [
+        "Promotions & Rewards",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Card",
+        "Divider"
+      ],
+      "hash": "c575594eede7d56d"
+    },
+    {
+      "id": "hrztgzfd",
+      "file": "IMG_6733.png",
+      "title": "Empty library prompting first book",
+      "description": "My Books home with a placeholder book card carousel, a mascot asking to add the first book with the plus button, and bottom tabs.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "159d98f38828ae8b"
+    },
+    {
+      "id": "vny114x7",
+      "file": "IMG_6734.png",
+      "title": "Monthly reading goal not set",
+      "description": "Goals tab with monthly and yearly segmented control, empty trophy dial, a Setup button and a daily reading reminder toggle.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider",
+        "Tab"
+      ],
+      "hash": "b0db1971581403cc"
+    },
+    {
+      "id": "mfq1b85n",
+      "file": "IMG_6735.png",
+      "title": "Assistant asks for the reader's name",
+      "description": "Dark assistant tab where a mascot at a desk asks what to call you, with a name field and a dimmed confirm button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "b02895d938aa25df"
+    },
+    {
+      "id": "bb2npn4v",
+      "file": "IMG_6736.png",
+      "title": "Assistant home with locked pro suggestions",
+      "description": "Assistant tab greeting the reader with a level progress bar, an upgrade box and dashed cards for pro suggestions scrolling sideways.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "8198788d67b02987"
+    },
+    {
+      "id": "hvk69vb2",
+      "file": "IMG_6737.png",
+      "title": "Assistant reports and word of day locked",
+      "description": "Assistant tab scrolled to dashed pro cards for reports and word of the day above a large upgrade button, with the scrollbar showing.",
+      "tags": [
+        "Feature Info",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "26b1d3f20f69d0a3"
+    },
+    {
+      "id": "81xx8dyx",
+      "file": "IMG_6738.png",
+      "title": "Assistant bottom with upgrade button",
+      "description": "Same scrolled assistant view of locked reports and word of the day cards with the upgrade button, without a visible scrollbar.",
+      "tags": [
+        "Feature Info",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "b75d04d306093a49"
+    },
+    {
+      "id": "878v56jf",
+      "file": "IMG_6739.png",
+      "title": "Coach mark explaining reading stats screen",
+      "description": "Dimmed stats tab with a black tip box about overall stats and progress, and a blue mascot below it.",
+      "tags": [
+        "Feature Info",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c72d7edb26b9c4c9"
+    },
+    {
+      "id": "ygy029ss",
+      "file": "IMG_6740.png",
+      "title": "Reading stats with empty progress chart",
+      "description": "Stats tab with live reader count, streak card, pages or time toggle, a flat zero line chart and year filter.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Progress Indicator",
+        "Card"
+      ],
+      "hash": "ad669b01a7ba319d"
+    },
+    {
+      "id": "twcf8qs3",
+      "file": "IMG_6741.png",
+      "title": "Blurred reading stats with upgrade overlay",
+      "description": "Stats list blurred behind a mascot, a message about extra stats and a Get Pro button, with year segmented filter above.",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ded6fdd9f293d402"
+    },
+    {
+      "id": "xq403hpe",
+      "file": "IMG_6742.png",
+      "title": "Stats counters and achievements links",
+      "description": "Lower stats tab with blurred locked figures, three circular counters at zero and large Achievements and Infographics rows.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "a7c1330c3ed71c8b"
+    },
+    {
+      "id": "v8h4mqkg",
+      "file": "IMG_6743.png",
+      "title": "More menu with upgrade and referral banners",
+      "description": "More tab with a Pro promo card, an invite friends discount banner and list rows for feedback, rating, Siri, contact and social links.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "5419beaf22fa2421"
+    },
+    {
+      "id": "8swamk14",
+      "file": "IMG_6744.png",
+      "title": "More menu scrolled to help and legal",
+      "description": "Settings-style list of rate, contact, app icon, social sharing, pro features, FAQ, terms, privacy and version notes.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "ae5811b0578c8bba"
+    },
+    {
+      "id": "8p4rbjgs",
+      "file": "IMG_6745.png",
+      "title": "Paywall with yearly and six month plans",
+      "description": "Blue full-screen paywall with three benefits, a best value yearly card, a free trial six month card, restore link and billing terms.",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "a8574fe8e66ff33e"
+    },
+    {
+      "id": "41axna9d",
+      "file": "IMG_6746.png",
+      "title": "Library home with unstarted book",
+      "description": "My Books view with a large book cover carousel item, not started status, page count, Start Reading button and bottom tabs.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "001689078539629d"
+    },
+    {
+      "id": "9h7d71ka",
+      "file": "IMG_6747.png",
+      "title": "Add book form with scan or search",
+      "description": "Full-screen form with Scan ISBN and Search Online buttons, cover placeholder, title, author and page fields, tracking options and disabled Save.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "7ba0183f728c2c01"
+    },
+    {
+      "id": "jns90f15",
+      "file": "IMG_6748.png",
+      "title": "Online book search before typing",
+      "description": "Dark search sheet with an empty field for book name or author, blank result rows and the keyboard open.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Keyboard Key",
+        "Text Field"
+      ],
+      "hash": "6920e30014c8bee0"
+    },
+    {
+      "id": "wr9s83sx",
+      "file": "IMG_6749.png",
+      "title": "Online book search results with covers",
+      "description": "Search results listing editions of a typed title, each with cover thumbnail, author and page count, including one missing image.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "a68a16e36a77170d"
+    },
+    {
+      "id": "n9bh5jn3",
+      "file": "IMG_6750.png",
+      "title": "Add past reading session dialog",
+      "description": "Modal over the dimmed book home with fields for pages, duration and date, a disabled Add Session button and share screen checkbox.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "c634a848c9a0c10a"
+    },
+    {
+      "id": "yhe0nyyp",
+      "file": "IMG_6751.png",
+      "title": "Reading timer coach mark about notes",
+      "description": "Dimmed reading session screen with a mascot and tip box about adding thoughts, quotes, words and using the countdown.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "740e6799cf1dac2f"
+    },
+    {
+      "id": "67s7br0f",
+      "file": "IMG_6752.png",
+      "title": "Active reading session timer",
+      "description": "Running stopwatch over the book cover with add quote, countdown, thought and word tiles, ambient sound player, Pause and Stop.",
+      "tags": [
+        "Audio Player",
+        "Button",
+        "Text Field",
+        "Slider",
+        "Icon",
+        "Badge",
+        "Tab"
+      ],
+      "hash": "777970284f95e34c"
+    },
+    {
+      "id": "rpx8rmmc",
+      "file": "IMG_6753.png",
+      "title": "Add thought popup with number pad",
+      "description": "Modal during a reading session with a page number, a typed note and Save, with the numeric keypad open.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Dialog"
+      ],
+      "hash": "fae94ab4d2b420f9"
+    },
+    {
+      "id": "sqr5znp8",
+      "file": "IMG_6754.png",
+      "title": "Add quote popup with photo options",
+      "description": "Modal with Take Photo and Image to text buttons, page number and quote fields, and a disabled Save over the paused timer.",
+      "tags": [
+        "Add & Create",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "fceddbf95eb8f3f1"
+    },
+    {
+      "id": "z4ek1qd2",
+      "file": "IMG_6755.png",
+      "title": "End reading session page number prompt",
+      "description": "Modal asking which page was reached, with a plus shortcut, disabled Save, share checkbox, discard link and number pad.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Keyboard Key",
+        "Dialog"
+      ],
+      "hash": "50da0c193c00a74b"
+    },
+    {
+      "id": "ezhpsad1",
+      "file": "IMG_6756.png",
+      "title": "First achievement unlocked popup",
+      "description": "Achievement modal with a book badge, name, criteria, OK button and unlock date over the dimmed book home.",
+      "tags": [
+        "Achievements & Awards",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "8bd493e1e1e50fdb"
+    },
+    {
+      "id": "hbmqehwp",
+      "file": "IMG_6757.png",
+      "title": "Book home with early reading progress",
+      "description": "My Books view of a started book showing 50 of 320 pages, a partial ring, Continue Reading and add button.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "42fca0b3bfdeb161"
+    },
+    {
+      "id": "1eqw5rbh",
+      "file": "IMG_6758.png",
+      "title": "Book home nearly finished",
+      "description": "Same book home showing 300 of 320 pages with an almost full green progress ring and Continue Reading.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Tile"
+      ],
+      "hash": "2776959322dbf50c"
+    },
+    {
+      "id": "y2sg66jy",
+      "file": "IMG_6759.png",
+      "title": "Rate and finish popup, no stars",
+      "description": "Finish book modal with five unselected stars in an arc, a disabled Rate and finish button and share screen checkbox.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "d0fee1814f32974d"
+    },
+    {
+      "id": "466bbdta",
+      "file": "IMG_6760.png",
+      "title": "Rate and finish popup, five stars",
+      "description": "Finish book modal with all five stars filled yellow and the Rate and finish button enabled.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "e6c2f616cc40844f"
+    },
+    {
+      "id": "00stke7y",
+      "file": "IMG_6761.png",
+      "title": "Share infographic format action sheet",
+      "description": "Action sheet offering Original or Square formats and Cancel, over a dimmed Pro upsell carousel with plan cards.",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "b828426105180fd1"
+    },
+    {
+      "id": "kvhejvh5",
+      "file": "IMG_6762.png",
+      "title": "Finished book achievement popup",
+      "description": "Second achievement modal with a bird badge for finishing one book, OK button and unlock date over the rated book.",
+      "tags": [
+        "Achievements & Awards",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "9ec8f4bce2c1c65b"
+    },
+    {
+      "id": "4v9g4yk8",
+      "file": "IMG_6763.png",
+      "title": "Collections picker popup for a book",
+      "description": "Modal listing collections with All Books ticked, several shelves, a swipe to delete row and a manage collections link.",
+      "tags": [
+        "Browse & Discover",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "22db1623a472a66b"
+    },
+    {
+      "id": "hew29q97",
+      "file": "IMG_6764.png",
+      "title": "Monthly goal setup with empty hours",
+      "description": "Goal form with hours or pages toggle, empty hours field, start and end dates, disabled Save Goal and number pad.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Date Picker",
+        "Keyboard Key",
+        "Slider"
+      ],
+      "hash": "2b800f5f40684404"
+    },
+    {
+      "id": "n4ebs7zz",
+      "file": "IMG_6765.png",
+      "title": "Goal setup minimum hours validation error",
+      "description": "Monthly goal form with a value of 1 entered and red text stating a five hour minimum, above date fields and number pad.",
+      "tags": [
+        "Goal & Task",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Progress Indicator"
+      ],
+      "hash": "87c21c13e0059059"
+    },
+    {
+      "id": "hf5znkfg",
+      "file": "IMG_6766.png",
+      "title": "Monthly goal in progress dial",
+      "description": "Goals tab showing an in-progress goal with dates, Edit link, a zero of five hours dial, trophy and reminder toggle.",
+      "tags": [
+        "Goal & Task",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "003af400eb0d9f3f"
+    },
+    {
+      "id": "haekavsb",
+      "file": "IMG_6767.png",
+      "title": "Finished book detail with reading sessions",
+      "description": "Book page with cover, star rating, pages and time stats, congrats card, goal dates, session log and pages chart toggle.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Tile"
+      ],
+      "hash": "f1fcebc75c72e446"
+    },
+    {
+      "id": "cmwvbr31",
+      "file": "IMG_6768.png",
+      "title": "Coach mark about book infographic",
+      "description": "Dimmed book detail with a tip box and mascot, spotlighting the infographic card with its See Infographic button.",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e807ebde7f059c10"
+    },
+    {
+      "id": "7df5wsjc",
+      "file": "IMG_6769.png",
+      "title": "Book detail with pages read chart",
+      "description": "Scrolled book page with a line chart spiking on the last day, three circular note counters and an infographic card.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "840f4934217c6907"
+    },
+    {
+      "id": "pnxjehvt",
+      "file": "IMG_6770.png",
+      "title": "Book detail bottom with delete button",
+      "description": "End of book page with counters, infographic card, borrowed and lent switches, Delete Book button and Book Options link.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Switch",
+        "Tile",
+        "Badge",
+        "Tab"
+      ],
+      "hash": "bd9f5da47f5ace47"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "name": "UX Pilot",
+  "category": "Design & Creative",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "AI",
+    "UX Design",
+    "Tool",
+    "Dashboard"
+  ],
+  "screenshots": [
+    {
+      "id": "7csmkpdd",
+      "file": "Screenshot 2025-03-13 at 8.49.58 PM.png",
+      "title": "Guided tour welcome modal on dashboard",
+      "description": "AI design tool dashboard dimmed behind a dialog offering a tour to generate a first design, with Let's start and skip.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Card",
+        "Banner",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "de3c3eca7a16d859"
+    },
+    {
+      "id": "52jfjt0k",
+      "file": "Screenshot 2025-03-13 at 8.50.06 PM.png",
+      "title": "Tour tooltip to create new design file",
+      "description": "Empty Files page with a coachmark pointing at the New Design File button, with Skip and Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "790c66d94e900b9a"
+    },
+    {
+      "id": "zk17r68n",
+      "file": "Screenshot 2025-03-13 at 8.50.10 PM.png",
+      "title": "Tour step choosing high fidelity mode",
+      "description": "Dimmed generator editor with wireframe and hifi toggle highlighted and a tooltip to choose HiFi, plus success toasts.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "bfd90ce4a58f4192"
+    },
+    {
+      "id": "v0stvz62",
+      "file": "Screenshot 2025-03-13 at 8.50.13 PM.png",
+      "title": "Tour step to paste sample prompt",
+      "description": "Coachmark beside the context field showing a ready-made prompt and a Paste this prompt button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "cdb0331415227010"
+    },
+    {
+      "id": "tkdt1dnz",
+      "file": "Screenshot 2025-03-13 at 8.50.55 PM.png",
+      "title": "Tour step highlighting Generate button",
+      "description": "Prompt filled in and the Generate button spotlighted with a tooltip on the dimmed canvas.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Accordion",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "b0b50863b1b27614"
+    },
+    {
+      "id": "1cw226hh",
+      "file": "Screenshot 2025-03-13 at 8.51.02 PM.png",
+      "title": "Design generation in progress on canvas",
+      "description": "Editor with settings sidebar and a purple placeholder frame showing a Generating spinner.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Loading Indicator"
+      ],
+      "hash": "c589226312c50788"
+    },
+    {
+      "id": "8kthmrx8",
+      "file": "Screenshot 2025-03-13 at 8.51.53 PM.png",
+      "title": "Generated smart home design on canvas",
+      "description": "Dark smart home dashboard mockup rendered in a canvas group beside the prompt and settings panel.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "5686f21776b0bca3"
+    },
+    {
+      "id": "byxgmqxc",
+      "file": "Screenshot 2025-03-13 at 8.54.17 PM.png",
+      "title": "Expanded prompt editor modal",
+      "description": "Dialog with the full multi-line prompt, image upload, add screen and Update Context over the canvas.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "098dcd985299a00b"
+    }
+  ]
+}

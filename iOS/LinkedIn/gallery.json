@@ -1,0 +1,583 @@
+{
+  "name": "LinkedIn",
+  "category": "Social & Community",
+  "styles": [
+    "Professional",
+    "Blue Accents"
+  ],
+  "tags": [
+    "Feed",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "ajr4szmb",
+      "file": "2021-03-11_07-03-54_000.png",
+      "title": "Social feed with stories and award post",
+      "description": "Professional network home with a story circle row, a company post announcing an award winner and bottom tabs.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "60345778ef46e645"
+    },
+    {
+      "id": "veqcm15w",
+      "file": "2021-03-11_07-04-00_000.png",
+      "title": "Stories feature introduction bottom sheet",
+      "description": "Sheet over a dimmed story with illustration, announcement of Stories, a viewer visibility note and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "17e57675eac5665e"
+    },
+    {
+      "id": "spvj4shr",
+      "file": "2021-03-11_07-04-03_000.png",
+      "title": "Intro story playing full screen",
+      "description": "Story viewer with progress bar, header and a single word animating on a pale green card.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "e2745a0191edf8dc"
+    },
+    {
+      "id": "vsnhttz4",
+      "file": "2021-03-11_07-04-24_000.png",
+      "title": "Promoted post with download button in feed",
+      "description": "Feed showing a sponsored research ebook ad with image, Download button, reaction counts and action row.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "2ab1a95c63d1f35b"
+    },
+    {
+      "id": "shbyseq7",
+      "file": "2021-03-11_07-04-29_000.png",
+      "title": "Ad post detail with comment thread",
+      "description": "Post view with reactor avatars, most relevant comments and replies, and a pinned comment field.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Card"
+      ],
+      "hash": "89811c9a544443e9"
+    },
+    {
+      "id": "wqv5a42f",
+      "file": "2021-03-11_07-04-41_000.png",
+      "title": "Writing a comment with community reminder",
+      "description": "Comment composer focused with a respectful conduct notice, mention and camera icons and the keyboard.",
+      "tags": [
+        "Social Feed",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "172c064015176bf2"
+    },
+    {
+      "id": "vt9kphek",
+      "file": "2021-03-11_07-04-53_000.png",
+      "title": "Ad overflow menu bottom sheet",
+      "description": "Sheet with save, share, report ad, improve feed and why this ad options over the dimmed post.",
+      "tags": [
+        "Social Feed",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "396c6c18cf639f76"
+    },
+    {
+      "id": "bk84qjf9",
+      "file": "2021-03-11_07-05-06_000.png",
+      "title": "Send post to contact picker",
+      "description": "Send to screen with a recipient field, suggested people and a group chat, and the keyboard open.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Avatar",
+        "Dropdown Menu"
+      ],
+      "hash": "d9f192a09c9ba65d"
+    },
+    {
+      "id": "81rseyb3",
+      "file": "2021-03-11_07-05-12_000.png",
+      "title": "Discard message confirmation dialog",
+      "description": "Alert asking to discard the message, with Cancel and red Discard, over the dimmed recipient list.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9267e38d1d6d9c8d"
+    },
+    {
+      "id": "a5xs40yk",
+      "file": "2021-03-11_07-05-29_000.png",
+      "title": "Search screen with suggestions and news",
+      "description": "Focused search with suggested queries, today's news items with thumbnails and the keyboard.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Keyboard Key",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Card"
+      ],
+      "hash": "d016e7cd307cbe5c"
+    },
+    {
+      "id": "aarksg1c",
+      "file": "2021-03-11_07-05-40_000.png",
+      "title": "Connection profile with endorsement prompt",
+      "description": "Profile with city banner, photo, headline, Message button, a skill endorsement card and shared highlights.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "7bc5dad89d5f1d28"
+    },
+    {
+      "id": "2n646es0",
+      "file": "2021-03-11_07-05-45_000.png",
+      "title": "Recent searches with clear option",
+      "description": "Focused search showing one recent person, suggested queries, a news item and keyboard.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Keyboard Key",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Badge"
+      ],
+      "hash": "09b40c75bf60bc7f"
+    },
+    {
+      "id": "d7stc5zy",
+      "file": "2021-03-11_07-05-52_000.png",
+      "title": "Company name typeahead search results",
+      "description": "Live suggestions for a typed company name, each with logo, type and industry, and a See all results link.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "76830907a7a5e42d"
+    },
+    {
+      "id": "n8x0m8p5",
+      "file": "2021-03-11_07-05-57_000.png",
+      "title": "Company page home with follow state",
+      "description": "Organization page with banner, logo, tagline, coworker connections, Learn more, section tabs and About excerpt.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "096491ded2e8bea2"
+    },
+    {
+      "id": "zypdkp7x",
+      "file": "2021-03-11_07-06-09_000.png",
+      "title": "Company page posts carousel section",
+      "description": "Home tab scrolled to horizontally swipeable page post cards with reactions and a See all posts link.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "6d9bb5f6c036edef"
+    },
+    {
+      "id": "0fb1h5s9",
+      "file": "2021-03-11_07-06-14_000.png",
+      "title": "Company jobs and premium insights",
+      "description": "Home tab section with recent openings, senior hire insights and a Try Premium for free button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "0366f5de4df1054e"
+    },
+    {
+      "id": "nyave18j",
+      "file": "2021-03-11_07-06-19_000.png",
+      "title": "Company employees grouped by avatar rows",
+      "description": "Avatar stacks for local employees, connections and alumni, followed by similar pages to follow.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card",
+        "Icon"
+      ],
+      "hash": "d59aabe30d05efb6"
+    },
+    {
+      "id": "9kmaccg9",
+      "file": "2021-03-11_07-06-27_000.png",
+      "title": "Company About tab with facts table",
+      "description": "About tab with overview paragraphs and labelled rows for website, industry, size, headquarters and founding.",
+      "tags": [
+        "User / Group Profile",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "aefc11d2c24a9f1b"
+    },
+    {
+      "id": "r1k4x7vt",
+      "file": "2021-03-11_07-06-30_000.png",
+      "title": "Company Posts tab with content filters",
+      "description": "Posts tab with All, Images, Videos and Documents chips above the company's award announcement post.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "aea176e16e92c9ea"
+    },
+    {
+      "id": "twqzkvm3",
+      "file": "2021-03-11_07-06-33_000.png",
+      "title": "Company Jobs tab with job alert",
+      "description": "Jobs tab with a create alert row and a list of recently posted roles with location, age and bookmark.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ec45fbf98dffaf1a"
+    },
+    {
+      "id": "s85aw5s6",
+      "file": "2021-03-11_07-06-36_000.png",
+      "title": "Company People tab with connection highlights",
+      "description": "People tab with stacked avatar groups for connections, alumni and local staff, then an employee list.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "c2f31a281a032ec0"
+    },
+    {
+      "id": "svtdqq64",
+      "file": "2021-03-11_07-07-45_000.png",
+      "title": "Network tab with online events",
+      "description": "Recommended webinar cards with banner, date, attendee count, View and dismiss, above people suggestions.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "57e71051c4fd4f66"
+    },
+    {
+      "id": "xrmg11k3",
+      "file": "2021-03-11_07-08-49_000.png",
+      "title": "Start post composer with attachment options",
+      "description": "New post screen with author and audience selectors and a bottom sheet of photo, video, document, hiring and poll actions.",
+      "tags": [
+        "Social Feed",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "819202bf6a3ba60a"
+    },
+    {
+      "id": "7gyvv9xh",
+      "file": "2021-03-11_07-08-56_000.png",
+      "title": "Notifications list of news and milestones",
+      "description": "Notifications tab with unread tinted rows for daily rundown, trending articles and new position congratulations.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "b5245882481d6525"
+    },
+    {
+      "id": "c0zwxvdx",
+      "file": "2021-03-11_07-09-01_000.png",
+      "title": "Recommended job listings with salaries",
+      "description": "Jobs tab with search and recommended roles showing logo, location, alumni, pay estimates and bookmarks.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "37e7d150cc699465"
+    },
+    {
+      "id": "kb9n03b0",
+      "file": "2021-03-11_07-09-31_000.png",
+      "title": "Messaging inbox conversation list",
+      "description": "Inbox with search and filter icon, compose button and rows of avatars, message previews and dates.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "7d415e8a97aa5813"
+    },
+    {
+      "id": "g9y6dzbx",
+      "file": "2021-03-11_07-09-34_000.png",
+      "title": "Filter messages bottom sheet",
+      "description": "Sheet over the dimmed inbox with radio options for connections, unread, InMail, archived and spam.",
+      "tags": [
+        "Filter & Sort",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "309519381dac29a9"
+    },
+    {
+      "id": "qr781bmz",
+      "file": "2021-03-11_07-14-15_000.png",
+      "title": "Profile side drawer with groups and hashtags",
+      "description": "Left drawer with profile links, premium offer, managed pages, recent hashtags and groups, and collapsible sections.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "e2944e14317b5da8"
+    },
+    {
+      "id": "vqj03anc",
+      "file": "2021-03-11_07-14-19_000.png",
+      "title": "Hashtag page with follower count",
+      "description": "Hashtag feed with follow state, share thoughts bar, sort control and a promoted design photo post.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "ce9d17f437091106"
+    },
+    {
+      "id": "5krhggp5",
+      "file": "2021-03-11_07-14-25_000.png",
+      "title": "Own profile with name pronunciation tooltip",
+      "description": "User profile with photo, headline, a dark tooltip suggesting a pronunciation recording, open-to-work card and About.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "356d7d07c9c1d4c3"
+    },
+    {
+      "id": "m3d5bw1x",
+      "file": "2021-03-11_07-14-34_000.png",
+      "title": "Own profile with private dashboard stats",
+      "description": "Profile scrolled to About and a dashboard showing profile views, post views and search appearances, with a floating add button.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d2a5c9bdbef70cd8"
+    },
+    {
+      "id": "28jdyvpf",
+      "file": "2021-03-11_07-14-37_000.png",
+      "title": "Add profile section accordion",
+      "description": "Add new info screen with an expanded intro for job seeking or hiring and collapsed section rows.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Divider"
+      ],
+      "hash": "8168c724e47fe881"
+    },
+    {
+      "id": "9ncykkdk",
+      "file": "2021-03-11_07-14-43_000.png",
+      "title": "Account settings category list",
+      "description": "Settings list with icons and explanations for account, security, visibility, communications and data privacy.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "2c52fa31a917ed91"
+    },
+    {
+      "id": "fry5tasx",
+      "file": "2021-03-11_07-35-52_000.png",
+      "title": "Photo library with memories card and backup",
+      "description": "Amazon Photos timeline with backup progress, a memories carousel card and a dated grid of screenshot thumbnails.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "d0ef3961b57ae7e0"
+    },
+    {
+      "id": "wxmxpnbd",
+      "file": "2021-03-11_07-35-54_000.png",
+      "title": "Family vault and sharing groups",
+      "description": "Amazon Photos Sharing tab with a family vault row, create group row and a handwritten hint over placeholder rows.",
+      "tags": [
+        "Social Feed",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "5608f7e4f16e0b54"
+    },
+    {
+      "id": "r060576x",
+      "file": "2021-03-11_07-35-56_000.png",
+      "title": "Empty albums with smart collection tiles",
+      "description": "Amazon Photos Albums tab with Favorites, People and Places tiles and an empty state with Create album.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "1e4532c9497e7fd5"
+    },
+    {
+      "id": "p2etg6sn",
+      "file": "2021-03-11_07-35-58_000.png",
+      "title": "Empty memories tab explainer",
+      "description": "Amazon Photos Memories tab with sparkle icon and text saying videos will be auto-created from saved content.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c24beaaa1f0de1df"
+    },
+    {
+      "id": "n3rtcms0",
+      "file": "2021-03-11_07-36-02_000.png",
+      "title": "More menu with backup progress",
+      "description": "Amazon Photos More tab with upload status, device and print links, family vault and settings rows.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Divider"
+      ],
+      "hash": "d7908a22af40f6c6"
+    }
+  ]
+}

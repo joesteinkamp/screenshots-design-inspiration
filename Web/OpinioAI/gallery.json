@@ -1,0 +1,108 @@
+{
+  "name": "OpinioAI",
+  "category": "Research & Search",
+  "styles": [
+    "Light Mode",
+    "Information-dense",
+    "Modern"
+  ],
+  "tags": [
+    "Dashboard",
+    "Sidebar Navigation",
+    "Forms"
+  ],
+  "screenshots": [
+    {
+      "id": "1pp9rveq",
+      "file": "Screenshot 2024-03-28 at 4.15.38 PM.png",
+      "title": "Workspace naming step beside illustration",
+      "description": "Split signup screen with a greeting, one field for organization or team name, Continue button and tip box next to a large illustration.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Illustration",
+        "Toast"
+      ],
+      "hash": "24be46b80dfe399c"
+    },
+    {
+      "id": "7ht1221k",
+      "file": "Screenshot 2024-03-28 at 4.16.36 PM.png",
+      "title": "Create AI persona form with trait toggles",
+      "description": "Persona builder with name, role and model fields, upgrade prompts, and a demographics list of toggles paired with dropdowns.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "27268e1698dd9c2b"
+    },
+    {
+      "id": "jfvx6xs0",
+      "file": "Screenshot 2024-03-28 at 4.19.37 PM.png",
+      "title": "Persona list with plan limit reached",
+      "description": "Two persona cards with edit and delete buttons, a disabled New Persona button and an upgrade plan link.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "14b986a73e4092ca"
+    },
+    {
+      "id": "z9a6qtec",
+      "file": "Screenshot 2024-03-28 at 4.19.50 PM.png",
+      "title": "Survey hub with three research options",
+      "description": "Survey section landing page with three cards for segments, questionnaires and synthetic research, under a left sidebar.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Card",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "5551061d54a8124e"
+    },
+    {
+      "id": "5tcewzep",
+      "file": "Screenshot 2024-03-28 at 4.20.04 PM.png",
+      "title": "Ask persona screen with empty answers",
+      "description": "Question workspace with persona selector and New Chat button beside an empty answers pane showing a chat illustration.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "19ed08ad5572207c"
+    },
+    {
+      "id": "4efskn17",
+      "file": "Screenshot 2024-03-28 at 4.21.26 PM.png",
+      "title": "Persona answer to a product question",
+      "description": "Ask screen with chat selector, question box and Ask Now with credit cost, and a long AI persona reply with a CSV download.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "15a1b44e9ac44950"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Sonos S2",
+  "category": "Entertainment",
+  "styles": [
+    "Mixed Light & Dark",
+    "Minimalist",
+    "Glassmorphism"
+  ],
+  "tags": [
+    "Card Layout",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "y2ffdhf3",
+      "file": "IMG_1320.PNG.png",
+      "title": "Now playing screen for a speaker group",
+      "description": "Music player tinted to the album art, with room name and battery, artwork, transport controls and volume slider.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Progress Indicator",
+        "Avatar"
+      ],
+      "hash": "c324efb028555be5"
+    },
+    {
+      "id": "5ng59gbd",
+      "file": "IMG_1321.PNG.png",
+      "title": "Radio playlist with play and shuffle",
+      "description": "Playlist page with cover, Play and Shuffle buttons, track rows and a mini player for the speaker.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Icon",
+        "Badge",
+        "Progress Indicator"
+      ],
+      "hash": "48d40ee906ad4c18"
+    },
+    {
+      "id": "8waxt7sh",
+      "file": "IMG_1322.PNG.png",
+      "title": "Speaker system overview with grouped speakers",
+      "description": "System tab with a card for two grouped speakers showing battery and current track, plus the mini player.",
+      "tags": [
+        "Home",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Top Navigation Bar"
+      ],
+      "hash": "802b83acfd7faf75"
+    },
+    {
+      "id": "fm384z8k",
+      "file": "IMG_1323.PNG.png",
+      "title": "Music search results by artist across services",
+      "description": "Search with category tabs and artist rows grouped under two streaming services, above a mini player.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "b604c9b22ec31d65"
+    }
+  ]
+}

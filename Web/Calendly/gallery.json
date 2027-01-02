@@ -1,0 +1,203 @@
+{
+  "name": "Calendly",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Minimalist",
+    "Clean Typography",
+    "Clean"
+  ],
+  "tags": [
+    "Scheduling Widget",
+    "SaaS",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "f4djs8b6",
+      "file": "Screen Shot 2019-08-22 at 9.06.59 PM.png",
+      "title": "Onboarding step to set availability",
+      "description": "Centred card with start and end time dropdowns, weekday checkboxes, progress bar and Continue.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "b78698ea6c06e027"
+    },
+    {
+      "id": "sn629vh7",
+      "file": "Screen Shot 2019-08-22 at 9.08.32 PM.png",
+      "title": "Onboarding role question with radio list",
+      "description": "Personalisation card listing seven job roles; Continue is disabled until one is picked.",
+      "tags": [
+        "Signup",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "af5519d37ca72678"
+    },
+    {
+      "id": "afkvsbed",
+      "file": "Screen Shot 2019-08-22 at 9.08.47 PM.png",
+      "title": "Last onboarding step inside browser window",
+      "description": "Test-booking prompt with stacked event card illustrations, shown with browser tabs and address bar.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "54deee4eeb5d9de0"
+    },
+    {
+      "id": "y4jqhz87",
+      "file": "Screen Shot 2019-08-22 at 9.08.54 PM.png",
+      "title": "Last onboarding step to schedule a test",
+      "description": "Blue card with three event card illustrations, progress bar, Skip and Schedule a Test.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "134de753b9c8ab99"
+    },
+    {
+      "id": "ap23xd8s",
+      "file": "Screen Shot 2019-08-22 at 9.09.16 PM.png",
+      "title": "Booking page date picker, no day chosen",
+      "description": "Invitee preview with event summary card beside a month calendar highlighting available dates.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "8074946e922ea1ab"
+    },
+    {
+      "id": "4tgxtrjz",
+      "file": "Screen Shot 2019-08-22 at 9.09.45 PM.png",
+      "title": "Booking page time slots for chosen day",
+      "description": "Calendar with a selected date and a scrolling column of time buttons, one hovered.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "456409e0a5dfc470"
+    },
+    {
+      "id": "000zh9qx",
+      "file": "Screen Shot 2019-08-22 at 9.09.52 PM.png",
+      "title": "Time slot selected with confirm button",
+      "description": "Booking calendar where the picked time splits into a grey time and a blue Confirm.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Dropdown Menu"
+      ],
+      "hash": "f551737f4c53bf16"
+    },
+    {
+      "id": "ffsmb90q",
+      "file": "Screen Shot 2019-08-22 at 9.09.59 PM.png",
+      "title": "Invitee details form for booking",
+      "description": "Event summary with date and time beside name, email and notes fields and Schedule Event.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Accordion"
+      ],
+      "hash": "66e458d9fe8a5750"
+    },
+    {
+      "id": "qxp9138f",
+      "file": "Screen Shot 2019-08-22 at 9.10.56 PM.png",
+      "title": "Booking confirmed page with signup prompt",
+      "description": "Centred confirmation card with meeting details and an email capture field below.",
+      "tags": [
+        "Event Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5a72fd909654582f"
+    },
+    {
+      "id": "994kgzgh",
+      "file": "Screen Shot 2019-08-22 at 9.11.36 PM.png",
+      "title": "Event type editor with collapsed sections",
+      "description": "Stacked accordion rows for event details, booking window and extra options, with an on toggle.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "ac81e20cbb260fac"
+    },
+    {
+      "id": "9sek6qtv",
+      "file": "screencapture-calendly-event-types-19350105-edit-2019-08-22-21_11_48.png",
+      "title": "Event type editor with availability calendar",
+      "description": "Full-length page with the booking section expanded: duration buttons, date range and weekly hours grid.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "a8f12f97e3182f1e"
+    },
+    {
+      "id": "c6j4v3x9",
+      "file": "screencapture-calendly-event-types-19350105-edit-2019-08-22-21_12_00.png",
+      "title": "Edit availability popover with one interval",
+      "description": "Small dialog over the dimmed editor with from and to times and apply-to-date or weekday buttons.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "7dad6db4af20600f"
+    },
+    {
+      "id": "xv99kvp3",
+      "file": "screencapture-calendly-event-types-19350105-edit-2019-08-22-21_12_20.png",
+      "title": "Edit availability popover with added interval",
+      "description": "Availability dialog showing a second empty time range below the first, over the dimmed editor.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "8116ee7112c763d2"
+    }
+  ]
+}

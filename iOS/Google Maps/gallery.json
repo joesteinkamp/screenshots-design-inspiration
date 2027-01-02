@@ -1,0 +1,143 @@
+{
+  "name": "Google Maps",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Dark Mode",
+    "Material Design"
+  ],
+  "tags": [
+    "Map View",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "4k8kb0ra",
+      "file": "20180515_210551000_iOS.png",
+      "title": "Transit route steps with train line",
+      "description": "Map above a bottom sheet timeline showing walking legs, boarding station, line colour, stop count and departure times.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "0cbf991008a74416"
+    },
+    {
+      "id": "hdv6era2",
+      "file": "20180529_173036000_iOS.png",
+      "title": "Map search result with place peek card",
+      "description": "City map with restaurant pins, the searched query in the top bar and a bottom card with rating and hours.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Search Bar",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4aa951fe9c35cbea"
+    },
+    {
+      "id": "gmh3gj4c",
+      "file": "20180717_141101000_iOS.png",
+      "title": "Explore map home with search bar",
+      "description": "Default map of a lakefront with a search field, layers and locate buttons and Explore, Driving and Transit tabs.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Search Bar",
+        "Top Navigation Bar",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "8213c3d84b4b4395"
+    },
+    {
+      "id": "21r7k68k",
+      "file": "20181215_165709000_iOS.png",
+      "title": "Commute setup intro with road illustration",
+      "description": "Commute tab empty state with a winding road graphic, three listed benefits and a Set up your commute button.",
+      "tags": [
+        "Home",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "afd744874c68f181"
+    },
+    {
+      "id": "zvj3pe21",
+      "file": "20181215_165713000_iOS.png",
+      "title": "Location always-allow instructions dialog",
+      "description": "Dialog over a dimmed commute question giving two steps to enable location, with Go to settings and No thanks.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "5c74ea2fc50e1390"
+    },
+    {
+      "id": "hsjm902g",
+      "file": "20181215_165716000_iOS.png",
+      "title": "System settings permissions for maps app",
+      "description": "iOS settings page listing location, photos, microphone, Siri, notifications, refresh and cellular data.",
+      "tags": [
+        "Settings & Preferences",
+        "Switch",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Checkbox"
+      ],
+      "hash": "8ca2b27255d89d55"
+    },
+    {
+      "id": "ctkt9278",
+      "file": "20181215_165731000_iOS.png",
+      "title": "Commute transport mode question",
+      "description": "Paged setup step with icon list of travel modes, public transport selected with explanation, Next and save-later link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "a5f8a7c0641544e2"
+    },
+    {
+      "id": "cj9r4jx8",
+      "file": "20181215_165740000_iOS.png",
+      "title": "Commute days and times picker",
+      "description": "Day-of-week circles with weekdays filled and horizontal time carousels for arrival at and departure from work.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "944ef832b55d70e6"
+    },
+    {
+      "id": "jhy98ygv",
+      "file": "20181215_165807000_iOS.png",
+      "title": "Transport mode not yet supported dialog",
+      "description": "Dialog over the dimmed commute route view saying only driving information will show, with Settings and OK.",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ac8d04eabf6778b4"
+    }
+  ]
+}

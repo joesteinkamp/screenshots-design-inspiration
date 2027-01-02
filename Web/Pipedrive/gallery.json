@@ -1,0 +1,134 @@
+{
+  "name": "Pipedrive",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Information-dense",
+    "Clean"
+  ],
+  "tags": [
+    "Dashboard",
+    "CRM",
+    "Kanban",
+    "Enterprise"
+  ],
+  "screenshots": [
+    {
+      "id": "2kvxj4h3",
+      "file": "Screen Shot 2019-08-08 at 10.30.53 PM.png",
+      "title": "Deal pipeline kanban by stage",
+      "description": "Sales board with five stage columns, totals, deal cards with warning and activity icons, Add deal and filters.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "9c7823dd3f2bb47c"
+    },
+    {
+      "id": "277wzd4a",
+      "file": "Screen Shot 2019-08-08 at 10.31.07 PM.png",
+      "title": "Dragging a deal with won and lost targets",
+      "description": "Board mid-drag with a faded card and a bottom drop bar for delete, lost, won and other pipeline.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "8445eafff9ca8709"
+    },
+    {
+      "id": "c95k43vf",
+      "file": "Screen Shot 2019-08-08 at 10.31.27 PM.png",
+      "title": "Deal record with email history tab",
+      "description": "Deal page with organization and person details at left and a composer and timeline of planned and past emails.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu"
+      ],
+      "hash": "acb1d4e77143ab7e"
+    },
+    {
+      "id": "zk961jad",
+      "file": "Screen Shot 2019-08-08 at 10.31.33 PM.png",
+      "title": "Email conversation modal with reply editor",
+      "description": "Dialog over the deal showing the thread, recipient chip, formatting toolbar, templates, fields and Send.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7fab6eadd7682dee"
+    },
+    {
+      "id": "c1axnn9c",
+      "file": "Screen Shot 2019-08-08 at 10.31.40 PM.png",
+      "title": "Email template picker dropdown in composer",
+      "description": "Mail compose view with a searchable template menu and a link to a deal panel, inside a video player frame.",
+      "tags": [
+        "Emails & Messages",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c76dc1d855dc5d2e"
+    },
+    {
+      "id": "yss17ja9",
+      "file": "Screen Shot 2019-08-08 at 10.31.46 PM.png",
+      "title": "Email template with fill-in merge fields",
+      "description": "Zoomed draft with placeholder boxes for first name, feature benefits and meeting date.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Checkbox",
+        "Color Picker",
+        "Date Picker",
+        "Editable Text",
+        "File Upload"
+      ],
+      "hash": "a3fa30f6d4e1cfc9"
+    },
+    {
+      "id": "drzwtasm",
+      "file": "Screen Shot 2019-08-08 at 10.32.10 PM.png",
+      "title": "Contact data enrichment prompt on a record",
+      "description": "Zoomed sidebar with phone, email, a Smart Data Search button being clicked and organization card beside the activity timeline.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "73a08fddc2153687"
+    },
+    {
+      "id": "ay2p4zjc",
+      "file": "Screen Shot 2019-08-08 at 10.32.16 PM.png",
+      "title": "Enriched contact profile in sidebar",
+      "description": "Same zoomed panel now filled with photo, job title, company, location and professional network link.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "97fe440d634e679a"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "name": "Grab",
+  "category": "Travel & Hospitality",
+  "styles": [
+    "Green Accents",
+    "Minimalist"
+  ],
+  "tags": [
+    "List View",
+    "Modal Dialog"
+  ],
+  "screenshots": [
+    {
+      "id": "d6aa03z6",
+      "file": "20180912_152218000_iOS.png",
+      "title": "Deactivated account alert on login",
+      "description": "Dimmed email and password login with a dialog saying the account is deactivated, offering More Information and Cancel. Appears to be the Shiftgig app.",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "cf4fd54c918c20f3"
+    },
+    {
+      "id": "rcyys94n",
+      "file": "20180913_124444000_iOS.png",
+      "title": "Location alert for nearest airport",
+      "description": "Three-choice iOS location prompt over a dimmed green splash screen.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "ec175578ec40b120"
+    },
+    {
+      "id": "zncagyst",
+      "file": "20180913_124448000_iOS.png",
+      "title": "Notification alert over airport list",
+      "description": "iOS notification prompt on top of a dimmed list of airports with codes.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3e1c2e76fb6d7eb0"
+    },
+    {
+      "id": "dgf46fp0",
+      "file": "20180913_124451000_iOS.png",
+      "title": "Not at an airport dialog",
+      "description": "Alert saying the user is not at an airport, with a Browse Airports button, over the dimmed list.",
+      "tags": [
+        "Error",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "98e59d8dbefef670"
+    },
+    {
+      "id": "h14f5qcj",
+      "file": "20180913_124501000_iOS.png",
+      "title": "Airport selection list by code",
+      "description": "Green header above a current location area and airports with mobile ordering, each with a status dot and code.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "c9d171d4016d1c2c"
+    },
+    {
+      "id": "gw2dk7sj",
+      "file": "20180913_124535000_iOS.png",
+      "title": "Airport food app intro on takeaway",
+      "description": "Onboarding slide with a phone mockup of a restaurant list, headline, explanation, Skip and Log in.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "1c200b23dd7e3a7e"
+    },
+    {
+      "id": "jjx3yps6",
+      "file": "20180913_124538000_iOS.png",
+      "title": "Airport food intro on ordering ahead",
+      "description": "Slide showing a checkout with wait time and Place or Hold order buttons, with explanatory text.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "bea21d6b701a98ae"
+    },
+    {
+      "id": "my9y7fys",
+      "file": "20180913_124541000_iOS.png",
+      "title": "Airport food intro on terminal map",
+      "description": "Slide with a phone mockup of walking directions on a terminal floor plan.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Map Pin",
+        "Text Field",
+        "Banner",
+        "Card",
+        "Button"
+      ],
+      "hash": "c6b1bea16d5b46b9"
+    },
+    {
+      "id": "0mjk1408",
+      "file": "20180913_124543000_iOS.png",
+      "title": "Airport food intro final slide with CTA",
+      "description": "Last slide showing an order confirmation mockup, VIP headline and a Let's go button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e4bee0ae9985f7f7"
+    },
+    {
+      "id": "7znf2bem",
+      "file": "20180913_124549000_iOS.png",
+      "title": "Filter coach mark over restaurant directory",
+      "description": "Dimmed airport directory with a tip card and arrow pointing to the Filter button.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "f86745786e02de90"
+    },
+    {
+      "id": "zaca33rc",
+      "file": "20180913_124553000_iOS.png",
+      "title": "Airport restaurant directory, ordering unavailable",
+      "description": "Food, Retail and Services tabs over greyed venue rows with category and gate, with Map and Filter bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "05d6f47d945dbd2d"
+    }
+  ]
+}

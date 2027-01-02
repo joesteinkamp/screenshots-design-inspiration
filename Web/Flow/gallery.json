@@ -1,0 +1,504 @@
+{
+  "name": "Flow",
+  "category": "Work & Project Management",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "Kanban",
+    "Project Management",
+    "Responsive Design",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "2z19bs3p",
+      "file": "PM-2@2x-web@2x.png",
+      "title": "Project cards grouped in category columns",
+      "description": "Three labeled columns of project cards, each with a colored top edge, assignee avatars, tasks left, completed and days left counts, and a progress bar.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Progress Indicator",
+        "Avatar",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "7c479f86b67da705"
+    },
+    {
+      "id": "ya1xzhag",
+      "file": "TC-2@2x-web@2x.png",
+      "title": "Android catch-up feed with like notification",
+      "description": "Phone mockup of an unread updates tab with bottom navigation, and an enlarged card popping out that shows likes, avatars and a task comment.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "ac6761cad2216177"
+    },
+    {
+      "id": "535gmfvs",
+      "file": "flexible-resource-management-carousel-i@2x.png",
+      "title": "Team workload schedule at day zoom",
+      "description": "Workload view with one row per teammate and colored task bars spanning six wide day columns, today highlighted.",
+      "tags": [
+        "Calendar",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Table",
+        "Tab"
+      ],
+      "hash": "5adab4a0579ee17a"
+    },
+    {
+      "id": "bqp052kx",
+      "file": "flexible-resource-management-carousel-ii@2x.png",
+      "title": "Team workload schedule over three weeks",
+      "description": "Workload timeline in weeks mode with teammate rows and narrow day columns, showing colored task bars, shaded weekends and a today marker.",
+      "tags": [
+        "Timeline & History",
+        "Card",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "ee40370ea4e60e34"
+    },
+    {
+      "id": "8n5fzfqx",
+      "file": "flexible-resource-management-carousel-iii@2x.png",
+      "title": "Personal task agenda with profile sidebar",
+      "description": "My Tasks in agenda view: a left panel with avatar, role and recently completed items, and a five-day calendar of colored task bars.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "321757ed7e565e99"
+    },
+    {
+      "id": "rs1s5r7d",
+      "file": "home-resource-management-section-i.png",
+      "title": "Zoomed-out workload chart with three teammates",
+      "description": "Wider workload view spanning about four weeks, fitting all three teammates' rows of colored task bars with shaded weekends.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Divider",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "50d25b77b86102e0"
+    },
+    {
+      "id": "px7mbm3k",
+      "file": "home-task-tracking-section-i@2x.png",
+      "title": "Project task list with task detail panel",
+      "description": "Three panes: project sidebar, a green-headed task list with progress stats and sections, and an open task with description, subtasks and comment thread.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "62bb9689e856d57f"
+    },
+    {
+      "id": "tga5v9yp",
+      "file": "home-team-collaboration-section-i@2x.png",
+      "title": "Task comments with floating reply composer",
+      "description": "Enlarged task card with description, subtask and comments, overlaid by a comment box with mention, emoji and file attach options and a Post button.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "27efd3fe6e94d335"
+    },
+    {
+      "id": "0jx8wzed",
+      "file": "homepage-pm-section-i@2x.png",
+      "title": "Kanban board on web with mobile project list",
+      "description": "Launch project board with task columns and subtask checklists, overlapped by a phone listing projects grouped under colored section headings.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "1de46738f78d13b1"
+    },
+    {
+      "id": "wynwx5yq",
+      "file": "homepage-pm-section-iii@2x.png",
+      "title": "Project timelines Gantt grouped by team",
+      "description": "Weeks-scale Gantt chart with project names and progress pies on the left and colored duration bars, grouped into team sections.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "04b48e2c1c9f91eb"
+    },
+    {
+      "id": "errbrnjp",
+      "file": "homepage-pm-section-iii@2x_181021_194922.png",
+      "title": "Project day schedule with purple header",
+      "description": "Single-project schedule view with a dated day strip under a purple header and task cards with assignee avatars laid across the timeline.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Search Bar"
+      ],
+      "hash": "46cb4504b89e3ce7"
+    },
+    {
+      "id": "jf1p3zw7",
+      "file": "simple-proj-carousel-i-flexible_projects@2x.png",
+      "title": "Project board with brief and attachments panel",
+      "description": "Blue-headed launch project with a left details panel of stats, assignees, note and image thumbnails, beside kanban columns of task cards.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "2c11d29ec73fd1f5"
+    },
+    {
+      "id": "c6vxpxzv",
+      "file": "simple-proj-carousel-ii-timelines@2x.png",
+      "title": "Marketing and product timelines for two quarters",
+      "description": "Gantt chart with a left list of projects under two team headings, colored rounded bars across week columns, and Weeks, Months, Calendar toggles.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "7aedd376dd8718f0"
+    },
+    {
+      "id": "beenkjw2",
+      "file": "simple-proj-carousel-iii-dashboard@2x (1).png",
+      "title": "Team projects dashboard in grouped columns",
+      "description": "Projects overview with team tabs and category columns of cards showing assignees, task counts, days left and progress bars.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5486f991f2e7d8ee"
+    },
+    {
+      "id": "3wtr95rr",
+      "file": "simple-proj-carousel-iii-dashboard@2x.png",
+      "title": "Marketing project board sorted by group",
+      "description": "Gray board of project cards in strategy, campaigns, content, PPC and events columns, with filter and sort controls and add-card buttons.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5486f991f2e7d8ee"
+    },
+    {
+      "id": "ba04dnd6",
+      "file": "simple-project-iphone@2x.png",
+      "title": "Mobile sprint project with subtasks and tags",
+      "description": "Phone screen of a project with goals summary, a task list with checkboxes, indented subtasks, due dates and tag chips, and a bottom tab bar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "b5a9834052e1b879"
+    },
+    {
+      "id": "xyyy9z99",
+      "file": "task-tracking-carousel-i-task-list@2x.png",
+      "title": "Project page with open task and comment box",
+      "description": "Sidebar, project description and task list, and a right task panel with subtasks, comments and an empty comment field at the bottom.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "707a37a31f70578d"
+    },
+    {
+      "id": "fa6p0ew7",
+      "file": "task-tracking-carousel-ii-cards@2x_181021_123330.png",
+      "title": "Project columns view beside project description",
+      "description": "Green-headed project with description and stats on the left and horizontally scrolling section columns of task cards on the right.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "d81e58cca5e7660f"
+    },
+    {
+      "id": "yvpgeqat",
+      "file": "task-tracking-carousel-iii-task-calendar@2x.png",
+      "title": "Project day schedule with green header",
+      "description": "Schedule view of one project with a green header, day ruler highlighting today, and task cards positioned across dates.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "ed2d9d1c9126bb3a"
+    },
+    {
+      "id": "wcvzmk4t",
+      "file": "task-tracking-checkmark-grid@2x_181022_201745.png",
+      "title": "Task detail card with comment thread",
+      "description": "Single task with assignee, dates, description, a completed subtask and two comments with likes, shown without surrounding navigation.",
+      "tags": [
+        "Goal & Task",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "5405218081e9b5dd"
+    },
+    {
+      "id": "9kvfar2s",
+      "file": "team-collaboration-carousel-iii@2x.png",
+      "title": "Team directory of member cards with local times",
+      "description": "Teams tab listing subgroups of avatar cards, each with a day or night background and local time, plus search and a create team button.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Card",
+        "Divider",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "e1640543c2d23989"
+    },
+    {
+      "id": "x1nkn4qp",
+      "file": "tour-brand-new-look@2x_181022_202523.png",
+      "title": "Recently viewed tasks dropdown over timeline",
+      "description": "Zoomed view of a months timeline with a dropdown under the Tasks tab listing recently viewed tasks, completion ticks and due labels.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Table",
+        "Tab",
+        "Button",
+        "Badge"
+      ],
+      "hash": "03c45744e6073569"
+    },
+    {
+      "id": "q6z3s60b",
+      "file": "tour-projects-carousel-1-redone-1@2x.png",
+      "title": "Project list view with details header",
+      "description": "Launch project in single-column list layout, with progress stats, assignees, a note, attachment thumbnails and a checklist section below.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "584b2ae438ea4e33"
+    },
+    {
+      "id": "rbs82wcv",
+      "file": "tour-projects-carousel-22@2x.png",
+      "title": "Launch board with expanded subtask checklists",
+      "description": "Kanban columns for content, testing and support with cards expanded to show subtasks, next to the project details panel.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile"
+      ],
+      "hash": "b98735f3f1d42e32"
+    },
+    {
+      "id": "cddtpg9g",
+      "file": "tour-projects-carousel-3@2x_181021_133433.png",
+      "title": "Project day schedule with blue header",
+      "description": "Launch project's schedule view: blue header, day ruler with today highlighted and task cards with avatars spread across the dates.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Table",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f9e404529d0ef49a"
+    },
+    {
+      "id": "603803hb",
+      "file": "tour-task-carousel-1-UPDATED@2x.png",
+      "title": "Task list grouped by project color",
+      "description": "One person's tasks in list view, split into orange, blue and pink project blocks with checkboxes, completed ticks and New Task rows.",
+      "tags": [
+        "Home",
+        "Tab",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "384ad8670e48abf8"
+    },
+    {
+      "id": "ckj2kx5h",
+      "file": "tour-tasks-carousel-calendar-redone@2x.png",
+      "title": "Teammate tasks in monthly calendar view",
+      "description": "Profile sidebar with recently completed items beside a calendar grid of multi-day task bars over two weeks, today highlighted.",
+      "tags": [
+        "Calendar",
+        "Card",
+        "Divider",
+        "Table",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "3417e6a58d8e3ddb"
+    },
+    {
+      "id": "yy3phpbe",
+      "file": "tour-tasks-carousel-days@2x_181023_161126.png",
+      "title": "My Tasks five-day agenda with profile",
+      "description": "Agenda in Days mode with a profile and completed list on the left and colored task bars spanning Monday to Friday columns.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5318aba10c0be63d"
+    },
+    {
+      "id": "ddf84n6t",
+      "file": "tour-timelines-carousel-2-resource-management@2x.png",
+      "title": "Workload weeks view with stacked task bars",
+      "description": "Teammate rows on a three-week day grid with colored, project-labelled task bars stacked where dates overlap, cropped at the third person.",
+      "tags": [
+        "Calendar",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Table",
+        "Tab"
+      ],
+      "hash": "8d89ee225bfe37ee"
+    },
+    {
+      "id": "cgqyfzgb",
+      "file": "tour-timelines-carousel-project-timelines@2x.png",
+      "title": "Website project schedule across June and July",
+      "description": "Schedule tab of a green-headed project with Days and Weeks toggle, a day ruler and white task cards placed by date and duration.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Tile",
+        "Table",
+        "Tab",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "1885e1258250147a"
+    },
+    {
+      "id": "v8qpd353",
+      "file": "tour-timelines-workloads@2x.png",
+      "title": "Timelines Gantt spanning three teams",
+      "description": "Weeks-scale Gantt with project list and progress pies, grouped under marketing, product and operations, with bars fading past the window edges.",
+      "tags": [
+        "Timeline & History",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Segmented Control",
+        "Button"
+      ],
+      "hash": "7575caa13222eab6"
+    }
+  ]
+}

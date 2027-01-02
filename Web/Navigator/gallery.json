@@ -1,0 +1,373 @@
+{
+  "name": "Navigator",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Minimalist",
+    "Light Mode"
+  ],
+  "tags": [
+    "Productivity",
+    "Calendar",
+    "Workspace",
+    "Onboarding"
+  ],
+  "screenshots": [
+    {
+      "id": "8wpexnhg",
+      "file": "Screen Shot 2020-07-07 at 4.23.23 PM.png",
+      "title": "Greeting card to start onboarding",
+      "description": "Blank page with a centred card holding a wave emoji, one-line pitch and Get started button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "428993fbe21704b2"
+    },
+    {
+      "id": "zvtmncvd",
+      "file": "Screen Shot 2020-07-07 at 4.23.27 PM.png",
+      "title": "Calendar workspace links onboarding step",
+      "description": "Card with back arrow, explanation, calendar event preview, Continue and Do this later.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "9164cf6bab810a15"
+    },
+    {
+      "id": "e7xcnyfv",
+      "file": "Screen Shot 2020-07-07 at 4.23.45 PM.png",
+      "title": "Feature tips list beside agenda sidebar",
+      "description": "Onboarding card listing four actions, with the day's meetings listed in a left sidebar.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b26e96e88f554a23"
+    },
+    {
+      "id": "hwaeznzm",
+      "file": "Screen Shot 2020-07-07 at 4.24.08 PM.png",
+      "title": "Download apps onboarding card",
+      "description": "Card with buttons for Windows, macOS and iOS downloads and Done, next to the meeting sidebar.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "26056bde411f3199"
+    },
+    {
+      "id": "ckex0fkm",
+      "file": "Screen Shot 2020-07-07 at 4.24.18 PM.png",
+      "title": "All set confirmation over agenda",
+      "description": "Small dismissible card with a check mark telling the user to click a meeting to begin.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "e6be6a6bb14e5667"
+    },
+    {
+      "id": "0carjq60",
+      "file": "Screen Shot 2020-07-07 at 4.24.53 PM.png",
+      "title": "Agenda sidebar with current time marker",
+      "description": "Meeting list with past events greyed, a red now line and upcoming video meetings; main area blank.",
+      "tags": [
+        "Calendar",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile",
+        "Divider",
+        "Card"
+      ],
+      "hash": "6201553689865cb4"
+    },
+    {
+      "id": "f42n4rr8",
+      "file": "Screen Shot 2020-07-07 at 4.25.00 PM.png",
+      "title": "Upcoming meetings list with video icons",
+      "description": "Agenda sidebar scrolled to the now line and later events, beside an empty canvas.",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Table"
+      ],
+      "hash": "ce9852b6c7f163f6"
+    },
+    {
+      "id": "7w9dwrb9",
+      "file": "Screen Shot 2020-07-07 at 4.25.14 PM.png",
+      "title": "Meeting filter menu, nothing selected",
+      "description": "Filter dropdown with three unchecked options for organiser, solo and hidden meetings.",
+      "tags": [
+        "Calendar",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a1a570082b1a740c"
+    },
+    {
+      "id": "hp9g5r8y",
+      "file": "Screen Shot 2020-07-07 at 4.25.22 PM.png",
+      "title": "Meeting filter with one option applied",
+      "description": "Organiser filter checked, button showing a count, agenda shortened behind the menu.",
+      "tags": [
+        "Calendar",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "2590cb045304ace9"
+    },
+    {
+      "id": "a8rjaxqd",
+      "file": "Screen Shot 2020-07-07 at 4.25.31 PM.png",
+      "title": "Blank canvas with sidebar collapsed",
+      "description": "Almost entirely empty off-white screen with only a small expand handle on the left edge.",
+      "tags": [
+        "Loading",
+        "Loading Indicator",
+        "Side Navigation",
+        "Avatar"
+      ],
+      "hash": "a11988a3f24b6c35"
+    },
+    {
+      "id": "z6950p99",
+      "file": "Screen Shot 2020-07-07 at 4.25.46 PM.png",
+      "title": "How it works video onboarding card",
+      "description": "Card with colourful topic-type icons and play button over a meeting agenda, with Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Toast",
+        "Tab",
+        "Accordion"
+      ],
+      "hash": "48b744d871d9ca3a"
+    },
+    {
+      "id": "rmkrx7ca",
+      "file": "Screen Shot 2020-07-07 at 4.25.54 PM.png",
+      "title": "Automations introduction feature list",
+      "description": "Onboarding card listing seven meeting automations with icons and a Show me button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "4fd42391ab4fd003"
+    },
+    {
+      "id": "dknh5a1d",
+      "file": "Screen Shot 2020-07-07 at 4.26.05 PM.png",
+      "title": "Automations panel beside meeting card",
+      "description": "Meeting workspace with a second column listing automations before, during and after, mostly off.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Divider",
+        "Tab"
+      ],
+      "hash": "a04de4863365dc8b"
+    },
+    {
+      "id": "46jb59vt",
+      "file": "Screen Shot 2020-07-07 at 4.26.36 PM.png",
+      "title": "Prepare reminder detail with preview",
+      "description": "Third column describing reminders with an illustration of chat and mail notices and enable buttons.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Card"
+      ],
+      "hash": "e6b4ba1222711a0a"
+    },
+    {
+      "id": "pccegxb2",
+      "file": "Screen Shot 2020-07-07 at 4.26.48 PM.png",
+      "title": "Reminder settings confirmation popup",
+      "description": "Small dialog choosing delivery channel and timing with Cancel and Enable for everyone.",
+      "tags": [
+        "Calendar",
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast",
+        "Avatar"
+      ],
+      "hash": "cd1cecd289840c73"
+    },
+    {
+      "id": "gzadqz20",
+      "file": "Screen Shot 2020-07-07 at 4.26.51 PM.png",
+      "title": "Reminder channel dropdown, email or chat",
+      "description": "Send via menu open in the reminder dialog with email ticked and a chat app option.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "0c9a4464003299d0"
+    },
+    {
+      "id": "5d3xtcdv",
+      "file": "Screen Shot 2020-07-07 at 4.27.05 PM.png",
+      "title": "Automation enabled for everyone state",
+      "description": "Reminder row shows Everyone, with a disable button and personal timing and channel selectors.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0bf406cd67a942bc"
+    },
+    {
+      "id": "vt0syckw",
+      "file": "Screen Shot 2020-07-07 at 4.27.27 PM.png",
+      "title": "Add video conferencing dropdown on meeting",
+      "description": "Conferencing menu offering two video services, with a file drag and drop zone below.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "41c6f080b768e431"
+    },
+    {
+      "id": "eygf0m1t",
+      "file": "Screen Shot 2020-07-07 at 4.27.32 PM.png",
+      "title": "Agenda share menu",
+      "description": "Share dropdown with message attendees, share summary and copy link with access note.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "9bcad4f15e245f87"
+    },
+    {
+      "id": "je0t4fp2",
+      "file": "Screen Shot 2020-07-07 at 4.27.35 PM.png",
+      "title": "Agenda date navigation menu",
+      "description": "Date dropdown for previous, next and all agendas and opening the calendar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "8183e6c137137258"
+    },
+    {
+      "id": "ek5ag2gz",
+      "file": "Screen Shot 2020-07-07 at 4.29.45 PM.png",
+      "title": "Empty meeting agenda with topic types",
+      "description": "Single centred card with add topic field and a row of faded goal icons.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "3a742db7fe5b2df1"
+    },
+    {
+      "id": "qzz6gw1f",
+      "file": "Screen Shot 2020-07-07 at 4.30.08 PM.png",
+      "title": "Topic type picker with shortcuts",
+      "description": "Dropdown of seven coloured topic goals with keyboard shortcuts, one checked.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "cb6cbc500bf9be18"
+    },
+    {
+      "id": "rvnvcr3j",
+      "file": "Screen Shot 2020-07-07 at 4.30.13 PM.png",
+      "title": "Attach menu while adding a topic",
+      "description": "Topic composer with attachment options for file, link or cloud storage.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "1551d62c7fa2b264"
+    },
+    {
+      "id": "tpp3k6c3",
+      "file": "Screen Shot 2020-07-07 at 4.31.32 PM.png",
+      "title": "Agenda topic detail with notes panel",
+      "description": "Selected topic highlighted at left and a detail column with link preview, comments, meeting notes and action items.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "565185d4aaca2707"
+    }
+  ]
+}

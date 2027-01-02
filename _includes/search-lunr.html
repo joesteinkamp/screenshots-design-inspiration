@@ -6,6 +6,23 @@ var idx = null;
 var indexReady = false;
 var pendingQuery = null;
 
+// Names, tags and the ?q= term all reach innerHTML; none of them is markup.
+function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+}
+
+// Lunr reads ':', '~', '^', '*', '+' and '-' as query syntax and throws on some
+// of them; a tag link or a typed phrase should still search.
+function searchIndexFor(term) {
+    try {
+        return idx.search(term);
+    } catch (e) {
+        return idx.search(term.replace(/[:~^*+\-]/g, ' '));
+    }
+}
+
 function renderResults(term, results) {
     var container = document.querySelectorAll('#lunrsearchresults ul')[0];
     if (!container) { return; }
@@ -31,26 +48,26 @@ function renderResults(term, results) {
             bodyHtml = "<span class='body'>" + bodyTruncated + "</span>";
         }
 
-        var tags = doc['tags'];
+        var tags = [doc['category']].concat(doc['styles'] || [], doc['tags'] || []).filter(Boolean);
         var tagsHtml = '';
         if (tags && Array.isArray(tags) && tags.length > 0) {
             tagsHtml = "<div class='tags-container'>";
             for (var t = 0; t < tags.length; t++) {
                 if (tags[t] && String(tags[t]).trim().length > 0) {
-                    tagsHtml += "<span class='tag'>" + tags[t] + "</span>";
+                    tagsHtml += "<span class='tag'>" + escapeHtml(tags[t]) + "</span>";
                 }
             }
             tagsHtml += "</div>";
         }
 
-        container.innerHTML += "<li class='lunrsearchresult'><a href='" + url + "'><span class='title'>" + displayTitle + "</span><span class='url'>" + url + "</span>" + bodyHtml + tagsHtml + "</a></li>";
+        container.innerHTML += "<li class='lunrsearchresult'><a href='" + escapeHtml(url) + "'><span class='title'>" + escapeHtml(displayTitle) + "</span><span class='url'>" + escapeHtml(url) + "</span>" + bodyHtml + tagsHtml + "</a></li>";
     }
 }
 
 function lunr_search(term) {
     var resultsContainer = document.getElementById('lunrsearchresults');
     if (resultsContainer) {
-        resultsContainer.innerHTML = "<p>Search results for '" + term + "'</p><ul></ul>";
+        resultsContainer.innerHTML = "<p>Search results for '" + escapeHtml(term) + "'</p><ul></ul>";
     }
     if (!term) { return false; }
 
@@ -64,7 +81,7 @@ function lunr_search(term) {
         return false;
     }
 
-    renderResults(term, idx.search(term));
+    renderResults(term, searchIndexFor(term));
     return false;
 }
 
@@ -74,8 +91,11 @@ function buildIndex(docs) {
         this.ref('id');
         this.field('title');
         this.field('gallery-directory');
+        this.field('category');
+        this.field('styles');
         this.field('tags');
         this.field('image_tags');
+        this.field('captions');
         this.field('body');
         var self = this;
         documents.forEach(function (doc) {
@@ -85,6 +105,9 @@ function buildIndex(docs) {
                 id: doc.id,
                 title: doc.title,
                 'gallery-directory': doc['gallery-directory'],
+                category: doc.category || '',
+                styles: Array.isArray(doc.styles) ? doc.styles.join(' ') : '',
+                captions: doc.captions || '',
                 tags: Array.isArray(doc.tags) ? doc.tags.join(' ') : (doc.tags || ''),
                 image_tags: Array.isArray(doc.image_tags) ? doc.image_tags.join(' ') : (doc.image_tags || ''),
                 body: doc.body || ''
@@ -96,7 +119,7 @@ function buildIndex(docs) {
     if (pendingQuery) {
         var q = pendingQuery;
         pendingQuery = null;
-        renderResults(q, idx.search(q));
+        renderResults(q, searchIndexFor(q));
     }
 }
 
@@ -160,7 +183,7 @@ document.addEventListener('DOMContentLoaded', function () {
     #lunrsearchsubmit {
         -webkit-appearance: none;
         padding: 16px 32px;
-        background: var(--primary-color, #6366f1);
+        background: var(--primary-hover, #4f46e5);
         border: 1px solid var(--primary-color, #6366f1);
         border-radius: 0 var(--radius-md, 12px) var(--radius-md, 12px) 0;
         font-family: var(--font-family, sans-serif);
@@ -191,6 +214,8 @@ document.addEventListener('DOMContentLoaded', function () {
         list-style: none;
         padding: 0;
         display: grid;
+        /* Without the 0 a long URL widens the page on phones instead of truncating. */
+        grid-template-columns: minmax(0, 1fr);
         gap: 16px;
     }
 
@@ -228,7 +253,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     .lunrsearchresult:hover .title {
-        color: var(--primary-color, #6366f1);
+        text-decoration: underline;
     }
 
     /* Result URL */
@@ -238,7 +263,6 @@ document.addEventListener('DOMContentLoaded', function () {
         display: block;
         margin-bottom: 12px;
         font-family: monospace;
-        opacity: 0.5;
         overflow: hidden;
         text-overflow: ellipsis;
         white-space: nowrap;
@@ -264,7 +288,7 @@ document.addEventListener('DOMContentLoaded', function () {
     .lunrsearchresult .tag {
         display: inline-block;
         font-size: 0.75em;
-        color: var(--primary-color, #6366f1);
+        color: var(--text-primary, #ffffff);
         background: rgba(99, 102, 241, 0.1);
         padding: 4px 10px;
         border-radius: 100px;

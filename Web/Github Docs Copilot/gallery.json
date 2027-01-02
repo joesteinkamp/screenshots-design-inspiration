@@ -1,0 +1,118 @@
+{
+  "name": "Github Docs Copilot",
+  "category": "Development & No-code",
+  "styles": [
+    "Dark Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "Documentation",
+    "AI Assistant",
+    "Search",
+    "Developer Experience"
+  ],
+  "screenshots": [
+    {
+      "id": "hzke7pq2",
+      "file": "Screenshot 2024-03-28 at 11.28.43 AM.png",
+      "title": "Documentation AI home with docsets",
+      "description": "Four documentation source cards with Start a new thread buttons, cursor hovering one, above a grid of recent question threads.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Tile",
+        "Avatar"
+      ],
+      "hash": "b485f758c8df2830"
+    },
+    {
+      "id": "7rhy67zj",
+      "file": "Screenshot 2024-03-28 at 11.28.45 AM.png",
+      "title": "Docs question box with skill sliders",
+      "description": "Centered search field for one library with three sliders for experience level, familiarity and response style.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Slider",
+        "Button"
+      ],
+      "hash": "abc080cd07191ff9"
+    },
+    {
+      "id": "gvghx5qd",
+      "file": "Screenshot 2024-03-28 at 11.28.48 AM.png",
+      "title": "Streaming answer with side references",
+      "description": "Question and generated answer card with faded reference links in the margin and a Stop responding button below.",
+      "tags": [
+        "Article Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "0efdd6a7185645bc"
+    },
+    {
+      "id": "4ybrcpac",
+      "file": "Screenshot 2024-03-28 at 11.28.56 AM.png",
+      "title": "Reference preview popover highlighting source sentence",
+      "description": "Answer card with a passage highlighted and a margin card previewing the cited documentation with Read more.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "917d0058bf3b95fc"
+    },
+    {
+      "id": "n051c5sg",
+      "file": "Screenshot 2024-03-28 at 11.29.16 AM.png",
+      "title": "Suggested follow-up questions and ask box",
+      "description": "List of related question pills above a follow-up search field with the three preference sliders.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Slider",
+        "Tab"
+      ],
+      "hash": "1ec6652760a9207d"
+    },
+    {
+      "id": "mw8hpn4s",
+      "file": "Screenshot 2024-03-28 at 11.29.23 AM.png",
+      "title": "Answer with code sample and citations",
+      "description": "Scrolled answer containing explanation and a syntax-highlighted code block with copy icon, sources listed in the margin.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b500783bec56da6c"
+    },
+    {
+      "id": "q6e6wq7d",
+      "file": "Screenshot 2024-03-28 at 11.29.27 AM.png",
+      "title": "Code answer with edit question pencil",
+      "description": "Answer card showing an edit icon by the question, explanation, code block and side references.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9cb921b03a5f1b4c"
+    }
+  ]
+}

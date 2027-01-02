@@ -1,0 +1,167 @@
+{
+  "name": "Tock",
+  "category": "Food & Dining",
+  "styles": [],
+  "tags": [
+    "Reservations",
+    "Restaurant",
+    "Dashboard",
+    "Calendar",
+    "Table Management",
+    "SaaS"
+  ],
+  "screenshots": [
+    {
+      "id": "88mq20m3",
+      "file": "Screen Shot 2019-08-19 at 10.49.33 PM.png",
+      "title": "City discovery page with reservation search",
+      "description": "Restaurant booking page with a city headline, guests, date and time selectors, a Find a reservation button and a photo card row.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Hero Image",
+        "Tile"
+      ],
+      "hash": "7f479fcb66c017ae"
+    },
+    {
+      "id": "3enkfetg",
+      "file": "Screen Shot 2019-08-19 at 10.49.46 PM.png",
+      "title": "Restaurant grid with sticky booking bar",
+      "description": "Scrolled city listing with the guest, date and time bar pinned on top of a four-column grid of restaurant photos and blurbs.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "bea19f2f1cc0a1dd"
+    },
+    {
+      "id": "ghpxw0kp",
+      "file": "screencapture-exploretock-profile-reservations-2019-08-19-22_45_54.png",
+      "title": "Upcoming and past reservations list",
+      "description": "Account page listing one upcoming booking with Manage reservation and two past ones with View details, above a site footer.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table",
+        "Icon"
+      ],
+      "hash": "51597a32213c9e31"
+    },
+    {
+      "id": "k6e0aebc",
+      "file": "screencapture-exploretock-profile-reservations-2019-08-19-22_46_19.png",
+      "title": "Mobile reservations tab with booking cards",
+      "description": "Narrow layout of upcoming and past reservation cards with full-width buttons and a bottom tab bar captured mid-page.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "0e1441239779777e"
+    },
+    {
+      "id": "v6hyw1h9",
+      "file": "screencapture-exploretock-profile-reservations-2019-08-19-22_48_40.png",
+      "title": "City picker side drawer over reservations",
+      "description": "Tall capture with a long list of cities in a right search drawer over a dimmed reservations page.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "960529c7c21da34a"
+    },
+    {
+      "id": "m4vhf9yk",
+      "file": "screencapture-exploretock-profile-reservations-31795069-2019-08-19-22_46_33.png",
+      "title": "Reservation details with map and actions",
+      "description": "Booking page with a confirmation card, pre-visit questions button, modify and cancel links, and a map with venue contacts on the right.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Map Pin",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4e52094e46b33562"
+    },
+    {
+      "id": "17vfrd88",
+      "file": "screencapture-exploretock-profile-reservations-31795069-2019-08-19-22_46_56.png",
+      "title": "Mobile reservation details with venue map",
+      "description": "Single-column booking details with pre-visit questions, modify and cancel links, a bottom tab bar, map and venue contacts.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "63d8dd2b07835787"
+    },
+    {
+      "id": "8v0dacm5",
+      "file": "screencapture-exploretock-roister-2019-08-19-22_47_35.png",
+      "title": "Restaurant page with booking widget, full length",
+      "description": "Tall venue page with hero photo, sticky reservation selectors, a list of bookable experiences, map, partner venues and footer.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Carousel",
+        "Checkbox",
+        "Color Picker"
+      ],
+      "hash": "39ef5dd570317302"
+    },
+    {
+      "id": "b3xm0d07",
+      "file": "screencapture-exploretock-theloyalist-survey-2019-08-19-22_45_08.png",
+      "title": "Pre-visit questionnaire for dining reservation",
+      "description": "Form with three free-text questions on allergies, celebrations and special needs, and a full-width submit button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "dd16aee4c00820c4"
+    },
+    {
+      "id": "ry5jzt2r",
+      "file": "screencapture-exploretock-theloyalist-survey-2019-08-19-22_45_37.png",
+      "title": "Questionnaire thank you with booking summary",
+      "description": "Confirmation page thanking for the answers, with a reservation summary card, profile link and share buttons.",
+      "tags": [
+        "Confirmation",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "6e6ed55bbb13ef52"
+    }
+  ]
+}

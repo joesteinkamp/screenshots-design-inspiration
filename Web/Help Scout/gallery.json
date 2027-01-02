@@ -1,0 +1,106 @@
+{
+  "name": "Help Scout",
+  "category": "Marketing & CRM",
+  "styles": [
+    "Clean",
+    "Minimalist"
+  ],
+  "tags": [
+    "Customer Support",
+    "Dashboard",
+    "Data Visualization",
+    "Inbox List"
+  ],
+  "screenshots": [
+    {
+      "id": "ggptggn9",
+      "file": "feature-automation.png",
+      "title": "Rule condition builder with AND and OR",
+      "description": "Close-up of two condition groups, each with field, operator and value inputs and an add OR link, joined by an AND divider.",
+      "tags": [
+        "Filter & Sort",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button"
+      ],
+      "hash": "aa75fb68fc128f9e"
+    },
+    {
+      "id": "20nbjpp1",
+      "file": "feature-custom.png",
+      "title": "Support ticket custom fields form",
+      "description": "Conversation header with action icons, viewer avatars, subject and tags, above a panel of custom dropdown and date fields.",
+      "tags": [
+        "Help & Support",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2558f8b46206f534"
+    },
+    {
+      "id": "18bkyx3y",
+      "file": "feature-rating.png",
+      "title": "Reply satisfaction rating with score rings",
+      "description": "Support reply email ending in Great, Okay and Not Good rating links, overlaid with three circular gauges showing the share of each rating.",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Card"
+      ],
+      "hash": "d5f79be598f1515b"
+    },
+    {
+      "id": "z11ejfw3",
+      "file": "hs-reports.png",
+      "title": "Support conversations report with busy-time heatmap",
+      "description": "Helpdesk reporting dashboard with headline metrics and change arrows, a day-by-hour heatmap, and tag and saved reply tables.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "00d5091b8af02253"
+    },
+    {
+      "id": "2b6yjrbq",
+      "file": "inbox-ui.webp",
+      "title": "Saved reply dropdown in ticket composer",
+      "description": "Reply editor with a saved replies menu open and one option hovered, status and assignee selects, Send Reply, and an internal note below.",
+      "tags": [
+        "Emails & Messages",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ebce9c72dfaa8e88"
+    },
+    {
+      "id": "77kc81kr",
+      "file": "mailbox-preview.webp",
+      "title": "Helpdesk conversation view with customer sidebar",
+      "description": "Three-column shared inbox: folder counts on the left, a ticket thread with an agent reply, and customer profile with previous conversations.",
+      "tags": [
+        "Emails & Messages",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "02580c3711a7c9db"
+    }
+  ]
+}

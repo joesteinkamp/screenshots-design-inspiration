@@ -90,8 +90,8 @@ function domainOf(url) {
   }
 }
 
-// The set of names already represented as gallery folders (folder name equals
-// the `gallery-directory` frontmatter value, so folder names are the catalog).
+// The set of names already represented as gallery folders (the folders are the
+// catalog).
 function existingProductNames(root) {
   const names = new Set();
   for (const platform of loadPlatforms(root)) {

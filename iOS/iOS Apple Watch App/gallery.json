@@ -1,0 +1,53 @@
+{
+  "name": "iOS Apple Watch App",
+  "category": "Utilities & System",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Onboarding",
+    "Centered Layout",
+    "Info List"
+  ],
+  "screenshots": [
+    {
+      "id": "3ted3x7g",
+      "file": "20181012_001456000_iOS.png",
+      "title": "Watch setup heart rate alert explainer",
+      "description": "Black setup screen describing low and high heart rate notifications with icons and a Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "afdf3e08f3e6eb6a"
+    },
+    {
+      "id": "kearhem5",
+      "file": "20181012_001514000_iOS.png",
+      "title": "Watch setup offer to add payment cards",
+      "description": "Watch image with contactless payment logo, explanation, privacy note, Continue and set up later link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "c366623d38f81be0"
+    },
+    {
+      "id": "xaws832v",
+      "file": "20181012_001959000_iOS.png",
+      "title": "Watch companion app welcome overview",
+      "description": "Black welcome screen listing my watch, face gallery and app store with orange icons and OK.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5fd22f171b4af09e"
+    }
+  ]
+}

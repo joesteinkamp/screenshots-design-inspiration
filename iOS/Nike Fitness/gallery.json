@@ -1,0 +1,54 @@
+{
+  "name": "Nike Fitness",
+  "category": "Health & Fitness",
+  "styles": [
+    "Mixed Light & Dark",
+    "High Contrast",
+    "Bold Typography"
+  ],
+  "tags": [
+    "Clean Forms",
+    "Wheel Picker"
+  ],
+  "screenshots": [
+    {
+      "id": "azfp64g4",
+      "file": "20181012_123526000_iOS.png",
+      "title": "Sportswear membership registration form",
+      "description": "Signup sheet with logo, benefits text, Facebook button, OR divider, personal fields and an email opt-in checkbox.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "cf0a933e316b46aa"
+    },
+    {
+      "id": "zfza8khn",
+      "file": "20181012_123645000_iOS.png",
+      "title": "Height picker on black profile screen",
+      "description": "Large height value field above a two-column wheel picker with Cancel and Next in its toolbar.",
+      "tags": [
+        "Select",
+        "Text Field",
+        "Slider",
+        "Button"
+      ],
+      "hash": "7b6bb4366fbfea22"
+    },
+    {
+      "id": "55v0vxnv",
+      "file": "20181012_123649000_iOS.png",
+      "title": "Weight picker on black profile screen",
+      "description": "Large weight value field above a pounds wheel picker with Previous and Done in its toolbar.",
+      "tags": [
+        "Select",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "847e832aafc107d0"
+    }
+  ]
+}

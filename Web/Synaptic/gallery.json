@@ -1,0 +1,154 @@
+{
+  "name": "Synaptic",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Finance",
+    "CRM",
+    "Mobile App",
+    "Analytics",
+    "Enterprise"
+  ],
+  "screenshots": [
+    {
+      "id": "q455hkj9",
+      "file": "feature-3.png",
+      "title": "Company filter chips above app growth table",
+      "description": "Funding, transaction, type and country dropdown chips over a table of apps with monthly values and green or red growth.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "85b6b9285d36de94"
+    },
+    {
+      "id": "w2b11en2",
+      "file": "feature-4.png",
+      "title": "Earnings call transcript with audio scrubber",
+      "description": "Transcript page with call selector, green and red counts, playback bar, a highlighted word and an inset bar chart.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Progress Indicator",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "8a7cee9e638b8fd2"
+    },
+    {
+      "id": "5grhg9me",
+      "file": "feature-5.png",
+      "title": "Create company list popover over portfolio",
+      "description": "Dialog to name a list and set it personal or shared, layered over saved lists, portfolio companies and a growth table.",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "d9517dcf3310b557"
+    },
+    {
+      "id": "bcvxx532",
+      "file": "feature-6.png",
+      "title": "Stacked company signal alert cards",
+      "description": "Three cards reporting headcount, customer growth and consecutive decline events with monthly and yearly change.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "39e2aaecb6aa680b"
+    },
+    {
+      "id": "k33f98x9",
+      "file": "feature-7.png",
+      "title": "Share chart with colleagues dialog",
+      "description": "Org or Slack share tabs, a message field, selectable colleague avatars and a Share button, with a chart preview.",
+      "tags": [
+        "Home",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Card",
+        "Toast"
+      ],
+      "hash": "0e451dfacbe3cfef"
+    },
+    {
+      "id": "z3793bb1",
+      "file": "feature-8.png",
+      "title": "Portfolio download metrics heatmap table",
+      "description": "Dense company table of app store downloads and active users with month and year change shaded green or red.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Badge",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7b8f332692010786"
+    },
+    {
+      "id": "zqpvk4w5",
+      "file": "mobile_app.png",
+      "title": "Mobile company feed with share sheet",
+      "description": "Phone news feed of growth signals, with enlarged panels for upcoming meetings and picking colleagues to share with.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Checkbox",
+        "Card",
+        "Divider",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "fd3f277f46bc24ef"
+    },
+    {
+      "id": "660qcahy",
+      "file": "screenshot-bg 1.png",
+      "title": "Product reviews page with rating breakdowns",
+      "description": "Company sidebar, product summary with star score and sub-ratings, and review distribution bars by industry and size.",
+      "tags": [
+        "Product Detail",
+        "Rating Control",
+        "Text Field",
+        "Table",
+        "Card",
+        "Icon"
+      ],
+      "hash": "09421d01e378be07"
+    },
+    {
+      "id": "pfv7r0q6",
+      "file": "solutions_cover.png",
+      "title": "Exploded desktop mockup of employee analytics",
+      "description": "Monitor render with floating industry filter, range slider, ranked company table and headcount line chart.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Slider",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "4c3220528a47d0cf"
+    }
+  ]
+}

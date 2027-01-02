@@ -1,0 +1,1492 @@
+{
+  "name": "Pitchbook",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Modern"
+  ],
+  "tags": [
+    "Financial Services",
+    "Table View",
+    "Complex Charts",
+    "Enterprise"
+  ],
+  "screenshots": [
+    {
+      "id": "aya7w753",
+      "file": "screenshot-pitchbook-01.png",
+      "title": "Research report table with filter toolbar",
+      "description": "Dense equity research list with dark sidebar, tabs, key filters, sort controls, report type icons and pagination.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8ffcaea1aeb411ee"
+    },
+    {
+      "id": "f80zm2jv",
+      "file": "screenshot-pitchbook-02.png",
+      "title": "No search results message",
+      "description": "Mostly blank results page apologizing that no criteria matched, with support and modify links and a Modify Criteria button.",
+      "tags": [
+        "Empty State",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "721e53bc2b047b08"
+    },
+    {
+      "id": "k56jat37",
+      "file": "screenshot-pitchbook-03.png",
+      "title": "Saved search results with one company",
+      "description": "Followed companies view with criteria chip, result tabs, export actions, layout selector and a single table row.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "a5036ccffa6b6c72"
+    },
+    {
+      "id": "1n9r25n3",
+      "file": "screenshot-pitchbook-04.png",
+      "title": "Market overview, likely fundraising companies",
+      "description": "Long analytics page of stats, bar charts, world map and news, with the Most Likely Fundraising watch tab selected.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "117fcd8d6dedd230"
+    },
+    {
+      "id": "aesydbcs",
+      "file": "screenshot-pitchbook-05.png",
+      "title": "Market overview, most capital raised tab",
+      "description": "Same long search overview with the companies to watch panel ranking firms by total raised.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "8a10f685e21b3da8"
+    },
+    {
+      "id": "038dp7vc",
+      "file": "screenshot-pitchbook-06.png",
+      "title": "Market overview, new entrants tab",
+      "description": "Same long overview with a New learn more tooltip and the watch panel listing recently founded companies.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "52d7e80c97a08c96"
+    },
+    {
+      "id": "evw0tyhs",
+      "file": "screenshot-pitchbook-07.png",
+      "title": "Saved search overview with sparse charts",
+      "description": "Long dashboard for a saved deal search: stats, deal bar charts, map, an empty chart section and a news column.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "7d4468622d048a24"
+    },
+    {
+      "id": "ybgjjbgd",
+      "file": "screenshot-pitchbook-08.png",
+      "title": "History drawer beside saved searches",
+      "description": "Sidebar switched to a removable recent-items history list next to a three-row saved searches table.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "12670dfe744a4ea0"
+    },
+    {
+      "id": "bhsv3xzs",
+      "file": "screenshot-pitchbook-09.png",
+      "title": "Share search modal with link",
+      "description": "Dialog with copyable link, user picker, optional message, disabled Send and Cancel over the searches table.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "9dce60074a3ff437"
+    },
+    {
+      "id": "2dysat0y",
+      "file": "screenshot-pitchbook-10.png",
+      "title": "Expanded saved search with alert settings",
+      "description": "Table row opened to show search criteria, alert frequency radios and greyed content checkboxes.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control"
+      ],
+      "hash": "6fade3184b253d45"
+    },
+    {
+      "id": "c1k67h6y",
+      "file": "screenshot-pitchbook-11.png",
+      "title": "Saved searches table, collapsed rows",
+      "description": "Filterable list of three saved searches with type, dates, alerts and result counts.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "6be9f8b9c4ddd466"
+    },
+    {
+      "id": "facr0z4h",
+      "file": "screenshot-pitchbook-12.png",
+      "title": "Saved list with daily email alerts",
+      "description": "Expanded list row showing its company criterion, daily frequency selected and all alert content boxes checked.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Grid List"
+      ],
+      "hash": "20d2c011f2059bd5"
+    },
+    {
+      "id": "3d5vgx60",
+      "file": "screenshot-pitchbook-13.png",
+      "title": "Saved lists table with one list",
+      "description": "Lists page with search and type filter and a single followed companies row set to daily alerts.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "0120275ecedde6b0"
+    },
+    {
+      "id": "rg3st6pq",
+      "file": "screenshot-pitchbook-14.png",
+      "title": "Similar companies table with similarity scores",
+      "description": "Company page tab with a dense table of lookalike firms, ownership and financing columns, export and layout tools.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "5699529d16c81f19"
+    },
+    {
+      "id": "5ebevmkm",
+      "file": "screenshot-pitchbook-15.png",
+      "title": "Company growth signals full page",
+      "description": "Tall report with two ring gauges, trend lines, bell-curve distributions and ranking tables under a company header.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "d8c97d91babba742"
+    },
+    {
+      "id": "r140kz33",
+      "file": "screenshot-pitchbook-16.png",
+      "title": "Public comparables with benchmark charts",
+      "description": "Summary statistics table, price to earnings bars and a stock change line above a wide comps table.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "ca45c02c85370a5a"
+    },
+    {
+      "id": "a7hwzf4j",
+      "file": "screenshot-pitchbook-17.png",
+      "title": "Full company profile page, very long",
+      "description": "Zoomed-out profile with description, contacts, similar firms, comparison cards, signal charts and deal tables.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Progress Indicator",
+        "Badge"
+      ],
+      "hash": "62e36744a8f47629"
+    },
+    {
+      "id": "2xt31nt6",
+      "file": "screenshot-pitchbook-18.png",
+      "title": "Competitor list on a followed company",
+      "description": "Similar companies tab with Following button and a ranked table marking each firm as a competitor.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "f88874aa8b842234"
+    },
+    {
+      "id": "gzpmgxs5",
+      "file": "screenshot-pitchbook-19.png",
+      "title": "Extended signals report with many charts",
+      "description": "Very tall signals tab stacking gauges, trend charts, distributions and tables for a followed company.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "e17a0a86e07b7795"
+    },
+    {
+      "id": "9e4qaecb",
+      "file": "screenshot-pitchbook-20.png",
+      "title": "Public comps tab for a followed company",
+      "description": "Statistics table, benchmark bar chart, stock line chart and public company financials table.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "8bc313d8f08846ad"
+    },
+    {
+      "id": "xfmpdher",
+      "file": "screenshot-pitchbook-21.png",
+      "title": "Notes and files tab with one note",
+      "description": "Company record with a contents menu, a single dated note entry and an empty files area with Add File.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "ede76490d7e05efd"
+    },
+    {
+      "id": "x4sewnyx",
+      "file": "screenshot-pitchbook-22.png",
+      "title": "Empty notes and files tab",
+      "description": "Same tab with no content, showing prompts to add a note or a file.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "25f6fb9f81d12d4b"
+    },
+    {
+      "id": "wzm2aapa",
+      "file": "screenshot-pitchbook-23.png",
+      "title": "Company news feed with date filters",
+      "description": "Very long list of news articles with some thumbnails and a left column of date range filters.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "84a157d35a6dd9a9"
+    },
+    {
+      "id": "e6rqe8bn",
+      "file": "screenshot-pitchbook-24.png",
+      "title": "Plugin upgrade notice modal",
+      "description": "Dialog saying the subscription lacks the Salesforce plugin, with a preview and Contact Account Manager, over the Excel plugin page.",
+      "tags": [
+        "Error",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4e0a2f4c791598ff"
+    },
+    {
+      "id": "a5nfxnd8",
+      "file": "screenshot-pitchbook-25.png",
+      "title": "Mobile app promo page with feature list",
+      "description": "Plugin page with a download button, three phone screenshots and an icon list of mobile benefits.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner",
+        "Table"
+      ],
+      "hash": "15aff6700c35f9e4"
+    },
+    {
+      "id": "28vzjdt9",
+      "file": "screenshot-pitchbook-26.png",
+      "title": "Dynamics CRM plugin access notice modal",
+      "description": "Upsell dialog saying the Microsoft CRM plugin is not included, with a preview and contact button.",
+      "tags": [
+        "Error",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "271e1a160b6c5e05"
+    },
+    {
+      "id": "0c4wq32b",
+      "file": "screenshot-pitchbook-27.png",
+      "title": "Excel plugin about page with download",
+      "description": "Tabbed about and tutorials panel with spreadsheet screenshot, benefit list and a green Download Plugin button.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "2bbe5c7223507e87"
+    },
+    {
+      "id": "vb8x6zkx",
+      "file": "screenshot-pitchbook-28.png",
+      "title": "Dynamo plugin access notice modal",
+      "description": "Same upsell dialog for the Dynamo software integration over the dimmed Excel plugin page.",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e5134b4adc61c0b1"
+    },
+    {
+      "id": "rbw01a4k",
+      "file": "screenshot-pitchbook-29.png",
+      "title": "Browser extension marketing page",
+      "description": "Extension page with download button, browser screenshot and a column of benefits, sidebar expanded.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0dfdbfc675fb610f"
+    },
+    {
+      "id": "33c02ksg",
+      "file": "screenshot-pitchbook-30.png",
+      "title": "Data API overview with hero and benefits",
+      "description": "Tabbed API page with a code photo banner, three benefit columns and a contact account manager button.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c776d70df8ceb495"
+    },
+    {
+      "id": "17nd8gh6",
+      "file": "screenshot-pitchbook-31.png",
+      "title": "Notes table with expanded note text",
+      "description": "Firm-wide notes tab with search, filterable columns and one full note row showing a Less link.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "71a4e2934084427a"
+    },
+    {
+      "id": "b2v7srv0",
+      "file": "screenshot-pitchbook-32.png",
+      "title": "Notes table with truncated note",
+      "description": "Same notes list with the text cut off behind a More link and View in Profile.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "0be4e505fcd95536"
+    },
+    {
+      "id": "7ajg22gg",
+      "file": "screenshot-pitchbook-33.png",
+      "title": "Grouped search results, industries and research",
+      "description": "Keyword results split into profiles, keyword matches, industries and research lists with highlighted terms.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Pagination",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "74c593030ab44a20"
+    },
+    {
+      "id": "94v0wbss",
+      "file": "screenshot-pitchbook-34.png",
+      "title": "Grouped search results, paged side column",
+      "description": "Same multi-section results with a different page of industries and research reports on the right.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Pagination",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b1fabbca79b20384"
+    },
+    {
+      "id": "3sbjdzd5",
+      "file": "screenshot-pitchbook-35.png",
+      "title": "Dashboard with many widgets, zoomed out",
+      "description": "Tall home dashboard of news, statistics, pie chart, US map, trend line, gauge and report thumbnails.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "d9db4228bac59354"
+    },
+    {
+      "id": "vxb003d0",
+      "file": "screenshot-pitchbook-36.png",
+      "title": "Request a field modal with support contacts",
+      "description": "Dialog with prefilled message box, Send and Cancel beside support details, over the search form.",
+      "tags": [
+        "Feature Info",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c292168ec5685581"
+    },
+    {
+      "id": "sj115haa",
+      "file": "screenshot-pitchbook-37.png",
+      "title": "Advanced search saved list filters",
+      "description": "Criteria form with a left category menu and include or exclude saved list dropdowns.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Side Navigation"
+      ],
+      "hash": "6e9e28f0e413b925"
+    },
+    {
+      "id": "0rye3srx",
+      "file": "screenshot-pitchbook-38.png",
+      "title": "Advanced search public comps ranges",
+      "description": "Form with min and max inputs for financials and multiples, plus industry code selectors.",
+      "tags": [
+        "Search",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "0e834ca890e77006"
+    },
+    {
+      "id": "vpq220sx",
+      "file": "screenshot-pitchbook-39.png",
+      "title": "Advanced search other criteria panel",
+      "description": "Employee count, founding date, names, spinout, universe checkboxes and data source exclusions.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "6e19d361c89bc8d9"
+    },
+    {
+      "id": "zzcaa5rw",
+      "file": "screenshot-pitchbook-40.png",
+      "title": "Advanced search financial data and growth",
+      "description": "Revenue growth range with period radios beside revenue, income, value and earnings min-max fields.",
+      "tags": [
+        "Search",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "148ef8c45160f83a"
+    },
+    {
+      "id": "wpshrn4f",
+      "file": "screenshot-pitchbook-41.png",
+      "title": "Advanced search company status checkboxes",
+      "description": "Grouped checkbox lists for backing, ownership and business status.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "6da54c1b5c806cc6"
+    },
+    {
+      "id": "p6p9gr2y",
+      "file": "screenshot-pitchbook-42.png",
+      "title": "Advanced search service provider filters",
+      "description": "Provider name and type selectors with nested service type checkboxes and dropdowns.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "bc70628c83beeb8b"
+    },
+    {
+      "id": "j3411qah",
+      "file": "screenshot-pitchbook-43.png",
+      "title": "Advanced search investor filters, long form",
+      "description": "Tall two-column form for investor and strategic acquirer attributes, funds and financial ranges.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "c27813efb3934ddb"
+    },
+    {
+      "id": "p550ej7q",
+      "file": "screenshot-pitchbook-44.png",
+      "title": "Advanced search location picker",
+      "description": "Expandable region checkboxes beside country, city and post code inputs and location type radios.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "a8bf2617cee316c1"
+    },
+    {
+      "id": "xyegs60h",
+      "file": "screenshot-pitchbook-45.png",
+      "title": "Advanced search industry and vertical lists",
+      "description": "Keyword box with and/or logic above long checkbox lists of industries and verticals with counts.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Dropdown Menu"
+      ],
+      "hash": "f33f422de914ba8e"
+    },
+    {
+      "id": "y5nnjt8m",
+      "file": "screenshot-pitchbook-46.png",
+      "title": "Advanced search exit and liquidity filters",
+      "description": "Exit names, amounts, dates and status beside a nested tree of exit types.",
+      "tags": [
+        "Search",
+        "Accordion",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "833ee687e7d56650"
+    },
+    {
+      "id": "mr8n42q1",
+      "file": "screenshot-pitchbook-47.png",
+      "title": "Advanced search debt type checkboxes",
+      "description": "Two columns of debt instrument checkboxes with additional transaction options.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "2a7da7a5aeabce47"
+    },
+    {
+      "id": "csgcqx6s",
+      "file": "screenshot-pitchbook-48.png",
+      "title": "Advanced search growth signal ranges",
+      "description": "Min-max pairs for company growth and web or social metrics measured week over week.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Search Bar",
+        "Dropdown Menu"
+      ],
+      "hash": "5f3399e24bcaa016"
+    },
+    {
+      "id": "r3axftw0",
+      "file": "screenshot-pitchbook-49.png",
+      "title": "Advanced search deal type tree",
+      "description": "Nested checkbox trees for venture capital, private equity, M&A and IPO or liquidity deal types.",
+      "tags": [
+        "Filter & Sort",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "da065900de26cc13"
+    },
+    {
+      "id": "dxyr5c1a",
+      "file": "screenshot-pitchbook-50.png",
+      "title": "Advanced search deal criteria fields",
+      "description": "Deal size, date, valuation and total raised ranges beside status checkboxes and additional options.",
+      "tags": [
+        "Filter & Sort",
+        "Accordion",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "b56e110fea7cb304"
+    },
+    {
+      "id": "ta2xmsry",
+      "file": "screenshot-pitchbook-51.png",
+      "title": "Research report PDF cover in viewer",
+      "description": "Document page in a dark viewer about venture returns by series, with credits, contents and key takeaway bullets.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "4acb226cf8b8e658"
+    },
+    {
+      "id": "vdsdkmr7",
+      "file": "screenshot-pitchbook-52.png",
+      "title": "Search category dropdown on company profile",
+      "description": "Profile with funding timeline chart and contents menu, with the header category selector open.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "2ce4673ef4bc8f59"
+    },
+    {
+      "id": "yhb317v3",
+      "file": "screenshot-pitchbook-53.png",
+      "title": "Share profile user picker expanded",
+      "description": "Share dialog with link and a checkbox list of colleagues under a search field, over a dimmed profile.",
+      "tags": [
+        "Share",
+        "Dialog",
+        "Checkbox",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "25948da788bab039"
+    },
+    {
+      "id": "hqht8pq7",
+      "file": "screenshot-pitchbook-54.png",
+      "title": "Share profile modal with message field",
+      "description": "Dialog with copy link, user select, optional message, disabled Send and Cancel.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "4cf4630d8adad4e6"
+    },
+    {
+      "id": "z4485daw",
+      "file": "screenshot-pitchbook-55.png",
+      "title": "Profile feedback modal",
+      "description": "Dialog asking for comments or corrections in a large empty text box, with disabled Send.",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Table",
+        "Toast"
+      ],
+      "hash": "317676a9399d07f9"
+    },
+    {
+      "id": "m2zznky2",
+      "file": "screenshot-pitchbook-56.png",
+      "title": "Browser print preview of company profile",
+      "description": "System print dialog set to save as PDF, portrait, with page thumbnails of the exported report.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "2c4ad6b0140e6fa6"
+    },
+    {
+      "id": "w05naves",
+      "file": "screenshot-pitchbook-57.png",
+      "title": "Print profile section checklist modal",
+      "description": "Dialog with Select All and grouped section checkboxes for overview, deals and people, and a Print button.",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Table",
+        "Card"
+      ],
+      "hash": "d4057ca416af7908"
+    },
+    {
+      "id": "38qj5py3",
+      "file": "screenshot-pitchbook-58.png",
+      "title": "Download PDF section checklist modal",
+      "description": "Same grouped section checkboxes in a PDF download dialog with Download and Cancel.",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "78728c543518356f"
+    },
+    {
+      "id": "3fk6kd9v",
+      "file": "screenshot-pitchbook-59.png",
+      "title": "Download Word document section picker",
+      "description": "Section checklist dialog for a Word export with Download and Cancel.",
+      "tags": [
+        "Product Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "f2e2c564a5455a64"
+    },
+    {
+      "id": "wwdr3374",
+      "file": "screenshot-pitchbook-60.png",
+      "title": "Excel export column preview with quota",
+      "description": "Dialog with deals template selected, a three-column list of included fields, download limits and Preview.",
+      "tags": [
+        "Other Content",
+        "Table",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "0e15dd45e2bffea6"
+    },
+    {
+      "id": "s9x9kzf1",
+      "file": "screenshot-pitchbook-61.png",
+      "title": "Excel export modal awaiting template",
+      "description": "Small dialog with an unset template dropdown and disabled Download button.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Dropdown Menu",
+        "Dialog"
+      ],
+      "hash": "a0b1a532f1a6d988"
+    },
+    {
+      "id": "ysbqck6g",
+      "file": "screenshot-pitchbook-62.png",
+      "title": "Download format menu on profile",
+      "description": "Toolbar download icon with tooltip and a menu offering Excel, Word and PDF above the timeline.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "00c4d4cd359cc08b"
+    },
+    {
+      "id": "8bt8f105",
+      "file": "screenshot-pitchbook-63.png",
+      "title": "Save list modal with alert choice",
+      "description": "Dialog to create a new list with alert radios or add to an existing one.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog",
+        "Progress Indicator"
+      ],
+      "hash": "9071c58206c77149"
+    },
+    {
+      "id": "821t3c5q",
+      "file": "screenshot-pitchbook-64.png",
+      "title": "Global search typeahead with profiles and research",
+      "description": "Header search dropdown grouping matching company profiles with type labels and research reports.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "057e165ea3171dac"
+    },
+    {
+      "id": "jzx2wfws",
+      "file": "screenshot-pitchbook-65.png",
+      "title": "Recent searches dropdown in header",
+      "description": "Focused empty search field listing recently viewed companies with their status.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "92df424e24a9ced2"
+    },
+    {
+      "id": "rd1we1v8",
+      "file": "screenshot-pitchbook-66.png",
+      "title": "Search flyout menu for public companies",
+      "description": "Sidebar search flyout with entity categories and the public companies universe options.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "92d1ef340ffff36f"
+    },
+    {
+      "id": "08vhpvay",
+      "file": "screenshot-pitchbook-67.png",
+      "title": "Search flyout menu for people",
+      "description": "Category flyout with People highlighted and lists of partner and executive universes.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9931b539bef3af04"
+    },
+    {
+      "id": "ba0qytgw",
+      "file": "screenshot-pitchbook-68.png",
+      "title": "Search flyout menu for service providers",
+      "description": "Category flyout listing firm types such as banks, law firms and consultants.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "23d4fbb2677afd5f"
+    },
+    {
+      "id": "hs96wbh0",
+      "file": "screenshot-pitchbook-69.png",
+      "title": "Search flyout menu for limited partners",
+      "description": "Category flyout with pension funds, endowments, family offices and other partner types.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "b8bd75967b2198ef"
+    },
+    {
+      "id": "9h2czevn",
+      "file": "screenshot-pitchbook-70.png",
+      "title": "Search flyout menu for funds and returns",
+      "description": "Category flyout listing benchmark options by fund type.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "dc294a105bbcfc77"
+    },
+    {
+      "id": "kgdea96e",
+      "file": "screenshot-pitchbook-71.png",
+      "title": "Search flyout menu for investors and buyers",
+      "description": "Wide flyout with universe, fund universe and saved search columns.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "12de167cb08975f0"
+    },
+    {
+      "id": "yv7hdnnv",
+      "file": "screenshot-pitchbook-72.png",
+      "title": "Search flyout menu for companies and deals",
+      "description": "Flyout with company and exit universes beside saved searches.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "6b9695926b8ea0b9"
+    },
+    {
+      "id": "whj9xe1w",
+      "file": "screenshot-pitchbook-73.png",
+      "title": "Search flyout with categories only",
+      "description": "First level of the sidebar search menu listing entity types, with no submenu open.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Avatar"
+      ],
+      "hash": "174a0d74413cc910"
+    },
+    {
+      "id": "mbcrc2cg",
+      "file": "screenshot-pitchbook-74.png",
+      "title": "Plugins and apps sidebar flyout",
+      "description": "Menu of mobile, browser, spreadsheet, CRM and API options over an empty notes and files tab.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card"
+      ],
+      "hash": "0be81cbbe2fbdbe1"
+    },
+    {
+      "id": "k1x1tpab",
+      "file": "screenshot-pitchbook-75.png",
+      "title": "Research center mega menu",
+      "description": "Four-column flyout for private market, funds, public equity and sectors over an empty notes page.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "8c8c9c71486f2fa9"
+    },
+    {
+      "id": "y35jh29v",
+      "file": "screenshot-pitchbook-76.png",
+      "title": "Recent history flyout",
+      "description": "Sidebar popover listing recently viewed companies and searches with a View More link.",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "fd4b4f48fb0af399"
+    },
+    {
+      "id": "7fw4fyh2",
+      "file": "screenshot-pitchbook-77.png",
+      "title": "Private market research reports table",
+      "description": "Research center private tab with keyword filter, dated report titles, download or purchase links and pagination.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "dba863596bb4983a"
+    },
+    {
+      "id": "a7cdbpex",
+      "file": "screenshot-pitchbook-78.png",
+      "title": "Public equity research table, sidebar expanded",
+      "description": "Research list with ticker and primary columns, report type file icons and large pagination.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "3d5276680a97e238"
+    },
+    {
+      "id": "ynrdkn11",
+      "file": "screenshot-pitchbook-79.png",
+      "title": "History item hover preview of a company",
+      "description": "Sidebar history list with a floating card of description and key facts for one company over saved searches.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "3a3a970882a7b8ec"
+    },
+    {
+      "id": "2f44z2qe",
+      "file": "screenshot-pitchbook-80.png",
+      "title": "Deals table with service provider layout",
+      "description": "Similar companies deals view listing ownership, deal type, size, investors and sellers, with a scroll arrow.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "51601ebb8bfcdc45"
+    },
+    {
+      "id": "563dtd18",
+      "file": "screenshot-pitchbook-81.png",
+      "title": "Deals table with debt and lenders layout",
+      "description": "Same deals view switched to debt type, debt terms and lender columns, sorted by deal size.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "d82cf876c3c5bd35"
+    },
+    {
+      "id": "9a2jzrzb",
+      "file": "screenshot-pitchbook-82.png",
+      "title": "Table layout dropdown open on deals",
+      "description": "Layout selector expanded with general information, debt, service providers and VC rounds presets.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Dropdown Menu",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "2e1808206e91d3cb"
+    },
+    {
+      "id": "db5qwtmt",
+      "file": "screenshot-pitchbook-83.png",
+      "title": "Add and remove columns modal",
+      "description": "Large dialog with column search and grouped checkboxes, plus Save, Cancel and Restore Default.",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Table",
+        "Dropdown Menu"
+      ],
+      "hash": "908b1807adc6c4a5"
+    },
+    {
+      "id": "d3wq5nkc",
+      "file": "screenshot-pitchbook-84.png",
+      "title": "Deals table with general information layout",
+      "description": "Comparable companies' deals with type, size, post valuation, synopsis and status columns.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "593d6b40e8fe6ada"
+    },
+    {
+      "id": "8cp9sw7f",
+      "file": "screenshot-pitchbook-85.png",
+      "title": "Similar companies table, sticky header scrolled",
+      "description": "Scrolled list with the company pinned first, last financing columns and left and right scroll arrows.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "40b97bc9728eff66"
+    },
+    {
+      "id": "wr1xjq6v",
+      "file": "screenshot-pitchbook-86.png",
+      "title": "Large results table with highlighted row",
+      "description": "Full-height list showing 250 per page, sorted by financing size, one followed company row highlighted.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Pagination",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "2f5cba638da6fc08"
+    },
+    {
+      "id": "ax8akm6d",
+      "file": "screenshot-pitchbook-87.png",
+      "title": "Industry keyword builder with suggestion chips",
+      "description": "Popover over the search form with two selected terms, or/and logic and many add-suggestion chips.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Search Bar",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "28bee242a1927e4a"
+    },
+    {
+      "id": "hmv1xhd5",
+      "file": "screenshot-pitchbook-88.png",
+      "title": "Keyword builder with one term and suggestions",
+      "description": "Same popover holding one keyword, fewer suggestion chips and the industries list row highlighted.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Search Bar"
+      ],
+      "hash": "9be0750b414c226e"
+    },
+    {
+      "id": "kb8yq1kg",
+      "file": "screenshot-pitchbook-89.png",
+      "title": "Empty keyword builder popover",
+      "description": "Focused blank term box with search logic radios and collapsed suggestion and industry sections.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Radio Button",
+        "Checkbox",
+        "Date Picker"
+      ],
+      "hash": "125144db7db1e6b9"
+    },
+    {
+      "id": "g60arfc3",
+      "file": "screenshot-pitchbook-90.png",
+      "title": "Blank companies and deals search form",
+      "description": "Key fields page with ownership checkboxes, location, dates, investors and deal size inputs, no criteria yet.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Search Bar"
+      ],
+      "hash": "caab3f3b32b25ca9"
+    },
+    {
+      "id": "cs5mbnr5",
+      "file": "screenshot-pitchbook-91.png",
+      "title": "Dashboard with advanced search flyout open",
+      "description": "Personalized feed with a capital invested chart and stat cards, activity accordion and a sidebar submenu.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "bf22b31b661e97a8"
+    },
+    {
+      "id": "fty5p622",
+      "file": "screenshot-pitchbook-92.png",
+      "title": "Research table with two rows selected",
+      "description": "Scrolled equity research list showing star ratings and page counts, with selection actions enabled.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Pagination",
+        "Segmented Control"
+      ],
+      "hash": "ba2c22766d446abb"
+    },
+    {
+      "id": "mbc658mq",
+      "file": "screenshot-pitchbook-93.png",
+      "title": "Research table scrolled to ratings columns",
+      "description": "Same list scrolled right to analyst, sector, source, pages and star rating, nothing selected.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "68c2138b2309be3f"
+    },
+    {
+      "id": "3swy4rtv",
+      "file": "screenshot-pitchbook-94.png",
+      "title": "Research center default title columns",
+      "description": "Public equity list at its starting scroll with date, title, ticker and report type.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "46cd2c31c1686ef3"
+    },
+    {
+      "id": "s95xbdk1",
+      "file": "screenshot-pitchbook-95.png",
+      "title": "Research table with highlighted column cell",
+      "description": "Report type column and one cell highlighted in the scrolled table, with a left scroll arrow.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Pagination",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0f491efab6baf8c7"
+    }
+  ]
+}

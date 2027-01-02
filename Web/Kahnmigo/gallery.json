@@ -1,0 +1,321 @@
+{
+  "name": "Kahnmigo",
+  "category": "Learning & Education",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Educational",
+    "Chat Interface",
+    "Interactive Learning",
+    "Dashboard",
+    "Grid Gallery"
+  ],
+  "screenshots": [
+    {
+      "id": "sjx448rp",
+      "file": "1681755071997.png",
+      "title": "Tutor chat guiding a fraction problem",
+      "description": "Chat transcript with step-by-step feedback bubbles, short student replies, thumbs ratings and a message field with clear chat.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "b8d9a227b61f39c1"
+    },
+    {
+      "id": "ky72r8rk",
+      "file": "95b5a28b-3a66-4a2b-a851-4457418e5547.png",
+      "title": "Math exercise with lesson planning chat panel",
+      "description": "Course sidebar and decimal problem with a floating assistant panel at right drafting a lesson plan and learning objective.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Badge",
+        "Card"
+      ],
+      "hash": "2f62d6dc6fca226b"
+    },
+    {
+      "id": "5j0arfee",
+      "file": "Khanmigo.png",
+      "title": "Teacher AI activities welcome screen",
+      "description": "Purple assistant header, a left list of teacher activities and a welcome message with tips and feedback thumbs.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Link",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "bd4baa49d2f11c32"
+    },
+    {
+      "id": "vg994gk9",
+      "file": "Rectangle-517.png",
+      "title": "Promo graphic of writing help chat",
+      "description": "Marketing composition with a learner photo, large speech bubbles and a mascot around a screenshot of the tutor chat.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e3bcf09d8660719a"
+    },
+    {
+      "id": "p3vj5cn5",
+      "file": "Screenshot 2024-04-23 at 12.38.22 PM.png",
+      "title": "Algebra exercise with tutor launcher button",
+      "description": "Equation problem with an answer box, hint links and progress dots, with a round assistant button at lower right.",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "0a86f29b30087411"
+    },
+    {
+      "id": "ve7d4fbk",
+      "file": "Screenshot 2024-04-23 at 12.38.39 PM.png",
+      "title": "Tutor chat popup responding over exercise",
+      "description": "Floating chat window open on the equation page, showing a request for the answer and a reply still being typed.",
+      "tags": [
+        "Quiz",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b1d4149a5249680d"
+    },
+    {
+      "id": "kxda66nk",
+      "file": "Screenshot 2024-04-23 at 12.38.48 PM.png",
+      "title": "Tutor chat with suggested prompt chips",
+      "description": "Floating assistant window over an algebra exercise, offering hint, similar example and why-learn-this buttons above the message field.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "200ca4cf0c79fba8"
+    },
+    {
+      "id": "9k5pgazt",
+      "file": "Screenshot 2024-04-23 at 12.38.55 PM.png",
+      "title": "Tutor declines to give the answer",
+      "description": "Chat popup showing a request for the solution and a reply that instead asks the learner for the first step.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "6602dfb5b37c41bf"
+    },
+    {
+      "id": "49qp3mfk",
+      "file": "Screenshot 2024-04-23 at 12.39.07 PM.png",
+      "title": "Tutor correcting a distribution step",
+      "description": "Chat popup with a rewritten equation, a collapsible Related links row and feedback controls, beside the exercise.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Avatar",
+        "Icon",
+        "Search Bar"
+      ],
+      "hash": "793fbcd553107515"
+    },
+    {
+      "id": "p2jsp92b",
+      "file": "Screenshot 2024-04-23 at 12.39.52 PM.png",
+      "title": "Code lesson chat with typing indicator",
+      "description": "Assistant window over a code editor and canvas, showing a question about the animation and three loading dots.",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7ba2a54d76178911"
+    },
+    {
+      "id": "8d0p8c2s",
+      "file": "Screenshot 2024-04-23 at 12.40.01 PM.png",
+      "title": "Tutor explaining a bug in drawing code",
+      "description": "Streaming reply with inline code tags describing why only one shape moves, overlapping a numbered code editor.",
+      "tags": [
+        "Code Editor",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a4b04814654dcee9"
+    },
+    {
+      "id": "cnbzgntn",
+      "file": "Screenshot 2024-04-23 at 12.41.32 PM.png",
+      "title": "College admissions advice activity chat",
+      "description": "Full-page activity with left activity list and a numbered answer still streaming under a learner's question.",
+      "tags": [
+        "Chat Bot",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "b7cf5787f2aa6eb5"
+    },
+    {
+      "id": "ddw8ysve",
+      "file": "Screenshot 2024-04-23 at 12.44.02 PM.png",
+      "title": "Story writing activity with genre chips",
+      "description": "Opening assistant message with rules and five story genre reply buttons, with the activity list at left.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "d183239e0eb520fe"
+    },
+    {
+      "id": "0yd35y5b",
+      "file": "Screenshot 2024-04-23 at 12.44.19 PM.png",
+      "title": "Story genre chosen, reply streaming",
+      "description": "The genre buttons scroll up as a horror story choice is sent and the response is partly generated.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "5aa9c7570656dc58"
+    },
+    {
+      "id": "3w6ys9dd",
+      "file": "Screenshot 2024-04-23 at 12.44.39 PM.png",
+      "title": "Collaborative story turns in chat",
+      "description": "Learner's opening sentences in a dark bubble followed by the assistant continuing the story, activity menu on the left.",
+      "tags": [
+        "Chat Bot",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "d2bd8aaa8e78964b"
+    },
+    {
+      "id": "kxnyy0ps",
+      "file": "Screenshot 2024-04-23 at 12.45.21 PM.png",
+      "title": "Reading passage with tutor side panel",
+      "description": "Essay prompt and speech text with a photo and inline Question button, a docked assistant at right and a Next button.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "c6feb7ea80da5214"
+    },
+    {
+      "id": "2qze5znc",
+      "file": "Screenshot 2024-04-23 at 12.45.33 PM.png",
+      "title": "Vocabulary check on highlighted word",
+      "description": "Zoomed reading view with one word highlighted in yellow and the assistant quizzing its meaning while a reply is typed.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "52928208225b088c"
+    },
+    {
+      "id": "b39e6pj5",
+      "file": "Screenshot 2024-04-23 at 12.46.05 PM.png",
+      "title": "Essay draft with feedback option chips",
+      "description": "Essay editor with reference, outline and draft tabs and an assistant panel listing kinds of feedback to request.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Card",
+        "Banner"
+      ],
+      "hash": "9453a0a89287545e"
+    },
+    {
+      "id": "ce8wj2t5",
+      "file": "Screenshot 2024-04-23 at 12.46.14 PM.png",
+      "title": "Essay evidence highlighted by tutor",
+      "description": "Draft with a weak example highlighted in yellow while the assistant panel asks why it does not support the claim.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "3105a7efe7f90c52"
+    },
+    {
+      "id": "c09qxc1b",
+      "file": "maxresdefault.jpg",
+      "title": "History question breakdown chat popup",
+      "description": "Floating assistant analyzing each option of a multiple choice question behind it, with the teacher mode toggle off.",
+      "tags": [
+        "Quiz",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "e511fdd86a2e7035"
+    },
+    {
+      "id": "zxxz8j8c",
+      "file": "metaphor-help.png",
+      "title": "Humanities tutoring chat with activity menu",
+      "description": "Learner activity list beside a multi-turn chat about creating a metaphor, with thumbs ratings and a message field.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Rating Control",
+        "Icon"
+      ],
+      "hash": "fad4f47dd3388035"
+    }
+  ]
+}

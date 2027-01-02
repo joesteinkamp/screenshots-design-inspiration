@@ -1,0 +1,457 @@
+{
+  "name": "Apple Books",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Glassmorphism",
+    "Apple Native"
+  ],
+  "tags": [
+    "Sticky Header",
+    "Filters",
+    "Grid Layout",
+    "Onboarding Carousel",
+    "Progress Dots",
+    "Card Layout",
+    "Tab Bar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "rdzhk7yj",
+      "file": "20180721_025658000_iOS.png",
+      "title": "Welcome carousel first slide with app icon",
+      "description": "White intro page with app icon, welcome heading, page dots, Skip and the next slide peeking.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "63fcffb263564a1e"
+    },
+    {
+      "id": "113y9aj0",
+      "file": "20180721_025702000_iOS.png",
+      "title": "Intro carousel slide on discovering books",
+      "description": "Large blue book cover card titled Discover with a satellite dish graphic, dots and Skip.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "f9592c6c88e9dbdc"
+    },
+    {
+      "id": "qvydxfea",
+      "file": "20180721_025704000_iOS.png",
+      "title": "Intro carousel slide on escaping",
+      "description": "Red book cover card titled Escape with a hot air balloon graphic, third dot active.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "668df64345a73dae"
+    },
+    {
+      "id": "fcmttwtc",
+      "file": "20180721_025708000_iOS.png",
+      "title": "Intro carousel final slide with Continue",
+      "description": "Green book cover card titled Grow with a lotus graphic and a Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6dfba19b94ab4700"
+    },
+    {
+      "id": "v32wvtgg",
+      "file": "20180721_025713000_iOS.png",
+      "title": "Renamed collection notice modal",
+      "description": "Dark popup explaining a collection was renamed, with Got It, over the Reading Now tab.",
+      "tags": [
+        "Notifications",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "14a927dbbb859ca4"
+    },
+    {
+      "id": "s39qagcv",
+      "file": "20180721_025720000_iOS.png",
+      "title": "Reading Now empty state with store links",
+      "description": "Dark empty reading screen with buttons to the book store and audiobooks and curated cards below.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "a3c9d9f2fab76140"
+    },
+    {
+      "id": "87skek2w",
+      "file": "20180721_025728000_iOS.png",
+      "title": "Reading Now with current and recent books",
+      "description": "Dark home with the current book cover, a recent row with progress and New badges, and More to Explore.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "11c0336b35e5ac08"
+    },
+    {
+      "id": "mesdg2en",
+      "file": "20180721_025733000_iOS.png",
+      "title": "More to Explore curated collection cards",
+      "description": "Stacked dark cards for customer favorites, critics' picks, award winners and family reads.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "0f65b70e636a7b20"
+    },
+    {
+      "id": "7tsa5ggq",
+      "file": "20180721_025741000_iOS.png",
+      "title": "Movie and TV tie-in book shelf",
+      "description": "Section about reading before watching with a horizontal cover row and See All.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "4581104265a29d3d"
+    },
+    {
+      "id": "vmzmjt25",
+      "file": "20180721_025749000_iOS.png",
+      "title": "Library cover grid with collections",
+      "description": "Dark mode library tab with a Collections row, manual sort control and a two-column grid of covers.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1d7f2020d2584787"
+    },
+    {
+      "id": "jmyg8wt2",
+      "file": "20180825_134406000_iOS.png",
+      "title": "Get started screen with data notice",
+      "description": "Stacked colored books illustration, privacy paragraph and a black Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "15e42a77e14f8356"
+    },
+    {
+      "id": "jkxmxgzt",
+      "file": "20180905_035538000_iOS.png",
+      "title": "Finished reading confirmation prompt",
+      "description": "Green check, question about finishing the book, explanation of rating next and a Finished button.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "8132d3989287a326"
+    },
+    {
+      "id": "wmtyjr4d",
+      "file": "IMG_0182.png",
+      "title": "Tablet library grid with progress labels",
+      "description": "Dark three-column library showing finished, new and percentage labels under covers.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "3b246ff199e8de87"
+    },
+    {
+      "id": "1ewhbsfq",
+      "file": "IMG_0183.png",
+      "title": "Reading goals ring and yearly shelf",
+      "description": "Dark goals view with an arc showing minutes read today, weekday streak dots and numbered slots for books finished.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Card",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "87f1c5201dc2c0d1"
+    },
+    {
+      "id": "gmgpxb5b",
+      "file": "IMG_0184.png",
+      "title": "Tablet book store front page",
+      "description": "Store with a browse sections link, featured editorial banners and a For You cover shelf.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "d5fc55178e3c4b41"
+    },
+    {
+      "id": "0r56dcdg",
+      "file": "IMG_0185.png",
+      "title": "Bestseller list with ratings and prices",
+      "description": "Editorial list page with cover, title, star rating, blurb and price button per book.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "e98bd9a64ecae94a"
+    },
+    {
+      "id": "c8g4dk1s",
+      "file": "IMG_0186.png",
+      "title": "Audiobooks store with new and trending",
+      "description": "Dark tablet audiobook store with editorial banners, a two-row cover shelf, See All and bottom tabs.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "form_factor": "tablet",
+      "hash": "c46e59dd27050c86"
+    },
+    {
+      "id": "jrhfehf4",
+      "file": "IMG_0187.png",
+      "title": "Browse sections sidebar with genres",
+      "description": "Slide-over panel listing store sections and genres with icons over the dimmed audiobook page.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "598a6430693ab8f5"
+    },
+    {
+      "id": "zzwq6my2",
+      "file": "IMG_0188.png",
+      "title": "Audiobook top charts ranked list",
+      "description": "Numbered chart rows with square covers, authors, star ratings and price buttons, plus a By Genre link.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Rating Control",
+        "Button",
+        "Divider",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "63b65b429df5c514"
+    },
+    {
+      "id": "esm40ac6",
+      "file": "IMG_0189.png",
+      "title": "Book search with trending terms",
+      "description": "Dark search page with a search field and a large-type list of trending queries.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "a3cd8493efbb6d32"
+    },
+    {
+      "id": "k92tqkdk",
+      "file": "IMG_0190.png",
+      "title": "Search results split by books and audiobooks",
+      "description": "Query results with two horizontal cover rows, each with titles, prices and See All.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Hero Image"
+      ],
+      "form_factor": "tablet",
+      "hash": "9dfeb91d5fe2b7df"
+    },
+    {
+      "id": "9710c3ba",
+      "file": "IMG_0191.jpg",
+      "title": "Tablet reader with toolbar hidden",
+      "description": "Dark mode book page with headings, numbered list and margin page numbers filling the screen.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "1d2907b0c99d1de7"
+    },
+    {
+      "id": "am87y11z",
+      "file": "IMG_0192.png",
+      "title": "Reader with toolbar and scroll indicator",
+      "description": "Dark reader showing the title bar with contents, text size, search and bookmark icons and pages left in the footer.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control"
+      ],
+      "form_factor": "tablet",
+      "hash": "05973a33a11673aa"
+    },
+    {
+      "id": "d1we9y3r",
+      "file": "IMG_0193.png",
+      "title": "Table of contents with page numbers",
+      "description": "Dark contents view with Contents, Bookmarks and Notes segments, nested chapter rows and a Resume link.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "137a5c8bd7fb805a"
+    },
+    {
+      "id": "zvag8nyr",
+      "file": "IMG_0194.png",
+      "title": "Bookmarks tab empty state",
+      "description": "Bookmarks segment with a short instruction on tapping the bookmark button while reading.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Text Field",
+        "Button",
+        "Loading Indicator"
+      ],
+      "form_factor": "tablet",
+      "hash": "68585615e3d0aba4"
+    },
+    {
+      "id": "vm6hfc5r",
+      "file": "IMG_0195.png",
+      "title": "Highlights and notes list with dates",
+      "description": "Notes segment listing highlighted passages with page numbers and dates.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "f3fed80d0cf4329f"
+    },
+    {
+      "id": "k0z9h9ba",
+      "file": "IMG_0196.png",
+      "title": "Reader page with highlighted sentence",
+      "description": "Dark reading view with toolbar, a highlighted passage at the top and a scroll position rail.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "0307b0f920d4b17b"
+    },
+    {
+      "id": "4dwd5be5",
+      "file": "IMG_0197.png",
+      "title": "Reader display settings popover",
+      "description": "Popover with brightness slider, text size, font, four theme circles and toggles for auto-night and scrolling.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Slider",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "7a1bc1d9b270080a"
+    },
+    {
+      "id": "rk8gk61m",
+      "file": "IMG_0198.png",
+      "title": "Search within book with keyboard",
+      "description": "Dark reader with a search field popover asking for a word or page number and the keyboard open.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "6dec1ab4d1a24ae0"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Google",
+  "category": "Research & Search",
+  "styles": [
+    "Dark Mode",
+    "Material Design",
+    "Minimalist",
+    "Clean",
+    "Blue Accents"
+  ],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "h9nx67zj",
+      "file": "20181116_130419000_iOS.png",
+      "title": "Notification feedback rating dialog",
+      "description": "Search app home dimmed behind a dialog with a red header asking how helpful a notification was, with four ratings and Cancel.",
+      "tags": [
+        "Feedback",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bc95bec8c7256b78"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "ComEd",
+  "category": "Utilities & System",
+  "styles": [
+    "Red & Pink Accents"
+  ],
+  "tags": [
+    "Login/Signup",
+    "Utility",
+    "Card Layout",
+    "Guest Access",
+    "Form Fields",
+    "Brand-centric",
+    "Secure Login"
+  ],
+  "screenshots": [
+    {
+      "id": "5yx4nfh3",
+      "file": "20190209_200539000_iOS.png",
+      "title": "Utility app sign in or register",
+      "description": "Red welcome screen with the utility logo, Sign In and Register buttons, Continue as Guest and version number.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "17bbc9f8268e181f"
+    },
+    {
+      "id": "14ve7f2m",
+      "file": "20190209_200541000_iOS.png",
+      "title": "Login card with keep signed in",
+      "description": "White card with username and password fields, show password icon, toggle, Sign In and forgot links.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "14c1bc1f89635c39"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "name": "Hoops AI",
+  "category": "Investing & Markets",
+  "styles": [
+    "Dark Mode",
+    "Information-dense"
+  ],
+  "tags": [
+    "Dashboard",
+    "Analytics",
+    "Fintech",
+    "Chart-centric"
+  ],
+  "screenshots": [
+    {
+      "id": "11bnbmx6",
+      "file": "Screenshot 2024-03-27 at 3.57.21 PM.png",
+      "title": "Stock overview with live analysis and chart",
+      "description": "Dark ticker page for Tesla with price header, Overview tab, written analysis in a left column and a green area price chart with time range buttons on the right.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "a4be7f6b66f75b3c"
+    },
+    {
+      "id": "jhpf0qm7",
+      "file": "Screenshot 2024-03-27 at 3.57.36 PM.png",
+      "title": "Stock overview article, fundamentals sections",
+      "description": "Scrolled overview tab showing a long text column with dividends, grades, cash flow, income statement, ratios and balance sheet headings beside mostly empty space.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "5a0fdc5765f923a1"
+    },
+    {
+      "id": "knsaab0f",
+      "file": "Screenshot 2024-03-27 at 3.57.41 PM.png",
+      "title": "Key stats, company profile and asset peers",
+      "description": "Scrolled stock page with a key stats panel, an About block with sector and website plus Show More, and a two-column grid of peer stock cards.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "580720c87a91e4d4"
+    },
+    {
+      "id": "ew4z5y61",
+      "file": "Screenshot 2024-03-27 at 3.57.58 PM.png",
+      "title": "Stock technical analysis with candlestick chart",
+      "description": "Technicals tab with written technical, trend and volatility analysis beside a candlestick price chart with time range buttons, on a dark theme.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "45779fb3911c30c7"
+    },
+    {
+      "id": "mk45fpnw",
+      "file": "Screenshot 2024-03-27 at 3.58.04 PM.png",
+      "title": "Volatility, momentum and volume analysis text",
+      "description": "Scrolled technicals tab with prose sections on volatility, momentum and volume, followed by the start of moving averages and oscillators tables.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "bfe7ada259f3f250"
+    },
+    {
+      "id": "rt3k8h49",
+      "file": "Screenshot 2024-03-27 at 3.58.15 PM.png",
+      "title": "Moving averages and oscillators indicator tables",
+      "description": "Two side-by-side name and value tables of moving averages and oscillators, with a pivot points table beginning below, in dark mode.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "f2329e045ed1b642"
+    },
+    {
+      "id": "egsn6w9a",
+      "file": "Screenshot 2024-03-27 at 3.58.39 PM.png",
+      "title": "Trading idea with strategy summary card",
+      "description": "Ideas tab with a short-selling strategy card carrying risk, horizon and position pills and a sign-up link, next to a price chart and the idea article.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "cea1084b0a398d6f"
+    },
+    {
+      "id": "qg16q6gr",
+      "file": "Screenshot 2024-03-27 at 3.58.46 PM.png",
+      "title": "Trading idea article, analyst ratings and conclusion",
+      "description": "Scrolled trading idea as a single narrow text column with introduction, analyst ratings, investor profile and conclusion headings on a dark page.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "dce011dcfa543094"
+    },
+    {
+      "id": "me7edegf",
+      "file": "Screenshot 2024-03-27 at 3.59.02 PM.png",
+      "title": "Financials overview tab with key stats",
+      "description": "Stock financials section with pill sub-tabs set to Overview and one key stats panel showing ranges, volume, market cap, EPS and beta.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "0ea819b9692c5b95"
+    },
+    {
+      "id": "tdzhtqf8",
+      "file": "Screenshot 2024-03-27 at 3.59.08 PM.png",
+      "title": "Quarterly income statement table",
+      "description": "Financials tab with the Income Statement pill selected and a dark table of revenue, cost and profit across eight quarters, with a floating sparkle button.",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Table",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "7cab11665d8fd7e0"
+    },
+    {
+      "id": "d08bc11c",
+      "file": "Screenshot 2024-03-27 at 3.59.11 PM.png",
+      "title": "Quarterly balance sheet table",
+      "description": "Financials tab with the Balance Sheet pill selected, listing cash, investments, receivables and inventory by quarter, with a floating sparkle button.",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Table",
+        "Icon"
+      ],
+      "hash": "c14681b14ac69e49"
+    },
+    {
+      "id": "5n2cma9n",
+      "file": "Screenshot 2024-03-27 at 3.59.15 PM.png",
+      "title": "Quarterly cash flow statement table",
+      "description": "Financials tab with the Cash Flow pill selected, showing net income, depreciation, tax and compensation rows by quarter in a dark table.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Table",
+        "Tab",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "906ca4cca1ed593d"
+    },
+    {
+      "id": "xcskeest",
+      "file": "Screenshot 2024-03-27 at 3.59.18 PM.png",
+      "title": "Nearly empty dividends table with peers",
+      "description": "Dividends pill selected with a table holding a single zero value and blank dates, followed by a grid of asset peer cards.",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "5ab56ac287ac44b6"
+    },
+    {
+      "id": "73vndkrg",
+      "file": "Screenshot 2024-03-27 at 3.59.23 PM.png",
+      "title": "Earnings table with EPS surprise colors",
+      "description": "Earnings pill selected, showing reported versus estimated EPS by quarter with red and green surprise percentages and a revenue table below.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "0e82a9e90f0fda89"
+    },
+    {
+      "id": "5p4tfx3b",
+      "file": "Screenshot 2024-03-27 at 3.59.27 PM.png",
+      "title": "Analyst price target forecasts table",
+      "description": "Forecasts pill selected with a table of publish date, price target, analyst firm and color-coded upside or downside, plus a floating sparkle button.",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "d939696843183019"
+    },
+    {
+      "id": "ad3apj62",
+      "file": "Screenshot 2024-03-27 at 3.59.50 PM.png",
+      "title": "AI insight popover over price targets",
+      "description": "Forecasts table with an open 'What's in it for me?' panel at the right that explains the spread of analyst targets in plain text.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "94f173814310f560"
+    },
+    {
+      "id": "a7xhn7yr",
+      "file": "Screenshot 2024-03-27 at 4.00.22 PM.png",
+      "title": "Stock comparison tool with ticker chips",
+      "description": "Centered heading and search button above removable ticker chips, a row of metric tabs and a comparison table of price, P/E, EPS and sector.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Button",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "fd916aac07fd5f42"
+    },
+    {
+      "id": "4a82a9w1",
+      "file": "Screenshot 2024-03-27 at 4.00.46 PM.png",
+      "title": "AI insight popover on stock comparison",
+      "description": "Stock comparison table with a 'What's in it for me?' panel open at the right, explaining which compared company stands out on valuation.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "e3283e03076111fa"
+    },
+    {
+      "id": "dtfqhczy",
+      "file": "Screenshot 2024-03-27 at 4.01.10 PM.png",
+      "title": "Recent earnings announcements article and list",
+      "description": "Large centered headline above a market summary article on the left and a stacked list of dated company earnings with actual and forecast values.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "b648bfb4424fe484"
+    },
+    {
+      "id": "pxwvp9pc",
+      "file": "Screenshot 2024-03-27 at 4.01.22 PM.png",
+      "title": "Earnings article with per-stock analysis bullets",
+      "description": "Scrolled earnings page with market overview text and indented price and volume bullets for two companies, beside the end of the earnings list.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "4373a2aea54dbe46"
+    }
+  ]
+}

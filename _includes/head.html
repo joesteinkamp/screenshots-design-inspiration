@@ -33,7 +33,7 @@
 
         <div class="col">
           <ul class="menu">
-            <li><a class="search" href="{{ "search" | relative_url}}"><img src="{{ "assets/img/icon-search.svg" | relative_url}}" /></a></li>
+            <li><a class="search" href="{{ "search" | relative_url}}"><img src="{{ "assets/img/icon-search.svg" | relative_url}}" alt="Search" /></a></li>
             {% for platform in site.platforms %}
             <li><a href="{{ platform | append: '/' | relative_url}}">{{ platform }}</a></li>
             {% endfor %}

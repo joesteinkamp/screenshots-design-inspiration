@@ -1,0 +1,298 @@
+{
+  "name": "Penpot",
+  "category": "Design & Creative",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Workspace",
+    "Tool-heavy",
+    "Complex UI"
+  ],
+  "screenshots": [
+    {
+      "id": "r8p7fb46",
+      "file": "Screenshot 2025-05-15 at 10.08.25 AM.png",
+      "title": "Onboarding step choosing a starting goal",
+      "description": "Dark modal, step four of five, with illustrated tiles for prototyping, design systems, wireframing and other, Next disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Grid List",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "de7d5d5ca3ff8992"
+    },
+    {
+      "id": "xrn515zs",
+      "file": "Screenshot 2025-05-15 at 10.08.35 AM.png",
+      "title": "Referral source survey, nothing selected",
+      "description": "Final onboarding step with radio options for how you heard about the tool and a disabled Start button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Radio Button",
+        "Button",
+        "Text Field",
+        "Card",
+        "Banner"
+      ],
+      "hash": "821d0650985b287c"
+    },
+    {
+      "id": "qw83azv6",
+      "file": "Screenshot 2025-05-15 at 10.08.47 AM.png",
+      "title": "Referral source survey with option chosen",
+      "description": "Same final step with search engine selected and the Start button enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "75d5729279c356d9"
+    },
+    {
+      "id": "mscnbmg0",
+      "file": "Screenshot 2025-05-15 at 10.08.56 AM.png",
+      "title": "Newsletter opt-in modal",
+      "description": "Dark dialog with envelope illustration, two unchecked email preference boxes, privacy policy link and Continue.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "54948bdfddae109b"
+    },
+    {
+      "id": "gqjg929j",
+      "file": "Screenshot 2025-05-15 at 10.09.01 AM.png",
+      "title": "Create a team or continue without one",
+      "description": "Two-column welcome modal listing team benefits beside a team name field and a continue without team option.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Card",
+        "Icon"
+      ],
+      "hash": "aa2c12e8909a332e"
+    },
+    {
+      "id": "kqh1tcxr",
+      "file": "Screenshot 2025-05-15 at 10.09.15 AM.png",
+      "title": "Invite members with role during team setup",
+      "description": "Second welcome step with a role dropdown, comma-separated email field, Back and Create Team.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "992c5d3630576dc1"
+    },
+    {
+      "id": "ts0k336p",
+      "file": "Screenshot 2025-05-15 at 10.09.23 AM.png",
+      "title": "New team dashboard with team up banner",
+      "description": "Dark projects page with an invite banner, create and import tiles and a bottom carousel of libraries and templates.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "98b672d9b6cb03fd"
+    },
+    {
+      "id": "hh1bfyzk",
+      "file": "Screenshot 2025-05-15 at 10.10.15 AM.png",
+      "title": "Import template file confirmation dialog",
+      "description": "Small modal naming the template being imported with a Continue button over the dimmed dashboard.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "e5b92e25a2e8c5a8"
+    },
+    {
+      "id": "tcvztkr2",
+      "file": "Screenshot 2025-05-15 at 10.10.20 AM.png",
+      "title": "Drafts with one imported template file",
+      "description": "Projects dashboard now showing a thumbnail card in Drafts below the team banner, template carousel at bottom.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Tile",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "0708450ec525bdf9"
+    },
+    {
+      "id": "pn56tdd6",
+      "file": "Screenshot 2025-05-15 at 10.10.30 AM.png",
+      "title": "Design canvas with template usage guide",
+      "description": "Editor with layers and pages sidebar, top toolbar, design panel and a light canvas documenting prototype examples.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "0b4692dbeab0ed55"
+    },
+    {
+      "id": "c0zsdzpg",
+      "file": "Screenshot 2025-05-15 at 9.12.41 AM.png",
+      "title": "Name entry signup beside isometric art",
+      "description": "Dark split account step with full name field, terms checkbox, disabled create button and colorful illustration.",
+      "tags": [
+        "Signup",
+        "Avatar",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "9cb8f566cd7909cf"
+    },
+    {
+      "id": "4kfzmt48",
+      "file": "Screenshot 2025-05-15 at 9.39.12 AM.png",
+      "title": "Get to know you survey, blank",
+      "description": "First of five onboarding questions with education, work or personal radios and an unset reason dropdown.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "54869a4ddff258f6"
+    },
+    {
+      "id": "80nvy9m2",
+      "file": "Screenshot 2025-05-15 at 9.39.24 AM.png",
+      "title": "Get to know you survey, filled",
+      "description": "Same first step with personal selected, a reason chosen in the dropdown and Next enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Card",
+        "Banner"
+      ],
+      "hash": "99f32693d6314943"
+    },
+    {
+      "id": "4axmr16d",
+      "file": "Screenshot 2025-05-15 at 9.39.27 AM.png",
+      "title": "Most used design tool picker",
+      "description": "Step two with a grid of rival tool logos and an other option, none selected.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "1bd6852e5150c368"
+    },
+    {
+      "id": "ek6gpbdf",
+      "file": "Screenshot 2025-05-15 at 9.39.30 AM.png",
+      "title": "Design tool picker with one selected",
+      "description": "Tool logo grid with one tile outlined and the Next button enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "2aade657829228fe"
+    },
+    {
+      "id": "nhbb1pge",
+      "file": "Screenshot 2025-05-15 at 9.39.33 AM.png",
+      "title": "Job details dropdowns, unanswered",
+      "description": "Step three asking work type, role and company size with three empty selects.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Toast"
+      ],
+      "hash": "7f89b6d48716bf47"
+    },
+    {
+      "id": "rncd9pxc",
+      "file": "Screenshot 2025-05-15 at 9.39.44 AM.png",
+      "title": "Job details dropdowns, completed",
+      "description": "Step three with design work, leader role and company size selected and Next enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Progress Indicator"
+      ],
+      "hash": "566e25c14d68d99d"
+    },
+    {
+      "id": "sfpcjeav",
+      "file": "Screenshot 2025-05-15 at 9.39.47 AM.png",
+      "title": "Starting goal tiles step, earlier capture",
+      "description": "Step four of five with six illustrated starting options and Next greyed out, in a slightly different window framing.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Grid List",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "de7d5d5ca3ff8992"
+    }
+  ]
+}

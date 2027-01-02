@@ -1,0 +1,555 @@
+{
+  "name": "Third Bridge",
+  "category": "Expert Networks",
+  "styles": [
+    "Minimalist",
+    "Professional"
+  ],
+  "tags": [
+    "Research",
+    "Content",
+    "Dashboard",
+    "Feed"
+  ],
+  "screenshots": [
+    {
+      "id": "18t13eqr",
+      "file": "1.jpg",
+      "title": "Recent interview transcripts card grid",
+      "description": "Transcripts page with company and keyword search, filter pills and a three-column grid of interview cards.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "2355bb1a50743c8f"
+    },
+    {
+      "id": "z9gskt0h",
+      "file": "10.jpg",
+      "title": "Keyword search results listing transcripts",
+      "description": "Result rows with mention counts, dates, type tags, tickers and links to agenda and key insights.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "e7feb20c5c11f907"
+    },
+    {
+      "id": "nj9tk0tf",
+      "file": "11.jpg",
+      "title": "Interview transcript with key insights sidebar",
+      "description": "Reading view with ticker chips, Listen button and question text beside bulleted insights; a maps tooltip is hovered.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "73bc5296fe935b37"
+    },
+    {
+      "id": "5pr0f0vc",
+      "file": "12.jpg",
+      "title": "Value chain map promo popover",
+      "description": "Transcript view with a popover previewing a company map diagram and offering a Learn More button.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "d6ed2109213a1b93"
+    },
+    {
+      "id": "dsbdg2ap",
+      "file": "13.jpg",
+      "title": "Company value chain map diagram",
+      "description": "Suppliers, company segments, customers and competitors as colour-coded boxes, with a related companies list at left.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Table"
+      ],
+      "hash": "94bb0d2dd0b66f93"
+    },
+    {
+      "id": "1dgqbryf",
+      "file": "14.jpg",
+      "title": "Value chain map with traced connection lines",
+      "description": "Same map with curved links drawn from a hovered content partner box to related parts of the diagram.",
+      "tags": [
+        "Home",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "082d9f014606425a"
+    },
+    {
+      "id": "gk5yazr4",
+      "file": "16.jpg",
+      "title": "Expert consultation request over value chain map",
+      "description": "Map diagram with a Go Deeper panel and a Request Consultation form for preferred contact and angles to discuss.",
+      "tags": [
+        "Home",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Dropdown Menu"
+      ],
+      "hash": "cef6350d5a016d9b"
+    },
+    {
+      "id": "jjmzahkj",
+      "file": "19.jpg",
+      "title": "Watchlist table with alert toggles in video",
+      "description": "Company watchlist with alert switches and a highlighted file upload note, framed on a dark animated backdrop.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Pagination",
+        "Button"
+      ],
+      "hash": "45522c57ef648ddf"
+    },
+    {
+      "id": "647k5d2d",
+      "file": "20.jpg",
+      "title": "Company primers card grid",
+      "description": "Primers listing with filter pills and three columns of company cards naming each interviewee's former role.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "00fd296f66dff47c"
+    },
+    {
+      "id": "evh9fc9j",
+      "file": "21.jpg",
+      "title": "Primer detail with question outline",
+      "description": "Specialist bio, Consult with Expert button, tearsheet link and first question, with a numbered question list at right.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "294548ba5a847d40"
+    },
+    {
+      "id": "zpknaenk",
+      "file": "22.jpg",
+      "title": "Search results overlaid on man with tablet",
+      "description": "Video frame with a transcript results screen placed beside a man reading outdoors.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "1f10e80f04c6ffce"
+    },
+    {
+      "id": "zbk4cy24",
+      "file": "23.jpg",
+      "title": "Company tearsheet header and overview quotes",
+      "description": "One-page report with company summary, highlighted fact box and two columns of quoted commentary.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "acf280b500457b9a"
+    },
+    {
+      "id": "103acqvf",
+      "file": "24.jpg",
+      "title": "Tearsheet product segments with circled overview",
+      "description": "Report scrolled to quotes, geography and revenue tables, with the Company Overview heading ringed in red.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "c84c76bb0b1f72b5"
+    },
+    {
+      "id": "m8qhvx0c",
+      "file": "25.jpg",
+      "title": "Tearsheet market growth and competitive landscape",
+      "description": "Report section with growth drivers, cyclicality and risk quotes above a competitor comparison table.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "d7f8f59a33818022"
+    },
+    {
+      "id": "h14dhpz1",
+      "file": "26.jpg",
+      "title": "Tearsheet competitor rows and growth potential",
+      "description": "Competitor table with shares and margins, then purchasing criteria and quoted growth and acquisition commentary.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7bfaa339ec5ad113"
+    },
+    {
+      "id": "3znskm0h",
+      "file": "27.jpg",
+      "title": "Tearsheet deep dive links section",
+      "description": "Report footer listing senior management and available experts beside linked related interviews and competitors.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Link",
+        "Divider",
+        "Table"
+      ],
+      "hash": "13ae837eb00057b5"
+    },
+    {
+      "id": "5xzv3f6q",
+      "file": "3.jpg",
+      "title": "Spotlighted keyword search on transcripts page",
+      "description": "Transcript grid dimmed while the company and keyword search bar is highlighted with a partly typed query.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "2f04f65cd7d5f395"
+    },
+    {
+      "id": "rppzbn6c",
+      "file": "4.jpg",
+      "title": "Search results with Show Filters highlighted",
+      "description": "Result count, type tabs and interview rows with mention totals; a red ring marks the Show Filters control.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Table"
+      ],
+      "hash": "f69214fe03518c25"
+    },
+    {
+      "id": "23h5d6yq",
+      "file": "5.jpg",
+      "title": "Filter drawer with geography checkboxes",
+      "description": "Right side panel over dimmed results with a search box, AND or OR switch and region list with counts.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "33eb49ae6a4ab736"
+    },
+    {
+      "id": "4v9110f1",
+      "file": "6.jpg",
+      "title": "Geography filter applied with removable chip",
+      "description": "Drawer with North America checked and shown as a chip, Clear All link, and results count reduced behind.",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "5eaf4f46c4ce3a0a"
+    },
+    {
+      "id": "tq274gv6",
+      "file": "7.jpg",
+      "title": "Asset class filter with loading results",
+      "description": "Drawer with AND or OR toggle and three asset class checkboxes over skeleton placeholders in the dimmed page.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Switch"
+      ],
+      "hash": "82df1b7a1e54cd05"
+    },
+    {
+      "id": "f16w0mdw",
+      "file": "9.jpg",
+      "title": "Filtered search results with filter badge",
+      "description": "Narrowed transcript result rows with a count badge on Show Filters and the pointer on the account icon.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "e92faef34f2cdced"
+    },
+    {
+      "id": "ypmqjh5g",
+      "file": "Community-homepage-tablet-1024x798.png",
+      "title": "Tablet showing community content card grid",
+      "description": "Community tab with a four-column set of contributor cards inside a tablet frame.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "fb40643f22128661"
+    },
+    {
+      "id": "std2yyzp",
+      "file": "Mask-Group-header-1200x685-1-1024x584.png",
+      "title": "Transcripts app across desktop, tablet and phone",
+      "description": "Marketing composite of the card grid, a tablet reading view with insights and a phone login screen.",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "39aa3924c10e911c"
+    },
+    {
+      "id": "00k47fx6",
+      "file": "ezgif-frame-008.jpg",
+      "title": "Mobile key insights sheet beside train passenger",
+      "description": "Video frame with a caption over a phone bottom sheet of bulleted interview insights.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "b79f940da0c06931"
+    },
+    {
+      "id": "6w02cehe",
+      "file": "ezgif-frame-013.jpg",
+      "title": "My Watchlist card grid in video",
+      "description": "Two columns of interview cards for followed companies, framed on a dark animated background.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e7aed3b2f325943f"
+    },
+    {
+      "id": "ymxsx8h2",
+      "file": "ezgif-frame-014 (1).jpg",
+      "title": "Keyword suggestion dropdown in promo video",
+      "description": "Video transition showing results with an autocomplete list open beside a man using a tablet.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "061f1b258f29122d"
+    },
+    {
+      "id": "cbj33my0",
+      "file": "ezgif-frame-014.jpg",
+      "title": "Mobile search results beside train passenger",
+      "description": "Phone list with result count, sort, filters, tabs and transcript cards next to a woman with earphones.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table",
+        "Icon"
+      ],
+      "hash": "f9a2603f9f0aabb8"
+    },
+    {
+      "id": "44kpxgex",
+      "file": "ezgif-frame-017.jpg",
+      "title": "Manage company watchlist with alerts",
+      "description": "Add by ticker field, company table with alert switches and pagination, plus an upload template panel.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Checkbox",
+        "Table",
+        "Pagination",
+        "Button"
+      ],
+      "hash": "843e048fd3678322"
+    },
+    {
+      "id": "616ebhv7",
+      "file": "ezgif-frame-024.jpg",
+      "title": "Filtered search results with video caption",
+      "description": "Tabs, selected filters bar and industry update rows with tickers, with a large caption label over the list.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3ad0f491a6489414"
+    },
+    {
+      "id": "ncdsnw37",
+      "file": "ezgif-frame-060.jpg",
+      "title": "Autocomplete search suggestions in outdoor video",
+      "description": "Results screen with keyword suggestions open, overlaid on footage of a man looking at a tablet.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Divider",
+        "Badge"
+      ],
+      "hash": "ab2b6c8588600d73"
+    },
+    {
+      "id": "5rcg7esn",
+      "file": "maps-3-1024x621.png",
+      "title": "Laptop with placeholder value chain map",
+      "description": "Device mockup of suppliers, target company, competitors and customers boxes with redacted text and link curves.",
+      "tags": [
+        "Kanban Board",
+        "Card",
+        "Divider",
+        "Tile",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "76dff20c30cc6f88"
+    },
+    {
+      "id": "f5zqn1vm",
+      "file": "primers-tearsheets-mockup-1-1024x592.png",
+      "title": "Primers on laptop with tearsheet tablet",
+      "description": "Composite of the primer card grid on a laptop and a one-page company report on a tablet in front.",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "6e669174f23a6966"
+    },
+    {
+      "id": "8nsvp4ev",
+      "file": "psts-1024x720.png",
+      "title": "Simplified primer and tearsheet layout illustration",
+      "description": "Two overlapping pages with grey and blue placeholder bars showing a question outline, fact box and quotes.",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Tab",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "6b47f9918cd8e50a"
+    }
+  ]
+}

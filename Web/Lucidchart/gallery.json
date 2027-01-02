@@ -1,0 +1,546 @@
+{
+  "name": "Lucidchart",
+  "category": "Design & Creative",
+  "styles": [],
+  "tags": [
+    "Diagramming",
+    "Productivity",
+    "Canvas",
+    "Functional",
+    "Tool-heavy",
+    "Collaboration"
+  ],
+  "screenshots": [
+    {
+      "id": "vkwmbtsv",
+      "file": "Screen Shot 2021-03-11 at 12.10.16 PM.png",
+      "title": "Login page with social buttons and testimonial",
+      "description": "Email login form with remember me, third-party sign-in buttons and sign-up links, beside a customer quote card.",
+      "tags": [
+        "Login",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "dee465bf0948956f"
+    },
+    {
+      "id": "9n2psfyy",
+      "file": "Screen Shot 2021-03-11 at 12.10.36 PM.png",
+      "title": "Referral offer modal over dashboard",
+      "description": "Dialog with an illustration of people offering a free month for sharing, over a dimmed home dashboard with an education side panel.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Dialog",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "5ebc502e13ce6c68"
+    },
+    {
+      "id": "1zmzypbe",
+      "file": "Screen Shot 2021-03-11 at 12.12.29 PM.png",
+      "title": "Home with whiteboard product banner",
+      "description": "Dashboard with left nav, a large announcement banner for a new whiteboard tool, recent document tabs and an education center panel.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "c9c3e7605c15c836"
+    },
+    {
+      "id": "85rh1gaj",
+      "file": "Screen Shot 2021-03-11 at 12.12.35 PM.png",
+      "title": "My documents with single file card",
+      "description": "Documents view with expanded folder navigation, one thumbnail card, sort and view controls and a help panel at right.",
+      "tags": [
+        "Home",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "e02d8997fb3d4667"
+    },
+    {
+      "id": "h63hc59r",
+      "file": "Screen Shot 2021-03-11 at 12.12.46 PM.png",
+      "title": "Template gallery recommended categories",
+      "description": "Templates page with a category tree, three coloured category banners, a row of example diagrams and a create blank diagram bar.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Segmented Control",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "600f4677ebed7899"
+    },
+    {
+      "id": "gwmv1q9t",
+      "file": "Screen Shot 2021-03-11 at 12.12.52 PM.png",
+      "title": "Mind map template grid",
+      "description": "Mind map category with a header and a five-column grid of template thumbnails, several tagged premium.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Tile",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "65a566debcdf592f"
+    },
+    {
+      "id": "sp3w8e8a",
+      "file": "Screen Shot 2021-03-11 at 12.13.00 PM.png",
+      "title": "Template preview lightbox",
+      "description": "Lightbox over the dimmed gallery showing a large circle map diagram, its name, an Open Template button and Show more.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "fc9a26f4d0ed1568"
+    },
+    {
+      "id": "ge9z81dx",
+      "file": "Screen Shot 2021-03-11 at 12.13.06 PM.png",
+      "title": "Expanded template details with related templates",
+      "description": "Scrolled template preview with a bulleted description and a More like this carousel of similar diagrams.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "d8ecfa73c24e7417"
+    },
+    {
+      "id": "3zn0shb8",
+      "file": "Screen Shot 2021-03-11 at 12.13.21 PM.png",
+      "title": "Diagram editor with tutorial card",
+      "description": "Editor with shape library and circle map canvas, and a step 1 of 6 illustrated card offering to learn the basics.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "cdb6b6d2c9ea89b5"
+    },
+    {
+      "id": "epgxwrx3",
+      "file": "Screen Shot 2021-03-11 at 12.13.27 PM.png",
+      "title": "Editor tooltip pointing to Help menu",
+      "description": "Diagram editor with a dark tooltip under Help saying the onboarding tutorial can be revisited there, and an orange free trial tab.",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Toolbar"
+      ],
+      "hash": "1f772aa2a9785a46"
+    },
+    {
+      "id": "z9m67brb",
+      "file": "Screen Shot 2021-03-11 at 12.13.33 PM.png",
+      "title": "Diagram editor with page data panel",
+      "description": "Canvas with shape library at left and a data and attached images panel at right, plus a terms of service toast at bottom.",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Divider",
+        "Grid List",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "9d7e900974c0c6a4"
+    },
+    {
+      "id": "4gprvjvw",
+      "file": "Screen Shot 2021-03-11 at 12.13.40 PM.png",
+      "title": "Name document dialog before sharing",
+      "description": "Modal over the dimmed editor asking to name the untitled document, with a selected text field and Skip and Rename buttons.",
+      "tags": [
+        "Add & Create",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ce8ff6212fa6ba70"
+    },
+    {
+      "id": "pg3cge94",
+      "file": "Screen Shot 2021-03-11 at 12.13.46 PM.png",
+      "title": "Simple share dialog with invite field",
+      "description": "Compact Share modal over the dimmed editor with one people field, permission picker, shareable link shortcut, Advanced link and Done.",
+      "tags": [
+        "Share",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9e919a2baf0d716a"
+    },
+    {
+      "id": "qptfbf6n",
+      "file": "Screen Shot 2021-03-11 at 12.13.51 PM.png",
+      "title": "Advanced share dialog collaborators tab",
+      "description": "Share modal with Collaborate, Publish and Embed tabs, people or link radios, optional message and the collaborator list with owner role.",
+      "tags": [
+        "Share",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Dialog",
+        "Avatar"
+      ],
+      "hash": "5915a0a192123c4a"
+    },
+    {
+      "id": "1snrq5vr",
+      "file": "Screen Shot 2021-03-11 at 12.13.56 PM.png",
+      "title": "Share dialog publish link tab",
+      "description": "Publish tab of the share modal with a dropdown for full document link and a Generate Link button.",
+      "tags": [
+        "Publish",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Dialog",
+        "Icon"
+      ],
+      "hash": "da840ed64aca1457"
+    },
+    {
+      "id": "j0jhpptc",
+      "file": "Screen Shot 2021-03-11 at 12.13.59 PM.png",
+      "title": "Share dialog embed code tab",
+      "description": "Embed tab with size dropdown, width and height fields, an HTML code box and an Activate Embed Code button.",
+      "tags": [
+        "Share",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Dialog",
+        "Icon"
+      ],
+      "hash": "37bcf6c6f8e413d0"
+    },
+    {
+      "id": "pv2yqwhf",
+      "file": "Screen Shot 2021-03-11 at 12.14.03 PM.png",
+      "title": "Comments panel with trial upsell",
+      "description": "Floating comments panel on the canvas with an empty state explaining collaborator notes and an orange Start trial button.",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "1b66fcde6c86582b"
+    },
+    {
+      "id": "87s1gcpc",
+      "file": "Screen Shot 2021-03-11 at 12.14.12 PM.png",
+      "title": "Linked data empty state in editor",
+      "description": "Left panel showing no linked data, with diagram illustration, benefit bullets and a Link Data button beside the canvas.",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "33c6a1e157ead40a"
+    },
+    {
+      "id": "zxwe4xvm",
+      "file": "Screen Shot 2021-03-11 at 12.14.45 PM.png",
+      "title": "Command search box before typing",
+      "description": "Dark floating search bar over the canvas asking what you would like to do, with a hint about menus, actions and help.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "6ed18406b5703bcd"
+    },
+    {
+      "id": "qtcyr9pt",
+      "file": "Screen Shot 2021-03-11 at 12.14.51 PM.png",
+      "title": "Command search results list",
+      "description": "Command bar with a partial query listing actions, select commands and help articles, next to the linked data panel.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "147e8eeb56b1304e"
+    },
+    {
+      "id": "5s3skmxz",
+      "file": "Screen Shot 2021-03-11 at 12.15.02 PM.png",
+      "title": "Command result revealing its menu location",
+      "description": "Hovering a command search result opens the matching Select menu with an arrow pointing to the highlighted item.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Dropdown Menu",
+        "Context Menu",
+        "Tile",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "03d9fd85a93d1199"
+    },
+    {
+      "id": "tvqb5n5y",
+      "file": "Screen Shot 2021-03-11 at 12.15.31 PM.png",
+      "title": "Notifications popover and saved document toast",
+      "description": "Template grid with an empty notifications dropdown under the bell and a bottom toast confirming a document was saved.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Table",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "c3b75d9b8b5fdc02"
+    },
+    {
+      "id": "czehw3mr",
+      "file": "Screen Shot 2021-03-11 at 12.15.42 PM.png",
+      "title": "Whiteboard template gallery",
+      "description": "Templates page on the whiteboard tab with a short category list and a five-column grid of frameworks such as matrices and journey maps.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Grid List",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "9de0fd8443496693"
+    },
+    {
+      "id": "b3b7131z",
+      "file": "Screen Shot 2021-03-11 at 12.16.12 PM.png",
+      "title": "Home with recent diagrams and help hover",
+      "description": "Dashboard with announcement banner, two recent document cards and the Help Center row highlighted in the education panel.",
+      "tags": [
+        "Home",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "ad248e0d7f041c6d"
+    },
+    {
+      "id": "44pyexyf",
+      "file": "Screen Shot 2021-03-11 at 12.16.17 PM.png",
+      "title": "Home with recommended templates tab",
+      "description": "Dashboard below the product banner showing the Recommended For You tab with three template cards and a More Templates tile.",
+      "tags": [
+        "Home",
+        "Card",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "457f96ed2adf9a8b"
+    },
+    {
+      "id": "118f7kkx",
+      "file": "Screen Shot 2021-03-11 at 12.16.20 PM.png",
+      "title": "Home scrolled to tutorial videos",
+      "description": "Dashboard scrolled to recommended templates and a What would you like to do row of three short how-to video thumbnails.",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "ad3b5252b6a85e3d"
+    },
+    {
+      "id": "17fjpv4w",
+      "file": "Screen Shot 2021-03-11 at 12.16.34 PM.png",
+      "title": "Integrations directory logo grid",
+      "description": "Integrations page with product tabs, a request new integration button and a four-column grid of third-party app tiles.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table"
+      ],
+      "hash": "63ccd9fc325c11c1"
+    },
+    {
+      "id": "skg7y0a4",
+      "file": "Screen Shot 2021-03-11 at 12.16.44 PM.png",
+      "title": "Home with collapsed icon navigation",
+      "description": "Same dashboard with the sidebar reduced to icons, widening the whiteboard banner and recommended template row.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "112fe6836aafaa45"
+    },
+    {
+      "id": "epftq2rz",
+      "file": "Screen Shot 2021-03-11 at 12.16.53 PM.png",
+      "title": "Document search results with filter chips",
+      "description": "Search results page with query chips for location, type and keyword, one matching file card and the education panel.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b4c6616ab31e760b"
+    },
+    {
+      "id": "7rpde71n",
+      "file": "Screen Shot 2021-03-11 at 12.16.58 PM.png",
+      "title": "Advanced search popover, location and type",
+      "description": "Dropdown panel under the search field with location and type selectors, document attributes, Reset and Search.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "6aed170d0d1e0927"
+    },
+    {
+      "id": "e393jh6a",
+      "file": "Screen Shot 2021-03-11 at 12.17.01 PM.png",
+      "title": "Advanced search popover scrolled to attributes",
+      "description": "Scrolled search panel showing title, owners, collaborators, status and custom tag fields with Reset and Search.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Card",
+        "Banner"
+      ],
+      "hash": "1270d801b5ef339b"
+    },
+    {
+      "id": "mkfm0p82",
+      "file": "Screen Shot 2021-03-11 at 12.17.10 PM.png",
+      "title": "Sort order dropdown on search results",
+      "description": "Small menu under the sort icon with name and modified date orderings, the newest first option checked.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "92f261908bc9bd42"
+    },
+    {
+      "id": "s42tqv7x",
+      "file": "Screen Shot 2021-03-11 at 12.17.18 PM.png",
+      "title": "Selected file with details sidebar",
+      "description": "Search results with one card selected and a right panel showing large preview, location, owner, dates, size and starred status.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "9ff1759ac6703c8f"
+    },
+    {
+      "id": "gwe1gwet",
+      "file": "Screen Shot 2021-03-11 at 12.17.24 PM.png",
+      "title": "New button menu beside empty details panel",
+      "description": "New dropdown offering diagram, whiteboard, template, import and folder, with a details panel asking to select a file.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Search Bar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8be06c33a0c30cf3"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "name": "McKinsey",
+  "category": "News & Reading",
+  "styles": [
+    "Professional",
+    "Minimalist",
+    "Modern"
+  ],
+  "tags": [
+    "Research-focused",
+    "Forms",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "8fsjavm4",
+      "file": "Screen Shot 2021-08-11 at 1.32.33 PM.png",
+      "title": "Mega menu with industries columns",
+      "description": "Dark navigation drawer at left with top sections and a wide panel listing industries in three columns under a search field.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "ca7222d8682d5ade"
+    },
+    {
+      "id": "qgcca2ex",
+      "file": "Screen Shot 2021-08-11 at 10.00.44 AM.png",
+      "title": "Sign in and create profile modal",
+      "description": "Two-column dialog over a dimmed article page with email and password login beside profile benefits and Sign up.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast"
+      ],
+      "hash": "9dafa56416156b5d"
+    },
+    {
+      "id": "j3e2z5qa",
+      "file": "Screen Shot 2021-08-11 at 10.01.03 AM.png",
+      "title": "Newsletter subscription card grid",
+      "description": "Step one of a subscribe page with a select all checkbox and three-column cards with plus buttons and preview links.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "9f6caf8829d9d263"
+    },
+    {
+      "id": "mr8s34km",
+      "file": "Screen Shot 2021-08-11 at 10.01.07 AM.png",
+      "title": "Newsletter grid with one selected",
+      "description": "Same subscription grid with the first card's plus turned into a blue check.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "93eb5790e0924b1b"
+    },
+    {
+      "id": "ps00pjxf",
+      "file": "Screen Shot 2021-08-11 at 10.01.19 AM.png",
+      "title": "Email alert topic checkbox columns",
+      "description": "Step two listing publications, industries and functions as three columns of checkboxes, a few ticked.",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "1a9984f57ffab3cb"
+    },
+    {
+      "id": "wh5wnj56",
+      "file": "Screen Shot 2021-08-11 at 10.01.24 AM.png",
+      "title": "Account information form final step",
+      "description": "Step three with name, job title, organisation, email and password fields, privacy text and Submit.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "309091d76488985d"
+    }
+  ]
+}

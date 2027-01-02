@@ -1,0 +1,205 @@
+{
+  "name": "Acuity Scheduling",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Clean"
+  ],
+  "tags": [
+    "Functional Utility Dashboard",
+    "Forms",
+    "Scheduling",
+    "Systematic Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "6kbfcq0c",
+      "file": "55be04d09da07035b21d4540a957b015_Screen Shot 2018-11-20 at 2.58.32 PM.png",
+      "title": "Store settings with packages and gift certificates",
+      "description": "Tabbed store admin with buttons to add gift certificates, packages and subscriptions, radio options for listing them, item rows with edit and duplicate, and a highlighted store link.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Link",
+        "Tile"
+      ],
+      "hash": "a58ede1636bef370"
+    },
+    {
+      "id": "ekv34c3p",
+      "file": "abt2.png",
+      "title": "Weekly availability hours grid in setup steps",
+      "description": "Appointment setup on the hours tab, with a seven-column week of time windows, a regular-hours checkbox, a save button and the scheduling limits tab highlighted.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Tab",
+        "Accordion",
+        "Divider"
+      ],
+      "hash": "f2745114ae0871c1"
+    },
+    {
+      "id": "94z3wmeb",
+      "file": "abt3.png",
+      "title": "Client scheduling limits settings form",
+      "description": "Third setup tab with fields for advance booking and cancellation notice, appointments per slot, maximum appointment options, and delete and save buttons.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Slider",
+        "Radio Button",
+        "Checkbox",
+        "Button",
+        "Link"
+      ],
+      "hash": "996ddbee3270f1d0"
+    },
+    {
+      "id": "8cnsnyq6",
+      "file": "abt4 (1).png",
+      "title": "Calendar availability by appointment type groups",
+      "description": "Calendar panel with two appointment-type groups, each beside a seven-day availability strip and an edit availability button, with calendar settings and direct link buttons.",
+      "tags": [
+        "Calendar",
+        "Table",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "40b7fff42c4f0b81"
+    },
+    {
+      "id": "m6jvqbt2",
+      "file": "abt4.png",
+      "title": "Grouped appointment types with availability, larger view",
+      "description": "Larger capture of the two-group calendar panel: appointment types on the left, next seven days of hours on the right, and green edit buttons under each.",
+      "tags": [
+        "Calendar",
+        "Table",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "40b7fff42c4f0b81"
+    },
+    {
+      "id": "heq4v898",
+      "file": "ask.png",
+      "title": "Client booking flow with time slot menu",
+      "description": "Booking widget with a numbered service choice card floated over columns of upcoming days, where a selected time expands to Continue, add another time and recurring.",
+      "tags": [
+        "Schedule",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile",
+        "Dropdown Menu"
+      ],
+      "hash": "6c01260b72483a54"
+    },
+    {
+      "id": "2dg2jg2f",
+      "file": "availability1.png",
+      "title": "Weekly hours and specific date overrides",
+      "description": "Availability editor with a weekly grid where only one day is open, an example preview box, and a monthly calendar below for overriding hours on chosen dates.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Date Picker",
+        "Tab",
+        "Table"
+      ],
+      "hash": "a70343c6f08bf8f1"
+    },
+    {
+      "id": "czpy33jk",
+      "file": "coordination.jpg",
+      "title": "Day view calendar with appointment zoom callout",
+      "description": "Single-day schedule with previous and next day controls and a booked consultation block, enlarged in a floating inset to show its time.",
+      "tags": [
+        "Calendar",
+        "Card",
+        "Text Field",
+        "Segmented Control",
+        "Button",
+        "Divider",
+        "Tile"
+      ],
+      "hash": "c626732526db302a"
+    },
+    {
+      "id": "75hawksa",
+      "file": "direct link.png",
+      "title": "Appointment type list with scheduling link menus",
+      "description": "Two categories of appointment types as rows with color bars, edit, duplicate and direct link controls, with red arrows pointing at the category-level links.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "bc18728dd9e7a422"
+    },
+    {
+      "id": "aytdmrhz",
+      "file": "edge.png",
+      "title": "Appointment scheduled confirmation with calendar buttons",
+      "description": "Booking confirmation card over a floral workshop photo, summarising what and when, with buttons to change or cancel and to add to calendar apps.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2a6a458b5b62411c"
+    },
+    {
+      "id": "mw1eycx7",
+      "file": "howtouse1.png",
+      "title": "Editing regular weekly hours for one day",
+      "description": "Weekly hours form with one day's text area active for typing time windows, other days filled in, an example sentence with a service dropdown and a save button.",
+      "tags": [
+        "Schedule",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Divider"
+      ],
+      "hash": "543ca91c46d4498e"
+    },
+    {
+      "id": "d0bnv54b",
+      "file": "howtouse2.png",
+      "title": "Single date hours override popover",
+      "description": "Popover for setting hours on one date, with a text area holding a time range, an until-end-date link, and Set Hours and Cancel actions.",
+      "tags": [
+        "Set",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "4556eb5c09522c39"
+    },
+    {
+      "id": "rwewh0v4",
+      "file": "screenshot - direct links to calendars.png",
+      "title": "Calendar card with highlighted direct booking link",
+      "description": "One calendar's card with an appointment type, a few days of default availability and a red box around the direct scheduling link button.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "563e5e66348b3469"
+    }
+  ]
+}

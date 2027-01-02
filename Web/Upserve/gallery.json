@@ -1,0 +1,187 @@
+{
+  "name": "Upserve",
+  "category": "Food & Dining",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Restaurant Management",
+    "POS",
+    "Analytics",
+    "Dashboard",
+    "Hospitality"
+  ],
+  "screenshots": [
+    {
+      "id": "kk8wjz28",
+      "file": "Shift_Prep_Guest_Profile_Monitor.jpg",
+      "title": "Guest scorecard with spend percentiles",
+      "description": "Angled laptop showing a diner profile with favourite items, a note field and coloured percentile bars.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "38e061dfc6f79b3a"
+    },
+    {
+      "id": "gfgzb79c",
+      "file": "Shift_Prep_Popular_Menu_Items_iPad-2.jpg",
+      "title": "Shift prep summary on tablet",
+      "description": "Tablet view with popular item tags, tonight's notes and a reservation size bar chart with turn times.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "57ded79026bb925d"
+    },
+    {
+      "id": "d573stgc",
+      "file": "Shift_Prep_Send_Time_Macbook_Laptop.jpg",
+      "title": "Email delivery time settings dropdown",
+      "description": "Laptop mockup of location settings with per-weekday time selects, one open with half-hour options, and Save.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "hash": "951fb7275295a319"
+    },
+    {
+      "id": "2de18jcq",
+      "file": "Upserve_Daily_Digest_iPad.png",
+      "title": "Covers chart with staff comments",
+      "description": "Tilted tablet showing cover totals, an occupancy line chart against a range and comments about the busy night.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Card",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e6dc2317bcd081aa"
+    },
+    {
+      "id": "6wnphgqr",
+      "file": "Upserve_HQ3_Guestbook_Screen_1607x1500.png",
+      "title": "Guest profile with visit heatmap",
+      "description": "Laptop mockup of a customer record with spend stats, percentile chips and a calendar heatmap of visits.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "67cb0e2fc0f0f5e3"
+    },
+    {
+      "id": "b5t4ghy5",
+      "file": "Upserve_Logbook_Customize_Macbook_screen.png",
+      "title": "Daily journal question settings",
+      "description": "Settings page listing journal questions by category, with an inline editor for a rating question.",
+      "tags": [
+        "Settings & Preferences",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "6d86569ddbd7caaa"
+    },
+    {
+      "id": "65agfege",
+      "file": "platform-hq-daily-logbook-macbook-white.jpg",
+      "title": "Daily logbook with sales and prompts",
+      "description": "Laptop mockup with date and weather header, sales figures, new versus repeat bar, question boxes and a month calendar.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "834213ce038da406"
+    },
+    {
+      "id": "dqnsdmf3",
+      "file": "platform-hq-personalized-restaurant-guestbook-macbook-gray.jpg",
+      "title": "Guest lists comparison and ranking table",
+      "description": "Customers report comparing best and recent guests with small pies beside a sortable table of top spenders.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Tab",
+        "Accordion"
+      ],
+      "hash": "427fd88bf80a4ac1"
+    },
+    {
+      "id": "ax0w1pcz",
+      "file": "platform-hq-sales-analytics-macbook-white.jpg",
+      "title": "Sales report line chart with filters",
+      "description": "Reports view with tabs, a two-line chart with hover tooltip, location table and a checkbox filter drawer.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "10c67573a585f487"
+    },
+    {
+      "id": "pgj5jhym",
+      "file": "upserve-inventory-section-1.jpg",
+      "title": "Inventory purchasing dashboard with colour tiles",
+      "description": "Tablet mockup with eight coloured metric tiles for orders and spend above a quarterly bar chart.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "e40cc8d78415f83b"
+    },
+    {
+      "id": "t26c16bf",
+      "file": "upserve-inventory-section-4.jpg",
+      "title": "New purchase order builder",
+      "description": "Three-column ordering screen with supplier categories, a product list with quantity steppers and an order summary.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "5f40571dcaacbe91"
+    }
+  ]
+}

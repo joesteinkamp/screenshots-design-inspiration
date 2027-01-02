@@ -1,0 +1,299 @@
+{
+  "name": "Workday",
+  "category": "Business Operations",
+  "styles": [],
+  "tags": [
+    "HR",
+    "Finance",
+    "Enterprise",
+    "Dashboard",
+    "Analytics",
+    "Responsive Design"
+  ],
+  "screenshots": [
+    {
+      "id": "wzcpmv10",
+      "file": "screenshot-analytics-reporting-sales-performance-desktop-2.png",
+      "title": "Pivot table and chart builder for sales",
+      "description": "Analytics authoring view with a field list, row and column drop zones and a grid of chart tiles, one pivot table selected.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Card",
+        "Grid List",
+        "Table of Contents",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "aa6081f5dc984713"
+    },
+    {
+      "id": "tjhxx0n9",
+      "file": "screenshot-enterprise-planning-le-dashboard-desktop-11.png",
+      "title": "Company summary KPI dashboard",
+      "description": "Tabbed finance dashboard with sparkline metric tiles, gauge, donut, bar comparison chart and a P&L scorecard table.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "ca9b05a92cd1da8c"
+    },
+    {
+      "id": "6xjhf2sg",
+      "file": "screenshot-enterprise-planning-sample-dashboards-11.png",
+      "title": "Budget entry sheet for product revenue",
+      "description": "Planning workspace with tabs, two percent-of-target tiles, an editable monthly grid, a pie chart and plan versus target bars.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "f7555ffa3ebcd4ee"
+    },
+    {
+      "id": "dh9dqbkx",
+      "file": "screenshot-financial-management-executive-scorecard-desktop-12.png",
+      "title": "Financial executive scorecard",
+      "description": "Card dashboard with a revenue donut, a green total revenue tile and KPI lists with status arrows and warnings for cash flow.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "0e3e955f90dd26c6"
+    },
+    {
+      "id": "fmvxsqas",
+      "file": "screenshot-financial-management-operational-analysis-desktop-2.png",
+      "title": "Operational analysis with report links",
+      "description": "Dashboard with an expense donut by cost center, revenue per headcount bars and table, and a column of grouped report links.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "f3c9f777515d7a7b"
+    },
+    {
+      "id": "j7cp36rx",
+      "file": "screenshot-human-capital-management-skills-mobile-2.png",
+      "title": "Mobile employee profile with feedback",
+      "description": "Phone mockup on an orange circle showing a profile header, a feedback entry and a list of skill chips.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "64bea56dc847bb05"
+    },
+    {
+      "id": "538r2xe9",
+      "file": "screenshot-payroll-and-workforce-management-global-labor-cost-dashboard-desktop-2.png",
+      "title": "Global labor cost analytics",
+      "description": "Tabbed report with a labor cost donut, grouped horizontal salary bars and overtime column chart by country, each above a table.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Color Picker",
+        "Grid List",
+        "Progress Indicator",
+        "Table"
+      ],
+      "hash": "ea89cbf151346ba4"
+    },
+    {
+      "id": "3cs8n0vd",
+      "file": "screenshot-payroll-and-workforce-management-mobile-pay-geofencing-checkin-mobile-1-3.png",
+      "title": "Mobile pay on demand and check-in",
+      "description": "Two phones: requesting an early pay amount to a bank account, and a time clock with a location warning, meal break and today's punches.",
+      "tags": [
+        "Payment Method",
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e2f582e0706ab20f"
+    },
+    {
+      "id": "nqj0rfbt",
+      "file": "screenshot-people-experience-hero-home-desktop.png",
+      "title": "Employee home with park illustration",
+      "description": "Home page with illustrated park banner, suggested task pills, cards for an assigned journey and training, and video announcements.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "82003599e165ad4b"
+    },
+    {
+      "id": "sempjv6d",
+      "file": "screenshot-people-experience-transition-to-manager-9.png",
+      "title": "Personalized morning greeting home page",
+      "description": "Home with street illustration, greeting and weather, suggested tasks, journey and expense cards, announcements carousel and chat bubble.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "7ea4a4fdebb7f894"
+    },
+    {
+      "id": "rjn70r99",
+      "file": "screenshot-psa-consulting-services-dashboard-desktop-2.png",
+      "title": "Consulting project health dashboard",
+      "description": "Two panels: a project portfolio table with colored health shapes and an invoice bubble chart of amount against days to pay.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Badge",
+        "Text Field",
+        "Search Bar"
+      ],
+      "hash": "acf881ffaae41bf7"
+    },
+    {
+      "id": "fh4tqf9k",
+      "file": "screenshot-psa-find-worker-assignment-desktop-2.png",
+      "title": "Resource scheduling grid with worker filters",
+      "description": "Staff timeline with filter checkboxes on the left, weekly hours with over and under arrows, an expanded row showing assignments and time off.",
+      "tags": [
+        "Home",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Table",
+        "Tile"
+      ],
+      "hash": "3823b609cf7619f9"
+    },
+    {
+      "id": "ybv6xky2",
+      "file": "screenshot-spend-management-catalog-expense-report-16.png",
+      "title": "Sourcing savings pipeline with expense phone",
+      "description": "Savings gauges above a table of overdue and delayed projects, overlapped by a phone showing a trip expense report.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Card",
+        "Table",
+        "Search Bar",
+        "Progress Indicator",
+        "Badge"
+      ],
+      "hash": "dee2860f0d66c994"
+    },
+    {
+      "id": "nq620mmw",
+      "file": "screenshot-spend-management-overview-desktop-2.png",
+      "title": "Spend management dashboard",
+      "description": "Tabbed dashboard with supplier spend donut, managed versus unmanaged stacked bars, contract spend chart and a column of action links.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1e189fbf307171b0"
+    },
+    {
+      "id": "y72wbh65",
+      "file": "screenshot-student-homepage-account-mobile-3.png",
+      "title": "Mobile course menu and registration",
+      "description": "Two phones: a blue academics menu of schedule and record links, and a list of course sections with seats and a Start Registration button.",
+      "tags": [
+        "Home",
+        "Class & Lesson Detail",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Segmented Control",
+        "Table"
+      ],
+      "hash": "56017808ff0019ee"
+    },
+    {
+      "id": "ed3b6vm1",
+      "file": "screenshot-student-profile-dashboard-desktop-2.png",
+      "title": "Student profile with account balance",
+      "description": "Profile with blue side navigation and cards for student details, balances with payment buttons, degree progress ring, housing and skills.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "aab96357d9ac5847"
+    },
+    {
+      "id": "brwbgj9w",
+      "file": "screenshot-talent-management-overview-executive-dashboard-desktop-2.png",
+      "title": "Executive workforce scorecard",
+      "description": "KPI scorecard with a green headcount-to-plan tile and columns of turnover, promotion and growth metrics with colored trend icons.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Table",
+        "Icon"
+      ],
+      "hash": "b1e997e8a7fb0fb2"
+    },
+    {
+      "id": "asc1hccn",
+      "file": "screenshot-talent-management-overview-manager-dashboard-desktop-2.png",
+      "title": "Manager team dashboard",
+      "description": "Dashboard with a compensation versus tenure bubble chart, team talent table with ratings, learning donut and review rating bars.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "b0e538f701ed42f2"
+    }
+  ]
+}

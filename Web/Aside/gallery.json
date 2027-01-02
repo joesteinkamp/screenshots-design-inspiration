@@ -1,0 +1,230 @@
+{
+  "name": "Aside",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Minimalist",
+    "Light Mode"
+  ],
+  "tags": [
+    "Onboarding",
+    "AI-first",
+    "AI Browser",
+    "Sidebar Navigation",
+    "Command Palette"
+  ],
+  "screenshots": [
+    {
+      "id": "yqe4tsqv",
+      "file": "Screenshot 2026-07-10 at 9.02.11 PM.png",
+      "title": "AI browser welcome screen with preview",
+      "description": "Onboarding window with a headline, coloured chips for websites, accounts and history, a Let's start button and a faded browser mockup.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "29257771dd4735e7"
+    },
+    {
+      "id": "asvkt5cq",
+      "file": "Screenshot 2026-07-10 at 9.02.22 PM.png",
+      "title": "Create account with email or Google",
+      "description": "Centred sign-up window with an email field, disabled Continue button, existing account link and a Google sign-in button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "04153bfbbc17acc8"
+    },
+    {
+      "id": "vv3e76rj",
+      "file": "Screenshot 2026-07-10 at 9.03.04 PM.png",
+      "title": "Account password setup with empty checklist",
+      "description": "Onboarding step with password and confirm fields, unchecked strength requirements, progress dots and a disabled Submit button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "60b803ef4b9b2457"
+    },
+    {
+      "id": "dkk32wx5",
+      "file": "Screenshot 2026-07-10 at 9.03.43 PM.png",
+      "title": "Password entered with no-reset warning",
+      "description": "Filled password and confirmation fields with an info note that the password cannot be reset, and Submit enabled.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Divider",
+        "Dialog"
+      ],
+      "hash": "38e173f2d60b7edc"
+    },
+    {
+      "id": "hq68hvwq",
+      "file": "Screenshot 2026-07-10 at 9.04.12 PM.png",
+      "title": "Import browser data with detected profile",
+      "description": "Onboarding step offering to import history, cookies and bookmarks, with a detected browser dropdown and Skip and Import buttons.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Dropdown Menu",
+        "Progress Indicator"
+      ],
+      "hash": "f772996fcdb0b304"
+    },
+    {
+      "id": "wd9641wd",
+      "file": "Screenshot 2026-07-10 at 9.04.35 PM.png",
+      "title": "Keychain permission explainer dialog",
+      "description": "Modal over a blurred import step that illustrates the system password prompt and highlights Allow, with an I understand button.",
+      "tags": [
+        "Action Option",
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "0343083369ae643a"
+    },
+    {
+      "id": "9jdwkdbs",
+      "file": "Screenshot 2026-07-10 at 9.04.50 PM.png",
+      "title": "Browser agent capabilities onboarding slide",
+      "description": "Two-column step with headline and keyboard shortcut on the left and a blue panel of example task pills and app icons on the right.",
+      "tags": [
+        "Home",
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "898001ab319d6692"
+    },
+    {
+      "id": "0899bkrk",
+      "file": "Screenshot 2026-07-10 at 9.05.20 PM.png",
+      "title": "Password manager choice during onboarding",
+      "description": "Three radio options for a built-in manager, an existing manager or skipping, beside an autofill illustration with an agent cursor.",
+      "tags": [
+        "Account Setup",
+        "Login",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "33bc463ff143a084"
+    },
+    {
+      "id": "1eyyvtft",
+      "file": "Screenshot 2026-07-10 at 9.05.32 PM.png",
+      "title": "Prompt to import saved system passwords",
+      "description": "Small dialog over a blurred onboarding step asking to import logins from Apple Passwords, with Not now and Import.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Dialog",
+        "Tooltip"
+      ],
+      "hash": "e8616f7072d94d8b"
+    },
+    {
+      "id": "0mfsvyag",
+      "file": "Screenshot 2026-07-10 at 9.06.12 PM.png",
+      "title": "Password import method selection dialog",
+      "description": "Modal with two radio cards, import with passkey or a CSV file, noting which includes passkeys, and a Next button.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Dialog",
+        "Radio Button",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "b251fcf700bf3eee"
+    },
+    {
+      "id": "68648n4f",
+      "file": "Screenshot 2026-07-10 at 9.06.18 PM.png",
+      "title": "Install password importer dialog step",
+      "description": "Modal with breadcrumb and back arrow asking to install the Apple Passwords importer, with a single Install button.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "bc9c6f4093729e07"
+    },
+    {
+      "id": "fhfyb4ma",
+      "file": "Screenshot 2026-07-10 at 9.06.26 PM.png",
+      "title": "Choose AI subscription during onboarding",
+      "description": "Radio list of built-in plan or existing third-party subscriptions with a Recommended tag, beside a teal panel of model logos.",
+      "tags": [
+        "Account Setup",
+        "Subscription & Paywall",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Progress Indicator",
+        "Tab",
+        "Avatar"
+      ],
+      "hash": "32761e7f26227f2c"
+    },
+    {
+      "id": "vhm3r672",
+      "file": "Screenshot 2026-07-10 at 9.07.00 PM.png",
+      "title": "Free versus Pro pricing modal",
+      "description": "Two plan cards with price and feature checklists, Get started and Subscribe buttons, shown over a blurred onboarding step.",
+      "tags": [
+        "Account Setup",
+        "Guided Tour & Tutorial",
+        "Subscription & Paywall",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Progress Indicator",
+        "Tab",
+        "Slider"
+      ],
+      "hash": "b2982057c98319ef"
+    },
+    {
+      "id": "7g7yjvpr",
+      "file": "Screenshot 2026-07-10 at 9.08.08 PM.png",
+      "title": "New tab page with suggested tasks",
+      "description": "Browser window with a sidebar of bookmarks and tabs, a combined search and Ask AI box and three gradient task cards.",
+      "tags": [
+        "Account Setup",
+        "Action Option",
+        "Empty State",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Tab",
+        "Page Control",
+        "Progress Indicator"
+      ],
+      "hash": "8f167846762e7c55"
+    }
+  ]
+}

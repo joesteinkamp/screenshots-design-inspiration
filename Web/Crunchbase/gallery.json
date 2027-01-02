@@ -1,0 +1,934 @@
+{
+  "name": "Crunchbase",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Light Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "Finance",
+    "Analytics"
+  ],
+  "screenshots": [
+    {
+      "id": "rr1e6qsg",
+      "file": "Screen Shot 2021-05-05 at 2.12.59 PM.png",
+      "title": "Company database homepage with search chips",
+      "description": "Landing page with entity search pills on a gradient band, four illustrated use case columns and a Pro upgrade banner.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "b7d4e26301decbec"
+    },
+    {
+      "id": "yrx8rc17",
+      "file": "Screen Shot 2021-05-05 at 2.13.04 PM.png",
+      "title": "Insights news feed with weekly stats",
+      "description": "Two-column page of news articles beside a four-number weekly summary, upgrade promo and featured lists table.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "f55e6de7ba982e01"
+    },
+    {
+      "id": "ck57pw0x",
+      "file": "Screen Shot 2021-05-05 at 2.13.10 PM.png",
+      "title": "Funding rounds and trending profiles widgets",
+      "description": "Logged-out dashboard with funding table, numbered trending list with follow links and acquisitions table.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a808336c5317029c"
+    },
+    {
+      "id": "ar0f8b1f",
+      "file": "Screen Shot 2021-05-05 at 2.13.14 PM.png",
+      "title": "Recent news and upcoming events lists",
+      "description": "Homepage scrolled to a news column with lead image and an events table with dates and locations.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "7ab23fdca73bfad4"
+    },
+    {
+      "id": "qay04apa",
+      "file": "Screen Shot 2021-05-05 at 2.13.22 PM.png",
+      "title": "Hover card for an acquired company",
+      "description": "Popover with logo, summary, acquirer and Follow button over the acquisitions table.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d562f97b2ed0285c"
+    },
+    {
+      "id": "vjtmpwj5",
+      "file": "Screen Shot 2021-05-05 at 2.13.39 PM.png",
+      "title": "Hover card in funding rounds table",
+      "description": "Company preview popover with funding total, rank and Follow button anchored to an organisation name.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ec55013c53f3f3b8"
+    },
+    {
+      "id": "wx7t79rw",
+      "file": "Screen Shot 2021-05-05 at 2.13.43 PM.png",
+      "title": "Free account signup prompt modal",
+      "description": "Small dialog with benefit bullets, illustration and Sign Up and Log In buttons over a dimmed dashboard.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "2ecdaf6272c1edf1"
+    },
+    {
+      "id": "7cej1j3q",
+      "file": "Screen Shot 2021-05-05 at 2.13.53 PM.png",
+      "title": "Advanced search dropdown on homepage",
+      "description": "Header menu listing entity types and a query builder over the landing page.",
+      "tags": [
+        "Home",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "69a0a3f77ef67430"
+    },
+    {
+      "id": "54j6ws40",
+      "file": "Screen Shot 2021-05-05 at 2.13.58 PM.png",
+      "title": "Company search table behind paywall",
+      "description": "Filter sidebar and results table showing five rows, the rest covered by an upgrade overlay.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "0455d046e43bc4eb"
+    },
+    {
+      "id": "c8jpqct9",
+      "file": "Screen Shot 2021-05-05 at 2.14.10 PM.png",
+      "title": "People search results with paywall",
+      "description": "People tab with name, title and organisation columns, person filters and locked rows.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "daa2341cc0953ca4"
+    },
+    {
+      "id": "mjk2vwhq",
+      "file": "Screen Shot 2021-05-05 at 2.14.12 PM.png",
+      "title": "Investor search results with paywall",
+      "description": "Investors tab listing investment and exit counts, investor type checkboxes and an upgrade overlay.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "e727264964af183d"
+    },
+    {
+      "id": "r8db5pfz",
+      "file": "Screen Shot 2021-05-05 at 2.14.16 PM.png",
+      "title": "Funding rounds search with deal filters",
+      "description": "Funding Rounds tab with transaction, amount and date columns and locked further results.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "b1f7125c8bd5afe8"
+    },
+    {
+      "id": "215cqczb",
+      "file": "Screen Shot 2021-05-05 at 2.14.19 PM.png",
+      "title": "Acquisitions search with price filters",
+      "description": "Acquisitions tab with acquiree and acquirer columns, date radios and type checkboxes above an upgrade overlay.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "8cceb559e6bfea2b"
+    },
+    {
+      "id": "jsmrzbbk",
+      "file": "Screen Shot 2021-05-05 at 2.14.22 PM.png",
+      "title": "Schools search results with paywall",
+      "description": "Schools tab with a short filter list and ranked organisation rows, remainder locked.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "7ab2cd4b1b657d99"
+    },
+    {
+      "id": "d5hmkydg",
+      "file": "Screen Shot 2021-05-05 at 2.14.25 PM.png",
+      "title": "Events search results with date filters",
+      "description": "Events tab listing start and end dates with a long filter sidebar and upgrade overlay.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "f7c8179f35b4756a"
+    },
+    {
+      "id": "m0n9qht9",
+      "file": "Screen Shot 2021-05-05 at 2.14.28 PM.png",
+      "title": "Hubs search results with paywall",
+      "description": "Hubs tab with counts of organisations, people and events, a brief filter panel and locked rows.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "107c03462ee5e392"
+    },
+    {
+      "id": "mg28ggyf",
+      "file": "Screen Shot 2021-05-05 at 2.14.32 PM.png",
+      "title": "Hubs tab after scrolling the type tabs",
+      "description": "Same hubs table with the tab strip shifted to reveal a Saved tab at the end.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "bbfebb195b60f085"
+    },
+    {
+      "id": "drs79wcv",
+      "file": "Screen Shot 2021-05-05 at 2.14.47 PM.png",
+      "title": "Solutions dropdown menu on homepage",
+      "description": "Header menu of five goal-based solutions with icons over the landing page.",
+      "tags": [
+        "Home",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "10f86a9cf00821fb"
+    },
+    {
+      "id": "tjthh9tf",
+      "file": "Screen Shot 2021-05-05 at 2.14.49 PM.png",
+      "title": "Products dropdown menu on homepage",
+      "description": "Header menu listing product tiers, data licensing and customer stories.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Hero Image",
+        "Banner",
+        "Card"
+      ],
+      "hash": "079dd53af4249345"
+    },
+    {
+      "id": "fxharcb7",
+      "file": "Screen Shot 2021-05-05 at 2.14.51 PM.png",
+      "title": "Resources dropdown menu on homepage",
+      "description": "Header menu with blog, news, careers, contact and support links.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Tab"
+      ],
+      "hash": "8fe0dc4b6dc5ca98"
+    },
+    {
+      "id": "f8z0r9a4",
+      "file": "Screen Shot 2021-05-05 at 2.14.59 PM.png",
+      "title": "Three-tier pricing comparison table",
+      "description": "Plan columns with prices, call-to-action buttons and feature checkmarks against a row list.",
+      "tags": [
+        "Pricing",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "242fd5c1646bc36f"
+    },
+    {
+      "id": "xpryhvsf",
+      "file": "Screen Shot 2021-05-05 at 2.15.06 PM.png",
+      "title": "Login card with social and SSO options",
+      "description": "Centred tabbed card with empty email and password fields, social buttons and forgot password.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "7a6b462da0fac0ec"
+    },
+    {
+      "id": "kdz424rm",
+      "file": "Screen Shot 2021-05-05 at 2.15.15 PM.png",
+      "title": "Registration form with password rules",
+      "description": "Register tab with social sign-up buttons, empty fields, a requirements checklist and disabled button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "7a1ee5a01c6259f2"
+    },
+    {
+      "id": "2q9ntkz3",
+      "file": "Screen Shot 2021-05-05 at 2.15.48 PM.png",
+      "title": "Completed registration with rules passed",
+      "description": "Filled sign-up form with all password checks ticked green and Register enabled.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Accordion"
+      ],
+      "hash": "e5972d88f2633621"
+    },
+    {
+      "id": "pkckznj6",
+      "file": "Screen Shot 2021-05-05 at 2.15.59 PM.png",
+      "title": "Onboarding usage goal icon tiles",
+      "description": "First of three steps with an illustrated header and eight tiles asking how the product will be used.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "3321bddd0a0d7e26"
+    },
+    {
+      "id": "4k8dz36a",
+      "file": "Screen Shot 2021-05-05 at 2.16.08 PM.png",
+      "title": "Personalisation step with empty fields",
+      "description": "Step two with role dropdowns, location and industry checkboxes and a disabled recommendations button.",
+      "tags": [
+        "Signup",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "2a83f671d1709c24"
+    },
+    {
+      "id": "5y0s0cry",
+      "file": "Screen Shot 2021-05-05 at 2.16.15 PM.png",
+      "title": "Seniority dropdown during onboarding",
+      "description": "Open role menu listing levels from founder to self-employed over the personalisation form.",
+      "tags": [
+        "Signup",
+        "Segmented Control",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Dropdown Menu"
+      ],
+      "hash": "51369498a61090b4"
+    },
+    {
+      "id": "jah8n3ag",
+      "file": "Screen Shot 2021-05-05 at 2.16.19 PM.png",
+      "title": "Job function dropdown during onboarding",
+      "description": "Open working-in menu listing functions, with the seniority field already chosen.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "86ef7b9decd338bd"
+    },
+    {
+      "id": "cd4kxzbr",
+      "file": "Screen Shot 2021-05-05 at 2.16.28 PM.png",
+      "title": "Industry dropdown during onboarding",
+      "description": "Scrolling industry menu open below two completed dropdowns.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Search Bar",
+        "Button",
+        "Icon"
+      ],
+      "hash": "ec75460be530832f"
+    },
+    {
+      "id": "cxks2kdq",
+      "file": "Screen Shot 2021-05-05 at 2.16.42 PM.png",
+      "title": "Location checkbox selected as chip",
+      "description": "Form with three dropdowns filled and one city ticked, shown as a removable chip.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "0923d120fffe51b6"
+    },
+    {
+      "id": "wzzna820",
+      "file": "Screen Shot 2021-05-05 at 2.17.04 PM.png",
+      "title": "City autocomplete with add buttons",
+      "description": "Typed location search showing several matches with plus icons in a floating list.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Search Bar",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "baf8b0ef11f37f47"
+    },
+    {
+      "id": "c295d86g",
+      "file": "Screen Shot 2021-05-05 at 2.17.07 PM.png",
+      "title": "Two location chips added in onboarding",
+      "description": "Completed dropdowns and two city chips, industries still unchosen.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Search Bar",
+        "Button",
+        "Tab"
+      ],
+      "hash": "eaf1ea20de2af1a8"
+    },
+    {
+      "id": "ne3n3r1d",
+      "file": "Screen Shot 2021-05-05 at 2.17.16 PM.png",
+      "title": "Industry suggestions list in onboarding",
+      "description": "Floating list of industries with add icons beneath an industry search and one chip.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "ac8c2e11e61f01d0"
+    },
+    {
+      "id": "r0ps9j45",
+      "file": "Screen Shot 2021-05-05 at 2.17.20 PM.png",
+      "title": "Suggested profiles to follow checklist",
+      "description": "Step three grid of company logos with checkboxes, many preselected, and a finish and follow button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "8e34cb2be82ef356"
+    },
+    {
+      "id": "qfk18kxe",
+      "file": "Screen Shot 2021-05-05 at 2.17.29 PM.png",
+      "title": "Tips and tricks onboarding page",
+      "description": "Card of illustrated sections for tracking follows and building searches, with a Finish bar.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "77d88ba2e3aa5c3f"
+    },
+    {
+      "id": "ajxscb3a",
+      "file": "Screen Shot 2021-05-05 at 2.17.47 PM.png",
+      "title": "My follows table with type tabs",
+      "description": "Followed organisations listed with description and rank, filter chips with counts and table tools.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Badge"
+      ],
+      "hash": "1dedf07cbaca9d05"
+    },
+    {
+      "id": "6f7q19f8",
+      "file": "Screen Shot 2021-05-05 at 2.18.06 PM.png",
+      "title": "Saved search template with query builder",
+      "description": "Location and industry filter rows above company results with funding columns and a paywall overlay.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "c337f3b1c932a3d9"
+    },
+    {
+      "id": "mv7f79bd",
+      "file": "Screen Shot 2021-05-05 at 2.18.16 PM.png",
+      "title": "Save search upsell modal",
+      "description": "Pro dialog with illustration, benefits and free trial button over the dimmed results.",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "abd02b754574323e"
+    },
+    {
+      "id": "t78fq52s",
+      "file": "Screen Shot 2021-05-05 at 2.18.27 PM.png",
+      "title": "Tips page lower section with Pro benefits",
+      "description": "Scrolled onboarding page with a checklist of paid features, upgrade button and footer links.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a83b5f312c08f3c1"
+    },
+    {
+      "id": "44vevbw7",
+      "file": "Screen Shot 2021-05-05 at 2.18.32 PM.png",
+      "title": "Personalised homepage with follow suggestions",
+      "description": "Three-column feed with left navigation, company suggestion carousel, funding news card and weekly stats.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "1c83da1e3000c314"
+    },
+    {
+      "id": "ze7v11d7",
+      "file": "Screen Shot 2021-05-05 at 2.18.56 PM.png",
+      "title": "Recommended companies feed",
+      "description": "Stacked company cards with tags, reason boxes, save buttons and thumbs up or down.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "2e9e5696ad66c5c3"
+    },
+    {
+      "id": "fxsgdhdr",
+      "file": "Screen Shot 2021-05-05 at 2.19.05 PM.png",
+      "title": "Edit territory modal with filters",
+      "description": "Dialog with location and industry chips, an employee count slider and Save Territory.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "998232c097c7db4b"
+    },
+    {
+      "id": "n4dm43tc",
+      "file": "Screen Shot 2021-05-05 at 2.19.13 PM.png",
+      "title": "Grouped resources menu when logged in",
+      "description": "Tall dropdown with solutions, products and resources sections over recommendations.",
+      "tags": [
+        "Home",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d34bc8838cd0cfc0"
+    },
+    {
+      "id": "r3tptyxh",
+      "file": "Screen Shot 2021-05-05 at 2.19.24 PM.png",
+      "title": "Account information settings page",
+      "description": "Settings with left menu and rows for profile, social sign-in, password, notifications and setup status.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "hash": "0554c43a620af07f"
+    },
+    {
+      "id": "7hegxwxs",
+      "file": "Screen Shot 2021-05-05 at 2.26.26 PM.png",
+      "title": "Company profile summary tab",
+      "description": "Profile header with tabs, about facts, highlight stat tiles, recent news and details section.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "408fa5d6732f81e2"
+    },
+    {
+      "id": "5p0s35sx",
+      "file": "Screen Shot 2021-05-05 at 2.26.30 PM.png",
+      "title": "Company details card with Pro sidebar",
+      "description": "Scrolled summary showing industries, founding facts and description beside an upgrade promo.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b3adb0495c557ac9"
+    },
+    {
+      "id": "wj8eg9x0",
+      "file": "Screen Shot 2021-05-05 at 2.26.32 PM.png",
+      "title": "Lists featuring the company and sub-orgs",
+      "description": "Profile section of curated lists with Track links, sub-organisations and recommendation sidebar.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "1adc3242448d6c81"
+    },
+    {
+      "id": "21yy9e2p",
+      "file": "Screen Shot 2021-05-05 at 2.26.38 PM.png",
+      "title": "Company financials tab highlights",
+      "description": "Financials tab with funding stat tiles, plain-language summary and funding rounds card.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ab512a609cdcf982"
+    },
+    {
+      "id": "zxasjyn3",
+      "file": "Screen Shot 2021-05-05 at 2.26.42 PM.png",
+      "title": "Funding rounds table and IPO details",
+      "description": "Financials scroll with locked chart questions, a round table and stock information.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "f8ea941ec28bf1e8"
+    },
+    {
+      "id": "4bkpnh94",
+      "file": "Screen Shot 2021-05-05 at 2.26.53 PM.png",
+      "title": "Company investments table",
+      "description": "Investments card listing dates, organisations, lead status and rounds, with locked insight rows.",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Badge"
+      ],
+      "hash": "8eb829807967a56f"
+    },
+    {
+      "id": "sm1g5qn6",
+      "file": "Screen Shot 2021-05-05 at 2.26.58 PM.png",
+      "title": "Company acquisitions table",
+      "description": "Acquisitions card with count, summary and a sortable table of acquired firms and prices.",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Search Bar"
+      ],
+      "hash": "569e162efc5d61c2"
+    },
+    {
+      "id": "261ynvr2",
+      "file": "Screen Shot 2021-05-05 at 2.27.04 PM.png",
+      "title": "People tab with employee profiles",
+      "description": "Highlights and a two-column grid of team members with photos and job titles.",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "30fc7dae89a16d38"
+    },
+    {
+      "id": "yexcvh27",
+      "file": "Screen Shot 2021-05-05 at 2.27.08 PM.png",
+      "title": "Board members and advisors section",
+      "description": "Lower people tab listing board profiles beside recommended companies.",
+      "tags": [
+        "Product Detail",
+        "Avatar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon"
+      ],
+      "hash": "ec22af8c8d74e57d"
+    },
+    {
+      "id": "8gnd2hcn",
+      "file": "Screen Shot 2021-05-05 at 2.27.12 PM.png",
+      "title": "Technology tab with stack highlights",
+      "description": "Stat tiles for products, technologies and visits above third-party tech stack cards.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b169401f53b5935b"
+    },
+    {
+      "id": "mjw40s9s",
+      "file": "Screen Shot 2021-05-05 at 2.27.17 PM.png",
+      "title": "Partner data cards for tech and patents",
+      "description": "Stacked cards from data providers covering website stack, trademarks and web traffic.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "a0ea2b9ceb66d5c3"
+    },
+    {
+      "id": "vvvgrj70",
+      "file": "Screen Shot 2021-05-05 at 2.27.22 PM.png",
+      "title": "Web traffic by country table",
+      "description": "Traffic card with visit metrics and a country share and rank table.",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "7218574f921b20d7"
+    },
+    {
+      "id": "p2t9x1ea",
+      "file": "Screen Shot 2021-05-05 at 2.27.25 PM.png",
+      "title": "Interest signals and IT spend cards",
+      "description": "Bottom of technology tab with two partner data cards, unlock links and the site footer.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar",
+        "Divider"
+      ],
+      "hash": "f4ffeccf329cbe73"
+    },
+    {
+      "id": "e89kpgsd",
+      "file": "Screen Shot 2021-05-05 at 2.27.29 PM.png",
+      "title": "Signals and news tab",
+      "description": "Leadership hire table above a dated list of news articles, with upgrade sidebar.",
+      "tags": [
+        "Product Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "e404a60b01f20805"
+    },
+    {
+      "id": "jw3t4ee8",
+      "file": "Screen Shot 2021-05-05 at 2.27.33 PM.png",
+      "title": "Company events attended section",
+      "description": "News list end and a grid of event logos with role and date above the footer.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Table"
+      ],
+      "hash": "2189220565f4eace"
+    }
+  ]
+}

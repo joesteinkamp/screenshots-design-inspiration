@@ -1,0 +1,327 @@
+{
+  "name": "Serial Box",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Image-heavy",
+    "Minimalist"
+  ],
+  "tags": [
+    "Horizontal Scroll",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "tkqk7c7n",
+      "file": "IMG_6704.png",
+      "title": "Serial fiction home with featured title",
+      "description": "Home with large comic cover art, read and listen buttons and a Trending Now cover carousel.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "733a5425752f8a30"
+    },
+    {
+      "id": "vbgx8j9k",
+      "file": "IMG_6705.png",
+      "title": "Trending, new and preorder cover rows",
+      "description": "Home scrolled to emoji-labelled carousels of trending, newest and preorder serial covers.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Banner",
+        "Icon",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a5e57123f7f9ec2d"
+    },
+    {
+      "id": "7aeq3g72",
+      "file": "IMG_6706.png",
+      "title": "Genre and bingeable cover carousels",
+      "description": "Home scrolled to sci-fi best sellers, bingeable picks and a women-led themed row.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "dbe0d6178e440f14"
+    },
+    {
+      "id": "rkmsz6me",
+      "file": "IMG_6707.png",
+      "title": "Themed rows including classic books",
+      "description": "Home scrolled to bingeable, themed and classics carousels, the classics using coloured silhouette covers.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3ce2b1b967ee9e23"
+    },
+    {
+      "id": "dnxmp8k0",
+      "file": "IMG_6708.png",
+      "title": "All serials catalogue cards",
+      "description": "List of cards with cover, genre, title, blurb, credits and Listen and Read buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "28a8b4e83b60d024"
+    },
+    {
+      "id": "7fet7rdf",
+      "file": "IMG_6709.png",
+      "title": "Empty library with browse button",
+      "description": "Library screen with a small icon, empty message, red Browse All Serials button and outlined Try Again.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "4a777a3df7fd70de"
+    },
+    {
+      "id": "pjw62vgn",
+      "file": "IMG_6710.png",
+      "title": "More menu with account and support",
+      "description": "Settings list with restore purchases, help, review, contact, legal rows and sign out beside the account email.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "f344046dc843775b"
+    },
+    {
+      "id": "rr9aqm43",
+      "file": "IMG_6711.png",
+      "title": "Episode title page in reader",
+      "description": "Starry full-page episode number with header, progress slider and toolbar for info, share, text and audio.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Hero Image",
+        "Slider",
+        "Icon",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "46f2cd941eaa1355"
+    },
+    {
+      "id": "kte40tf1",
+      "file": "IMG_6712.png",
+      "title": "Episode reader opening with recap link",
+      "description": "Serif reading page with a red previously-on recap prompt, location heading and completion percentage.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "3e8d6cbee3345d9c"
+    },
+    {
+      "id": "kr84kvyg",
+      "file": "IMG_6713.png",
+      "title": "Reading page with progress percentage",
+      "description": "Plain serif text page with no controls and a percentage complete in the corner.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "e844f57a9aeb8b6e"
+    },
+    {
+      "id": "x8gkzn1e",
+      "file": "IMG_6714.png",
+      "title": "Reader text size, style and color panel",
+      "description": "Bottom panel over the text with smaller or larger, page or scroll, and light or dark options.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "b4596d761ac3e970"
+    },
+    {
+      "id": "8t0frzzf",
+      "file": "IMG_6715.png",
+      "title": "Audio playback with download progress",
+      "description": "Episode art over a player showing download percentage, 30-second skips, pause, speed and a switch to reading.",
+      "tags": [
+        "Loading",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "c381b87be9d0ba53"
+    },
+    {
+      "id": "52fbshs2",
+      "file": "IMG_6716.png",
+      "title": "Last page of an episode",
+      "description": "Final dialogue lines and a copyright line near 96 percent complete.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "2d76938debabb580"
+    },
+    {
+      "id": "0t2bae9t",
+      "file": "IMG_6717.png",
+      "title": "End of episode purchase prompt",
+      "description": "Continue the story screen with a reaction image, coming soon note, Buy season button and outlined sample button.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "e7430e8ef1667942"
+    },
+    {
+      "id": "3mv3sjf8",
+      "file": "IMG_6718.png",
+      "title": "New episode notification opt-in dialog",
+      "description": "Alert with No thanks and Notify me over the dimmed reader asking to announce new episodes.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Dialog"
+      ],
+      "hash": "8e77afecde365ba4"
+    },
+    {
+      "id": "67zwrg5p",
+      "file": "IMG_6719.png",
+      "title": "Notification alert over serial home",
+      "description": "The iOS notification permission alert over the dimmed home screen with a mini player.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0db1053cf2279e06"
+    },
+    {
+      "id": "ktsr9ny9",
+      "file": "IMG_6720.png",
+      "title": "Home with persistent mini player",
+      "description": "Featured serial home with read and listen buttons and a mini player docked above the tab bar.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "84ae0ee454815eed"
+    },
+    {
+      "id": "crs0p2ct",
+      "file": "IMG_6721.png",
+      "title": "Library card for an in-progress serial",
+      "description": "Library entry showing last read episode, listen and read icons, season purchase status and a View button.",
+      "tags": [
+        "My Account & Profile",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Card",
+        "Tab"
+      ],
+      "hash": "9ca50c8aa5bd8e97"
+    },
+    {
+      "id": "ar8re6pr",
+      "file": "IMG_6722.png",
+      "title": "Series page with episode nearly finished",
+      "description": "Series detail with banner, read, listen and buy buttons, episode progress at 93 percent, synopsis and mini player.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "370d90f7108d0063"
+    },
+    {
+      "id": "e358k8kh",
+      "file": "IMG_6723.png",
+      "title": "Series page with first episode complete",
+      "description": "The same series page with episode progress at 100 percent and the mini player moved to episode two.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "31a2d266b145d139"
+    },
+    {
+      "id": "73f0xwc2",
+      "file": "IMG_6724.png",
+      "title": "Fiction app welcome with sign-up and log in",
+      "description": "Welcome card on a red backdrop with a book logo and tagline, a filled Sign Up Free button and outlined Log In.",
+      "tags": [
+        "Home",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1730ad0c90390005"
+    },
+    {
+      "id": "7w7reend",
+      "file": "IMG_6725.png",
+      "title": "Log in card with social and email",
+      "description": "Closable card with Facebook and Google buttons, email and password fields, a disabled Log In button and forgot password link.",
+      "tags": [
+        "Login",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "04b8c1f04a68a549"
+    }
+  ]
+}

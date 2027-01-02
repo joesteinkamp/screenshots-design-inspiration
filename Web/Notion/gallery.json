@@ -1,0 +1,523 @@
+{
+  "name": "Notion",
+  "category": "Notes & Documents",
+  "styles": [
+    "Minimalist",
+    "Clean"
+  ],
+  "tags": [
+    "Modular",
+    "Documentation",
+    "Workspace",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "zy8t6hc9",
+      "file": "Screen Shot 2021-01-05 at 9.16.25 AM.png",
+      "title": "Reading list database table",
+      "description": "Workspace sidebar beside a page with a callout and a table of media with type, status and author tags.",
+      "tags": [
+        "Home",
+        "Table",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "da9281da957839b7"
+    },
+    {
+      "id": "7v488wjg",
+      "file": "Screen Shot 2021-01-05 at 9.17.00 AM.png",
+      "title": "Template gallery modal previewing a journal",
+      "description": "Dimmed page behind a preview with tagged entries, a category list of templates and a use button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "31e9bce7ff336483"
+    },
+    {
+      "id": "j9arnnt9",
+      "file": "Screen Shot 2021-01-05 at 9.17.15 AM.png",
+      "title": "Career ladder page with cover photo",
+      "description": "Document with stair cover image, emoji icon and a locked list of roles tagged by level and track.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Table"
+      ],
+      "hash": "fba3fc4d9f85d439"
+    },
+    {
+      "id": "yvm9pk5w",
+      "file": "Screen Shot 2021-01-05 at 9.17.47 AM.png",
+      "title": "Database views menu inside page modal",
+      "description": "Peek window with a donut chart and signals list, a menu of saved views open over it.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "c763c45bb7b421f3"
+    },
+    {
+      "id": "kzcyj8cp",
+      "file": "Screen Shot 2021-01-05 at 9.18.18 AM.png",
+      "title": "References table with long links",
+      "description": "Database table of names, wrapped URLs and pink type tags under view, filter and sort controls.",
+      "tags": [
+        "Note Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Avatar"
+      ],
+      "hash": "efe9a85a97583ebd"
+    },
+    {
+      "id": "cj246t1z",
+      "file": "Screen Shot 2021-01-05 at 9.18.31 AM.png",
+      "title": "Page updates panel over table",
+      "description": "Activity popover with follow and chat channel toggles and a dated edit history beside the references table.",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "c574b6792a34e558"
+    },
+    {
+      "id": "7v2z6qpw",
+      "file": "Screenshot 2025-05-14 at 12.01.34 PM.png",
+      "title": "AI for work announcement modal with feature cards",
+      "description": "Feature launch modal over a dimmed doc page, with a two-by-two grid of expandable cards for search, meeting notes, research and other upgrades, and a Try now button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "d9253efc55dd7219"
+    },
+    {
+      "id": "wnwhav5a",
+      "file": "Screenshot 2025-05-14 at 12.01.37 PM.png",
+      "title": "Enterprise search card expanded in launch modal",
+      "description": "Announcement modal with one feature enlarged: a search demo showing results by source app and a Try it now button, with the other features as small tabs below.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "c8f8b054883c9998"
+    },
+    {
+      "id": "qv4k3y26",
+      "file": "Screenshot 2025-05-14 at 12.01.42 PM.png",
+      "title": "AI meeting notes card expanded in launch modal",
+      "description": "Announcement modal with the meeting notes feature enlarged, previewing a transcript with a recording waveform and Stop button above tabs for the other features.",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "c0824f15f14826fc"
+    },
+    {
+      "id": "9qbzvj1a",
+      "file": "Screenshot 2025-05-14 at 12.01.45 PM.png",
+      "title": "Research mode card expanded in launch modal",
+      "description": "Announcement modal with the research feature enlarged, showing a prompt and a step-by-step progress preview of pages searched, above tabs for the other features.",
+      "tags": [
+        "Feature Info",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Toast"
+      ],
+      "hash": "c13b1da78bcfd0ac"
+    },
+    {
+      "id": "wx6gjyhg",
+      "file": "Screenshot 2025-05-14 at 12.01.48 PM.png",
+      "title": "More upgrades card listing new release features",
+      "description": "Announcement modal with the last card expanded into a release summary: an icon list of new features beside a paper plane drawing and a Learn more button.",
+      "tags": [
+        "Feature Info",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "04dd20f75ff405e2"
+    },
+    {
+      "id": "qt8wvnc4",
+      "file": "screenshot-www.notion.so-2020.03.31-21_10_08.png",
+      "title": "Trashed page with red restore banner",
+      "description": "Document page with sidebar and a red banner saying it is in Trash, offering Restore Page and Delete Permanently above headings and numbered process steps.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Link",
+        "Page Control"
+      ],
+      "hash": "094f64ca388f9794"
+    },
+    {
+      "id": "4vp8hr4n",
+      "file": "screenshot-www.notion.so-2020.03.31-21_10_18.png",
+      "title": "Help menu popover on a trashed document",
+      "description": "Bottom-right help button opened into a menu with support guide, message, keyboard shortcuts, what's new and version info over a trashed doc.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "9bc83899d74622a6"
+    },
+    {
+      "id": "zsa43gyc",
+      "file": "screenshot-www.notion.so-2020.03.31-21_10_40.png",
+      "title": "Page options menu with font style and toggles",
+      "description": "Top-right overflow menu open with three font styles, toggles for small text, full width and page lock, and actions such as copy link, export and move.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "31b7e2603e16c397"
+    },
+    {
+      "id": "f65n3z6v",
+      "file": "screenshot-www.notion.so-2020.03.31-21_11_06.png",
+      "title": "Favorited document listed in sidebar, page in trash",
+      "description": "Research process doc with a Favorites section now in the sidebar and a Favorited check in the header, under the red Trash banner.",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "0831cc5c7c7f634e"
+    },
+    {
+      "id": "4n0y435t",
+      "file": "screenshot-www.notion.so-2020.03.31-21_12_04.png",
+      "title": "Page icon emoji picker popover",
+      "description": "Emoji picker opened on a page icon, with tabs for emoji, image upload and link, a filter field, Random and Remove actions, and a grid of faces.",
+      "tags": [
+        "Note Detail",
+        "Accordion",
+        "Button",
+        "Card",
+        "Divider",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "c6053cba17428791"
+    },
+    {
+      "id": "1v7rzf1f",
+      "file": "screenshot-www.notion.so-2020.03.31-21_12_31.png",
+      "title": "Share popover with public and workspace access",
+      "description": "Sharing panel under the header with a public access toggle off, workspace access row, and Invite a person and Copy page link buttons.",
+      "tags": [
+        "Note Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Card",
+        "Icon"
+      ],
+      "hash": "bfcf0c8a21535a6d"
+    },
+    {
+      "id": "dww6j889",
+      "file": "screenshot-www.notion.so-2020.03.31-21_13_01.png",
+      "title": "Quick find modal showing recent pages",
+      "description": "Search overlay with an empty field, a list of recently viewed pages with breadcrumb paths, and keyboard hints in the footer over a dimmed page.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "8ea66e7e3012218a"
+    },
+    {
+      "id": "9m33n64x",
+      "file": "screenshot-www.notion.so-2020.03.31-21_13_40.png",
+      "title": "Search results for a partial word query",
+      "description": "Search modal with typed query, sort control, Add Filter link and a list of matching pages with highlighted letters and a result count.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Table"
+      ],
+      "hash": "d021a4fc90e82e46"
+    },
+    {
+      "id": "6b1ypapd",
+      "file": "screenshot-www.notion.so-2020.03.31-21_13_54.png",
+      "title": "Search sort order dropdown open",
+      "description": "Search modal with its sort menu expanded, offering best matches, last edited and created orderings, with the current choice checked.",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Icon"
+      ],
+      "hash": "af4f209fb7e88976"
+    },
+    {
+      "id": "p9f3t4f6",
+      "file": "screenshot-www.notion.so-2020.03.31-21_14_07.png",
+      "title": "Search modal with filter side panel",
+      "description": "Search results beside a filter column with a title-only toggle, quick filters and more filters such as created by and last edited.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Divider",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "67e9b061aff5030d"
+    },
+    {
+      "id": "x22v1b6k",
+      "file": "screenshot-www.notion.so-2020.03.31-21_14_47.png",
+      "title": "Search filtered to the current page",
+      "description": "Search modal scoped to one page, with an in-page chip in the filter column and four results showing text snippets with the match in bold.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Dropdown Menu",
+        "Divider"
+      ],
+      "hash": "2aacc7b5ec7bf866"
+    },
+    {
+      "id": "7hkjjdwk",
+      "file": "screenshot-www.notion.so-2020.03.31-21_15_16.png",
+      "title": "In-page search with a highlighted result row",
+      "description": "Same page-scoped search results with one row highlighted by keyboard or hover, showing an enter icon, beside the filter column.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Dropdown Menu",
+        "Divider"
+      ],
+      "hash": "5ff419fd01aad4c5"
+    },
+    {
+      "id": "9yg35avc",
+      "file": "screenshot-www.notion.so-2020.03.31-21_15_54.png",
+      "title": "Workspace updates panel with activity feed",
+      "description": "All Updates popover with Inbox, Following, All and Archived tabs, listing edit and deletion events with avatars, timestamps and struck-through deleted pages.",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b659cd027d770565"
+    },
+    {
+      "id": "9ey3x56h",
+      "file": "screenshot-www.notion.so-2020.03.31-21_16_43.png",
+      "title": "Account settings modal with photo and name fields",
+      "description": "Settings dialog with a left menu of personal and workspace sections; the account pane has photo upload, email, name fields, password and Update button.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "432e47470e2c3613"
+    },
+    {
+      "id": "pn5w0jcn",
+      "file": "screenshot-www.notion.so-2020.03.31-21_16_51.png",
+      "title": "Notification settings with push and email toggles",
+      "description": "Settings dialog on the notifications pane, with two switched-on toggles for mobile push and email alerts beside the settings menu.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Button",
+        "Divider"
+      ],
+      "hash": "410178ce2236e1e9"
+    },
+    {
+      "id": "k5p43z44",
+      "file": "screenshot-www.notion.so-2020.03.31-21_17_01.png",
+      "title": "Connected apps settings with Connect links",
+      "description": "Settings dialog listing file, notebook and task apps that can be connected, each with an icon, short purpose and Connect link.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Icon",
+        "Link",
+        "Dropdown Menu"
+      ],
+      "hash": "15dfd0e57b0d9fc5"
+    },
+    {
+      "id": "n3xdjret",
+      "file": "screenshot-www.notion.so-2020.03.31-21_17_34.png",
+      "title": "Workspace settings with domain and export",
+      "description": "Settings dialog with workspace name, icon, URL field, allowed email domain chips, an export content button and Update and Cancel.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "b0dfc55191c0e8ba"
+    },
+    {
+      "id": "7qz41y91",
+      "file": "screenshot-www.notion.so-2020.03.31-21_18_49.png",
+      "title": "Research process document in dark mode",
+      "description": "Doc page in dark mode with sidebar, disc page icon, tip callout, table of contents and section headings.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Side Navigation",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "af04e1529c2818b4"
+    },
+    {
+      "id": "0ab3ya65",
+      "file": "screenshot-www.notion.so-2020.03.31-21_19_14.png",
+      "title": "Docs database list view, dark mode",
+      "description": "Database page in dark mode with intro text, view switcher, filter and sort controls and a single row tagged with status and type; sidebar shows the saved views.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5cb24ee14522d803"
+    },
+    {
+      "id": "76ajfaer",
+      "file": "screenshot-www.notion.so-2020.03.31-21_19_26.png",
+      "title": "Database filter popover on a docs list",
+      "description": "Dark mode database page with the Filter popover open, showing a name contains value rule, a remove control and Add a filter.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Search Bar"
+      ],
+      "hash": "436919cd1e41e498"
+    },
+    {
+      "id": "4n7fvner",
+      "file": "screenshot-www.notion.so-2020.03.31-21_20_34.png",
+      "title": "Status property dropdown in new page modal",
+      "description": "Dark mode peek modal of an untitled database entry, with property rows and a status picker listing colored options from proposed to archived.",
+      "tags": [
+        "Home",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "3859789d5b68186f"
+    },
+    {
+      "id": "bfkf4pvd",
+      "file": "screenshot-www.notion.so-2020.03.31-21_21_09.png",
+      "title": "Template preview modal with category sidebar",
+      "description": "Dark mode template picker previewing a meeting notes database, with a Use This Template button and a collapsible list of template categories.",
+      "tags": [
+        "Note Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Dropdown Menu"
+      ],
+      "hash": "4dcba19b28f610f5"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "BitLife",
+  "category": "Entertainment",
+  "styles": [
+    "Icon-rich"
+  ],
+  "tags": [
+    "Game UI",
+    "Progress Indicator",
+    "Tab Bar Navigation",
+    "Dashboard",
+    "Statistics",
+    "Profile",
+    "Simulation"
+  ],
+  "screenshots": [
+    {
+      "id": "geawh548",
+      "file": "20181125_043015000_iOS.png",
+      "title": "Life simulator log in the early career years",
+      "description": "Text-based life game with a red header, character bar with balance, yearly event log, big Age button and four stat bars all full.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "87db2a80b01d47e4"
+    },
+    {
+      "id": "mgmsa54k",
+      "file": "20181129_051835000_iOS.png",
+      "title": "Life log with illness and casino events",
+      "description": "Same game screen later on, logging medical treatments and a casino win, with health slightly below full.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "707defe4beedf3d4"
+    },
+    {
+      "id": "q6bvzthm",
+      "file": "20181129_052036000_iOS.png",
+      "title": "Life log with a home purchase",
+      "description": "Later ages in the event log including a mortgage and house purchase, above job, assets and activity tabs.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "c3943597da694d02"
+    }
+  ]
+}

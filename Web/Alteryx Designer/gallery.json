@@ -1,0 +1,123 @@
+{
+  "name": "Alteryx Designer",
+  "category": "Analytics & Data",
+  "styles": [
+    "Technical",
+    "Information-dense"
+  ],
+  "tags": [
+    "Node-based Canvas",
+    "Workflow Builder",
+    "Functional",
+    "Canvas"
+  ],
+  "screenshots": [
+    {
+      "id": "6gtt6dqh",
+      "file": "Accelerate-Outcomes-Low-Code-No-Code.gif",
+      "title": "Assisted modeling tutorial with step accordion",
+      "description": "Low-resolution desktop app window introducing guided model building, with a start button and collapsible numbered steps beside an example table.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Table",
+        "Banner"
+      ],
+      "hash": "ae427b66ff4d4e53"
+    },
+    {
+      "id": "jdpt0g5v",
+      "file": "Automate-Actions.gif",
+      "title": "Workflow canvas building a thematic map report",
+      "description": "Desktop analytics canvas with a tool ribbon on top and connected icon nodes with captions, a Run button and results bar.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Divider"
+      ],
+      "hash": "31d79ba2842c44d1"
+    },
+    {
+      "id": "4tnsxh6s",
+      "file": "Automate-Business-Processes-_v2.gif",
+      "title": "Promo slide on automation bot integration",
+      "description": "Presentation-style slide with a centered headline above a small, dense multi-section workflow diagram.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "dd8dd8db465da01d"
+    },
+    {
+      "id": "ywny12a6",
+      "file": "Enrich-Insights-Location-Intelligence.gif",
+      "title": "Annotated workflow with labelled data stages",
+      "description": "Zoomed canvas with stages for data access, preparation, blending and spatial analysis, with rows for your, enterprise and cloud data.",
+      "tags": [
+        "Canvas",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "d58061af72a771dd"
+    },
+    {
+      "id": "vd8myt5t",
+      "file": "Experience-Faster-Smarter-Data-Prep-copy.gif",
+      "title": "File connection dialog with supported types",
+      "description": "Data connections panel with recent, saved and files tabs, a drag and drop select button and columns of file format links.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Dropdown Menu",
+        "Banner"
+      ],
+      "hash": "b410b5e030b68f15"
+    },
+    {
+      "id": "5b1mx7fb",
+      "file": "Speed-Text-Mining-PDF.gif",
+      "title": "Scanned profit and loss statement document",
+      "description": "Not an app screen: a financial statement page with two years of figures and a footnote, shown under a blue bar.",
+      "tags": [
+        "Other Content",
+        "Text Field",
+        "Table",
+        "Avatar"
+      ],
+      "hash": "a35de64f814570b4"
+    },
+    {
+      "id": "yt8mhadq",
+      "file": "Visualize-and-Profile-HQ-Data.gif",
+      "title": "Demand forecasting workflow with annotated nodes",
+      "description": "Canvas with parallel data inputs that are filtered, summarized and joined, each node captioned, beneath the tool ribbon.",
+      "tags": [
+        "Canvas",
+        "Tile",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tab",
+        "Segmented Control"
+      ],
+      "hash": "416543bc43a06eb9"
+    }
+  ]
+}

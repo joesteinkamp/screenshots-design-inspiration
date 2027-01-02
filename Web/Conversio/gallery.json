@@ -1,0 +1,77 @@
+{
+  "name": "Conversio",
+  "category": "Marketing & CRM",
+  "styles": [],
+  "tags": [
+    "E-commerce Marketing",
+    "Marketing/Receipt Templates",
+    "Form-heavy Logic",
+    "Grid Layout",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "1mvfnwtb",
+      "file": "light.png",
+      "title": "Customer segment criteria builder",
+      "description": "Email tool form with a segment name, green quick suggestion buttons, editable condition rows, Add Criteria and Save Segment.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Slider",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "ff9dac75036a0245"
+    },
+    {
+      "id": "fevw8kzh",
+      "file": "recipe_list.png",
+      "title": "Email workflow recipe cards",
+      "description": "Stacked recipe cards with descriptions, tags, prerequisite notes and Use Recipe buttons.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "69f17a5a63f32f62"
+    },
+    {
+      "id": "nergh4kp",
+      "file": "reviews_widget-1.png",
+      "title": "Product review widgets on web and mobile",
+      "description": "Marketing mockup of a bike shop page with product tiles and review cards, overlapped by a phone review form.",
+      "tags": [
+        "Shop & Storefront",
+        "Card",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "f73ecb8dd9645fb7"
+    },
+    {
+      "id": "nkan1cer",
+      "file": "workflowrecipe_long.png",
+      "title": "Recipe expanding into automation flowchart",
+      "description": "A subscriber recipe card with an arrow down to a branching workflow of wait, split and send email steps.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile",
+        "Accordion",
+        "Card"
+      ],
+      "hash": "3bf7b1c53cb941d0"
+    }
+  ]
+}

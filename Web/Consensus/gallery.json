@@ -1,0 +1,75 @@
+{
+  "name": "Consensus",
+  "category": "Research & Search",
+  "styles": [
+    "Professional"
+  ],
+  "tags": [
+    "AI-driven Search",
+    "Card Layout",
+    "Multi-column Results",
+    "Research-focused"
+  ],
+  "screenshots": [
+    {
+      "id": "g8dqfr8c",
+      "file": "Screenshot 2024-03-27 at 4.20.22 PM.png",
+      "title": "Research answer with summary and meter panel",
+      "description": "Search results with synthesize toggles, a summary card beside a consensus meter that asks for a yes or no question, and a copilot write-up below.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Table"
+      ],
+      "hash": "7b30c494f8c36e47"
+    },
+    {
+      "id": "t1531nm6",
+      "file": "Screenshot 2024-03-27 at 4.20.31 PM.png",
+      "title": "AI write-up with cited key insights",
+      "description": "Scrolled copilot card with introduction, bulleted insights carrying numbered citations, a conclusion and an Export csv link.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "383af35eb6a7b57b"
+    },
+    {
+      "id": "02mqwkcd",
+      "file": "Screenshot 2024-03-27 at 4.20.36 PM.png",
+      "title": "Cited paper cards with study snapshots",
+      "description": "Result list of papers, each with a highlighted finding, source metadata and Save, Cite and Share actions.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "1b9bbc812636db00"
+    },
+    {
+      "id": "wmftap9g",
+      "file": "Screenshot 2024-03-27 at 4.21.08 PM.png",
+      "title": "Consensus meter answering a yes-no question",
+      "description": "Summary card next to a meter with yes, possibly and no bars, fully green for yes, above the copilot analysis.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "a4e3b30b6827bf1f"
+    }
+  ]
+}

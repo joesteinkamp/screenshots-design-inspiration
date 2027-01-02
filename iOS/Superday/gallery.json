@@ -1,0 +1,195 @@
+{
+  "name": "Superday",
+  "category": "Health & Fitness",
+  "styles": [
+    "Minimalist",
+    "Colorful",
+    "Light Mode"
+  ],
+  "tags": [
+    "Onboarding",
+    "Permission Dialog"
+  ],
+  "screenshots": [
+    {
+      "id": "zaasds34",
+      "file": "20190114_010314000_iOS.png",
+      "title": "Intro to automatic location-based activity tracking",
+      "description": "Onboarding step greeting the user above a sample timeline of Leisure and Work entries with durations, page dots and a Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1c9eb31153e432ff"
+    },
+    {
+      "id": "r4wgwdvq",
+      "file": "20190114_010320000_iOS.png",
+      "title": "Onboarding tip: tap to edit an entry",
+      "description": "Tour step showing a row of round colored category icons and a close button fanned over a faded timeline, above an Ok, got it button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Toast"
+      ],
+      "hash": "1e9a2a10e660ad3f"
+    },
+    {
+      "id": "ndjkeek2",
+      "file": "20190114_010327000_iOS.png",
+      "title": "Location permission prompt during onboarding",
+      "description": "iOS alert over a dimmed onboarding page asking for location access, with While Using, Always Allow and Don't Allow, and pointing hand emojis.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "09e618d6079c8591"
+    },
+    {
+      "id": "b20f2b6k",
+      "file": "20190114_010336000_iOS.png",
+      "title": "Motion and fitness permission prompt",
+      "description": "iOS alert asking for motion and fitness access over a dimmed onboarding page, with a note underneath stressing the permission matters.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "6a46a0e8dda8351b"
+    },
+    {
+      "id": "swfpa439",
+      "file": "20190114_010339000_iOS.png",
+      "title": "Timeline loading while finding location",
+      "description": "Faded empty timeline with scattered activity icons and a goal card behind a centered Finding your location message.",
+      "tags": [
+        "Empty State",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "20c2d82dcfd96a93"
+    },
+    {
+      "id": "0m13r2th",
+      "file": "20190114_010346000_iOS.png",
+      "title": "Daily activity timeline with goal prompt",
+      "description": "Home tab with a colored day bar, a single Leisure entry at zero minutes, a floating Set a goal card and a bottom tab bar.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "facfc6798aa2fdc4"
+    },
+    {
+      "id": "ch2c2qcp",
+      "file": "20190114_010355000_iOS.png",
+      "title": "Empty goals tab with Set a Goal link",
+      "description": "Goals tab asking what to achieve today in large type, with a green text link to set a goal above otherwise blank space.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "ae65e8b0a397c098"
+    },
+    {
+      "id": "kcje5pxt",
+      "file": "20190114_010357000_iOS.png",
+      "title": "Set daily goal card with duration picker",
+      "description": "Card modal with a horizontal minutes picker, a row of round activity category icons and a Set a goal button over the faded goals tab.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "61632ce3a2b36dab"
+    },
+    {
+      "id": "431ts625",
+      "file": "20190114_010416000_iOS.png",
+      "title": "Goal set confirmation asking for notifications",
+      "description": "Card over a faded goal screen congratulating the user and explaining why notifications help, with an Enable notifications button and close.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "b571c65946942773"
+    },
+    {
+      "id": "61742k07",
+      "file": "20190114_010420000_iOS.png",
+      "title": "Notification permission prompt over daily goal",
+      "description": "iOS alert with Allow and Don't Allow over a dimmed goals tab showing a 30-minute work goal and its progress bar at zero.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a9bbdb31e3d7d871"
+    },
+    {
+      "id": "gm10fm52",
+      "file": "20190114_010437000_iOS.png",
+      "title": "Weekly activity stats with donut chart",
+      "description": "Stats tab with a week switcher, a legend of toggleable activity categories, a single-color donut chart and a category percentage row.",
+      "tags": [
+        "Home",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "b64e6452f33a9ccc"
+    },
+    {
+      "id": "h98e6z5b",
+      "file": "20190114_010441000_iOS.png",
+      "title": "Minimal settings list with app version",
+      "description": "Settings tab with three chevron rows for feedback, rating and help, and the version number centered above the tab bar.",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "4c38fd1fb9937e9d"
+    },
+    {
+      "id": "yj22f2xq",
+      "file": "20190114_010459000_iOS.png",
+      "title": "Radial menu for adding an activity",
+      "description": "Timeline with an open floating action button fanning labeled round category icons in an arc, including Leisure, Sleep, School and Kids.",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Tile"
+      ],
+      "hash": "5d2ddef74112cb66"
+    }
+  ]
+}

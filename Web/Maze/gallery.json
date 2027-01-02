@@ -1,0 +1,625 @@
+{
+  "name": "Maze",
+  "category": "Research & Search",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Product-focused",
+    "Dashboard",
+    "SaaS",
+    "Analytics",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "vaw74m7h",
+      "file": "Screen Shot 2020-04-20 at 9.46.03 PM.png",
+      "title": "Test builder with preview button tooltip",
+      "description": "Usability test editor with block list, mission form and prototype preview, and a tooltip explaining preview mode.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Table",
+        "Dropdown Menu"
+      ],
+      "hash": "0f2788c777d4de93"
+    },
+    {
+      "id": "3m7k8ydv",
+      "file": "Screen Shot 2020-04-20 at 9.46.10 PM.png",
+      "title": "Test builder with start testing tooltip",
+      "description": "Same mission editor with a small tooltip under Start Testing saying it makes the test live and records sessions.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Table",
+        "Toast"
+      ],
+      "hash": "d190e04b11f31a3c"
+    },
+    {
+      "id": "36rhjd6d",
+      "file": "Screen Shot 2020-04-21 at 3.13.23 PM.png",
+      "title": "Usability score breakdown popover on report",
+      "description": "Results report with legend and mission cards, and a popover itemising bounce, misclick and duration penalties.",
+      "tags": [
+        "Feature Info",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Progress Indicator",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "e9238e241b9b1235"
+    },
+    {
+      "id": "3q54k32k",
+      "file": "Screen Shot 2020-04-21 at 3.13.52 PM.png",
+      "title": "Mission results metrics with score popover",
+      "description": "Mission detail showing testers, misclick rate, duration and success stats, a side summary card and the score breakdown open.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Table",
+        "Icon"
+      ],
+      "hash": "4c958573dd53a928"
+    },
+    {
+      "id": "h4y7eejp",
+      "file": "screenshot-maze.design-2020.04.20-21_43_21.png",
+      "title": "Builder with prototype embed not found",
+      "description": "Empty mission form with the preview showing a design file access error and a floating how-to video card.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Toast",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "8f493239fc894f4b"
+    },
+    {
+      "id": "983n1vbm",
+      "file": "screenshot-maze.design-2020.04.20-21_44_15.png",
+      "title": "Builder validation error with video helper",
+      "description": "Required task field and block outlined red, status says changes needed, with prototype preview and tutorial video overlay.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Banner",
+        "Toast"
+      ],
+      "hash": "703ba22ba2ef8384"
+    },
+    {
+      "id": "1byd0nj4",
+      "file": "screenshot-maze.design-2020.04.20-21_44_25.png",
+      "title": "Builder with unfilled mission flagged",
+      "description": "Mission block with warning icon and required message, empty path prompt and the prototype shown at right.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile",
+        "Card"
+      ],
+      "hash": "d309f8d069b5db19"
+    },
+    {
+      "id": "g3kn84kt",
+      "file": "screenshot-maze.design-2020.04.20-21_46_23.png",
+      "title": "Tester welcome screen with three steps",
+      "description": "Preview banner above a split page with greeting bubbles at left, numbered instructions and a loading Get Started button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "034675330f1c99fa"
+    },
+    {
+      "id": "ke08ekps",
+      "file": "screenshot-maze.design-2020.04.20-21_46_40.png",
+      "title": "Mission instructions card in preview mode",
+      "description": "Task card over the dimmed prototype with Get Started, topped by a banner saying interactions are not recorded.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "6bb9044856a07f60"
+    },
+    {
+      "id": "bt7z62bg",
+      "file": "screenshot-maze.design-2020.04.20-21_46_48.png",
+      "title": "Mission instructions card during live test",
+      "description": "Same task card over the dimmed prototype without the preview banner, with a chat bubble button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4a4f18c43e39e567"
+    },
+    {
+      "id": "b2myef3q",
+      "file": "screenshot-maze.design-2020.04.20-21_47_16.png",
+      "title": "Prototype under test filling a request form",
+      "description": "Tester view of a research app prototype with filter bar, transcript list and a request calls form, framed by purple bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "26b3c54ed9d48b9e"
+    },
+    {
+      "id": "qqddkp69",
+      "file": "screenshot-maze.design-2020.04.20-21_53_28.png",
+      "title": "Mission completed well done card",
+      "description": "Card with a check circle over the dimmed prototype confirming the mission and offering Continue.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "47a845355fbbda43"
+    },
+    {
+      "id": "hkvaqavc",
+      "file": "screenshot-maze.design-2020.04.20-21_53_38.png",
+      "title": "Test thank you screen with illustration",
+      "description": "End screen with trophy, thank you message at left and an isometric marble run illustration at right.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Avatar",
+        "Banner",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Logo"
+      ],
+      "hash": "61aa72fea6abaa63"
+    },
+    {
+      "id": "9ny62486",
+      "file": "screenshot-maze.design-2020.04.20-21_54_00.png",
+      "title": "Add block type picker in builder",
+      "description": "Open menu of block types including mission, yes or no, opinion scale, multiple choice, open question and context screen.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "2db18b6b4224d69b"
+    },
+    {
+      "id": "296pajan",
+      "file": "screenshot-maze.design-2020.04.20-21_55_14.png",
+      "title": "Opinion scale editor with empty labels",
+      "description": "Question settings with image toggle, label fields, step slider and scale type, beside a live one to five preview.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "31f4f60a129da793"
+    },
+    {
+      "id": "jry1e5rx",
+      "file": "screenshot-maze.design-2020.04.20-21_56_41.png",
+      "title": "Opinion scale with agreement labels filled",
+      "description": "Same editor with disagree, neither and agree labels entered and shown under the preview's numbered boxes.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Radio Button",
+        "Button",
+        "Rating Control",
+        "Checkbox"
+      ],
+      "hash": "6d38cbdaa57cd796"
+    },
+    {
+      "id": "2313y64k",
+      "file": "screenshot-maze.design-2020.04.20-21_57_32.png",
+      "title": "Tester opinion scale question overlay",
+      "description": "Five-point ease of use question card with disabled Continue over the dimmed prototype.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Dialog"
+      ],
+      "hash": "f0e87e430925e1bc"
+    },
+    {
+      "id": "nv3am2b7",
+      "file": "screenshot-maze.design-2020.04.21-14_52_29.png",
+      "title": "Confirm before going live modal",
+      "description": "Dialog with path illustration warning no changes are possible afterwards, with Maybe later and confirm buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "8d857ac5b2e3294c"
+    },
+    {
+      "id": "7y31gydp",
+      "file": "screenshot-maze.design-2020.04.21-14_52_42.png",
+      "title": "Test is live sharing options",
+      "description": "Celebration headline at left with cards to copy the link, hire testers or share socially, plus a help video overlay.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Text Field",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "f5263437a3c35ddb"
+    },
+    {
+      "id": "jdykmqv5",
+      "file": "screenshot-maze.design-2020.04.21-14_52_51.png",
+      "title": "Share test link modal with options",
+      "description": "Dialog with link and copy button, tester tracking and unique session toggles, and URL tag guidance.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast",
+        "Link"
+      ],
+      "hash": "ff618d539e0fe8ee"
+    },
+    {
+      "id": "9zggcyyv",
+      "file": "screenshot-maze.design-2020.04.21-14_57_47.png",
+      "title": "First mission results with tutorial video",
+      "description": "Results tab with direct, indirect and give-up percentages, aggregated paths and a floating video on analysing results.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "8b5f903dbdb30b8b"
+    },
+    {
+      "id": "rw4bedac",
+      "file": "screenshot-maze.design-2020.04.21-15_00_31.png",
+      "title": "One-response results with analysis video card",
+      "description": "Mission results showing full direct success for one tester, duration and misclick rate, and a video card at lower right.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "8b5f903dbdb30b8b"
+    },
+    {
+      "id": "5qb0sk90",
+      "file": "screenshot-maze.design-2020.04.21-15_00_38.png",
+      "title": "Mission success metrics and aggregated paths",
+      "description": "Results view with three outcome tiles and path thumbnails for one tester, with no video overlay.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "28b0e529097db154"
+    },
+    {
+      "id": "ybdfn1s9",
+      "file": "screenshot-maze.design-2020.04.21-15_02_59.png",
+      "title": "Click heatmap viewer with screen metrics",
+      "description": "Full overlay with path thumbnails, a heatmap on the prototype screen, misclick and time stats and an empty click areas box.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "489236b68ddbed47"
+    },
+    {
+      "id": "g74zfdfc",
+      "file": "screenshot-maze.design-2020.04.21-15_03_30.png",
+      "title": "Tester paths table with outcomes",
+      "description": "Scrolled results listing each tester's time, outcome, duration, misclicks and path thumbnails.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "2345c3be7189c86a"
+    },
+    {
+      "id": "7c5r37p8",
+      "file": "screenshot-maze.design-2020.04.21-15_03_46.png",
+      "title": "Opinion scale results bar distribution",
+      "description": "Five columns showing response percentages from strongly disagree to strongly agree, with a responses section below.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "b78e7d86f5042534"
+    },
+    {
+      "id": "941cqf49",
+      "file": "screenshot-maze.design-2020.04.21-15_04_05.png",
+      "title": "Test settings side drawer",
+      "description": "Right panel with premium export and password options, prototype scaling and delay toggles, and a danger zone.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Slider",
+        "Toast"
+      ],
+      "hash": "eb0d8cb574024f47"
+    },
+    {
+      "id": "2e689p9j",
+      "file": "screenshot-maze.design-2020.04.21-15_04_15.png",
+      "title": "Upgrade needed tooltip in settings drawer",
+      "description": "Scrolled settings with a fading upgrade notice over the toggles, then recording stop and delete buttons.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Toast"
+      ],
+      "hash": "150d9b5455b4d71e"
+    },
+    {
+      "id": "psdg155x",
+      "file": "screenshot-maze.design-2020.04.21-15_11_43.png",
+      "title": "Usability report cover with score",
+      "description": "Report landing with title, block and tester counts, an orange score circle, 3D chart art and a Share Report button.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "d6f7967154371453"
+    },
+    {
+      "id": "g6987ggg",
+      "file": "screenshot-maze.design-2020.04.21-15_12_32.png",
+      "title": "Shareable usability report hero",
+      "description": "Identical-looking report header with prototype name, last refreshed time, usability score and feedback prompt in the corner.",
+      "tags": [
+        "Home",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "d6f7967154371453"
+    },
+    {
+      "id": "8954fhpf",
+      "file": "screenshot-maze.design-2020.04.21-15_15_42.png",
+      "title": "Path flow diagram in mission report",
+      "description": "Report section mapping tester flow between two screen thumbnails with a path legend and success analysis heading below.",
+      "tags": [
+        "Home",
+        "Accordion",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "d36f2e35228a231e"
+    },
+    {
+      "id": "n53natpk",
+      "file": "screenshot-t.maze.design-2020.04.21-14_54_15.png",
+      "title": "Tester welcome steps with active button",
+      "description": "Split welcome page with three numbered instructions and an enabled Get Started button, without a preview banner.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e5527ceba2bac60b"
+    },
+    {
+      "id": "61arntsn",
+      "file": "screenshot-t.maze.design-2020.04.21-14_54_25.png",
+      "title": "Mission card with two-step progress bar",
+      "description": "Task instructions card showing the first of two progress segments over the dimmed prototype.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5d3a19b0d5adea87"
+    },
+    {
+      "id": "p1r1wrcj",
+      "file": "screenshot-t.maze.design-2020.04.21-14_55_33.png",
+      "title": "Create project mission prompt for tester",
+      "description": "Card with task name and description, a hint about the bottom bar and Get Started, over a greyed research app.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5d3a19b0d5adea87"
+    },
+    {
+      "id": "enryd5ha",
+      "file": "screenshot-t.maze.design-2020.04.21-14_55_48.png",
+      "title": "Mission success card before question",
+      "description": "Well done confirmation with two-step progress and Continue, over the dimmed expert list.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "b7c1cd1d0a5bd01c"
+    },
+    {
+      "id": "f1tswxcw",
+      "file": "screenshot-t.maze.design-2020.04.21-14_56_00.png",
+      "title": "Opinion scale with rating selected",
+      "description": "Ease of use question with the fourth box highlighted and Continue enabled.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Page Control",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "3ce5c80aaddc7676"
+    },
+    {
+      "id": "vrr4535q",
+      "file": "screenshot-t.maze.design-2020.04.21-14_56_08.png",
+      "title": "Completion page with isometric art",
+      "description": "Thank you screen with trophy icon and short note beside a blue and red marble run illustration.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field"
+      ],
+      "hash": "b4c430c1a3d76d29"
+    },
+    {
+      "id": "3ydm183z",
+      "file": "screenshot-t.maze.design-2020.04.21-15_47_57.png",
+      "title": "Yes or no question before answering",
+      "description": "Question card with two large tick and cross choices and disabled Continue, over a dimmed transcript prototype.",
+      "tags": [
+        "Feedback",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "c05aad048bbb40f8"
+    },
+    {
+      "id": "73f9sj3p",
+      "file": "screenshot-t.maze.design-2020.04.21-15_48_08.png",
+      "title": "Yes or no question with yes selected",
+      "description": "Same card with the Yes tile highlighted blue and the Continue button enabled.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "265928bb09ed8faa"
+    },
+    {
+      "id": "hh83hpg5",
+      "file": "screenshot-t.maze.design-2020.04.21-15_48_37.png",
+      "title": "Open text question beside screen preview",
+      "description": "Wide card with a prototype screenshot at left and a think-aloud prompt with text box at right.",
+      "tags": [
+        "Feedback",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "4c518421973685a8"
+    },
+    {
+      "id": "6be88m18",
+      "file": "screenshot-t.maze.design-2020.04.21-15_49_23.png",
+      "title": "Emoji scale question beside screenshot",
+      "description": "Wide card showing a screen preview and five face ratings from use it less to a lot more.",
+      "tags": [
+        "Feedback",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "4b246b0e42112489"
+    }
+  ]
+}

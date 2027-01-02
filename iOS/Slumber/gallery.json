@@ -1,0 +1,333 @@
+{
+  "name": "Slumber",
+  "category": "Health & Fitness",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Illustrated",
+    "Teal Accents"
+  ],
+  "tags": [
+    "Card Layout",
+    "Grid Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "z6cxshss",
+      "file": "20191026_141530000_iOS.png",
+      "title": "Sleep app intro with wide-awake owl",
+      "description": "Navy onboarding page with an alert owl on a branch, a line about trouble winding down and a Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9a89a567dc143ee7"
+    },
+    {
+      "id": "vw76xmzx",
+      "file": "20191026_141539000_iOS.png",
+      "title": "Sleep app intro with sleeping owl",
+      "description": "Navy onboarding page with an owl in a nightcap, a line about stories and meditations, and Continue.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "87f0b030a56c61a6"
+    },
+    {
+      "id": "wg6nhtag",
+      "file": "20191026_141547000_iOS.png",
+      "title": "Sleep trial paywall with single yearly plan",
+      "description": "Paywall on a starry background with a crowned owl, one outlined trial plan, More Options link, Start and terms.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "4e2623c01f4af68d"
+    },
+    {
+      "id": "2w2fp5j7",
+      "file": "20191026_141552000_iOS.png",
+      "title": "Sleep paywall with monthly, yearly and lifetime",
+      "description": "Expanded paywall listing three plan cards with the yearly one outlined, a Choose later link and Start.",
+      "tags": [
+        "Subscription & Paywall",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e1f6bfba7c6cb241"
+    },
+    {
+      "id": "wpth39pq",
+      "file": "20191026_141600000_iOS.png",
+      "title": "Bedtime picker set to morning hour",
+      "description": "Dark closable screen with a bell heading, explanation, a time wheel on an AM value and a Done button.",
+      "tags": [
+        "Timer & Clock",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "799c527033c10f20"
+    },
+    {
+      "id": "bdm8v4ft",
+      "file": "20191026_141611000_iOS.png",
+      "title": "Bedtime picker set to late evening",
+      "description": "The same bedtime screen with the wheel turned to a PM time and the Done button below.",
+      "tags": [
+        "Action Option",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "96b4ad65971baeba"
+    },
+    {
+      "id": "yy35edgv",
+      "file": "20191026_141614000_iOS.png",
+      "title": "Notification prompt over terms of use",
+      "description": "Dark iOS notification permission alert over the dimmed terms of use screen.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "5e101ba1aa9ac900"
+    },
+    {
+      "id": "ytcte74p",
+      "file": "20191026_141617000_iOS.png",
+      "title": "Sleep audio terms of use consent",
+      "description": "Dark text screen describing sleep techniques and a driving warning, with a terms link and an I Agree button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1b8182051d163794"
+    },
+    {
+      "id": "ekna7qre",
+      "file": "20191026_141622000_iOS.png",
+      "title": "Sleep story home with campfire header",
+      "description": "Dark home with an illustrated night scene, Just Added and Free Episodes carousels, an upgrade bar and three tabs.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Icon",
+        "Illustration",
+        "Hero Image",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "acdd7151a5dfa5d9"
+    },
+    {
+      "id": "zp1dc0jz",
+      "file": "20191026_141635000_iOS.png",
+      "title": "Sleep home scrolled to popular playlists",
+      "description": "Dark feed with a free episodes row and large playlist banners for sleep meditations and dream stories above the upgrade bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image",
+        "Divider"
+      ],
+      "hash": "6d30844f2b6c8509"
+    },
+    {
+      "id": "qnwwq0fk",
+      "file": "20191026_141649000_iOS.png",
+      "title": "Sleep home with category banners and episodes",
+      "description": "Dark feed of large playlist banners above a popular episodes carousel with lock icons, an upgrade bar and tabs.",
+      "tags": [
+        "Browse & Discover",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "a1d4dbc8157f8b2e"
+    },
+    {
+      "id": "kxdkyhr2",
+      "file": "20191026_141658000_iOS.png",
+      "title": "Library playlists as full-width banners",
+      "description": "Library tab on the Playlists segment with stacked image banners for meditations, dream stories and story series.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "a0348b24cb91aebd"
+    },
+    {
+      "id": "5vwftmqx",
+      "file": "20191026_141703000_iOS.png",
+      "title": "Episode library filtered to free",
+      "description": "Episodes segment with Free, New and Popular tabs and a list of thumbnail rows with category and title.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f8c7e45b4eae68c6"
+    },
+    {
+      "id": "j7mzrgp9",
+      "file": "20191026_141707000_iOS.png",
+      "title": "New episodes list with locked items",
+      "description": "The New tab of the episode library, each story row marked with a lock.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "036c584c2ea85d73"
+    },
+    {
+      "id": "vym8farr",
+      "file": "20191026_141710000_iOS.png",
+      "title": "Popular episodes list with locked items",
+      "description": "The Popular tab of the episode library, listing locked sleep meditations and stories with thumbnails.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "0f1cd247365ce87d"
+    },
+    {
+      "id": "egxqwvq9",
+      "file": "20191026_141713000_iOS.png",
+      "title": "Sleep profile with streaks and reminder",
+      "description": "Profile tab with premium unlock button, streak and session counters, a tip banner, bedtime reminder and settings rows.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "5141d281965b89d8"
+    },
+    {
+      "id": "b5eqg7ef",
+      "file": "20191026_141722000_iOS.png",
+      "title": "Empty favorites with heart icon",
+      "description": "Empty state on the Favorites segment with a circled heart and a note that favorites are saved offline.",
+      "tags": [
+        "Empty State",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "34b203f965e00ebc"
+    },
+    {
+      "id": "nw78n240",
+      "file": "20191026_141741000_iOS.png",
+      "title": "Meditation episode detail with play bar",
+      "description": "Forest artwork header with title, unfilled heart, narrator and duration, description, driving warning and a teal Play bar.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "aff0c9e00147f690"
+    },
+    {
+      "id": "xsb3vydb",
+      "file": "20191026_141749000_iOS.png",
+      "title": "Episode detail after favoriting",
+      "description": "The same meditation detail with the heart now filled, above the Play bar and tabs.",
+      "tags": [
+        "Song & Podcast Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "8c0910d772cf61d9"
+    },
+    {
+      "id": "5g9s8c20",
+      "file": "20191026_141753000_iOS.png",
+      "title": "Favorites list with one saved episode",
+      "description": "Favorites segment holding a single meditation row with thumbnail and category.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card",
+        "Icon"
+      ],
+      "hash": "1050d29085f3ff52"
+    },
+    {
+      "id": "xm3g1kb6",
+      "file": "20191026_141807000_iOS.png",
+      "title": "Audio player with skip and loop controls",
+      "description": "Full-screen player with artwork, pause and 30-second skip buttons, progress bar, loop toggle and a background effects drawer.",
+      "tags": [
+        "Audio Player",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Progress Indicator",
+        "Switch",
+        "Tab"
+      ],
+      "hash": "7d588f283d7d6298"
+    },
+    {
+      "id": "y9tdzx1t",
+      "file": "20191026_141822000_iOS.png",
+      "title": "Background sound mixer with ambient sliders",
+      "description": "Dark expanded drawer with sliders for music, ocean, rain, fire, birds and other effects, and a delayed ending timer.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "186b39ed6823b7b4"
+    }
+  ]
+}

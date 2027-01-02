@@ -1,0 +1,28 @@
+{
+  "name": "Universal Studios",
+  "category": "Entertainment",
+  "styles": [
+    "Clean",
+    "Blue Accents"
+  ],
+  "tags": [
+    "Multi-step Onboarding",
+    "Modal Dialog",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "ekb173jh",
+      "file": "20190925_033554000_iOS.png",
+      "title": "Schedule reminder alert over account setup",
+      "description": "Alert with Yes, No and Dismiss over a dimmed checklist of theme park account setup steps.",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "de5645bd92a4a9f1"
+    }
+  ]
+}

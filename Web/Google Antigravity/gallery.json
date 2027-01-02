@@ -1,0 +1,260 @@
+{
+  "name": "Google Antigravity",
+  "category": "Development & No-code",
+  "styles": [
+    "Dark Mode",
+    "Technical",
+    "Modern"
+  ],
+  "tags": [
+    "Dashboard",
+    "Agent-centric",
+    "Step-by-step Flow"
+  ],
+  "screenshots": [
+    {
+      "id": "c79hk55e",
+      "file": "Screenshot 2025-11-27 at 8.17.56 AM.png",
+      "title": "Code editor setup welcome screen",
+      "description": "Dark desktop window with centered logo, welcome text, a Next button and seven-dot progress indicator.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "97952c8b53676aa3"
+    },
+    {
+      "id": "evrx92nn",
+      "file": "Screenshot 2025-11-27 at 8.18.00 AM.png",
+      "title": "Choose fresh setup or import",
+      "description": "Onboarding step with two stacked options, start fresh selected or import from another editor.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c680199ac25181f9"
+    },
+    {
+      "id": "19d1cqdg",
+      "file": "Screenshot 2025-11-27 at 8.18.03 AM.png",
+      "title": "Editor theme picker with four previews",
+      "description": "Setup step with thumbnail cards for two dark and two light themes, the first outlined.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "f5535ca25970edbe"
+    },
+    {
+      "id": "76zf4qtr",
+      "file": "Screenshot 2025-11-27 at 8.18.05 AM.png",
+      "title": "Agent autonomy choice, assisted mode selected",
+      "description": "Four radio options with a recommended tag beside a panel of terminal, review and script execution policy selects.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Tab"
+      ],
+      "hash": "03292792305a9eec"
+    },
+    {
+      "id": "rmgaw56v",
+      "file": "Screenshot 2025-11-27 at 8.18.12 AM.png",
+      "title": "Agent autonomy choice, fully agent-driven",
+      "description": "Agent setup step with agent-driven mode chosen, policies switched to turbo and always proceed, and a never-review note.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Radio Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Tab"
+      ],
+      "hash": "961fa8f6f0b2ddcc"
+    },
+    {
+      "id": "mkjpmyyp",
+      "file": "Screenshot 2025-11-27 at 8.18.47 AM.png",
+      "title": "Editor configuration for keys and extensions",
+      "description": "Setup step with a Normal or Vim toggle and checkboxes to install extensions and a command line tool.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Page Control"
+      ],
+      "hash": "5afb30cea8c8600f"
+    },
+    {
+      "id": "t3sbbmb8",
+      "file": "Screenshot 2025-11-27 at 8.19.10 AM.png",
+      "title": "Account sign-in onboarding step",
+      "description": "Dark setup screen with a single sign-in with Google button and disabled Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8ac07c3f5187b249"
+    },
+    {
+      "id": "0bmhp36g",
+      "file": "Screenshot 2025-11-27 at 8.19.40 AM.png",
+      "title": "Account setup loading spinner step",
+      "description": "Onboarding screen with a circular spinner and setting up message, navigation buttons disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Loading Indicator",
+        "Page Control",
+        "Button"
+      ],
+      "hash": "0f137d4df8ae3fb7"
+    },
+    {
+      "id": "11e4mejj",
+      "file": "Screenshot 2025-11-27 at 8.19.44 AM.png",
+      "title": "Terms of use with data consent",
+      "description": "Final setup step with a security limitation notice and a checked data collection consent box.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "66d56ade200cb800"
+    },
+    {
+      "id": "ma7r3nfg",
+      "file": "Screenshot 2025-11-27 at 8.19.53 AM.png",
+      "title": "Administrator privilege prompt over editor",
+      "description": "System dialog warning of a password prompt to install a shell command, over a dimmed new editor window.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "18b80d794d21bbde"
+    },
+    {
+      "id": "mq1d9zmg",
+      "file": "Screenshot 2025-11-27 at 8.20.06 AM.png",
+      "title": "Editor start screen with agent panel",
+      "description": "Dark IDE with activity bar, open folder and clone buttons, and a right agent chat with a model selection tip.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Card",
+        "Divider"
+      ],
+      "hash": "672393de5bad0630"
+    },
+    {
+      "id": "k20dszke",
+      "file": "Screenshot 2026-05-20 at 2.48.51 PM.png",
+      "title": "Redesigned app announcement with download option",
+      "description": "Black splash with app icon, note about an agents-first redesign, a checkbox for the separate editor and blue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "f781c2197d8c4327"
+    },
+    {
+      "id": "d5mn9np8",
+      "file": "Screenshot 2026-05-20 at 2.49.16 PM.png",
+      "title": "Security notice and data use step",
+      "description": "First of three onboarding dots with warning text, consent checkbox and a single Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "abfc3237cb90b3ec"
+    },
+    {
+      "id": "0r2j7das",
+      "file": "Screenshot 2026-05-20 at 2.49.20 PM.png",
+      "title": "System, light or dark theme selection",
+      "description": "Onboarding step with three theme thumbnails, dark outlined, and stacked Previous and Next buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Card",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "7d458e93defdb2ce"
+    },
+    {
+      "id": "91ew18bq",
+      "file": "Screenshot 2026-05-20 at 2.49.26 PM.png",
+      "title": "Developer plugin checklist, none selected",
+      "description": "Last onboarding step listing six optional plugins with info icons and a Finish button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Divider",
+        "Loading Indicator"
+      ],
+      "hash": "94d7f43a4f8959d6"
+    },
+    {
+      "id": "5m2c17bb",
+      "file": "Screenshot 2026-05-20 at 2.50.02 PM.png",
+      "title": "Developer plugin checklist with four checked",
+      "description": "Developer plugin onboarding step with four of six toolkits ticked above Previous and Finish buttons.",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Loading Indicator"
+      ],
+      "hash": "4759eaea48cff090"
+    },
+    {
+      "id": "frkq2nyp",
+      "file": "Screenshot 2026-05-20 at 2.50.10 PM.png",
+      "title": "Agent workspace with create project tip",
+      "description": "Dark app with project and conversation sidebar, centered prompt box and a coachmark card with a preview image.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "47f57f48d7ca16e3"
+    }
+  ]
+}

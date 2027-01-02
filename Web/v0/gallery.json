@@ -1,0 +1,106 @@
+{
+  "name": "v0",
+  "category": "Development & No-code",
+  "styles": [
+    "Minimalist"
+  ],
+  "tags": [
+    "Generative UI",
+    "AI",
+    "Code",
+    "Developer Tool"
+  ],
+  "screenshots": [
+    {
+      "id": "pvtbea23",
+      "file": "Screenshot 2024-03-28 at 9.24.23 AM.png",
+      "title": "UI generator home with prompt box and gallery",
+      "description": "Home screen with a floating dark prompt box offering image upload, visibility and speed controls, suggestion chips and an Explore grid of recent generations.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "634199d2c5940de4"
+    },
+    {
+      "id": "xnaveaxp",
+      "file": "Screenshot 2024-03-28 at 9.25.56 AM.png",
+      "title": "Intro carousel modal describing the code generator",
+      "description": "First of four onboarding slides over a dimmed home page, explaining AI-generated React code with a connector diagram and Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Illustration",
+        "Progress Indicator"
+      ],
+      "hash": "15f7a42f17558cd1"
+    },
+    {
+      "id": "qj1v5mzt",
+      "file": "Screenshot 2024-03-28 at 9.26.03 AM.png",
+      "title": "Intro slide on starting from prompt or image",
+      "description": "Onboarding modal showing a sample prompt bubble producing three layout options, with Next and the second progress dot active.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Icon"
+      ],
+      "hash": "7df98a1ac372f967"
+    },
+    {
+      "id": "w85y996r",
+      "file": "Screenshot 2024-03-28 at 9.26.08 AM.png",
+      "title": "Intro slide on refining selected UI parts",
+      "description": "Onboarding modal illustrating selecting a section of a generated page and typing a change request, third of four dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Banner",
+        "Toast"
+      ],
+      "hash": "7bf5bbf18dd4bcaa"
+    },
+    {
+      "id": "y4jsgzj5",
+      "file": "Screenshot 2024-03-28 at 9.26.11 AM.png",
+      "title": "Pre-release agreement consent before generating",
+      "description": "Final onboarding modal with terms text, an agreement link and a dark Start Generating button, over the typed prompt and dimmed gallery.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ff5ef6f6201c7b24"
+    },
+    {
+      "id": "s8waep3s",
+      "file": "Screenshot 2024-03-28 at 9.41.17 AM.png",
+      "title": "Generated dashboard preview with variant thumbnails",
+      "description": "Generation workspace with history rail, live preview of an analytics dashboard, three variant thumbnails, a Code button and a floating refine prompt.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "29e4bbeb56627fae"
+    }
+  ]
+}

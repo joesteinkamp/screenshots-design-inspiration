@@ -1,0 +1,177 @@
+{
+  "name": "Pluto AI",
+  "category": "Investing & Markets",
+  "styles": [
+    "Dark Mode",
+    "Modern"
+  ],
+  "tags": [
+    "Card Layout",
+    "Onboarding Wizard",
+    "AI",
+    "Finance"
+  ],
+  "screenshots": [
+    {
+      "id": "01sxdfna",
+      "file": "Screenshot 2024-03-27 at 3.35.11 PM.png",
+      "title": "Investing signup step, no choices yet",
+      "description": "Gradient-blurred onboarding card with first name field, usage option chips and a disabled next button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "02bb5a37492aba76"
+    },
+    {
+      "id": "tgm6y4fa",
+      "file": "Screenshot 2024-03-27 at 3.35.25 PM.png",
+      "title": "Investing signup with usage chips selected",
+      "description": "Same card with a name entered, three black selected chips and the next button enabled.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "c0cc5f85a0059934"
+    },
+    {
+      "id": "86e9e86b",
+      "file": "Screenshot 2024-03-27 at 3.35.50 PM.png",
+      "title": "AI assistant personality setup with preview",
+      "description": "Split card with persona, answer length and thinking options beside a sample chat answer.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Combobox",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "4b02d63081cdf141"
+    },
+    {
+      "id": "60jwnm79",
+      "file": "Screenshot 2024-03-27 at 3.35.58 PM.png",
+      "title": "Empty stock watchlist picker",
+      "description": "Onboarding card with three blank slots, search field and a grid of ticker logo tiles.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Search Bar",
+        "Tile",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "62f1f1dda58d78c2"
+    },
+    {
+      "id": "pvza7dds",
+      "file": "Screenshot 2024-03-27 at 3.36.11 PM.png",
+      "title": "Stock watchlist with three picks",
+      "description": "Selected tickers fill the logo slots and turn their tiles black; next button enabled.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Tile",
+        "Icon"
+      ],
+      "hash": "2e616cc5728f0bcf"
+    },
+    {
+      "id": "7148v9sw",
+      "file": "Screenshot 2024-03-27 at 3.36.16 PM.png",
+      "title": "Referral source step before finishing setup",
+      "description": "Final onboarding card with channel buttons and a disabled finish button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Segmented Control"
+      ],
+      "hash": "8f2ab51ff772b3cb"
+    },
+    {
+      "id": "7st318f3",
+      "file": "Screenshot 2024-03-27 at 3.36.23 PM.png",
+      "title": "Investing chat home with starter prompts",
+      "description": "Large greeting, coach tooltip, four suggested question cards, topic chips and an ask box over a soft gradient.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Icon"
+      ],
+      "hash": "9510e6ed87ea2588"
+    },
+    {
+      "id": "51h8zsrf",
+      "file": "Screenshot 2024-03-27 at 3.37.16 PM.png",
+      "title": "Assistant building a research plan",
+      "description": "Chat panel with the user's question, a working status pill and Stop Thinking button.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c7459a5fa930b7f8"
+    },
+    {
+      "id": "awp6ajzj",
+      "file": "Screenshot 2024-03-27 at 3.50.39 PM.png",
+      "title": "Finished stock comparison research answer",
+      "description": "Long bulleted response with outlook and comparison sections above the input, with chat history at left.",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Card"
+      ],
+      "hash": "cf48bd920a442fb7"
+    },
+    {
+      "id": "zwfd1exy",
+      "file": "Screenshot 2024-03-27 at 3.50.56 PM.png",
+      "title": "Answer feedback and follow-up suggestions",
+      "description": "End of a response with good, okay, bad rating, share icons and three suggested next questions.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Dropdown Menu",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "4ffb0c4526e4ea21"
+    },
+    {
+      "id": "2vj8wd1s",
+      "file": "Screenshot 2024-03-27 at 3.56.02 PM.png",
+      "title": "Follow-up answer on expansion plans",
+      "description": "Second research reply with factories, markets and challenges sections and a rating row.",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5e972a99f3a3b2e4"
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "name": "Value Investors Club",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Retro"
+  ],
+  "tags": [
+    "Finance",
+    "Forum",
+    "Community"
+  ],
+  "screenshots": [
+    {
+      "id": "rydh5a94",
+      "file": "Screen Shot 2019-10-08 at 11.03.24 AM.png",
+      "title": "Forum topics list with show filter",
+      "description": "Investment forum with topic posts beside a message table, maintenance banner and the Show filter dropdown open.",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Avatar"
+      ],
+      "hash": "70dd9f2e67995f68"
+    },
+    {
+      "id": "jp8c540k",
+      "file": "Screen Shot 2019-10-08 at 11.03.49 AM.png",
+      "title": "Forum message preview tooltip on hover",
+      "description": "Topics page with a hover popup previewing a reply from the right-hand message list.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Search Bar",
+        "Badge"
+      ],
+      "hash": "9bfb458782d552ec"
+    },
+    {
+      "id": "pa89qmss",
+      "file": "Screen Shot 2019-10-08 at 11.04.01 AM.png",
+      "title": "Posting not allowed membership modal",
+      "description": "Dialog explaining that posting needs full membership, with an apply or reactivate link, over the dimmed forum.",
+      "tags": [
+        "Error",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "73f1ba4736ba4c94"
+    },
+    {
+      "id": "t83sshnn",
+      "file": "Screen Shot 2019-10-08 at 11.23.07 AM.png",
+      "title": "Ticker autocomplete in site search",
+      "description": "Empty member profile with the header search open on a ticker, listing company matches with dates.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Search Bar",
+        "Dropdown Menu",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "659a7bb8d72a3d4d"
+    },
+    {
+      "id": "xcn8dse4",
+      "file": "Screen Shot 2019-10-08 at 11.24.17 AM.png",
+      "title": "Ideas list with market cap filter",
+      "description": "Investment ideas feed with filter bar, a min and max market cap popover and a side message table.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Search Bar"
+      ],
+      "hash": "92af964819e9df8f"
+    },
+    {
+      "id": "2abhb0k1",
+      "file": "screencapture-valueinvestorsclub-idea-APPLE-INC-0998778979-2019-10-08-11_23_13.png",
+      "title": "Full-length investment write-up with charts",
+      "description": "Very tall stock idea page for Apple with key figures, long analysis text, charts and financial tables.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "4d365fdcd7d54e21"
+    },
+    {
+      "id": "wd64sp0g",
+      "file": "screencapture-valueinvestorsclub-idea-SAGA-COMMUNICATIONS-CL-A-2363353097-2019-10-08-10_42_15.png",
+      "title": "Text-heavy stock idea, full page",
+      "description": "Very tall stock write-up of dense paragraphs followed by several financial tables, too small to read.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table",
+        "Button",
+        "Link",
+        "Accordion",
+        "Progress Indicator"
+      ],
+      "hash": "cac503abb75e8e7b"
+    },
+    {
+      "id": "ar4xwyzr",
+      "file": "screencapture-valueinvestorsclub-idea-SAGA-COMMUNICATIONS-CL-A-2363353097-2019-10-08-10_42_40.png",
+      "title": "Stock idea with empty messages tab",
+      "description": "Company header with valuation figures and a Messages tab showing No Posts and a membership prompt.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Table",
+        "Link",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "be8d48ff9722b779"
+    },
+    {
+      "id": "bn2scfhq",
+      "file": "screencapture-valueinvestorsclub-idea-UPLAND-SOFTWARE-INC-0371366189-messages-151764-2019-10-08-10_43_28.png",
+      "title": "Idea messages table with one expanded",
+      "description": "Messages tab listing replies by number, author, date and subject, one row opened to show its text.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "b49c2b581ae4c327"
+    },
+    {
+      "id": "eg5pm0qr",
+      "file": "screencapture-valueinvestorsclub-idea-UPLAND-SOFTWARE-INC-0371366189-messages-151764-2019-10-08-10_43_46.png",
+      "title": "Idea message thread fully expanded",
+      "description": "Tall capture of a company discussion with every reply expanded beneath the valuation header; text is tiny.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "4b20c6a7e45a617c"
+    },
+    {
+      "id": "4mgq2yv1",
+      "file": "screencapture-valueinvestorsclub-ideas-2019-10-08-10_40_40.png",
+      "title": "Market sentiment poll modal",
+      "description": "Popup asking how many bargain stocks the reader is finding, with three radio options and Submit, over the ideas feed.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Table",
+        "Banner"
+      ],
+      "hash": "8a776804e0e30cd0"
+    },
+    {
+      "id": "8esgvwpx",
+      "file": "screencapture-valueinvestorsclub-ideas-2019-10-08-10_41_03.png",
+      "title": "Poll results pie chart modal",
+      "description": "Popup showing sentiment vote shares as a yellow pie chart with a trailing votes selector.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "74f5aa015394db99"
+    },
+    {
+      "id": "rk2d40xd",
+      "file": "screencapture-valueinvestorsclub-ideas-2019-10-08-10_41_37.png",
+      "title": "Latest investment ideas feed, full page",
+      "description": "Long two-column page of stock idea summaries with a message sidebar and load more buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Table",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "8510c50e7450ab02"
+    },
+    {
+      "id": "zgfz1srz",
+      "file": "screencapture-valueinvestorsclub-login-2019-10-08-10_40_27.png",
+      "title": "Investment club member login",
+      "description": "Centred card on grey with logo, login name and password fields, remember me and sign up link.",
+      "tags": [
+        "Login",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "95f5090fefbb18e7"
+    },
+    {
+      "id": "vd2dg4zg",
+      "file": "screencapture-valueinvestorsclub-member-jsteinka-110494-2019-10-08-11_05_06.png",
+      "title": "Member profile ideas tab empty",
+      "description": "Profile page with Ideas, Messages and Profile tabs saying no ideas have been published.",
+      "tags": [
+        "Home",
+        "Top Navigation Bar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "63a78e37579ac61f"
+    },
+    {
+      "id": "3gtk31sy",
+      "file": "screencapture-valueinvestorsclub-member-jsteinka-110494-2019-10-08-11_05_24.png",
+      "title": "Member profile messages tab empty",
+      "description": "Messages tab of a member page with a boxed line saying nothing has been posted and a legend below.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "69e06b0096742918"
+    },
+    {
+      "id": "7fccz3ex",
+      "file": "screencapture-valueinvestorsclub-member-jsteinka-110494-2019-10-08-11_05_30.png",
+      "title": "Membership details edit form",
+      "description": "Profile tab with a narrow account form, a panel on the membership viewing limit and a login history table.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "aa533722f24ce408"
+    },
+    {
+      "id": "sak27c6y",
+      "file": "screencapture-valueinvestorsclub-message-Hong-Kong-listed-Chinese-stocks-141450-2019-10-08-10_44_51.png",
+      "title": "Forum topic with data table and replies",
+      "description": "Topic page with a post containing a stock screening table, followed by a list of replies.",
+      "tags": [
+        "Article Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link"
+      ],
+      "hash": "a8b6143c9eb4a666"
+    },
+    {
+      "id": "a12hn6e2",
+      "file": "screencapture-valueinvestorsclub-messages-2019-10-08-11_04_07.png",
+      "title": "All messages listing, full page",
+      "description": "Tall table of member messages with author, date, subject excerpts and vote icons.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Link",
+        "Badge"
+      ],
+      "hash": "df94fcbc4f48b443"
+    },
+    {
+      "id": "8w639jv4",
+      "file": "screencapture-valueinvestorsclub-signup-2019-10-08-10_39_20.png",
+      "title": "Free membership sign-up form",
+      "description": "Two-column registration with explanation on the left and a long prefilled form and two submit buttons on the right.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "6f696b560d3e6801"
+    },
+    {
+      "id": "n00077k4",
+      "file": "screencapture-valueinvestorsclub-signup-2019-10-08-10_39_59.png",
+      "title": "Guest sign-up welcome confirmation",
+      "description": "Plain page saying guest access is created and a password was emailed, with a login link.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link"
+      ],
+      "hash": "6fc0ef4a79a24424"
+    },
+    {
+      "id": "qtegnenw",
+      "file": "screencapture-valueinvestorsclub-tags-2019-10-08-11_04_25.png",
+      "title": "All tags index in columns",
+      "description": "Extremely tall page listing hundreds of tag links in several narrow columns.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "57a30b999193530a"
+    },
+    {
+      "id": "6drgw486",
+      "file": "screencapture-valueinvestorsclub-tags-2486-Ft-Knox-baby-2019-10-08-10_42_49.png",
+      "title": "Tag page listing related ideas",
+      "description": "Breadcrumbed tag view with a two-row company table by author and date and an empty messages table.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "03befdd39d0e007e"
+    },
+    {
+      "id": "y7za5f6f",
+      "file": "screencapture-valueinvestorsclub-topics-2019-10-08-10_44_17.png",
+      "title": "Forum topics page, full length",
+      "description": "Long list of discussion topics with excerpts beside a message column and load more buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Search Bar",
+        "Table"
+      ],
+      "hash": "3fd5e576277e70db"
+    }
+  ]
+}

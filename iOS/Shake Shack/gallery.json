@@ -1,0 +1,312 @@
+{
+  "name": "Shake Shack",
+  "category": "Food & Dining",
+  "styles": [
+    "Light Mode",
+    "Image-heavy",
+    "Clean Typography",
+    "Green Accents"
+  ],
+  "tags": [
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "qej2thz5",
+      "file": "20181230_175747000_iOS.png",
+      "title": "Find nearby restaurant location primer",
+      "description": "Blurred map behind a bottom sheet explaining location services, with a green Find Shacks button and Not Now.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fc780f111cb8af0f"
+    },
+    {
+      "id": "9yda0k05",
+      "file": "20181230_175755000_iOS.png",
+      "title": "Location permission alert over store finder",
+      "description": "The iOS while-using location alert over the dimmed find-a-location sheet.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "cb82d38c63d8e0a5"
+    },
+    {
+      "id": "d8wykaqa",
+      "file": "20181230_180149000_iOS.png",
+      "title": "Burger customization with patty size options",
+      "description": "Item page with food photo, Single and Double tiles, quantity stepper, add-on rows and a sticky price and Add to Bag bar.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "8fa02e2183c5e954"
+    },
+    {
+      "id": "r6wf1nqj",
+      "file": "20181230_180231000_iOS.png",
+      "title": "Pickup bag with inline item editing",
+      "description": "Order bag with pickup location and time, item rows with thumbnails, an open Edit and quantity stepper row and Check Out.",
+      "tags": [
+        "Cart & Bag",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Editable Text",
+        "Floating Action Button",
+        "Icon"
+      ],
+      "hash": "c28958d10c3e7ce4"
+    },
+    {
+      "id": "v0pthryk",
+      "file": "20181230_180234000_iOS.png",
+      "title": "Remove item confirmation sheet",
+      "description": "Bottom sheet over the dimmed bag asking to confirm removal, with a green Remove button and Nah, keep.",
+      "tags": [
+        "Cart & Bag",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog",
+        "Toast"
+      ],
+      "hash": "4d81aafb98b735dd"
+    },
+    {
+      "id": "7v9fgm94",
+      "file": "20181230_180240000_iOS.png",
+      "title": "Pickup bag with pairing suggestions",
+      "description": "Four-item bag with pickup time, prices, a suggested add-on carousel and a total with Check Out.",
+      "tags": [
+        "Cart & Bag",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "2f031bd9d8f05c9c"
+    },
+    {
+      "id": "x3jp47ad",
+      "file": "20181230_180301000_iOS.png",
+      "title": "Sign in or create account for food order",
+      "description": "Large headline with a single email field and Continue with Facebook and Google buttons at the bottom.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "721bba91b9355743"
+    },
+    {
+      "id": "gmt460tm",
+      "file": "20181230_180306000_iOS.png",
+      "title": "System prompt to sign in with Google",
+      "description": "The iOS alert with Cancel and Continue allowing web sign-in, over the dimmed account screen.",
+      "tags": [
+        "Signup",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "21976b9970aa8cc5"
+    },
+    {
+      "id": "wy7ev89n",
+      "file": "20181230_180311000_iOS.png",
+      "title": "Google account chooser in web view",
+      "description": "In-app browser page listing several accounts with avatars to continue with, plus Use another account.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "43af638f5b7db732"
+    },
+    {
+      "id": "0dj26g67",
+      "file": "20181230_180317000_iOS.png",
+      "title": "Phone number and email opt-in step",
+      "description": "Keep in touch screen with a phone field, a checked promotional email option and a disabled Save button.",
+      "tags": [
+        "Signup",
+        "Checkbox",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "412a46155c1ff783"
+    },
+    {
+      "id": "gsqz8cpd",
+      "file": "20181230_180326000_iOS.png",
+      "title": "Notification alert over phone number entry",
+      "description": "The iOS notification alert over the dimmed phone number step with numeric keypad open.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ee82ee4000014b68"
+    },
+    {
+      "id": "smgkf33x",
+      "file": "20181230_180333000_iOS.png",
+      "title": "Bag with a scheduled pickup time",
+      "description": "Order bag with a set pickup time in place of ASAP, four items, add-on suggestions and Check Out.",
+      "tags": [
+        "Cart & Bag",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9670805808dca6ac"
+    },
+    {
+      "id": "qdyfnw1x",
+      "file": "20181230_180337000_iOS.png",
+      "title": "Checkout sheet missing payment details",
+      "description": "Checkout with pickup location, contact and payment rows, order summary, totals and a disabled pay button.",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bcb40feda41562a1"
+    },
+    {
+      "id": "1m7bsxvr",
+      "file": "20181230_180344000_iOS.png",
+      "title": "Promo code entry in order totals",
+      "description": "Checkout scrolled to totals with a typed promo code, Add button and keyboard open.",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "0a1b320ea6eb02d0"
+    },
+    {
+      "id": "d5cd931t",
+      "file": "20181230_180356000_iOS.png",
+      "title": "Promo code applied to order total",
+      "description": "The totals now show a discount and lower total, with a Promo Code Applied row and remove button.",
+      "tags": [
+        "Checkout",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "8f9636be899e266e"
+    },
+    {
+      "id": "yft0cvfe",
+      "file": "20181230_180412000_iOS.png",
+      "title": "Add credit card form with scan option",
+      "description": "Payment sheet with card number and scan icon, expiry, CVV, ZIP fields and a save card checkbox.",
+      "tags": [
+        "Payment Method",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "8ba77adb4ecc0b82"
+    },
+    {
+      "id": "yfra9sha",
+      "file": "20181230_180415000_iOS.png",
+      "title": "Payment methods with none saved",
+      "description": "Payment sheet holding only an Add new payment method row.",
+      "tags": [
+        "Payment Method",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "53bc2d63041be3d6"
+    },
+    {
+      "id": "bp0nmveq",
+      "file": "20181230_180424000_iOS.png",
+      "title": "Camera permission for card scanning",
+      "description": "The iOS camera access alert over a dim card scanner with PayPal mark, Cancel and Enter Manually.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "fbef769e2d313394"
+    },
+    {
+      "id": "hadrv2tc",
+      "file": "20181230_180524000_iOS.png",
+      "title": "Checkout with saved card and keyboard",
+      "description": "Checkout sheet now showing contact and card rows filled in, with the keyboard covering the order section.",
+      "tags": [
+        "Checkout",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "31c67e154d621e13"
+    },
+    {
+      "id": "9n6tncy5",
+      "file": "20181230_180535000_iOS.png",
+      "title": "Order confirmation with cancel option",
+      "description": "Ready for pickup screen with location, map icon, time, itemized order, View Receipt and a Cancel Order button.",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "45c933319321c7c5"
+    },
+    {
+      "id": "mxm0h95f",
+      "file": "20181230_185356000_iOS.png",
+      "title": "Pickup order summary without cancel",
+      "description": "The order confirmation with location, pickup time, items and total and View Receipt, with no cancel button.",
+      "tags": [
+        "Order Detail",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "c634d210c02508a1"
+    },
+    {
+      "id": "ea5gkfee",
+      "file": "20181230_225817000_iOS.png",
+      "title": "Account side menu for restaurant app",
+      "description": "Drawer with greeting and account link, nutrition, FAQ, camera and contact rows, social icons and version number.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "38f7cab15dbcf186"
+    }
+  ]
+}

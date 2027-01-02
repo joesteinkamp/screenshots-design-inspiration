@@ -1,0 +1,192 @@
+{
+  "name": "Heap",
+  "category": "Analytics & Data",
+  "styles": [
+    "Information-dense",
+    "Colorful"
+  ],
+  "tags": [
+    "Analytics Dashboard",
+    "SaaS",
+    "Sidebar Navigation",
+    "Data Visualization"
+  ],
+  "screenshots": [
+    {
+      "id": "tbyma9w9",
+      "file": "Screen Shot 2020-04-25 at 11.37.33 PM.png",
+      "title": "Empty funnel analysis query builder",
+      "description": "Analytics funnel setup with two unchosen steps, filter, group, compare and date range rows, Run Query button, sidebar nav and a reset workspace tooltip.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Search Bar",
+        "Tile"
+      ],
+      "hash": "e4e8551730ea7830"
+    },
+    {
+      "id": "wqevpj05",
+      "file": "screenshot-heapanalytics.com-2020.04.23-12_04_11.png",
+      "title": "Product welcome modal over reports page",
+      "description": "Onboarding dialog with isometric illustration, product explanation and Start button for a guided walkthrough, over a dimmed reports page.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fb4bdfa6b1f6efa1"
+    },
+    {
+      "id": "5mxr64y2",
+      "file": "screenshot-heapanalytics.com-2020.04.23-12_04_25.png",
+      "title": "Walkthrough modal introducing suggested reports",
+      "description": "Centered tour step inviting the user to explore template reports, with a Next button, over dimmed saved and suggested report columns.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Card",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "49e53995ea3baf46"
+    },
+    {
+      "id": "7554bk7q",
+      "file": "screenshot-heapanalytics.com-2020.04.23-12_04_36.png",
+      "title": "Coach mark tooltip pointing at report templates",
+      "description": "Reports page with saved reports on the left and question-style template cards on the right, with a dark tour tooltip explaining the template library.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Search Bar",
+        "Tile"
+      ],
+      "hash": "9ae166217e62d748"
+    },
+    {
+      "id": "mbzbcqkf",
+      "file": "screenshot-heapanalytics.com-2020.04.23-12_04_46.png",
+      "title": "Tour tooltip prompting a report search",
+      "description": "Dark coach mark anchored under the report search field asking the user to type a suggested term, beside the template card list.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Banner",
+        "Table",
+        "Side Navigation"
+      ],
+      "hash": "4c15c51ee54775da"
+    },
+    {
+      "id": "dxkyayjb",
+      "file": "screenshot-heapanalytics.com-2020.04.23-12_04_59.png",
+      "title": "Report search with empty results state",
+      "description": "Typed search showing a no results message for saved reports, one matching suggested template on the right, and a tour tooltip pointing to it.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Banner",
+        "Card",
+        "Icon"
+      ],
+      "hash": "dca1ba20fad463fd"
+    },
+    {
+      "id": "faj936zr",
+      "file": "screenshot-heapanalytics.com-2020.04.25-23_32_38.png",
+      "title": "Dashboard switcher popover on reports page",
+      "description": "Sidebar Dashboards flyout with search field and create new option, over saved reports and a template card expanded into an event question.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "24f4f8b91e31432c"
+    },
+    {
+      "id": "xh5my9re",
+      "file": "screenshot-heapanalytics.com-2020.04.25-23_32_50.png",
+      "title": "Event picker dropdown with filter search",
+      "description": "Open event selector grouped into built-in, autotrack and uncategorized events with definitions, inside a suggested report setup card.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Dropdown Menu",
+        "Table",
+        "Search Bar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "ac7be3a41535fa1c"
+    },
+    {
+      "id": "r2kc1az4",
+      "file": "screenshot-heapanalytics.com-2020.04.25-23_33_15.png",
+      "title": "Empty graph analysis query builder",
+      "description": "Graph setup form with metric, filters, group by, compare, date range and trailing average rows above a Run Query button and blank results area.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "3542d64f46ccb4a5"
+    },
+    {
+      "id": "55rdzg8b",
+      "file": "screenshot-heapanalytics.com-2020.04.25-23_34_58.png",
+      "title": "Event detail with occurrence line chart",
+      "description": "Events list in a middle column and selected event detail showing counts, notes, a daily line chart and a horizontal bar breakdown by path.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "541d8df608ce9bc8"
+    },
+    {
+      "id": "5ev1f59w",
+      "file": "screenshot-heapanalytics.com-2020.04.25-23_36_15.png",
+      "title": "Configured three-step funnel query",
+      "description": "Funnel builder with three chosen steps, a path condition, device group by and Save as Report, with the result chart title starting below.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Table"
+      ],
+      "hash": "873fc4e1971ae3a2"
+    }
+  ]
+}

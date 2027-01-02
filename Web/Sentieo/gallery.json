@@ -1,0 +1,827 @@
+{
+  "name": "Sentieo",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense"
+  ],
+  "tags": [
+    "Finance",
+    "Investment Research",
+    "Complex Dashboard",
+    "Table View",
+    "Charts"
+  ],
+  "screenshots": [
+    {
+      "id": "ns8tx573",
+      "file": "advanced-tablex.png",
+      "title": "Extracted time series beside source filing table",
+      "description": "Quarter-by-quarter table of product figures with checkboxes and export buttons on the left, and the source sales table with a highlighted row.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "9265b73a9c79cce7"
+    },
+    {
+      "id": "hwd3d7kg",
+      "file": "alert.png",
+      "title": "Research alert push notification on lock screen",
+      "description": "Phone lock screen showing the time and a notification about a broker lowering estimates and target price for a stock.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "499f4357b68e6171"
+    },
+    {
+      "id": "qhg3421k",
+      "file": "alerts_module.png",
+      "title": "Lock screen stock research alert, cropped mockup",
+      "description": "Narrower phone mockup of the same broker estimate notification above a blank dark lock screen.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Avatar"
+      ],
+      "hash": "0cd00d6e96e8f781"
+    },
+    {
+      "id": "k9b8wemq",
+      "file": "br2.png",
+      "title": "Document type filter with result counts",
+      "description": "Two-pane filter dropdown of filing and report categories with counts and checkboxes, over search results and an open research report.",
+      "tags": [
+        "Search",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "f010eed84f17431c"
+    },
+    {
+      "id": "t58npfx8",
+      "file": "br4.png",
+      "title": "Tablet document list with research report viewer",
+      "description": "Tablet app with icon rail, filtered list of documents with page counts and a highlighted broker report open on the right.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "db47f1d629da8a05"
+    },
+    {
+      "id": "5c9hx5rw",
+      "file": "br5.png",
+      "title": "Research notebook with note editor and comments",
+      "description": "Three-pane notes workspace with dark folder sidebar, note list, and a rich text note with attached files, quoted clips and comment threads.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Badge",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "hash": "85fe663c648f4205"
+    },
+    {
+      "id": "kemvnhwg",
+      "file": "br7.png",
+      "title": "Report subcategory filter menu, all selected",
+      "description": "Dropdown with source types on the left and checked report subcategories in two columns, with an Apply button.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Table"
+      ],
+      "hash": "b8ca18170cabb309"
+    },
+    {
+      "id": "3k0bz95e",
+      "file": "br8.png",
+      "title": "Earnings call transcript with comment thread",
+      "description": "Transcript with red and blue highlights, a popup conversation between two colleagues, and a left panel listing saved notes.",
+      "tags": [
+        "Chat Detail",
+        "Text Field",
+        "Button",
+        "Avatar"
+      ],
+      "hash": "e65888672edb900d"
+    },
+    {
+      "id": "d5v3aydv",
+      "file": "ds2.mp4",
+      "title": "Transcript keyword search with snippets panel",
+      "description": "Three columns: result list of earnings calls with hit counts, matching snippets, and the transcript with search terms highlighted.",
+      "tags": [],
+      "hash": "bae009d54179b2a9"
+    },
+    {
+      "id": "fynfzts5",
+      "file": "dsA.mp4",
+      "title": "Transcript search with price chart on top",
+      "description": "Document results and snippets for a food safety term, with a stock price timeline above the highlighted transcript text.",
+      "tags": [],
+      "hash": "14e21e941980f11e"
+    },
+    {
+      "id": "0h557vtr",
+      "file": "dual-screen.png",
+      "title": "Dual monitor mockup of research platform",
+      "description": "Two desktop monitors on one stand showing a filing with highlight menu on the left and a company summary dashboard on the right.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "73596ef9bc4a6e70"
+    },
+    {
+      "id": "yangcatz",
+      "file": "edtA.mp4",
+      "title": "Company profile with comparable analysis table",
+      "description": "Summary page with dark section nav, executives and institutional holders lists, and a peer table of valuation multiples and margins.",
+      "tags": [],
+      "hash": "2f9ebbe131b8c3b6"
+    },
+    {
+      "id": "7snj0zrp",
+      "file": "edtF.png",
+      "title": "Watchlist dashboard with tweets, news and filings",
+      "description": "Left watchlist sidebar, ticker rows with sparklines, and three feed columns for curated tweets, articles and company documents.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "e4eb61d57ffc3415"
+    },
+    {
+      "id": "787xktxb",
+      "file": "excel_plugin_module.png",
+      "title": "Spreadsheet plug-in quarterly financial values",
+      "description": "Excel window with a formula pulling quarterly revenue and cost figures into a grid of companies across many periods.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Tab"
+      ],
+      "hash": "b14dbed2ab921001"
+    },
+    {
+      "id": "0rgke8da",
+      "file": "export-excel-docsearch.png",
+      "title": "Filing table exported into spreadsheet window",
+      "description": "Spreadsheet with segment and product sales overlapping the web filing viewer that holds the original table.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator",
+        "Tab"
+      ],
+      "hash": "5faa64f6e518cd3f"
+    },
+    {
+      "id": "acga4px2",
+      "file": "h-feature-data.png",
+      "title": "Financial statement table with quarterly line chart",
+      "description": "Circular marketing crop of an operations statement with colour-coded quarter columns above a chart plotting two selected rows.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "eaf7f8cb3c83e4e4"
+    },
+    {
+      "id": "j8665qws",
+      "file": "h-feature-rms.png",
+      "title": "Notes list with authors sidebar, circular crop",
+      "description": "Marketing crop of a shared notebook: dark author filter rail, tagged note cards and an open note about social media mentions.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Table",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "694a42175a4e6f13"
+    },
+    {
+      "id": "4b19a1c4",
+      "file": "h-feature-search.png",
+      "title": "Filing search results with highlighted snippets",
+      "description": "Circular crop showing a list of filings with hit counts beside numbered snippets with the searched phrase highlighted.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Search Bar"
+      ],
+      "hash": "c50308c3194c3a57"
+    },
+    {
+      "id": "csp63mjb",
+      "file": "h-product-visual.png",
+      "title": "Multi-device mockup of research platform",
+      "description": "Desktop monitor, phone and tablet showing search with a price chart, a notes list and a watchlist, with keyboard and mouse.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "ccce74043ac14029"
+    },
+    {
+      "id": "zh5gh8vk",
+      "file": "image (1).png",
+      "title": "Zoomed transcript search for percentage values",
+      "description": "Close-up of a query pairing a word with a percent operator and a snippet highlighting both the term and percentages.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7cba5f852b464b7b"
+    },
+    {
+      "id": "prx5sg2a",
+      "file": "image (2).png",
+      "title": "Follow search alert settings dialog",
+      "description": "Modal naming a saved search, showing keywords and document type, with realtime, daily or weekly digest options, weekday toggles and send time.",
+      "tags": [
+        "Settings & Preferences",
+        "Dropdown Menu",
+        "Checkbox",
+        "Radio Button",
+        "Text Field",
+        "Button",
+        "Select"
+      ],
+      "hash": "8e36216a8c1f36db"
+    },
+    {
+      "id": "zvg067x5",
+      "file": "image.png",
+      "title": "Side-by-side snippet columns across earnings calls",
+      "description": "Result list at left and four closable columns, one per call, each stacking numbered excerpts with highlighted keywords.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Divider",
+        "Table"
+      ],
+      "hash": "45501914cf904533"
+    },
+    {
+      "id": "16ps3q3x",
+      "file": "mapps@2x (1).png",
+      "title": "Tablet annotation view with phone stock chart",
+      "description": "Marketing mockup: tablet showing a highlighted filing with a comment panel, overlapped by a phone with intraday chart and news.",
+      "tags": [
+        "Browse & Discover",
+        "Article Detail",
+        "Home",
+        "Card",
+        "Text Field",
+        "Table",
+        "Icon",
+        "Progress Indicator",
+        "Button"
+      ],
+      "hash": "ddc087935d958504"
+    },
+    {
+      "id": "cqhfnjke",
+      "file": "mapps@2x.png",
+      "title": "Phone and tablet mockup of annotated filing",
+      "description": "Duplicate-looking composite of a phone price chart and company news in front of a tablet with filing highlights and an Add Comment box.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Table",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ddc087935d958504"
+    },
+    {
+      "id": "rgfem1n5",
+      "file": "mobA.mp4",
+      "title": "Mobile filing search results list",
+      "description": "Phone screen with ticker and keyword chips above rows of filings and transcripts, each with date, page count, chevron and colour stripe.",
+      "tags": [],
+      "hash": "e4053e3dc9eff399"
+    },
+    {
+      "id": "waw7y3jf",
+      "file": "mobA1.png",
+      "title": "Mobile stock quote with chart and tweets",
+      "description": "Phone mockup showing an intraday price chart with a red previous-close line and tabs for news, tweets and articles.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "12984f406766126e"
+    },
+    {
+      "id": "pc411eyd",
+      "file": "mobB.png",
+      "title": "Tablet filing viewer with snippets and annotation",
+      "description": "Tablet with a highlighted snippet list beside a quarterly filing and an open annotation panel with a comment and Add Comment button.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Table",
+        "Search Bar"
+      ],
+      "hash": "7625d7888c4ea3de"
+    },
+    {
+      "id": "1qzny4dy",
+      "file": "mobC-alt.png",
+      "title": "Mobile notes list grouped by month",
+      "description": "Phone screen listing research notes with ticker and topic tags, annotation counts and mentioned collaborators under month headers.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "d476466c59b29ee3"
+    },
+    {
+      "id": "7t058e9r",
+      "file": "mosA2.png",
+      "title": "Multi-axis chart of revenue against web traffic",
+      "description": "Browser-framed chart tool plotting a solid revenue line with dashed social and traffic series, zoom presets, date range and save buttons.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Table",
+        "Grid List",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "5c9146378d1d5fcb"
+    },
+    {
+      "id": "h0aegww1",
+      "file": "mosaic_solutions.png",
+      "title": "Browser-framed multi-series data chart",
+      "description": "Near copy of the revenue versus web traffic plot in a faded browser frame, cropped at the top, with several right-hand axes.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Grid List",
+        "Progress Indicator",
+        "Table",
+        "Top Navigation Bar"
+      ],
+      "hash": "57cdc5300657cb01"
+    },
+    {
+      "id": "kdq57xha",
+      "file": "news_module.png",
+      "title": "Marketing collage of news article and tweets",
+      "description": "Overlapping cards: a ticker-tagged tweet feed behind a magazine podcast article with a large headline and illustration.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Card"
+      ],
+      "hash": "d414f2ed75f023f9"
+    },
+    {
+      "id": "c540sssc",
+      "file": "pro-sec-3.png",
+      "title": "Transcript sentiment analysis side panel",
+      "description": "Earnings call text highlighted green and red beside a smart summary chart of sentiment trends, with arrow-key navigation controls.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "d7102d37377d0129"
+    },
+    {
+      "id": "cb7avp99",
+      "file": "product-visual-coverage.png",
+      "title": "Tilted desktop mockup of research viewer",
+      "description": "Angled monitor with keyboard and mouse displaying a result list next to a report full of bar and line charts.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Progress Indicator"
+      ],
+      "hash": "6b0f590045c3d035"
+    },
+    {
+      "id": "ywxeemd5",
+      "file": "ps1-new@2x.png",
+      "title": "Notes workspace with ticker sidebar and clips",
+      "description": "Dark sidebar expanded to a ticker list, note cards, and a rich text note with attachments, tagged press release quotes and replies.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "8a12b88456377595"
+    },
+    {
+      "id": "vfswh61v",
+      "file": "ps2@2x.png",
+      "title": "Custom chart with many overlaid data series",
+      "description": "Full-width plot of quarterly revenue against search and social indexes, with multiple y-axes, a timeline scrubber and clickable legend.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6a37d6827ca2370d"
+    },
+    {
+      "id": "vktyec96",
+      "file": "ps3a@2x.png",
+      "title": "Company summary with price and multiples charts",
+      "description": "Stock overview with header details, historical price chart, valuation table, trading multiples chart and intraday chart.",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Progress Indicator",
+        "Badge"
+      ],
+      "hash": "d36b236cefacfae8"
+    },
+    {
+      "id": "38dzddqe",
+      "file": "rmsA.png",
+      "title": "Research note detail with inline comment threads",
+      "description": "Edge-to-edge notes view with formatting toolbar, team editing toggle, shared owner, tags and two commented quote blocks.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "cdeaafc97a4e75cd"
+    },
+    {
+      "id": "8sc4fjy3",
+      "file": "rmsB1_new.png",
+      "title": "Desktop monitor mockup of notes workspace",
+      "description": "Flat illustrated monitor framing the three-pane research notes editor.",
+      "tags": [
+        "Dashboard",
+        "Side Navigation",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "01976609ef2632cd"
+    },
+    {
+      "id": "y7aerdj3",
+      "file": "rmsCollaborate.png",
+      "title": "Transcript highlight comment popup close-up",
+      "description": "Large crop of red and blue highlighted call text with a two-message discussion bubble and reply field.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "34c7d162c8992f7c"
+    },
+    {
+      "id": "7d5ecsvd",
+      "file": "rmsD.png",
+      "title": "Tablet and phone mockup of synced notes",
+      "description": "Tablet showing a notes list beside a prospectus document, with a phone listing the annotations and highlights for a filing.",
+      "tags": [
+        "Note Detail",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "f19bdb809eef499e"
+    },
+    {
+      "id": "pp5h009k",
+      "file": "roku.png",
+      "title": "Revenue growth versus index chart with callouts",
+      "description": "Infographic line chart comparing two quarterly series with a dotted forecast and two annotation boxes explaining accuracy.",
+      "tags": [
+        "Dashboard",
+        "Badge",
+        "Card",
+        "Text Field",
+        "Table",
+        "Progress Indicator"
+      ],
+      "hash": "da8f017c5a4f69a3"
+    },
+    {
+      "id": "ahhzw497",
+      "file": "screen.png",
+      "title": "Stock screener table close-up",
+      "description": "Zoomed crop of a table with ticker symbols, company names, day change percentages and a clipped sector column.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field"
+      ],
+      "hash": "a3a8a02742c741a2"
+    },
+    {
+      "id": "rvajzfy9",
+      "file": "screencapture-sentieo-content-signup-signup-html-2019-10-07-13_48_25.png",
+      "title": "Free trial request form filled in",
+      "description": "Centred card with name, work email, phone, company and company type fields above a green start trial button and terms note.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "e001088ac04077ce"
+    },
+    {
+      "id": "dtjys1k2",
+      "file": "screencapture-sentieo-content-signup-signup-html-2019-10-07-13_48_40.png",
+      "title": "Trial request form processing overlay",
+      "description": "Same signup card covered by a translucent dark layer with a spinner and processing message.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "5505096ea835ed80"
+    },
+    {
+      "id": "hv72v18p",
+      "file": "screener-module.png",
+      "title": "Screener add field picker over results table",
+      "description": "Dark modal with field categories, searchable field list and description box, above a table of market values and returns.",
+      "tags": [
+        "Filter & Sort",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Table"
+      ],
+      "hash": "2872ae7f3f15ec66"
+    },
+    {
+      "id": "qf2w4e0p",
+      "file": "sentiment_analysis_module.png",
+      "title": "Keyword word cloud, pie chart and top terms",
+      "description": "Analytics report with a two-colour word cloud, a pie chart of keywords and a table of top terms by earnings call date.",
+      "tags": [
+        "Browse & Discover",
+        "Badge",
+        "Card",
+        "Color Picker",
+        "Icon",
+        "Progress Indicator",
+        "Text Field"
+      ],
+      "hash": "670c3679301bdb95"
+    },
+    {
+      "id": "sa9e9900",
+      "file": "solutions-corporation-alerts.png",
+      "title": "Saved search realtime alert dialog",
+      "description": "Modal summarising the boolean query and subtype filters, with desktop and email alert options and a warning about alert volume.",
+      "tags": [
+        "Browse & Discover",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Button",
+        "Toast"
+      ],
+      "hash": "05c64df0f21b0b4c"
+    },
+    {
+      "id": "5gzkng14",
+      "file": "solutions-corporation-similar-table.png",
+      "title": "Similar tables compared across quarters",
+      "description": "Two sales tables side by side for different periods, with export toolbar, previous and next links and red arrows marking quarter labels.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Divider"
+      ],
+      "hash": "ea1cac988a36692e"
+    },
+    {
+      "id": "sn92fv5n",
+      "file": "stock_screener_module.png",
+      "title": "Screener with numbered filter cards and results",
+      "description": "Dark filter rail with two toggleable criteria showing match counts, beside a sortable company table with sector and employee columns.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Badge"
+      ],
+      "hash": "5e0fc560c190f953"
+    },
+    {
+      "id": "c2mgycnw",
+      "file": "table_explorer.png",
+      "title": "Filing table hover toolbar with export options",
+      "description": "Income statement with a dark floating toolbar offering export to spreadsheet, highlight, similar tables, time series and preview.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "485e9d6b8b51e2d0"
+    },
+    {
+      "id": "gnxvsb17",
+      "file": "tablet-supercharge.png",
+      "title": "Tablet notes with highlighted document preview",
+      "description": "Tablet with icon rail, note list with all, mine and shared tabs, and an earnings document with one bullet highlighted green.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "a493773d830ce81e"
+    },
+    {
+      "id": "pj3rk59m",
+      "file": "tablex_image.png",
+      "title": "Stitched multi-year statement grid with sources",
+      "description": "Spreadsheet-like quarterly and annual columns across five years above two source filings with matching rows highlighted.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Tab"
+      ],
+      "hash": "dd9c61a6a9304fbd"
+    },
+    {
+      "id": "jgc0fdkb",
+      "file": "tracker.png",
+      "title": "Web traffic growth table by ticker",
+      "description": "Zoomed table with data source tabs, followed-tickers checkbox, grouped monthly and quarterly growth columns and an expanded ticker with two sites.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "hash": "aa13b3fff16a250e"
+    },
+    {
+      "id": "45sphv1b",
+      "file": "unnamed.png",
+      "title": "Search bar with synonym suggestions",
+      "description": "Boolean transcript query with a document type selector and Search button, and a row of suggested related terms marked new.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "fea9baaa0527fe7e"
+    },
+    {
+      "id": "qy0zrw2w",
+      "file": "visualize.png",
+      "title": "Cropped overlay line chart with range slider",
+      "description": "Detail of a chart with zoom presets, one solid line with points, several dashed series and a timeline brush beneath.",
+      "tags": [
+        "Dashboard",
+        "Progress Indicator",
+        "Table",
+        "Slider",
+        "Tab",
+        "Text Field"
+      ],
+      "hash": "0028e19f04eec2dc"
+    }
+  ]
+}

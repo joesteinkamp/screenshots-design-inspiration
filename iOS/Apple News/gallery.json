@@ -1,0 +1,849 @@
+{
+  "name": "Apple News",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Text-led",
+    "Icon-rich"
+  ],
+  "tags": [
+    "Masonry Layout",
+    "Card Layout",
+    "Tab Bar Navigation",
+    "Feed",
+    "Filters",
+    "Thumbnail Metadata",
+    "Modal Sheets",
+    "Grid Gallery",
+    "Mobile UI Patterns"
+  ],
+  "screenshots": [
+    {
+      "id": "bz4kb10k",
+      "file": "IMG_0199.png",
+      "title": "Saved articles grid in dark mode",
+      "description": "Pocket tablet read-later list as a three-column card grid with thumbnails, a premium upgrade card, a continue reading banner and bottom tabs.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "6825ec075764245a"
+    },
+    {
+      "id": "zaczzmmv",
+      "file": "IMG_0200.png",
+      "title": "Saved articles list in dark mode",
+      "description": "Pocket tablet read-later queue as single-column rows with right-side thumbnails, an upgrade promo band and a continue reading banner.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "c3186e9f327c743f"
+    },
+    {
+      "id": "xmns98p0",
+      "file": "IMG_0201.png",
+      "title": "Discover feed with find friends card, dark",
+      "description": "Pocket dark tablet two-column recommendation feed with a dismissible welcome card and Find Friends button, above article cards with Save actions.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "4e4e86d7411737f7"
+    },
+    {
+      "id": "51ptw5pp",
+      "file": "IMG_0202.png",
+      "title": "Social activity follow notifications in dark mode",
+      "description": "Pocket dark tablet activity list of friend notifications with avatars, dates and a blue Follow button on each row.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "72a05c31bd2f4c8d"
+    },
+    {
+      "id": "end791sz",
+      "file": "IMG_0203.png",
+      "title": "User profile with shared article, dark",
+      "description": "Pocket dark tablet profile with placeholder avatar, add bio link, follower counts and one shared article card with repost and like icons.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "bc8470f0034a66ca"
+    },
+    {
+      "id": "9jvp1kgg",
+      "file": "IMG_0204.png",
+      "title": "Account options popover in dark mode",
+      "description": "Pocket dark options dialog over a dimmed profile listing premium, restore, edit profile, help, log out and app theme settings.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Dropdown Menu"
+      ],
+      "form_factor": "tablet",
+      "hash": "93c5fc775ff0bf3e"
+    },
+    {
+      "id": "75rtkbej",
+      "file": "IMG_0205.png",
+      "title": "Account options popover in light mode",
+      "description": "Pocket light options dialog over a dimmed profile with subscription, profile and help rows, red Log Out, theme row and auto-switch toggle.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Segmented Control"
+      ],
+      "form_factor": "tablet",
+      "hash": "353183383795b3d7"
+    },
+    {
+      "id": "9jcsb2cz",
+      "file": "IMG_0206.png",
+      "title": "User profile with shared article, light",
+      "description": "Pocket light tablet profile with placeholder avatar, follower counts and a single shared article card under a header with share and settings.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "b6e5d4e4e8e6268d"
+    },
+    {
+      "id": "ee5a2rrn",
+      "file": "IMG_0207.png",
+      "title": "Social activity follow notifications in light mode",
+      "description": "Pocket light tablet activity list showing who followed or can be followed, each entry with avatar, date and Follow button.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "82bae6cbca64a827"
+    },
+    {
+      "id": "ey01t1zs",
+      "file": "IMG_0208.png",
+      "title": "Discover feed with find friends card, light",
+      "description": "Pocket light tablet two-column feed of popular and editor-read articles with a teal welcome card and Find Friends button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "c98d05a12d534732"
+    },
+    {
+      "id": "xge5pcns",
+      "file": "IMG_0209.png",
+      "title": "Saved articles grid in light mode",
+      "description": "Pocket light tablet read-later list in a three-column card grid with thumbnails, reading times and an upgrade card, with bottom tabs.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "d91b2e41f9534625"
+    },
+    {
+      "id": "cfzpw44v",
+      "file": "IMG_0210.png",
+      "title": "Lists and tags filter sheet",
+      "description": "Pocket full-height bottom sheet to filter saved items by list, content type or tag, with a check on the current list and an Edit tags link.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Checkbox",
+        "Text Field",
+        "Segmented Control",
+        "Divider",
+        "Table"
+      ],
+      "form_factor": "tablet",
+      "hash": "5582bc76e4636e48"
+    },
+    {
+      "id": "wwkcn07j",
+      "file": "IMG_0211.png",
+      "title": "Article reader view in light theme",
+      "description": "Pocket distraction-free tablet reading view with centered title, source link, serif body text and a bottom toolbar for archive, listen and share.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "c9266a02322b77ba"
+    },
+    {
+      "id": "qge1h60p",
+      "file": "IMG_0212.png",
+      "title": "Article actions bottom sheet",
+      "description": "Pocket dimmed article with a bottom menu for display settings, web view, refresh, favorite, tags, highlights, delete and report.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "53e30592e64b3870"
+    },
+    {
+      "id": "g2qnq58v",
+      "file": "IMG_0213.png",
+      "title": "Reader display settings, light theme selected",
+      "description": "Pocket bottom panel over an article with theme color dots, brightness slider, text size controls, font picker and premium upsell link.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "2919d4d4cd2ed789"
+    },
+    {
+      "id": "7r1n84k4",
+      "file": "IMG_0214.png",
+      "title": "Reader display settings, dark theme selected",
+      "description": "Pocket dark article with a bottom appearance panel showing theme swatches, brightness slider, font size and typeface rows.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "06f01f33f0151acb"
+    },
+    {
+      "id": "yab6q3sf",
+      "file": "IMG_0215.png",
+      "title": "Article reader view in dark theme",
+      "description": "Pocket dark tablet reading view with centered headline, serif body text, a section subheading and bottom action icons.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "aced584c0385afee"
+    },
+    {
+      "id": "zwxba5me",
+      "file": "IMG_0216.png",
+      "title": "Newspaper launch paywall with subscribe and login",
+      "description": "Centered welcome screen with the New York Times masthead, three facts about the newsroom, Subscribe and Log in buttons and a Not now link.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "fe61045beca5fedb"
+    },
+    {
+      "id": "0gyffktw",
+      "file": "IMG_0217.png",
+      "title": "Notification topic toggles onboarding step",
+      "description": "Step one of two asking what news to be alerted about, with icon rows and switches, some on, a Save and continue button and Not now.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Segmented Control"
+      ],
+      "form_factor": "tablet",
+      "hash": "ff2bf0454924d57a"
+    },
+    {
+      "id": "2sqpjewh",
+      "file": "IMG_0218.png",
+      "title": "Free account signup onboarding step",
+      "description": "Step two of two with a boxed list of account benefits and a create free account button, plus a link to continue without one.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "34862a2655ce0847"
+    },
+    {
+      "id": "c703xmnx",
+      "file": "IMG_0219.png",
+      "title": "Newspaper front page with alert banner",
+      "description": "Tablet news home with masthead, blue notification opt-in banner, newsletter shortcuts, lead headline, photos and bottom tabs.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Hero Image",
+        "Divider",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "ab0ec9cbb85bdce1"
+    },
+    {
+      "id": "0fj0d8zt",
+      "file": "IMG_0220.png",
+      "title": "Personalized For You daily digest",
+      "description": "Tablet tab with a morning greeting and a simple list of newsletters, columns and games, each with a small square icon.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Divider",
+        "Tab"
+      ],
+      "form_factor": "tablet",
+      "hash": "38deb9690704a57d"
+    },
+    {
+      "id": "kvb2dzh2",
+      "file": "IMG_0221.png",
+      "title": "News article with subscribe footer bar",
+      "description": "Tablet article page with section label, headline, summary, large illustration, byline and a sticky subscription prompt at the bottom.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "form_factor": "tablet",
+      "hash": "72797748cf54c5d5"
+    },
+    {
+      "id": "3ryyzrf2",
+      "file": "IMG_8253.png",
+      "title": "News today tab with top stories",
+      "description": "Dark news home with date header, special coverage banners, a Top Stories section led by a large photo story, and three bottom tabs.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "b7473ee53a57e847"
+    },
+    {
+      "id": "qknp74qy",
+      "file": "IMG_8254.png",
+      "title": "Top stories list with publisher logos",
+      "description": "Dark feed with two side-by-side story cards above rows with thumbnails and a video play badge, ending in a more stories link.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Button"
+      ],
+      "hash": "bba57b5e6d1aa0f4"
+    },
+    {
+      "id": "b79t6gzt",
+      "file": "IMG_8255.png",
+      "title": "Numbered trending stories ranking",
+      "description": "Dark Trending Stories section with circled rank numbers, publisher logos, headlines and timestamps.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "0236954e41fe3a64"
+    },
+    {
+      "id": "1vnev9h5",
+      "file": "IMG_8256.png",
+      "title": "Sports spotlight collection card",
+      "description": "Dark mode editorial module with a four-image collage, a red block of headline and summary, and a Read the collection button.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "0b5e3179a5b0b2e9"
+    },
+    {
+      "id": "9dnhcrq1",
+      "file": "IMG_8257.png",
+      "title": "For You recommendations feed",
+      "description": "Dark personalized section with a large lead photo story followed by two half-width subscription story cards.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Hero Image",
+        "Banner"
+      ],
+      "hash": "0361b651060857eb"
+    },
+    {
+      "id": "dcyebb0q",
+      "file": "IMG_8258.png",
+      "title": "Magazine subscription trial offer screen",
+      "description": "Dark magazines tab with a tilted cover collage, price terms, a free trial button and shortcut chips to catalog and categories.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Button",
+        "Card",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "33bc3831e3c47b98"
+    },
+    {
+      "id": "e6eqxfd2",
+      "file": "IMG_8259.png",
+      "title": "Magazine catalog cover grid",
+      "description": "Dark Browse the Catalog page with a two-column grid of magazine covers, each with title, Follow button and overflow menu.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "0dad7b1f84131f1b"
+    },
+    {
+      "id": "rdmx5apq",
+      "file": "IMG_8260.png",
+      "title": "Featured magazines cover grid, dark mode",
+      "description": "Dark Featured page with a back arrow and a two-column grid of large magazine covers, each with Follow button and overflow menu.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2dfb8ca76a7e56b5"
+    },
+    {
+      "id": "mxyb552s",
+      "file": "IMG_8261.png",
+      "title": "Magazine issue cover page, dark mode",
+      "description": "Dark issue preview with masthead, full-width illustrated cover, issue summary, and a bottom bar with Follow and previous and next arrows.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Hero Image",
+        "Text Field"
+      ],
+      "hash": "73a6c8f2a0d7006b"
+    },
+    {
+      "id": "bbdbw4x2",
+      "file": "IMG_8262.png",
+      "title": "Magazine table of contents, dark mode",
+      "description": "Scrolled dark issue page with summary, Try It Free button and a centered list of feature headlines with author bylines.",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8e46a407572b7098"
+    },
+    {
+      "id": "n1xt2393",
+      "file": "IMG_8263.png",
+      "title": "Following tab with channels list, dark",
+      "description": "Dark following screen with search field, special coverage, saved and history shortcuts, then colored-icon channels and topics.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "5dc3bc926b34a32f"
+    },
+    {
+      "id": "zxpj9xa8",
+      "file": "IMG_8264.png",
+      "title": "News today home in light mode",
+      "description": "Light front page with date header, two special coverage banners and a Top Stories lead photo above the bottom tabs.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "91bdc364922de785"
+    },
+    {
+      "id": "21qja5e8",
+      "file": "IMG_8265.png",
+      "title": "Top stories cards and rows, light",
+      "description": "Light tinted top stories block with two photo cards, thumbnail rows including a video, and a more stories link.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "9a881aae738015f8"
+    },
+    {
+      "id": "ks3x5mvm",
+      "file": "IMG_8266.png",
+      "title": "More for you above trending ranking",
+      "description": "Light feed with a single recommended story row, followed by a numbered Trending Stories list with publisher logos.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Badge",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "2215a43f6e0e4508"
+    },
+    {
+      "id": "tafs9kzx",
+      "file": "IMG_8267.png",
+      "title": "Sports collection promo card, light mode",
+      "description": "Light spotlight module with a section menu, four-picture collage, red summary block and Read the collection button.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "bd9e753db3d038cb"
+    },
+    {
+      "id": "5r4wrtxv",
+      "file": "IMG_8268.png",
+      "title": "For You topic recommendations, light mode",
+      "description": "Light personalized section with a green heading, large lead photo story and two smaller subscription stories.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "3447e3feb9d2f8f4"
+    },
+    {
+      "id": "b7t2rq38",
+      "file": "IMG_8269.png",
+      "title": "Magazines tab with free trial offer",
+      "description": "Light magazines landing with tilted cover collage, subscription pitch, red trial button, category shortcut chips and a Cover Story heading.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "868226de064c8716"
+    },
+    {
+      "id": "b71y6n2a",
+      "file": "IMG_8270.png",
+      "title": "Magazine catalog grid in light mode",
+      "description": "Light Browse the Catalog page showing magazine covers in two columns with names, Follow buttons and more menus.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "14d18ac921c62484"
+    },
+    {
+      "id": "kbwcxvv9",
+      "file": "IMG_8271.png",
+      "title": "Featured magazines cover grid, light mode",
+      "description": "Light Featured page with a two-column grid of well-known magazine covers, each with Follow button and overflow menu.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "5a8ac6d20cf7965e"
+    },
+    {
+      "id": "1ymrsxp2",
+      "file": "IMG_8272.png",
+      "title": "Magazine issue cover page, light mode",
+      "description": "Light issue preview with masthead, share icon, large illustrated cover, summary text and a bottom Follow and arrow bar.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Banner",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "bfc461f5e117aef8"
+    },
+    {
+      "id": "vq7qgt8k",
+      "file": "IMG_8273.png",
+      "title": "Magazine table of contents, light mode",
+      "description": "Scrolled light issue page with summary, black Try It Free button and centered feature titles with author names.",
+      "tags": [
+        "News Feed",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e29b1b3a8ab5239d"
+    },
+    {
+      "id": "mwpyy5pp",
+      "file": "IMG_8274.png",
+      "title": "Following tab with saved and history",
+      "description": "Light following screen with large title, search field, Edit link, shortcut rows with unread dots and a channels and topics list.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "075f1e6f9d54f169"
+    },
+    {
+      "id": "9jckabz1",
+      "file": "IMG_8275.png",
+      "title": "Search suggestions with follow buttons",
+      "description": "Single-letter search returning channel rows and lettered topic tiles, each with a plus to follow and one already checked.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "8238f9a91bbfaf29"
+    },
+    {
+      "id": "5dhz5npd",
+      "file": "IMG_8276.png",
+      "title": "News search results with top result",
+      "description": "Typed query showing a highlighted top story, more stories and matching local channels, each section separated by headings, in light mode.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "5229dbe88288fc42"
+    },
+    {
+      "id": "a7cykq6p",
+      "file": "IMG_8277.png",
+      "title": "Search results scrolled to topics list",
+      "description": "Light results showing local channels with plus buttons, a see more link and colored-letter topic rows.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Icon"
+      ],
+      "hash": "c929e034f384924c"
+    },
+    {
+      "id": "m13zr7pq",
+      "file": "IMG_8278.png",
+      "title": "News search results in dark mode",
+      "description": "Dark search results with top result card, a story row and local channel rows under section headers.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Tile",
+        "Banner"
+      ],
+      "hash": "ba3d66c7413d731d"
+    },
+    {
+      "id": "f7pksnw4",
+      "file": "IMG_8279.png",
+      "title": "Search topics and channels, dark mode",
+      "description": "Dark scrolled results listing local channels, see more links and topic tiles with plus buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Tile",
+        "Divider"
+      ],
+      "hash": "acfbb0fcc82fc43a"
+    },
+    {
+      "id": "r8zdahfy",
+      "file": "IMG_8280.png",
+      "title": "Full list of matching local channels",
+      "description": "Dark Channels page with a back arrow and a long list of neighborhood news sources, each with thumbnail and add button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Divider",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "e3ab262ff117a35c"
+    },
+    {
+      "id": "18wch19q",
+      "file": "IMG_8335.png",
+      "title": "Publisher paywall above news article",
+      "description": "Dark article view with a free month trial button and terms above the headline, byline and photo, with like, dislike and arrow controls.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Photo",
+        "Thumbnail"
+      ],
+      "hash": "d46db44faa1b82a5"
+    },
+    {
+      "id": "kw35enm1",
+      "file": "IMG_8337.png",
+      "title": "Related stories at end of article",
+      "description": "Dark bottom of an article with subscription-labelled rows and a Related Stories list with publisher logos and thumbnails.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Divider",
+        "Photo"
+      ],
+      "hash": "c5706c8a878e8506"
+    }
+  ]
+}

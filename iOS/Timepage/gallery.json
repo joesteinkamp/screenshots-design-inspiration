@@ -1,0 +1,167 @@
+{
+  "name": "Timepage",
+  "category": "Calendar & Scheduling",
+  "styles": [
+    "Dark Mode",
+    "Teal Accents",
+    "Clean Typography"
+  ],
+  "tags": [
+    "List View",
+    "Timeline",
+    "Modal Dialog"
+  ],
+  "screenshots": [
+    {
+      "id": "53qz22sg",
+      "file": "20181210_020415000_iOS.png",
+      "title": "Calendar access prompt during welcome",
+      "description": "iOS alert asking for calendar access over a black welcome screen with a faded greeting.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0c3ceebddb99e396"
+    },
+    {
+      "id": "t6917b7v",
+      "file": "20181210_020427000_iOS.png",
+      "title": "Week agenda timeline on blue theme",
+      "description": "Calendar as a scrolling list of days with a date rail on the left, timed events with colored dots and a floating round button.",
+      "tags": [
+        "Calendar",
+        "Text Field",
+        "Tab",
+        "Segmented Control",
+        "Button",
+        "Divider"
+      ],
+      "hash": "994e321de2cb4bbf"
+    },
+    {
+      "id": "56wxa5ra",
+      "file": "20181210_020434000_iOS.png",
+      "title": "Notification prompt over week agenda",
+      "description": "iOS notification permission alert over the dimmed blue agenda, with a vertical coach mark tab behind it.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d824a294ac0c8ccf"
+    },
+    {
+      "id": "g86dh2wb",
+      "file": "20181210_020438000_iOS.png",
+      "title": "Location prompt over week agenda",
+      "description": "iOS alert with While Using, Always Allow and Don't Allow over the dimmed agenda, citing weather and travel times.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "633221d6a948f171"
+    },
+    {
+      "id": "pmn2svjq",
+      "file": "20181210_020441000_iOS.png",
+      "title": "Agenda coach mark: slide left for menu",
+      "description": "Week agenda with a vertical black tooltip on the right edge explaining the swipe gesture that opens the menu.",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "0f98e2a5f4fcdfa8"
+    },
+    {
+      "id": "105tn46t",
+      "file": "20181210_020444000_iOS.png",
+      "title": "Side menu drawer with trial expiry card",
+      "description": "Black slide-in menu with a teal trial expiry banner, feature links with blue new dots and a coach mark on the left edge.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Side Navigation"
+      ],
+      "hash": "0f386829e7b6d0c3"
+    },
+    {
+      "id": "d5xm92ga",
+      "file": "20181210_020451000_iOS.png",
+      "title": "Agenda coach mark: slide right for heatmap",
+      "description": "Week agenda with a vertical tooltip on the left explaining the gesture that opens the month heatmap.",
+      "tags": [
+        "Calendar",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Toast"
+      ],
+      "hash": "ffcee1d26d078614"
+    },
+    {
+      "id": "vga1n6vp",
+      "file": "20181210_020601000_iOS.png",
+      "title": "Day view with pull-down create tooltip",
+      "description": "Tomorrow view stacking events as centered cards with times, a back arrow, plus button and a coach mark about creating events.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Button"
+      ],
+      "hash": "73a2ac3ba97f6c31"
+    },
+    {
+      "id": "m6tdv37v",
+      "file": "20181210_020634000_iOS.png",
+      "title": "Reminders companion app upsell screen",
+      "description": "White promo page with an app icon, headline about adding reminders, a Try it free now button and No thanks link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "af249840738fdebf"
+    },
+    {
+      "id": "bj0qjgg8",
+      "file": "20181210_020649000_iOS.png",
+      "title": "Event detail with map, weather and fields",
+      "description": "Scrolled event page with a circular map, weather note and centered sections for location, people, reminders, repeats, notes and countdown.",
+      "tags": [
+        "Goal & Task",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "5a9a6a4e0e5c4d55"
+    },
+    {
+      "id": "e3q4zd1p",
+      "file": "20181210_020656000_iOS.png",
+      "title": "Delete recurring event action sheet",
+      "description": "Action sheet offering to delete this event or all occurrences, over a dimmed event detail with time and circular map.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Dialog",
+        "Checkbox"
+      ],
+      "hash": "f0a81565798ac117"
+    }
+  ]
+}

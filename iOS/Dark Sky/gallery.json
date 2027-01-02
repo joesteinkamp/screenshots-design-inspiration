@@ -1,0 +1,91 @@
+{
+  "name": "Dark Sky",
+  "category": "Utilities & System",
+  "styles": [
+    "Dark Mode",
+    "Information-dense"
+  ],
+  "tags": [
+    "Data Visualization",
+    "Map View",
+    "Tab Bar Navigation",
+    "Weather Icons",
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "tsnf1hr5",
+      "file": "IMG_4232.PNG.png",
+      "title": "Current weather with hourly timeline",
+      "description": "Dark forecast screen with location search, temperature and feels-like, a mini map, next-hour note and an hourly condition bar.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "e8f32d5007cf9eb5"
+    },
+    {
+      "id": "1dg12w4q",
+      "file": "IMG_4233.PNG.png",
+      "title": "Weekly forecast with temperature range bars",
+      "description": "Dark daily forecast with metric filter pills, sunset countdown, rain chance and horizontal high-low bars per day.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "bbb3661890d8b1ef"
+    },
+    {
+      "id": "3tejdv6c",
+      "file": "IMG_4234.PNG.png",
+      "title": "Weather for a city without radar coverage",
+      "description": "Dark forecast for another saved location with mini map, a next-hour unavailable note and hourly temperatures.",
+      "tags": [
+        "Home",
+        "Map Pin",
+        "Text Field",
+        "Slider",
+        "Button"
+      ],
+      "hash": "b9dea106cb7ed2ba"
+    },
+    {
+      "id": "hjr6g78q",
+      "file": "IMG_4235.PNG.png",
+      "title": "Precipitation radar map with timeline scrubber",
+      "description": "Full-screen regional map with precipitation and temperature toggle, intensity legend, locate button and playback timeline.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Divider",
+        "Top Navigation Bar",
+        "Tab",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9d939f1c6f1c6cf3"
+    },
+    {
+      "id": "n49745tq",
+      "file": "IMG_4236.PNG.png",
+      "title": "Crowdsourced weather report form",
+      "description": "Dark report screen with condition tiles, Mostly Cloudy selected, checkboxes for lightning, fog and hail, and Submit.",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "f6786515ef188a6f"
+    }
+  ]
+}

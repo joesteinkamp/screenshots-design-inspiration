@@ -1,0 +1,285 @@
+{
+  "name": "Miro",
+  "category": "Design & Creative",
+  "styles": [],
+  "tags": [
+    "Canvas",
+    "Whiteboard",
+    "Collaboration",
+    "Dashboard",
+    "Card Layout",
+    "Toolbars"
+  ],
+  "screenshots": [
+    {
+      "id": "knqv09c9",
+      "file": "Screen Shot 2020-04-07 at 8.34.55 PM.png",
+      "title": "Board share dialog with access toggles",
+      "description": "Modal with email invites, copyable team link, public access off, team access on and a dark tip about shareable links.",
+      "tags": [
+        "Share",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "e140aa6262e50fa5"
+    },
+    {
+      "id": "ax89atc3",
+      "file": "screenshot-miro.com-2020.04.07-20_29_13.png",
+      "title": "What's new changelog modal",
+      "description": "Popup over the boards dashboard announcing restoring deleted boards, with illustration, mark all read and social links.",
+      "tags": [
+        "Feature Info",
+        "Button",
+        "Text Field",
+        "Card",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "6383c463b5a8cda9"
+    },
+    {
+      "id": "m2vp3pxy",
+      "file": "screenshot-miro.com-2020.04.07-20_29_35.png",
+      "title": "All boards dashboard with new board tile",
+      "description": "Grid of board cards with a blue create tile, owner and sort filters, project sidebar and webinar promo.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "bf2bb886a7c657e5"
+    },
+    {
+      "id": "ahkyhqnr",
+      "file": "screenshot-miro.com-2020.04.07-20_30_30.png",
+      "title": "Empty whiteboard canvas with toolbars",
+      "description": "Blank gridded board with vertical tool palette, bottom facilitation bar, share controls and minimap.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d63647b5c2454f72"
+    },
+    {
+      "id": "nd08wmrb",
+      "file": "screenshot-miro.com-2020.04.07-20_30_57.png",
+      "title": "Learn and inspire help panel home",
+      "description": "Right panel over the canvas listing getting started, tutorials, frameworks, help and integrations with icons.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "eaec7f350ac5f6d0"
+    },
+    {
+      "id": "rqnxjcvw",
+      "file": "screenshot-miro.com-2020.04.07-20_31_19.png",
+      "title": "Help panel getting started subsection",
+      "description": "Breadcrumbed panel with three topics on board basics, collaboration and export.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Tab",
+        "Tile",
+        "Avatar"
+      ],
+      "hash": "e337683b37b0cf5f"
+    },
+    {
+      "id": "8sffkbjw",
+      "file": "screenshot-miro.com-2020.04.07-20_31_28.png",
+      "title": "Board basics videos and help accordion",
+      "description": "Help panel with two video thumbnails followed by collapsed how to, topics, tutorials and shortcuts sections.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Tab",
+        "Tile",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "e2711fd7a82b0fb0"
+    },
+    {
+      "id": "25kj2f9k",
+      "file": "screenshot-miro.com-2020.04.07-20_31_39.png",
+      "title": "Tutorial video lightbox over board",
+      "description": "Embedded video player centred on the dimmed canvas with the help panel still visible behind.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Tab",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "e7b4c95af1e81d20"
+    },
+    {
+      "id": "1dkhwcw5",
+      "file": "screenshot-miro.com-2020.04.07-20_32_08.png",
+      "title": "Board settings dropdown with toggles",
+      "description": "Menu under the settings icon with navigation mode, snap, grid, cursors, integrations and account items, some checked.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Checkbox",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "3e97fda800e56c90"
+    },
+    {
+      "id": "5xh7aqfr",
+      "file": "screenshot-miro.com-2020.04.07-20_32_23.png",
+      "title": "Unread notifications feed panel",
+      "description": "Right feed with emoji rating card and comment threads shown as board previews with reply links.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Slider"
+      ],
+      "hash": "91c7cc67b8e38099"
+    },
+    {
+      "id": "r217edtk",
+      "file": "screenshot-miro.com-2020.04.07-20_32_45.png",
+      "title": "Feed filter dropdown unread or all",
+      "description": "Notification panel with its heading menu open offering unread or all updates.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Avatar",
+        "Text Field",
+        "Tile",
+        "Divider"
+      ],
+      "hash": "f3e935bb8a19d057"
+    },
+    {
+      "id": "h3dm1k84",
+      "file": "screenshot-miro.com-2020.04.07-20_33_11.png",
+      "title": "Board search scope filter list",
+      "description": "Search field expanded with a dropdown of content types such as tags, notes, comments, frames and cards.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Dropdown Menu",
+        "Icon",
+        "Text Field",
+        "Tile"
+      ],
+      "hash": "bfeb69443c531834"
+    },
+    {
+      "id": "eqtawbz6",
+      "file": "screenshot-miro.com-2020.04.07-20_33_56.png",
+      "title": "Name board before inviting dialog",
+      "description": "Small modal over the dimmed canvas with title field and Save and Skip buttons.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Dialog",
+        "Icon"
+      ],
+      "hash": "f613f7d40424050b"
+    },
+    {
+      "id": "0qx141j8",
+      "file": "screenshot-miro.com-2020.04.07-20_35_52.png",
+      "title": "Board export options menu",
+      "description": "Dropdown from the share icon with image, PDF, template, disabled backup, spreadsheet, embed and issue tracker options.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "ae68ddc7599a96d3"
+    },
+    {
+      "id": "04hq5424",
+      "file": "screenshot-miro.com-2020.04.07-20_36_25.png",
+      "title": "Frames panel empty state",
+      "description": "Left panel with ghost illustration, no frames message and a Create frame button beside the canvas.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Dropdown Menu",
+        "Avatar"
+      ],
+      "hash": "3a3ffd3cde4e720d"
+    },
+    {
+      "id": "v8r2y72h",
+      "file": "screenshot-miro.com-2020.04.07-20_36_54.png",
+      "title": "Comments panel with no comments",
+      "description": "Left drawer with All, Board and Note tabs, empty message and show resolved at bottom.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Dropdown Menu",
+        "Avatar"
+      ],
+      "hash": "ca2b74ec4e90568c"
+    },
+    {
+      "id": "75npkcf0",
+      "file": "screenshot-miro.com-2020.04.07-20_37_06.png",
+      "title": "Board chat panel with message box",
+      "description": "Left chat drawer showing only a date divider and an input that supports mentions.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Dropdown Menu",
+        "Avatar",
+        "Text Field",
+        "Search Bar"
+      ],
+      "hash": "8f3a06d5dbb5df19"
+    },
+    {
+      "id": "5bmfkhx3",
+      "file": "screenshot-miro.com-2020.04.07-20_37_22.png",
+      "title": "Cards panel empty state",
+      "description": "Left drawer titled Cards saying the board has none yet, next to the blank canvas.",
+      "tags": [
+        "Canvas",
+        "Button",
+        "Icon",
+        "Dropdown Menu",
+        "Avatar"
+      ],
+      "hash": "aee29bc818889486"
+    }
+  ]
+}

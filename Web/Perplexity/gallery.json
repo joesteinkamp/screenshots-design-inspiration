@@ -1,0 +1,126 @@
+{
+  "name": "Perplexity",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Minimalist",
+    "Information-dense",
+    "Clean"
+  ],
+  "tags": [
+    "Search",
+    "Conversational AI",
+    "Sidebar Navigation"
+  ],
+  "screenshots": [
+    {
+      "id": "dyc2gkvd",
+      "file": "Screenshot 2024-04-01 at 9.22.16 AM.png",
+      "title": "Answer engine home with suggested queries",
+      "description": "Centered ask anything box with focus, attach and pro toggle, example question chips and a left navigation sidebar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Badge",
+        "Icon",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "f064bf091810fa4b"
+    },
+    {
+      "id": "133fr6rg",
+      "file": "Screenshot 2024-04-01 at 9.22.35 AM.png",
+      "title": "Search box with trending topic suggestions",
+      "description": "Home search field focused with a dropdown list of news topics, each with an arrow icon.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "43bcc33a0ed34370"
+    },
+    {
+      "id": "cfapgq19",
+      "file": "Screenshot 2024-04-01 at 9.23.00 AM.png",
+      "title": "Cited answer comparing two carmakers",
+      "description": "Thread with the question as headline, source cards, a bulleted sectioned answer, media side actions and a follow-up bar.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Card",
+        "Divider"
+      ],
+      "hash": "54968ab1113aceb5"
+    },
+    {
+      "id": "9wj1ajcs",
+      "file": "Screenshot 2024-04-01 at 9.23.11 AM.png",
+      "title": "Answer summary with action row",
+      "description": "Scrolled answer showing bullet points with citation numbers, a closing summary, share and rewrite controls.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Search Bar",
+        "Avatar"
+      ],
+      "hash": "b645b05fd72e697a"
+    },
+    {
+      "id": "txkcvx1r",
+      "file": "Screenshot 2024-04-01 at 9.23.14 AM.png",
+      "title": "Related follow-up questions under answer",
+      "description": "End of a response with suggested related questions each with a plus, above the sticky follow-up input.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Card",
+        "Search Bar"
+      ],
+      "hash": "58ef26633bfa487e"
+    },
+    {
+      "id": "c9c0y74s",
+      "file": "Screenshot 2024-04-01 at 9.23.41 AM.png",
+      "title": "Follow-up answered with a comparison table",
+      "description": "New question heading, source cards and a three-column table of metrics with citations.",
+      "tags": [
+        "Home",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4c3bffcb50514d14"
+    },
+    {
+      "id": "wzdycmg6",
+      "file": "Screenshot 2024-04-01 at 9.23.56 AM.png",
+      "title": "Comparison table end with related questions",
+      "description": "Bottom rows of the table followed by share and rewrite actions, related prompts and the follow-up box.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Table"
+      ],
+      "hash": "21458b6e73898067"
+    }
+  ]
+}

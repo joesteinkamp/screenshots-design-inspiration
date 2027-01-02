@@ -1,0 +1,254 @@
+{
+  "name": "Github",
+  "category": "Development & No-code",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Dashboard",
+    "Grid Layout",
+    "Collaborative Workspace",
+    "Source Control",
+    "Developer Tool"
+  ],
+  "screenshots": [
+    {
+      "id": "3cgdpkq3",
+      "file": "Screen Shot 2020-03-31 at 9.49.34 PM.png",
+      "title": "Global search suggestion under header field",
+      "description": "Developer dashboard with a typed query and a one-row dropdown to search everywhere, over repository list and empty news feed.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Link",
+        "Avatar"
+      ],
+      "hash": "459ae4fbc322b128"
+    },
+    {
+      "id": "fktnm5ke",
+      "file": "screencapture-github-joesteinkamp-test-settings-2019-04-25-11_45_19.png",
+      "title": "Repository delete confirmation over settings",
+      "description": "Zoomed-out settings page dimmed behind an are-you-sure dialog, with a red danger zone section at the bottom.",
+      "tags": [
+        "Delete & Deactivate Account",
+        "Button",
+        "Text Field",
+        "Dialog",
+        "Checkbox"
+      ],
+      "hash": "50b2bcdf7479d826"
+    },
+    {
+      "id": "7t370b1f",
+      "file": "screenshot-github.com-2020.03.31-21_48_24.png",
+      "title": "Code host dashboard with empty feed",
+      "description": "Three columns: repository list and team prompt, a discover projects card, and explore repositories with a dismissible security notice.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Badge",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "d66eee56455f27c1"
+    },
+    {
+      "id": "zwxgnm6c",
+      "file": "screenshot-github.com-2020.03.31-21_49_41.png",
+      "title": "Repository search results with language filters",
+      "description": "Left category counts and language breakdown, and a sortable result list with descriptions, topic tags and star counts.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "3a54c2c7478ee81f"
+    },
+    {
+      "id": "533062vw",
+      "file": "screenshot-github.com-2020.03.31-21_50_00.png",
+      "title": "Code search results with highlighted snippets",
+      "description": "Code tab showing file paths and line-numbered excerpts with the search term highlighted, category and language sidebar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "efdd854eb5862140"
+    },
+    {
+      "id": "yr5qckcb",
+      "file": "screenshot-github.com-2020.03.31-21_50_11.png",
+      "title": "Commit search results list",
+      "description": "Commits tab with message, author and date rows, short hash buttons and a verified badge, highlighted matches.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "8d610b32e251a770"
+    },
+    {
+      "id": "y00bn8ey",
+      "file": "screenshot-github.com-2020.03.31-21_50_20.png",
+      "title": "Issue search results with state counts",
+      "description": "Issues and pull requests list with status icons and excerpts, sidebar filters for open or closed and language.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card",
+        "Table"
+      ],
+      "hash": "aecc2fdd3c547bfc"
+    },
+    {
+      "id": "jxaerms4",
+      "file": "screenshot-github.com-2020.03.31-21_50_31.png",
+      "title": "Discussion search results in beta tab",
+      "description": "Short list of matching discussions with repository, title, excerpt and comment counts beside category counts.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "23aee79b899f4d38"
+    },
+    {
+      "id": "gnkqjtc7",
+      "file": "screenshot-github.com-2020.03.31-21_50_41.png",
+      "title": "Package search results by registry",
+      "description": "Packages tab listing names, registry, version and downloads, with a package type count box.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "e9c4f4225b736bac"
+    },
+    {
+      "id": "sjxa6pav",
+      "file": "screenshot-github.com-2020.03.31-21_50_50.png",
+      "title": "Marketplace search results with app icons",
+      "description": "Four actions with colored round icons, category tags and one-line descriptions, footer visible.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "b3be85dfb950e79d"
+    },
+    {
+      "id": "pstc3zh7",
+      "file": "screenshot-github.com-2020.03.31-21_51_00.png",
+      "title": "Topic search results with star buttons",
+      "description": "Hashtag topic rows with repository counts and a Star button each, beside the search category list.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "8e1cb8725b851c94"
+    },
+    {
+      "id": "mkwsrjgd",
+      "file": "screenshot-github.com-2020.03.31-21_51_11.png",
+      "title": "Wiki page search results",
+      "description": "Wikis tab listing page titles with repository names, highlighted excerpts and last updated dates.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Divider",
+        "Table"
+      ],
+      "hash": "0ea2923f84882360"
+    },
+    {
+      "id": "4h3ykat4",
+      "file": "screenshot-github.com-2020.03.31-21_51_25.png",
+      "title": "User search results with follow buttons",
+      "description": "People list with avatar, handle, bio, location and Follow button, plus language counts sidebar.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "f9601efccc6ed959"
+    },
+    {
+      "id": "ahs0apf4",
+      "file": "screenshot-github.com-2020.03.31-21_51_50.png",
+      "title": "Advanced search form with grouped options",
+      "description": "Long zoomed-out form of labelled inputs grouped into advanced, repository, code, issue, user and wiki options.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Text Field",
+        "Checkbox",
+        "Radio Button",
+        "Dropdown Menu",
+        "Slider"
+      ],
+      "hash": "161d74ec10d285f3"
+    },
+    {
+      "id": "g82c0dpm",
+      "file": "screenshot-github.com-2020.03.31-21_52_21.png",
+      "title": "Repository filter typing on dashboard",
+      "description": "Dashboard with the sidebar repository filter focused, narrowing the list to matches as letters are typed.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar"
+      ],
+      "hash": "d3956a8fbe194c64"
+    }
+  ]
+}

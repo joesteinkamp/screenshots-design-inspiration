@@ -1,0 +1,647 @@
+{
+  "name": "HubSpot",
+  "category": "Marketing & CRM",
+  "styles": [],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "tc3qn8pj",
+      "file": "5c097e796e75a00cc6464d16_Hubspot - Step 1-p-1080.png",
+      "title": "Split-screen account signup form",
+      "description": "Step one of three: teal brand panel on the left, and a Google signup button, name, email and password fields with a disabled Create account button on the right.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "241faf84b4cabc60"
+    },
+    {
+      "id": "dxdbd4j6",
+      "file": "5c097e7c368c3382b59e3a3a_Hubspot - Step 2-p-1080.png",
+      "title": "Signup step for website and company name",
+      "description": "Second step of split-screen signup with validated website URL and company name fields, green checkmarks and a Save and continue button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Progress Indicator"
+      ],
+      "hash": "c4de055125571a59"
+    },
+    {
+      "id": "wax6zcsc",
+      "file": "5c097e7e179c1c04120fe5a2_Hubspot - Step 3-p-1080.png",
+      "title": "Signup step for company size and role",
+      "description": "Final step of split-screen signup with three filled dropdowns for company size, field and role above a Complete signup button.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7713fed59dd3551a"
+    },
+    {
+      "id": "92qez0xx",
+      "file": "5c097e81e4eab1b5f3aa2ffa_Hubspot - Step 4-p-1080.png",
+      "title": "Onboarding yes or no website platform question",
+      "description": "Step 2 of 4 with a labelled progress stepper, a single question with Yes and No buttons on an otherwise empty page, and a disabled Next button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "eaf56a7a7542dcfe"
+    },
+    {
+      "id": "e56e7g9e",
+      "file": "5c097e8419c6a5a4a8bc2c68_Hubspot - Step 5-p-1080.png",
+      "title": "Tracking code install step with FAQ",
+      "description": "Onboarding step 3 of 4 showing an embed code block with Copy, an email-to-developer card, frequently asked questions, and Go back and Next controls.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "2b39042afde2fbb6"
+    },
+    {
+      "id": "qk2g65ns",
+      "file": "5c097e886e75a0c60a464d1a_Hubspot - Step 6-p-1080.png",
+      "title": "Getting started checklist with coach mark",
+      "description": "Welcome task list with an 8% progress bar and grouped to-dos, plus a purple tooltip pointing at the nav logo with a Got it button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "c5cd401d8e90706d"
+    },
+    {
+      "id": "a0we41jk",
+      "file": "5c097e8c19c6a55c9dbc2c6b_Hubspot - Step 7.png",
+      "title": "Pricing plan comparison, professional tier selected",
+      "description": "Upgrade page with hub tabs, radio plan cards, currency and billing toggles, and a three-column feature checklist for the paid tier with trial and sales buttons.",
+      "tags": [
+        "Pricing",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Radio Button",
+        "Table",
+        "Accordion"
+      ],
+      "hash": "fb6bd7364c56ef65"
+    },
+    {
+      "id": "y8pf3hdy",
+      "file": "5c097e902862ddeff645d174_Hubspot - Step 8.png",
+      "title": "Free tier features with trial countdown banner",
+      "description": "Upgrade page with the free plan selected, a banner counting remaining trial days, monthly billing chosen and mostly greyed-out items in the feature checklist.",
+      "tags": [
+        "Pricing",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Table",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "53fa32c22b9bf87e"
+    },
+    {
+      "id": "6xbaxr14",
+      "file": "screencapture-app-hubspot-pages-2124186-manage-site-domain-all-listing-all-2019-04-25-11_45_52.png",
+      "title": "Delete page confirmation with disabled button",
+      "description": "Red-headed modal asking to type 'delete' to confirm permanent removal of a website page; the field holds only placeholder text and Delete Page is disabled.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "e5b562c81e973b9d"
+    },
+    {
+      "id": "4af1a7mk",
+      "file": "screencapture-app-hubspot-pages-2124186-manage-site-domain-all-listing-all-2019-04-25-11_46_12.png",
+      "title": "Delete page confirmation, verification typed",
+      "description": "The same destructive modal with 'delete' entered in the verification field, so the red Delete Page button is now enabled beside Cancel.",
+      "tags": [
+        "Confirmation",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "7774bc546b932d09"
+    },
+    {
+      "id": "mn373vpa",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_49_40.png",
+      "title": "Sales dashboard with create-dashboard tooltip",
+      "description": "Report cards for team activity, performance and deals, with a purple coach mark under a locked Create dashboard button explaining premade dashboards.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Card",
+        "Progress Indicator",
+        "Icon",
+        "Banner"
+      ],
+      "hash": "97a379f0642f82fa"
+    },
+    {
+      "id": "89wnzjfy",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_49_57.png",
+      "title": "Sales dashboard with team invite empty state",
+      "description": "Dashboard header with Actions and Add report buttons above a grid of report cards; one card is empty and asks to invite a team.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "5a01752ce48ff261"
+    },
+    {
+      "id": "pgr52xwh",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_50_06.png",
+      "title": "Dashboard filter popover, filter type list",
+      "description": "Sales dashboard with a Choose filters popover listing date range, owners, teams and deal pipeline as links.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Tile",
+        "Card",
+        "Progress Indicator"
+      ],
+      "hash": "2185961c2c90ddd7"
+    },
+    {
+      "id": "z02346vp",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_50_22.png",
+      "title": "Dashboard owner filter in popover",
+      "description": "Filter popover drilled into Owners with a Back link, an empty No filter dropdown and a disabled Apply button.",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Card",
+        "Progress Indicator",
+        "Icon",
+        "Button"
+      ],
+      "hash": "d441f340f19e8354"
+    },
+    {
+      "id": "ghp2t8c3",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_50_33.png",
+      "title": "Date range filter with dropdown open",
+      "description": "Dashboard filter popover with the date range select expanded, listing presets such as today, this week and this month.",
+      "tags": [
+        "Dashboard",
+        "Dropdown Menu",
+        "Text Field",
+        "Card",
+        "Tile",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "f25e17bff57067e6"
+    },
+    {
+      "id": "5eh947b6",
+      "file": "screenshot-app.hubspot.com-2020.04.03-10_50_55.png",
+      "title": "Dashboard switcher dropdown with search",
+      "description": "Dashboard title menu open with a search field, recently viewed, standard and team custom dashboard groups, and a Manage dashboards link.",
+      "tags": [
+        "Dashboard",
+        "Search Bar",
+        "Dropdown Menu",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "fd38f3c0b2777a79"
+    },
+    {
+      "id": "xk87gyfs",
+      "file": "screenshot-app.hubspot.com-2020.04.03-11_50_08.png",
+      "title": "Create contact slide-over with disabled fields",
+      "description": "Right-hand drawer over a dimmed contact list, with email and name fields active, other fields faded behind a hint, and disabled create buttons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "776b4a09c65305a1"
+    },
+    {
+      "id": "hsefcktc",
+      "file": "screenshot-app.hubspot.com-2020.04.03-11_50_42.png",
+      "title": "Saved contact filters directory",
+      "description": "Page listing saved filters in columns for standard, created by me and created by others, with a search box; the last two columns are empty.",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Divider",
+        "Card"
+      ],
+      "hash": "99c8e469da093913"
+    },
+    {
+      "id": "tpmsxfna",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_03_35.png",
+      "title": "Company record with activity and contacts",
+      "description": "Three-column CRM record with company properties and quick action icons at left, activity timeline in the middle and associated contact cards at right.",
+      "tags": [
+        "Dashboard",
+        "Accordion",
+        "Button",
+        "Card",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "63e355b42a27f102"
+    },
+    {
+      "id": "9910r778",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_06_04.png",
+      "title": "Website pages list with publish status",
+      "description": "Table of site pages with published indicators and created and updated dates, a status filter sidebar, page-type tabs and a Create button.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Link"
+      ],
+      "hash": "ade3f48760273922"
+    },
+    {
+      "id": "vrjmq495",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_07_06.png",
+      "title": "Full page performance report with area chart",
+      "description": "Zoomed-out page analytics with preview thumbnail, metric tiles, a stacked traffic-source area chart with tooltip and a source breakdown table.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Card",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "2cddcaaab3346a78"
+    },
+    {
+      "id": "ak0n7a02",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_08_17.png",
+      "title": "Page performance with More actions menu",
+      "description": "Published page detail with thumbnail and metric tiles, and an open More menu offering view, clone, A/B variation, unpublish, archive and delete.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Progress Indicator",
+        "Badge"
+      ],
+      "hash": "25262f8eefa950c7"
+    },
+    {
+      "id": "t73v1ber",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_08_43.png",
+      "title": "Drag-and-drop web page editor",
+      "description": "Page builder with a left panel of draggable modules, a live preview of a careers page, and a top bar with save, preview, unpublish and update.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Card",
+        "Text Field",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "8254a1af026305ef"
+    },
+    {
+      "id": "1ehxh64d",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_15_01.png",
+      "title": "Empty inbox with channel setup cards",
+      "description": "Conversations inbox empty state headed 'Say hello' with four cards for email, chat, forms and Messenger, each with benefit checkmarks.",
+      "tags": [
+        "Home",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "9a7a16d0924d7cea"
+    },
+    {
+      "id": "srxa244k",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_19_14.png",
+      "title": "Global search overlay with recently modified records",
+      "description": "Full-width search panel with an empty query, a list of recently modified contacts and two buttons to create a new contact or company.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Divider"
+      ],
+      "hash": "370461ddd38dcb6a"
+    },
+    {
+      "id": "agk6kae9",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_22_34.png",
+      "title": "Global search results grouped by record type",
+      "description": "Search overlay for a typed query with a top-match card carrying Call, Note and Email buttons, then contacts, companies and emails sections.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Divider"
+      ],
+      "hash": "6ead88b0a164bac9"
+    },
+    {
+      "id": "f34q6zx6",
+      "file": "screenshot-app.hubspot.com-2020.04.03-12_24_24.png",
+      "title": "Sequences upgrade paywall with chat prompt",
+      "description": "Locked feature page with a two-part card pitching automated follow-up emails, an upgrade button and illustration, and a chat bubble popping up at lower right.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Card",
+        "Icon",
+        "Illustration",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "9a380e056a72c18b"
+    },
+    {
+      "id": "ek69n190",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_44_31.png",
+      "title": "Meeting scheduler intro with calendar connect buttons",
+      "description": "Feature empty state explaining booking links, with Google and Office 365 calendar connect buttons beside a preview image of a booking page.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "cd4dcf1f669cb993"
+    },
+    {
+      "id": "ky3dbkt5",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_44_49.png",
+      "title": "Google account connection permissions modal",
+      "description": "Modal with a scrolling list of data each connected Google service can access, with Accept and connect and Cancel buttons.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "39f6fdfcc589a4ab"
+    },
+    {
+      "id": "jvvvh8k4",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_45_14.png",
+      "title": "Welcome modal for meetings feature",
+      "description": "Centered dialog with a calendar illustration, a short prompt to create a first meeting link and a Let's go button over a dimmed page.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "885a6ec42a66a099"
+    },
+    {
+      "id": "3r3d08mh",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_45_29.png",
+      "title": "Weekly availability setup in scheduler wizard",
+      "description": "Step 1 of 4 with rows of day, start and end time dropdowns, delete icons, Add hours, and radio options for how far ahead to book.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Date Picker",
+        "Slider",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Checkbox"
+      ],
+      "hash": "b0e57863fb12f4e0"
+    },
+    {
+      "id": "8s9rj1ce",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_45_40.png",
+      "title": "Scheduling rules for notice and buffer time",
+      "description": "Lower part of the availability step with dropdowns for rolling window, minimum notice, buffer time and start time increment, each with helper text.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dropdown Menu",
+        "Text Field",
+        "Slider",
+        "Radio Button",
+        "Button"
+      ],
+      "hash": "6a61cd251bc9aef4"
+    },
+    {
+      "id": "sp1e6qk9",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_46_15.png",
+      "title": "Day picker dropdown in availability setup",
+      "description": "Availability step with a searchable day dropdown open over the rows, offering every day, weekdays, weekends and single days.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Slider"
+      ],
+      "hash": "fca029b8df07bb51"
+    },
+    {
+      "id": "6k5brgv5",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_46_27.png",
+      "title": "Booking form questions with toggle settings",
+      "description": "Step 2 of 4 listing required name and email fields, locked add-property links, and toggles for pre-filling and auto-submitting the form.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "fe34bb4b252ad423"
+    },
+    {
+      "id": "tvz211cz",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_46_40.png",
+      "title": "Upgrade modal for custom form fields",
+      "description": "Split modal over the scheduler wizard: an orange panel with upgrade and talk to sales actions beside a faded form field preview.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "fb5abf3d84626bf1"
+    },
+    {
+      "id": "jby16j36",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_47_07.png",
+      "title": "Test booking preview in desktop view",
+      "description": "Step 3 of 4 with a Desktop and Mobile switch, an embedded booking widget with calendar and time slots, and a coach mark explaining the test.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Dropdown Menu",
+        "Text Field",
+        "Table"
+      ],
+      "hash": "cfb7486ac2c9935e"
+    },
+    {
+      "id": "m4j95pje",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_49_45.png",
+      "title": "Mobile preview of booking calendar",
+      "description": "Test step with Mobile selected, showing a phone frame containing the host header and month calendar, with a coach mark at left.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Card",
+        "Date Picker",
+        "Text Field"
+      ],
+      "hash": "0f4bec231c97e8ca"
+    },
+    {
+      "id": "tt56vsqh",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_49_54.png",
+      "title": "Mobile preview of time slot selection",
+      "description": "Phone frame in the test step showing meeting length segments and a list of available times with a Back button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Accordion",
+        "Button",
+        "Date Picker",
+        "Page Control",
+        "Text Field"
+      ],
+      "hash": "2e13c9ab8b901e08"
+    },
+    {
+      "id": "gfwp1mch",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_50_04.png",
+      "title": "Mobile preview of confirm meeting form",
+      "description": "Phone frame showing the chosen date and time above name and email fields with a disabled Confirm button, beside the test coach mark.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Banner",
+        "Progress Indicator"
+      ],
+      "hash": "cb81ad7674bbf84b"
+    },
+    {
+      "id": "p7862n7n",
+      "file": "screenshot-app.hubspot.com-2020.04.11-21_50_25.png",
+      "title": "Booking link created success step",
+      "description": "Final wizard step with a checkmark, tabs for link or website embed, a copyable booking URL, a tip box and a Done button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Progress Indicator",
+        "Toast"
+      ],
+      "hash": "b6702ade647cf518"
+    },
+    {
+      "id": "gbmq256r",
+      "file": "screenshot-meetings.hubspot.com-2020.04.11-21_51_03.png",
+      "title": "Public booking page with calendar and times",
+      "description": "Branded scheduling card split into a dark host and month calendar panel and a white column with duration segments, time zone and time slots.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Dropdown Menu",
+        "Slider",
+        "Text Field"
+      ],
+      "hash": "a9c3cd86fed07e42"
+    },
+    {
+      "id": "dapq0ag6",
+      "file": "screenshot-meetings.hubspot.com-2020.04.11-21_51_22.png",
+      "title": "Public booking confirm details form",
+      "description": "Branded card showing the selected date and time with first name, last name and email fields, a Back button and a disabled Confirm button.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "031bfed2f91b62eb"
+    },
+    {
+      "id": "py2e523r",
+      "file": "screenshot-meetings.hubspot.com-2020.04.11-21_51_35.png",
+      "title": "Booking confirmed page with balloons illustration",
+      "description": "Centered confirmation card with a checkmark and balloons graphic, booked date and time, and a button to create your own booking page.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "629794215c8da772"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "name": "iTunes U",
+  "category": "Learning & Education",
+  "styles": [],
+  "tags": [],
+  "screenshots": [
+    {
+      "id": "7ebkcxt8",
+      "file": "IMG_8435.png",
+      "title": "Notification permission alert over welcome",
+      "description": "System alert asking to allow notifications, over a dimmed course app welcome screen with feature list and Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "50941ede5d5ff14e"
+    },
+    {
+      "id": "0c51gmr7",
+      "file": "IMG_8436.png",
+      "title": "Course app welcome feature list",
+      "description": "Welcome screen with icon rows for browsing content, completing assignments and class discussion, a data privacy note and a Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "7e08af1a0e72fa03"
+    },
+    {
+      "id": "882gptep",
+      "file": "IMG_8437.png",
+      "title": "Empty my courses with catalog button",
+      "description": "Empty state with a graduation cap icon, a View Catalog button and a hint to tap plus to join a private course, above a five-tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "8bd3c676e5da76c9"
+    },
+    {
+      "id": "x5eftxw9",
+      "file": "IMG_8438.png",
+      "title": "Featured courses storefront",
+      "description": "Featured tab with a hero banner, a carousel of course covers, collection cards and learning resource tiles.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "b1ca294fd18d9961"
+    },
+    {
+      "id": "j141wbsq",
+      "file": "IMG_8439.png",
+      "title": "Course category picker list",
+      "description": "Modal list of subject categories with course cover thumbnails, All Categories checked and a Cancel button.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "4d25f13746ca8f1d"
+    },
+    {
+      "id": "xamtjgsj",
+      "file": "IMG_8440.png",
+      "title": "Top course charts ranked list",
+      "description": "Numbered chart of courses with cover art, university, subject and star ratings, with a Categories button in the header.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Rating Control",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "dd0dd3155a90211a"
+    },
+    {
+      "id": "1nysjhs2",
+      "file": "IMG_8441.png",
+      "title": "Browse universities alphabetical index",
+      "description": "Browse tab with Higher Ed, K-12 and Other segments over an A-to-Z list of institutions with a side letter index.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Search Bar",
+        "Tile"
+      ],
+      "hash": "37f423ff2f05db54"
+    },
+    {
+      "id": "2xcm6g38",
+      "file": "IMG_8442.png",
+      "title": "Blank course search screen",
+      "description": "Search tab with only an empty search field at the top and blank space above the tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Tab",
+        "Button",
+        "Icon"
+      ],
+      "hash": "915e1efe70f58371"
+    },
+    {
+      "id": "gf2mffpq",
+      "file": "IMG_8443.png",
+      "title": "Course search results with materials",
+      "description": "Results for a typed query with all, courses and more segments, a carousel of course covers and a grid of downloadable materials.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar",
+        "Badge"
+      ],
+      "hash": "1297760a528457b9"
+    },
+    {
+      "id": "njxyspnn",
+      "file": "IMG_8444.png",
+      "title": "Course detail with outline and lessons",
+      "description": "Course page with cover, Subscribe button, details, reviews and related segments, description, outline and numbered items with get or download icons.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge",
+        "Card",
+        "Divider"
+      ],
+      "hash": "821e1fbd068b0686"
+    }
+  ]
+}

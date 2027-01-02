@@ -1,0 +1,174 @@
+{
+  "name": "Gig (England)",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Dark Mode"
+  ],
+  "tags": [
+    "Card Layout",
+    "Grid Layout",
+    "Mobile UI"
+  ],
+  "screenshots": [
+    {
+      "id": "y96rdkmk",
+      "file": "Client App.png",
+      "title": "Employer feature panels for posting gigs",
+      "description": "Four yellow marketing panels with tilted phones covering business profile, posting a job, choosing applicants and paying via QR timesheets.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Card",
+        "Banner"
+      ],
+      "hash": "9aacc3296af7b928"
+    },
+    {
+      "id": "vt01ppef",
+      "file": "Screen Shot 2018-02-08 at 1.22.27 PM.png",
+      "title": "Employer home tile menu in hand photo",
+      "description": "Hand holding a phone showing coloured tiles for new job, messages, locations, today's and completed jobs, and QR scan.",
+      "tags": [
+        "Home",
+        "Card",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Badge",
+        "Tab"
+      ],
+      "form_factor": "tablet",
+      "hash": "28f30b2058eb14b8"
+    },
+    {
+      "id": "ddg20hzh",
+      "file": "Screen Shot 2018-02-08 at 1.22.56 PM.png",
+      "title": "Candidate list for a posted shift",
+      "description": "Marketing phone mockup listing applicants with photos, ratings and accept or Nudge buttons under a role header.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "4bbe516946bda88d"
+    },
+    {
+      "id": "9gqz1eas",
+      "file": "Screen Shot 2018-02-08 at 1.23.06 PM.png",
+      "title": "Application complete success overlay",
+      "description": "Phone mockup with a large circular overlay over a photo saying success, with a Go to profile button.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Toast"
+      ],
+      "form_factor": "tablet",
+      "hash": "9efafe84ab47e1d2"
+    },
+    {
+      "id": "empc52dv",
+      "file": "Screen Shot 2018-02-08 at 1.23.27 PM.png",
+      "title": "Web dashboard for applicants on laptop",
+      "description": "Laptop mockup of a job detail page with icon navigation, applicant list, map and enlarged Nudge and accept buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Avatar",
+        "Text Field",
+        "Badge",
+        "Card",
+        "Map Pin"
+      ],
+      "hash": "8269303eca7eb90a"
+    },
+    {
+      "id": "y7ryy3rz",
+      "file": "Screen Shot 2018-02-08 at 1.27.29 PM.png",
+      "title": "Job feed as coloured pay strips",
+      "description": "Phone mockup with a filter header and stacked, colour-coded job rows showing role, place, time and pay.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "form_factor": "tablet",
+      "hash": "14b3ee8cd0bc3a27"
+    },
+    {
+      "id": "8j7gdspm",
+      "file": "Screen Shot 2018-02-08 at 1.27.36 PM.png",
+      "title": "Confirm application dialog with yes and no",
+      "description": "Phone mockup with a circular overlay asking whether to apply for the job, with stacked Yes and No buttons.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "form_factor": "tablet",
+      "hash": "20bee08d5883ecf2"
+    },
+    {
+      "id": "bqgce99m",
+      "file": "Screen Shot 2018-02-08 at 1.27.49 PM.png",
+      "title": "Payment received celebration screen",
+      "description": "Phone mockup with a circular overlay announcing payment and the week's earnings in large figures.",
+      "tags": [
+        "Order Confirmation",
+        "Hero Image",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "form_factor": "tablet",
+      "hash": "65a525fb954b22cc"
+    },
+    {
+      "id": "2wseq6ag",
+      "file": "Screen Shot 2018-02-08 at 1.28.08 PM.png",
+      "title": "Top tips promotional web banner",
+      "description": "Wide banner with a hand holding a phone of tips, a large headline asking if you are ready for a job and a View Top Tips button.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Hero Image"
+      ],
+      "hash": "4f9d0dd47270a142"
+    },
+    {
+      "id": "ap0fmnz3",
+      "file": "Worker App.png",
+      "title": "Worker feature panels from search to pay",
+      "description": "Four yellow marketing panels with phones: searching jobs, acceptance alert, QR check-in and getting paid.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Toast"
+      ],
+      "hash": "000fe1a57900370d"
+    }
+  ]
+}

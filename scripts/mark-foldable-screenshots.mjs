@@ -3,23 +3,23 @@
 /**
  * mark-foldable-screenshots.mjs
  *
- * Writes a `foldable_images:` list into gallery frontmatter listing the
- * screenshots captured on an unfolded foldable's inner display, so the gallery
- * can give them a wider column than a phone-shaped shot.
+ * Sets `"form_factor": "foldable"` in gallery.json on the screenshots captured
+ * on an unfolded foldable's inner display, so the gallery can give them a wider
+ * column than a phone-shaped shot.
  *
  * Why this exists: the directory tells us the platform (Android) but not the
  * form factor, and an unfolded foldable capture is nearly square — squeezed
- * into the narrow phone column it renders tiny, the same problem `tablet_images`
+ * into the narrow phone column it renders tiny, the same problem the tablet flag
  * solves for iPad captures inside iOS galleries. Jekyll can't measure image
- * dimensions without an extra gem, so record the classification in frontmatter
- * at authoring time instead. This is the foldable sibling of
+ * dimensions without an extra gem, so record the classification at authoring
+ * time instead. This is the foldable sibling of
  * scripts/mark-tablet-screenshots.mjs.
  *
  * Classification is by resolution, not by a hand-maintained file list, so it
  * keeps working for screenshots we haven't seen. Two facts make it robust:
  *   1. Foldables are an Android form factor, so we only look inside Android
- *      galleries — that keeps iPad (iOS) captures out of the foldable bucket
- *      and vice-versa, the two lists stay naturally disjoint.
+ *      galleries — that keeps iPad (iOS) captures out of the foldable bucket.
+ *      A screenshot has one form_factor, and foldable wins over tablet.
  *   2. An unfolded inner display is nearly square. Measured short/long edge
  *      ratios cluster high and tight:
  *        Galaxy Z Fold 3/4/5   2176x1812  -> 0.833
@@ -37,20 +37,14 @@
  *
  * Usage:
  *   node scripts/mark-foldable-screenshots.mjs             # report only
- *   node scripts/mark-foldable-screenshots.mjs --write     # update frontmatter
- *
- * Run `node scripts/validate-frontmatter.mjs --fix` afterwards to restore the
- * quoting convention on filename keys.
+ *   node scripts/mark-foldable-screenshots.mjs --write     # update gallery.json
  */
 
-import fs from "node:fs";
-import path from "node:path";
-import yaml from "js-yaml";
-import sharp from "sharp";
+import { markFormFactor } from "./lib/form-factor.mjs";
 import { repoRoot } from "./lib/platforms.mjs";
 
 // Foldables are an Android form factor. Scoping detection here is what keeps
-// foldable_images and tablet_images (iPad-in-iOS) from ever overlapping.
+// iPad captures from being read as foldables.
 const FOLDABLE_PLATFORMS = ["Android"];
 
 // Nearly square. An unfolded inner display's short/long edge ratio is >= ~0.72
@@ -65,107 +59,24 @@ const FOLDABLE_MIN_RATIO = 0.72;
 // mildly downscaled contribution still qualifies.
 const FOLDABLE_MIN_SHORT_EDGE = 800;
 
-const IMAGE_EXTS = new Set([".png", ".jpg", ".jpeg", ".gif"]);
-const KEY_ORDER = ["layout", "gallery-directory", "redirect_from", "tags", "tablet_images", "foldable_images", "image_tags"];
-
-function orderKeys(obj) {
-  const out = {};
-  for (const k of KEY_ORDER) if (Object.prototype.hasOwnProperty.call(obj, k)) out[k] = obj[k];
-  for (const k of Object.keys(obj)) if (!(k in out)) out[k] = obj[k];
-  return out;
-}
-
-async function classify(dir, files, tooSmall) {
-  const foldables = [];
-  for (const f of files) {
-    try {
-      const { width, height } = await sharp(path.join(dir, f)).metadata();
-      if (!width || !height) continue;
-      const shortEdge = Math.min(width, height);
-      const ratio = shortEdge / Math.max(width, height);
-      if (ratio < FOLDABLE_MIN_RATIO) continue;
-      if (shortEdge < FOLDABLE_MIN_SHORT_EDGE) {
-        tooSmall.push(`${f} (${width}x${height})`);
-        continue;
-      }
-      foldables.push(f);
-    } catch {
-      // Unreadable image — leave it unclassified rather than guessing.
-    }
-  }
-  return foldables.sort();
-}
-
 async function main() {
-  const write = process.argv.includes("--write");
-  const root = repoRoot();
-  let changed = 0;
-  let totalFoldables = 0;
   const skippedTooSmall = [];
-
-  for (const platform of FOLDABLE_PLATFORMS) {
-    const platformDir = path.join(root, platform);
-    if (!fs.existsSync(platformDir)) continue;
-
-    for (const entry of fs.readdirSync(platformDir, { withFileTypes: true })) {
-      if (!entry.isDirectory()) continue;
-      const dir = path.join(platformDir, entry.name);
-      const indexPath = path.join(dir, "index.html");
-      if (!fs.existsSync(indexPath)) continue;
-
-      const files = fs
-        .readdirSync(dir)
-        .filter((f) => IMAGE_EXTS.has(path.extname(f).toLowerCase()));
-      const tooSmall = [];
-      const foldables = await classify(dir, files, tooSmall);
-      for (const s of tooSmall) skippedTooSmall.push(`${platform}/${entry.name}: ${s}`);
-
-      const raw = fs.readFileSync(indexPath, "utf-8");
-      const m = raw.match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);
-      if (!m) continue;
-      let fm;
-      try {
-        fm = yaml.load(m[1]) || {};
-      } catch {
-        console.log(`  skip (unparseable frontmatter): ${platform}/${entry.name}`);
-        continue;
+  await markFormFactor(repoRoot(), {
+    platforms: FOLDABLE_PLATFORMS,
+    factor: "foldable",
+    replaces: ["tablet"],
+    matches: (width, height, label) => {
+      const shortEdge = Math.min(width, height);
+      if (shortEdge / Math.max(width, height) < FOLDABLE_MIN_RATIO) return false;
+      if (shortEdge < FOLDABLE_MIN_SHORT_EDGE) {
+        skippedTooSmall.push(`${label} (${width}x${height})`);
+        return false;
       }
+      return true;
+    },
+    write: process.argv.includes("--write"),
+  });
 
-      const existing = Array.isArray(fm.foldable_images) ? fm.foldable_images : [];
-      if (JSON.stringify(existing) === JSON.stringify(foldables)) continue;
-
-      if (foldables.length) {
-        fm.foldable_images = foldables;
-        totalFoldables += foldables.length;
-      } else {
-        delete fm.foldable_images;
-      }
-      changed++;
-      console.log(
-        `  ${platform}/${entry.name}: ${foldables.length} foldable / ${files.length} images`
-      );
-
-      if (write) {
-        const out =
-          "---\n" +
-          yaml.dump(orderKeys(fm), {
-            lineWidth: -1,
-            quotingType: '"',
-            forceQuotes: false,
-            noRefs: true,
-            sortKeys: false,
-          }) +
-          "---\n" +
-          m[2];
-        fs.writeFileSync(indexPath, out, "utf-8");
-      }
-    }
-  }
-
-  console.log(
-    `\n${changed} gallery(ies) ${write ? "updated" : "would change"}, ` +
-      `${totalFoldables} foldable screenshot(s) marked.`
-  );
   if (skippedTooSmall.length) {
     console.log(
       `\n${skippedTooSmall.length} near-square image(s) skipped as below the ` +
@@ -173,7 +84,6 @@ async function main() {
     );
     for (const s of skippedTooSmall) console.log(`  ${s}`);
   }
-  if (!write && changed) console.log("\nRe-run with --write to apply.");
 }
 
 main().catch((err) => {

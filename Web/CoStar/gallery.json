@@ -1,0 +1,79 @@
+{
+  "name": "CoStar",
+  "category": "Investing & Markets",
+  "styles": [
+    "Information-dense",
+    "Professional"
+  ],
+  "tags": [
+    "Dashboard",
+    "Table View",
+    "Data Visualization",
+    "Complex UI"
+  ],
+  "screenshots": [
+    {
+      "id": "w5z2k4e6",
+      "file": "Screen Shot 2021-10-26 at 8.47.37 PM.jpeg",
+      "title": "Commercial property search results table",
+      "description": "Dense list with filter bar, result type tabs, star ratings, size and rent columns and pagination.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Pagination",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "1f94024dda8d5d35"
+    },
+    {
+      "id": "vmzbazvx",
+      "file": "Screen Shot 2021-10-26 at 8.48.10 PM.jpeg",
+      "title": "Property owners ranking table",
+      "description": "Owners tab listing ranked companies with type, location, square footage, units and portfolio columns.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Pagination",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "6f275d9fe8be06ed"
+    },
+    {
+      "id": "96ycd8yj",
+      "file": "Screen Shot 2021-10-26 at 8.48.18 PM.jpeg",
+      "title": "Property filter panel open over owners table",
+      "description": "Right-hand filter drawer with dropdowns, status checkboxes, range fields and Clear and Done buttons beside the table.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Dropdown Menu",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Search Bar"
+      ],
+      "hash": "46bc823e54d1d81d"
+    },
+    {
+      "id": "8g06bhnn",
+      "file": "Screen Shot 2021-10-26 at 8.48.38 PM.jpeg",
+      "title": "Market analytics summary with KPI ranges",
+      "description": "Analytics view with headline metric tiles showing change badges, four stat boxes and indicators with sparklines and range bars.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Progress Indicator",
+        "Badge",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "899373a3b2d53ec4"
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "name": "OfficeHours",
+  "category": "Expert Networks",
+  "styles": [
+    "Minimalist",
+    "Light Mode",
+    "Modern"
+  ],
+  "tags": [
+    "Onboarding",
+    "Forms"
+  ],
+  "screenshots": [
+    {
+      "id": "hd8k4xe3",
+      "file": "Screen Shot 2021-12-16 at 8.18.59 PM.png",
+      "title": "Sign up page with benefits column",
+      "description": "Split account creation page with three benefit cards on the left and an email and password form with Sign Up and log in link on the right.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Banner"
+      ],
+      "hash": "75993b7cd42a1012"
+    },
+    {
+      "id": "xtb63hfc",
+      "file": "Screen Shot 2021-12-16 at 8.20.28 PM.png",
+      "title": "About you onboarding form, empty",
+      "description": "Centered single-column setup step asking for name, preferred name, phone with country code, job title, company and referral source.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "1a5cf3eb17c1edbf"
+    },
+    {
+      "id": "svg2c9a8",
+      "file": "Screen Shot 2021-12-16 at 8.20.39 PM.png",
+      "title": "Onboarding form lower half with terms checkbox",
+      "description": "Scrolled profile setup showing phone, job and company fields, two dropdowns, a terms agreement checkbox and Continue button.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu"
+      ],
+      "hash": "f93185392553c5f1"
+    },
+    {
+      "id": "360a25mj",
+      "file": "Screen Shot 2021-12-16 at 8.21.09 PM.png",
+      "title": "Referral source dropdown open in onboarding",
+      "description": "Signup form with job and company filled and the how did you hear about us menu listing social, search and word of mouth options.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bc090dc43c9cf1ad"
+    },
+    {
+      "id": "tc08kekc",
+      "file": "Screen Shot 2021-12-16 at 8.21.16 PM.png",
+      "title": "Visit reason dropdown open in onboarding",
+      "description": "Signup form with the what brings you here menu open, offering specific knowledge, learning more, just browsing or other.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Accordion"
+      ],
+      "hash": "5b3f7d1fda606806"
+    },
+    {
+      "id": "6wk7j1z1",
+      "file": "Screen Shot 2021-12-16 at 8.21.50 PM.png",
+      "title": "Company type and industry onboarding step",
+      "description": "Short onboarding step with a progress bar, two empty dropdowns for company type and industry, and Back and Continue buttons.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "8451ca2d6456c371"
+    },
+    {
+      "id": "cvw089we",
+      "file": "Screen Shot 2021-12-16 at 8.21.57 PM.png",
+      "title": "Company type dropdown open in onboarding",
+      "description": "Onboarding step with the company type menu expanded, listing firm, corporation, startup, non-profit, individual and other options.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field"
+      ],
+      "hash": "b9880f732f8db7c6"
+    },
+    {
+      "id": "hsjtcvmx",
+      "file": "Screen Shot 2021-12-16 at 8.22.20 PM.png",
+      "title": "Industry dropdown after choosing company type",
+      "description": "Onboarding step with individual selected and the industry menu open, offering healthcare, technology, financial services and other.",
+      "tags": [
+        "Signup",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e94afc266a379e0a"
+    },
+    {
+      "id": "ry160kwr",
+      "file": "Screen Shot 2021-12-16 at 8.22.31 PM.png",
+      "title": "Location and time zone step, location empty",
+      "description": "Onboarding step asking where you are, with an empty location field, a prefilled time zone selector, progress bar and Back and Continue.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "b7201dc43899adc4"
+    },
+    {
+      "id": "cczbhb27",
+      "file": "Screen Shot 2021-12-16 at 8.22.50 PM.png",
+      "title": "Location step with city and time zone filled",
+      "description": "Same location step after a city is entered, with the time zone updated to match, ready to continue.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "aea233b9abbcc6d9"
+    },
+    {
+      "id": "vzy7syf5",
+      "file": "Screen Shot 2021-12-16 at 8.22.57 PM.png",
+      "title": "Invite co-workers optional onboarding step",
+      "description": "Team invite step with an email field, add member link, disabled Send invites and Continue buttons and a Skip option.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Toast",
+        "Icon"
+      ],
+      "hash": "5d8c3e9d02020b62"
+    },
+    {
+      "id": "bp2mabvg",
+      "file": "Screen Shot 2021-12-16 at 8.23.04 PM.png",
+      "title": "Check your email activation screen",
+      "description": "Onboarding confirmation telling the user a link was emailed, with troubleshooting bullets, a Resend link and Back.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "2fc72dd18465af42"
+    },
+    {
+      "id": "r9vjbe6n",
+      "file": "Screen Shot 2021-12-16 at 8.23.19 PM.png",
+      "title": "Email verification message with verify button",
+      "description": "Transactional email with logo, short thank you text, a large Verify your email button, sign-off and legal footer links.",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "65d49233edbbfcbf"
+    },
+    {
+      "id": "mxgfga72",
+      "file": "Screen Shot 2021-12-16 at 8.23.27 PM.png",
+      "title": "New user home with getting started cards",
+      "description": "Dashboard with stacked action cards for search, projects, team invites and payment, and a side column to host plus resource links.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "cff32014113dae79"
+    },
+    {
+      "id": "atyv6sxf",
+      "file": "Screen Shot 2021-12-16 at 8.23.36 PM.png",
+      "title": "Advisor search landing with knowledge areas",
+      "description": "Search page with a blue hero search box, a grid of topic shortcuts with icons and a row of featured advisor profile cards.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "1ffb8d848014a50f"
+    },
+    {
+      "id": "c7qxmejn",
+      "file": "Screen Shot 2021-12-16 at 8.23.43 PM.png",
+      "title": "Expert search results with matched keywords",
+      "description": "Results list with role, organization and geography filters; each advisor row highlights why it matches and has a Request a call button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "3f9f3060d7ff47b9"
+    },
+    {
+      "id": "v3mqwy61",
+      "file": "Screen Shot 2021-12-16 at 8.23.57 PM.png",
+      "title": "Consultation request modal with calendar",
+      "description": "Two-step booking dialog with duration radios, month calendar, time zone selector and a scrolling list of time slots; Next disabled.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Date Picker",
+        "Radio Button",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "582a1ca96490d476"
+    },
+    {
+      "id": "8ntycdqj",
+      "file": "Screen Shot 2021-12-16 at 8.24.06 PM.png",
+      "title": "Booking modal with a proposed time added",
+      "description": "Scrolled time selection step with a highlighted slot, a removable preferred time chip and an enabled Next button.",
+      "tags": [
+        "Calendar",
+        "Date Picker",
+        "Time Picker",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Tile"
+      ],
+      "hash": "50a171d0e3d05221"
+    },
+    {
+      "id": "p6836frt",
+      "file": "Screen Shot 2021-12-16 at 8.24.14 PM.png",
+      "title": "Booking confirmation step with price breakdown",
+      "description": "Confirm tab of a booking dialog showing host, hourly rate, service fee, total, an Add payment method button and proposed times.",
+      "tags": [
+        "Checkout",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "23b44dc026d1e8ab"
+    },
+    {
+      "id": "a044g8j6",
+      "file": "Screen Shot 2021-12-16 at 8.24.22 PM.png",
+      "title": "Add card dialog stacked over booking modal",
+      "description": "Second modal asking for card number, expiry and security code with Save and authorization fine print, over the booking confirmation.",
+      "tags": [
+        "Payment Method",
+        "Card",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "264543c6d76ff6d5"
+    },
+    {
+      "id": "d99gyvqy",
+      "file": "Screen Shot 2021-12-16 at 8.24.30 PM.png",
+      "title": "Booking form with topic note and policy checks",
+      "description": "Lower part of the confirm step with proposed time table, conversation topic text area, cancellation and privacy checkboxes and disabled Send.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "731543b0f6e1f4b1"
+    },
+    {
+      "id": "kpchyexk",
+      "file": "Screen Shot 2021-12-16 at 8.24.37 PM.png",
+      "title": "Advisor profile with rate and request call card",
+      "description": "Profile page with a blue header, bio, topic tags and a floating side card showing photo, sessions, hourly price and booking buttons.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "hash": "74a58148abd6648e"
+    },
+    {
+      "id": "tc17ggy9",
+      "file": "Screen Shot 2021-12-16 at 8.24.45 PM.png",
+      "title": "Advisor expertise tags and work history",
+      "description": "Scrolled profile with an Ask me about tag cloud and work experience timeline, with the booking card staying at the right.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "df606959e3dbb0c8"
+    },
+    {
+      "id": "r67r39af",
+      "file": "Screen Shot 2021-12-16 at 8.24.51 PM.png",
+      "title": "Bottom of advisor profile with past roles",
+      "description": "End of a profile page listing earlier positions with logos and show more links, a talk to me heading, footer and booking card.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Icon"
+      ],
+      "hash": "dc7ef6da158ed19f"
+    },
+    {
+      "id": "c7kcf0v4",
+      "file": "Screen Shot 2021-12-16 at 8.25.21 PM.png",
+      "title": "Application to become a paid advisor",
+      "description": "Host signup with three numbered-style step tiles, then fields for hourly rate and social links and a full-width submit button.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Progress Indicator"
+      ],
+      "hash": "f10043f90a9e4c8a"
+    },
+    {
+      "id": "1hbz7jsh",
+      "file": "Screen Shot 2021-12-16 at 8.25.31 PM.png",
+      "title": "Empty projects page with create prompt",
+      "description": "Booking area with side menu, a show only my projects checkbox, New project button and an empty state inviting a first project.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "7d8047b67690a3c9"
+    },
+    {
+      "id": "35bgenmd",
+      "file": "Screen Shot 2021-12-16 at 8.25.37 PM.png",
+      "title": "Consultations tab with no upcoming calls",
+      "description": "Consultations page with upcoming, pending and history tabs and a one-line empty message, under a left section menu.",
+      "tags": [
+        "Dashboard",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "a0ec5429da927e47"
+    },
+    {
+      "id": "cya37ktc",
+      "file": "Screen Shot 2021-12-16 at 8.25.45 PM.png",
+      "title": "Team members list with admin role",
+      "description": "Team page with members and call summary tabs, an invite new members row and a single member labelled admin.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "26933fe916401961"
+    },
+    {
+      "id": "1555mfyz",
+      "file": "Screen Shot 2021-12-16 at 8.25.53 PM.png",
+      "title": "Payment details with free plan and upgrade",
+      "description": "Billing page showing the current free plan, an inline card entry form, call history note and a wide Upgrade to Pro button.",
+      "tags": [
+        "Payment Method",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "f2a35416c8f0e926"
+    },
+    {
+      "id": "320kndy3",
+      "file": "Screen Shot 2021-12-16 at 8.26.14 PM.png",
+      "title": "Account menu open over home dashboard",
+      "description": "Avatar dropdown with settings, support, FAQs, refer and earn and sign out, above the getting started cards.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Icon",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "ff158aac8b02d108"
+    },
+    {
+      "id": "sah9kg1w",
+      "file": "Screen Shot 2021-12-16 at 8.26.20 PM.png",
+      "title": "General settings with personal info form",
+      "description": "Account settings with a side menu, photo upload circle, name, job title, dial-in country and time zone fields.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "925142713cbeb040"
+    },
+    {
+      "id": "xy0402g9",
+      "file": "Screen Shot 2021-12-16 at 8.26.28 PM.png",
+      "title": "Password, deactivate and delete account settings",
+      "description": "Lower general settings with an optional password field and two danger sections with a pale deactivate button and a red delete button.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Link",
+        "Checkbox"
+      ],
+      "hash": "9c725b4924f5f271"
+    },
+    {
+      "id": "ydamvnhe",
+      "file": "Screen Shot 2021-12-16 at 8.26.36 PM.png",
+      "title": "Notification settings with unavailable SMS section",
+      "description": "Email reminder checkboxes are active while the SMS toggle and options below are greyed out as not available in the country.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Accordion",
+        "Button"
+      ],
+      "hash": "7a8eaaf554c35f61"
+    },
+    {
+      "id": "zmgeaeqd",
+      "file": "Screen Shot 2021-12-16 at 8.28.19 PM.png",
+      "title": "Search autocomplete suggestions over results",
+      "description": "Header search field with a typeahead dropdown mixing organizations with logos and keyword suggestions, above an existing results list.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "147a8f7f76d30e9b"
+    },
+    {
+      "id": "g4ha6690",
+      "file": "Screen Shot 2021-12-16 at 8.28.28 PM.png",
+      "title": "Quoted exact search results for a company",
+      "description": "Advisor results for a quoted term, each showing past roles at that company with the word highlighted and a Request a call button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Link"
+      ],
+      "hash": "31c81bc1d326524c"
+    },
+    {
+      "id": "xb5rw792",
+      "file": "Screen Shot 2021-12-16 at 8.29.28 PM.png",
+      "title": "Host profile editor with product tour popup",
+      "description": "Editable profile with preview button and hourly rate, plus a bottom-right chat popup offering a tour to optimize the profile.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "30fb19f22d22804a"
+    },
+    {
+      "id": "2r7z51m7",
+      "file": "Screen Shot 2021-12-16 at 8.29.37 PM.png",
+      "title": "Edit advisor profile with rate and username",
+      "description": "Host profile editor with a blue name banner, photo placeholder, biography, expertise suggestions, hourly rate and public link.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Progress Indicator",
+        "Divider"
+      ],
+      "hash": "37c4c5a2ca03b58b"
+    },
+    {
+      "id": "bd9rcz0a",
+      "file": "Screen Shot 2021-12-16 at 8.29.45 PM.png",
+      "title": "Profile editor sharing and visibility controls",
+      "description": "Scrolled editor with copy and share link buttons, a private visibility toggle, and work experience and education sections with Add.",
+      "tags": [
+        "Account Setup",
+        "Accordion",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Slider"
+      ],
+      "hash": "6513497f84a5d3d1"
+    },
+    {
+      "id": "5vs0rs4e",
+      "file": "Screen Shot 2021-12-16 at 8.29.58 PM.png",
+      "title": "Host consultations tab, nothing upcoming",
+      "description": "Hosting area consultations page with upcoming, pending and history tabs and an empty message, beside the host side menu.",
+      "tags": [
+        "Home",
+        "Tab",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "637cfebfd5edba91"
+    },
+    {
+      "id": "h4dz0jk4",
+      "file": "Screen Shot 2021-12-16 at 8.30.06 PM.png",
+      "title": "Weekly availability with all days unavailable",
+      "description": "Availability settings with time zone selector and a checkbox row per weekday, none selected.",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "1804186479fb3f22"
+    },
+    {
+      "id": "94cfdzfr",
+      "file": "Screen Shot 2021-12-16 at 8.30.13 PM.png",
+      "title": "Availability with one day enabled, no times",
+      "description": "Weekly availability where one weekday is checked and shows an Add time block link; the others remain unavailable.",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "e1266faf5551b0d0"
+    },
+    {
+      "id": "5ye9pjer",
+      "file": "Screen Shot 2021-12-16 at 8.30.20 PM.png",
+      "title": "Empty time block inputs for availability",
+      "description": "Checked weekday with blank start and end time selectors, a remove icon and add time block link.",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Table"
+      ],
+      "hash": "df0cecaa318d8b85"
+    },
+    {
+      "id": "em2h1z58",
+      "file": "Screen Shot 2021-12-16 at 8.30.29 PM.png",
+      "title": "Availability saved toast notification",
+      "description": "Weekly availability with a morning time block filled in and a Changes saved toast in the bottom-right corner.",
+      "tags": [
+        "Account Setup",
+        "Checkbox",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Toast"
+      ],
+      "hash": "fbbdce996cd4d0d5"
+    },
+    {
+      "id": "90s5rvwg",
+      "file": "Screen Shot 2021-12-16 at 8.30.36 PM.png",
+      "title": "Earnings tab empty before first session",
+      "description": "Payout page with earnings and payout methods tabs and a short empty message linking to start hosting.",
+      "tags": [
+        "Account Setup",
+        "Tab",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "06b55aae13bf78ed"
+    },
+    {
+      "id": "h838y1jr",
+      "file": "Screen Shot 2021-12-16 at 8.30.44 PM.png",
+      "title": "Payout methods with donation, bank and PayPal",
+      "description": "Warning banner above three payout options, each with bullets and a connect button, and an explanatory side card.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon"
+      ],
+      "hash": "c52bbb50ea12c6dd"
+    },
+    {
+      "id": "ncrww1qr",
+      "file": "Screen Shot 2021-12-16 at 8.30.52 PM.png",
+      "title": "Charity search results with Select buttons",
+      "description": "Charity picker for donating earnings, with a name search field and result cards showing icon, location line and Select.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "ca7ed6d197534b8a"
+    },
+    {
+      "id": "mvjj4q2f",
+      "file": "Screen Shot 2021-12-16 at 8.31.11 PM.png",
+      "title": "Payment provider onboarding with phone and email",
+      "description": "Hosted Stripe payout setup, split between a blue partner panel and a form for mobile number and email with Continue.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Dropdown Menu"
+      ],
+      "hash": "e1bd9cef45f050da"
+    },
+    {
+      "id": "aw0c4v5p",
+      "file": "Screen Shot 2021-12-16 at 8.31.45 PM.png",
+      "title": "Public profile preview with edit button",
+      "description": "Preview of the host's own profile page with banner, hourly price card, work experience and a button back to editing.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "ce99c738003c489e"
+    },
+    {
+      "id": "9s23xcbc",
+      "file": "Screen Shot 2021-12-16 at 9.12.07 PM.png",
+      "title": "Welcome email explaining how booking works",
+      "description": "Onboarding email with logo, greeting and numbered-style steps with emoji headings for finding an advisor and requesting a booking.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "80902619c67ed6cf"
+    },
+    {
+      "id": "eh89t4wc",
+      "file": "Screen Shot 2021-12-16 at 9.12.17 PM.png",
+      "title": "Welcome email end with Find an advisor button",
+      "description": "Scrolled onboarding email showing the last steps, a pale call-to-action button, FAQ link, sign-off and footer.",
+      "tags": [
+        "Emails & Messages",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar"
+      ],
+      "hash": "86898e37ddb2343f"
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "name": "Kindle",
+  "category": "News & Reading",
+  "styles": [],
+  "tags": [
+    "Grid Layout",
+    "Multi-column Layout",
+    "Navigation Bar",
+    "Content-heavy"
+  ],
+  "screenshots": [
+    {
+      "id": "8mxr8yv1",
+      "file": "IMG_6843.png",
+      "title": "E-reader welcome screen with get started",
+      "description": "Night-sky illustration of a child reading under a tree, a personalized welcome, membership perks text and a Get Started button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Illustration"
+      ],
+      "hash": "1db77661422b5287"
+    },
+    {
+      "id": "2gn135zc",
+      "file": "IMG_6844.png",
+      "title": "Bookstore discovery modal with recommendations",
+      "description": "Discover New Books view with search, a member free-reading banner, category link grid and carousels of recommended and new releases.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon"
+      ],
+      "hash": "75c580005f928f90"
+    },
+    {
+      "id": "yyqsde7x",
+      "file": "IMG_6845.png",
+      "title": "Book library cover grid",
+      "description": "Library tab with search, All and Downloaded segments, filter and sort icons, a three-column grid of covers and a bottom tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "ed4085208b618068"
+    },
+    {
+      "id": "yd4d6697",
+      "file": "IMG_6846.png",
+      "title": "Book page with first-open reading hint",
+      "description": "Part title page with a grey banner at the top saying to tap the middle for font and reading options.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ec13dd9c03a993d1"
+    },
+    {
+      "id": "43ygzd4x",
+      "file": "IMG_6847.png",
+      "title": "Coach mark for customizing book text",
+      "description": "Dimmed reader in page overview with the text style button spotlighted and a step 1 of 2 tooltip with a Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "93cb6c8564e556ad"
+    },
+    {
+      "id": "mrzsw9m2",
+      "file": "IMG_6848.png",
+      "title": "Coach mark for closing the book",
+      "description": "Dimmed reader with the down arrow spotlighted and a step 2 of 2 tooltip explaining how to close, with a Done button.",
+      "tags": [
+        "Confirmation",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "9a11b0a03c3e9327"
+    },
+    {
+      "id": "cwv1ygr7",
+      "file": "IMG_6849.png",
+      "title": "Full-page book reading view",
+      "description": "Distraction-free page of serif text with only page number and percent read in the bottom corners.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control"
+      ],
+      "hash": "d19bdd3fce99b840"
+    },
+    {
+      "id": "9kzy70kw",
+      "file": "IMG_6850.png",
+      "title": "Page scrubber with back to page thumbnail",
+      "description": "Reader overview with side-by-side page cards, a slider labelled with the target page and a thumbnail to jump back to the previous page.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Button",
+        "Icon",
+        "Divider",
+        "Progress Indicator"
+      ],
+      "hash": "4d474786ca145200"
+    },
+    {
+      "id": "f69adma3",
+      "file": "IMG_6851.png",
+      "title": "End of book rating and recommendations",
+      "description": "Before you go sheet with star rating, recommend button, follow the author card and grids of more books by the author.",
+      "tags": [
+        "Product Detail",
+        "Rating Control",
+        "Button",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "55357751b120af2b"
+    },
+    {
+      "id": "trbz7d2t",
+      "file": "IMG_6852.png",
+      "title": "Library with book returning to shelf",
+      "description": "Cover grid with a Read ribbon and checkmark on the first book and its thumbnail animating over the bottom tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "f5f8f1e4f4cb6fc9"
+    },
+    {
+      "id": "3xcj9vkp",
+      "file": "IMG_6853.png",
+      "title": "Library with read and new book badges",
+      "description": "Cover grid where one book has a Read ribbon and another a New ribbon, both checkmarked, with the current book thumbnail in the tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Avatar",
+        "Icon",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "31d7d1c29aa27410"
+    },
+    {
+      "id": "3482wcbg",
+      "file": "IMG_6854.png",
+      "title": "About this book popup over reader",
+      "description": "Modal with a welcome explanation, title card with star rating, Learn More and Share, description excerpt and typical reading time.",
+      "tags": [
+        "Feature Info",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "002718249e41f4ff"
+    },
+    {
+      "id": "mz3gxm3s",
+      "file": "IMG_6855.png",
+      "title": "Library showing reading progress percentage",
+      "description": "Cover grid with a percent-read ribbon on the first book, a Read ribbon on the next and the open book's thumbnail in the tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Tile",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "c6c55015b1ea1678"
+    },
+    {
+      "id": "g7k8nfmc",
+      "file": "IMG_6856.png",
+      "title": "Thumbnail page grid with back to page",
+      "description": "Grid of small page previews with page numbers, a floating Back to page thumbnail and an Also Available section of related books.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Page Control",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "1495f1ad7e319bf4"
+    },
+    {
+      "id": "aqgqrzby",
+      "file": "IMG_6857.png",
+      "title": "Reader side menu with book navigation",
+      "description": "Left drawer with Close Book, about, cover, page and location jumps, sync, highlights, X-Ray, flashcards and the start of the contents.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "d2e08f877c8bf2c9"
+    },
+    {
+      "id": "hg7tqn3z",
+      "file": "IMG_6858.png",
+      "title": "Table of contents drawer with page numbers",
+      "description": "Left drawer scrolled to the table of contents, with parts and indented chapters and their page numbers beside the dimmed reader.",
+      "tags": [
+        "Browse & Discover",
+        "Table of Contents",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "8ce43d684c0252e1"
+    },
+    {
+      "id": "dn2ygp8a",
+      "file": "IMG_6859.png",
+      "title": "Library filtered to downloaded books",
+      "description": "Downloaded segment selected, showing two covers with Read and percentage ribbons and checkmarks above the bottom tabs.",
+      "tags": [
+        "Home",
+        "Card",
+        "Search Bar",
+        "Button",
+        "Badge",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "c305895c9c7eb0bc"
+    },
+    {
+      "id": "2pa29cn2",
+      "file": "IMG_6860.png",
+      "title": "Reading community welcome dialog",
+      "description": "Modal with a book and note illustration introducing the Goodreads community and an OK button, over the dimmed connect page.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "44a5199895b51d3e"
+    },
+    {
+      "id": "b93mvt19",
+      "file": "IMG_6861.png",
+      "title": "Community tab inviting account connection",
+      "description": "Community screen with Goodreads pitch, Not Now and Connect buttons, terms links and a sample reviewer's rating with Want to Read.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Tab"
+      ],
+      "hash": "08fc122cb4368af8"
+    },
+    {
+      "id": "w5wy08w6",
+      "file": "IMG_6862.png",
+      "title": "Welcome alert over book discovery",
+      "description": "Dialog welcoming the user and explaining the app reads purchased books, with a wide orange OK button over the dimmed Discover tab.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "056151a9d1b6c789"
+    },
+    {
+      "id": "z2yzp0dm",
+      "file": "IMG_6863.png",
+      "title": "Discover tab with author promo banner",
+      "description": "Discover tab with search, a best-seller author banner, category link grid, recommended covers and the current book in the tab bar.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "f948298cb134bdde"
+    },
+    {
+      "id": "cgskyvbf",
+      "file": "IMG_6864.png",
+      "title": "More menu with community and settings",
+      "description": "More tab listing join community, reading insights, sync, settings and help as rows with icons.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Tab",
+        "Badge"
+      ],
+      "hash": "2d79bb768fbcce8c"
+    },
+    {
+      "id": "22aahcty",
+      "file": "IMG_6865.png",
+      "title": "Selection menu prompting dictionary download",
+      "description": "Highlighted passage with color swatches, copy, note, share and search popover, and a bottom card offering the free dictionary download.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Color Picker",
+        "Search Bar",
+        "Toast"
+      ],
+      "hash": "27fdfdaa10603557"
+    },
+    {
+      "id": "rt3sbz8y",
+      "file": "IMG_6866.png",
+      "title": "Dictionary download progress card",
+      "description": "Text selected in a book with the highlight popover, while the bottom dictionary card shows a download progress bar and cancel.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Color Picker",
+        "Search Bar",
+        "Progress Indicator"
+      ],
+      "hash": "2284b93c17b6f3df"
+    },
+    {
+      "id": "0ayzdt5f",
+      "file": "IMG_6867.png",
+      "title": "Wikipedia lookup card with no results",
+      "description": "Selection popover over a passage with the paged lookup cards swiped to Wikipedia, which reports no results and offers a link.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Color Picker",
+        "Floating Action Button",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "f07453daa475d36b"
+    },
+    {
+      "id": "t624wdkz",
+      "file": "IMG_6868.png",
+      "title": "Translate card for selected passage",
+      "description": "Selected book text with the third lookup card showing the passage, source and target language buttons and a speaker icon.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Color Picker",
+        "Search Bar",
+        "Segmented Control",
+        "Avatar"
+      ],
+      "hash": "77ccb73f256ec1b3"
+    },
+    {
+      "id": "q9x8na5a",
+      "file": "IMG_6869.png",
+      "title": "Book page with yellow highlight saved",
+      "description": "Reading page with a question and answer passage marked in yellow and page number and percent at the bottom.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "b0bc8bb6ef3e225e"
+    },
+    {
+      "id": "w9q119b0",
+      "file": "IMG_6870.png",
+      "title": "Empty create note editor with keyboard",
+      "description": "Create Note screen with a close button, blank bordered text area, faded Save button and light keyboard.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Toast"
+      ],
+      "hash": "7d893a6c150377b5"
+    },
+    {
+      "id": "fh6ns0eq",
+      "file": "IMG_6871.png",
+      "title": "Note typed with save button enabled",
+      "description": "Create Note editor with a short comment entered, the Save button now solid blue and keyboard suggestions below.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "265937afcf56086f"
+    },
+    {
+      "id": "p59fb1jt",
+      "file": "IMG_6872.png",
+      "title": "Highlighted passage with attached note icon",
+      "description": "Book page with yellow highlight and a small blue note marker inside the passage showing a saved annotation.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "e2d8dd60a5cf331d"
+    },
+    {
+      "id": "qxfknzyw",
+      "file": "IMG_6873.png",
+      "title": "Dictionary definition card for selected word",
+      "description": "Book page with one word selected, the highlight color popover above it and a bottom dictionary card giving pronunciation and definition.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Color Picker",
+        "Dropdown Menu",
+        "Button",
+        "Search Bar",
+        "Badge"
+      ],
+      "hash": "d29c5735734a51b4"
+    },
+    {
+      "id": "geggd42r",
+      "file": "IMG_6874.png",
+      "title": "Book store page with free reading option",
+      "description": "Book detail with subscription banner, cover, author, rating, orange read and listen button, sample and list buttons and edition facts.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "63b531df3b8c940b"
+    },
+    {
+      "id": "exy7fzq7",
+      "file": "IMG_6875.png",
+      "title": "Book borrowed confirmation with top picks",
+      "description": "Thank-you state saying the book will appear in the library, with Read and Listen Now, Continue Browsing and recommended covers.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "4df62e0c1fd87e7e"
+    },
+    {
+      "id": "09d2skvn",
+      "file": "IMG_6876.png",
+      "title": "About this book popup with author bio",
+      "description": "Modal over the reader with book summary, typical reading time and an author card with photo, Follow button and biography.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "175db87c6f793446"
+    },
+    {
+      "id": "9qqjt7py",
+      "file": "IMG_6877.png",
+      "title": "Opening page with large drop cap",
+      "description": "Distraction-free first page of a story with a drop cap, justified serif text and location and percent in the corners.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control"
+      ],
+      "hash": "2fd33aea3f7e2335"
+    },
+    {
+      "id": "373bz5qe",
+      "file": "IMG_6878.png",
+      "title": "Audiobook onboarding showing narration download",
+      "description": "First of three illustrated steps with a magnified circle on the narration download control, page dots and a Next button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e2d8d569316acf41"
+    },
+    {
+      "id": "0n7x9byw",
+      "file": "IMG_6879.png",
+      "title": "Audiobook onboarding about player features",
+      "description": "Second step diagram pointing from the mini player to the full audio player, explaining speed and sleep timer, with Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "8fea34b769ba99d5"
+    },
+    {
+      "id": "1hc12dp9",
+      "file": "IMG_6880.png",
+      "title": "Audiobook onboarding on switching to reading",
+      "description": "Third step diagram showing the book icon returning from the audio player to text, with a Done button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "058d384b53594f4e"
+    },
+    {
+      "id": "0ebag6bd",
+      "file": "IMG_6881.png",
+      "title": "Reader overview while audiobook downloads",
+      "description": "Page carousel with top toolbar and location slider, and a bottom audio bar showing download size, cancel link and greyed play.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Page Control",
+        "Slider",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "17db6faa0720ff14"
+    },
+    {
+      "id": "xpddryvg",
+      "file": "IMG_6882.png",
+      "title": "Read-along with single word highlighted",
+      "description": "Story page during narration with one word shaded in grey as the audio reaches it.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "4dddd048402e129d"
+    },
+    {
+      "id": "kb9ync71",
+      "file": "IMG_6883.png",
+      "title": "Read-along with phrase highlighted",
+      "description": "Story page during narration with a multi-word phrase shaded grey to follow the audio.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "1432906bd5c6fdc5"
+    },
+    {
+      "id": "sfdz2eqb",
+      "file": "IMG_6884.png",
+      "title": "Full-screen audiobook player",
+      "description": "Player with top icons for contents, speed, sleep timer and bookmark, square cover art, skip 30 and play controls, and a progress slider.",
+      "tags": [
+        "Bookmarks & Collections",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Slider",
+        "Tile"
+      ],
+      "hash": "ca524f14138d86fb"
+    }
+  ]
+}

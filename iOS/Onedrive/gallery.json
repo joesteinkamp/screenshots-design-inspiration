@@ -1,0 +1,62 @@
+{
+  "name": "Onedrive",
+  "category": "Notes & Documents",
+  "styles": [
+    "Modern",
+    "Blue Accents",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Card Layout",
+    "Grid Gallery"
+  ],
+  "screenshots": [
+    {
+      "id": "xs32pd8r",
+      "file": "20180818_180312000_iOS.png",
+      "title": "Pinch to zoom tip, large thumbnails",
+      "description": "Feature announcement with a phone mockup showing a two-column photo grid, heading and Got It link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "fc2c88c6b1c8f82c"
+    },
+    {
+      "id": "3nqef0nt",
+      "file": "20180818_180314000_iOS.png",
+      "title": "Pinch to zoom tip, mid-size grid",
+      "description": "The same announcement mid-animation, the mockup showing a four-column grid with two touch points.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Toast"
+      ],
+      "hash": "c75e39a43c357726"
+    },
+    {
+      "id": "687jdbzj",
+      "file": "20180818_180315000_iOS.png",
+      "title": "Pinch to zoom tip, dense grid",
+      "description": "The announcement with the mockup zoomed out to a dense month grid of tiny thumbnails.",
+      "tags": [
+        "Feature Info",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "abffb71f7f922b81"
+    }
+  ]
+}

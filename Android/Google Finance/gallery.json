@@ -1,0 +1,233 @@
+{
+  "name": "Google Finance",
+  "category": "Investing & Markets",
+  "styles": [],
+  "tags": [
+    "Data Visualization",
+    "Sparkline Charts",
+    "Market Summary Cards",
+    "Filters",
+    "AI Summary"
+  ],
+  "screenshots": [
+    {
+      "id": "269heeec",
+      "file": "Screenshot_20260730-193439.png",
+      "title": "Markets overview with index cards and summary",
+      "description": "Finance home with region chips, index cards with sparklines, an expanded AI market summary and a bottom nav with Ask button.",
+      "tags": [
+        "Home",
+        "Dashboard",
+        "Card",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Tab",
+        "Drawer"
+      ],
+      "hash": "4eb512545caa0ec0"
+    },
+    {
+      "id": "zqs6qpjt",
+      "file": "Screenshot_20260730-193449.png",
+      "title": "Market headlines accordion and live updates",
+      "description": "Scrolled markets page with collapsible summary headlines and a live latest updates news list.",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Status Dot",
+        "Top Navigation Bar"
+      ],
+      "hash": "5967e1503889e7ad"
+    },
+    {
+      "id": "m4fmh78y",
+      "file": "Screenshot_20260730-193508.png",
+      "title": "Upcoming earnings calendar with news",
+      "description": "Earnings card listing companies with date badges, per-share and revenue figures, followed by more news stories.",
+      "tags": [
+        "Account Setup",
+        "My Account & Profile",
+        "Settings & Preferences",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Tab"
+      ],
+      "hash": "cfc1831651876c73"
+    },
+    {
+      "id": "xwy65e7m",
+      "file": "Screenshot_20260730-193515.png",
+      "title": "Stock detail with intraday price chart",
+      "description": "Quote page with price, after-hours line chart, time range chips and an Earnings tab with report date cards.",
+      "tags": [
+        "Account Setup",
+        "Charts",
+        "Button",
+        "Slider",
+        "Progress Indicator"
+      ],
+      "hash": "e4acd11f89ae9efd"
+    },
+    {
+      "id": "6ac8btvk",
+      "file": "Screenshot_20260730-193522.png",
+      "title": "Watchlist with stocks and fund sparklines",
+      "description": "Lists tab with index pills and a watchlist of tickers showing prices, after-hours moves and small trend lines.",
+      "tags": [
+        "Home",
+        "Card",
+        "Button",
+        "Progress Indicator",
+        "Table",
+        "Tab",
+        "Avatar"
+      ],
+      "hash": "3c94b00c4d7194a1"
+    },
+    {
+      "id": "myrnfp72",
+      "file": "Screenshot_20260730-193527.png",
+      "title": "Research question history list",
+      "description": "History tab listing past financial questions with delete icons and a New thread action.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Search Bar"
+      ],
+      "hash": "ec8758de7bdda71b"
+    },
+    {
+      "id": "3nwpkje9",
+      "file": "Screenshot_20260730-193534.png",
+      "title": "AI market answer with comparison chart",
+      "description": "Research thread with the question bubble, sourced answer, three-index line chart, price table and ask field.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator",
+        "Table",
+        "Tab",
+        "Card"
+      ],
+      "hash": "e9f8273fdf54e5c6"
+    },
+    {
+      "id": "ywz155mm",
+      "file": "Screenshot_20260730-193539.png",
+      "title": "Research start screen with trending tickers",
+      "description": "Ask screen greeting the user with a trending tickers card, suggested question cards, input and keyboard.",
+      "tags": [
+        "Home",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Keyboard Key"
+      ],
+      "hash": "a0286d291abac473"
+    },
+    {
+      "id": "sct52m3q",
+      "file": "Screenshot_20260803-071343.png",
+      "title": "Wide markets view with futures cards",
+      "description": "Large-screen finance home with region chips, five futures and commodity cards with sparklines and a market summary.",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Tab",
+        "Text Field",
+        "Status Dot"
+      ],
+      "form_factor": "foldable",
+      "hash": "a2d431ad3279e70e"
+    },
+    {
+      "id": "76gypspj",
+      "file": "Screenshot_20260803-071354.png",
+      "title": "Wide watchlist with futures strip",
+      "description": "Large-screen lists tab with a futures ticker strip and full-width watchlist rows with full fund names.",
+      "tags": [
+        "Home",
+        "Card",
+        "Button",
+        "Progress Indicator",
+        "Table",
+        "Tab",
+        "Avatar"
+      ],
+      "form_factor": "foldable",
+      "hash": "98fc47e03d291636"
+    },
+    {
+      "id": "21ewmm2m",
+      "file": "Screenshot_20260803-071403.png",
+      "title": "Wide research history with delete icons",
+      "description": "Large-screen history tab with a New thread row and past questions, each with a trash icon, above the bottom nav.",
+      "tags": [
+        "Home",
+        "Button",
+        "Search Bar",
+        "Text Field"
+      ],
+      "form_factor": "foldable",
+      "hash": "01dc8941847a1082"
+    },
+    {
+      "id": "p23n68nf",
+      "file": "Screenshot_20260803-071421.png",
+      "title": "Wide research start with prompt cards",
+      "description": "Large-screen ask screen with trending tickers, three question cards and list insights in a row, input and side keyboard.",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "foldable",
+      "hash": "5751d245ff700a54"
+    },
+    {
+      "id": "mcj0jed1",
+      "file": "Screenshot_20260803-071431.png",
+      "title": "Wide falling stock quote and chart",
+      "description": "Large-screen quote page with red gradient header, intraday chart with previous close line, range chips and overview tab.",
+      "tags": [
+        "Account Setup",
+        "Charts",
+        "Home",
+        "Button",
+        "Rating Control",
+        "Slider",
+        "Tab",
+        "Card",
+        "Progress Indicator"
+      ],
+      "form_factor": "foldable",
+      "hash": "46497e4cfa1ba6f2"
+    },
+    {
+      "id": "adkbkk7j",
+      "file": "Screenshot_20260803-071450.png",
+      "title": "Wide research answer on institutional buying",
+      "description": "Large-screen research thread with a follow-up bubble, source count, headed analysis with citation links and bullets.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "form_factor": "foldable",
+      "hash": "2364fc3fd294dcc8"
+    }
+  ]
+}

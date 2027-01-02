@@ -1,0 +1,342 @@
+{
+  "name": "Shopify",
+  "category": "Shopping & Services",
+  "styles": [],
+  "tags": [
+    "Dashboard",
+    "Admin Panel",
+    "Settings",
+    "App Store",
+    "CMS"
+  ],
+  "screenshots": [
+    {
+      "id": "hw7v9ekx",
+      "file": "1_uyyaz0GgMQnbX_iN70Ya3Q.jpeg",
+      "title": "Discount code created success banner",
+      "description": "Admin discount page with a green confirmation offering a shareable link, above code and percentage value fields.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "dfa2c25c4462ad79"
+    },
+    {
+      "id": "mc28b3yn",
+      "file": "admin-api-key-of-shopify-store.png",
+      "title": "Private app API credentials and permissions",
+      "description": "Settings page with API key, hidden password, example URL and shared secret fields with copy buttons, and permission access selects.",
+      "tags": [
+        "Dashboard",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Table",
+        "Icon"
+      ],
+      "hash": "a7c4d6e5c7e095d7"
+    },
+    {
+      "id": "ba8qc36w",
+      "file": "app-creation-in-shopify-account.png",
+      "title": "Apps page with annotated private apps link",
+      "description": "Store admin in a browser showing recommended app listings, with blue outlines marking the URL, Apps nav item and manage private apps link.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ad80678ebe2374af"
+    },
+    {
+      "id": "pwgnmrbn",
+      "file": "apps-in-shopify-store.png",
+      "title": "Storefront API access checkbox with unsaved bar",
+      "description": "Private app form scrolled to permission selects and a checked storefront access option, with Discard and Save at top and Cancel below.",
+      "tags": [
+        "Settings & Preferences",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "08177d99a0164734"
+    },
+    {
+      "id": "mg74vj3k",
+      "file": "create-new-private-app-in-shopify.png",
+      "title": "Empty state for private apps",
+      "description": "Admin page with an apps icon, short explanation and a single button to create a new private app.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Link",
+        "Icon",
+        "Search Bar",
+        "Avatar"
+      ],
+      "hash": "bc9ae61c01abce2c"
+    },
+    {
+      "id": "0j9h18vs",
+      "file": "creating-private-app-in-shopify.png",
+      "title": "Create private app form with permissions",
+      "description": "Two-column form with app name and contact email, then admin API permission selects, under an unsaved changes bar.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "f0a5d2b0db5feab7"
+    },
+    {
+      "id": "r7n81kyq",
+      "file": "creating-shopify-store.png",
+      "title": "Empty development stores page with illustration",
+      "description": "Partner dashboard empty state with a headline about starting a project, a Create store button, learn more link and a camping illustration.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Illustration",
+        "Banner"
+      ],
+      "hash": "846cc0d99f823cf4"
+    },
+    {
+      "id": "qeppgtqh",
+      "file": "integrate-SAP-ERP-and-Shopify-Order.png",
+      "title": "Order detail with pending payment, unfulfilled",
+      "description": "Order page in a browser with status badges, line item and Mark as fulfilled button, payment totals and a customer sidebar; the URL path is outlined.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Table",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "2d80ae1bbf2b7867"
+    },
+    {
+      "id": "7565w4y9",
+      "file": "private-app-created-in-shopify.png",
+      "title": "Private app created success message",
+      "description": "App page with a green banner saying credentials are ready, above the app name and contact email fields.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Divider",
+        "Table",
+        "Icon"
+      ],
+      "hash": "6361260661ab1837"
+    },
+    {
+      "id": "x26qss3j",
+      "file": "product-sync-from-SAP-to-Shopify-with-APPSeCONNECT.png",
+      "title": "Products list table with two items",
+      "description": "Products admin with export and import links, filter and search, and a table of inventory, type and vendor beside an Add product button.",
+      "tags": [
+        "Dashboard",
+        "Table",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "73a1863b5921b46b"
+    },
+    {
+      "id": "4aadb816",
+      "file": "saving-shopify-partners-development-store.png",
+      "title": "New store multi-location and address fields",
+      "description": "Development store form scrolled to a multi-location testing checkbox and store address inputs under an unsaved bar with Save.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Dropdown Menu",
+        "Checkbox",
+        "Button",
+        "Page Control"
+      ],
+      "hash": "1941ea2d17e4a9bc"
+    },
+    {
+      "id": "ng89a3c2",
+      "file": "shoipfy-liquid-code-10-18-1024x640.png",
+      "title": "Theme code editor with file tree",
+      "description": "Admin code editor listing layout and template files on the left and a syntax-highlighted template on the right, with a trial banner.",
+      "tags": [
+        "Shop & Storefront",
+        "Accordion",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Search Bar",
+        "Icon"
+      ],
+      "hash": "ce4f789096618d05"
+    },
+    {
+      "id": "tmrnndjq",
+      "file": "shopify-add-product-10-18-1024x640.png",
+      "title": "Add product form with images and organization",
+      "description": "Product editor with title, rich text description and image thumbnails, a sidebar for sales channels and type, and a trial bar.",
+      "tags": [
+        "Product Detail",
+        "Text Field",
+        "Button",
+        "Accordion",
+        "Checkbox",
+        "Dropdown Menu"
+      ],
+      "hash": "56ba525131566237"
+    },
+    {
+      "id": "v2w0622v",
+      "file": "shopify-add-variants-10-18.png",
+      "title": "Product variant options and price table",
+      "description": "Two option rows with coloured value tags above a table of generated variants with price, SKU, barcode and inventory inputs.",
+      "tags": [
+        "Product Detail",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Table",
+        "Select",
+        "Accordion"
+      ],
+      "hash": "aef97f10a390519f"
+    },
+    {
+      "id": "tcwadbtb",
+      "file": "shopify-app-store-10-18-1024x640.png",
+      "title": "App marketplace browse all listing",
+      "description": "Directory with an accordion category and pricing filter, sort menu and a three-column grid of app cards with ratings.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "7bfcc033ea9a256a"
+    },
+    {
+      "id": "w0mtykkk",
+      "file": "shopify-bulk-product-editor-10-18-1024x451.png",
+      "title": "Bulk editor spreadsheet for product variants",
+      "description": "Removable field chips and an Add fields menu above an editable grid of SKU, price and compare price, one cell selected.",
+      "tags": [
+        "Product Detail",
+        "Table",
+        "Text Field",
+        "Button",
+        "Checkbox",
+        "Slider",
+        "Dropdown Menu"
+      ],
+      "hash": "4b19e30e4462b688"
+    },
+    {
+      "id": "p3caywas",
+      "file": "shopify-create-discount-10-18.png",
+      "title": "Buy X get Y discount builder with summary",
+      "description": "Discount form with code, type, qualifying products and reward quantities, beside a live summary card of the rules.",
+      "tags": [
+        "Pricing",
+        "Text Field",
+        "Dropdown Menu",
+        "Search Bar",
+        "Checkbox",
+        "Button",
+        "Table"
+      ],
+      "hash": "3aabe37348373edf"
+    },
+    {
+      "id": "gy9tynh8",
+      "file": "shopify-dashboard-10-18-1024x640.png",
+      "title": "New store home with setup tips",
+      "description": "Dashboard welcoming the owner with a trial banner, tabbed getting-started tips and a right column of empty sales metrics.",
+      "tags": [
+        "Dashboard",
+        "Button",
+        "Text Field",
+        "Card",
+        "Icon",
+        "Banner",
+        "Tab"
+      ],
+      "hash": "cd51bd8a1f575955"
+    },
+    {
+      "id": "0mys6b48",
+      "file": "shopify-development-stores.png",
+      "title": "New development store login information form",
+      "description": "Partner form for store domain with a valid check, login, password and confirm fields, beside explanatory text.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Accordion",
+        "Banner"
+      ],
+      "hash": "a21e381cc3a46888"
+    },
+    {
+      "id": "zhhtxq6p",
+      "file": "shopify-settings-menu-10-18-1024x643.png",
+      "title": "Settings hub grid of categories",
+      "description": "Two-column list of settings areas with icons and short descriptions, from general to legal, above a trial countdown bar.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Accordion",
+        "Link",
+        "Icon"
+      ],
+      "hash": "9c2ff87a23ecf162"
+    },
+    {
+      "id": "fxey4z6d",
+      "file": "shopify-theme-editor-main-screen-10-18-1024x635.png",
+      "title": "Theme customizer with section list and preview",
+      "description": "Editor with draggable, hideable sections on the left, page selector and device toggles on top, and a live storefront preview.",
+      "tags": [
+        "Shop & Storefront",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "fdd607d89ec0bb36"
+    }
+  ]
+}

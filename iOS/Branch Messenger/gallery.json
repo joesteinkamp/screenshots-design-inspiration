@@ -1,0 +1,582 @@
+{
+  "name": "Branch Messenger",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Green Accents",
+    "Minimalist"
+  ],
+  "tags": [
+    "Lock Screen Notification",
+    "Map View",
+    "Employee Scheduling",
+    "Chat Interface",
+    "Onboarding",
+    "Workplace Communication"
+  ],
+  "screenshots": [
+    {
+      "id": "gjnmsvhx",
+      "file": "0353ef53-coverage_09i0hg09i0e4000000.png",
+      "title": "Lock screen push about covered shift",
+      "description": "Phone mockup with a lock screen clock and one notification saying a coworker has covered another's shift.",
+      "tags": [
+        "Notifications",
+        "Badge",
+        "Banner",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "96adb6d6315dc4b2"
+    },
+    {
+      "id": "zne54et1",
+      "file": "0540db4c-broadcastnearby_0cu0du0cu0c5000000.png",
+      "title": "Promo of open shifts on nearby map",
+      "description": "Marketing graphic with a phone showing an open shifts list with calendar strip, set over a circular map with Open Shift Nearby callouts.",
+      "tags": [
+        "Map",
+        "Map Pin",
+        "Card",
+        "Text Field",
+        "Button",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "3bee397979e4fbaf"
+    },
+    {
+      "id": "4nk5ne1m",
+      "file": "0f020585-geofence_09i0hg09i0e4000000.png",
+      "title": "Chat locked while away from worksite",
+      "description": "Dimmed, blurred chat tab with a location pin icon and message that the section is only accessible onsite, in a phone mockup.",
+      "tags": [
+        "Chat Detail",
+        "Icon",
+        "Text Field"
+      ],
+      "form_factor": "tablet",
+      "hash": "918f5a94bf1f861e"
+    },
+    {
+      "id": "8r5jyqmg",
+      "file": "20180220_024856000_iOS.png",
+      "title": "Welcome carousel start with logo",
+      "description": "Green intro screen with a leaf logo, swipe prompt, Sign Up button, Log In link and first of five page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "b54815743c70be43"
+    },
+    {
+      "id": "6bbd4gr6",
+      "file": "20180220_024859000_iOS.png",
+      "title": "Onboarding page on shift reminders",
+      "description": "Blue carousel page with a calendar and clock illustration about reminders and earnings, Sign Up, Log In and page dots.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "c5d728ed44d5a961"
+    },
+    {
+      "id": "8yfpd90z",
+      "file": "20180220_024901000_iOS.png",
+      "title": "Onboarding page on swapping shifts",
+      "description": "Yellow carousel page with two opposing arrows, text on dropping or picking up shifts, Sign Up and Log In.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "2da67b6a247e2ceb"
+    },
+    {
+      "id": "n0h5ajhq",
+      "file": "20180220_024903000_iOS.png",
+      "title": "Onboarding page on coworker messaging",
+      "description": "Red carousel page with a heart speech bubble about staying in touch without sharing numbers, Sign Up and Log In.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "a73f14e1e94d1b58"
+    },
+    {
+      "id": "39r2xt8x",
+      "file": "20180220_024907000_iOS.png",
+      "title": "Onboarding page on manager tools",
+      "description": "Purple final carousel page with a caped hero illustration about approving shifts and scheduling, Sign Up and Log In.",
+      "tags": [
+        "Feature Info",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "65ed5c87c825b41f"
+    },
+    {
+      "id": "0fj1mg77",
+      "file": "20180220_024917000_iOS.png",
+      "title": "Workplace search form, empty",
+      "description": "Green header with map pin illustration above location name and city fields, a disabled Find My Workplace button and Back link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "f67f81059dc7ed28"
+    },
+    {
+      "id": "sxkf6zyq",
+      "file": "20180220_024923000_iOS.png",
+      "title": "Workplace search bar initial state",
+      "description": "Search field with Cancel, centred prompt to find a workplace by name and the keyboard open.",
+      "tags": [
+        "Search",
+        "Search Bar",
+        "Keyboard Key",
+        "Text Field"
+      ],
+      "hash": "3a884185b5980c20"
+    },
+    {
+      "id": "6bpc7b5j",
+      "file": "20180220_024941000_iOS.png",
+      "title": "Workplace search form filled in",
+      "description": "Same workplace search form with a store name and city entered and the Find My Workplace button enabled.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6d281ce8ca5f69ca"
+    },
+    {
+      "id": "9apyd5we",
+      "file": "20180220_024945000_iOS.png",
+      "title": "Select workplace from store location list",
+      "description": "List of matching store branches, each with name in green and street address, under a Back and Select Workplace header.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "747d05751ddf802d"
+    },
+    {
+      "id": "733amspw",
+      "file": "20180220_024953000_iOS.png",
+      "title": "Create profile form with photo button",
+      "description": "Blue header with trophy art and a circular camera button above first name, last name and email fields, Next and Back.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Icon"
+      ],
+      "hash": "8c69a22d378a691f"
+    },
+    {
+      "id": "tjcdbbx6",
+      "file": "20180220_025005000_iOS.png",
+      "title": "Phone number login for text pin",
+      "description": "Welcome back screen with a party popper header, country code and phone fields, verification note and disabled Send Me a Pin.",
+      "tags": [
+        "Verification",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "166726ff6867b4f6"
+    },
+    {
+      "id": "fapcywzt",
+      "file": "3f44d894-manager-approval2_09i0hg09i0e4000000.png",
+      "title": "Manager shift swap approval list",
+      "description": "Phone mockup with Shifts and Time Off toggle, week strip and swap request cards with Approve and Reject and a floating plus button.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Date Picker",
+        "Segmented Control",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "edb60d018c0f3a7a"
+    },
+    {
+      "id": "m4br0mkp",
+      "file": "3f44d894-manager-approval2_09i0hg09i0e5000000.png",
+      "title": "Shift swap approvals in wider phone crop",
+      "description": "The same swap approval list as a second promotional crop with more white margin, showing request cards, week calendar and floating add button.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tile",
+        "Accordion",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "db766a6a19e312bd"
+    },
+    {
+      "id": "9m0r8re7",
+      "file": "47c496f7-national-rollout_0kc0g20ji0az00f01z.png",
+      "title": "Web manager dashboard map on monitor",
+      "description": "Desktop monitor mockup showing a sidebar dashboard with action buttons and a regional map, with a location popup of staffing stats.",
+      "tags": [
+        "Dashboard",
+        "Map Pin",
+        "Card",
+        "Divider",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "696040dc0eac5fdc"
+    },
+    {
+      "id": "r52epdr3",
+      "file": "4e9e51b7-delete-employee-hi-res_09i0hg09i0ec000000.png",
+      "title": "Delete or block employee action sheet",
+      "description": "Contacts list with invite icons and a swiped row, under an action sheet asking to delete or delete and block the employee.",
+      "tags": [
+        "Delete",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "form_factor": "tablet",
+      "hash": "c75579e5d07328ad"
+    },
+    {
+      "id": "22c8prbh",
+      "file": "54cda5db-giphy_0730cl0730cl000000.gif",
+      "title": "HR chatbot conversation with keyboard",
+      "description": "Chat thread with an HR bot greeting offering to answer questions, a message field with camera and Send, and keyboard open.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "1f5c1fcca1c45ca2"
+    },
+    {
+      "id": "p1njbqrh",
+      "file": "5a3b81b6-regional-hi-res_09i0hg09i0ec000000.png",
+      "title": "Side drawer for switching workplaces",
+      "description": "Open navigation drawer with profile, add workplace and invite links, a list of workplaces with one ticked, and Settings.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tile"
+      ],
+      "form_factor": "tablet",
+      "hash": "8bc60cd54e9dd4d2"
+    },
+    {
+      "id": "t5cgjmn3",
+      "file": "5cba1c0a-employee-self-serve-alerts_09i0hg09i0ec000000.png",
+      "title": "Lock screen shift reminder and denial alerts",
+      "description": "Phone mockup lock screen with two stacked notifications: a shift starting reminder and a shift coverage denial due to overtime.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Badge",
+        "Text Field",
+        "Button"
+      ],
+      "form_factor": "tablet",
+      "hash": "380c53944c184085"
+    },
+    {
+      "id": "1qjjb30s",
+      "file": "690x0w-1.jpg",
+      "title": "Store promo for team activity feed",
+      "description": "Marketing image titled Talk above a phone showing an activity feed with a recognition graphic post, reactions and add button.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Avatar",
+        "Button",
+        "Icon"
+      ],
+      "hash": "423afac59eb30015"
+    },
+    {
+      "id": "494cc86n",
+      "file": "690x0w-2.jpg",
+      "title": "Store promo for calendar sync event",
+      "description": "Green marketing image about calendar sync over a phone showing calendar event details with time block, alert, link and map.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Map Pin"
+      ],
+      "hash": "24898f53a1678d17"
+    },
+    {
+      "id": "9fjkntfv",
+      "file": "690x0w-3.jpg",
+      "title": "Store promo for team schedule calendar",
+      "description": "Marketing image titled Schedules above a phone with pictures, calendar and availability tabs, week strip and daily shift list.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "bc1aa7fc0c940f08"
+    },
+    {
+      "id": "pdtvpg5f",
+      "file": "690x0w.jpg",
+      "title": "Store promo for shift swap details",
+      "description": "Green marketing image over a phone showing shift details with map, info rows, hour totals, Cover button and reason.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Map Pin"
+      ],
+      "hash": "3143eb71ccfea679"
+    },
+    {
+      "id": "za5s8q4k",
+      "file": "74c9a16b-placeit-6.jpg",
+      "title": "Banner photo of hand holding activity feed",
+      "description": "Wide lifestyle photo banner of a hand holding a phone that shows an activity feed, with a blurred background.",
+      "tags": [
+        "News Feed",
+        "Avatar",
+        "Text Field",
+        "Card",
+        "Divider",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "158a6920fa641f09"
+    },
+    {
+      "id": "qwx9bj8n",
+      "file": "7c29e800-chat_09i0hg09i0e4000000.png",
+      "title": "Team group chat list with add button",
+      "description": "Chat tab listing department group threads with logo avatars, previews and times, plus a floating add button, in a phone mockup.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "form_factor": "tablet",
+      "hash": "568d170caa96e6de"
+    },
+    {
+      "id": "11pw5kc5",
+      "file": "95abc596-team-messaging-2_09i0hg09i0ec000000.png",
+      "title": "Expanded post menu on activity feed",
+      "description": "Floating action button opened into labelled options to post video, file, text, image or GIF over a video post.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider",
+        "Card"
+      ],
+      "form_factor": "tablet",
+      "hash": "10cda90a774596ae"
+    },
+    {
+      "id": "62gavxq8",
+      "file": "9746282e-open-shifts_09i0hg09i0ec000000.png",
+      "title": "Cover full or partial shift sheet",
+      "description": "Action sheet offering to cover the full or a partial shift over a dimmed open shift card and week calendar.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Segmented Control"
+      ],
+      "form_factor": "tablet",
+      "hash": "ad5463aaf4d8c052"
+    },
+    {
+      "id": "gg6zcjjk",
+      "file": "9f109822-edit-shift-2-hi-res_09i0hg09i0e4000000.png",
+      "title": "Single shift detail with location map",
+      "description": "Shift screen with employee avatar, a street map with pin, date and hours, and Edit in the header.",
+      "tags": [
+        "Event Detail",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Date Picker",
+        "Time Picker",
+        "Badge"
+      ],
+      "form_factor": "tablet",
+      "hash": "e0ca03e30d771c11"
+    },
+    {
+      "id": "cm5hxrt9",
+      "file": "a61bab7b-activityfeed_09i0hg09i0ec000000.png",
+      "title": "Employee recognition post in activity feed",
+      "description": "Feed card with a large staff photo, like, comment and view counts and a congratulations caption, with floating add button.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Photo",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Icon"
+      ],
+      "form_factor": "tablet",
+      "hash": "c1848caecbeb80c8"
+    },
+    {
+      "id": "t43a2k84",
+      "file": "bc4f2385-placeit-28.jpg",
+      "title": "Banner photo of hand holding shift details",
+      "description": "Wide lifestyle photo banner of a hand holding a phone that shows a shift details screen with a map.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Map Pin",
+        "Divider"
+      ],
+      "hash": "fb3181d9204386f7"
+    },
+    {
+      "id": "8jxvqxbb",
+      "file": "c46bfb53-integrations_0b408k0b408k000000.png",
+      "title": "Tablet integrations grid of partner logos",
+      "description": "Tablet mockup of a web dashboard with sidebar and an add integration page tiling many payroll and software partner logos.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ed7e5d281a5e312e"
+    },
+    {
+      "id": "x53vg2ma",
+      "file": "cd0bbe2c-import_0750cq0720ca002000.gif",
+      "title": "Schedule photo upload source sheet",
+      "description": "Dimmed schedule screen asking to take or upload a schedule picture, with an action sheet for camera, photo album and cancel.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Segmented Control"
+      ],
+      "hash": "c07490756ac717a1"
+    },
+    {
+      "id": "v88bq50a",
+      "file": "ffdff8f4-dashboard_0gk09j0fz09j00a000.png",
+      "title": "Laptop analytics dashboard for shift coverage",
+      "description": "Laptop mockup with sidebar, four stat tiles, an area chart, a swaps donut and ranked lists of employees picking up and dropping shifts.",
+      "tags": [
+        "Dashboard",
+        "Card",
+        "Progress Indicator",
+        "Table",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "1aaf85da1415633e"
+    },
+    {
+      "id": "g96073we",
+      "file": "unnamed-1.png",
+      "title": "Android store promo for shift detail",
+      "description": "Green Shift Swap marketing image over an Android phone showing map, shift info, hour totals and Delete and Cover buttons.",
+      "tags": [
+        "Home",
+        "Map Pin",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "9a936a0b64276098"
+    },
+    {
+      "id": "tessgctr",
+      "file": "unnamed-2.png",
+      "title": "Android store promo for team feed",
+      "description": "Talk marketing image above an Android phone showing a recognition graphic post, floating add button and bottom tabs.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Banner",
+        "Card"
+      ],
+      "hash": "3249eaf4b347b202"
+    },
+    {
+      "id": "ebjy0vk1",
+      "file": "unnamed-3.png",
+      "title": "Android store promo for shift reminders",
+      "description": "Green Reminders marketing image over an Android lock screen with a notification about the next shift start time.",
+      "tags": [
+        "Home",
+        "Banner",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "2e8403c43736a615"
+    },
+    {
+      "id": "drbjet68",
+      "file": "unnamed.png",
+      "title": "Android store promo for schedule calendar",
+      "description": "Schedule marketing image over an Android phone with calendar tabs, week strip and a list of coworkers' shifts.",
+      "tags": [
+        "Calendar",
+        "Button",
+        "Text Field",
+        "Tab",
+        "Card",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9a032a05d6a1f5dc"
+    }
+  ]
+}

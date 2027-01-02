@@ -1,0 +1,374 @@
+{
+  "name": "Instapaper",
+  "category": "News & Reading",
+  "styles": [
+    "Dark Mode",
+    "Minimalist",
+    "Text-led"
+  ],
+  "tags": [
+    "List View"
+  ],
+  "screenshots": [
+    {
+      "id": "1pjcpeme",
+      "file": "IMG_8349.png",
+      "title": "Reading app welcome over newsprint collage, dark",
+      "description": "Launch screen with a large serif wordmark over a dimmed collage of article columns and stacked Create an Account and Sign In buttons.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "56acc58ebe914551"
+    },
+    {
+      "id": "tyey67zs",
+      "file": "IMG_8350.png",
+      "title": "Empty home list while syncing, dark",
+      "description": "Dark saved-articles home with an Updating spinner row, search field and an empty state house icon explaining saved items appear there.",
+      "tags": [
+        "Home",
+        "Icon",
+        "Text Field",
+        "Loading Indicator",
+        "Avatar",
+        "Banner"
+      ],
+      "hash": "e11d2140f2900de1"
+    },
+    {
+      "id": "20ac61ny",
+      "file": "IMG_8351.png",
+      "title": "Saved article list with one item, dark",
+      "description": "Dark reading list with search and a single article row showing title, source, excerpt and read time.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e603379a3411c19b"
+    },
+    {
+      "id": "x42npsh2",
+      "file": "IMG_8352.png",
+      "title": "Article reader top with photo, dark",
+      "description": "Dark reading view with serif headline, source line, lead photo and body text above a toolbar with back, like, archive, text style and share.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "684d18a2d988f0de"
+    },
+    {
+      "id": "k2q2jraz",
+      "file": "IMG_8353.png",
+      "title": "Full-screen reading with chrome hidden, dark",
+      "description": "Scrolled article in white serif on black with the toolbar hidden, leaving only paragraphs of body text.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "27cbc28c5d90a983"
+    },
+    {
+      "id": "1w6ba1ft",
+      "file": "IMG_8354.png",
+      "title": "Scrolled article with bottom toolbar, dark",
+      "description": "Mid-article dark reading view with a scroll indicator and the back, like, archive, text style and share toolbar visible.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar"
+      ],
+      "hash": "37f4bf90702632ed"
+    },
+    {
+      "id": "bda1szqc",
+      "file": "IMG_8355.png",
+      "title": "Text appearance panel with font and theme",
+      "description": "Bottom panel over a dark article with brightness slider, font name, size buttons, four theme swatches, tilt scrolling toggle and More Options.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Slider",
+        "Button",
+        "Icon"
+      ],
+      "hash": "7f4d685cc83fae2a"
+    },
+    {
+      "id": "t0hkbwf4",
+      "file": "IMG_8356.png",
+      "title": "Line spacing and column width panel",
+      "description": "Bottom panel titled Spacing & Width over a dark article, with Done and two pairs of icon buttons for line spacing and margins.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "62fb7ccc47ea879f"
+    },
+    {
+      "id": "6q2xe1zd",
+      "file": "IMG_8357.png",
+      "title": "Navigation drawer with library sections, dark",
+      "description": "Side drawer listing Home, Liked, Archive, Videos, Notes and Browse, with add and settings buttons at the bottom.",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "052b5849c9aa78f3"
+    },
+    {
+      "id": "dh04y10y",
+      "file": "IMG_8358.png",
+      "title": "Swiped article row revealing actions, dark",
+      "description": "Reading list where the row is replaced by icon actions to like, move to folder, archive, delete and share.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Icon"
+      ],
+      "hash": "94d81c1eff1f0caf"
+    },
+    {
+      "id": "b7t2jw9x",
+      "file": "IMG_8359.png",
+      "title": "Add folder form with name field",
+      "description": "Modal with Cancel, a single Name field with example placeholder text and a caption about organizing saved articles.",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "ca3c5424f3ef0560"
+    },
+    {
+      "id": "ssrwd66s",
+      "file": "IMG_8360.png",
+      "title": "Navigation drawer with custom folder, dark",
+      "description": "Side drawer of library sections now including a Jobs folder below Browse, with add and settings buttons.",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Text Field",
+        "Tab",
+        "Side Navigation"
+      ],
+      "hash": "d300eb6f42cf3344"
+    },
+    {
+      "id": "eqddq0a8",
+      "file": "IMG_8361.png",
+      "title": "Folder view with one saved article, dark",
+      "description": "Dark folder screen titled Jobs with search and one article row showing title, source, excerpt and read time.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Search Bar",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "7feb9cd663928d7d"
+    },
+    {
+      "id": "7tv5b6z7",
+      "file": "IMG_8362.png",
+      "title": "Reader settings with theme swatches",
+      "description": "Settings list with theme color swatches, dark mode, thumbnails and rotation toggles, scroll and sync options, and an account section.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Switch",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "0d3df7973dc9e10c"
+    },
+    {
+      "id": "xxn8dgmj",
+      "file": "IMG_8363.png",
+      "title": "Text selection toolbar in article, dark",
+      "description": "Dark article with a highlighted passage and drag handles under a popover toolbar for copy, search, highlight, add note and share.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "3fd17bae3fb3727e"
+    },
+    {
+      "id": "028nqb08",
+      "file": "IMG_8364.png",
+      "title": "Article body below lead photo, dark",
+      "description": "Unselected dark reading view scrolled past the bottom of the lead photo, with the action toolbar showing.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "912adf457361969c"
+    },
+    {
+      "id": "kyhv5b96",
+      "file": "IMG_8365.png",
+      "title": "Dictionary lookup popover with no result",
+      "description": "Popover over selected article text with Dictionary and Wikipedia segments and a message that the word is not in the dictionary.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "83ca70df39b9808d"
+    },
+    {
+      "id": "whh1fs4t",
+      "file": "IMG_8366.png",
+      "title": "Article with a saved highlight, dark",
+      "description": "Dark reading view where a short phrase stays marked with a grey highlight and no menu open.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "152e36cbd4873190"
+    },
+    {
+      "id": "8jmphjrg",
+      "file": "IMG_8371.png",
+      "title": "Highlighted passage with note marker, dark",
+      "description": "Dark article with a multi-line highlight ending in a small blue note icon indicating an attached comment.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "d6ff4bb9f8c3aa5a"
+    },
+    {
+      "id": "smta0yy2",
+      "file": "IMG_8372.png",
+      "title": "Note bubble opened from highlight, dark",
+      "description": "Small dark popover under the note icon of a highlighted passage, showing the saved note text.",
+      "tags": [
+        "Article Detail",
+        "Text Field"
+      ],
+      "hash": "56686c2652457d8f"
+    },
+    {
+      "id": "n1jeyr5n",
+      "file": "IMG_8373.png",
+      "title": "New note composer over article with keyboard",
+      "description": "Popover with Cancel, New Note, Save and an empty text area over highlighted article text, with a dark keyboard below.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Dropdown Menu",
+        "Toast"
+      ],
+      "hash": "71b7b12c25d70795"
+    },
+    {
+      "id": "7mcnncx7",
+      "file": "IMG_8374.png",
+      "title": "Notes list of highlights and comments, dark",
+      "description": "Notes section listing highlighted quotes under their article title and source, some with an attached note line.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "b84e5d585bad5d09"
+    },
+    {
+      "id": "1h25zb0c",
+      "file": "IMG_8375.png",
+      "title": "Notes list of highlights and comments, light",
+      "description": "Light notes list of quoted highlights with article metadata and note lines, while the top status area is still black.",
+      "tags": [
+        "Note Detail",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Card"
+      ],
+      "hash": "6fc76e3ef780e50a"
+    },
+    {
+      "id": "rgxqjx58",
+      "file": "IMG_8376.png",
+      "title": "Navigation drawer over notes list, light",
+      "description": "Light side drawer with library sections and the Jobs folder, add and settings buttons, and the notes list dimmed at right.",
+      "tags": [
+        "Home",
+        "Side Navigation",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "ac2422842bc1119c"
+    },
+    {
+      "id": "zrn1pqab",
+      "file": "IMG_8377.png",
+      "title": "Folder view with note count badge, light",
+      "description": "Light folder screen with search and one article row carrying a yellow badge that counts its notes.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "b7253d576fa463d8"
+    },
+    {
+      "id": "0wc7xhfe",
+      "file": "IMG_8378.png",
+      "title": "Article with yellow highlight and note, light",
+      "description": "Light reading view with a pale yellow highlighted passage, a blue note icon and the bottom action toolbar.",
+      "tags": [
+        "Article Detail",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider",
+        "Avatar",
+        "Toast"
+      ],
+      "hash": "3206eef9122c511c"
+    }
+  ]
+}

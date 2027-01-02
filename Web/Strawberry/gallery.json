@@ -1,0 +1,607 @@
+{
+  "name": "Strawberry",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Illustrated",
+    "Light Mode",
+    "Minimalist"
+  ],
+  "tags": [
+    "AI-first",
+    "AI Browser",
+    "Agentic Browser",
+    "Conversational UI",
+    "Onboarding",
+    "Personalization"
+  ],
+  "screenshots": [
+    {
+      "id": "955xzm5h",
+      "file": "Screenshot 2026-08-26 at 7.28.07 AM.png",
+      "title": "Mascot companion introduction speech bubbles",
+      "description": "Onboarding window with a blue triangular-headed character and two chat bubbles introducing it, with a Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Icon"
+      ],
+      "hash": "29e3a16cc532dfb5"
+    },
+    {
+      "id": "9rxvm9sy",
+      "file": "Screenshot 2026-08-26 at 7.28.13 AM.png",
+      "title": "Conversational prompt asking the user's name",
+      "description": "Mascot asks a question in a bubble and a black reply bubble holds the name input; Back and disabled Continue below.",
+      "tags": [
+        "Account Setup",
+        "Guided Tour & Tutorial",
+        "Text Field",
+        "Button",
+        "Illustration",
+        "Link"
+      ],
+      "hash": "8017f4048f1bbd37"
+    },
+    {
+      "id": "azv7x0k1",
+      "file": "Screenshot 2026-08-26 at 7.28.19 AM.png",
+      "title": "Bubble fading in during mascot onboarding",
+      "description": "Transition frame with the character and a barely visible greeting bubble, Continue disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Link"
+      ],
+      "hash": "f73c5b092929817a"
+    },
+    {
+      "id": "8e9es951",
+      "file": "Screenshot 2026-08-26 at 7.28.24 AM.png",
+      "title": "Name your companion with suggested names",
+      "description": "Dark reply bubble with a name field, suggestion chips and shuffle button, plus an Edit Appearance bubble.",
+      "tags": [
+        "Account Setup",
+        "Set",
+        "Text Field",
+        "Chip",
+        "Button",
+        "Illustration",
+        "Link"
+      ],
+      "hash": "e370682e2fe6a734"
+    },
+    {
+      "id": "dhh1wf1w",
+      "file": "Screenshot 2026-08-26 at 7.28.54 AM.png",
+      "title": "Companion color picker overlay",
+      "description": "Blurred backdrop with the character enlarged in the centre, a row of colour swatches, variant arrows and a close button.",
+      "tags": [
+        "Edit",
+        "Full-Screen Overlay",
+        "Color Picker",
+        "Illustration",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e85cf3581b72fedf"
+    },
+    {
+      "id": "gyp8sat6",
+      "file": "Screenshot 2026-08-26 at 7.29.15 AM.png",
+      "title": "Name accepted reaction with recolored mascot",
+      "description": "Character now green with a single bubble reacting to the chosen name, Continue disabled.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Link"
+      ],
+      "hash": "2a2dbffe1dbc3c7b"
+    },
+    {
+      "id": "3az27hkt",
+      "file": "Screenshot 2026-08-26 at 7.29.19 AM.png",
+      "title": "Mascot announcing it will introduce itself",
+      "description": "Two bubbles beside the green character, the name reaction and a transition to its capabilities, Continue enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Feature Info",
+        "Illustration",
+        "Button",
+        "Link"
+      ],
+      "hash": "3deaaa3f7f0936c8"
+    },
+    {
+      "id": "60w8xmvg",
+      "file": "Screenshot 2026-08-26 at 7.29.26 AM.png",
+      "title": "Browsing capability intro with window thumbnails",
+      "description": "Bubbles about living in tabs and clicking or typing, above three tilted thumbnails of mail, chat and social windows.",
+      "tags": [
+        "Feature Info",
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Photo",
+        "Thumbnail",
+        "Button"
+      ],
+      "hash": "a8b8b1295211e9f3"
+    },
+    {
+      "id": "mykfzvnx",
+      "file": "Screenshot 2026-08-26 at 7.29.34 AM.png",
+      "title": "Long-term memory capability bubble",
+      "description": "Single bubble with coloured keyword about remembering work details, Continue still disabled.",
+      "tags": [
+        "Feature Info",
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Link"
+      ],
+      "hash": "87c9b300cb9820b3"
+    },
+    {
+      "id": "mt45b4r5",
+      "file": "Screenshot 2026-08-26 at 7.29.37 AM.png",
+      "title": "Memory and learning capability bubbles",
+      "description": "Two stacked bubbles with coloured keywords on memory and learning from shared work.",
+      "tags": [
+        "Feature Info",
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Link"
+      ],
+      "hash": "f04f155925eca14d"
+    },
+    {
+      "id": "r4gceg8m",
+      "file": "Screenshot 2026-08-26 at 7.29.43 AM.png",
+      "title": "Meeting listening capability with call preview",
+      "description": "Bubbles about meetings and follow-ups above a small two-person video call window and a floating recorder pill.",
+      "tags": [
+        "Feature Info",
+        "Call",
+        "Video Player",
+        "Illustration",
+        "Photo",
+        "Toolbar",
+        "Button"
+      ],
+      "hash": "bf04ca401eb3ad88"
+    },
+    {
+      "id": "d7f6kws1",
+      "file": "Screenshot 2026-08-26 at 7.29.51 AM.png",
+      "title": "Deep research capability example carousel",
+      "description": "Bubble about research above a paged card showing a prompt, searched sources and result links, with side arrows.",
+      "tags": [
+        "Feature Info",
+        "Search",
+        "Carousel",
+        "Card",
+        "Page Control",
+        "Text Field",
+        "Button",
+        "Illustration",
+        "Icon"
+      ],
+      "hash": "f003c34787d3c711"
+    },
+    {
+      "id": "1ep22sz7",
+      "file": "Screenshot 2026-08-26 at 7.29.59 AM.png",
+      "title": "Transition bubble to account creation",
+      "description": "Character offering a personalised starter kit, the second bubble still typing in, Continue disabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Signup",
+        "Illustration",
+        "Button",
+        "Link"
+      ],
+      "hash": "1ae83a1a44c4bf22"
+    },
+    {
+      "id": "n6wpp34c",
+      "file": "Screenshot 2026-08-26 at 7.44.05 AM.png",
+      "title": "Already signed in confirmation step",
+      "description": "Mascot beside a signed-in message with account address, Switch account and Continue buttons.",
+      "tags": [
+        "Login",
+        "Acknowledgement & Success",
+        "Illustration",
+        "Button",
+        "Link"
+      ],
+      "hash": "9548f64cd9b2ecd8"
+    },
+    {
+      "id": "35518d8y",
+      "file": "Screenshot 2026-08-26 at 7.44.15 AM.png",
+      "title": "Workplace details with choice pills",
+      "description": "Personalization progress bar, workplace name field and selectable pills for organization type and size.",
+      "tags": [
+        "Account Setup",
+        "Settings & Preferences",
+        "Text Field",
+        "Chip",
+        "Progress Indicator",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "1f7e5ff0bc52a692"
+    },
+    {
+      "id": "1a98xqyv",
+      "file": "Screenshot 2026-08-26 at 7.44.23 AM.png",
+      "title": "Role picker grouped pills, none selected",
+      "description": "Role question with three labelled groups of plain outline pills and a disabled Continue button.",
+      "tags": [
+        "Account Setup",
+        "Select",
+        "Chip",
+        "Progress Indicator",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "1314b5a50898c676"
+    },
+    {
+      "id": "fdb7d2m9",
+      "file": "Screenshot 2026-08-26 at 7.44.45 AM.png",
+      "title": "Role picker with all pills highlighted",
+      "description": "Every role pill shown coloured with its own icon across the three groups.",
+      "tags": [
+        "Account Setup",
+        "Select",
+        "Chip",
+        "Progress Indicator",
+        "Button",
+        "Illustration",
+        "Icon"
+      ],
+      "hash": "937ca3a8144206ab"
+    },
+    {
+      "id": "7z2efssr",
+      "file": "Screenshot 2026-08-26 at 7.45.08 AM.png",
+      "title": "Role picker with several roles selected",
+      "description": "Four product and research roles coloured and one focused, the rest left as outlines.",
+      "tags": [
+        "Account Setup",
+        "Select",
+        "Chip",
+        "Progress Indicator",
+        "Button",
+        "Illustration",
+        "Icon"
+      ],
+      "hash": "f3f50179d7ecf07b"
+    },
+    {
+      "id": "zyw5ssng",
+      "file": "Screenshot 2026-08-26 at 7.45.16 AM.png",
+      "title": "Browser layout choice with preview cards",
+      "description": "Two radio cards with miniature window sketches, classic tabs or a recent-use sidebar, the second selected.",
+      "tags": [
+        "Settings & Preferences",
+        "Action Option",
+        "Card",
+        "Radio Button",
+        "Thumbnail",
+        "Progress Indicator",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "0c4019d5535b3b9f"
+    },
+    {
+      "id": "zew7whvf",
+      "file": "Screenshot 2026-08-26 at 7.45.23 AM.png",
+      "title": "Import browser profile choices",
+      "description": "Cards for three browsers to import passwords and tabs from, security notes below and a Skip button.",
+      "tags": [
+        "Import & Export",
+        "Permission",
+        "Card",
+        "Radio Button",
+        "Logo",
+        "Progress Indicator",
+        "Button",
+        "Illustration",
+        "Icon"
+      ],
+      "hash": "3b2eac377860af51"
+    },
+    {
+      "id": "bgsc3gqb",
+      "file": "Screenshot 2026-08-26 at 7.46.09 AM.png",
+      "title": "Browser import success confirmation",
+      "description": "Centred message saying the browser profile imported and is ready, with a Continue button.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Import & Export",
+        "Progress Indicator",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "28956a2fb637e935"
+    },
+    {
+      "id": "fbpnx8mq",
+      "file": "Screenshot 2026-08-26 at 7.47.06 AM.png",
+      "title": "Import AI chat history, nothing selected",
+      "description": "Two unchecked rows offering conversations from desktop assistant apps, with Skip as primary action.",
+      "tags": [
+        "Import & Export",
+        "Card",
+        "Checkbox",
+        "Logo",
+        "Progress Indicator",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "12637afe2d1d304e"
+    },
+    {
+      "id": "d8gfvx38",
+      "file": "Screenshot 2026-08-26 at 7.47.14 AM.png",
+      "title": "Import AI chat history, both selected",
+      "description": "Both assistant rows outlined and checked, with the primary button changed to Continue.",
+      "tags": [
+        "Import & Export",
+        "Card",
+        "Checkbox",
+        "Logo",
+        "Progress Indicator",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "b7ffc8f7dd61365f"
+    },
+    {
+      "id": "4vf2bz7g",
+      "file": "Screenshot 2026-08-26 at 7.47.25 AM.png",
+      "title": "AI history import running in background",
+      "description": "Confirmation that conversations are ready and will finish importing later, under the progress bar.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Import & Export",
+        "Progress Indicator",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "d11225ad84809b4b"
+    },
+    {
+      "id": "q6mbgsx5",
+      "file": "Screenshot 2026-08-26 at 7.47.55 AM.png",
+      "title": "Connect work apps cards with skip",
+      "description": "Four provider cards with app icons and Connect buttons, a connector count below and Skip as primary action.",
+      "tags": [
+        "Settings & Preferences",
+        "Permission",
+        "Card",
+        "Button",
+        "Logo",
+        "Progress Indicator",
+        "Illustration"
+      ],
+      "hash": "9d9a31aa5fc8f4ad"
+    },
+    {
+      "id": "8e27nhzh",
+      "file": "Screenshot 2026-08-26 at 7.48.45 AM.png",
+      "title": "Connect work apps with one connected",
+      "description": "Same provider cards with the first showing a green connected state and the button now Continue.",
+      "tags": [
+        "Settings & Preferences",
+        "Permission",
+        "Acknowledgement & Success",
+        "Card",
+        "Button",
+        "Badge",
+        "Logo",
+        "Progress Indicator",
+        "Illustration"
+      ],
+      "hash": "16e3441896536295"
+    },
+    {
+      "id": "jz3zr9nx",
+      "file": "Screenshot 2026-08-26 at 7.52.11 AM.png",
+      "title": "Recommended starter kits as book covers",
+      "description": "Two selectable notebook-style covers with app icons and checkboxes under a complete progress bar.",
+      "tags": [
+        "Suggestions & Similar Items",
+        "Action Option",
+        "Card",
+        "Checkbox",
+        "Logo",
+        "Progress Indicator",
+        "Button",
+        "Illustration"
+      ],
+      "hash": "5ac4600b2b6b8bb9"
+    },
+    {
+      "id": "ynr4ry2r",
+      "file": "Screenshot 2026-08-26 at 7.52.30 AM.png",
+      "title": "Onboarding finished, start button",
+      "description": "Large mascot with a closing bubble and a primary button to launch the product.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Guided Tour & Tutorial",
+        "Illustration",
+        "Button",
+        "Link"
+      ],
+      "hash": "d3f5eaa0ff2ca2e9"
+    },
+    {
+      "id": "qjbk011v",
+      "file": "Screenshot 2026-08-26 at 7.53.29 AM.png",
+      "title": "First chat with multiple-choice follow-up",
+      "description": "Browser agent chat recommending a starter skill with numbered options, disabled submit, info panel and composer.",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Action Option",
+        "Top Navigation Bar",
+        "Tab",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "b60736ce9e501e1e"
+    },
+    {
+      "id": "dafrrzsg",
+      "file": "Screenshot 2026-08-26 at 7.53.52 AM.png",
+      "title": "First chat answer chosen, ready to submit",
+      "description": "First option selected, the submit button active and an answer chip attached to the composer.",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Action Option",
+        "Select",
+        "Tab",
+        "Card",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "42fc48dace3cd498"
+    },
+    {
+      "id": "0bghb0am",
+      "file": "Screenshot 2026-08-26 at 7.54.01 AM.png",
+      "title": "Agent working state after reply",
+      "description": "Chat showing the user's choice and a working indicator, with a plan downgrade banner and stop button.",
+      "tags": [
+        "Chat Detail",
+        "Loading",
+        "Subscription & Paywall",
+        "Banner",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "501e8521693d618c"
+    },
+    {
+      "id": "m3bkpyq7",
+      "file": "Screenshot 2026-08-26 at 7.56.29 AM.png",
+      "title": "Agent asks which surface to audit",
+      "description": "Reasoning steps and a follow-up question with three numbered options above the upgrade banner and composer.",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Action Option",
+        "Timeline & History",
+        "Card",
+        "Text Field",
+        "Button",
+        "Banner",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "89e803f7d095d28c"
+    },
+    {
+      "id": "nwmx7avb",
+      "file": "Screenshot 2026-08-26 at 8.14.31 AM.png",
+      "title": "Agent waiting for user to open tab",
+      "description": "Short chat reply asking the user to open the product to audit, with a waiting status line.",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Banner",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Icon"
+      ],
+      "hash": "010146122a6b7c7a"
+    },
+    {
+      "id": "8dh8f9ht",
+      "file": "Screenshot 2026-08-26 at 8.14.59 AM.png",
+      "title": "Audit standard question with live tab preview",
+      "description": "Question on what defines consistency with numbered choices, and a blank page thumbnail in the side panel.",
+      "tags": [
+        "Chat Detail",
+        "Chat Bot",
+        "Action Option",
+        "Card",
+        "Thumbnail",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Banner"
+      ],
+      "hash": "afb022abf11472ed"
+    },
+    {
+      "id": "sz8dj9ra",
+      "file": "Screenshot 2026-08-26 at 8.16.30 AM.png",
+      "title": "Agent activity log during page audit",
+      "description": "Long list of tool and reasoning steps streaming in chat, with a tinted live tab thumbnail and stop button.",
+      "tags": [
+        "Chat Detail",
+        "Timeline & History",
+        "Progress",
+        "Card",
+        "Text Field",
+        "Button",
+        "Tab",
+        "Banner",
+        "Icon"
+      ],
+      "hash": "618aaba2a5c6c666"
+    },
+    {
+      "id": "mzy6ksmf",
+      "file": "Screenshot 2026-08-26 at 8.36.14 AM.png",
+      "title": "Audit report document beside chat",
+      "description": "Split view: activity log and file card on the left, formatted report with summary and findings on the right.",
+      "tags": [
+        "Article Detail",
+        "Chat Detail",
+        "Multi-Column Layout",
+        "Card",
+        "Toolbar",
+        "Thumbnail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "6e741120261bc6d1"
+    },
+    {
+      "id": "e6n23gna",
+      "file": "Screenshot 2026-08-26 at 8.36.44 AM.png",
+      "title": "Share report dialog over blurred document",
+      "description": "Modal with invite email field, public link toggle and copy, mail and download actions.",
+      "tags": [
+        "Share",
+        "Dialog",
+        "Text Field",
+        "Button",
+        "Switch",
+        "Link",
+        "Icon"
+      ],
+      "hash": "e9cd99f36959107d"
+    }
+  ]
+}

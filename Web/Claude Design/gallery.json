@@ -1,0 +1,672 @@
+{
+  "name": "Claude Design",
+  "category": "Design & Creative",
+  "styles": [],
+  "tags": [
+    "AI Assistant",
+    "Chat Interface",
+    "Creative Workspace",
+    "Productivity"
+  ],
+  "screenshots": [
+    {
+      "id": "5q40z3wg",
+      "file": "Screenshot 2026-04-20 at 9.32.56 AM.png",
+      "title": "Empty design project with context options",
+      "description": "Three-part workspace with a start-with-context button list and composer on the left and an empty canvas offering to start with a sketch.",
+      "tags": [
+        "Empty State",
+        "Multi-Column Layout",
+        "File Upload",
+        "Tab",
+        "Chip",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "e4734e668c5e8502"
+    },
+    {
+      "id": "39hnz5a9",
+      "file": "Screenshot 2026-04-20 at 9.33.00 AM.png",
+      "title": "Blank sketch canvas with drawing toolbar",
+      "description": "New sketch tab showing an empty dotted canvas with a floating toolbar of select, pen, text and shape tools beside the chat panel.",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Tab",
+        "Chip",
+        "File Upload",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "e4624ad08b236870"
+    },
+    {
+      "id": "1xacbtaa",
+      "file": "Screenshot 2026-04-20 at 9.34.13 AM.png",
+      "title": "Hand-drawn wireframe on sketch canvas",
+      "description": "Red freehand sketch of a phone screen with a question, input box and search button, select tool active and Save enabled.",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Tab",
+        "Chip",
+        "File Upload",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "38f2fd2734a0efc5"
+    },
+    {
+      "id": "npzd62qj",
+      "file": "Screenshot 2026-04-20 at 9.34.31 AM.png",
+      "title": "Project file browser with saved sketch",
+      "description": "Files tab listing a scraps folder and a sketch file, with a preview pane on the right and a drop-files strip below.",
+      "tags": [
+        "Browse & Discover",
+        "Multi-Column Layout",
+        "Tree",
+        "Thumbnail",
+        "Tab",
+        "File Upload",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "1d486d297e11f339"
+    },
+    {
+      "id": "3c4hsxaz",
+      "file": "Screenshot 2026-04-20 at 9.35.00 AM.png",
+      "title": "Prompting to turn a sketch into an app",
+      "description": "Sketch canvas with the hand-drawn screen and a typed request in the composer to design it as a native iOS app.",
+      "tags": [
+        "Canvas",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "3279996529fd12e3"
+    },
+    {
+      "id": "tm6hk88f",
+      "file": "Screenshot 2026-04-20 at 9.42.54 AM.png",
+      "title": "Generated iOS prototype with tweaks panel",
+      "description": "Chat with build to-dos beside a dark preview of a phone app home screen, a screen switcher and accent colour controls.",
+      "tags": [
+        "Canvas",
+        "Multi-Column Layout",
+        "Checkbox",
+        "Accordion",
+        "Card",
+        "Color Picker",
+        "Switch",
+        "Button"
+      ],
+      "hash": "deab4e29f93138de"
+    },
+    {
+      "id": "rb2f9vkn",
+      "file": "Screenshot 2026-07-29 at 6.44.11 AM.png",
+      "title": "Design system picker dropdown on home",
+      "description": "Creation home with a dropdown of preset design system swatch cards and a setup button, above a template carousel.",
+      "tags": [
+        "Action Option",
+        "Popover",
+        "Select",
+        "Grid List",
+        "Thumbnail",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "58d4d10049cc04c3"
+    },
+    {
+      "id": "s81axcmt",
+      "file": "Screenshot 2026-07-29 at 6.44.15 AM.png",
+      "title": "Template and skill picker grid",
+      "description": "Template dropdown open with a search field and three-column grid of project types such as slides, documents and diagrams.",
+      "tags": [
+        "Action Option",
+        "Popover",
+        "Search Bar",
+        "Grid List",
+        "Select",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b52103d3eedb4910"
+    },
+    {
+      "id": "63zyjvm8",
+      "file": "Screenshot 2026-07-29 at 6.44.20 AM.png",
+      "title": "Add design system choice modal",
+      "description": "Dimmed creation home with a dialog offering two routes: create in place or create from a coding tool, marked best fidelity.",
+      "tags": [
+        "Add & Create",
+        "Dialog",
+        "Button",
+        "Icon",
+        "Badge"
+      ],
+      "hash": "05357af01135dc34"
+    },
+    {
+      "id": "b8v4nb2d",
+      "file": "Screenshot 2026-07-29 at 6.44.26 AM.png",
+      "title": "Design system setup form with uploads",
+      "description": "Full-page form for a company blurb, repository link, folder upload, design file and brand assets, with a disabled continue button.",
+      "tags": [
+        "Add & Create",
+        "Text Field",
+        "File Upload",
+        "Button",
+        "Link",
+        "Top Navigation Bar"
+      ],
+      "hash": "d742c2fa074751e9"
+    },
+    {
+      "id": "7ryzeq74",
+      "file": "Screenshot 2026-07-29 at 6.44.35 AM.png",
+      "title": "Terminal instructions to sync components",
+      "description": "Modal explaining how to upload a design system from a command line tool, with a dark code block of three commands.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Button",
+        "Link",
+        "Icon"
+      ],
+      "hash": "bec10a56b426adc1"
+    },
+    {
+      "id": "sxqbzbr2",
+      "file": "Screenshot 2026-07-29 at 6.44.56 AM.png",
+      "title": "Codebase attachment dropdown menu",
+      "description": "Code button menu on the composer offering no codebase, attaching a local folder or connecting a repository host.",
+      "tags": [
+        "Action Option",
+        "Dropdown Menu",
+        "File Upload",
+        "Select",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "ff93a65864064384"
+    },
+    {
+      "id": "s0frrf3v",
+      "file": "Screenshot 2026-07-29 at 6.45.02 AM.png",
+      "title": "Model selector dropdown on creation home",
+      "description": "Composer model menu listing four models with one-line descriptions, a check on the current one, effort and more models.",
+      "tags": [
+        "Action Option",
+        "Dropdown Menu",
+        "Stacked List",
+        "Select",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "847b6e377e11c7d7"
+    },
+    {
+      "id": "bj8rz801",
+      "file": "Screenshot 2026-07-29 at 6.45.16 AM.png",
+      "title": "Onboarding role question with icon buttons",
+      "description": "Modal over the dimmed home asking what the user does, with two columns of role options, Skip and Continue.",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Tile",
+        "Button",
+        "Icon"
+      ],
+      "hash": "375c2b733caab6a9"
+    },
+    {
+      "id": "257ww0sv",
+      "file": "Screenshot 2026-07-29 at 6.45.22 AM.png",
+      "title": "Onboarding role question, Design selected",
+      "description": "Same role modal with one option highlighted in blue before continuing.",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Tile",
+        "Button",
+        "Icon"
+      ],
+      "hash": "907c3b4894980b79"
+    },
+    {
+      "id": "pbv089n5",
+      "file": "Screenshot 2026-07-29 at 6.45.26 AM.png",
+      "title": "Onboarding output types as pill chips",
+      "description": "Modal asking what the user will make, with rounded chips like mockups, prototypes and wireframes, Back and Continue.",
+      "tags": [
+        "Account Setup",
+        "Dialog",
+        "Chip",
+        "Button",
+        "Icon"
+      ],
+      "hash": "7ed7f47fa4250bed"
+    },
+    {
+      "id": "yhxa56k9",
+      "file": "Screenshot 2026-07-29 at 6.45.36 AM.png",
+      "title": "Onboarding completion with tips to start",
+      "description": "Small confirmation modal saying setup is done and six quick tips are ready, with Back and Start buttons.",
+      "tags": [
+        "Acknowledgement & Success",
+        "Dialog",
+        "Button",
+        "Icon"
+      ],
+      "hash": "6a9d1e2b17afac8a"
+    },
+    {
+      "id": "zsvvjqxg",
+      "file": "Screenshot 2026-07-29 at 6.45.43 AM.png",
+      "title": "Story-style tip card on slide decks",
+      "description": "Tall coral tip card with progress segments, an icon and text about starting with slides, over the dimmed home.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "5d06e3359c30ba94"
+    },
+    {
+      "id": "wzvh35ge",
+      "file": "Screenshot 2026-07-29 at 6.45.46 AM.png",
+      "title": "Story-style tip card on adding context",
+      "description": "Blue tip card explaining pasting screenshots and mounting folders, second segment of the progress bar filled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "2670ce5acced8f16"
+    },
+    {
+      "id": "075wg4aa",
+      "file": "Screenshot 2026-07-29 at 6.45.49 AM.png",
+      "title": "Story-style tip card on commenting",
+      "description": "Green tip card with speech bubble icon describing annotating elements and batching comments.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "0f5ea1cce06d574a"
+    },
+    {
+      "id": "s8y5mdtk",
+      "file": "Screenshot 2026-07-29 at 6.45.52 AM.png",
+      "title": "Story-style tip card on live tweaking",
+      "description": "Pink tip card with gear icons about dragging style values directly in the preview.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "c65586daa7ec9a88"
+    },
+    {
+      "id": "qt51cex2",
+      "file": "Screenshot 2026-07-29 at 6.45.54 AM.png",
+      "title": "Story-style tip card on export options",
+      "description": "Rust tip card with an upload arrow listing export formats and sharing links.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "87cd9addb3acd346"
+    },
+    {
+      "id": "zmrb55b3",
+      "file": "Screenshot 2026-07-29 at 6.45.59 AM.png",
+      "title": "Story-style tip card on wireframing",
+      "description": "Final blue tip card about exploring wireframes before high fidelity, all progress segments filled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Dialog",
+        "Progress Indicator",
+        "Illustration",
+        "Icon",
+        "Button"
+      ],
+      "hash": "f73bb0477dfdaa57"
+    },
+    {
+      "id": "p7ff6ekf",
+      "file": "Screenshot 2026-07-29 at 6.46.07 AM.png",
+      "title": "What's new changelog dropdown",
+      "description": "Popover from the header listing weekly release notes with bolded feature names over the creation home.",
+      "tags": [
+        "Feature Info",
+        "Popover",
+        "Stacked List",
+        "Button",
+        "Top Navigation Bar"
+      ],
+      "hash": "d65a4a358363800d"
+    },
+    {
+      "id": "pfcg4hvt",
+      "file": "Screenshot 2026-07-29 at 6.46.28 AM.png",
+      "title": "Creation home with dismissable promo badge",
+      "description": "Prompt box, template carousel and project tabs, with a starburst design system sticker showing a close icon on hover.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Select",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Illustration"
+      ],
+      "hash": "a7182ab32a0cb28c"
+    },
+    {
+      "id": "ntwn45sv",
+      "file": "Screenshot 2026-07-29 at 6.46.36 AM.png",
+      "title": "Design systems gallery of preset styles",
+      "description": "Design systems tab with a setup banner and a grid of six preview cards showing type, colour swatches and sample components.",
+      "tags": [
+        "Browse & Discover",
+        "Grid List",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Button",
+        "Thumbnail"
+      ],
+      "hash": "189bd68c2779ac26"
+    },
+    {
+      "id": "4bswc113",
+      "file": "Screenshot 2026-07-29 at 6.46.44 AM.png",
+      "title": "Templates tab empty state",
+      "description": "Creation home scrolled to the Templates tab, with a short message explaining that no templates exist yet and how to make one.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Select",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "69117b42ec664fe1"
+    },
+    {
+      "id": "3sjnmpcw",
+      "file": "Screenshot 2026-07-29 at 6.46.48 AM.png",
+      "title": "Mobile app template selected in composer",
+      "description": "Home with the mobile app card highlighted in the carousel and mirrored as a chip in the prompt box.",
+      "tags": [
+        "Home",
+        "Text Field",
+        "Select",
+        "Card",
+        "Tab",
+        "Search Bar",
+        "Button"
+      ],
+      "hash": "9002d72269596f70"
+    },
+    {
+      "id": "z78ehgx9",
+      "file": "Screenshot 2026-07-29 at 9.04.56 AM.png",
+      "title": "Clarifying questions form for a pitch deck",
+      "description": "Chat request at left and a form with option pills for audience and goal, a slide count slider and tone choices.",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Chip",
+        "Slider",
+        "Text Field",
+        "Checkbox",
+        "Button",
+        "Top Navigation Bar"
+      ],
+      "hash": "6d6e82ef6b85091d"
+    },
+    {
+      "id": "ek8443mw",
+      "file": "Screenshot 2026-07-29 at 9.05.03 AM.png",
+      "title": "Deck questionnaire on evidence and format",
+      "description": "Scrolled question form with multi-select evidence chips, alternative choices, usage options and a free-text answer box.",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Chip",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Top Navigation Bar"
+      ],
+      "hash": "2a3ce6a881cc46be"
+    },
+    {
+      "id": "663hc331",
+      "file": "Screenshot 2026-07-29 at 9.05.07 AM.png",
+      "title": "Design system selection within questionnaire",
+      "description": "End of the question form with a text area and a grid of preset design system cards above the Continue button.",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Text Field",
+        "Grid List",
+        "Card",
+        "Thumbnail",
+        "Button",
+        "Chip"
+      ],
+      "hash": "17b1172d0623367c"
+    },
+    {
+      "id": "24bgkd58",
+      "file": "Screenshot 2026-07-29 at 9.07.44 AM.png",
+      "title": "Visual style follow-up question",
+      "description": "Answers summary in the chat and a second form listing aesthetic direction pills, none selected.",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Chip",
+        "Text Field",
+        "Button",
+        "Card",
+        "Top Navigation Bar"
+      ],
+      "hash": "5a252b4a56b3f648"
+    },
+    {
+      "id": "j8fm6qh1",
+      "file": "Screenshot 2026-07-29 at 9.07.53 AM.png",
+      "title": "Visual style option chosen before continuing",
+      "description": "Same aesthetic question with the Swiss minimal pill highlighted in blue.",
+      "tags": [
+        "Add & Create",
+        "Multi-Column Layout",
+        "Chip",
+        "Text Field",
+        "Button",
+        "Card",
+        "Top Navigation Bar"
+      ],
+      "hash": "3263f85f8df13ff1"
+    },
+    {
+      "id": "pe9fnme6",
+      "file": "Screenshot 2026-07-29 at 9.15.05 AM.png",
+      "title": "Generated slide deck with speaker notes",
+      "description": "Deck viewer with numbered thumbnails, a large title slide, speaker notes below and a chat summary of what was built.",
+      "tags": [
+        "Canvas",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Thumbnail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Chip"
+      ],
+      "hash": "15e65dccfdbc6b73"
+    },
+    {
+      "id": "jw105t8t",
+      "file": "Screenshot 2026-07-29 at 9.15.36 AM.png",
+      "title": "Deck edit mode before selecting an element",
+      "description": "Edit panel with Simple, Pro, Code and Tweaks tabs and a hint to click an element, beside the slide preview.",
+      "tags": [
+        "Edit",
+        "Multi-Column Layout",
+        "Tree",
+        "Tab",
+        "Toolbar",
+        "Button",
+        "Thumbnail"
+      ],
+      "hash": "4f9fab4eb7be72d3"
+    },
+    {
+      "id": "gfpx9kyf",
+      "file": "Screenshot 2026-07-29 at 9.15.38 AM.png",
+      "title": "Editing slide headline with property inspector",
+      "description": "Headline selected on the slide while the left panel shows a layer tree and font, size, alignment and sizing controls.",
+      "tags": [
+        "Edit",
+        "Multi-Column Layout",
+        "Tree",
+        "Tab",
+        "Text Field",
+        "Toolbar",
+        "Color Picker",
+        "Thumbnail"
+      ],
+      "hash": "14c6e89baf436776"
+    },
+    {
+      "id": "yefc3xka",
+      "file": "Screenshot 2026-07-29 at 9.15.47 AM.png",
+      "title": "Comment mode hovering over slide text",
+      "description": "Deck in comment mode with a click-to-comment hint, text block outlined and an empty comments sidebar.",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Thumbnail",
+        "Text Field",
+        "Button",
+        "Tooltip"
+      ],
+      "hash": "42a0fa24b35f0e4e"
+    },
+    {
+      "id": "nkjy77an",
+      "file": "Screenshot 2026-07-29 at 9.15.49 AM.png",
+      "title": "Empty comment popover on slide headline",
+      "description": "Comment box anchored to the selected headline with an empty field, Add comment and a disabled send to assistant button.",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Popover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Toolbar",
+        "Thumbnail"
+      ],
+      "hash": "1ae0f3e0fa6e208b"
+    },
+    {
+      "id": "m37hgeye",
+      "file": "Screenshot 2026-07-29 at 9.16.23 AM.png",
+      "title": "Typed revision comment on headline",
+      "description": "Comment popover filled with a requested wording change and the send to assistant button now enabled.",
+      "tags": [
+        "Draw & Annotate",
+        "Multi-Column Layout",
+        "Popover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Toolbar",
+        "Thumbnail"
+      ],
+      "hash": "36262d370b62818d"
+    },
+    {
+      "id": "3nnze3rb",
+      "file": "Screenshot 2026-07-29 at 9.16.37 AM.png",
+      "title": "Slide headline revised from a comment",
+      "description": "Updated longer headline on the title slide, with the chat showing the comment, the change made and an Undo link.",
+      "tags": [
+        "Canvas",
+        "Multi-Column Layout",
+        "Toolbar",
+        "Thumbnail",
+        "Text Field",
+        "Button",
+        "Card",
+        "Chip"
+      ],
+      "hash": "d9afad46dfcf19ee"
+    },
+    {
+      "id": "gvqv5c8c",
+      "file": "Screenshot 2026-07-29 at 9.16.55 AM.png",
+      "title": "Pages dropdown in the deck header",
+      "description": "File name menu open with new blank page, the current deck marked edited and a link to all project files.",
+      "tags": [
+        "Action Option",
+        "Multi-Column Layout",
+        "Dropdown Menu",
+        "Stacked List",
+        "Thumbnail",
+        "Toolbar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "040509c0bb3ba9db"
+    },
+    {
+      "id": "nk32db0h",
+      "file": "Screenshot 2026-07-29 at 9.17.05 AM.png",
+      "title": "Empty canvas view with page count",
+      "description": "Canvas tab showing a blank white work area with comment, tweaks, present and edit controls beside the chat history.",
+      "tags": [
+        "Canvas",
+        "Multi-Column Layout",
+        "Text Field",
+        "Toolbar",
+        "Button",
+        "Card",
+        "Stacked List"
+      ],
+      "hash": "8aeddbc5cf6903a8"
+    }
+  ]
+}

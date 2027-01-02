@@ -1,0 +1,102 @@
+{
+  "name": "Apple News",
+  "category": "News & Reading",
+  "styles": [
+    "Editorial",
+    "Text-led"
+  ],
+  "tags": [
+    "Grid Layout",
+    "Minimalist Navigation",
+    "Content-heavy"
+  ],
+  "screenshots": [
+    {
+      "id": "5bf3ttvy",
+      "file": "Screen Shot 2021-04-28 at 3.42.24 PM.png",
+      "title": "News app welcome screen in dark mode",
+      "description": "Onboarding screen with app icon, large welcome headline, a short pitch, privacy notes about personalisation and a Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Logo",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "7ab57324f9d4d01b"
+    },
+    {
+      "id": "nyvjfatd",
+      "file": "Screen Shot 2021-04-28 at 3.42.47 PM.png",
+      "title": "Location permission prompt over subscription offer",
+      "description": "Dark news feed with a system dialog asking to use current location, stacked on top of a subscription trial modal.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "2f4d11df6a5f53ac"
+    },
+    {
+      "id": "ehp7apgc",
+      "file": "Screen Shot 2021-04-28 at 3.42.51 PM.png",
+      "title": "News subscription trial modal with magazine logos",
+      "description": "Dimmed dark feed behind a white modal offering a one-month free trial, plan price, a red button and a row of publication logos.",
+      "tags": [
+        "News Feed",
+        "Banner",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "f8a008ae981830d0"
+    },
+    {
+      "id": "917a21qp",
+      "file": "Screen Shot 2021-04-28 at 3.43.11 PM.png",
+      "title": "Today feed with top stories in dark mode",
+      "description": "Desktop news app with a sidebar of channels, two large story cards, a grid of smaller headlines and topic banners below.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Hero Image"
+      ],
+      "hash": "0fb099234b758783"
+    },
+    {
+      "id": "eqx1psgc",
+      "file": "Screen Shot 2021-04-28 at 3.43.20 PM.png",
+      "title": "Paywalled article in dark mode",
+      "description": "Magazine article with headline, byline and illustration, cut off by a bottom panel requiring a subscription with a free trial button.",
+      "tags": [
+        "News Feed",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Hero Image",
+        "Icon"
+      ],
+      "hash": "821911d7e845eba9"
+    },
+    {
+      "id": "2hr00039",
+      "file": "Screen Shot 2021-04-28 at 3.44.15 PM.png",
+      "title": "Paywalled article in light mode, image not loaded",
+      "description": "Same magazine article layout on a light theme with an empty gradient where the illustration belongs and a subscription paywall panel below.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Icon",
+        "Avatar",
+        "Hero Image",
+        "Search Bar"
+      ],
+      "hash": "5d275f64073edc7f"
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "name": "JSTOR",
+  "category": "Research & Search",
+  "styles": [
+    "Text-led",
+    "Information-dense",
+    "Minimalist"
+  ],
+  "tags": [
+    "Academic",
+    "Search"
+  ],
+  "screenshots": [
+    {
+      "id": "k44vz3p1",
+      "file": "Screen Shot 2019-11-03 at 6.02.02 PM.png",
+      "title": "Academic search results with facet sidebar",
+      "description": "Search header, refine panel with content type, date and subject filters, and article results with topics, Save and Cite buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Table",
+        "Link"
+      ],
+      "hash": "3957665e65efed8d"
+    },
+    {
+      "id": "n9at7p9k",
+      "file": "Screen Shot 2019-11-03 at 6.02.39 PM.png",
+      "title": "Search results scrolled through journal articles",
+      "description": "Three article entries with authors, journal details and topic links, each with greyed Download PDF beside Save and Cite.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Checkbox",
+        "Text Field",
+        "Button",
+        "Link",
+        "Table"
+      ],
+      "hash": "7c6547178e9c392d"
+    },
+    {
+      "id": "nraddncw",
+      "file": "Screen Shot 2019-11-03 at 6.02.59 PM.png",
+      "title": "Search results with highlighted text snippets",
+      "description": "Show snippets is checked, adding excerpts with the query highlighted in yellow under each result; nothing is selected.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Button",
+        "Checkbox",
+        "Link",
+        "Page Control",
+        "Search Bar"
+      ],
+      "hash": "ab5d63867a8b13cd"
+    },
+    {
+      "id": "0jv11h34",
+      "file": "Screen Shot 2019-11-03 at 6.03.34 PM.png",
+      "title": "Two results selected for citation export",
+      "description": "Snippet results with two checkboxes ticked, which turns the Export Selected Citations control dark and active.",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Divider"
+      ],
+      "hash": "b8021aaaba2f5271"
+    },
+    {
+      "id": "sfch2xqw",
+      "file": "Screen Shot 2019-11-03 at 6.03.44 PM.png",
+      "title": "Citation export menu with format options",
+      "description": "Export dropdown open over selected results, listing reference managers, RIS and text file formats.",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Table"
+      ],
+      "hash": "4d455f31a50d9f02"
+    },
+    {
+      "id": "grt16h3m",
+      "file": "Screen Shot 2019-11-03 at 6.04.04 PM.png",
+      "title": "Result saved state in search list",
+      "description": "The first selected result's Save button now reads Saved with a checkmark and arrow, among highlighted snippets.",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Divider"
+      ],
+      "hash": "3c930181b4deaea8"
+    },
+    {
+      "id": "1jh0sfh8",
+      "file": "Screen Shot 2019-11-03 at 6.04.10 PM.png",
+      "title": "View workspace button after saving",
+      "description": "The saved result shows a filled View Workspace button on hover, with the link address visible at the bottom corner.",
+      "tags": [
+        "Browse & Discover",
+        "Checkbox",
+        "Button",
+        "Text Field",
+        "Link",
+        "Card",
+        "Divider"
+      ],
+      "hash": "fed3bb186db96922"
+    },
+    {
+      "id": "3527gx5y",
+      "file": "Screen Shot 2019-11-03 at 6.05.12 PM.png",
+      "title": "Topic page with definition and results",
+      "description": "Topic description with source and feedback thumbs, a grey search-within band and filtered article results below.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dropdown Menu",
+        "Table"
+      ],
+      "hash": "6aad4021beaba7c7"
+    },
+    {
+      "id": "rj7y51t1",
+      "file": "Screen Shot 2019-11-03 at 6.05.13 PM.png",
+      "title": "Topic search narrowed to one result",
+      "description": "Full-page view of a topic with an author query, a single matching article, facet filters and the large site footer.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Link",
+        "Badge",
+        "Card"
+      ],
+      "hash": "082d2d273cffe6cf"
+    },
+    {
+      "id": "s18yvheg",
+      "file": "Screen Shot 2019-11-03 at 6.07.22 PM.png",
+      "title": "Advanced search field dropdown open",
+      "description": "Advanced search form with the field selector listing all fields, author, item title, abstract and caption, above narrow-by checkboxes.",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Checkbox"
+      ],
+      "hash": "29559a57b344912b"
+    },
+    {
+      "id": "xyd8ccff",
+      "file": "Screen Shot 2019-11-03 at 6.07.39 PM.png",
+      "title": "Advanced search boolean operator menu",
+      "description": "Operator dropdown open between search rows with AND, OR, NOT and proximity options, above access type and item filters.",
+      "tags": [
+        "Browse & Discover",
+        "Dropdown Menu",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "86bc3045a04bed0f"
+    },
+    {
+      "id": "0y8dqgqv",
+      "file": "Screen Shot 2019-11-03 at 6.09.18 PM.png",
+      "title": "Journal info popover over issue list",
+      "description": "Journal page with cover and issues by year, with an info panel open giving description, coverage, identifiers and collections.",
+      "tags": [
+        "Article Detail",
+        "Card",
+        "Text Field",
+        "Button",
+        "Link",
+        "Accordion",
+        "Badge"
+      ],
+      "hash": "bc93b3efbd81000d"
+    },
+    {
+      "id": "kv013xej",
+      "file": "Screen Shot 2019-11-03 at 6.09.20 PM.png",
+      "title": "Journal table of contents alert signup",
+      "description": "Simple form with required first and last name, email and country fields, a Submit button and a large link footer.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Dropdown Menu",
+        "Banner"
+      ],
+      "hash": "4c7085358d6e2af5"
+    },
+    {
+      "id": "5xe4456f",
+      "file": "Screen Shot 2019-11-03 at 6.15.56 PM.png",
+      "title": "Play text reader with citation counts",
+      "description": "Annotated literary text with a sticky title and author portrait header, and margin numbers showing how often passages are quoted.",
+      "tags": [
+        "Article Detail",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "60ba495fae7ead6a"
+    },
+    {
+      "id": "z79f46ma",
+      "file": "Screen Shot 2019-11-03 at 6.16.22 PM.png",
+      "title": "Popover of articles quoting a passage",
+      "description": "Floating panel over the reader listing quoting articles with Download PDF, Save, matched excerpts, shareable link and pagination.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "feb307cd2f092a4e"
+    },
+    {
+      "id": "8h2wy5px",
+      "file": "Screen Shot 2019-11-03 at 6.16.31 PM.png",
+      "title": "Quoting articles popover with filters expanded",
+      "description": "The passage panel with search filters open: publication year range, access level radios and content type checkboxes.",
+      "tags": [
+        "Article Detail",
+        "Accordion",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Page Control",
+        "Search Bar"
+      ],
+      "hash": "6c86802e63c3a2b3"
+    },
+    {
+      "id": "zaapfxam",
+      "file": "Screen Shot 2019-11-03 at 6.16.59 PM.png",
+      "title": "Quoting articles popover after copy and save",
+      "description": "Passage panel where the share link now reads Copied and the first article's button shows Saved.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Accordion",
+        "Card",
+        "Search Bar",
+        "Link"
+      ],
+      "hash": "6866df9fca7dce73"
+    },
+    {
+      "id": "hqj1ybfv",
+      "file": "Screen Shot 2019-11-04 at 1.50.44 PM.png",
+      "title": "Cite this item modal with formats",
+      "description": "Dialog over dimmed results with MLA, APA and Chicago citations each with a Copy button, export links and an accuracy note.",
+      "tags": [
+        "Article Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Accordion",
+        "Tab"
+      ],
+      "hash": "3007fc7499b6f32a"
+    },
+    {
+      "id": "v1jhts1x",
+      "file": "Screen Shot 2020-05-27 at 7.56.30 AM.png",
+      "title": "Library homepage with hero search box",
+      "description": "Cookie notice, header and a search card over a photo hero, with three promo tiles for remote access, open access and pandemic help.",
+      "tags": [
+        "Home",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "d781dd5dc8419350"
+    },
+    {
+      "id": "tsh6mnka",
+      "file": "Screen Shot 2020-05-27 at 7.56.37 AM.png",
+      "title": "Search autocomplete with field suggestions",
+      "description": "Homepage search with a typed query, result count and dropdown offering plain, author, title or publication name search.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "bd5fc0326d8722b5"
+    },
+    {
+      "id": "1jr3rqgj",
+      "file": "Screen Shot 2020-05-27 at 7.56.44 AM.png",
+      "title": "Autocomplete with author search highlighted",
+      "description": "The suggestion dropdown with the author row selected, the box rewritten to author syntax and a much smaller result count.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Card",
+        "Banner"
+      ],
+      "hash": "c713e6bbcfe9586a"
+    },
+    {
+      "id": "drx7mkz5",
+      "file": "Screen Shot 2020-05-27 at 7.56.56 AM.png",
+      "title": "Autocomplete with title search highlighted",
+      "description": "The title row is selected in the dropdown and the query shows title syntax with an updated result count.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Text Field",
+        "Button",
+        "Banner"
+      ],
+      "hash": "b094a3211301c262"
+    },
+    {
+      "id": "zfev2b71",
+      "file": "Screen Shot 2020-05-27 at 7.56.59 AM.png",
+      "title": "Autocomplete with publication name highlighted",
+      "description": "The publication name row is selected, the query uses publication syntax and the count updates accordingly.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Dropdown Menu",
+        "Button",
+        "Banner"
+      ],
+      "hash": "430039004d03336d"
+    },
+    {
+      "id": "49edbsw3",
+      "file": "screencapture-jstor-org-2019-11-03-18_01_04.png",
+      "title": "Full homepage with promo tiles and footer",
+      "description": "Full-page view of the idle search hero, tiles for access plans, open access and research data, and a multi-column footer.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Card",
+        "Icon"
+      ],
+      "hash": "b8d29f9aeccab9ea"
+    },
+    {
+      "id": "3ww16v70",
+      "file": "screencapture-jstor-org-2019-11-03-18_01_34.png",
+      "title": "Homepage autocomplete above access tiles",
+      "description": "Search dropdown with a usability query and its result count, overlapping the promo tiles, with the footer below.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Dropdown Menu",
+        "Hero Image",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "e02d8c4649909d4b"
+    },
+    {
+      "id": "1se9jm94",
+      "file": "screencapture-jstor-org-action-showAdvancedSearch-2019-11-03-18_07_02.png",
+      "title": "Full advanced search with subject checklist",
+      "description": "Very tall page zoomed out: query rows and filters at top followed by a long single column of discipline checkboxes.",
+      "tags": [
+        "Browse & Discover",
+        "Accordion",
+        "Dropdown Menu",
+        "Text Field",
+        "Table",
+        "Button"
+      ],
+      "hash": "3d63922ee5c0b5dd"
+    },
+    {
+      "id": "6y4zp8qp",
+      "file": "screencapture-jstor-org-analyze-2019-11-03-18_11_33.png",
+      "title": "Text analyzer document upload dropzone",
+      "description": "Tool page with a drag and drop box for a document or image, a sample item to drag in and a privacy note.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Banner",
+        "Card",
+        "Icon"
+      ],
+      "hash": "385e420755116c5e"
+    },
+    {
+      "id": "3bhfm68s",
+      "file": "screencapture-jstor-org-journal-amerjpsyc-2019-11-03-18_09_02.png",
+      "title": "Journal all issues listed by decade",
+      "description": "Full journal page with cover and publisher logo, one expanded decade of volume and issue links and collapsed earlier decades.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Dropdown Menu",
+        "Link",
+        "Table",
+        "Icon"
+      ],
+      "hash": "23e0de1e79eccbec"
+    },
+    {
+      "id": "39ed3fhe",
+      "file": "screencapture-jstor-org-subject-psychology-2019-11-03-18_08_45.png",
+      "title": "Subject page listing journals and date ranges",
+      "description": "Discipline page with a search field, tabs for journals, books and reports, and a long table of titles with year spans.",
+      "tags": [
+        "Browse & Discover",
+        "Table",
+        "Text Field",
+        "Button",
+        "Link",
+        "Search Bar",
+        "Avatar"
+      ],
+      "hash": "d9703df507764850"
+    },
+    {
+      "id": "gcpqcxk9",
+      "file": "screencapture-jstor-org-subjects-2019-11-03-18_07_56.png",
+      "title": "Browse by subject link directory",
+      "description": "Two featured subjects with icons above discipline groups laid out as multi-column text links.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Link",
+        "Accordion",
+        "Table"
+      ],
+      "hash": "0f406de40f5f2160"
+    },
+    {
+      "id": "tqabq6rr",
+      "file": "screencapture-jstor-org-understand-2019-11-03-18_14_56.png",
+      "title": "Annotated classics series landing page",
+      "description": "Search banner, featured work thumbnails, collection cards, a suggestion box and a sortable table of titles by quote count.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Table",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Avatar"
+      ],
+      "hash": "e62dbf9fbf1fe1bd"
+    }
+  ]
+}

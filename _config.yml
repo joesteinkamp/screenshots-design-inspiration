@@ -65,8 +65,27 @@ tag_page: '/tags/'
 
 exclude:
   - "*/tags.json"
+  # Records and their vocabulary are build inputs; the plugins read them from
+  # disk and publish api/library.json instead.
+  - "*/gallery.json"
+  - "product_*.json"
+  - "product_*.csv"
+  - test/
+  - tests/
+  - mcp-server/test/
   - scripts/
   - node_modules/
   - _build_warnings.json
   - package.json
   - package-lock.json
+
+# Jekyll skips names that start with "_", which silently 404s a screenshot that
+# the gallery and API list. Publish them.
+include:
+  - "_*.png"
+  - "_*.PNG"
+  - "_*.jpg"
+  - "_*.jpeg"
+  - "_*.gif"
+  - "_*.webp"
+  - "_*.mp4"

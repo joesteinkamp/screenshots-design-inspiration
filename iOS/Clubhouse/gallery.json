@@ -1,0 +1,468 @@
+{
+  "name": "Clubhouse",
+  "category": "Social & Community",
+  "styles": [
+    "Minimalist",
+    "Clean Typography"
+  ],
+  "tags": [
+    "Onboarding",
+    "Phone Authentication",
+    "Twitter Integration",
+    "Profile Setup",
+    "Invite-only"
+  ],
+  "screenshots": [
+    {
+      "id": "2e9p267e",
+      "file": "2021-03-10_13-00-51_000.png",
+      "title": "Invite-only welcome letter screen",
+      "description": "Cream screen with a long welcome note explaining invites, a Get your username button and sign in link.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Icon"
+      ],
+      "hash": "a3c5fd39fc42c58d"
+    },
+    {
+      "id": "wkwdcx4t",
+      "file": "2021-03-10_13-00-54_000.png",
+      "title": "Phone number entry with number pad",
+      "description": "Signup step with country code and phone field, terms agreement, disabled Next and numeric keypad.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field",
+        "Keyboard Key",
+        "Page Control"
+      ],
+      "hash": "ad6b693daa71930e"
+    },
+    {
+      "id": "5cdrvbje",
+      "file": "2021-03-10_13-01-01_000.png",
+      "title": "SMS verification code entry",
+      "description": "Code entry step with four dot placeholders, resend link, disabled Next and keypad with autofill suggestion.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "7f345148c2842ba3"
+    },
+    {
+      "id": "xmbpk2fv",
+      "file": "2021-03-10_13-01-08_000.png",
+      "title": "Invited by a friend welcome",
+      "description": "Welcome screen naming the inviting friend with an initials avatar, Import from Twitter button and manual entry link.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "65d8828925cdc99d"
+    },
+    {
+      "id": "4gqa8wfa",
+      "file": "2021-03-10_13-01-13_000.png",
+      "title": "Full name entry with keyboard",
+      "description": "Signup step with first and last name fields, a note about real names, disabled Next and keyboard.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "e335a7fda5cdee81"
+    },
+    {
+      "id": "zfhqkf3q",
+      "file": "2021-03-10_13-01-22_000.png",
+      "title": "Pick a username step",
+      "description": "Single centred username field with an at sign, disabled Next and keyboard with password suggestion.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "d41308cc71607480"
+    },
+    {
+      "id": "2e961tes",
+      "file": "2021-03-10_13-01-29_000.png",
+      "title": "Add profile photo step",
+      "description": "Large rounded placeholder with add image icon, Skip link and disabled Next button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "4e5bdd88c6785bb2"
+    },
+    {
+      "id": "8g341v5t",
+      "file": "2021-03-10_13-01-35_000.png",
+      "title": "Contacts access priming alert",
+      "description": "Custom alert about finding friends with Don't Allow and a circled OK button on a blank cream screen.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b708af177a75f66d"
+    },
+    {
+      "id": "06kh5k6r",
+      "file": "2021-03-10_13-01-47_000.png",
+      "title": "Suggested follow from people you know",
+      "description": "Onboarding step with one suggested contact avatar ticked and a Looks good button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "0437a8bd4c484367"
+    },
+    {
+      "id": "y6cc4yqr",
+      "file": "2021-03-10_13-01-53_000.png",
+      "title": "Interest picker with emoji chips",
+      "description": "Grouped interest chips under tech, languages and wellness headings with a Skip button and note about editing later.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Accordion"
+      ],
+      "hash": "6b74a272dc0562e8"
+    },
+    {
+      "id": "wk5kwg1n",
+      "file": "2021-03-10_13-03-36_000.png",
+      "title": "Interest picker with chips selected",
+      "description": "Same interest chips with several tech topics highlighted blue and the bottom button changed to Find People.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Tile",
+        "Segmented Control"
+      ],
+      "hash": "b1f664775ef4675e"
+    },
+    {
+      "id": "4cp29gdx",
+      "file": "2021-03-10_13-03-52_000.png",
+      "title": "Suggested accounts list, all preselected",
+      "description": "List of suggested people with avatars, short bios and blue checks, above a Follow button and select individually link.",
+      "tags": [
+        "Browse & Discover",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider",
+        "Icon"
+      ],
+      "hash": "d3d9bc44aa4c9402"
+    },
+    {
+      "id": "t0gzgcz9",
+      "file": "2021-03-10_13-04-08_000.png",
+      "title": "Notification permission with pointing hand, light",
+      "description": "Last onboarding step asking to enable alerts, with the native dialog and a hand emoji pointing to Allow.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "368ecdc1712567e8"
+    },
+    {
+      "id": "91khw9w7",
+      "file": "2021-03-10_13-04-11_000.png",
+      "title": "Notification permission with pointing hand, dark",
+      "description": "Dimmed variant of the notification step with a dark style system dialog and hand emoji below Allow.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "98d9b40fee8a55a4"
+    },
+    {
+      "id": "vv05dq13",
+      "file": "2021-03-10_13-04-14_000.png",
+      "title": "Audio room hallway with invite tooltip",
+      "description": "Home feed with upcoming events card, live room cards with speakers, a popover about two invites and Start a room button.",
+      "tags": [
+        "Home",
+        "Card",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "a3aff8472cf91250"
+    },
+    {
+      "id": "981dvzjc",
+      "file": "2021-03-10_13-04-38_000.png",
+      "title": "Swiped panel with no friends online",
+      "description": "Home pushed aside to reveal a panel saying no one followed is online, with a Find people to follow button.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Search Bar",
+        "Avatar",
+        "Badge"
+      ],
+      "hash": "928f3109da932575"
+    },
+    {
+      "id": "n2p7y0m6",
+      "file": "2021-03-10_13-04-48_000.png",
+      "title": "Upcoming events list with speaker avatars",
+      "description": "Upcoming For You schedule grouped under Today with times, titles, host clubs, avatar rows and speaker names.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Icon",
+        "Badge",
+        "Divider"
+      ],
+      "hash": "ffe3098cf3f9ca72"
+    },
+    {
+      "id": "tekp8e8m",
+      "file": "2021-03-10_13-04-56_000.png",
+      "title": "Activity notifications from the app",
+      "description": "Activity list with three welcome messages, each with an icon and relative time, and much blank space.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "a63695730132d3b7"
+    },
+    {
+      "id": "g90zdy00",
+      "file": "2021-03-10_13-05-07_000.png",
+      "title": "New user profile with zero followers",
+      "description": "Own profile with initials avatar, follower counts, add bio and social links, join date, inviter and member of add button.",
+      "tags": [
+        "User / Group Profile",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Divider"
+      ],
+      "hash": "bd4ae87cc3cdf42f"
+    },
+    {
+      "id": "qz1cgrns",
+      "file": "2021-03-10_13-05-31_000.png",
+      "title": "Verify email dialog over profile",
+      "description": "Alert with a text field, Cancel and Verify to secure the account, over the dimmed profile with keyboard.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Toast"
+      ],
+      "hash": "591bccd9fc694790"
+    },
+    {
+      "id": "7expgm0z",
+      "file": "2021-03-10_13-06-37_000.png",
+      "title": "Authorize contacts alert on invites",
+      "description": "Alert offering Not now or Go to settings over the dimmed invites screen.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "8c268ad4afadcb9b"
+    },
+    {
+      "id": "gpcy6c0p",
+      "file": "2021-03-10_13-06-40_000.png",
+      "title": "Invites screen blocked without contacts access",
+      "description": "Nearly empty invites page explaining contacts access is needed, with a small Allow pill button.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b5d822a87447bd60"
+    },
+    {
+      "id": "rcwfhtq7",
+      "file": "2021-03-10_13-06-45_000.png",
+      "title": "Hallway feed of live rooms",
+      "description": "Home with header icons, an upcoming schedule card, live room cards with listener counts and a floating Start a room button.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "24466b7c47546247"
+    },
+    {
+      "id": "vmtzka4c",
+      "file": "2021-03-10_13-06-48_000.png",
+      "title": "Explore people and conversation topics",
+      "description": "Explore page with search, suggested people with Follow buttons, Show more and a two-column grid of topic cards.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card",
+        "Divider"
+      ],
+      "hash": "e89135ca99230bba"
+    },
+    {
+      "id": "4jdctq1h",
+      "file": "2021-03-10_13-42-47_000.png",
+      "title": "Lock screen alert about live room",
+      "description": "Phone lock screen with one Clubhouse notification listing people talking in a room and inviting to listen in.",
+      "tags": [
+        "Home",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "58efb14892f8addd"
+    },
+    {
+      "id": "2zga1yxt",
+      "file": "2021-03-10_13-42-57_000.png",
+      "title": "Inside an audio room as listener",
+      "description": "Room view with a grid of speaker avatars, mute badges, audience notice, Leave quietly, add and raise hand buttons.",
+      "tags": [
+        "Social Feed",
+        "Avatar",
+        "Text Field",
+        "Button",
+        "Badge",
+        "Toast"
+      ],
+      "hash": "805b6eaca692038f"
+    },
+    {
+      "id": "3jm6xb4g",
+      "file": "2021-03-10_13-43-13_000.png",
+      "title": "Hallway with minimized active room bar",
+      "description": "Home feed while in a room, with a bottom mini bar showing avatars, leave, add and raise hand controls.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Text Field",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Divider"
+      ],
+      "hash": "87da5fd191681f3f"
+    },
+    {
+      "id": "v9a435jt",
+      "file": "2021-03-10_14-03-33_000.png",
+      "title": "Settings with notifications disabled notice",
+      "description": "Settings sheet with a card saying notifications are off and Open app settings, above interests and legal links.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "7a29fdb4d0cc65e8"
+    },
+    {
+      "id": "esww9wsn",
+      "file": "2021-03-10_14-03-40_000.png",
+      "title": "Notification settings with pause off",
+      "description": "Settings sheet with frequency row, trending rooms switch on, pause switch off, interests, help links and social connect.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "ed0ad11765697349"
+    },
+    {
+      "id": "9fwp1p9d",
+      "file": "2021-03-10_14-03-42_000.png",
+      "title": "Pause notifications duration action sheet",
+      "description": "Action sheet offering an hour, this evening, morning or a week, plus Cancel, over dimmed settings.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Slider",
+        "Dropdown Menu"
+      ],
+      "hash": "0799099c0e1a3643"
+    },
+    {
+      "id": "p6tw00cq",
+      "file": "2021-03-10_14-03-46_000.png",
+      "title": "Paused notifications confirmation banner",
+      "description": "Green top banner saying notifications are paused over the settings list with both switches on.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Link",
+        "Accordion"
+      ],
+      "hash": "b8ec39d78d0c6327"
+    },
+    {
+      "id": "tv2g01k3",
+      "file": "2021-03-10_14-03-54_000.png",
+      "title": "Notification frequency option list",
+      "description": "Five frequency choices from very frequent to very infrequent with Normal ticked.",
+      "tags": [
+        "Settings & Preferences",
+        "Segmented Control",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "69b13d4e2f7da504"
+    }
+  ]
+}

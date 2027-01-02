@@ -1,0 +1,408 @@
+{
+  "name": "Claude",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Warm Palette",
+    "Serif Typography"
+  ],
+  "tags": [
+    "AI Assistant",
+    "Conversation List",
+    "Settings Carousel",
+    "Floating Action Button"
+  ],
+  "screenshots": [
+    {
+      "id": "twbwqfb8",
+      "file": "Screenshot_20260730-174334.png",
+      "title": "Chat history list with new chat button",
+      "description": "Chats screen with filter and select icons, a search field, dated conversation rows and a floating New chat pill.",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Card",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "9c6f1668adcf5e2f"
+    },
+    {
+      "id": "qtfd1ef7",
+      "file": "Screenshot_20260730-174405.png",
+      "title": "Projects list with new project button",
+      "description": "Projects screen with search, two project rows with edit dates and a floating New project pill above blank space.",
+      "tags": [
+        "Home",
+        "Account Setup",
+        "Guided Tour & Tutorial",
+        "Button",
+        "Search Bar",
+        "Text Field"
+      ],
+      "hash": "967a57175bb79af6"
+    },
+    {
+      "id": "j9kk0rs1",
+      "file": "Screenshot_20260730-174419.png",
+      "title": "Artifacts gallery in two-column grid",
+      "description": "Artifacts screen showing thumbnail cards of saved documents and a dashboard with titles and dates.",
+      "tags": [
+        "Home",
+        "Card",
+        "Tile",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Drawer"
+      ],
+      "hash": "edd8b90872bd6754"
+    },
+    {
+      "id": "2mj05jsx",
+      "file": "Screenshot_20260730-180455.png",
+      "title": "Generated financial dashboard in artifact sheet",
+      "description": "Full-height sheet previewing a filings trend dashboard with blue header, tabs and metric cards, above a reply composer with a usage notice.",
+      "tags": [
+        "Home",
+        "Card",
+        "Progress Indicator",
+        "Button",
+        "Text Field",
+        "Status Dot"
+      ],
+      "hash": "01a4ac01c7e4da44"
+    },
+    {
+      "id": "7swbeby9",
+      "file": "Screenshot_20260730-180503.png",
+      "title": "Artifact menu for preview, code and publish",
+      "description": "Dashboard artifact sheet with an overflow menu listing preview, code, publish, copy, add to home, save and share.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "9bd77fe5af86778c"
+    },
+    {
+      "id": "jcnmewzz",
+      "file": "Screenshot_20260730-180521.png",
+      "title": "Chat answer with sources and feedback icons",
+      "description": "End of a long reply about a generated dashboard, with an inline citation, Sources chip, response actions, disclaimer and reply composer.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "80d1c573da148b61"
+    },
+    {
+      "id": "q2yhh6g1",
+      "file": "Screenshot_20260730-180546.png",
+      "title": "Coding sessions list grouped by date",
+      "description": "Code screen with repository session cards grouped by week and month, some with pending questions, and an orange New session button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Card",
+        "Progress Indicator",
+        "Tab",
+        "Page Control",
+        "Drawer"
+      ],
+      "hash": "d27e5674fa6a5806"
+    },
+    {
+      "id": "e4h3tspk",
+      "file": "Screenshot_20260730-180603.png",
+      "title": "Multiple choice question card in coding session",
+      "description": "Agent asks one of two questions in a card with explained options, a free-text line and Skip, above a merged pull request chip.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c9983ae5f6eb25e3"
+    },
+    {
+      "id": "4jsre4n8",
+      "file": "Screenshot_20260730-180621.png",
+      "title": "Task agent home with starter suggestions",
+      "description": "Cowork empty state with a checklist illustration, a question heading, three suggestion chips and a Start new task button.",
+      "tags": [
+        "Home",
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "hash": "c68156e2be5d5633"
+    },
+    {
+      "id": "ex40e072",
+      "file": "Screenshot_20260730-180657.png",
+      "title": "Settings menu with account and preferences",
+      "description": "Settings list with account email and plan badge, a gift row, billing, usage, capabilities, connectors, appearance, voice and haptics.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Switch",
+        "Text Field",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "d855fd504443b91b"
+    },
+    {
+      "id": "rcvkw5j9",
+      "file": "Screenshot_20260730-180705.png",
+      "title": "Profile form with response preferences",
+      "description": "Profile screen with name fields, disabled update and save buttons, a preferences text box and a red delete account action.",
+      "tags": [
+        "Account Setup",
+        "My Account & Profile",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Rating Control",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "f792a5d7d862f67b"
+    },
+    {
+      "id": "ankvwx2b",
+      "file": "Screenshot_20260730-180725.png",
+      "title": "Capabilities toggles for tools and memory",
+      "description": "Switch list for web search, artifacts, code execution, model switching, chat search and memory, each with explanation.",
+      "tags": [
+        "Account Setup",
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "664fc0b217f82eb6"
+    },
+    {
+      "id": "8cvcdw4h",
+      "file": "Screenshot_20260730-180735.png",
+      "title": "App permissions for location, calendar, health",
+      "description": "Permissions screen with three rows explaining access, linking to system settings or showing Never for health.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Tab",
+        "Page Control",
+        "Drawer"
+      ],
+      "hash": "2315c432fdc374ac"
+    },
+    {
+      "id": "8yj7mmed",
+      "file": "Screenshot_20260730-180741.png",
+      "title": "Color mode picker dialog over settings",
+      "description": "Popup over dimmed settings with system, light and dark options, System checked.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field",
+        "Tab",
+        "Drawer",
+        "Dialog"
+      ],
+      "hash": "420c9599e42a7e8e"
+    },
+    {
+      "id": "27jszv6b",
+      "file": "Screenshot_20260730-180754.png",
+      "title": "Voice style carousel with pace and language",
+      "description": "Voice settings with swipeable square voice cards and page dots, then language (beta) and pace rows.",
+      "tags": [
+        "Account Setup",
+        "Settings & Preferences",
+        "Button",
+        "Text Field",
+        "Slider",
+        "Switch",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "eee629ce46d6040f"
+    },
+    {
+      "id": "ty930sv6",
+      "file": "Screenshot_20260803-071027.png",
+      "title": "Foldable chat list beside new chat",
+      "description": "Two-pane large-screen view with searchable chat history on the left and a greeting with composer on the right.",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Search Bar",
+        "Avatar",
+        "Icon"
+      ],
+      "form_factor": "foldable",
+      "hash": "214f868b5ae73d89"
+    },
+    {
+      "id": "2ycfnw29",
+      "file": "Screenshot_20260803-071056.png",
+      "title": "Two-pane conversation with sources chip",
+      "description": "Chat history on the left and a long travel loyalty answer on the right with a Sources chip and reply composer.",
+      "tags": [
+        "Home",
+        "Chat Detail",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Icon",
+        "Drawer",
+        "Tab"
+      ],
+      "form_factor": "foldable",
+      "hash": "dac03b87d389fd74"
+    },
+    {
+      "id": "59cm987e",
+      "file": "Screenshot_20260803-071104.png",
+      "title": "Citations sheet over two-pane chat",
+      "description": "Bottom sheet listing cited articles with site icons over a dimmed split view of history and answer.",
+      "tags": [
+        "Home",
+        "Button",
+        "Search Bar",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "63177b31a0c829b2"
+    },
+    {
+      "id": "ya0aqc1k",
+      "file": "Screenshot_20260803-071131.png",
+      "title": "Model selector sheet with four models",
+      "description": "Bottom sheet listing models with short descriptions, one checked, and an effort row, over a dimmed split chat view.",
+      "tags": [
+        "Home",
+        "Action Option",
+        "Button",
+        "Select",
+        "Dialog"
+      ],
+      "form_factor": "foldable",
+      "hash": "52a1db52b49a6a8d"
+    },
+    {
+      "id": "x4jm58jr",
+      "file": "Screenshot_20260803-071140.png",
+      "title": "Add to chat sheet with tool toggles",
+      "description": "Bottom sheet with camera, photos and files tiles and switches for research, web search on, and health beta.",
+      "tags": [
+        "Home",
+        "Button",
+        "File Upload"
+      ],
+      "form_factor": "foldable",
+      "hash": "713c33c4750cb73a"
+    },
+    {
+      "id": "ashse25p",
+      "file": "Screenshot_20260803-071148.png",
+      "title": "Navigation drawer over new chat on foldable",
+      "description": "Side drawer with chats, projects, artifacts, code, cowork and dispatch, recent chats, avatar and New chat button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "form_factor": "foldable",
+      "hash": "7438f9e269e2ed14"
+    },
+    {
+      "id": "rgpq5px5",
+      "file": "Screenshot_20260803-071201.png",
+      "title": "Task agent and chat panes side by side",
+      "description": "Split view with the Cowork empty state and suggestions on the left and an empty chat greeting with composer on the right.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "form_factor": "foldable",
+      "hash": "48f71e3626003c6d"
+    },
+    {
+      "id": "yzv4vs9w",
+      "file": "Screenshot_20260803-071210.png",
+      "title": "Task status filter menu in agent pane",
+      "description": "Split view with a dropdown filtering tasks by all, working, needs input, ready for review, completed or archived.",
+      "tags": [
+        "Home",
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Tab",
+        "Progress Indicator",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "8a41213a3d0606eb"
+    },
+    {
+      "id": "vbp6dmcj",
+      "file": "Screenshot_20260803-071223.png",
+      "title": "Coding sessions beside empty chat",
+      "description": "Split view with session cards and a New session button on the left and a greeting with chat composer on the right.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "form_factor": "foldable",
+      "hash": "62465df877f20915"
+    },
+    {
+      "id": "kbv3qdmt",
+      "file": "Screenshot_20260803-071235.png",
+      "title": "Coding session connecting beside transcript",
+      "description": "Split view where one session card shows a connecting spinner while its transcript and feedback input fill the right pane.",
+      "tags": [
+        "Code Editor",
+        "Button",
+        "Text Field",
+        "Toolbar"
+      ],
+      "form_factor": "foldable",
+      "hash": "2b37ac7023828ca5"
+    },
+    {
+      "id": "nazbbx7e",
+      "file": "Screenshot_20260803-071256.png",
+      "title": "Split view with transcript pane squeezed narrow",
+      "description": "The pane divider dragged right so session cards are wide and the coding transcript wraps one word per line in a sliver.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Status Dot"
+      ],
+      "form_factor": "foldable",
+      "hash": "1da6597bbdec979d"
+    }
+  ]
+}

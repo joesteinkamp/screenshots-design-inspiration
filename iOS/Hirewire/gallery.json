@@ -1,0 +1,573 @@
+{
+  "name": "Hirewire",
+  "category": "Jobs & Workforce",
+  "styles": [
+    "Minimalist",
+    "Green Accents"
+  ],
+  "tags": [
+    "Forms",
+    "Keyboard Overlay"
+  ],
+  "screenshots": [
+    {
+      "id": "yr9aprk2",
+      "file": "20180118_220853000_iOS.png",
+      "title": "Role choice over hospitality photo",
+      "description": "Welcome screen with a photo of serving staff, logo, job seeker and business buttons and an existing account link.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Button",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "dc99eb6c0f0bd305"
+    },
+    {
+      "id": "q8yvek48",
+      "file": "20180118_221558000_iOS.png",
+      "title": "Jobseeker registration empty form",
+      "description": "Email and password fields with terms note, Cancel and Next, keyboard open.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "3dd123df83d6a2ca"
+    },
+    {
+      "id": "nez2c2mj",
+      "file": "20180118_221630000_iOS.png",
+      "title": "Registration with password match check",
+      "description": "Filled registration fields with a green tick on password confirmation and a symbol keyboard.",
+      "tags": [
+        "Signup",
+        "Text Field",
+        "Keyboard Key",
+        "Button",
+        "Checkbox",
+        "Link"
+      ],
+      "hash": "3ad35106cc0d19c8"
+    },
+    {
+      "id": "3ap1vnv7",
+      "file": "20180118_221634000_iOS.png",
+      "title": "Account details empty address form",
+      "description": "Name and address fields with required marks, Next in the header and keyboard.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "869b77740675b8b1"
+    },
+    {
+      "id": "6e9hg476",
+      "file": "20180118_221834000_iOS.png",
+      "title": "State wheel picker on account details",
+      "description": "Filled name and address form with a state spinner and Done below.",
+      "tags": [
+        "Account Setup",
+        "Text Field",
+        "Dropdown Menu",
+        "Button"
+      ],
+      "hash": "31025cb11b11d22a"
+    },
+    {
+      "id": "8rt7qvhx",
+      "file": "20180118_221844000_iOS.png",
+      "title": "Phone verification number entry, empty",
+      "description": "Centred green heading and large mobile number field with Next disabled.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b40cac92c528ac74"
+    },
+    {
+      "id": "jwctwe1d",
+      "file": "20180118_221854000_iOS.png",
+      "title": "Phone verification with number typed",
+      "description": "Formatted number in the large field, Next enabled and numeric keypad.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Keyboard Key",
+        "Button"
+      ],
+      "hash": "352302eb36d1eb47"
+    },
+    {
+      "id": "pad35j5a",
+      "file": "20180118_221857000_iOS.png",
+      "title": "Four-digit verification code entry",
+      "description": "Four outlined code boxes with resend link and number pad.",
+      "tags": [
+        "Verification",
+        "Text Field",
+        "Button",
+        "Keyboard Key"
+      ],
+      "hash": "a71574a809769cdd"
+    },
+    {
+      "id": "mb0rn9z5",
+      "file": "20180118_221948000_iOS.png",
+      "title": "Add experience or declare none",
+      "description": "Job experience step with two outlined buttons separated by OR, a plus icon and Skip.",
+      "tags": [
+        "Signup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e741e01366206362"
+    },
+    {
+      "id": "rqq1vbhs",
+      "file": "20180118_221954000_iOS.png",
+      "title": "Add job experience form with chips",
+      "description": "Company search, dates, current job toggle, industry pills, category, position and manager contact fields.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Text Field",
+        "Segmented Control",
+        "Switch"
+      ],
+      "hash": "a6d3e052e4f5b966"
+    },
+    {
+      "id": "szj2ers5",
+      "file": "20180118_222006000_iOS.png",
+      "title": "Company search autocomplete results",
+      "description": "Search field with partial text, a list of matching store names and the keyboard open.",
+      "tags": [
+        "Browse & Discover",
+        "Search Bar",
+        "Text Field",
+        "Button",
+        "Keyboard Key",
+        "Dropdown Menu"
+      ],
+      "hash": "24790bf754dac3b3"
+    },
+    {
+      "id": "q96stmec",
+      "file": "20180118_222018000_iOS.png",
+      "title": "Job experience month and year picker",
+      "description": "Experience form with company chosen, start date focused, a Next bar and month-year wheel below.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field",
+        "Date Picker",
+        "Switch"
+      ],
+      "hash": "4db85b7b8f819f59"
+    },
+    {
+      "id": "tevh10bc",
+      "file": "20180118_222031000_iOS.png",
+      "title": "Job experience form with dates filled",
+      "description": "Company and date range entered, industry pills unselected, category and position still empty.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "b846fbc7a68d52d0"
+    },
+    {
+      "id": "bmenc572",
+      "file": "20180118_222037000_iOS.png",
+      "title": "Industry selected revealing category chips",
+      "description": "Retail pill turned green, with new rows of category and position pills appearing.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "25ff12c0f2557c22"
+    },
+    {
+      "id": "185s8z38",
+      "file": "20180118_222041000_iOS.png",
+      "title": "Category selected with example hint",
+      "description": "Big box category highlighted green with a small example-brands hint under it.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "f9e529fe416d7020"
+    },
+    {
+      "id": "qtx4s8zk",
+      "file": "20180118_222051000_iOS.png",
+      "title": "Job experience form with position chosen",
+      "description": "Industry, category and a warehouse position pill all selected, optional manager contact below.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Checkbox",
+        "Segmented Control",
+        "Text Field"
+      ],
+      "hash": "d3ed0c3a506c78b8"
+    },
+    {
+      "id": "syqgftzg",
+      "file": "20180118_222054000_iOS.png",
+      "title": "Job experience list with one entry",
+      "description": "Saved role with dates and two tag pills, a plus button and Continue.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "741b912d83f55435"
+    },
+    {
+      "id": "ddt47thp",
+      "file": "20180118_222057000_iOS.png",
+      "title": "Add professional profile photo step",
+      "description": "Large grey avatar with a round green plus button, guidance text and Skip.",
+      "tags": [
+        "Account Setup",
+        "Avatar",
+        "Button",
+        "Text Field",
+        "Toast"
+      ],
+      "hash": "0ea0b55b756e0cf6"
+    },
+    {
+      "id": "0k7s6c36",
+      "file": "20180118_222101000_iOS.png",
+      "title": "Video interview intro with tip pills",
+      "description": "Selfie photo, three tip chips, an explanation and an Ok I'm Ready button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "57389f9d269d2898"
+    },
+    {
+      "id": "a9xy5dy2",
+      "file": "20180118_222111000_iOS.png",
+      "title": "Camera and mic pre-permission alert",
+      "description": "Dimmed video question screen with an in-app dialog explaining recording permissions and Ok.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "c48b95efcf18754f"
+    },
+    {
+      "id": "w9dnwe4e",
+      "file": "20180118_222114000_iOS.png",
+      "title": "System camera alert on video interview",
+      "description": "iOS camera prompt over the black preview, interview question and disabled Start.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "hash": "a49b8579713f649a"
+    },
+    {
+      "id": "s9dknchf",
+      "file": "20180118_222124000_iOS.png",
+      "title": "System microphone alert on video interview",
+      "description": "iOS microphone prompt over the live camera preview and the question.",
+      "tags": [
+        "Permission",
+        "Dialog",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "1914a6c9c485f5f7"
+    },
+    {
+      "id": "95ym6fm9",
+      "file": "20180118_222127000_iOS.png",
+      "title": "Video interview recorder ready",
+      "description": "Camera preview of a ceiling with the question below and a round green Start button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "313a1ca8173bcace"
+    },
+    {
+      "id": "s7eezhqz",
+      "file": "20180118_222210000_iOS.png",
+      "title": "Recorded video review with redo or next",
+      "description": "Playback with video controls, the question, and round Redo and Next buttons.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "4c8623094a3a9a15"
+    },
+    {
+      "id": "w4dxytvg",
+      "file": "20180118_222215000_iOS.png",
+      "title": "Job preferences form, nothing selected",
+      "description": "Rows to choose industries, positions and availability plus a travel distance slider and Done.",
+      "tags": [
+        "Settings & Preferences",
+        "Slider",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "bb23a8480947eab8"
+    },
+    {
+      "id": "vyj4k2rx",
+      "file": "20180118_222232000_iOS.png",
+      "title": "Select industries checklist",
+      "description": "Four industries with circular checkboxes, one ticked green.",
+      "tags": [
+        "Select",
+        "Radio Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "e8e1b289c14a57ca"
+    },
+    {
+      "id": "0cc2r9ks",
+      "file": "20180118_222236000_iOS.png",
+      "title": "Job preferences with industry filled",
+      "description": "Preferences form now showing the chosen industry, other rows pending, distance slider below.",
+      "tags": [
+        "Settings & Preferences",
+        "Text Field",
+        "Slider",
+        "Button"
+      ],
+      "hash": "4c0bb7e553de09e0"
+    },
+    {
+      "id": "qhryg9hn",
+      "file": "20180118_222239000_iOS.png",
+      "title": "Select positions list, none checked",
+      "description": "Retail section listing nine roles with empty circles.",
+      "tags": [
+        "Select",
+        "Post Detail",
+        "Radio Button",
+        "Text Field",
+        "Divider",
+        "Card",
+        "Table",
+        "Top Navigation Bar"
+      ],
+      "hash": "bfbf0c4efe0736d7"
+    },
+    {
+      "id": "377ej1mv",
+      "file": "20180118_222242000_iOS.png",
+      "title": "Select positions list with one checked",
+      "description": "Same role list with the warehouse associate ticked.",
+      "tags": [
+        "Select",
+        "Action Option",
+        "Radio Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "f1ffd7efb23a3b9e"
+    },
+    {
+      "id": "gpm5rtw0",
+      "file": "20180118_222246000_iOS.png",
+      "title": "Select availability list, none checked",
+      "description": "Six availability options with empty circular checkboxes.",
+      "tags": [
+        "Select",
+        "Radio Button",
+        "Text Field",
+        "Divider"
+      ],
+      "hash": "61b14b3766f15f07"
+    },
+    {
+      "id": "q14ba4r8",
+      "file": "20180118_222255000_iOS.png",
+      "title": "Availability list with two checked",
+      "description": "Flexible and gigs ticked green among the availability options.",
+      "tags": [
+        "Action Option",
+        "Radio Button",
+        "Text Field",
+        "Checkbox"
+      ],
+      "hash": "6bccdb8ac9f8804b"
+    },
+    {
+      "id": "w5xmxwet",
+      "file": "20180118_222305000_iOS.png",
+      "title": "Empty discover tab, no more employers",
+      "description": "Grey empty state with a link to change preferences above a three-tab bar.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "56fcfed5221b0c9a"
+    },
+    {
+      "id": "5vqdddn2",
+      "file": "20180118_222311000_iOS.png",
+      "title": "Empty interviews tab with apply button",
+      "description": "Message about no upcoming interviews with an Apply to jobs button.",
+      "tags": [
+        "Empty State",
+        "Text Field",
+        "Button",
+        "Icon",
+        "Loading Indicator"
+      ],
+      "hash": "9df28443d234ebd8"
+    },
+    {
+      "id": "jhm148gs",
+      "file": "20180118_222316000_iOS.png",
+      "title": "Profile completion checklist at 75 percent",
+      "description": "Me tab with avatar placeholder, progress bar and rows marked done or missing.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "cd18988e93bdc65f"
+    },
+    {
+      "id": "kyse2d92",
+      "file": "20180118_222621000_iOS.png",
+      "title": "Me tab profile status with settings",
+      "description": "Same profile checklist captured a few minutes later, with the photo still marked missing.",
+      "tags": [
+        "My Account & Profile",
+        "Avatar",
+        "Text Field",
+        "Checkbox",
+        "Button"
+      ],
+      "hash": "6eccc419fe49ee7f"
+    },
+    {
+      "id": "nb0z56qb",
+      "file": "460x0w-1.jpg",
+      "title": "Store promo for video interview profile",
+      "description": "Blue marketing panel with a phone showing a candidate video, name and interest chips.",
+      "tags": [
+        "Video Player",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Slider",
+        "Tab"
+      ],
+      "hash": "2dbc11c928f9d285"
+    },
+    {
+      "id": "tbd38zpn",
+      "file": "460x0w.jpg",
+      "title": "Store promo for browsing nearby openings",
+      "description": "Blue marketing panel with a swipeable job card listing requirements and Hide or Apply.",
+      "tags": [
+        "Browse & Discover",
+        "Button",
+        "Text Field",
+        "Card"
+      ],
+      "hash": "240542a53cbde325"
+    },
+    {
+      "id": "kchf8627",
+      "file": "690x0w.jpg",
+      "title": "Store promo for manager interview scheduling",
+      "description": "Blue panel with an interview detail screen, calendar link, attendance question and message button.",
+      "tags": [
+        "Event Detail",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Link",
+        "Segmented Control",
+        "Tile"
+      ],
+      "hash": "8831a5dcb60ad7bf"
+    },
+    {
+      "id": "wmvsb06d",
+      "file": "unnamed-1.png",
+      "title": "Android employer swipe cards promo",
+      "description": "Tilted phone showing a discover tab with a food photo card and thumbs down or up buttons.",
+      "tags": [
+        "Browse & Discover",
+        "Card",
+        "Avatar",
+        "Icon",
+        "Text Field",
+        "Button",
+        "Badge"
+      ],
+      "hash": "48de989c123a93c2"
+    },
+    {
+      "id": "qejhgmzv",
+      "file": "unnamed-2.png",
+      "title": "Android promo for chatting with employers",
+      "description": "White panel with a headline over a phone showing a short job offer chat.",
+      "tags": [
+        "Chat Detail",
+        "Avatar",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "b9c3f507718fe445"
+    },
+    {
+      "id": "ae9r99ee",
+      "file": "unnamed.png",
+      "title": "Promo slide about swiping for jobs",
+      "description": "Plain white marketing image with the logo, card stack icon and a one-line caption; no app screen.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "cb86f9378f70ec1c"
+    }
+  ]
+}

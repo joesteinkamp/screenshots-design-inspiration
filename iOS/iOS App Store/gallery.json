@@ -1,0 +1,98 @@
+{
+  "name": "iOS App Store",
+  "category": "Utilities & System",
+  "styles": [
+    "Icon-rich"
+  ],
+  "tags": [
+    "Onboarding",
+    "Modal Dialog",
+    "Card Layout"
+  ],
+  "screenshots": [
+    {
+      "id": "ebx6j37y",
+      "file": "20180811_192217000_iOS.png",
+      "title": "App marketplace first-run welcome screen",
+      "description": "Centred store icon, welcome headline, intro text, data privacy note and a blue Continue button.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "a00025c463bc1ec9"
+    },
+    {
+      "id": "sp2w7fmz",
+      "file": "20180814_231033000_iOS.png",
+      "title": "Retail store app welcome features",
+      "description": "Welcome list of three benefits with icons and an OK Got It button, from the Apple Store app.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Icon",
+        "Text Field",
+        "Button"
+      ],
+      "hash": "0638257c1b1e299d"
+    },
+    {
+      "id": "prw064g7",
+      "file": "20180814_231037000_iOS.png",
+      "title": "Location permission over store discover page",
+      "description": "System location dialog with three choices over a dimmed product feed in the Apple Store app.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Text Field",
+        "Checkbox",
+        "Dialog"
+      ],
+      "hash": "0b883e3f8a5ea99b"
+    },
+    {
+      "id": "th0d6b8r",
+      "file": "20180814_231041000_iOS.png",
+      "title": "Notification permission over store discover page",
+      "description": "Allow notifications dialog on the dimmed discover feed of the Apple Store app.",
+      "tags": [
+        "Permission",
+        "Button",
+        "Dialog",
+        "Text Field"
+      ],
+      "hash": "840f3955f1832371"
+    },
+    {
+      "id": "4rjtpwb7",
+      "file": "20190705_030111000_iOS.png",
+      "title": "App listing page with previews, dark",
+      "description": "Smart home app page in a sheet with icon, Open button, rating, what's new and screenshot previews.",
+      "tags": [
+        "Product Detail",
+        "Button",
+        "Text Field",
+        "Rating Control",
+        "Icon",
+        "Avatar",
+        "Hero Image"
+      ],
+      "hash": "87130ec621cc9b5c"
+    },
+    {
+      "id": "977fy5zp",
+      "file": "20190705_030119000_iOS.png",
+      "title": "App ratings and reviews section, dark",
+      "description": "Scrolled app listing with developer row, rating histogram, tap to rate stars and one review card.",
+      "tags": [
+        "Product Detail",
+        "Rating Control",
+        "Text Field",
+        "Button",
+        "Link",
+        "Avatar",
+        "Icon"
+      ],
+      "hash": "e8b1bb7cd39245ec"
+    }
+  ]
+}

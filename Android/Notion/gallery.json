@@ -1,0 +1,206 @@
+{
+  "name": "Notion",
+  "category": "Notes & Documents",
+  "styles": [
+    "Minimalist",
+    "Icon-rich"
+  ],
+  "tags": [
+    "Nested Page Tree",
+    "Inline Row Actions",
+    "AI Input Bar"
+  ],
+  "screenshots": [
+    {
+      "id": "rac5y4zc",
+      "file": "Screenshot_20260730-181357.png",
+      "title": "Workspace home page tree",
+      "description": "Notes app home with tab icons, a list of emoji pages with expand arrows and add buttons, and an Ask AI bar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Tile",
+        "Drawer",
+        "Tab",
+        "Page Control",
+        "Progress Indicator"
+      ],
+      "hash": "bbb1e4c1a29f248e"
+    },
+    {
+      "id": "trhwqpsm",
+      "file": "Screenshot_20260730-181419.png",
+      "title": "Trip page with properties and day toggles",
+      "description": "Itinerary page with a flag icon, date, status and type properties, a comment field and collapsed headings for each day.",
+      "tags": [
+        "Account Setup",
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Text Field",
+        "Tab"
+      ],
+      "hash": "7e6ab08db4267988"
+    },
+    {
+      "id": "bpegavp6",
+      "file": "Screenshot_20260730-181437.png",
+      "title": "Empty notifications inbox, all caught up",
+      "description": "Inbox tab empty state with a blue check, a note about mentions and page activity, and the Ask AI bar.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Status Dot"
+      ],
+      "hash": "f8c3270618eedff3"
+    },
+    {
+      "id": "6z0tg1np",
+      "file": "Screenshot_20260730-181507.png",
+      "title": "Travel database list view with one trip",
+      "description": "Travel plans database in an Upcoming list view with search, filter and new buttons and a single dated entry.",
+      "tags": [
+        "Home",
+        "Account Setup",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "385bf79e9ddb5729"
+    },
+    {
+      "id": "b71c29bh",
+      "file": "Screenshot_20260730-181518.png",
+      "title": "Trip itinerary page, repeat capture",
+      "description": "Repeat capture of a trip page: flag icon, date, status and type properties, day count and collapsed daily headings above an Ask AI bar.",
+      "tags": [
+        "Account Setup",
+        "Calendar",
+        "Button",
+        "Date Picker",
+        "Tab",
+        "Text Field",
+        "Status Dot"
+      ],
+      "hash": "6d422ace2e153854"
+    },
+    {
+      "id": "qcvssjq0",
+      "file": "Screenshot_20260730-181530.png",
+      "title": "Database views management sheet",
+      "description": "Bottom sheet listing four saved list views with overflow menus, plus new view and new data source rows.",
+      "tags": [
+        "Home",
+        "Kanban Board",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Divider",
+        "Table",
+        "Toolbar"
+      ],
+      "hash": "c2f4093e0bf39cc3"
+    },
+    {
+      "id": "gpffjdxw",
+      "file": "Screenshot_20260730-181537.png",
+      "title": "Database filter and sort sheet",
+      "description": "Sheet with a sort row, property search, an active status filter, other properties and advanced filter.",
+      "tags": [
+        "Account Setup",
+        "Action Option",
+        "Confirmation",
+        "Button",
+        "Checkbox",
+        "Date Picker",
+        "Dropdown Menu",
+        "Search Bar",
+        "Tab"
+      ],
+      "hash": "3da902f15aab7090"
+    },
+    {
+      "id": "hnx775ny",
+      "file": "Screenshot_20260730-181548.png",
+      "title": "Workspace menu over page list",
+      "description": "Dropdown from the workspace avatar with switch workspace, upgrade, members, settings, trash and help.",
+      "tags": [
+        "Account Setup",
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Page Control",
+        "Tab",
+        "Drawer",
+        "Search Bar"
+      ],
+      "hash": "e5fb7e62525b13b4"
+    },
+    {
+      "id": "wybmaybp",
+      "file": "Screenshot_20260730-181554.png",
+      "title": "Notification settings with email toggles",
+      "description": "Settings screen with switches for mobile push, workspace activity, page updates and digest, plus a Slack dropdown.",
+      "tags": [
+        "Settings & Preferences",
+        "Button",
+        "Switch",
+        "Text Field",
+        "Drawer",
+        "Dialog",
+        "Page Control"
+      ],
+      "hash": "f519b543352c6075"
+    },
+    {
+      "id": "snqk8q01",
+      "file": "Screenshot_20260803-073602.png",
+      "title": "Wide share settings modal over sidebar",
+      "description": "Large-screen sharing dialog with share and publish tabs, invite field, access list, general access and Share link button.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Checkbox",
+        "Text Field"
+      ],
+      "form_factor": "foldable",
+      "hash": "4d8d610f3fb77d78"
+    },
+    {
+      "id": "1mvd8c04",
+      "file": "Screenshot_20260803-073609.png",
+      "title": "Preferences modal with floating overlay bubble",
+      "description": "Large-screen settings dialog with account and workspace sidebar, theme, language and date options, and a floating bubble at lower left.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Dropdown Menu",
+        "Page Control",
+        "Switch",
+        "Tab",
+        "Slider"
+      ],
+      "form_factor": "foldable",
+      "hash": "c719b941b093ba5a"
+    },
+    {
+      "id": "a3v1xjps",
+      "file": "Screenshot_20260803-073612.png",
+      "title": "Wide preferences settings modal",
+      "description": "Two-column dialog over a dimmed page with settings sections on the left and theme, language, week start and date format controls.",
+      "tags": [
+        "Account Setup",
+        "Dark Mode",
+        "Button",
+        "Dropdown Menu",
+        "Radio Button",
+        "Slider",
+        "Switch",
+        "Tab"
+      ],
+      "form_factor": "foldable",
+      "hash": "36cbe30896e73ac3"
+    }
+  ]
+}

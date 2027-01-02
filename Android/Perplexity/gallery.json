@@ -1,0 +1,337 @@
+{
+  "name": "Perplexity",
+  "category": "AI Chat & Agents",
+  "styles": [
+    "Serif Typography"
+  ],
+  "tags": [
+    "AI Assistant",
+    "Onboarding",
+    "Task List",
+    "Segmented Control",
+    "Agent Sessions"
+  ],
+  "screenshots": [
+    {
+      "id": "vcgee9nz",
+      "file": "Screenshot_20260730-181708.png",
+      "title": "Onboarding delegating tasks to an agent",
+      "description": "Intro screen with search and computer toggle, headline, sample task list with statuses and a session composer.",
+      "tags": [
+        "Home",
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "956ffb787c3aa560"
+    },
+    {
+      "id": "df0tqw47",
+      "file": "Screenshot_20260730-181721.png",
+      "title": "Sign in or sign up options",
+      "description": "Login screen with a logo, headline, Google, email and single sign-on options and legal links.",
+      "tags": [
+        "Account Setup",
+        "Login",
+        "Button",
+        "Text Field",
+        "Logo"
+      ],
+      "hash": "e5b0cd7bcbd7cdec"
+    },
+    {
+      "id": "r44cj875",
+      "file": "Screenshot_20260730-181732.png",
+      "title": "Google sign-in explainer sheet",
+      "description": "System bottom sheet over the login screen explaining how signing in works and controls, with a Continue button.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "aa10bb7ee7ffeb5d"
+    },
+    {
+      "id": "z5wb1k5g",
+      "file": "Screenshot_20260730-181744.png",
+      "title": "Google account consent sheet",
+      "description": "Bottom sheet describing data shared with the app, the chosen account and a continue button, over a loading login.",
+      "tags": [
+        "Account Setup",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "e58faeacff1cdde6"
+    },
+    {
+      "id": "vpt5qvw1",
+      "file": "Screenshot_20260730-181750.png",
+      "title": "Work type survey, nothing selected",
+      "description": "Onboarding question with a list of role options with icons, page dots, Skip and a disabled Next.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Rating Control",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "a864e3a43867d271"
+    },
+    {
+      "id": "q55znsb7",
+      "file": "Screenshot_20260730-181759.png",
+      "title": "Work type survey with role selected",
+      "description": "Onboarding list of work types such as finance and marketing, with Product highlighted and the Next button enabled.",
+      "tags": [
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Radio Button",
+        "Rating Control",
+        "Tab",
+        "Page Control"
+      ],
+      "hash": "5dfd0b6ca72c0909"
+    },
+    {
+      "id": "k4ky0gd3",
+      "file": "Screenshot_20260730-181803.png",
+      "title": "Use case question with three choices",
+      "description": "Onboarding step with cards for quick answers, automating tasks or both, a Back button and disabled Done.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "3abcbdfa0ccb19c5"
+    },
+    {
+      "id": "30kjfn05",
+      "file": "Screenshot_20260730-181809.png",
+      "title": "Use case question with Both chosen",
+      "description": "The third card highlighted among the use case choices, with Done now enabled.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Progress Indicator"
+      ],
+      "hash": "b90b950ebd10d1fe"
+    },
+    {
+      "id": "382h6htj",
+      "file": "Screenshot_20260730-181813.png",
+      "title": "Upgrade paywall with monthly and yearly plans",
+      "description": "Subscription screen with header art, Pro and Max toggle, feature checklist, two price cards and a Get Pro button.",
+      "tags": [
+        "Account Setup",
+        "Feature Info",
+        "Button",
+        "Checkbox",
+        "Rating Control",
+        "Tab",
+        "Progress Indicator",
+        "Drawer"
+      ],
+      "hash": "5a06d323d3c0ae84"
+    },
+    {
+      "id": "65f6p4jr",
+      "file": "Screenshot_20260730-181827.png",
+      "title": "Search home with new agent promo",
+      "description": "Home with search and computer toggle, a centred dismissible announcement with Upgrade to Pro and an ask input.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "83ce0eb4c287be9f"
+    },
+    {
+      "id": "kn1v58pb",
+      "file": "Screenshot_20260730-182359.png",
+      "title": "Search suggestions while typing query",
+      "description": "Autocomplete list above the composer with a partial query typed and the keyboard open.",
+      "tags": [
+        "Home",
+        "Keyboard Key",
+        "Search Bar",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "14381a91ee3b71bd"
+    },
+    {
+      "id": "663qz7zf",
+      "file": "Screenshot_20260730-182407.png",
+      "title": "Answer thinking state with stop button",
+      "description": "Question bubble and thinking indicator on a blank result, with answer, web and image tabs and a screenshot toast.",
+      "tags": [
+        "Chat Detail",
+        "Button",
+        "Avatar",
+        "Icon",
+        "Text Field"
+      ],
+      "hash": "79fcabba64968236"
+    },
+    {
+      "id": "paja575q",
+      "file": "Screenshot_20260730-182409.png",
+      "title": "Answer streaming in with citations",
+      "description": "Partially generated answer with a source chip and subheading, the last words still faded, and a stop button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "30ce989c075035f5"
+    },
+    {
+      "id": "t1pn38r3",
+      "file": "Screenshot_20260730-182413.png",
+      "title": "Finished cited answer with follow-up field",
+      "description": "Full answer with headings, bullets, inline source chips, action icons and an ask follow-up input.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "e1c563fd98407402"
+    },
+    {
+      "id": "hd297398",
+      "file": "Screenshot_20260730-182416.png",
+      "title": "Source links tab for a search",
+      "description": "Numbered list of web results with snippets and site icons, with a screenshot detected toast.",
+      "tags": [
+        "News Feed",
+        "Button",
+        "Text Field",
+        "Banner"
+      ],
+      "hash": "4534d3828dd00d93"
+    },
+    {
+      "id": "vz2zaa1s",
+      "file": "Screenshot_20260730-182421.png",
+      "title": "Image results tab in masonry grid",
+      "description": "Two-column staggered photo grid of trophy and football images under the result tabs.",
+      "tags": [
+        "Home",
+        "Button",
+        "Icon",
+        "Banner",
+        "Card",
+        "Carousel",
+        "Tab"
+      ],
+      "hash": "9cbc205a030b5090"
+    },
+    {
+      "id": "e5q617n4",
+      "file": "Screenshot_20260730-182430.png",
+      "title": "Home with recent search and task starters",
+      "description": "Home with an assistant announcement, a recently updated query, three task suggestion rows and composer.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "hash": "b9bdc6d84ba80220"
+    },
+    {
+      "id": "1y6zrfwm",
+      "file": "Screenshot_20260803-071955.png",
+      "title": "Agent limited preview modal",
+      "description": "Dialog over a dimmed two-pane home listing three agent capabilities with a Get started button.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Dialog"
+      ],
+      "form_factor": "foldable",
+      "hash": "7781614f67a536ab"
+    },
+    {
+      "id": "3v1da0pe",
+      "file": "Screenshot_20260803-072006.png",
+      "title": "Wide home with history sidebar",
+      "description": "Large-screen layout with a sidebar of projects, connectors and recent searches beside the assistant promo and composer.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar"
+      ],
+      "form_factor": "foldable",
+      "hash": "260567f79806ad05"
+    },
+    {
+      "id": "6mf2tvz0",
+      "file": "Screenshot_20260803-072048.png",
+      "title": "Wide answer view beside history sidebar",
+      "description": "Large-screen layout with recent searches on the left and a cited answer with follow-up field on the right.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field",
+        "Avatar",
+        "Drawer"
+      ],
+      "form_factor": "foldable",
+      "hash": "2a1204ff8718f8d4"
+    },
+    {
+      "id": "vg5n2gft",
+      "file": "Screenshot_20260803-072054.png",
+      "title": "Wide centred answer with sidebar hidden",
+      "description": "Large-screen cited answer in a centred reading column with result tabs, menu button and a floating follow-up field.",
+      "tags": [
+        "Home",
+        "Button",
+        "Text Field"
+      ],
+      "form_factor": "foldable",
+      "hash": "e2cd0b44700ec495"
+    },
+    {
+      "id": "v40aajdn",
+      "file": "Screenshot_20260803-072141.png",
+      "title": "Projects list beside history sidebar",
+      "description": "Two-pane view with navigation sidebar and a list of projects showing visibility, date and overflow menus, plus an add button.",
+      "tags": [
+        "Account Setup",
+        "Guided Tour & Tutorial",
+        "Button",
+        "Checkbox",
+        "Card",
+        "Drawer",
+        "Progress Indicator",
+        "Tab"
+      ],
+      "form_factor": "foldable",
+      "hash": "b229184929dad10a"
+    },
+    {
+      "id": "91c1w1w1",
+      "file": "Screenshot_20260803-072150.png",
+      "title": "New project sheet with name and description",
+      "description": "Bottom sheet over dimmed projects with icon picker, name and optional description fields and a disabled Create Project button.",
+      "tags": [
+        "Action Option",
+        "Button",
+        "Text Field"
+      ],
+      "form_factor": "foldable",
+      "hash": "85b582df50a2a244"
+    }
+  ]
+}
