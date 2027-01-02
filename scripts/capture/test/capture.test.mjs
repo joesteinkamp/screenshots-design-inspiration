@@ -96,7 +96,10 @@ for (const s of ["okTruncated", "okNumbered", "okDate", "okDetails", "okTable", 
 test("styles from another site's stylesheet are kept", () => { const r = shot("linkedStyle"); passes(r); assert.ok(red(r.image) > 300); });
 // Recognition can miss these, so the scrub has to catch them by itself.
 for (const s of ["upsideDown", "faint", "emoji", "skinTone"])
-  test(`${s}: replaced even where the scan cannot read it`, () => { const r = shot(s); passes(r); assert.ok(r.counts.text >= 1); });
+  test(`${s}: replaced even where the scan cannot read it`, () => {
+    const r = shot(s); // the scan may still block this page; what matters is that the text is gone
+    assert.ok(r.counts.text >= 1); assert.doesNotMatch(readable(r.image), /canary/i);
+  });
 test("several icon-font characters are replaced, one is kept", () => { const r = shot("iconFont"); passes(r); assert.equal(r.counts.text, 1); });
 test("a misread line is painted over; private-looking lines or many of them block the page", () => {
   const few = shot("mostlySafe", { scrub: false });

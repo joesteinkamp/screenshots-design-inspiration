@@ -25,14 +25,18 @@ if (!pw) fail("playwright-missing");
 else {
   setTimeout(() => process.exit(1), 110000).unref(); // leaving also ends Chrome
   let context;
-  try {
+  // The Chrome from the page before may still be closing: try again before giving up.
+  for (let left = 3; !context && left--; ) try {
     context = await pw.chromium.launchPersistentContext(process.argv[2], {
       channel: "chrome", headless: true, viewport: null, acceptDownloads: false,
       chromiumSandbox: true, // off by default in the library; these are signed-in pages
       // Without these two, Chrome cannot read the cookies saved when the user signed in.
       ignoreDefaultArgs: ["--use-mock-keychain", "--password-store=basic"],
     });
-  } catch (e) { fail(/existing browser session|already in use|ProcessSingleton/i.test(e.message) ? "profile-in-use" : "did-not-start"); }
+  } catch (e) {
+    if (left) await new Promise((r) => setTimeout(r, 1500));
+    else fail(/existing browser session|already in use|ProcessSingleton/i.test(e.message) ? "profile-in-use" : "did-not-start");
+  }
   if (context) {
     try {
       let cdp;
