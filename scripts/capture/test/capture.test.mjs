@@ -116,6 +116,8 @@ test("the second look needs exact words", () => {
   const known = { allow: ["Share"], issued: ["Willow maple"] };
   assert.equal(clearedBy(["Willow maple"], known, ["x y"]), true);
   assert.equal(clearedBy(["Willow"], known, ["x y"], "Willow Li"), false); // read less than the first time
+  assert.equal(clearedBy(["Willow"], known, ["x y"], "WillowJohnson"), false);
+  assert.equal(clearedBy(["Willow"], known, ["x y"], "Willow 李"), false);
   assert.equal(clearedBy(["-"], known, ["x y"]), false);
   for (const bad of [[], undefined, ["da"], ["Marple"], ["Willow J"]]) assert.equal(clearedBy(bad, known, ["x y"]), false);
 });
@@ -219,5 +221,14 @@ test("errors print fixed codes only", () => {
   fs.writeFileSync(path.join(home, "apps/Bad.json"), '{"urls":[https://private.example/acct');
   const r = run("run", "Bad");
   assert.equal(r.stderr, "app-config-invalid\n"); assert.equal(r.stdout, "");
+});
+test("review stops, and keeps the image, when it cannot check", () => {
+  const bare = fs.mkdtempSync(path.join(os.tmpdir(), "dc-test-bare-")), item = path.join(bare, "pending", "a");
+  fs.mkdirSync(path.join(bare, "pending")); fs.writeFileSync(item + ".png", "x");
+  fs.writeFileSync(item + ".json", JSON.stringify({ sha256: spawnSync("shasum", ["-a", "256", item + ".png"], { encoding: "utf8" }).stdout.slice(0, 64) }));
+  const r = spawnSync(process.execPath, ["-e", `process.stdin.isTTY = process.stdout.isTTY = true; process.argv = [process.argv[0], ${JSON.stringify(fs.realpathSync(cli))}, "review"]; import(${JSON.stringify(fs.realpathSync(cli))})`],
+    { encoding: "utf8", timeout: 8000, stdio: [fs.openSync("/dev/zero", "r"), "pipe", "pipe"], env: { ...process.env, DESIGN_CAPTURE_HOME: bare } });
+  assert.match(r.stderr, /private-terms-missing/); assert.equal(r.signal, null); assert.ok(fs.existsSync(item + ".png"));
+  fs.rmSync(bare, { recursive: true });
 });
 test("review refuses without a terminal", () => assert.match(run("review").stderr, /person-at-a-terminal/));

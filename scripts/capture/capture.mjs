@@ -68,9 +68,10 @@ function clearStale() {
     if (old || !alive(Number(name.split("-")[0]))) fs.rmSync(f, { force: true }); // age too: process ids get reused
   }
 }
-/** Clears a line only if the second reading saw at least as many words as the first. */
-const count = (lines) => lines.flatMap(tokens).filter((t) => t.length > 1).length;
-export const clearedBy = (lines, known, terms, first = "") => !!lines?.length && count(lines) >= Math.max(1, count([first])) && !Object.keys(scanLines(lines, known, terms, true)).length;
+/** Clears a line only if the second reading saw as many words as the first, and about as many letters. */
+const count = (lines) => lines.flatMap(tokens).filter((t) => t.length > 1 || /[^a-z0-9]/.test(t)).length;
+const letters = (lines) => lines.flatMap(tokens).join("").length;
+export const clearedBy = (lines, known, terms, first = "") => !!lines?.length && count(lines) >= Math.max(1, count([first])) && letters(lines) >= letters([first]) - 2 && !Object.keys(scanLines(lines, known, terms, true)).length;
 function scanFile(png, known, terms) {
   try {
     const { codes, lines: seen, also } = JSON.parse(vision("ocr", png));
@@ -98,7 +99,7 @@ function scanFile(png, known, terms) {
  */
 function scanAndCover(png, known, terms) {
   let s = scanFile(png, known, terms), covered = 0, odd = 0;
-  const share = (x) => Math.floor((s.lines || 0) * x), limit = share(0.15), oddLimit = share(0.03);
+  const share = (x) => Math.floor((s.lines || 0) * x), limit = share(0.25), oddLimit = share(0.03);
   for (let round = 0; round < 4 && Object.keys(s.reasons).join() === "unexpected-text"; round++) {
     covered += s.unknown.length;
     odd += s.unknown.filter((l) => !nearMiss(l.text, known)).length;
@@ -274,7 +275,7 @@ async function main([cmd, app]) {
   } else if (cmd === "review") {
     if (!process.stdin.isTTY || !process.stdout.isTTY) throw new Error("review-needs-a-person-at-a-terminal");
     const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
-    for (const f of pending()) {
+    try { for (const f of pending()) {
       const png = f.replace(/json$/, "png");
       let seen;
       try { seen = recheck(f); } catch (e) {
@@ -286,8 +287,7 @@ async function main([cmd, app]) {
       const a = (await rl.question(`${m.app}${notes(m)}: publish this image? [y]es / [n]o, delete / [s]kip: `)).trim().toLowerCase();
       if (a === "y") { try { console.log("approved → " + approve(f, seen)); } catch (e) { console.log("NOT approved: " + code(e)); } }
       else if (a === "n") { fs.rmSync(png); fs.rmSync(f); console.log("deleted"); }
-    }
-    rl.close();
+    } } finally { rl.close(); } // an open prompt would keep this running after an error
   } else if (cmd === "status") console.log(`${pending().length} waiting for review`);
   else throw new Error("usage: capture.mjs login <app> | run <app> | review | status");
 }

@@ -216,8 +216,10 @@ async function drawCopy(page) {
     const range = document.createRange(); range.selectNodeContents(icons.currentNode);
     glyphs.push([icons.currentNode, range.getBoundingClientRect()]);
   }
-  const touching = glyphs.filter(([n, a]) => glyphs.some(([m, b]) => m !== n && a.width && b.width && Math.abs(a.top - b.top) < a.height / 2 &&
-    Math.max(a.left, b.left) - Math.min(a.right, b.right) < 3));
+  const near = (a, b, line, start, end, size) => // in line one way, and close together the other way
+    Math.abs(a[line] - b[line]) < size / 2 && Math.max(a[start], b[start]) - Math.min(a[end], b[end]) < size / 2;
+  const touching = glyphs.filter(([n, a]) => glyphs.some(([m, b]) => m !== n && a.width && b.width &&
+    (near(a, b, "top", "left", "right", a.height) || near(a, b, "left", "top", "bottom", a.width))));
   for (const [n] of touching) n.data = "·";
 
   // Re-check what was drawn without trusting what readPage meant to send.

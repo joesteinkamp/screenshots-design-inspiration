@@ -72,7 +72,7 @@ const S = {
   photoLayers: (e) => e.innerHTML = "<div style='width:90px;height:90px;background-image:linear-gradient(#f00,#f00),linear-gradient(#fff,#fff)'></div>",
   tamper: (e) => e.textContent = "Canarytamper Jones owes 48213",
   iconFont: (e) => e.innerHTML = "<p>\uE001\uE002\uE003</p><p>\uE004</p>",
-  iconSpelled: (e) => e.innerHTML = "<p>" + [..."\uE001\uE002\uE003"].map((c) => `<i>${c}</i>`).join("") + "</p>",
+  iconSpelled: (e) => e.innerHTML = "<p>" + [..."\uE001\uE002\uE003"].map((c) => `<i style="margin-right:5px">${c}</i>`).join("") + "</p>",
   skinTone: (e) => e.textContent = "\u{1F3FD}",
   qr: (e) => { e.style.cssText = "background:#fff;padding:24px;width:auto"; e.innerHTML = "<table style='border-collapse:collapse'>" + QR.split("|").map((r) => "<tr>" + [...r].map((c) => `<td style='padding:0;width:6px;height:6px;background:${c === "1" ? "#000" : "#fff"}'></td>`).join("") + "</tr>").join("") + "</table>"; },
   // Ordinary markup that must not be blocked.
