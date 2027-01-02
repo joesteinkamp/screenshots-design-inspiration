@@ -251,9 +251,27 @@ async function readImageResizedBase64(imagePath, maxDim) {
   }
   const buf = await sharp(imagePath)
     .resize({ width: maxDim, height: maxDim, fit: "inside", withoutEnlargement: true })
+    // JPEG has no transparency; without this, see-through areas turn black.
+    .flatten({ background: "#fff" })
     .jpeg({ quality: 85 })
     .toBuffer();
   return { mimeType: "image/jpeg", data: buf.toString("base64") };
+}
+
+// Small vision models tag plainly light screens "Dark Mode", and prompting does
+// not stop it. Median brightness settles it: genuinely dark screens in the
+// library sit under 60 of 255 and light ones over 200. Only ever removes the
+// tag, since a dark photo or video frame is not a dark-mode screen.
+const DARK_MODE_MAX_BRIGHTNESS = 128;
+
+async function isLightImage(buffer) {
+  const sharp = (await import("sharp")).default;
+  const pixels = await sharp(buffer)
+    .resize(64, 64, { fit: "fill" })
+    .greyscale()
+    .raw()
+    .toBuffer();
+  return pixels.sort()[pixels.length >> 1] >= DARK_MODE_MAX_BRIGHTNESS;
 }
 
 async function asyncPool(limit, items, fn) {
@@ -550,7 +568,11 @@ function buildTagJsonSchema(taxonomy) {
 
 // POST JSON without fetch(): Node's fetch aborts if response headers take over
 // 5 minutes, and a CPU runner can need that long for the first, uncached prompt.
-// http.request has no default timeout; the job's own timeout is the backstop.
+// A server that hangs is given up on after REQUEST_TIMEOUT_MS. That error is
+// worded so isTransientError() does not retry it: retries would outlast the CI
+// job, which would then be killed before committing the tags it had finished.
+const REQUEST_TIMEOUT_MS = 15 * 60_000;
+
 function postJson(url, body) {
   const client = url.startsWith("https:") ? https : http;
   const payload = JSON.stringify(body);
@@ -575,6 +597,10 @@ function postJson(url, body) {
       }
     );
     req.on("error", fail);
+    req.setTimeout(REQUEST_TIMEOUT_MS, () => {
+      reject(new Error(`no response after ${REQUEST_TIMEOUT_MS / 60_000} minutes`));
+      req.destroy();
+    });
     req.end(payload);
   });
 }
@@ -670,7 +696,11 @@ async function createLocalBackend(serverUrl, taxonomy) {
           await sleep(delay);
         }
       }
-      return parseTagsFromText(text, path.basename(imagePath), taxonomy);
+      const result = parseTagsFromText(text, path.basename(imagePath), taxonomy);
+      if (result?.tags.includes("Dark Mode") && (await isLightImage(Buffer.from(img.data, "base64")))) {
+        result.tags = result.tags.filter((t) => t !== "Dark Mode");
+      }
+      return result;
     },
   };
 }
